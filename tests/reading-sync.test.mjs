@@ -92,6 +92,8 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   const scope = root.querySelector('[data-reading-scope]');
   assert.ok(scope?.querySelector('reading-sync'));
   assert.ok(scope?.querySelector('study-reader [data-eco-tree]'));
+  assert.ok(scope.querySelector('button.eco-read-primary[data-all] svg[aria-hidden="true"]'));
+  assert.equal(scope.querySelector('button[data-all]').textContent.trim(), 'Leer documento');
   assert.deepEqual([...scope.querySelectorAll('[data-sleep-select] option')].map(node => node.value), ['0','5','10','15','30','60','custom']);
   assert.ok(scope.querySelector('[data-sleep-countdown]'));
   const dock = scope.querySelector('study-reader .eco-dock');
