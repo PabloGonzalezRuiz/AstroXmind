@@ -1,15 +1,26 @@
 # Reanudar AstroXmind
 
+## Eco · Hito AURORA-05 · Selección íntegra de apartados (28-11-2026) — CERRADO POR ACEPTACIÓN DE PABLO
+
+Punto de restauración funcional: main `c1c6a17eda25ffa3163247431b62f4707a356dd1` ([PR #47](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/47)); CI y Wiki Build correctos, versión comprobada en producción y aceptada por Pablo («Excelente»). Incluye PR #45 (Sinopsis táctil) y #46 (menú por encima del panel).
+
+- Un toque en el título de Sinopsis desplaza el audio, selecciona visualmente todo el apartado y sus descendientes en azul, y abre las tres opciones de lectura. Mantener pulsado y el árbol Eco utilizan el mismo rango.
+- Leer desde aquí continúa hasta el final del documento; leer selección y leer en bucle delimitan el intervalo al apartado completo. Se conserva DaveFX en Historia.
+- Evidencia de producción: apartado 3, 1.093 palabras, incluye 3.1, 3.2 y 3.3 y termina antes del 4; apartado 3.2, 215 palabras, termina antes de 3.3. Confirmado inicio de reproducción en bucle con DaveFX y detención. No se verificó un ciclo entero cronometrado ni gesto prolongado en dispositivos físicos.
+- Pendiente: prueba física Android/iPhone, subrayado editable persistente, precisión por palabra y generación DaveFX para nuevos documentos. No reabrir AURORA-05 salvo regresión.
+
+[Wiki de Aurora](https://pablogonzalezruiz.github.io/AstroXmind/aurora/) · [Historia](https://pablogonzalezruiz.github.io/AstroXmind/aurora/republica-y-guerra-civil/) · [Contrato y estado Eco](39-lectura-resaltada-piper.md). No cambia prioridades ni datos TAI.
+
 ## Eco · AURORA-04 · Sinopsis táctil (28-11-2026)
 
-Corrección de PR #45: un toque en el índice real de Starlight desplaza el audio DaveFX al comienzo del apartado; mantener pulsado 500 ms abre el menú de Eco para el apartado y sus descendientes. Se suprime el menú nativo mediante eventos de puntero, contextmenu y CSS de WebKit, sin impedir el desplazamiento vertical. Conserva el audio original. Lógica reutilizable para futuros documentos; las marcas y el MP3 son específicos de Historia. Pendientes CI, publicación y prueba física de Safari iOS y Chrome Android. No modifica el flujo TAI.
+Corrección de PR #45: un toque en el índice real de Starlight desplaza el audio DaveFX al comienzo del apartado; mantener pulsado 500 ms abre el menú de Eco para el apartado y sus descendientes. Se suprime el menú nativo mediante eventos de puntero, contextmenu y CSS de WebKit, sin impedir el desplazamiento vertical. Conserva el audio original. Lógica reutilizable para futuros documentos; las marcas y el MP3 son específicos de Historia. CI y publicación confirmados en #45/#46; prueba física de Safari iOS y Chrome Android pendiente. No modifica el flujo TAI.
 
 ## Eco · AURORA-03 · Visor de lectura (28-11-2026)
 
 - [x] Recuperado AURORA-02 y audio Piper DaveFX existente.
 - [x] Árbol de apartados con selección de sección completa, incluidas subsecciones; menú de lectura y repetición.
 - [x] Lectura de Historia mediante marcas del mismo audio DaveFX, incluida repetición. Selecciones parciales se ajustan a frases completas; no se afirma precisión por palabra. Otros documentos sin audio conservan voz del dispositivo identificada explícitamente.
-- [ ] Verificar compilación, CI, publicación y aceptación táctil de Pablo. La precisión por palabra y generación DaveFX para nuevos documentos quedan pendientes.
+- [x] Compilación, CI y publicación verificadas; aceptación general de Pablo en AURORA-05. Prueba física táctil pendiente. La precisión por palabra y generación DaveFX para nuevos documentos quedan pendientes.
 
 
 ## AURORA-02 · Repetición y árbol sincronizado (28-11-2026)
