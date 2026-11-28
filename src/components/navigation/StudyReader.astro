@@ -25,14 +25,14 @@
       let selected = '', following = '', generation = 0;
       let chosenRange: Range | null = null;
       let sectionMenu = false;
-      let pendingHeading: HTMLElement | null = null;
+      let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
       const audio = sync?.querySelector('audio');
       let cues: {start: number; end: number}[] = [];
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
         if (!r.ok) throw new Error('Audio no disponible');
         return r.json();
-      }).then(value => { if (Array.isArray(value)) cues = value; }).catch(() => {});
+      }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(() => {});
       let audioFrame = 0;
       const stopAudio = () => { cancelAnimationFrame(audioFrame); audio?.pause(); };
       const speakPiper = (from: number, to: number, loop: boolean) => {
@@ -149,13 +149,13 @@
         const part = heading ? (heading.querySelector<HTMLElement>('.reading-fragment') ?? [...root.querySelectorAll<HTMLElement>('.reading-fragment')].find(p => sectionRange(heading).intersectsNode(p))) : root.querySelector<HTMLElement>('.reading-fragment');
         const cue = cues[Number(part?.dataset.readingIndex)];
         if (!cue || !audio.readyState) { pendingHeading = heading; return; }
-        pendingHeading = null;
+        pendingHeading = undefined;
         generation++;
         cancelAnimationFrame(audioFrame);
         delete this.dataset.playing;
         audio.currentTime = cue.start + 0.001;
       };
-      audio?.addEventListener('loadedmetadata', () => { if (pendingHeading) seekHeading(pendingHeading); });
+      audio?.addEventListener('loadedmetadata', () => { if (pendingHeading !== undefined) seekHeading(pendingHeading); });
       headings.forEach(heading => {
         const button = document.createElement('button');
         button.textContent = heading.textContent?.trim() || 'Apartado';
