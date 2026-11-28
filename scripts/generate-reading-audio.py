@@ -15,7 +15,7 @@ import onnxruntime
 onnxruntime.disable_telemetry_events()
 
 html, model, output = sys.argv[1:]
-texts = json.loads(subprocess.check_output(['node', 'scripts/extract-reading.mjs', html]))
+texts = json.loads(subprocess.check_output(['node', 'scripts/extract-reading.mjs', html, '--speech']))
 voice = PiperVoice.load(model)
 destination = pathlib.Path(output)
 destination.mkdir(parents=True, exist_ok=True)
@@ -27,9 +27,10 @@ with tempfile.TemporaryDirectory() as temp:
     wav_path = pathlib.Path(temp) / 'reading.wav'
     with wave.open(str(wav_path), 'wb') as wav:
         wav.setparams((1, 2, rate, 0, 'NONE', 'not compressed'))
-        for i, text in enumerate(texts):
+        for i, item in enumerate(texts):
+            text = item['text']
             start = frames / rate
-            for chunk in voice.synthesize(text.replace('–', ' a ')):
+            for chunk in voice.synthesize(item['spoken']):
                 data = chunk.audio_int16_bytes
                 wav.writeframesraw(data)
                 frames += len(data) // 2

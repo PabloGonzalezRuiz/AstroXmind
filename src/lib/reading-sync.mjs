@@ -72,3 +72,12 @@ export function readingIndexAt(cues, time) {
   }
   return Math.max(0, low - 1);
 }
+
+/** Texto para síntesis exclusivamente; no altera las marcas ni el documento. */
+export function spokenReadingText(text) {
+  const digits = ['cero', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve'];
+  return text.replace(/^(\d{1,2}(?:\.\d{1,2})*)\.\s+/gm, (_, path) => {
+    const number = path.split('.').map(part => digits[Number(part)] ?? part).join(' ');
+    return `Punto ${number}. `;
+  }).replaceAll('–', ' a ');
+}

@@ -1,5 +1,9 @@
 # Lectura completa sincronizada con Piper
 
+## AURORA-07 · Pronunciación de títulos
+
+La numeración inicial de títulos se verbaliza antes de sintetizar: «1.» se lee «Punto uno», «3.2.» se lee «Punto tres dos». Las marcas temporales conservan el texto literal y se regeneran junto con la narración. Los años y números dentro del texto permanecen sin cambios.
+
 ## AURORA-06 · Indicadores de página silenciosos
 
 Los indicadores «Página N de M» nunca se narran. Si un cambio de página divide una frase dentro de dos párrafos, se sintetiza como una sola frase con DaveFX y ambos fragmentos visuales comparten su índice temporal. Se preservan los separadores y la paginación originales; no cambia el contrato de selección de Eco.

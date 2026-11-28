@@ -14,6 +14,7 @@
 </study-reader>
 <script>
   import { studyRangeText, nextStudyChunk } from '../../lib/study-reader.mjs';
+  import { spokenReadingText } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
       const scope = this.closest('[data-reading-scope]');
@@ -81,7 +82,8 @@
         
         stop();
         const run = generation;
-        const chunks = (text.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [text]).map(chunk => chunk.trim()).filter(Boolean);
+        const spoken: string = spokenReadingText(text);
+        const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
         const next = (index: number) => {
           if (run !== generation) return;
           if (index < 0 || index >= chunks.length) { delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
