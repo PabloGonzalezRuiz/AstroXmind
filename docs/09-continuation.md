@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-09 · Panel de descanso flotante
+
+El temporizador y «Detener lectura» comparten un único panel. Se mantiene visible en la esquina inferior mientras se reproduce audio (incluido el control nativo), se ejecuta lectura contextual o hay una cuenta atrás activa; se adapta a pantallas estrechas y áreas seguras móviles. No cambia la narración ni la lógica de expiración de AURORA-08. Pendiente aceptación visual de Pablo.
+
 ## Eco · AURORA-08 · Temporizador de apagado
 
 Temporizador compartido con 5, 10, 15, 30, 60 minutos y duración personalizada de 1–720 minutos. Al activarlo comienza la cuenta atrás; desactivar cancela. Al vencer se detiene la narración y cualquier bucle mediante el mismo mecanismo de parada, manteniendo la posición del MP3 para continuar manualmente. Usa una hora límite absoluta y comprueba el vencimiento también al recibir eventos de audio y recuperar visibilidad/foco. Si el sistema operativo suspende completamente JavaScript en segundo plano, la parada se aplica al recuperar ejecución; no se garantiza un apagado exacto con la pantalla bloqueada. Sin cambio del audio DaveFX, del texto ni de TAI. Pendiente aceptación de Pablo.
