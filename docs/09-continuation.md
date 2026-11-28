@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-04 · Sinopsis táctil (28-11-2026)
+
+Corrección de PR #45: un toque en el índice real de Starlight desplaza el audio DaveFX al comienzo del apartado; mantener pulsado 500 ms abre el menú de Eco para el apartado y sus descendientes. Se suprime el menú nativo mediante eventos de puntero, contextmenu y CSS de WebKit, sin impedir el desplazamiento vertical. Conserva el audio original. Lógica reutilizable para futuros documentos; las marcas y el MP3 son específicos de Historia. Pendientes CI, publicación y prueba física de Safari iOS y Chrome Android. No modifica el flujo TAI.
+
 ## Eco · AURORA-03 · Visor de lectura (28-11-2026)
 
 - [x] Recuperado AURORA-02 y audio Piper DaveFX existente.

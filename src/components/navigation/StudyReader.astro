@@ -24,13 +24,15 @@
       if (!('speechSynthesis' in window)) { status.textContent = 'Este navegador no admite lectura de selecciones.'; return; }
       let selected = '', following = '', generation = 0;
       let chosenRange: Range | null = null;
+      let sectionMenu = false;
+      let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
       const audio = sync?.querySelector('audio');
       let cues: {start: number; end: number}[] = [];
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
         if (!r.ok) throw new Error('Audio no disponible');
         return r.json();
-      }).then(value => { if (Array.isArray(value)) cues = value; }).catch(() => {});
+      }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(() => {});
       let audioFrame = 0;
       const stopAudio = () => { cancelAnimationFrame(audioFrame); audio?.pause(); };
       const speakPiper = (from: number, to: number, loop: boolean) => {
@@ -52,6 +54,7 @@
         audio.currentTime = start;
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
+        sectionMenu = false;
         menu.hidden = true;
         window.getSelection()?.removeAllRanges();
         void audio.play().then(tick).catch(() => { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
@@ -89,11 +92,13 @@
         };
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Repitiendo el texto seleccionado' : 'Leyendo con la voz del dispositivo';
+        sectionMenu = false;
         menu.hidden = true;
         window.getSelection()?.removeAllRanges();
         next(0);
       };
       const show = () => {
+        if (sectionMenu) return;
         const selection = window.getSelection();
         if (!selection?.rangeCount || selection.isCollapsed) { menu.hidden = true; return; }
         const range = selection.getRangeAt(0);
@@ -118,38 +123,92 @@
       this.querySelector('[data-stop]')?.addEventListener('click', stop);
       const tree = this.querySelector('[data-eco-tree]');
       const headings = [...root.querySelectorAll<HTMLElement>('h2,h3,h4,h5,h6')];
-      headings.forEach((heading, index) => {
+      const sectionRange = (heading: HTMLElement | null) => {
+        const range = document.createRange();
+        if (!heading) { range.selectNodeContents(root); return range; }
+        range.setStartBefore(heading);
+        const boundary = headings.slice(headings.indexOf(heading) + 1).find(candidate => Number(candidate.tagName.slice(1)) <= Number(heading.tagName.slice(1)));
+        if (boundary) range.setEndBefore(boundary); else range.setEnd(root, root.childNodes.length);
+        return range;
+      };
+      const chooseSection = (heading: HTMLElement | null, anchor: HTMLElement) => {
+        sectionMenu = true;
+        chosenRange = sectionRange(heading);
+        selected = studyRangeText(root, chosenRange);
+        const suffix = chosenRange.cloneRange();
+        suffix.setEnd(root, root.childNodes.length);
+        following = studyRangeText(root, suffix);
+        window.getSelection()?.removeAllRanges();
+        menu.hidden = false;
+        const rect = anchor.getBoundingClientRect();
+        menu.style.left = `${Math.max(8, Math.min(rect.left, innerWidth - menu.offsetWidth - 8))}px`;
+        menu.style.top = `${Math.max(8, Math.min(rect.bottom + 8, innerHeight - menu.offsetHeight - 8))}px`;
+      };
+      const seekHeading = (heading: HTMLElement | null) => {
+        if (!sync || !audio) return;
+        const part = heading ? (heading.querySelector<HTMLElement>('.reading-fragment') ?? [...root.querySelectorAll<HTMLElement>('.reading-fragment')].find(p => sectionRange(heading).intersectsNode(p))) : root.querySelector<HTMLElement>('.reading-fragment');
+        const cue = cues[Number(part?.dataset.readingIndex)];
+        if (!cue || !audio.readyState) { pendingHeading = heading; return; }
+        pendingHeading = undefined;
+        generation++;
+        cancelAnimationFrame(audioFrame);
+        delete this.dataset.playing;
+        audio.currentTime = cue.start + 0.001;
+      };
+      audio?.addEventListener('loadedmetadata', () => { if (pendingHeading !== undefined) seekHeading(pendingHeading); });
+      headings.forEach(heading => {
         const button = document.createElement('button');
         button.textContent = heading.textContent?.trim() || 'Apartado';
         button.style.marginInlineStart = String((Number(heading.tagName.slice(1)) - 2) * 12) + 'px';
         button.title = 'Seleccionar apartado completo, incluidos sus subapartados';
-        const choose = () => {
-          const range = document.createRange();
-          range.setStartBefore(heading);
-          const boundary = headings.slice(index + 1).find(candidate => Number(candidate.tagName.slice(1)) <= Number(heading.tagName.slice(1)));
-          if (boundary) range.setEndBefore(boundary); else range.setEnd(root, root.childNodes.length);
-          const selection = window.getSelection();
-          selection?.removeAllRanges();
-          selection?.addRange(range);
-          show();
-          const rect = button.getBoundingClientRect();
-          menu.style.left = `${Math.max(8, Math.min(rect.left, innerWidth - menu.offsetWidth - 8))}px`;
-          menu.style.top = `${Math.max(8, Math.min(rect.bottom + 8, innerHeight - menu.offsetHeight - 8))}px`;
-        };
-        button.addEventListener('click', choose);
-        button.addEventListener('contextmenu', event => { event.preventDefault(); choose(); });
+        button.addEventListener('click', () => chooseSection(heading, button));
+        button.addEventListener('contextmenu', event => { event.preventDefault(); chooseSection(heading, button); });
         tree?.append(button);
+      });
+      // Both Starlight desktop and mobile synopsis links, including the page title.
+      document.querySelectorAll<HTMLAnchorElement>('a[href*="#"]').forEach(link => {
+        if (root.contains(link) || this.contains(link)) return;
+        const url = new URL(link.href, location.href);
+        if (url.pathname !== location.pathname || !url.hash) return;
+        const id = decodeURIComponent(url.hash.slice(1));
+        const heading = headings.find(h => h.id === id);
+        if (!heading && (id !== '_top' || link.textContent?.trim() !== 'Sinopsis')) return;
+        link.classList.add('eco-synopsis-link');
+        let timer = 0, held = false, x = 0, y = 0;
+        const cancel = () => window.clearTimeout(timer);
+        link.addEventListener('pointerdown', event => {
+          if (event.button !== 0) return;
+          cancel(); held = false; x = event.clientX; y = event.clientY;
+          if (event.pointerType !== 'mouse') timer = window.setTimeout(() => {
+            held = true; chooseSection(heading ?? null, link);
+          }, 500);
+        });
+        link.addEventListener('pointermove', event => { if (Math.hypot(event.clientX - x, event.clientY - y) > 10) cancel(); });
+        ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => link.addEventListener(type, cancel));
+        link.addEventListener('contextmenu', event => {
+          event.preventDefault(); event.stopPropagation(); cancel(); held = true;
+          chooseSection(heading ?? null, link);
+        });
+        link.addEventListener('click', event => {
+          if (held) { event.preventDefault(); event.stopImmediatePropagation(); held = false; return; }
+          sectionMenu = false; menu.hidden = true;
+          seekHeading(heading ?? null);
+        }, true);
       });
       if (sync) status.textContent = 'Eco · DaveFX. Selecciona un apartado o texto; el audio respeta los límites de frase.';
       else { status.textContent = 'Eco · voz del dispositivo (sin audio DaveFX disponible).'; }
-      document.addEventListener('keydown', event => { if (event.key === 'Escape') menu.hidden = true; });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') { sectionMenu = false; menu.hidden = true; } });
+      document.addEventListener('pointerdown', event => {
+        if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { sectionMenu = false; menu.hidden = true; }
+      });
       window.addEventListener('pagehide', stop);
-      window.addEventListener('scroll', () => { menu.hidden = true; }, { passive: true });
+      window.addEventListener('scroll', () => { if (!sectionMenu) menu.hidden = true; }, { passive: true });
     }
   }
   if (!customElements.get('study-reader')) customElements.define('study-reader', StudyReader);
 </script>
 <style>
+  :global(.eco-synopsis-link) { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: pan-y; }
   .eco-tree { margin-bottom: .75rem; }
   .eco-tree nav { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .5rem; }
   .eco-tree button { text-align: left; }
