@@ -6,6 +6,7 @@
     <small role="status" data-status>Selecciona texto para elegir desde dónde leer.</small>
   </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
+    <small data-section-label hidden></small>
     <button type="button" data-from>Leer desde aquí</button>
     <button type="button" data-selected>Leer texto seleccionado</button>
     <button type="button" data-loop>Leer texto seleccionado en bucle</button>
@@ -25,6 +26,10 @@
       let selected = '', following = '', generation = 0;
       let chosenRange: Range | null = null;
       let sectionMenu = false;
+      const label = menu.querySelector<HTMLElement>('[data-section-label]');
+      let marked: HTMLElement[] = [];
+      const clearMark = () => { marked.forEach(node => node.classList.remove('eco-section-selected')); marked = []; if (label) label.hidden = true; };
+      const closeMenu = () => { sectionMenu = false; menu.hidden = true; clearMark(); window.getSelection()?.removeAllRanges(); };
       let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
       const audio = sync?.querySelector('audio');
@@ -54,9 +59,7 @@
         audio.currentTime = start;
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
-        sectionMenu = false;
-        menu.hidden = true;
-        window.getSelection()?.removeAllRanges();
+        closeMenu();
         void audio.play().then(tick).catch(() => { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
       };
       const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
@@ -92,13 +95,12 @@
         };
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Repitiendo el texto seleccionado' : 'Leyendo con la voz del dispositivo';
-        sectionMenu = false;
-        menu.hidden = true;
-        window.getSelection()?.removeAllRanges();
+        closeMenu();
         next(0);
       };
       const show = () => {
         if (sectionMenu) return;
+        clearMark();
         const selection = window.getSelection();
         if (!selection?.rangeCount || selection.isCollapsed) { menu.hidden = true; return; }
         const range = selection.getRangeAt(0);
@@ -132,13 +134,21 @@
         return range;
       };
       const chooseSection = (heading: HTMLElement | null, anchor: HTMLElement) => {
+        clearMark();
         sectionMenu = true;
         chosenRange = sectionRange(heading);
         selected = studyRangeText(root, chosenRange);
         const suffix = chosenRange.cloneRange();
         suffix.setEnd(root, root.childNodes.length);
         following = studyRangeText(root, suffix);
-        window.getSelection()?.removeAllRanges();
+        const selection = window.getSelection();
+        selection?.removeAllRanges();
+        selection?.addRange(chosenRange);
+        // Mantener la selección visible aunque el navegador móvil retire el rango nativo.
+        const candidates = root.querySelectorAll<HTMLElement>('.reading-fragment');
+        marked = [...(candidates.length ? candidates : root.querySelectorAll<HTMLElement>('h2,h3,h4,h5,h6,p,li'))].filter(node => chosenRange!.intersectsNode(node));
+        marked.forEach(node => node.classList.add('eco-section-selected'));
+        if (label) { label.textContent = (heading?.textContent?.trim() ?? 'Documento completo') + ' · ' + selected.split(/\s+/).filter(Boolean).length + ' palabras seleccionadas'; label.hidden = false; }
         menu.hidden = false;
         const rect = anchor.getBoundingClientRect();
         menu.style.left = `${Math.max(8, Math.min(rect.left, innerWidth - menu.offsetWidth - 8))}px`;
@@ -191,17 +201,18 @@
         });
         link.addEventListener('click', event => {
           if (held) { event.preventDefault(); event.stopImmediatePropagation(); held = false; return; }
-          sectionMenu = false; menu.hidden = true;
           seekHeading(heading ?? null);
+          // Esperar al desplazamiento/cierre del índice móvil antes de seleccionar el apartado.
+          requestAnimationFrame(() => chooseSection(heading ?? null, link));
         }, true);
       });
       // El menú debe quedar por encima de los paneles fijos de Starlight.
       document.body.append(menu);
       if (sync) status.textContent = 'Eco · DaveFX. Selecciona un apartado o texto; el audio respeta los límites de frase.';
       else { status.textContent = 'Eco · voz del dispositivo (sin audio DaveFX disponible).'; }
-      document.addEventListener('keydown', event => { if (event.key === 'Escape') { sectionMenu = false; menu.hidden = true; } });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
       document.addEventListener('pointerdown', event => {
-        if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { sectionMenu = false; menu.hidden = true; }
+        if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { closeMenu(); }
       });
       window.addEventListener('pagehide', stop);
       window.addEventListener('scroll', () => { if (!sectionMenu) menu.hidden = true; }, { passive: true });
@@ -211,6 +222,9 @@
 </script>
 <style>
   :global(.eco-synopsis-link) { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: pan-y; }
+  :global(.eco-section-selected) { background: #b5d8ff !important; color: #10273e !important; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .study-menu small { display: block; max-width: min(18rem, 80vw); padding: .3rem .5rem; font-weight: 600; }
+  .study-menu small[hidden] { display: none; }
   .eco-tree { margin-bottom: .75rem; }
   .eco-tree nav { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .5rem; }
   .eco-tree button { text-align: left; }
