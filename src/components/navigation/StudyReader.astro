@@ -82,7 +82,7 @@
         
         stop();
         const run = generation;
-        const spoken = spokenReadingText(text);
+        const spoken: string = spokenReadingText(text);
         const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
         const next = (index: number) => {
           if (run !== generation) return;
