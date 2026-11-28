@@ -1,5 +1,13 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-03 · Visor de lectura (28-11-2026)
+
+- [x] Recuperado AURORA-02 y audio Piper DaveFX existente.
+- [x] Árbol de apartados con selección de sección completa, incluidas subsecciones; menú de lectura y repetición.
+- [x] Lectura de Historia mediante marcas del mismo audio DaveFX, incluida repetición. Selecciones parciales se ajustan a frases completas; no se afirma precisión por palabra. Otros documentos sin audio conservan voz del dispositivo identificada explícitamente.
+- [ ] Verificar compilación, CI, publicación y aceptación táctil de Pablo. La precisión por palabra y generación DaveFX para nuevos documentos quedan pendientes.
+
+
 ## AURORA-02 · Repetición y árbol sincronizado (28-11-2026)
 
 Pablo confirma la publicación de AURORA-01. Añadir lectura contextual en bucle del rango exacto hasta detenerla o comenzar otra lectura y desplazar únicamente el árbol lateral al documento activo, también al abrir el menú móvil. Mantener el audio Piper, notas y las otras opciones sin cambios. Verificar pruebas, CI y publicación; prueba táctil pendiente de aceptación por Pablo.

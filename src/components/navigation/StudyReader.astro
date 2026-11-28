@@ -1,4 +1,5 @@
 <study-reader>
+  <details class="eco-tree" data-reading-ignore><summary>Eco · Árbol de apartados</summary><nav aria-label="Apartados de Eco" data-eco-tree></nav></details>
   <div class="study-controls" data-reading-ignore>
     <button type="button" data-all>Leer documento</button>
     <button type="button" data-stop>Detener lectura</button>
@@ -22,10 +23,56 @@
       this.dataset.initialized = 'true';
       if (!('speechSynthesis' in window)) { status.textContent = 'Este navegador no admite lectura de selecciones.'; return; }
       let selected = '', following = '', generation = 0;
-      const stop = () => { generation++; speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
+      let chosenRange: Range | null = null;
+      const sync = scope?.querySelector<HTMLElement>('reading-sync');
+      const audio = sync?.querySelector('audio');
+      let cues: {start: number; end: number}[] = [];
+      if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
+        if (!r.ok) throw new Error('Audio no disponible');
+        return r.json();
+      }).then(value => { if (Array.isArray(value)) cues = value; }).catch(() => {});
+      let audioFrame = 0;
+      const stopAudio = () => { cancelAnimationFrame(audioFrame); audio?.pause(); };
+      const speakPiper = (from: number, to: number, loop: boolean) => {
+        if (!audio || !cues[from] || !cues[to] || !root.querySelector('.reading-fragment')) {
+          status.textContent = 'Eco: espera a que esté disponible la narración DaveFX.';
+          return;
+        }
+        stop();
+        const run = generation;
+        const start = cues[from].start, end = cues[to].end;
+        const tick = () => {
+          if (run !== generation) return;
+          if (audio.currentTime >= end - 0.025 || audio.ended) {
+            if (loop) { audio.currentTime = start; if (audio.paused) void audio.play().catch(stop); }
+            else { stop(); status.textContent = 'Lectura terminada'; return; }
+          }
+          audioFrame = requestAnimationFrame(tick);
+        };
+        audio.currentTime = start;
+        this.dataset.playing = 'true';
+        status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
+        menu.hidden = true;
+        window.getSelection()?.removeAllRanges();
+        void audio.play().then(tick).catch(() => { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
+      };
+      const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
+        if (mode === 'all') { speakPiper(0, cues.length - 1, false); return; }
+        if (!chosenRange) return;
+        const indexes = [...root.querySelectorAll<HTMLElement>('.reading-fragment')].filter(part => {
+          if (!chosenRange!.intersectsNode(part)) return false;
+          const text = part.firstChild;
+          if (text && chosenRange!.startContainer === text && chosenRange!.startOffset === text.textContent?.length) return false;
+          if (text && chosenRange!.endContainer === text && chosenRange!.endOffset === 0) return false;
+          return true;
+        }).map(part => Number(part.dataset.readingIndex)).filter(Number.isFinite);
+        if (!indexes.length) return;
+        speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
+      };
+      const stop = () => { generation++; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
       const speak = (text: string, loop = false) => {
         if (!text.trim()) return;
-        scope?.querySelector('audio')?.pause();
+        
         stop();
         const run = generation;
         const chunks = (text.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [text]).map(chunk => chunk.trim()).filter(Boolean);
@@ -51,6 +98,7 @@
         if (!selection?.rangeCount || selection.isCollapsed) { menu.hidden = true; return; }
         const range = selection.getRangeAt(0);
         if (!root.contains(range.startContainer) || !root.contains(range.endContainer)) { menu.hidden = true; return; }
+        chosenRange = range.cloneRange();
         selected = studyRangeText(root, range);
         if (!selected) { menu.hidden = true; return; }
         const suffix = range.cloneRange();
@@ -63,12 +111,37 @@
       };
       document.addEventListener('selectionchange', show);
       menu.addEventListener('mousedown', event => event.preventDefault());
-      this.querySelector('[data-selected]')?.addEventListener('click', () => speak(selected));
-      this.querySelector('[data-loop]')?.addEventListener('click', () => speak(selected, true));
-      this.querySelector('[data-from]')?.addEventListener('click', () => speak(following));
-      this.querySelector('[data-all]')?.addEventListener('click', () => { const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); });
+      this.querySelector('[data-selected]')?.addEventListener('click', () => sync ? piperSelection('selected') : speak(selected));
+      this.querySelector('[data-loop]')?.addEventListener('click', () => sync ? piperSelection('loop') : speak(selected, true));
+      this.querySelector('[data-from]')?.addEventListener('click', () => sync ? piperSelection('from') : speak(following));
+      this.querySelector('[data-all]')?.addEventListener('click', () => { if (sync) { piperSelection('all'); return; } const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); });
       this.querySelector('[data-stop]')?.addEventListener('click', stop);
-      scope?.querySelector('audio')?.addEventListener('play', stop);
+      const tree = this.querySelector('[data-eco-tree]');
+      const headings = [...root.querySelectorAll<HTMLElement>('h2,h3,h4,h5,h6')];
+      headings.forEach((heading, index) => {
+        const button = document.createElement('button');
+        button.textContent = heading.textContent?.trim() || 'Apartado';
+        button.style.marginInlineStart = String((Number(heading.tagName.slice(1)) - 2) * 12) + 'px';
+        button.title = 'Seleccionar apartado completo, incluidos sus subapartados';
+        const choose = () => {
+          const range = document.createRange();
+          range.setStartBefore(heading);
+          const boundary = headings.slice(index + 1).find(candidate => Number(candidate.tagName.slice(1)) <= Number(heading.tagName.slice(1)));
+          if (boundary) range.setEndBefore(boundary); else range.setEnd(root, root.childNodes.length);
+          const selection = window.getSelection();
+          selection?.removeAllRanges();
+          selection?.addRange(range);
+          show();
+          const rect = button.getBoundingClientRect();
+          menu.style.left = `${Math.max(8, Math.min(rect.left, innerWidth - menu.offsetWidth - 8))}px`;
+          menu.style.top = `${Math.max(8, Math.min(rect.bottom + 8, innerHeight - menu.offsetHeight - 8))}px`;
+        };
+        button.addEventListener('click', choose);
+        button.addEventListener('contextmenu', event => { event.preventDefault(); choose(); });
+        tree?.append(button);
+      });
+      if (sync) status.textContent = 'Eco · DaveFX. Selecciona un apartado o texto; el audio respeta los límites de frase.';
+      else { status.textContent = 'Eco · voz del dispositivo (sin audio DaveFX disponible).'; }
       document.addEventListener('keydown', event => { if (event.key === 'Escape') menu.hidden = true; });
       window.addEventListener('pagehide', stop);
       window.addEventListener('scroll', () => { menu.hidden = true; }, { passive: true });
@@ -77,6 +150,9 @@
   if (!customElements.get('study-reader')) customElements.define('study-reader', StudyReader);
 </script>
 <style>
+  .eco-tree { margin-bottom: .75rem; }
+  .eco-tree nav { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .5rem; }
+  .eco-tree button { text-align: left; }
   .study-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
   .study-menu { position: fixed; z-index: 50; background: var(--sl-color-bg); color: var(--sl-color-text); padding: .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: .5rem; box-shadow: 0 3px 12px #0004; }
   .study-menu[hidden] { display: none; }
