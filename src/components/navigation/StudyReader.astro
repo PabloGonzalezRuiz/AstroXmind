@@ -172,7 +172,7 @@
         if (url.pathname !== location.pathname || !url.hash) return;
         const id = decodeURIComponent(url.hash.slice(1));
         const heading = headings.find(h => h.id === id);
-        if (!heading && id !== '_top') return;
+        if (!heading && (id !== '_top' || link.textContent?.trim() !== 'Sinopsis')) return;
         link.classList.add('eco-synopsis-link');
         let timer = 0, held = false, x = 0, y = 0;
         const cancel = () => window.clearTimeout(timer);
@@ -198,6 +198,9 @@
       if (sync) status.textContent = 'Eco · DaveFX. Selecciona un apartado o texto; el audio respeta los límites de frase.';
       else { status.textContent = 'Eco · voz del dispositivo (sin audio DaveFX disponible).'; }
       document.addEventListener('keydown', event => { if (event.key === 'Escape') { sectionMenu = false; menu.hidden = true; } });
+      document.addEventListener('pointerdown', event => {
+        if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { sectionMenu = false; menu.hidden = true; }
+      });
       window.addEventListener('pagehide', stop);
       window.addEventListener('scroll', () => { if (!sectionMenu) menu.hidden = true; }, { passive: true });
     }
