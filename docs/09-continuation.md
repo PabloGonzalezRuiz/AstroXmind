@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-07 · Pronunciación de títulos (28-11-2026)
+
+Pablo detecta que DaveFX pronuncia incorrectamente el ordinal «1.». La capa de síntesis convierte la numeración inicial en palabras (1. → «Punto uno», 3.2. → «Punto tres dos»), sin cambiar el texto visible ni el literal de las marcas. Se aplica también a la voz del dispositivo. Se regeneran conjuntamente el MP3 y las marcas; se conserva la paginación silenciosa de AURORA-06. Pendiente aceptación auditiva de Pablo.
+
 ## Eco · AURORA-06 · Lectura continua entre páginas (28-11-2026)
 
 Pablo detectó una pronunciación extraña en los cambios de página. Los indicadores «Página N de M» son exclusivamente visuales y se excluyen de la narración, cualquiera que sea el número de páginas. Se une la frase partida por un cambio de página en un único fragmento temporal (por ejemplo «el general Berenguer»), manteniendo la posición visual y la voz DaveFX. MP3 y marcas regenerados conjuntamente; prueba de regresión sintética y cotejo con el documento real. Pendiente aceptación auditiva de Pablo.

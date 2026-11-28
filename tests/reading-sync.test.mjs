@@ -2,8 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
-import { readingSegments, readingIndexAt } from '../src/lib/reading-sync.mjs';
+import { readingSegments, readingIndexAt, spokenReadingText } from '../src/lib/reading-sync.mjs';
 import { studyRangeText, nextStudyChunk } from '../src/lib/study-reader.mjs';
+
+test('pronunciación explícita de la numeración de títulos sin cambiar texto literal', () => {
+  assert.equal(spokenReadingText('1. La crisis.'), 'Punto uno. La crisis.');
+  assert.equal(spokenReadingText('3.2. Bienio Conservador (1934-1936)'), 'Punto tres dos. Bienio Conservador (1934-1936)');
+  assert.equal(spokenReadingText('En 1931. Se proclamó.'), 'En 1931. Se proclamó.');
+  assert.equal(spokenReadingText('1931. Hecho histórico.'), '1931. Hecho histórico.');
+});
 
 test('los saltos de página no se narran ni cortan una frase a mitad', () => {
   const root = new JSDOM('<main><p>Fue sustituido por el general</p><hr><p><strong>Página 2 de 12</strong></p><p>Berenguer. Otra frase.</p><p>Página 3 de 12</p><p>Nuevo párrafo.</p></main>').window.document.querySelector('main');
