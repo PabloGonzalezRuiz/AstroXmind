@@ -1,7 +1,7 @@
 <study-reader>
   <details class="eco-tree" data-reading-ignore><summary>Eco · Árbol de apartados</summary><nav aria-label="Apartados de Eco" data-eco-tree></nav></details>
   <div class="study-controls" data-reading-ignore>
-    <button type="button" data-all>Leer documento</button>
+    <button type="button" class="eco-read-primary" data-all><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Leer documento</span></button>
     <small role="status" data-status>Selecciona texto para elegir desde dónde leer.</small>
   </div>
   <div class="eco-dock" data-reading-ignore role="group" aria-label="Controles de descanso de Eco">
@@ -304,6 +304,13 @@
   .study-menu { position: fixed; z-index: 10000; background: var(--sl-color-bg); color: var(--sl-color-text); padding: .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: .5rem; box-shadow: 0 3px 12px #0004; }
   .study-menu[hidden] { display: none; }
   button { background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .4rem .6rem; border-radius: .3rem; cursor: pointer; }
+  .eco-read-primary { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 3rem;
+    padding: .7rem 1.1rem; font-size: 1rem; font-weight: 700; color: #fff; background: #1756b5;
+    border: 1px solid #1756b5; border-radius: .55rem; box-shadow: 0 2px 6px #0003; }
+  .eco-read-primary svg { flex-shrink: 0; }
+  .eco-read-primary:hover { background: #12438d; }
+  .eco-read-primary:focus-visible { outline: 3px solid var(--sl-color-text-accent); outline-offset: 3px; }
+  @media (max-width: 40rem) { .eco-read-primary { flex: 1 1 100%; } }
   .study-menu button { display: block; width: 100%; text-align: left; }
   study-reader:is([data-playing],[data-audio-playing],[data-sleep-active]) .eco-dock {
     position: fixed; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom));
