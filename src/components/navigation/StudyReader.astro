@@ -2,10 +2,11 @@
   <details class="eco-tree" data-reading-ignore><summary>Eco · Árbol de apartados</summary><nav aria-label="Apartados de Eco" data-eco-tree></nav></details>
   <div class="study-controls" data-reading-ignore>
     <button type="button" data-all>Leer documento</button>
-    <button type="button" data-stop>Detener lectura</button>
     <small role="status" data-status>Selecciona texto para elegir desde dónde leer.</small>
   </div>
-  <div class="eco-sleep" data-reading-ignore>
+  <div class="eco-dock" data-reading-ignore role="group" aria-label="Controles de descanso de Eco">
+    <button type="button" data-stop>Detener lectura</button>
+    <div class="eco-sleep">
     <label>Temporizador de apagado
       <select aria-label="Temporizador de apagado" data-sleep-select>
         <option value="0">Desactivado</option><option value="5">5 minutos</option><option value="10">10 minutos</option>
@@ -15,6 +16,7 @@
     </label>
     <span data-sleep-custom hidden><label>Minutos <input type="number" min="1" max="720" step="1" value="20" data-sleep-minutes /></label> <button type="button" data-sleep-start>Activar</button></span>
     <output data-sleep-countdown aria-live="off">Desactivado</output>
+    </div>
   </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
     <small data-section-label hidden></small>
@@ -96,6 +98,7 @@
       const clearSleepCallbacks = () => { window.clearInterval(sleepInterval); window.clearTimeout(sleepTimeout); sleepInterval = 0; sleepTimeout = 0; };
       const sleepTimer = createSleepTimer(() => {
         clearSleepCallbacks();
+        delete this.dataset.sleepActive;
         stop();
         if (sleepSelect) sleepSelect.value = '0';
         if (sleepCustom) sleepCustom.hidden = true;
@@ -110,9 +113,10 @@
         const rest = String(seconds % 60).padStart(2, '0');
         sleepCountdown.textContent = (hours ? hours + ':' + String(minutes).padStart(2, '0') : String(minutes)) + ':' + rest;
       };
-      const cancelSleep = () => { sleepTimer.cancel(); clearSleepCallbacks(); if (sleepCountdown) sleepCountdown.textContent = 'Desactivado'; };
+      const cancelSleep = () => { sleepTimer.cancel(); clearSleepCallbacks(); delete this.dataset.sleepActive; if (sleepCountdown) sleepCountdown.textContent = 'Desactivado'; };
       const startSleep = (minutes: number) => {
         if (!sleepTimer.start(minutes)) return;
+        this.dataset.sleepActive = 'true';
         clearSleepCallbacks();
         refreshSleep();
         sleepInterval = window.setInterval(refreshSleep, 1000);
@@ -128,6 +132,9 @@
         if (!sleepMinutes?.reportValidity()) return;
         startSleep(sleepMinutes.valueAsNumber);
       });
+      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; });
+      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; });
+      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);
@@ -285,7 +292,9 @@
   .eco-tree { margin-bottom: .75rem; }
   .eco-tree nav { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .5rem; }
   .eco-tree button { text-align: left; }
-  .eco-sleep { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .75rem; font-size: .85rem; }
+  .eco-dock { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-bottom: .75rem; }
+  .eco-dock [data-stop] { flex-shrink: 0; }
+  .eco-sleep { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: .85rem; }
   .eco-sleep label { display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
   .eco-sleep [hidden] { display: none; }
   .eco-sleep select, .eco-sleep input { max-width: 10rem; background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .3rem; border-radius: .3rem; }
@@ -296,5 +305,16 @@
   .study-menu[hidden] { display: none; }
   button { background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .4rem .6rem; border-radius: .3rem; cursor: pointer; }
   .study-menu button { display: block; width: 100%; text-align: left; }
-  study-reader[data-playing] [data-stop] { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; box-shadow: 0 3px 12px #0004; }
+  study-reader:is([data-playing],[data-audio-playing],[data-sleep-active]) .eco-dock {
+    position: fixed; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom));
+    z-index: 40; max-width: calc(100vw - 1.5rem); margin: 0; padding: .5rem .65rem;
+    background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4);
+    border-radius: .65rem; box-shadow: 0 3px 12px #0004;
+  }
+  @media (max-width: 40rem) {
+    study-reader:is([data-playing],[data-audio-playing],[data-sleep-active]) .eco-dock {
+      left: max(.75rem, env(safe-area-inset-left)); justify-content: space-between;
+    }
+    study-reader:is([data-playing],[data-audio-playing],[data-sleep-active]) .eco-dock .eco-sleep { flex: 1 1 10rem; justify-content: flex-end; }
+  }
 </style>
