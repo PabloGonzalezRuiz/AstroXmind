@@ -5,6 +5,17 @@
     <button type="button" data-stop>Detener lectura</button>
     <small role="status" data-status>Selecciona texto para elegir desde dónde leer.</small>
   </div>
+  <div class="eco-sleep" data-reading-ignore>
+    <label>Temporizador de apagado
+      <select aria-label="Temporizador de apagado" data-sleep-select>
+        <option value="0">Desactivado</option><option value="5">5 minutos</option><option value="10">10 minutos</option>
+        <option value="15">15 minutos</option><option value="30">30 minutos</option><option value="60">60 minutos</option>
+        <option value="custom">Personalizado…</option>
+      </select>
+    </label>
+    <span data-sleep-custom hidden><label>Minutos <input type="number" min="1" max="720" step="1" value="20" data-sleep-minutes /></label> <button type="button" data-sleep-start>Activar</button></span>
+    <output data-sleep-countdown aria-live="off">Desactivado</output>
+  </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
     <small data-section-label hidden></small>
     <button type="button" data-from>Leer desde aquí</button>
@@ -13,7 +24,7 @@
   </div>
 </study-reader>
 <script>
-  import { studyRangeText, nextStudyChunk } from '../../lib/study-reader.mjs';
+  import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
   import { spokenReadingText } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
@@ -77,6 +88,50 @@
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
       const stop = () => { generation++; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
+      const sleepSelect = this.querySelector<HTMLSelectElement>('[data-sleep-select]');
+      const sleepCustom = this.querySelector<HTMLElement>('[data-sleep-custom]');
+      const sleepMinutes = this.querySelector<HTMLInputElement>('[data-sleep-minutes]');
+      const sleepCountdown = this.querySelector<HTMLOutputElement>('[data-sleep-countdown]');
+      let sleepInterval = 0, sleepTimeout = 0;
+      const clearSleepCallbacks = () => { window.clearInterval(sleepInterval); window.clearTimeout(sleepTimeout); sleepInterval = 0; sleepTimeout = 0; };
+      const sleepTimer = createSleepTimer(() => {
+        clearSleepCallbacks();
+        stop();
+        if (sleepSelect) sleepSelect.value = '0';
+        if (sleepCustom) sleepCustom.hidden = true;
+        if (sleepCountdown) sleepCountdown.textContent = 'Temporizador finalizado';
+        status.textContent = 'Eco · Temporizador finalizado. Lectura detenida.';
+      });
+      const refreshSleep = () => {
+        const seconds: number | null = sleepTimer.remaining();
+        if (seconds === null || seconds === 0 || !sleepCountdown) return;
+        const hours = Math.floor(seconds / 3600);
+        const minutes = Math.floor(seconds % 3600 / 60);
+        const rest = String(seconds % 60).padStart(2, '0');
+        sleepCountdown.textContent = (hours ? hours + ':' + String(minutes).padStart(2, '0') : String(minutes)) + ':' + rest;
+      };
+      const cancelSleep = () => { sleepTimer.cancel(); clearSleepCallbacks(); if (sleepCountdown) sleepCountdown.textContent = 'Desactivado'; };
+      const startSleep = (minutes: number) => {
+        if (!sleepTimer.start(minutes)) return;
+        clearSleepCallbacks();
+        refreshSleep();
+        sleepInterval = window.setInterval(refreshSleep, 1000);
+        sleepTimeout = window.setTimeout(refreshSleep, minutes * 60000);
+      };
+      sleepSelect?.addEventListener('change', () => {
+        if (sleepCustom) sleepCustom.hidden = sleepSelect.value !== 'custom';
+        if (sleepSelect.value === 'custom') { cancelSleep(); return; }
+        if (sleepSelect.value === '0') { cancelSleep(); return; }
+        startSleep(Number(sleepSelect.value));
+      });
+      this.querySelector('[data-sleep-start]')?.addEventListener('click', () => {
+        if (!sleepMinutes?.reportValidity()) return;
+        startSleep(sleepMinutes.valueAsNumber);
+      });
+      audio?.addEventListener('timeupdate', refreshSleep);
+      document.addEventListener('visibilitychange', refreshSleep);
+      window.addEventListener('focus', refreshSleep);
+      window.addEventListener('pageshow', refreshSleep);
       const speak = (text: string, loop = false) => {
         if (!text.trim()) return;
         
@@ -216,7 +271,7 @@
       document.addEventListener('pointerdown', event => {
         if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { closeMenu(); }
       });
-      window.addEventListener('pagehide', stop);
+      window.addEventListener('pagehide', () => { cancelSleep(); stop(); });
       window.addEventListener('scroll', () => { if (!sectionMenu) menu.hidden = true; }, { passive: true });
     }
   }
@@ -230,6 +285,12 @@
   .eco-tree { margin-bottom: .75rem; }
   .eco-tree nav { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .5rem; }
   .eco-tree button { text-align: left; }
+  .eco-sleep { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .75rem; font-size: .85rem; }
+  .eco-sleep label { display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+  .eco-sleep [hidden] { display: none; }
+  .eco-sleep select, .eco-sleep input { max-width: 10rem; background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .3rem; border-radius: .3rem; }
+  .eco-sleep input { width: 5rem; }
+  .eco-sleep output { font-variant-numeric: tabular-nums; font-weight: 600; }
   .study-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
   .study-menu { position: fixed; z-index: 10000; background: var(--sl-color-bg); color: var(--sl-color-text); padding: .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: .5rem; box-shadow: 0 3px 12px #0004; }
   .study-menu[hidden] { display: none; }
