@@ -1,5 +1,9 @@
 # Lectura completa sincronizada con Piper
 
+## AURORA-06 · Indicadores de página silenciosos
+
+Los indicadores «Página N de M» nunca se narran. Si un cambio de página divide una frase dentro de dos párrafos, se sintetiza como una sola frase con DaveFX y ambos fragmentos visuales comparten su índice temporal. Se preservan los separadores y la paginación originales; no cambia el contrato de selección de Eco.
+
 ## Hito AURORA-05 · Eco (28-11-2026) — aceptado
 
 Versión funcional de referencia: [c1c6a17](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/c1c6a17eda25ffa3163247431b62f4707a356dd1), PR #47, CI y Build correctos. Pablo confirma la entrega. [Abrir Historia](https://pablogonzalezruiz.github.io/AstroXmind/aurora/republica-y-guerra-civil/).

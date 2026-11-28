@@ -5,9 +5,14 @@ export function readingSegments(root, decorate = false) {
   const document = root.ownerDocument;
   const title = document.querySelector('h1#_top');
   const blocks = [...(title ? [title] : []), ...root.querySelectorAll('h2,h3,h4,p,li')];
+  let pageBreak = false;
+  let previousTag = '';
   for (const block of blocks) {
     if (block.closest('details') || block.querySelector('p,li') || block.closest('[data-reading-ignore]')) continue;
-    if (/^Página [1-6] de 6$/.test(block.textContent.trim())) continue;
+    if (/^Página\s+\d+\s+de\s+\d+$/i.test(block.textContent.trim())) { pageBreak = true; continue; }
+    const joinAcrossPage = pageBreak && previousTag === 'P' && block.tagName === 'P' && segments.length > 0 && !/[.!?…][»”"')\]]*$/.test(segments.at(-1).text);
+    pageBreak = false;
+    previousTag = block.tagName;
     const walker = document.createTreeWalker(block, 4);
     const nodes = [];
     let text = '';
@@ -28,8 +33,11 @@ export function readingSegments(root, decorate = false) {
       while (start < end && /\s/.test(text[start])) start++;
       while (end > start && /\s/.test(text[end - 1])) end--;
       if (start === end) continue;
-      const index = segments.length;
-      segments.push({ text: text.slice(start, end).replace(/\s+/g, ' '), parts: [] });
+      const join = joinAcrossPage && ranges.length === 0;
+      const index = join ? segments.length - 1 : segments.length;
+      const phrase = text.slice(start, end).replace(/\s+/g, ' ');
+      if (join) segments[index].text += ' ' + phrase;
+      else segments.push({ text: phrase, parts: [] });
       ranges.push({ start, end, index });
     }
     if (!decorate) continue;
