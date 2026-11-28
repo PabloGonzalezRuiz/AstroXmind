@@ -1,12 +1,35 @@
 # Lectura completa sincronizada con Piper
 
+## Hito AURORA-05 · Eco (28-11-2026) — aceptado
+
+Versión funcional de referencia: [c1c6a17](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/c1c6a17eda25ffa3163247431b62f4707a356dd1), PR #47, CI y Build correctos. Pablo confirma la entrega. [Abrir Historia](https://pablogonzalezruiz.github.io/AstroXmind/aurora/republica-y-guerra-civil/).
+
+### Contrato vigente
+
+- Toque en Sinopsis: desplazamiento al título y de la barra de audio, selección visible azul de todo el apartado hasta antes del siguiente encabezado de nivel igual o superior y menú contextual. Incluye todos los descendientes. Pulsación prolongada o clic secundario y árbol Eco comparten el comportamiento de selección.
+- Leer desde aquí: desde el comienzo del rango hasta el final del documento. Leer texto seleccionado: una vez, dentro del rango. Leer texto seleccionado en bucle: repetir ese intervalo hasta detener o elegir otra lectura.
+- La selección visual temporal es independiente del resaltado original y de las notas. En Historia, las selecciones de texto se ajustan a los límites de frase de las marcas Piper; no se promete precisión por palabra.
+- Componente compartido: `src/components/navigation/StudyReader.astro`. Narración sincronizada: `ReadingSync.astro`, con MP3 y marcas específicos de Historia. Si un documento carece de audio pregenerado, se identifica explícitamente la voz del dispositivo. El menú se sitúa en el body para evitar que el índice fijo lo cubra.
+
+### Evidencia y pendientes
+
+| Prueba en producción | Resultado |
+| --- | --- |
+| Apartado 3 | 1.093 palabras; incluye 3.1, 3.2 y 3.3, excluye 4 |
+| Apartado 3.2 | 215 palabras; acaba en «acusado de rebelión», excluye 3.3 |
+| Selección nativa y visual | Rango y resaltado azul presentes |
+| Iniciar lectura en bucle y detener | Estado DaveFX · Repetición y audio reproduciéndose; detención correcta |
+| CI y compilación | Correctos |
+
+No se verificó un ciclo íntegro cronometrado ni la pulsación prolongada en hardware Android/iPhone. Pendientes: dicha prueba, precisión por palabra, generación DaveFX para otros documentos y subrayado editable persistente. Este hito no altera el desarrollo TAI.
+
 ## AURORA-01 · Biblioteca de apuntes
 
 AURORA-02: el menú incluye «Leer texto seleccionado en bucle», que repite el rango exacto hasta detener la narración, iniciar otra lectura o salir de la página. El botón de detener queda visible durante la reproducción. El árbol lateral centra el documento activo cuando queda fuera de su zona visible, sin mover el contenido principal.
 
 La carpeta `src/content/docs/aurora/` contiene los apuntes de Aurora. El índice `/aurora/` lista automáticamente los documentos de la carpeta publicados en el árbol. Historia conserva su ID, anotaciones, MP3 y marcas; su nueva ruta es `/aurora/republica-y-guerra-civil/` y la ruta anterior redirige. Todos los documentos de la carpeta reciben los controles de estudio compartidos. Las dos opciones contextuales leen desde el comienzo exacto de la selección o exclusivamente su rango, excluyendo notas y etiquetas de página. Utilizan la síntesis del navegador en castellano, no las marcas de frase de Piper: la voz depende del dispositivo. El audio Piper completo sigue disponible en Historia. El subrayado editable persistente y las marcas Piper por palabra quedan como ampliaciones posteriores. No se modifica el catálogo TAI.
 
-## Estado de continuidad · 28-11-2026
+## Estado histórico previo a la publicación · 28-11-2026
 
 **HIST-LECT-02 — corrección y audio verificados localmente; pendiente de integración y despliegue.**
 
@@ -19,7 +42,7 @@ La carpeta `src/content/docs/aurora/` contiene los apuntes de Aurora. El índice
 
 Leer todo el texto impreso original en orden, incluidas palabras y frases sin resaltar, con Piper `es_ES-davefx-medium` (castellano peninsular). Excluir notas manuscritas, controles del reproductor y etiquetas artificiales de página. Mantener las anotaciones, numeración, URL y texto original; los resaltados de estudio no afectan a qué se narra.
 
-### Próximo paso para retomar
+### Próximo paso histórico
 
 1. Recuperar o completar el extractor de lectura íntegra y cotejar su salida con el texto original de las seis páginas.
 2. Regenerar juntos el MP3 y las marcas temporales; ajustar el resaltado activo para abarcar también el texto sin marcas de estudio.
