@@ -51,6 +51,7 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   const root = new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html', 'utf8')).window.document;
   const scope = root.querySelector('[data-reading-scope]');
   assert.ok(scope?.querySelector('reading-sync'));
+  assert.ok(scope?.querySelector('study-reader [data-eco-tree]'));
   assert.ok(scope?.querySelector('study-reader [data-from]'));
   assert.ok(scope?.querySelector('study-reader [data-selected]'));
   assert.ok(scope?.querySelector('study-reader [data-loop]'));
