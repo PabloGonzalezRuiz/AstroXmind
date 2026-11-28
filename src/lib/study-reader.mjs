@@ -9,7 +9,7 @@ export function studyRangeText(root, range) {
     const parent = node.parentElement;
     if (!parent || parent.closest('[data-reading-ignore],[aria-hidden="true"],.sr-only,details,button,script,style') || !range.intersectsNode(node)) continue;
     const block = parent.closest('p,li,h1,h2,h3,h4,h5,h6,td,th,blockquote') || parent;
-    if (/^Página \d+ de \d+$/.test(block.textContent.trim())) continue;
+    if (/^Página\s+\d+\s+de\s+\d+$/i.test(block.textContent.trim())) continue;
     const start = node === range.startContainer ? range.startOffset : 0;
     const end = node === range.endContainer ? range.endOffset : node.length;
     if (end <= start) continue;

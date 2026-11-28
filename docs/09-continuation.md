@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-06 · Lectura continua entre páginas (28-11-2026)
+
+Pablo detectó una pronunciación extraña en los cambios de página. Los indicadores «Página N de M» son exclusivamente visuales y se excluyen de la narración, cualquiera que sea el número de páginas. Se une la frase partida por un cambio de página en un único fragmento temporal (por ejemplo «el general Berenguer»), manteniendo la posición visual y la voz DaveFX. MP3 y marcas regenerados conjuntamente; prueba de regresión sintética y cotejo con el documento real. Pendiente aceptación auditiva de Pablo.
+
 ## Eco · Hito AURORA-05 · Selección íntegra de apartados (28-11-2026) — CERRADO POR ACEPTACIÓN DE PABLO
 
 Punto de restauración funcional: main `c1c6a17eda25ffa3163247431b62f4707a356dd1` ([PR #47](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/47)); CI y Wiki Build correctos, versión comprobada en producción y aceptada por Pablo («Excelente»). Incluye PR #45 (Sinopsis táctil) y #46 (menú por encima del panel).

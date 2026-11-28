@@ -5,6 +5,16 @@ import { JSDOM } from 'jsdom';
 import { readingSegments, readingIndexAt } from '../src/lib/reading-sync.mjs';
 import { studyRangeText, nextStudyChunk } from '../src/lib/study-reader.mjs';
 
+test('los saltos de página no se narran ni cortan una frase a mitad', () => {
+  const root = new JSDOM('<main><p>Fue sustituido por el general</p><hr><p><strong>Página 2 de 12</strong></p><p>Berenguer. Otra frase.</p><p>Página 3 de 12</p><p>Nuevo párrafo.</p></main>').window.document.querySelector('main');
+  const expected = ['Fue sustituido por el general Berenguer.', 'Otra frase.', 'Nuevo párrafo.'];
+  assert.deepEqual(readingSegments(root).map(s => s.text), expected);
+  const marked = readingSegments(root, true);
+  assert.deepEqual(marked.map(s => s.text), expected);
+  assert.equal(marked[0].parts.length, 2);
+  assert.ok(marked[0].parts.every(part => part.dataset.readingIndex === '0'));
+});
+
 test('repetición del mismo texto y fin de lectura normal', () => {
   assert.equal(nextStudyChunk(0, 2, true), 1);
   assert.equal(nextStudyChunk(1, 2, true), 0);
