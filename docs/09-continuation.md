@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-10 · Acción de lectura principal
+
+«Leer documento» se destaca con botón azul de alto contraste, icono de reproducción accesible y tamaño táctil ampliado. En móvil ocupa el ancho de la fila. Conserva todas las acciones de Eco y la voz DaveFX; sin cambios de lógica ni datos. Pendiente aceptación visual de Pablo.
+
 ## Eco · AURORA-09 · Panel de descanso flotante
 
 El temporizador y «Detener lectura» comparten un único panel. Se mantiene visible en la esquina inferior mientras se reproduce audio (incluido el control nativo), se ejecuta lectura contextual o hay una cuenta atrás activa; se adapta a pantallas estrechas y áreas seguras móviles. No cambia la narración ni la lógica de expiración de AURORA-08. Pendiente aceptación visual de Pablo.
