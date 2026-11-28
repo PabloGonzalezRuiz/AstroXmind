@@ -3,7 +3,30 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
 import { readingSegments, readingIndexAt, spokenReadingText } from '../src/lib/reading-sync.mjs';
-import { studyRangeText, nextStudyChunk } from '../src/lib/study-reader.mjs';
+import { studyRangeText, nextStudyChunk, createSleepTimer } from '../src/lib/study-reader.mjs';
+
+test('temporizador de apagado: cuenta atrás, cancelación y expiración única aunque se suspenda el reloj', () => {
+  let now = 1000, stops = 0;
+  const timer = createSleepTimer(() => stops++, () => now);
+  assert.equal(timer.remaining(), null);
+  assert.equal(timer.start(5), true);
+  assert.equal(timer.remaining(), 300);
+  now += 60001;
+  assert.equal(timer.remaining(), 240);
+  timer.cancel();
+  now += 400000;
+  assert.equal(timer.remaining(), null);
+  assert.equal(stops, 0);
+  assert.equal(timer.start(15), true);
+  now += 901000;
+  assert.equal(timer.remaining(), 0);
+  assert.equal(stops, 1);
+  assert.equal(timer.remaining(), null);
+  assert.equal(stops, 1);
+  assert.equal(timer.start(0), false);
+  assert.equal(timer.start(NaN), false);
+  assert.equal(timer.start(721), false);
+});
 
 test('pronunciación explícita de la numeración de títulos sin cambiar texto literal', () => {
   assert.equal(spokenReadingText('1. La crisis.'), 'Punto uno. La crisis.');
@@ -69,6 +92,8 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   const scope = root.querySelector('[data-reading-scope]');
   assert.ok(scope?.querySelector('reading-sync'));
   assert.ok(scope?.querySelector('study-reader [data-eco-tree]'));
+  assert.deepEqual([...scope.querySelectorAll('[data-sleep-select] option')].map(node => node.value), ['0','5','10','15','30','60','custom']);
+  assert.ok(scope.querySelector('[data-sleep-countdown]'));
   assert.ok(scope?.querySelector('study-reader [data-from]'));
   assert.ok(scope?.querySelector('study-reader [data-selected]'));
   assert.ok(scope?.querySelector('study-reader [data-loop]'));
