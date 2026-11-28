@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · AURORA-08 · Temporizador de apagado
+
+Temporizador compartido con 5, 10, 15, 30, 60 minutos y duración personalizada de 1–720 minutos. Al activarlo comienza la cuenta atrás; desactivar cancela. Al vencer se detiene la narración y cualquier bucle mediante el mismo mecanismo de parada, manteniendo la posición del MP3 para continuar manualmente. Usa una hora límite absoluta y comprueba el vencimiento también al recibir eventos de audio y recuperar visibilidad/foco. Si el sistema operativo suspende completamente JavaScript en segundo plano, la parada se aplica al recuperar ejecución; no se garantiza un apagado exacto con la pantalla bloqueada. Sin cambio del audio DaveFX, del texto ni de TAI. Pendiente aceptación de Pablo.
+
 ## Eco · AURORA-07 · Pronunciación de títulos (28-11-2026)
 
 Pablo detecta que DaveFX pronuncia incorrectamente el ordinal «1.». La capa de síntesis convierte la numeración inicial en palabras (1. → «Punto uno», 3.2. → «Punto tres dos»), sin cambiar el texto visible ni el literal de las marcas. Se aplica también a la voz del dispositivo. Se regeneran conjuntamente el MP3 y las marcas; se conserva la paginación silenciosa de AURORA-06. Pendiente aceptación auditiva de Pablo.
