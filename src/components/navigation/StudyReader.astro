@@ -217,7 +217,7 @@
         if (boundary) range.setEndBefore(boundary); else range.setEnd(root, root.childNodes.length);
         return range;
       };
-      const chooseSection = (heading: HTMLElement | null, anchor: HTMLElement) => {
+      const chooseSection = (heading: HTMLElement | null, anchor: Element) => {
         clearMark();
         sectionMenu = true;
         chosenRange = sectionRange(heading);
