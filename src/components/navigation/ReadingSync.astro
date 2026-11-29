@@ -88,6 +88,8 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
         options.hidden = false;
         previous.disabled = true;
         status.textContent = 'Listo para escuchar';
+        // La narración puede haber empezado antes de que terminen de cargarse las marcas.
+        if (!audio.paused && !audio.ended) { this.dataset.started = 'true'; tick(); }
       } catch {
         status.textContent = 'Lectura sincronizada no disponible';
       }
