@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · selección de apartados en dos pasos (29-11-2026)
+
+Pablo confirma en iPhone que la restauración #63 vuelve a reproducir. Nueva entrega: toque breve en Sinopsis navega; pulsación prolongada muestra únicamente «Seleccionar texto»; al pulsarlo, Eco resalta todo el apartado y sus descendientes mediante el mismo rango lógico que la selección manual y muestra el menú común de lectura (incluido bucle). Sin arranque automático ni selección nativa que interfiera con Safari. El documento Historia pasa a texto continuo: sin rótulos de páginas ni separadores y con los fragmentos cortados reunidos; se exige cotejo exacto del audio y marcas existentes. Sin cambios de arranque, temporizador ni bloqueo de pantalla. Validación táctil pendiente.
+
 ## Eco · restauración de la versión anterior (29-11-2026)
 
 Pablo comunica que después de los cambios #60–#62 la lectura no arranca en su móvil. Se restauran exclusivamente StudyReader, ReadingSync, la biblioteca study-reader y sus pruebas a los blobs de main `ebe7bbda267a72fe131a9bccc38c99e57214da9c` (versión anterior a #60; incluye #54 para límites de bucle). No se revierten las preguntas, tarjetas, navegación ni datos.
