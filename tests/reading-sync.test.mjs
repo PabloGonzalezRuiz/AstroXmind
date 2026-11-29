@@ -100,6 +100,7 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   assert.ok(dock?.querySelector('[data-stop]'));
   assert.ok(dock?.querySelector('[data-sleep-select]'));
   assert.ok(dock?.querySelector('[data-sleep-countdown]'));
+  assert.ok(scope?.querySelector('study-reader [data-select-section][hidden]'));
   assert.ok(scope?.querySelector('study-reader [data-from]'));
   assert.ok(scope?.querySelector('study-reader [data-selected]'));
   assert.ok(scope?.querySelector('study-reader [data-loop]'));
@@ -112,7 +113,10 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   assert.deepEqual(marks.map(x => x.text), segments.map(x => x.text));
   const body = scope.querySelector('.sl-markdown-content').cloneNode(true);
   body.querySelectorAll('[aria-hidden="true"],[data-reading-ignore],.sr-only').forEach(node => node.remove());
-  body.querySelectorAll('p').forEach(node => { if (/^Página [1-6] de 6$/.test(node.textContent.trim())) node.remove(); });
+  assert.doesNotMatch(body.textContent, /Página\s+\d+\s+de\s+\d+/);
+  assert.equal(body.querySelector('hr'), null);
+  assert.match(body.textContent, /general\s+Berenguer/);
+  assert.match(body.textContent, /Europa\.\s+Se convirtió en símbolo/);
   const normalize = text => text.replace(/\s+/g, ' ').trim();
   assert.equal(normalize(marks.map(x => x.text).join(' ')), normalize(root.querySelector('h1#_top').textContent + ' ' + body.textContent));
   assert.ok(marks.every((cue,i) => cue.end > cue.start && (i === 0 ? cue.start === 0 : cue.start === marks[i-1].end)));
@@ -175,4 +179,17 @@ test('Aurora: tarjetas de repaso abiertas enlazadas al documento', () => {
   assert.ok(quiz.querySelector('[data-mode="cards"]'));
   const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
   assert.ok(doc.querySelector('a[href*="mode=cards"]'));
+});
+
+
+test('Eco: pulsación larga prepara selección sin arrancar audio; el segundo gesto muestra el menú común', () => {
+  const reader = readFileSync('src/components/navigation/StudyReader.astro','utf8');
+  assert.match(reader, /held = true; offerSection\(heading \?\? null, link\)/);
+  const offer = reader.slice(reader.indexOf('const offerSection'),reader.indexOf("selectSectionButton.addEventListener('click'"));
+  assert.match(offer,/selectSectionButton.hidden = false/);
+  assert.match(offer,/readingActions.forEach\(button => button.hidden = true\)/);
+  assert.doesNotMatch(offer,/speakPiper|audio\.play|seekHeading/);
+  assert.match(reader,/chooseSection\(heading, target\)/);
+  assert.match(reader,/chosenRange = sectionRange\(heading\)/);
+  assert.match(reader,/classList.add\('eco-section-selected'\)/);
 });
