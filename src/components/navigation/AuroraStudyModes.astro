@@ -1,0 +1,32 @@
+---
+import AuroraQuiz from './AuroraQuiz.astro';
+import AuroraFlashcards from './AuroraFlashcards.astro';
+const { sources, quizUrl } = Astro.props;
+---
+<aurora-study-modes>
+  <div class="mode-switch" role="group" aria-label="Modo de estudio">
+    <button data-mode="quiz" aria-pressed="true">Preguntas tipo test</button>
+    <button data-mode="cards" aria-pressed="false">Tarjetas de repaso</button>
+  </div>
+  <div data-mode-panel="quiz"><AuroraQuiz sources={sources} quizUrl={quizUrl} /></div>
+  <div data-mode-panel="cards" hidden><AuroraFlashcards sources={sources} /></div>
+</aurora-study-modes>
+<script>
+  class AuroraStudyModes extends HTMLElement {
+    connectedCallback(){
+      if(this.dataset.initialized)return;this.dataset.initialized='true';
+      const buttons=[...this.querySelectorAll<HTMLButtonElement>('[data-mode]')];
+      const panels=[...this.querySelectorAll<HTMLElement>('[data-mode-panel]')];
+      const select=(mode:string)=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));panels.forEach(p=>p.hidden=p.dataset.modePanel!==mode);};
+      for(const b of buttons)b.addEventListener('click',()=>select(b.dataset.mode||'quiz'));
+      select(new URLSearchParams(location.search).get('mode')==='cards'?'cards':'quiz');
+    }
+  }
+  if(!customElements.get('aurora-study-modes'))customElements.define('aurora-study-modes',AuroraStudyModes);
+</script>
+<style>
+  .mode-switch{display:flex;gap:.5rem;flex-wrap:wrap;margin-block:1rem}
+  button{font:inherit;min-height:44px;flex:1;padding:.65rem .8rem;border:1px solid var(--sl-color-gray-4);border-radius:.5rem;color:var(--sl-color-text);background:var(--sl-color-bg);cursor:pointer}
+  button[aria-pressed=true]{background:#1756b5;color:white;font-weight:bold}
+  [hidden]{display:none!important}
+</style>

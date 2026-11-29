@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## Aurora · AURORA-11B · Tarjetas de repaso (29-11-2026)
+
+- Complemento de Preguntas online, con 55 preguntas abiertas y respuestas modelo de Historia. Acceso directo desde Aurora, desde los apuntes y mediante selector de modos.
+- Selección de documento/apartado con títulos completos, orden aleatorio o del temario, navegación anterior/siguiente y revelación voluntaria de respuesta. No se evalúa ni puntúa texto abierto.
+- Importación de tarjetas JSON por documento y solicitud para IA externa; almacenamiento local, sin publicar ni enviar datos automáticamente. Pendiente conexión IA y validación visual de Pablo.
+
 ## Aurora · AURORA-11 · Preguntas online y plataforma de estudio (29-11-2026)
 
 - Banco inicial de 100 preguntas de Historia, cuatro opciones, respuesta correcta, explicación y apartado de referencia. Interfaz móvil reutilizable: selección por documento, apartado y cantidad, opciones y preguntas aleatorias, corrección, resultado sobre 10, revisión y repetición de falladas.
