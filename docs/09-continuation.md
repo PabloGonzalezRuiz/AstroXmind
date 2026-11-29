@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Eco · arranque del bucle en iPhone (29-11-2026)
+
+Pablo valida que la selección en dos pasos funciona, pero el botón de bucle no inicia audio. Se aísla exclusivamente el arranque de bucle: índices del resaltado lógico, solicitud de reproducción en el mismo gesto sin cancelación de voz del sistema, posición diferida si faltan metadatos, menú conservado hasta confirmación del inicio y mensaje visible de fallo/reintento. Se conserva la ruta de lectura completa #63 y el menú #64. Pendiente validar en iPhone; no confundir pruebas de escritorio con aceptación táctil.
+
 ## Eco · selección de apartados en dos pasos (29-11-2026)
 
 Pablo confirma en iPhone que la restauración #63 vuelve a reproducir. Nueva entrega: toque breve en Sinopsis navega; pulsación prolongada muestra únicamente «Seleccionar texto»; al pulsarlo, Eco resalta todo el apartado y sus descendientes mediante el mismo rango lógico que la selección manual y muestra el menú común de lectura (incluido bucle). Sin arranque automático ni selección nativa que interfiera con Safari. El documento Historia pasa a texto continuo: sin rótulos de páginas ni separadores y con los fragmentos cortados reunidos; se exige cotejo exacto del audio y marcas existentes. Sin cambios de arranque, temporizador ni bloqueo de pantalla. Validación táctil pendiente.

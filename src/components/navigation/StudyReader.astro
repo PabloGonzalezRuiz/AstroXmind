@@ -20,6 +20,7 @@
   </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
     <small data-section-label hidden></small>
+    <small data-loop-feedback role="status" hidden></small>
     <button type="button" data-select-section hidden>Seleccionar texto</button>
     <button type="button" data-from>Leer desde aquí</button>
     <button type="button" data-selected>Leer texto seleccionado</button>
@@ -51,8 +52,10 @@
         menu.style.top = `${Math.max(8, Math.min(anchor.bottom + 8, innerHeight - menu.offsetHeight - 8))}px`;
       };
       const label = menu.querySelector<HTMLElement>('[data-section-label]');
+      const loopFeedback = menu.querySelector<HTMLElement>('[data-loop-feedback]');
+      const reportLoop = (message: string) => { status.textContent = message; if (loopFeedback) { loopFeedback.textContent = message; loopFeedback.hidden = !message; } };
       let marked: HTMLElement[] = [];
-      const clearMark = () => { marked.forEach(node => node.classList.remove('eco-section-selected')); marked = []; if (label) label.hidden = true; };
+      const clearMark = () => { if (loopFeedback) loopFeedback.hidden = true; marked.forEach(node => node.classList.remove('eco-section-selected')); marked = []; if (label) label.hidden = true; };
       const closeMenu = () => { sectionMenu = false; pendingSection = null; showActions(); menu.hidden = true; clearMark(); window.getSelection()?.removeAllRanges(); };
       let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
@@ -68,11 +71,61 @@
       audio?.addEventListener('timeupdate', () => audioBoundary?.());
       audio?.addEventListener('ended', () => audioBoundary?.());
       document.addEventListener('visibilitychange', () => audioBoundary?.());
+      // El bucle usa exclusivamente el gesto de usuario de su propio botón.
+      // No cancelar speechSynthesis ni cerrar el menú antes de solicitar play() en Safari.
+      const startSelectedLoop = (start: number, end: number) => {
+        if (!audio) return;
+        generation++;
+        pendingHeading = undefined;
+        stopAudio();
+        const run = generation;
+        let needsSeek = true;
+        const seekStart = () => {
+          if (run !== generation) return;
+          try { audio.currentTime = start; needsSeek = false; } catch { needsSeek = true; }
+        };
+        if (audio.readyState > 0) seekStart();
+        if (needsSeek) audio.addEventListener('loadedmetadata', seekStart, { once: true });
+        this.dataset.playing = 'true';
+        reportLoop('Eco · Iniciando repetición…');
+        const checkBoundary = () => {
+          if (run !== generation || needsSeek || audio.seeking) return;
+          if (audio.currentTime >= end - 0.025 || audio.ended) {
+            seekStart();
+            if (audio.paused) void audio.play().catch(() => { if (run === generation) stop(); });
+          }
+        };
+        const tick = () => {
+          if (run !== generation) return;
+          checkBoundary();
+          if (run === generation) audioFrame = requestAnimationFrame(tick);
+        };
+        const failed = (error: unknown) => {
+          if (run !== generation) return;
+          stop();
+          reportLoop('No se pudo iniciar el bucle (' + (error instanceof Error ? error.name : 'audio') + '). Pulsa de nuevo.');
+        };
+        // Solicitar la reproducción directamente en el gesto, sin esperar a metadatos.
+        try {
+          const playback = audio.play();
+          void playback.then(() => {
+            if (run !== generation) return;
+            if (needsSeek) seekStart();
+            if (needsSeek) { failed(new Error('SeekUnavailable')); return; }
+            audioBoundary = checkBoundary;
+            reportLoop('Eco · DaveFX · Repetición');
+            closeMenu();
+            tick();
+          }).catch(failed);
+        } catch (error) { failed(error); }
+      };
       const speakPiper = (from: number, to: number, loop: boolean) => {
         if (!audio || !cues[from] || !cues[to] || !root.querySelector('.reading-fragment')) {
-          status.textContent = 'Eco: espera a que esté disponible la narración DaveFX.';
+          if (loop) reportLoop('Eco: espera a que esté disponible la narración DaveFX.');
+          else status.textContent = 'Eco: espera a que esté disponible la narración DaveFX.';
           return;
         }
+        if (loop) { startSelectedLoop(cues[from].start, cues[to].end); return; }
         stop();
         const run = generation;
         const start = cues[from].start, end = cues[to].end;
@@ -97,15 +150,15 @@
       };
       const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
         if (mode === 'all') { speakPiper(0, cues.length - 1, false); return; }
-        if (!chosenRange) return;
-        const indexes = [...root.querySelectorAll<HTMLElement>('.reading-fragment')].filter(part => {
+        if (!chosenRange) { if (mode === 'loop') reportLoop('Eco: selecciona primero un texto.'); return; }
+        const indexes = (mode === 'loop' && sectionMenu && marked.length ? marked.filter(part => part.classList.contains('reading-fragment')) : [...root.querySelectorAll<HTMLElement>('.reading-fragment')].filter(part => {
           if (!chosenRange!.intersectsNode(part)) return false;
           const text = part.firstChild;
           if (text && chosenRange!.startContainer === text && chosenRange!.startOffset === text.textContent?.length) return false;
           if (text && chosenRange!.endContainer === text && chosenRange!.endOffset === 0) return false;
           return true;
-        }).map(part => Number(part.dataset.readingIndex)).filter(Number.isFinite);
-        if (!indexes.length) return;
+        })).map(part => Number(part.dataset.readingIndex)).filter(Number.isFinite);
+        if (!indexes.length || !cues.length) { if (mode === 'loop') reportLoop('Eco: espera a que se cargue la narración y vuelve a pulsar.'); return; }
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
       const stop = () => { generation++; pendingHeading = undefined; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };

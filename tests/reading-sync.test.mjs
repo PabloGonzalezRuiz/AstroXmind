@@ -193,3 +193,16 @@ test('Eco: pulsación larga prepara selección sin arrancar audio; el segundo ge
   assert.match(reader,/chosenRange = sectionRange\(heading\)/);
   assert.match(reader,/classList.add\('eco-section-selected'\)/);
 });
+
+
+test('Eco: bucle inicia desde gesto directo de audio y conserva menú si falla', () => {
+  const reader = readFileSync('src/components/navigation/StudyReader.astro','utf8');
+  const loop = reader.slice(reader.indexOf('const startSelectedLoop'),reader.indexOf('const speakPiper'));
+  assert.match(loop,/const playback = audio\.play\(\)/);
+  assert.match(loop,/loadedmetadata/);
+  assert.match(loop,/if \(run !== generation\)/);
+  assert.ok(loop.indexOf('const playback = audio.play()') < loop.indexOf('closeMenu()'));
+  assert.doesNotMatch(loop,/speechSynthesis\.cancel\(\)/);
+  assert.match(loop,/catch\(failed\)/);
+  assert.match(reader,/if \(loop\) \{ startSelectedLoop\(cues\[from\]\.start, cues\[to\]\.end\); return; \}/);
+});
