@@ -12,8 +12,11 @@ const { sources = [], quizUrl } = Astro.props;
   <section class="quiz-panel" data-exam hidden>
     <p data-progress aria-live="polite"></p><h2 data-question tabindex="-1"></h2>
     <div data-options class="options"></div>
-    <div data-feedback aria-live="polite" hidden><p data-explanation></p><a data-source>Volver a los apuntes del apartado</a></div>
     <button data-next hidden>Siguiente pregunta</button>
+    <div data-feedback aria-live="polite" hidden>
+      <p data-explanation></p>
+      <details data-source><summary data-source-label>Ver en el temario</summary><blockquote data-source-excerpt></blockquote></details>
+    </div>
   </section>
   <section class="quiz-panel" data-result hidden><h2>Resultado</h2><p data-score></p><ol data-review></ol><button data-regenerate>Generar otras 100</button></section>
   <section class="quiz-panel"><h2>Historial de resultados</h2><p>Guardado en este dispositivo, por asignatura.</p><ol data-history></ol></section>
@@ -31,7 +34,7 @@ const { sources = [], quizUrl } = Astro.props;
 </aurora-quiz>
 <script>
   import history from '../../data/aurora/republica-quiz.json';
-  type Question = {id:string; section:string; question:string; options:string[]; correct:number; explanation:string};
+  type Question = {id:string; section:string; question:string; options:string[]; correct:number; explanation:string; sourceExcerpt?:string};
   type Source = {id:string; title:string;url:string; text:string};
   const shuffled = <T,>(values: T[]): T[] => {
     const copy = [...values];
@@ -45,7 +48,8 @@ const { sources = [], quizUrl } = Astro.props;
       typeof q.section==='string' && q.section.trim() && typeof q.question==='string' && q.question.trim() &&
       Array.isArray(q.options) && q.options.length===4 && q.options.every((o:unknown)=>typeof o==='string' && o.trim()) &&
       new Set(q.options).size===4 && Number.isInteger(q.correct) && q.correct>=0 && q.correct<4 &&
-      typeof q.explanation==='string' && q.explanation.trim());
+      typeof q.explanation==='string' && q.explanation.trim() &&
+      (q.sourceExcerpt===undefined || (typeof q.sourceExcerpt==='string' && q.sourceExcerpt.trim())));
   }
   class AuroraQuiz extends HTMLElement {
     connectedCallback() {
@@ -62,6 +66,24 @@ const { sources = [], quizUrl } = Astro.props;
         for(const match of headings) if(match[1]===value) return value+'. '+match[2].replace(/[ \t]+#+$/,'').trim();
         return 'Apartado '+value;
       };
+      // Limitar las citas al apartado correspondiente. Los bancos antiguos conservan
+      // acceso al texto literal del apartado aunque aún no incluyan una cita exacta.
+      const sectionText=(value:string)=>{
+        const text=source()?.text||'';
+        const headings=[...text.matchAll(/^#{1,6}[ \t]+(\d+(?:\.\d+)*)\.?[ \t]+(.+?)[ \t]*$/gm)];
+        const index=headings.findIndex(h=>h[1]===value);
+        if(index<0)return '';
+        const h=headings[index];
+        return text.slice(h.index!+h[0].length,headings[index+1]?.index??text.length).trim();
+      };
+      const normalize=(text:string)=>text.replace(/\s+/g,' ').trim();
+      const citation=(q:Question)=>{
+        const section=sectionText(q.section);
+        const excerpt=q.sourceExcerpt?.trim()||'';
+        if(excerpt && normalize(section).includes(normalize(excerpt)))return {text:excerpt,exact:true};
+        return {text:section||'No se ha podido localizar el apartado en estos apuntes.',exact:false};
+      };
+      const citationPanel=get<HTMLDetailsElement>('[data-source]');
       let bank:Question[]=[], run:Question[]=[], failed:Question[]=[], answers:number[]=[], index=0, correct=0, answered=false;
       type Attempt = {date:string; section:string; correct:number; total:number};
       let attempts:Attempt[]=[];
@@ -99,7 +121,10 @@ const { sources = [], quizUrl } = Astro.props;
         });
       };
       const render=()=>{
-        const q=run[index];answered=false;feedback.hidden=true;next.hidden=true;
+        const q=run[index];answered=false;feedback.hidden=true;next.hidden=true;citationPanel.open=false;
+        const quote=citation(q);
+        get('[data-source-label]').textContent=(quote.exact?'Ver en el temario':'Consultar texto del apartado')+' · '+sectionLabel(q.section);
+        get('[data-source-excerpt]').textContent=quote.text;
         get('[data-progress]').textContent='Pregunta '+(index+1)+' de '+run.length+' · '+sectionLabel(q.section);
         get('[data-question]').textContent=q.question;
         options.replaceChildren();
@@ -111,7 +136,6 @@ const { sources = [], quizUrl } = Astro.props;
             button.dataset.answer=item.i===q.correct?'correct':'wrong';
             for(const b of options.querySelectorAll<HTMLButtonElement>('button')){b.disabled=true;if(b.textContent===q.options[q.correct])b.dataset.answer='correct';}
             get('[data-explanation]').textContent=(item.i===q.correct?'¡Correcto! ':'Incorrecto. Respuesta correcta: '+q.options[q.correct]+'. ')+q.explanation;
-            const link=get<HTMLAnchorElement>('[data-source]');link.href=source()?.url||'#';link.textContent='Consultar apuntes · '+sectionLabel(q.section);
             feedback.hidden=false;next.hidden=false;next.textContent=index===run.length-1?'Ver resultado':'Siguiente pregunta';
             requestAnimationFrame(()=>{
               if(next.hidden||!next.getClientRects().length)return;
@@ -153,12 +177,12 @@ const { sources = [], quizUrl } = Astro.props;
       });
       const makePrompt=async(regenerate=false)=>{
         const s=source();if(!s){importStatus.textContent='Selecciona unos apuntes.';return;}
-        const prompt='Genera '+(regenerate?100:count.value)+' preguntas tipo test en español para 4º ESO, únicamente a partir de estos apuntes. '+(section.value?'Limítate al apartado '+sectionLabel(section.value)+'. ':'')+(regenerate?'No repitas las siguientes preguntas: '+bank.map(q=>q.question).join(' | ')+'. ':'')+'Devuelve solo un array JSON, con objetos {id,section,question,options,correct,explanation}. Cada id único; options: cuatro textos diferentes; correct: índice 0-3; explicación breve y fiel al documento. No inventes datos. Apuntes:\n'+s.text;
+        const prompt='Genera '+(regenerate?100:count.value)+' preguntas tipo test en español para 4º ESO, únicamente a partir de estos apuntes. '+(section.value?'Limítate al apartado '+sectionLabel(section.value)+'. ':'')+(regenerate?'No repitas las siguientes preguntas: '+bank.map(q=>q.question).join(' | ')+'. ':'')+'Devuelve solo un array JSON, con objetos {id,section,question,options,correct,explanation,sourceExcerpt}. Cada id único; options: cuatro textos diferentes; correct: índice 0-3; explicación breve y fiel al documento; sourceExcerpt: fragmento literal y continuo del apartado que justifica la respuesta correcta, sin parafrasear ni añadir palabras. No inventes datos. Apuntes:\n'+s.text;
         try{await navigator.clipboard.writeText(prompt);importStatus.textContent='Solicitud copiada. Pégala en tu IA y después importa su JSON.';}
         catch{input.value=prompt;importStatus.textContent='Copia manualmente la solicitud del cuadro de texto.';}
       };
       get('[data-prompt]').addEventListener('click',()=>void makePrompt());
-      get('[data-regenerate]').addEventListener('click',()=>{const panel=this.querySelector('details');if(panel)panel.open=true;void makePrompt(true);});
+      get('[data-regenerate]').addEventListener('click',()=>{const panel=this.querySelector('details.quiz-panel');if(panel)panel.open=true;void makePrompt(true);});
       refresh();
     }
   }
@@ -182,5 +206,7 @@ const { sources = [], quizUrl } = Astro.props;
   .options button {text-align:left}
   :global(aurora-quiz button[data-answer=correct]) {background:#17633c;color:white}
   :global(aurora-quiz button[data-answer=wrong]) {background:#9b2626;color:white}
-  [data-feedback] {padding:.75rem;border-left:3px solid var(--sl-color-text-accent)}
+  [data-feedback] {margin-top:.75rem;padding:.75rem;border-left:3px solid var(--sl-color-text-accent)}
+  [data-source] summary {cursor:pointer;font-weight:600;color:var(--sl-color-text-accent);padding:.5rem 0}
+  [data-source-excerpt] {white-space:pre-wrap;margin:.5rem 0;padding:.75rem;border-left:3px solid var(--sl-color-gray-4);background:var(--sl-color-bg-nav)}
 </style>
