@@ -51,7 +51,6 @@ Entre 1931 y 1933 tiene lugar lo que se denomina el Bienio Reformista, donde el 
 
 - Acabar con los grandes latifundios. Este será uno de los problemas principales a los que tendrá que hacer frente la izquierda en la República, pues España era un país con grandes latifundios sin cultivar, con grandes atrasos en los métodos agrícolas, salarios bajos y duras condiciones para los jornaleros. Para ello se optó por la expropiación y reparto entre los campesinos de grandes latifundios. También se crearon escuelas rurales para instruir a los agricultores en nuevas técnicas agrarias, y se proporcionó maquinaria. Para hacer esto se creó el Instituto de Reforma Agraria (IRA).
 - Reforma del ejército: se intentó depurar para crear un ejército leal a la República.
-
 - Separación Iglesia-Estado. Incluso se prohibió que las órdenes religiosas impartieran enseñanza.
 - Descentralización del Estado. Se reconoció la nacionalidad histórica de ciertos territorios, dando vía libre a la formación de las autonomías.
 - Reformas laborales, con mejoras para los obreros y la ampliación de seguros sociales.
