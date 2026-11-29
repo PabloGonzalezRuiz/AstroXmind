@@ -159,3 +159,20 @@ test('Aurora: cien preguntas válidas y acceso al test desde los apuntes', () =>
   for(const attr of ['data-start','data-history','data-review','data-regenerate','data-import','data-retry']) assert.ok(root.querySelector('['+attr+']'));
   assert.equal(quiz.querySelector('study-reader'),null);
 });
+
+test('Aurora: tarjetas de repaso abiertas enlazadas al documento', () => {
+  const cards=JSON.parse(readFileSync('src/data/aurora/republica-flashcards.json','utf8'));
+  assert.equal(cards.length,55);
+  assert.equal(new Set(cards.map(c=>c.id)).size,cards.length);
+  assert.ok(cards.every(c=>c.question&&c.answer&&c.section));
+  assert.ok(cards.some(c=>/principales obstáculos/.test(c.question)&&/caciquismo/.test(c.answer)));
+  assert.ok(cards.some(c=>/Primo de Rivera/.test(c.question)&&/1923 a 1930/.test(c.answer)));
+  const quiz=new JSDOM(readFileSync('dist/aurora/preguntas-online/index.html','utf8')).window.document;
+  const root=quiz.querySelector('aurora-flashcards');
+  assert.ok(root);
+  assert.ok(root.querySelector('[data-card-answer][hidden]'));
+  assert.ok(root.querySelector('[data-card-flip][aria-expanded="false"]'));
+  assert.ok(quiz.querySelector('[data-mode="cards"]'));
+  const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
+  assert.ok(doc.querySelector('a[href*="mode=cards"]'));
+});
