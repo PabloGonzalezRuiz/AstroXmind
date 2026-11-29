@@ -5,7 +5,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
 <reading-sync data-cues={`${directory}/marcas.json?v=puntos-hablados`} data-audio={`${directory}/narracion.mp3?v=puntos-hablados`}>
   <section class="reader" aria-label="Lectura sincronizada">
     <div class="reader-title"><strong>Lectura completa</strong><span data-reading-status role="status">Preparando…</span></div>
-    <audio controls preload="none" aria-label="Narración de los apuntes"></audio>
+    <audio controls preload="metadata" src={`${directory}/narracion.mp3?v=puntos-hablados`} aria-label="Narración de los apuntes"></audio>
     <div class="reader-options" hidden>
       <button type="button" data-previous aria-label="Frase anterior">Anterior</button>
       <button type="button" data-next aria-label="Frase siguiente">Siguiente</button>
@@ -82,8 +82,9 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
         previous.addEventListener('click', () => seek(current - 1));
         next.addEventListener('click', () => seek(current + 1));
         speed.addEventListener('change', () => { audio.playbackRate = Number(speed.value); });
-        audio.src = audioUrl;
-        audio.preload = 'metadata';
+        // El recurso ya está asignado en el HTML: no reiniciar la reproducción
+        // si Eco ha recibido el gesto de usuario mientras llegaban las marcas.
+        if (!audio.getAttribute('src')) audio.src = audioUrl;
         options.hidden = false;
         previous.disabled = true;
         status.textContent = 'Listo para escuchar';
