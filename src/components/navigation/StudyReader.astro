@@ -99,10 +99,26 @@
         closeMenu();
         void playback.then(tick).catch(() => { if (run === generation) { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX. Pulsa de nuevo para intentarlo.'; } });
       };
+      // La lectura completa no necesita las marcas ni la decoración del texto para arrancar.
+      const playFullAudio = () => {
+        if (!audio) { const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); return; }
+        stop();
+        const run = generation;
+        if (audio.error && sync?.dataset.audio) audio.src = sync.dataset.audio;
+        if (audio.readyState === 0) audio.addEventListener('loadedmetadata', () => { if (run === generation) audio.currentTime = 0; }, { once: true });
+        try { audio.currentTime = 0; } catch {}
+        this.dataset.playing = 'true';
+        status.textContent = 'Eco · Preparando audio DaveFX…';
+        const playback = audio.play();
+        closeMenu();
+        void playback.then(() => { if (run === generation) status.textContent = 'Eco · DaveFX'; }).catch(error => {
+          if (run === generation) { stop(); status.textContent = 'No se pudo iniciar el audio: ' + (error?.name || 'error de reproducción') + '. Pulsa Leer documento de nuevo.'; }
+        });
+      };
       const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
         const fallback = () => { if (mode === 'all') { const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); } else speak(mode === 'from' ? following : selected, mode === 'loop'); };
+        if (mode === 'all') { playFullAudio(); return; }
         if (!cues.length || !root.querySelector('.reading-fragment')) { fallback(); return; }
-        if (mode === 'all') { speakPiper(0, cues.length - 1, false); return; }
         // La decoración del texto puede modificar un rango vivo mientras se carga el audio.
         if (chosenHeading !== undefined) chosenRange = sectionRange(chosenHeading);
         if (!chosenRange) { fallback(); return; }
@@ -159,9 +175,11 @@
         if (!sleepMinutes?.reportValidity()) return;
         startSleep(sleepMinutes.valueAsNumber);
       });
-      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; syncWakeLock(); });
+      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; });
+      audio?.addEventListener('playing', syncWakeLock);
       audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; syncWakeLock(); });
-      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; syncWakeLock(); });
+      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; delete this.dataset.playing; syncWakeLock(); });
+      audio?.addEventListener('error', () => { if (this.dataset.playing) { delete this.dataset.playing; syncWakeLock(); status.textContent = 'Eco · No se pudo cargar la narración. Comprueba la conexión y vuelve a pulsar Leer documento.'; } });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);
@@ -172,7 +190,6 @@
         stop();
         const run = generation;
         usingDeviceVoice = true;
-        syncWakeLock();
         const spoken: string = spokenReadingText(text);
         const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
         const next = (index: number) => {
@@ -182,6 +199,7 @@
           utterance.lang = 'es-ES';
           const voice = speechSynthesis.getVoices().find(v => v.lang === 'es-ES');
           if (voice) utterance.voice = voice;
+          utterance.onstart = syncWakeLock;
           utterance.onend = () => next(nextStudyChunk(index, chunks.length, loop));
           utterance.onerror = () => { if (run === generation) { usingDeviceVoice = false; syncWakeLock(); delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
           speechSynthesis.speak(utterance);
