@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
 import { readingSegments, readingIndexAt, spokenReadingText } from '../src/lib/reading-sync.mjs';
-import { studyRangeText, nextStudyChunk, createSleepTimer, createStudyWakeLock } from '../src/lib/study-reader.mjs';
+import { studyRangeText, nextStudyChunk, createSleepTimer } from '../src/lib/study-reader.mjs';
 
 test('temporizador de apagado: cuenta atrás, cancelación y expiración única aunque se suspenda el reloj', () => {
   let now = 1000, stops = 0;
@@ -175,51 +175,4 @@ test('Aurora: tarjetas de repaso abiertas enlazadas al documento', () => {
   assert.ok(quiz.querySelector('[data-mode="cards"]'));
   const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
   assert.ok(doc.querySelector('a[href*="mode=cards"]'));
-});
-
-test('Eco: los títulos conservan el rango lógico sin selección nativa y el audio se prepara antes del primer gesto', () => {
-  const reader=readFileSync('src/components/navigation/StudyReader.astro','utf8');
-  assert.match(reader,/chosenHeading = heading/);
-  assert.match(reader,/if \(chosenHeading !== undefined\) chosenRange = sectionRange\(chosenHeading\)/);
-  assert.doesNotMatch(reader,/selection\?\.addRange\(chosenRange\)/);
-  assert.match(reader,/const playback = audio\.play\(\);[^\n]*\n\s*closeMenu\(\)/);
-  const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
-  const audio=doc.querySelector('reading-sync audio');
-  assert.match(audio.getAttribute('src'),/narracion\.mp3/);
-  assert.equal(audio.getAttribute('preload'),'metadata');
-});
-
-test('Eco: mantener pantalla mientras lee, liberar al detener y recuperar al volver', async () => {
-  const states=[]; const locks=[];
-  const wake=createStudyWakeLock(async()=>{
-    const lock=new EventTarget();
-    lock.released=false;
-    lock.release=async()=>{lock.released=true;lock.dispatchEvent(new Event('release'));};
-    locks.push(lock);return lock;
-  },state=>states.push(state));
-  await wake.sync(true);await wake.sync(true);
-  assert.equal(locks.length,1);assert.equal(states.at(-1),'active');
-  await wake.sync(false);assert.equal(locks[0].released,true);assert.equal(states.at(-1),'inactive');
-  await wake.sync(true);assert.equal(locks.length,2);
-  await locks[1].release();assert.equal(states.at(-1),'unavailable');
-  await wake.sync(true);assert.equal(locks.length,3);
-  await wake.sync(false);assert.equal(locks[2].released,true);
-});
-
-test('Eco: una solicitud de pantalla tardía se libera si la lectura ya terminó', async () => {
-  let resolve;const lock=new EventTarget();lock.released=false;lock.release=async()=>{lock.released=true;};
-  const wake=createStudyWakeLock(()=>new Promise(r=>{resolve=r;}));
-  const pending=wake.sync(true);await wake.sync(false);resolve(lock);await pending;
-  assert.equal(lock.released,true);
-  const states=[];await createStudyWakeLock(undefined,state=>states.push(state)).sync(true);
-  assert.equal(states.at(-1),'unavailable');
-});
-
-test('Eco: la lectura completa usa el elemento de audio sin esperar las marcas y el bloqueo llega tras playing', () => {
-  const reader=readFileSync('src/components/navigation/StudyReader.astro','utf8');
-  assert.match(reader,/if \(mode === 'all'\) \{ playFullAudio\(\); return; \}/);
-  assert.match(reader,/const playFullAudio = \(\) => \{[\s\S]*?const playback = audio\.play\(\)/);
-  assert.match(reader,/addEventListener\('playing', syncWakeLock\)/);
-  const sync=readFileSync('src/components/navigation/ReadingSync.astro','utf8');
-  assert.match(sync,/if \(!audio\.paused && !audio\.ended\) \{ this\.dataset\.started = 'true'; tick\(\); \}/);
 });

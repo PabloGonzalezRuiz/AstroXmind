@@ -16,7 +16,6 @@
     </label>
     <span data-sleep-custom hidden><label>Minutos <input type="number" min="1" max="720" step="1" value="20" data-sleep-minutes /></label> <button type="button" data-sleep-start>Activar</button></span>
     <output data-sleep-countdown aria-live="off">Desactivado</output>
-    <small data-screen-status hidden aria-live="polite"></small>
     </div>
   </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
@@ -27,7 +26,7 @@
   </div>
 </study-reader>
 <script>
-  import { studyRangeText, nextStudyChunk, createSleepTimer, createStudyWakeLock } from '../../lib/study-reader.mjs';
+  import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
   import { spokenReadingText } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
@@ -40,8 +39,6 @@
       if (!('speechSynthesis' in window)) { status.textContent = 'Este navegador no admite lectura de selecciones.'; return; }
       let selected = '', following = '', generation = 0;
       let chosenRange: Range | null = null;
-      let chosenHeading: HTMLElement | null | undefined;
-      let usingDeviceVoice = false;
       let sectionMenu = false;
       const label = menu.querySelector<HTMLElement>('[data-section-label]');
       let marked: HTMLElement[] = [];
@@ -50,14 +47,6 @@
       let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
       const audio = sync?.querySelector('audio');
-      const screenStatus = this.querySelector<HTMLElement>('[data-screen-status]');
-      const screenLock = createStudyWakeLock('wakeLock' in navigator ? () => navigator.wakeLock.request('screen') : undefined, state => {
-        if (!screenStatus) return;
-        screenStatus.hidden = state === 'inactive';
-        screenStatus.textContent = state === 'active' ? 'Pantalla activa durante la lectura' : state === 'requesting' ? 'Manteniendo pantalla…' : state === 'unavailable' ? 'El dispositivo no permite mantener la pantalla activa' : '';
-      });
-      const syncWakeLock = () => void screenLock.sync(document.visibilityState === 'visible' && (usingDeviceVoice || Boolean(audio && !audio.paused && !audio.ended)));
-      document.addEventListener('visibilitychange', syncWakeLock);
       let cues: {start: number; end: number}[] = [];
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
         if (!r.ok) throw new Error('Audio no disponible');
@@ -90,38 +79,15 @@
           checkBoundary();
           if (run === generation) audioFrame = requestAnimationFrame(tick);
         };
-        // En Safari puede no haber metadatos hasta el primer gesto de reproducción.
-        if (audio.readyState === 0) audio.addEventListener('loadedmetadata', () => { if (run === generation) audio.currentTime = start; }, { once: true });
-        try { audio.currentTime = start; } catch { /* se aplicará al cargar los metadatos */ }
+        audio.currentTime = start;
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
-        const playback = audio.play(); // conservar el gesto de usuario antes de limpiar la selección
         closeMenu();
-        void playback.then(tick).catch(() => { if (run === generation) { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX. Pulsa de nuevo para intentarlo.'; } });
-      };
-      // La lectura completa no necesita las marcas ni la decoración del texto para arrancar.
-      const playFullAudio = () => {
-        if (!audio) { const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); return; }
-        stop();
-        const run = generation;
-        if (audio.error && sync?.dataset.audio) audio.src = sync.dataset.audio;
-        if (audio.readyState === 0) audio.addEventListener('loadedmetadata', () => { if (run === generation) audio.currentTime = 0; }, { once: true });
-        try { audio.currentTime = 0; } catch {}
-        this.dataset.playing = 'true';
-        status.textContent = 'Eco · Preparando audio DaveFX…';
-        const playback = audio.play();
-        closeMenu();
-        void playback.then(() => { if (run === generation) status.textContent = 'Eco · DaveFX'; }).catch(error => {
-          if (run === generation) { stop(); status.textContent = 'No se pudo iniciar el audio: ' + (error?.name || 'error de reproducción') + '. Pulsa Leer documento de nuevo.'; }
-        });
+        void audio.play().then(tick).catch(() => { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
       };
       const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
-        const fallback = () => { if (mode === 'all') { const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); } else speak(mode === 'from' ? following : selected, mode === 'loop'); };
-        if (mode === 'all') { playFullAudio(); return; }
-        if (!cues.length || !root.querySelector('.reading-fragment')) { fallback(); return; }
-        // La decoración del texto puede modificar un rango vivo mientras se carga el audio.
-        if (chosenHeading !== undefined) chosenRange = sectionRange(chosenHeading);
-        if (!chosenRange) { fallback(); return; }
+        if (mode === 'all') { speakPiper(0, cues.length - 1, false); return; }
+        if (!chosenRange) return;
         const indexes = [...root.querySelectorAll<HTMLElement>('.reading-fragment')].filter(part => {
           if (!chosenRange!.intersectsNode(part)) return false;
           const text = part.firstChild;
@@ -129,10 +95,10 @@
           if (text && chosenRange!.endContainer === text && chosenRange!.endOffset === 0) return false;
           return true;
         }).map(part => Number(part.dataset.readingIndex)).filter(Number.isFinite);
-        if (!indexes.length) { fallback(); return; }
+        if (!indexes.length) return;
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
-      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); if (usingDeviceVoice) { usingDeviceVoice = false; speechSynthesis.cancel(); } delete this.dataset.playing; syncWakeLock(); status.textContent = 'Lectura detenida'; };
+      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
       const sleepSelect = this.querySelector<HTMLSelectElement>('[data-sleep-select]');
       const sleepCustom = this.querySelector<HTMLElement>('[data-sleep-custom]');
       const sleepMinutes = this.querySelector<HTMLInputElement>('[data-sleep-minutes]');
@@ -176,10 +142,8 @@
         startSleep(sleepMinutes.valueAsNumber);
       });
       audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; });
-      audio?.addEventListener('playing', syncWakeLock);
-      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; syncWakeLock(); });
-      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; delete this.dataset.playing; syncWakeLock(); });
-      audio?.addEventListener('error', () => { if (this.dataset.playing) { delete this.dataset.playing; syncWakeLock(); status.textContent = 'Eco · No se pudo cargar la narración. Comprueba la conexión y vuelve a pulsar Leer documento.'; } });
+      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; });
+      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);
@@ -189,19 +153,17 @@
         
         stop();
         const run = generation;
-        usingDeviceVoice = true;
         const spoken: string = spokenReadingText(text);
         const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
         const next = (index: number) => {
           if (run !== generation) return;
-          if (index < 0 || index >= chunks.length) { usingDeviceVoice = false; syncWakeLock(); delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
+          if (index < 0 || index >= chunks.length) { delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
           const utterance = new SpeechSynthesisUtterance(chunks[index].trim());
           utterance.lang = 'es-ES';
           const voice = speechSynthesis.getVoices().find(v => v.lang === 'es-ES');
           if (voice) utterance.voice = voice;
-          utterance.onstart = syncWakeLock;
           utterance.onend = () => next(nextStudyChunk(index, chunks.length, loop));
-          utterance.onerror = () => { if (run === generation) { usingDeviceVoice = false; syncWakeLock(); delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
+          utterance.onerror = () => { if (run === generation) { delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
           speechSynthesis.speak(utterance);
         };
         this.dataset.playing = 'true';
@@ -216,7 +178,6 @@
         if (!selection?.rangeCount || selection.isCollapsed) { menu.hidden = true; return; }
         const range = selection.getRangeAt(0);
         if (!root.contains(range.startContainer) || !root.contains(range.endContainer)) { menu.hidden = true; return; }
-        chosenHeading = undefined;
         chosenRange = range.cloneRange();
         selected = studyRangeText(root, range);
         if (!selected) { menu.hidden = true; return; }
@@ -248,15 +209,15 @@
       const chooseSection = (heading: HTMLElement | null, anchor: HTMLElement) => {
         clearMark();
         sectionMenu = true;
-        chosenHeading = heading;
         chosenRange = sectionRange(heading);
         selected = studyRangeText(root, chosenRange);
         const suffix = chosenRange.cloneRange();
         suffix.setEnd(root, root.childNodes.length);
         following = studyRangeText(root, suffix);
-        // En iOS un rango nativo puede consumir el toque del menú. El rango lógico y
-        // el resaltado visual son suficientes para que todo el apartado esté seleccionado.
-        window.getSelection()?.removeAllRanges();
+        const selection = window.getSelection();
+        selection?.removeAllRanges();
+        selection?.addRange(chosenRange);
+        // Mantener la selección visible aunque el navegador móvil retire el rango nativo.
         const candidates = root.querySelectorAll<HTMLElement>('.reading-fragment');
         marked = [...(candidates.length ? candidates : root.querySelectorAll<HTMLElement>('h2,h3,h4,h5,h6,p,li'))].filter(node => chosenRange!.intersectsNode(node));
         marked.forEach(node => node.classList.add('eco-section-selected'));
@@ -347,7 +308,6 @@
   .eco-sleep [hidden] { display: none; }
   .eco-sleep select, .eco-sleep input { max-width: 10rem; background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .3rem; border-radius: .3rem; }
   .eco-sleep input { width: 5rem; }
-  [data-screen-status] {font-size:.78rem; color:var(--sl-color-gray-2)}
   .eco-sleep output { font-variant-numeric: tabular-nums; font-weight: 600; }
   .study-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
   .study-menu { position: fixed; z-index: 10000; background: var(--sl-color-bg); color: var(--sl-color-text); padding: .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: .5rem; box-shadow: 0 3px 12px #0004; }
@@ -360,7 +320,7 @@
   .eco-read-primary:hover { background: #12438d; }
   .eco-read-primary:focus-visible { outline: 3px solid var(--sl-color-text-accent); outline-offset: 3px; }
   @media (max-width: 40rem) { .eco-read-primary { flex: 1 1 100%; } }
-  .study-menu button { display: block; width: 100%; text-align: left; min-height: 44px; touch-action: manipulation; }
+  .study-menu button { display: block; width: 100%; text-align: left; }
   study-reader:is([data-playing],[data-audio-playing],[data-sleep-active]) .eco-dock {
     position: fixed; right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom));
     z-index: 40; max-width: calc(100vw - 1.5rem); margin: 0; padding: .5rem .65rem;
