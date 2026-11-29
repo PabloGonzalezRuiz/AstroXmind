@@ -182,7 +182,7 @@ const { sources = [], quizUrl } = Astro.props;
         catch{input.value=prompt;importStatus.textContent='Copia manualmente la solicitud del cuadro de texto.';}
       };
       get('[data-prompt]').addEventListener('click',()=>void makePrompt());
-      get('[data-regenerate]').addEventListener('click',()=>{const panel=this.querySelector('details.quiz-panel');if(panel)panel.open=true;void makePrompt(true);});
+      get('[data-regenerate]').addEventListener('click',()=>{const panel=this.querySelector<HTMLDetailsElement>('details.quiz-panel');if(panel)panel.open=true;void makePrompt(true);});
       refresh();
     }
   }
