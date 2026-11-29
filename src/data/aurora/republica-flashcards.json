@@ -1,0 +1,332 @@
+[
+  {
+    "id": "CARD-001",
+    "section": "1",
+    "question": "¿Cuándo comenzó el reinado de Alfonso XIII?",
+    "answer": "En 1902."
+  },
+  {
+    "id": "CARD-002",
+    "section": "1",
+    "question": "¿Qué dos partidos se alternaban en el poder y quiénes los representaban?",
+    "answer": "Partido Liberal, José Canalejas; Partido Conservador, Antonio Maura."
+  },
+  {
+    "id": "CARD-003",
+    "section": "1",
+    "question": "¿Cuáles eran los principales obstáculos del bipartidismo?",
+    "answer": "El caciquismo, la desigualdad en el servicio militar y el turnismo, que impedía la aparición de nuevas opciones políticas."
+  },
+  {
+    "id": "CARD-004",
+    "section": "1",
+    "question": "¿Qué era el caciquismo?",
+    "answer": "El control del voto de las clases bajas por una persona con gran poder local."
+  },
+  {
+    "id": "CARD-005",
+    "section": "1",
+    "question": "¿Por qué era impopular el servicio militar?",
+    "answer": "Los ricos podían librarse del servicio, mientras que los pobres no."
+  },
+  {
+    "id": "CARD-006",
+    "section": "1",
+    "question": "¿Qué grupos se oponían al sistema de la Restauración?",
+    "answer": "Republicanos, obreros organizados en movimientos socialistas, comunistas y anarquistas y nacionalismos como el PNV."
+  },
+  {
+    "id": "CARD-007",
+    "section": "1",
+    "question": "¿Cuáles fueron los tres grandes momentos de crisis anteriores a 1923?",
+    "answer": "La Semana Trágica de Barcelona (1909), las huelgas generales de 1917 y el aumento del malestar y la violencia entre 1919 y 1923."
+  },
+  {
+    "id": "CARD-008",
+    "section": "2",
+    "question": "¿Entre qué años se desarrolló la dictadura de Miguel Primo de Rivera?",
+    "answer": "De 1923 a 1930. El golpe de 1923 dio comienzo al régimen, que cayó tras la crisis económica de 1929."
+  },
+  {
+    "id": "CARD-009",
+    "section": "2",
+    "question": "¿Qué acontecimiento militar favoreció el golpe de 1923?",
+    "answer": "El Desastre de Annual, en Marruecos, con más de 10.000 soldados muertos según los apuntes."
+  },
+  {
+    "id": "CARD-010",
+    "section": "2",
+    "question": "¿Qué sectores apoyaron inicialmente a Primo de Rivera?",
+    "answer": "La alta burguesía y los políticos conservadores."
+  },
+  {
+    "id": "CARD-011",
+    "section": "2",
+    "question": "¿Qué libertades y derechos restringió su dictadura?",
+    "answer": "Suspendió la Constitución, prohibió partidos y sindicatos, limitó las libertades individuales y prohibió el uso público del vasco y el catalán."
+  },
+  {
+    "id": "CARD-012",
+    "section": "2",
+    "question": "¿Qué logros económicos y militares se destacan en los apuntes?",
+    "answer": "Un programa de obras públicas que reactivó la economía y el final de la guerra de Marruecos."
+  },
+  {
+    "id": "CARD-013",
+    "section": "2",
+    "question": "¿Qué provocó la caída de Primo de Rivera y quién lo sustituyó?",
+    "answer": "La crisis económica de 1929 debilitó la confianza en él. Lo sustituyó el general Berenguer."
+  },
+  {
+    "id": "CARD-014",
+    "section": "3",
+    "question": "¿En qué fechas tuvieron lugar las municipales y la proclamación de la Segunda República?",
+    "answer": "Elecciones municipales: 12 de abril de 1931. Proclamación de la República: 14 de abril de 1931."
+  },
+  {
+    "id": "CARD-015",
+    "section": "3",
+    "question": "¿Por qué la victoria republicana en las ciudades fue decisiva?",
+    "answer": "Aunque los monárquicos obtuvieron más concejales en conjunto, los republicanos ganaron en casi todas las capitales provinciales y se interpretó como rechazo a la monarquía."
+  },
+  {
+    "id": "CARD-016",
+    "section": "3",
+    "question": "¿Qué hizo Alfonso XIII tras las elecciones?",
+    "answer": "Abandonó España hacia el exilio."
+  },
+  {
+    "id": "CARD-017",
+    "section": "3",
+    "question": "¿Quién presidió el gobierno provisional y quiénes fueron después presidentes del Gobierno y de la República?",
+    "answer": "Niceto Alcalá Zamora encabezó el gobierno provisional y fue presidente de la República; Manuel Azaña presidió el Gobierno."
+  },
+  {
+    "id": "CARD-018",
+    "section": "3",
+    "question": "¿Cuáles eran los poderes del Estado según la Constitución de 1931?",
+    "answer": "Legislativo: Cortes. Ejecutivo: Consejo de Ministros y presidente de la República. Judicial: Tribunal Supremo."
+  },
+  {
+    "id": "CARD-019",
+    "section": "3",
+    "question": "¿Qué derechos y principios reconocía la Constitución republicana?",
+    "answer": "Sufragio universal masculino y femenino, Estado aconfesional, divorcio, matrimonio civil, igualdad ante la ley, educación pública y propiedad privada."
+  },
+  {
+    "id": "CARD-020",
+    "section": "3.1",
+    "question": "¿Entre qué años se desarrolló el Bienio Reformista?",
+    "answer": "Entre 1931 y 1933."
+  },
+  {
+    "id": "CARD-021",
+    "section": "3.1",
+    "question": "¿Qué problemas tenía la agricultura española?",
+    "answer": "Grandes latifundios sin cultivar, atraso de las técnicas agrícolas, salarios bajos y condiciones difíciles para los jornaleros."
+  },
+  {
+    "id": "CARD-022",
+    "section": "3.1",
+    "question": "¿En qué consistió la reforma agraria?",
+    "answer": "Expropiación y reparto de grandes latifundios, escuelas rurales y dotación de maquinaria. Se creó el Instituto de Reforma Agraria (IRA)."
+  },
+  {
+    "id": "CARD-023",
+    "section": "3.1",
+    "question": "¿Qué objetivo tenía la reforma militar?",
+    "answer": "Crear un ejército leal a la República."
+  },
+  {
+    "id": "CARD-024",
+    "section": "3.1",
+    "question": "¿Qué cambios se hicieron en la relación Iglesia-Estado y la organización territorial?",
+    "answer": "Separación Iglesia-Estado, prohibición de la enseñanza por órdenes religiosas y reconocimiento de nacionalidades históricas para impulsar autonomías."
+  },
+  {
+    "id": "CARD-025",
+    "section": "3.1",
+    "question": "¿En qué consistieron las reformas laborales y educativas?",
+    "answer": "Mejoras laborales y seguros sociales, nuevas escuelas públicas y docentes, y formación de maestros en laicidad y coeducación."
+  },
+  {
+    "id": "CARD-026",
+    "section": "3.1",
+    "question": "¿Qué sectores se opusieron al reformismo y por qué?",
+    "answer": "Iglesia, terratenientes, parte del ejército y monárquicos rechazaron las reformas; algunos campesinos y obreros se decepcionaron por su lentitud."
+  },
+  {
+    "id": "CARD-027",
+    "section": "3.1",
+    "question": "¿Qué fue la Sanjurjada?",
+    "answer": "El intento de golpe de Estado del general Sanjurjo en 1932."
+  },
+  {
+    "id": "CARD-028",
+    "section": "3.1",
+    "question": "¿Qué sucedió en Casas Viejas en 1933?",
+    "answer": "Una revuelta campesina en Cádiz que fue duramente reprimida y debilitó al Gobierno."
+  },
+  {
+    "id": "CARD-029",
+    "section": "3.2",
+    "question": "¿Qué partidos ganaron las elecciones de noviembre de 1933 y quiénes los dirigían?",
+    "answer": "La CEDA, encabezada por Gil Robles, y el Partido Radical, dirigido por Alejandro Lerroux."
+  },
+  {
+    "id": "CARD-030",
+    "section": "3.2",
+    "question": "¿Qué medidas tomó el Gobierno del Bienio Conservador respecto a las reformas anteriores?",
+    "answer": "Paralizó las reformas agraria y militar, modificó la política religiosa y amnistió a los participantes de la Sanjurjada."
+  },
+  {
+    "id": "CARD-031",
+    "section": "3.2",
+    "question": "¿Qué desencadenó las insurrecciones de octubre de 1934?",
+    "answer": "La entrada de ministros de la CEDA en el Gobierno, que provocó el rechazo de sindicatos de izquierda."
+  },
+  {
+    "id": "CARD-032",
+    "section": "3.2",
+    "question": "¿Qué ocurrió en Asturias en 1934?",
+    "answer": "Socialistas y comunistas declararon una revolución social, que fue reprimida."
+  },
+  {
+    "id": "CARD-033",
+    "section": "3.2",
+    "question": "¿Qué ocurrió en Cataluña en octubre de 1934?",
+    "answer": "Se proclamó el Estado catalán dentro de una República federal española. La acción fue reprimida, se suspendió el Estatuto y se detuvo a Lluís Companys."
+  },
+  {
+    "id": "CARD-034",
+    "section": "3.3",
+    "question": "¿Por qué se convocaron elecciones en febrero de 1936?",
+    "answer": "Por los desacuerdos entre socios del Gobierno y la implicación de ministros en casos de corrupción."
+  },
+  {
+    "id": "CARD-035",
+    "section": "3.3",
+    "question": "¿Qué era el Frente Popular y cuándo ganó las elecciones?",
+    "answer": "Una coalición de partidos de izquierda que ganó las elecciones de febrero de 1936."
+  },
+  {
+    "id": "CARD-036",
+    "section": "3.3",
+    "question": "¿Quiénes fueron presidentes de la República y del Gobierno en 1936?",
+    "answer": "Manuel Azaña, presidente de la República, y Santiago Casares Quiroga, presidente del Gobierno."
+  },
+  {
+    "id": "CARD-037",
+    "section": "3.3",
+    "question": "¿Qué cuatro objetivos tenía el Gobierno del Frente Popular?",
+    "answer": "Retomar las reformas del primer bienio, amnistiar a condenados de 1934, reinstaurar la Generalitat y preparar estatutos vasco y gallego, y alejar de Madrid a militares sospechosos de deslealtad."
+  },
+  {
+    "id": "CARD-038",
+    "section": "3.3",
+    "question": "¿Por qué se considera inestable la última etapa de la República?",
+    "answer": "La polarización social enfrentó a sectores conservadores contrarios a las reformas y radicales de izquierda que buscaban una revolución social."
+  },
+  {
+    "id": "CARD-039",
+    "section": "4.1",
+    "question": "¿Entre qué fechas se desarrolló la Guerra Civil Española?",
+    "answer": "Desde julio de 1936 hasta abril de 1939."
+  },
+  {
+    "id": "CARD-040",
+    "section": "4.1",
+    "question": "¿Por qué el golpe de julio de 1936 desencadenó una guerra civil?",
+    "answer": "Porque no triunfó en todo el territorio y el país quedó dividido entre dos bandos."
+  },
+  {
+    "id": "CARD-041",
+    "section": "4.1",
+    "question": "¿Qué objetivos políticos perseguía el bando sublevado?",
+    "answer": "Organizar un nuevo Estado autoritario, suprimir partidos y sindicatos salvo la organización única, y anular los derechos republicanos."
+  },
+  {
+    "id": "CARD-042",
+    "section": "4.1",
+    "question": "¿Dónde se estableció la Junta de Defensa Nacional y a quién nombró máximo dirigente?",
+    "answer": "En Burgos. Nombró a Francisco Franco generalísimo y jefe del Estado."
+  },
+  {
+    "id": "CARD-043",
+    "section": "4.1",
+    "question": "¿Qué países apoyaron al bando sublevado?",
+    "answer": "Alemania e Italia."
+  },
+  {
+    "id": "CARD-044",
+    "section": "4.1",
+    "question": "¿Qué grupos integraron el bando republicano?",
+    "answer": "Republicanos moderados, nacionalistas de izquierda, comunistas, socialistas y anarquistas."
+  },
+  {
+    "id": "CARD-045",
+    "section": "4.1",
+    "question": "¿Qué división política existía dentro del bando republicano?",
+    "answer": "Los moderados buscaban salvar la República y los más radicales querían aprovechar la guerra para una revolución social."
+  },
+  {
+    "id": "CARD-046",
+    "section": "4.1",
+    "question": "¿Quién presidió el Gobierno republicano en otoño de 1936 y con qué objetivo?",
+    "answer": "Largo Caballero, que intentó controlar el radicalismo y mantener la legalidad constitucional."
+  },
+  {
+    "id": "CARD-047",
+    "section": "4.1",
+    "question": "¿Qué apoyo internacional recibió el bando republicano?",
+    "answer": "La URSS y las Brigadas Internacionales, grupos de voluntarios de otros países."
+  },
+  {
+    "id": "CARD-048",
+    "section": "4.2",
+    "question": "¿Qué cuatro episodios trágicos destaca el tema?",
+    "answer": "La matanza de Badajoz, el bombardeo de Guernica, la Desbandá y la matanza de Paracuellos."
+  },
+  {
+    "id": "CARD-049",
+    "section": "4.2",
+    "question": "¿Qué ocurrió en Badajoz en agosto de 1936?",
+    "answer": "Tras la toma de la ciudad por tropas sublevadas se produjo una grave represión contra civiles y milicianos republicanos."
+  },
+  {
+    "id": "CARD-050",
+    "section": "4.2",
+    "question": "¿Qué ocurrió en Guernica y por qué se convirtió en un símbolo?",
+    "answer": "Fue bombardeada por la Legión Cóndor alemana, causando destrucción y muertes civiles. Picasso convirtió el episodio en símbolo del horror de la guerra."
+  },
+  {
+    "id": "CARD-051",
+    "section": "4.2",
+    "question": "¿Qué fue la Desbandá?",
+    "answer": "La huida de miles de civiles desde Málaga hacia Almería, durante la cual se produjeron ataques y numerosas víctimas."
+  },
+  {
+    "id": "CARD-052",
+    "section": "4.2",
+    "question": "¿Qué sucedió en Paracuellos del Jarama?",
+    "answer": "Durante los primeros meses de la guerra se ejecutó a prisioneros del bando sublevado."
+  },
+  {
+    "id": "CARD-053",
+    "section": "4.2",
+    "question": "¿Cuáles fueron las consecuencias políticas de la Guerra Civil?",
+    "answer": "Destrucción de la democracia, instauración de la dictadura franquista y represión y pérdida de libertades."
+  },
+  {
+    "id": "CARD-054",
+    "section": "4.2",
+    "question": "¿Cuáles fueron las consecuencias económicas?",
+    "answer": "Empobrecimiento, destrucción de infraestructuras, fábricas, viviendas y campos, hambre, escasez y aislamiento internacional."
+  },
+  {
+    "id": "CARD-055",
+    "section": "4.2",
+    "question": "¿Cuáles fueron las consecuencias demográficas y sociales?",
+    "answer": "Muertes, exilio —especialmente a Francia y México— y pérdida de población joven; división social, miedo, represión y trauma transmitido entre generaciones."
+  }
+]
