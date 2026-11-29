@@ -214,3 +214,12 @@ test('Eco: una solicitud de pantalla tardía se libera si la lectura ya terminó
   const states=[];await createStudyWakeLock(undefined,state=>states.push(state)).sync(true);
   assert.equal(states.at(-1),'unavailable');
 });
+
+test('Eco: la lectura completa usa el elemento de audio sin esperar las marcas y el bloqueo llega tras playing', () => {
+  const reader=readFileSync('src/components/navigation/StudyReader.astro','utf8');
+  assert.match(reader,/if \(mode === 'all'\) \{ playFullAudio\(\); return; \}/);
+  assert.match(reader,/const playFullAudio = \(\) => \{[\s\S]*?const playback = audio\.play\(\)/);
+  assert.match(reader,/addEventListener\('playing', syncWakeLock\)/);
+  const sync=readFileSync('src/components/navigation/ReadingSync.astro','utf8');
+  assert.match(sync,/if \(!audio\.paused && !audio\.ended\) \{ this\.dataset\.started = 'true'; tick\(\); \}/);
+});
