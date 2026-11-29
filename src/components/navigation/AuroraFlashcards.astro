@@ -1,0 +1,102 @@
+---
+const { sources = [] } = Astro.props;
+---
+<aurora-flashcards data-sources={JSON.stringify(sources)}>
+  <section class="card-controls">
+    <label>Apuntes <select data-card-doc></select></label>
+    <label>Apartado <select data-card-section><option value="">Todos</option></select></label>
+    <label>Orden <select data-card-order><option value="random">Aleatorio</option><option value="ordered">Por orden de los apuntes</option></select></label>
+    <button data-card-start>Empezar repaso</button>
+    <p data-card-info role="status"></p>
+  </section>
+  <section data-card-session hidden>
+    <p data-card-progress aria-live="polite"></p>
+    <button class="flashcard" data-card-flip aria-expanded="false">
+      <span data-card-question></span>
+      <span class="hint" data-card-hint>Toca para ver la respuesta</span>
+      <span class="answer" data-card-answer hidden></span>
+    </button>
+    <p><a data-card-source href="#">Consultar apuntes</a></p>
+    <div class="card-buttons">
+      <button data-card-prev>← Anterior</button><button data-card-next>Siguiente →</button>
+    </div>
+    <p data-card-end role="status" hidden>Has terminado el repaso. Puedes volver a empezar o elegir otro apartado.</p>
+  </section>
+  <details class="card-controls">
+    <summary>Importar tarjetas para otros apuntes</summary>
+    <p>Genera tarjetas abiertas con una IA y pega el banco JSON. Se guardará localmente en este navegador.</p>
+    <button data-card-prompt>Copiar solicitud para crear tarjetas</button>
+    <label>Banco JSON <textarea data-card-json rows="5"></textarea></label>
+    <button data-card-import>Importar tarjetas</button><p data-card-status role="status"></p>
+  </details>
+</aurora-flashcards>
+<script>
+  import initial from '../../data/aurora/republica-flashcards.json';
+  type Card={id:string;section:string;question:string;answer:string};
+  type Source={id:string;title:string;url:string;text:string};
+  class AuroraFlashcards extends HTMLElement {
+    connectedCallback(){
+      if(this.dataset.initialized)return;this.dataset.initialized='true';
+      const sources:Source[]=JSON.parse(this.dataset.sources||'[]');
+      const get=<T extends HTMLElement=HTMLElement,>(s:string)=>this.querySelector<T>(s)!;
+      const doc=get<HTMLSelectElement>('[data-card-doc]'),section=get<HTMLSelectElement>('[data-card-section]'),order=get<HTMLSelectElement>('[data-card-order]');
+      const session=get('[data-card-session]'), flip=get<HTMLButtonElement>('[data-card-flip]'),answer=get('[data-card-answer]'),hint=get('[data-card-hint]');
+      const prev=get<HTMLButtonElement>('[data-card-prev]'), next=get<HTMLButtonElement>('[data-card-next]');
+      const source=()=>sources.find(s=>s.id===doc.value);
+      const label=(s:string)=>{
+        for(const m of (source()?.text||'').matchAll(/^#{1,6}[ \t]+(\d+(?:\.\d+)*)\.?[ \t]+(.+?)[ \t]*$/gm)) if(m[1]===s)return s+'. '+m[2].trim();
+        return 'Apartado '+s;
+      };
+      const valid=(v:unknown):v is Card[]=>Array.isArray(v)&&v.length>0&&v.length<=1000&&new Set(v.map(c=>c?.id)).size===v.length&&v.every(c=>c&&['id','section','question','answer'].every(k=>typeof c[k]==='string'&&c[k].trim()));
+      const key=()=> 'astroxmind:aurora:flashcards:'+doc.value;
+      for(const s of sources)doc.add(new Option(s.title,s.id));
+      const requested=new URLSearchParams(location.search).get('doc');
+      if(requested&&sources.some(s=>s.id===requested))doc.value=requested;else if(sources.some(s=>s.id==='doc-000013'))doc.value='doc-000013';
+      let bank:Card[]=[],run:Card[]=[],index=0,revealed=false;
+      const refresh=()=>{
+        bank=doc.value==='doc-000013'?initial:[];
+        try{const value=JSON.parse(localStorage.getItem(key())||'null');if(valid(value))bank=value;}catch{}
+        section.replaceChildren(new Option('Todos',''));
+        for(const s of [...new Set(bank.map(c=>c.section))].sort((a,b)=>a.localeCompare(b,'es',{numeric:true})))section.add(new Option(label(s),s));
+        get('[data-card-info]').textContent=bank.length+' tarjetas disponibles.';
+        get<HTMLButtonElement>('[data-card-start]').disabled=!bank.length;session.hidden=true;
+      };
+      const render=()=>{
+        const card=run[index];revealed=false;answer.hidden=true;flip.setAttribute('aria-expanded','false');
+        get('[data-card-progress]').textContent='Tarjeta '+(index+1)+' de '+run.length+' · '+label(card.section);
+        get('[data-card-question]').textContent=card.question;answer.textContent=card.answer;hint.textContent='Toca para ver la respuesta';
+        prev.disabled=index===0;next.textContent=index===run.length-1?'Finalizar repaso':'Siguiente →';
+        const link=get<HTMLAnchorElement>('[data-card-source]');link.href=source()?.url||'#';link.textContent='Consultar apuntes · '+label(card.section);
+        get('[data-card-end]').hidden=true;flip.hidden=false;
+      };
+      get('[data-card-start]').addEventListener('click',()=>{
+        run=bank.filter(c=>!section.value||c.section===section.value);
+        if(order.value==='random'){for(let i=run.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[run[i],run[j]]=[run[j],run[i]];}}
+        if(!run.length)return;index=0;session.hidden=false;render();
+      });
+      flip.addEventListener('click',()=>{revealed=!revealed;answer.hidden=!revealed;hint.textContent=revealed?'Toca para ocultar la respuesta':'Toca para ver la respuesta';flip.setAttribute('aria-expanded',String(revealed));});
+      prev.addEventListener('click',()=>{if(index>0){index--;render();}});
+      next.addEventListener('click',()=>{if(index+1<run.length){index++;render();}else{flip.hidden=true;get('[data-card-end]').hidden=false;}});
+      doc.addEventListener('change',refresh);section.addEventListener('change',()=>{session.hidden=true;});
+      const input=get<HTMLTextAreaElement>('[data-card-json]'),status=get('[data-card-status]');
+      get('[data-card-import]').addEventListener('click',()=>{try{const v=JSON.parse(input.value);if(!valid(v))throw new Error('Formato incorrecto. Cada tarjeta necesita id único, section, question y answer.');if(!doc.value)throw new Error('Selecciona unos apuntes.');if(bank.length&&!confirm('¿Sustituir las tarjetas actuales?'))return;localStorage.setItem(key(),JSON.stringify(v));refresh();status.textContent='Tarjetas importadas: '+v.length;}catch(e){status.textContent=e instanceof Error?e.message:'No se pudieron importar.';}});
+      get('[data-card-prompt]').addEventListener('click',async()=>{const s=source();if(!s)return;const text='Genera 50 tarjetas de repaso para una alumna de 4º ESO, a partir de estos apuntes. Devuelve un array JSON con objetos {id,section,question,answer}, id único, pregunta abierta breve y respuesta modelo fiel al temario. No inventes datos.\n'+s.text;try{await navigator.clipboard.writeText(text);status.textContent='Solicitud copiada. Pégala en tu IA.';}catch{input.value=text;status.textContent='Copia la solicitud manualmente.';}});
+      refresh();
+    }
+  }
+  if(!customElements.get('aurora-flashcards'))customElements.define('aurora-flashcards',AuroraFlashcards);
+</script>
+<style>
+  aurora-flashcards{display:block;max-width:48rem;margin-block:1rem}
+  [hidden]{display:none!important}
+  .card-controls,section{border:1px solid var(--sl-color-gray-5);border-radius:.6rem;padding:1rem;margin-bottom:1rem}
+  label{display:block;margin-bottom:.65rem;font-weight:600}
+  select,textarea,button{font:inherit;color:var(--sl-color-text);background:var(--sl-color-bg);border:1px solid var(--sl-color-gray-4);border-radius:.4rem;padding:.55rem;max-width:100%}
+  select,textarea{display:block;width:100%}
+  button{min-height:44px;cursor:pointer}
+  [data-card-start]{background:#1756b5;color:white;font-weight:700}
+  .flashcard{display:flex;width:100%;min-height:12rem;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1.25rem;text-align:center;font-size:1.15rem;font-weight:650;background:var(--sl-color-bg-nav);border:2px solid var(--sl-color-text-accent)}
+  .hint{font-size:.85rem;font-weight:400;color:var(--sl-color-gray-2)}
+  .answer{display:block;border-top:1px solid var(--sl-color-gray-4);padding-top:1rem;font-weight:400;font-size:1rem;white-space:pre-line}
+  .card-buttons{display:flex;justify-content:space-between;gap:.5rem}
+</style>
