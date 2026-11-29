@@ -71,6 +71,28 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
           audio.currentTime = cues[i].start + 0.001;
           update(true);
         };
+        // Android: anunciar el MP3 al reproductor del sistema sin alterar play()/pause().
+        // Safari y el resto de navegadores conservan su comportamiento actual.
+        if (/Android/i.test(navigator.userAgent) && 'mediaSession' in navigator && typeof MediaMetadata !== 'undefined') {
+          const session = navigator.mediaSession;
+          const updateMediaSession = (state: MediaSessionPlaybackState) => {
+            try {
+              if (state === 'playing') {
+                session.metadata = new MediaMetadata({
+                  title: document.querySelector('h1')?.textContent?.trim() || 'Lectura del documento',
+                  artist: 'Eco · AstroXmind',
+                  album: 'Narración de los apuntes',
+                });
+              }
+              session.playbackState = state;
+            } catch {
+              // Una API multimedia no disponible nunca debe impedir reproducir el MP3.
+            }
+          };
+          audio.addEventListener('play', () => updateMediaSession('playing'));
+          audio.addEventListener('pause', () => updateMediaSession('paused'));
+          audio.addEventListener('ended', () => updateMediaSession('none'));
+        }
         let frame = 0;
         const tick = () => { update(); if (!audio.paused && !audio.ended) frame = requestAnimationFrame(tick); };
         audio.addEventListener('play', () => { this.dataset.started = 'true'; cancelAnimationFrame(frame); tick(); });
