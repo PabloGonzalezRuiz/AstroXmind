@@ -1,5 +1,14 @@
 # Reanudar AstroXmind
 
+## Aurora · AURORA-11 · Preguntas online y plataforma de estudio (29-11-2026)
+
+- Banco inicial de 100 preguntas de Historia, cuatro opciones, respuesta correcta, explicación y apartado de referencia. Interfaz móvil reutilizable: selección por documento, apartado y cantidad, opciones y preguntas aleatorias, corrección, resultado sobre 10, revisión y repetición de falladas.
+- Historial local por documento (hasta 200 intentos, sin envío a terceros); la renovación del banco no borra sus notas.
+- «Generar otras 100» prepara una solicitud para IA que excluye las preguntas actuales. Se importa el JSON validado, con confirmación antes de sustituir el banco. No hay llamadas directas a IA ni claves de API en el cliente.
+- Acceso desde el listado de documentos de Aurora y desde los propios apuntes; nuevo nodo Preguntas online.
+- Futuro AURORA-12: canal de importación de PDF/fotografías privado, OCR/visión, transcripción con revisión humana, identificación de colores/subrayados/anotaciones personales, estructura y marcas reutilizables, síntesis Eco, generación validada de bancos y publicación controlada. El proveedor de IA y almacenamiento privado deben configurarse explícitamente; no subir originales a la wiki pública ni automatizar publicación sin revisión.
+- Aceptación pendiente: realizar un examen completo en iPhone y validar notas/historial y renovación con un JSON diferente. No modifica el audio ni datos TAI.
+
 ## Eco · AURORA-10 · Acción de lectura principal
 
 «Leer documento» se destaca con botón azul de alto contraste, icono de reproducción accesible y tamaño táctil ampliado. En móvil ocupa el ancho de la fila. Conserva todas las acciones de Eco y la voz DaveFX; sin cambios de lógica ni datos. Pendiente aceptación visual de Pablo.
