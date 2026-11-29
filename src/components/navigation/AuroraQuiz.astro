@@ -113,6 +113,11 @@ const { sources = [], quizUrl } = Astro.props;
             get('[data-explanation]').textContent=(item.i===q.correct?'¡Correcto! ':'Incorrecto. Respuesta correcta: '+q.options[q.correct]+'. ')+q.explanation;
             const link=get<HTMLAnchorElement>('[data-source]');link.href=source()?.url||'#';link.textContent='Consultar apuntes · '+sectionLabel(q.section);
             feedback.hidden=false;next.hidden=false;next.textContent=index===run.length-1?'Ver resultado':'Siguiente pregunta';
+            requestAnimationFrame(()=>{
+              if(next.hidden||!next.getClientRects().length)return;
+              const viewportBottom=window.visualViewport ? window.visualViewport.height+window.visualViewport.offsetTop : window.innerHeight;
+              if(next.getBoundingClientRect().bottom>viewportBottom-16) next.scrollIntoView({block:'end',inline:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+            });
           });
           options.append(button);
         }
@@ -170,6 +175,7 @@ const { sources = [], quizUrl } = Astro.props;
   textarea {width:100%}
   button {font:inherit;padding:.65rem .85rem;border:1px solid var(--sl-color-gray-4);border-radius:.4rem;cursor:pointer;background:var(--sl-color-bg);color:var(--sl-color-text);min-height:44px}
   button:disabled {cursor:default}
+  [data-next] {scroll-margin-bottom:max(1rem,env(safe-area-inset-bottom))}
   [data-start],[data-next] {background:#1756b5;color:white;border-color:#1756b5;font-weight:700}
   .actions {display:flex;gap:.5rem;flex-wrap:wrap}
   .options {display:grid;gap:.5rem;margin-block:1rem}
