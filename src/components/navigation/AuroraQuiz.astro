@@ -15,7 +15,8 @@ const { sources = [], quizUrl } = Astro.props;
     <div data-feedback aria-live="polite" hidden><p data-explanation></p><a data-source>Volver a los apuntes del apartado</a></div>
     <button data-next hidden>Siguiente pregunta</button>
   </section>
-  <section class="quiz-panel" data-result hidden><h2>Resultado</h2><p data-score></p></section>
+  <section class="quiz-panel" data-result hidden><h2>Resultado</h2><p data-score></p><ol data-review></ol><button data-regenerate>Generar otras 100</button></section>
+  <section class="quiz-panel"><h2>Historial de resultados</h2><p>Guardado en este dispositivo, por asignatura.</p><ol data-history></ol></section>
   <details class="quiz-panel">
     <summary>Generar o importar preguntas de otros apuntes</summary>
     <p>Elige un documento y copia la solicitud para que una IA genere preguntas. Después importa su JSON. Los bancos importados se guardan en este navegador.</p>
@@ -56,7 +57,15 @@ const { sources = [], quizUrl } = Astro.props;
       const info=get('[data-info]'), exam=get('[data-exam]'), result=get('[data-result]'), feedback=get('[data-feedback]');
       const options=get('[data-options]'), next=get<HTMLButtonElement>('[data-next]'), retry=get<HTMLButtonElement>('[data-retry]');
       const source=()=>sources.find(s=>s.id===doc.value);
-      let bank:Question[]=[], run:Question[]=[], failed:Question[]=[], index=0, correct=0, answered=false;
+      let bank:Question[]=[], run:Question[]=[], failed:Question[]=[], answers:number[]=[], index=0, correct=0, answered=false;
+      type Attempt = {date:string; section:string; correct:number; total:number};
+      let attempts:Attempt[]=[];
+      const historyKey=()=>key()+':results';
+      const renderHistory=()=>{
+        const list=get('[data-history]');list.replaceChildren();
+        for(const a of attempts){const li=document.createElement('li');li.textContent=new Date(a.date).toLocaleString('es-ES')+' · '+a.section+' · '+a.correct+'/'+a.total+' · Nota '+(10*a.correct/a.total).toFixed(1)+'/10';list.append(li);}
+        if(!attempts.length){const li=document.createElement('li');li.textContent='Todavía no hay resultados.';list.append(li);}
+      };
       for(const s of sources) doc.add(new Option(s.title,s.id));
       const requested=new URLSearchParams(location.search).get('doc');
       if(requested && sources.some(s=>s.id===requested)) doc.value=requested;
@@ -70,10 +79,11 @@ const { sources = [], quizUrl } = Astro.props;
         info.textContent=bank.length+' preguntas disponibles en este documento.';
         get<HTMLButtonElement>('[data-start]').disabled=!bank.length;
         retry.hidden=true; exam.hidden=true; result.hidden=true; failed=[];
+        attempts=[];try {const value=JSON.parse(localStorage.getItem(historyKey())||'[]');if(Array.isArray(value))attempts=value.filter(a=>a&&typeof a.date==='string'&&typeof a.section==='string'&&Number.isFinite(a.correct)&&a.total>0);}catch{} renderHistory();
       };
       const begin=(pool:Question[])=>{
         if(!pool.length){info.textContent='No hay preguntas en ese apartado.';return;}
-        run=shuffled(pool).slice(0,Number(count.value)); index=0;correct=0;failed=[];
+        run=shuffled(pool).slice(0,Number(count.value)); index=0;correct=0;failed=[];answers=[];
         result.hidden=true;exam.hidden=false;retry.hidden=true;render();
       };
       const render=()=>{
@@ -84,7 +94,7 @@ const { sources = [], quizUrl } = Astro.props;
         for(const item of shuffled(q.options.map((text,i)=>({text,i})))){
           const button=document.createElement('button');button.type='button';button.textContent=item.text;
           button.addEventListener('click',()=>{
-            if(answered)return;answered=true;
+            if(answered)return;answered=true;answers.push(item.i);
             if(item.i===q.correct)correct++;else failed.push(q);
             button.dataset.answer=item.i===q.correct?'correct':'wrong';
             for(const b of options.querySelectorAll<HTMLButtonElement>('button')){b.disabled=true;if(b.textContent===q.options[q.correct])b.dataset.answer='correct';}
@@ -99,7 +109,11 @@ const { sources = [], quizUrl } = Astro.props;
         if(!answered)return;
         if(++index<run.length){render();return;}
         exam.hidden=true;result.hidden=false;retry.hidden=!failed.length;
-        get('[data-score]').textContent=correct+' de '+run.length+' correctas · '+Math.round(correct/run.length*100)+' %. '+failed.length+' falladas.';
+        get('[data-score]').textContent=correct+' de '+run.length+' correctas · Nota '+(10*correct/run.length).toFixed(1)+'/10 · '+failed.length+' falladas.';
+        const review=get('[data-review]');review.replaceChildren();
+        run.forEach((q,i)=>{const li=document.createElement('li');li.textContent=(answers[i]===q.correct?'✓ ':'✗ ')+q.question+' — Tu respuesta: '+q.options[answers[i]]+'; correcta: '+q.options[q.correct]+'. '+q.explanation;review.append(li);});
+        attempts.unshift({date:new Date().toISOString(),section:section.value||'Todos',correct,total:run.length});attempts=attempts.slice(0,200);
+        try{localStorage.setItem(historyKey(),JSON.stringify(attempts));}catch{}renderHistory();
       });
       doc.addEventListener('change',refresh);
       get('[data-start]').addEventListener('click',()=>begin(bank.filter(q=>!section.value||q.section===section.value)));
@@ -115,15 +129,18 @@ const { sources = [], quizUrl } = Astro.props;
           const value:unknown=JSON.parse(input.value);
           if(!validBank(value))throw new Error('Formato incorrecto: cada pregunta necesita identificador único, apartado, cuatro opciones distintas, índice correcto de 0 a 3 y explicación.');
           if(!doc.value)throw new Error('Selecciona unos apuntes.');
+          if(bank.length&&!window.confirm('¿Sustituir el banco actual por el nuevo? Se conservará el historial de notas.'))return;
           localStorage.setItem(key(),JSON.stringify(value));refresh();importStatus.textContent='Banco importado: '+value.length+' preguntas.';
         }catch(error){importStatus.textContent=error instanceof Error?error.message:'No se pudo importar.';}
       });
-      get('[data-prompt]').addEventListener('click',async()=>{
+      const makePrompt=async(regenerate=false)=>{
         const s=source();if(!s){importStatus.textContent='Selecciona unos apuntes.';return;}
-        const prompt='Genera '+count.value+' preguntas tipo test en español para 4º ESO, únicamente a partir de estos apuntes. '+(section.value?'Limítate al apartado '+section.value+'. ':'')+'Devuelve solo un array JSON, con objetos {id,section,question,options,correct,explanation}. Cada id único; options: cuatro textos diferentes; correct: índice 0-3; explicación breve y fiel al documento. No inventes datos. Apuntes:\n'+s.text;
+        const prompt='Genera '+(regenerate?100:count.value)+' preguntas tipo test en español para 4º ESO, únicamente a partir de estos apuntes. '+(section.value?'Limítate al apartado '+section.value+'. ':'')+(regenerate?'No repitas las siguientes preguntas: '+bank.map(q=>q.question).join(' | ')+'. ':'')+'Devuelve solo un array JSON, con objetos {id,section,question,options,correct,explanation}. Cada id único; options: cuatro textos diferentes; correct: índice 0-3; explicación breve y fiel al documento. No inventes datos. Apuntes:\n'+s.text;
         try{await navigator.clipboard.writeText(prompt);importStatus.textContent='Solicitud copiada. Pégala en tu IA y después importa su JSON.';}
         catch{input.value=prompt;importStatus.textContent='Copia manualmente la solicitud del cuadro de texto.';}
-      });
+      };
+      get('[data-prompt]').addEventListener('click',()=>void makePrompt());
+      get('[data-regenerate]').addEventListener('click',()=>{const panel=this.querySelector('details');if(panel)panel.open=true;void makePrompt(true);});
       refresh();
     }
   }
