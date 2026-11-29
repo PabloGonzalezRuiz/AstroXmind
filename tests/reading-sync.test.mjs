@@ -142,3 +142,20 @@ test('Eco: la vigilancia del límite no depende exclusivamente de la animación 
   assert.match(reader, /addEventListener\('visibilitychange', \(\) => audioBoundary\?\.\(\)\)/);
   assert.match(reader, /generation\+\+; pendingHeading = undefined; stopAudio\(\)/);
 });
+
+test('Aurora: cien preguntas válidas y acceso al test desde los apuntes', () => {
+  const bank = JSON.parse(readFileSync('src/data/aurora/republica-quiz.json','utf8'));
+  assert.equal(bank.length,100);
+  assert.equal(new Set(bank.map(q=>q.id)).size,100);
+  assert.equal(new Set(bank.map(q=>q.question)).size,100);
+  for(const q of bank){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.correct>=0&&q.correct<4);assert.ok(q.explanation&&q.section);}
+  const doc = new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
+  const index = new JSDOM(readFileSync('dist/aurora/index.html','utf8')).window.document;
+  for(const page of [doc,index]) assert.ok(page.querySelector('a.aurora-test-link[href*="preguntas-online/?doc=doc-000013"]'));
+  const quiz = new JSDOM(readFileSync('dist/aurora/preguntas-online/index.html','utf8')).window.document;
+  const root=quiz.querySelector('aurora-quiz');
+  assert.ok(root);
+  assert.equal(JSON.parse(root.dataset.sources).find(s=>s.id==='doc-000013').title,'Apuntes República y Guerra Civil.');
+  for(const attr of ['data-start','data-history','data-review','data-regenerate','data-import','data-retry']) assert.ok(root.querySelector('['+attr+']'));
+  assert.equal(quiz.querySelector('study-reader'),null);
+});

@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "HIS-001",
+    "section": "1",
+    "question": "¿En qué año comenzó el reinado de Alfonso XIII?",
+    "options": [
+      "1902",
+      "1909",
+      "1917",
+      "1923"
+    ],
+    "correct": 0,
+    "explanation": "El reinado efectivo comenzó en 1902."
+  },
+  {
+    "id": "HIS-002",
+    "section": "1",
+    "question": "¿Qué dos partidos se alternaban en el poder?",
+    "options": [
+      "Liberal y Conservador",
+      "CEDA y Radical",
+      "PSOE y PNV",
+      "Falange y CNT"
+    ],
+    "correct": 0,
+    "explanation": "La Restauración se basaba en el turnismo liberal-conservador."
+  },
+  {
+    "id": "HIS-003",
+    "section": "1",
+    "question": "¿Quién representaba al Partido Liberal en los apuntes?",
+    "options": [
+      "José Canalejas",
+      "Antonio Maura",
+      "Gil Robles",
+      "Alejandro Lerroux"
+    ],
+    "correct": 0,
+    "explanation": "Canalejas era liberal; Maura, conservador."
+  },
+  {
+    "id": "HIS-004",
+    "section": "1",
+    "question": "¿Qué era el caciquismo?",
+    "options": [
+      "Control local del voto por personas poderosas",
+      "Sufragio femenino",
+      "Reforma agraria",
+      "Elección directa del rey"
+    ],
+    "correct": 0,
+    "explanation": "Los caciques influían en los votos de su territorio."
+  },
+  {
+    "id": "HIS-005",
+    "section": "1",
+    "question": "¿Qué desigualdad provocaba el servicio militar?",
+    "options": [
+      "Los ricos podían librarse y los pobres no",
+      "Solo los ricos servían",
+      "Solo las mujeres servían",
+      "Todos tenían idénticas condiciones"
+    ],
+    "correct": 0,
+    "explanation": "La posibilidad de evitar el servicio favorecía a los ricos."
+  },
+  {
+    "id": "HIS-006",
+    "section": "1",
+    "question": "¿Por qué se criticaba el turnismo?",
+    "options": [
+      "Impedía que prosperaran nuevas opciones políticas",
+      "Eliminaba los impuestos",
+      "Daba autonomía a todas las regiones",
+      "Obligaba a votar a las mujeres"
+    ],
+    "correct": 0,
+    "explanation": "El poder alternaba entre dos partidos establecidos."
+  },
+  {
+    "id": "HIS-007",
+    "section": "1",
+    "question": "¿Qué ideologías crecieron entre los obreros?",
+    "options": [
+      "Socialismo, comunismo y anarquismo",
+      "Monarquismo y absolutismo",
+      "Liberalismo y conservadurismo exclusivamente",
+      "Fascismo y carlismo exclusivamente"
+    ],
+    "correct": 0,
+    "explanation": "Las tres ideologías de izquierda ganaron fuerza obrera."
+  },
+  {
+    "id": "HIS-008",
+    "section": "1",
+    "question": "¿Qué partido nacionalista se menciona?",
+    "options": [
+      "PNV",
+      "CEDA",
+      "IRA",
+      "UGT"
+    ],
+    "correct": 0,
+    "explanation": "El PNV aparece entre los nacionalismos."
+  },
+  {
+    "id": "HIS-009",
+    "section": "1",
+    "question": "¿Qué ocurrió en Barcelona en 1909?",
+    "options": [
+      "Semana Trágica",
+      "Sanjurjada",
+      "Proclamación republicana",
+      "Frente Popular"
+    ],
+    "correct": 0,
+    "explanation": "Las protestas respondían al reclutamiento para Marruecos."
+  },
+  {
+    "id": "HIS-010",
+    "section": "1",
+    "question": "¿Qué sucedió en 1917?",
+    "options": [
+      "Huelgas generales de obreros",
+      "Fin de la Guerra Civil",
+      "Elecciones municipales republicanas",
+      "Golpe de Primo de Rivera"
+    ],
+    "correct": 0,
+    "explanation": "La crisis de 1917 incluyó huelgas generales."
+  },
+  {
+    "id": "HIS-011",
+    "section": "1",
+    "question": "¿Qué caracterizó el periodo 1919-1923?",
+    "options": [
+      "Aumento del malestar y la violencia social",
+      "Estabilidad política completa",
+      "Final de la dictadura franquista",
+      "Implantación del sufragio femenino"
+    ],
+    "correct": 0,
+    "explanation": "El malestar se agravó hasta 1923."
+  },
+  {
+    "id": "HIS-012",
+    "section": "1",
+    "question": "¿Qué conflicto exterior agravó la crisis?",
+    "options": [
+      "La guerra de Marruecos",
+      "La guerra de Vietnam",
+      "La guerra de Corea",
+      "La guerra de Crimea"
+    ],
+    "correct": 0,
+    "explanation": "Marruecos agravó las tensiones internas."
+  },
+  {
+    "id": "HIS-013",
+    "section": "2",
+    "question": "¿Qué desastre militar precedió al golpe de 1923?",
+    "options": [
+      "Annual",
+      "Guernica",
+      "Paracuellos",
+      "Casas Viejas"
+    ],
+    "correct": 0,
+    "explanation": "Annual fue una derrota española en Marruecos."
+  },
+  {
+    "id": "HIS-014",
+    "section": "2",
+    "question": "¿En qué año dio el golpe Miguel Primo de Rivera?",
+    "options": [
+      "1923",
+      "1902",
+      "1931",
+      "1936"
+    ],
+    "correct": 0,
+    "explanation": "El golpe dio comienzo a su dictadura en 1923."
+  },
+  {
+    "id": "HIS-015",
+    "section": "2",
+    "question": "¿Quién apoyó inicialmente el golpe según los apuntes?",
+    "options": [
+      "Alta burguesía y políticos conservadores",
+      "CNT y UGT",
+      "Frente Popular",
+      "Brigadas Internacionales"
+    ],
+    "correct": 0,
+    "explanation": "Los apoyos iniciales procedían de sectores conservadores."
+  },
+  {
+    "id": "HIS-016",
+    "section": "2",
+    "question": "¿Qué ocurrió con la Constitución durante la dictadura?",
+    "options": [
+      "Fue suspendida",
+      "Se amplió el sufragio femenino",
+      "Se convirtió en republicana",
+      "Se mantuvo sin cambios"
+    ],
+    "correct": 0,
+    "explanation": "El régimen suspendió la Constitución."
+  },
+  {
+    "id": "HIS-017",
+    "section": "2",
+    "question": "¿Qué ocurrió con partidos y sindicatos?",
+    "options": [
+      "Fueron prohibidos",
+      "Se legalizaron todos",
+      "Gobernaron juntos",
+      "Se convirtieron en autonomías"
+    ],
+    "correct": 0,
+    "explanation": "La dictadura restringió la actividad política y sindical."
+  },
+  {
+    "id": "HIS-018",
+    "section": "2",
+    "question": "¿Qué lenguas vieron prohibido su uso público según el tema?",
+    "options": [
+      "Vasco y catalán",
+      "Francés e inglés",
+      "Portugués e italiano",
+      "Gallego y alemán"
+    ],
+    "correct": 0,
+    "explanation": "Los apuntes destacan la prohibición del uso público vasco y catalán."
+  },
+  {
+    "id": "HIS-019",
+    "section": "2",
+    "question": "¿Qué política económica emprendió la dictadura?",
+    "options": [
+      "Obras públicas",
+      "Expropiación general de latifundios",
+      "Eliminación del transporte",
+      "Cierre de todas las fábricas"
+    ],
+    "correct": 0,
+    "explanation": "Las obras públicas reactivaron la economía."
+  },
+  {
+    "id": "HIS-020",
+    "section": "2",
+    "question": "¿Qué conflicto terminó durante el régimen?",
+    "options": [
+      "Guerra de Marruecos",
+      "Guerra Civil",
+      "Segunda Guerra Mundial",
+      "Guerra de Independencia"
+    ],
+    "correct": 0,
+    "explanation": "La dictadura puso fin al conflicto marroquí."
+  },
+  {
+    "id": "HIS-021",
+    "section": "2",
+    "question": "¿Qué crisis debilitó la confianza en el dictador?",
+    "options": [
+      "La crisis económica de 1929",
+      "La revolución de 1934",
+      "La crisis de 1909",
+      "La guerra de 1936"
+    ],
+    "correct": 0,
+    "explanation": "La crisis de 1929 debilitó al régimen."
+  },
+  {
+    "id": "HIS-022",
+    "section": "2",
+    "question": "¿Quién sustituyó a Primo de Rivera?",
+    "options": [
+      "General Berenguer",
+      "Manuel Azaña",
+      "Gil Robles",
+      "Francisco Largo Caballero"
+    ],
+    "correct": 0,
+    "explanation": "Berenguer lo sucedió."
+  },
+  {
+    "id": "HIS-023",
+    "section": "3",
+    "question": "¿Cuándo se celebraron las elecciones municipales que precedieron a la República?",
+    "options": [
+      "12 de abril de 1931",
+      "14 de abril de 1931",
+      "18 de julio de 1936",
+      "12 de octubre de 1934"
+    ],
+    "correct": 0,
+    "explanation": "Las municipales tuvieron lugar dos días antes de la proclamación."
+  },
+  {
+    "id": "HIS-024",
+    "section": "3",
+    "question": "¿Dónde ganaron los republicanos en las municipales de 1931?",
+    "options": [
+      "En casi todas las capitales de provincia",
+      "Solo en aldeas pequeñas",
+      "Exclusivamente en Marruecos",
+      "En ninguna capital"
+    ],
+    "correct": 0,
+    "explanation": "La victoria urbana fue interpretada como rechazo a la monarquía."
+  },
+  {
+    "id": "HIS-025",
+    "section": "3",
+    "question": "¿Qué hizo Alfonso XIII tras las elecciones?",
+    "options": [
+      "Abandonó España hacia el exilio",
+      "Proclamó una dictadura militar",
+      "Presidió el Frente Popular",
+      "Se convirtió en presidente republicano"
+    ],
+    "correct": 0,
+    "explanation": "El rey salió del país ante el cambio de régimen."
+  },
+  {
+    "id": "HIS-026",
+    "section": "3",
+    "question": "¿Cuándo se proclamó la Segunda República?",
+    "options": [
+      "14 de abril de 1931",
+      "12 de abril de 1931",
+      "18 de julio de 1936",
+      "1 de abril de 1939"
+    ],
+    "correct": 0,
+    "explanation": "La proclamación se produjo el 14 de abril."
+  },
+  {
+    "id": "HIS-027",
+    "section": "3",
+    "question": "¿Quién encabezó el gobierno provisional?",
+    "options": [
+      "Niceto Alcalá Zamora",
+      "Francisco Franco",
+      "Antonio Maura",
+      "José Canalejas"
+    ],
+    "correct": 0,
+    "explanation": "Alcalá Zamora encabezó el gobierno provisional."
+  },
+  {
+    "id": "HIS-028",
+    "section": "3",
+    "question": "¿Qué tendencia triunfó en las elecciones generales de junio de 1931?",
+    "options": [
+      "Republicanos de izquierda",
+      "Monárquicos absolutistas",
+      "CEDA exclusivamente",
+      "Falange"
+    ],
+    "correct": 0,
+    "explanation": "Las fuerzas republicanas de izquierda ganaron aquellas elecciones."
+  },
+  {
+    "id": "HIS-029",
+    "section": "3",
+    "question": "¿Cuándo se aprobó la nueva Constitución?",
+    "options": [
+      "Diciembre de 1931",
+      "Julio de 1936",
+      "Noviembre de 1933",
+      "Abril de 1939"
+    ],
+    "correct": 0,
+    "explanation": "La Constitución republicana se aprobó en diciembre de 1931."
+  },
+  {
+    "id": "HIS-030",
+    "section": "3",
+    "question": "¿Quién presidió el Gobierno tras la Constitución?",
+    "options": [
+      "Manuel Azaña",
+      "Alcalá Zamora",
+      "Gil Robles",
+      "Sanjurjo"
+    ],
+    "correct": 0,
+    "explanation": "Azaña presidió el Gobierno y Alcalá Zamora la República."
+  },
+  {
+    "id": "HIS-031",
+    "section": "3",
+    "question": "¿Dónde residía el poder legislativo?",
+    "options": [
+      "En las Cortes",
+      "En el Tribunal Supremo",
+      "En las milicias",
+      "En los sindicatos"
+    ],
+    "correct": 0,
+    "explanation": "Las Cortes desempeñaban el poder legislativo."
+  },
+  {
+    "id": "HIS-032",
+    "section": "3",
+    "question": "¿Qué sufragio estableció la Constitución de 1931?",
+    "options": [
+      "Universal masculino y femenino",
+      "Solo masculino",
+      "Solo para propietarios",
+      "Solo para militares"
+    ],
+    "correct": 0,
+    "explanation": "Reconoció el sufragio universal de hombres y mujeres."
+  },
+  {
+    "id": "HIS-033",
+    "section": "3",
+    "question": "¿Qué significa que España fuera un Estado aconfesional?",
+    "options": [
+      "No tenía religión oficial",
+      "Prohibía toda creencia privada",
+      "Era una monarquía religiosa",
+      "Estaba gobernada por el ejército"
+    ],
+    "correct": 0,
+    "explanation": "La aconfesionalidad significa ausencia de religión estatal oficial."
+  },
+  {
+    "id": "HIS-034",
+    "section": "3",
+    "question": "¿Qué figuras civiles se permitieron?",
+    "options": [
+      "Divorcio y matrimonio civil",
+      "Caciquismo y turnismo",
+      "Censura y exilio obligatorio",
+      "Servicio militar de pago"
+    ],
+    "correct": 0,
+    "explanation": "La Constitución permitió el divorcio y el matrimonio civil."
+  },
+  {
+    "id": "HIS-035",
+    "section": "3.1",
+    "question": "¿Cuándo tuvo lugar el Bienio Reformista?",
+    "options": [
+      "1931-1933",
+      "1923-1925",
+      "1934-1936",
+      "1936-1939"
+    ],
+    "correct": 0,
+    "explanation": "Fue el primer bienio republicano."
+  },
+  {
+    "id": "HIS-036",
+    "section": "3.1",
+    "question": "¿Cuál era su objetivo general?",
+    "options": [
+      "Modernizar el país",
+      "Restaurar el absolutismo",
+      "Eliminar la educación pública",
+      "Iniciar una guerra colonial"
+    ],
+    "correct": 0,
+    "explanation": "Las reformas buscaban modernizar España."
+  },
+  {
+    "id": "HIS-037",
+    "section": "3.1",
+    "question": "¿Qué era un latifundio?",
+    "options": [
+      "Una propiedad agraria de gran extensión",
+      "Un sindicato obrero",
+      "Un tribunal militar",
+      "Un partido político"
+    ],
+    "correct": 0,
+    "explanation": "El problema agrario incluía grandes propiedades poco aprovechadas."
+  },
+  {
+    "id": "HIS-038",
+    "section": "3.1",
+    "question": "¿Qué pretendía la reforma agraria?",
+    "options": [
+      "Redistribuir grandes propiedades y mejorar condiciones campesinas",
+      "Concentrar todas las tierras en un único propietario",
+      "Eliminar la agricultura",
+      "Prohibir la maquinaria rural"
+    ],
+    "correct": 0,
+    "explanation": "Buscaba repartir tierras y modernizar el campo."
+  },
+  {
+    "id": "HIS-039",
+    "section": "3.1",
+    "question": "¿Qué organismo se creó para la reforma agraria?",
+    "options": [
+      "Instituto de Reforma Agraria",
+      "Junta de Defensa Nacional",
+      "Tribunal Supremo",
+      "Partido Radical"
+    ],
+    "correct": 0,
+    "explanation": "El IRA impulsó la reforma agraria."
+  },
+  {
+    "id": "HIS-040",
+    "section": "3.1",
+    "question": "¿Por qué se promovieron escuelas rurales?",
+    "options": [
+      "Para enseñar nuevas técnicas agrícolas",
+      "Para formar exclusivamente soldados",
+      "Para excluir a los jornaleros",
+      "Para suspender toda enseñanza"
+    ],
+    "correct": 0,
+    "explanation": "Se buscaba mejorar la productividad y formación agrícola."
+  },
+  {
+    "id": "HIS-041",
+    "section": "3.1",
+    "question": "¿Qué buscaba la reforma militar?",
+    "options": [
+      "Un ejército leal a la República",
+      "Crear la CEDA",
+      "Suprimir las Cortes",
+      "Restaurar la monarquía"
+    ],
+    "correct": 0,
+    "explanation": "Pretendía modernizar y asegurar la lealtad militar."
+  },
+  {
+    "id": "HIS-042",
+    "section": "3.1",
+    "question": "¿Qué cambio afectó a las órdenes religiosas?",
+    "options": [
+      "Se les prohibió impartir enseñanza",
+      "Recibieron el control de toda la educación",
+      "Pasaron a dirigir las Cortes",
+      "Fueron el único partido legal"
+    ],
+    "correct": 0,
+    "explanation": "Fue parte de la separación Iglesia-Estado."
+  },
+  {
+    "id": "HIS-043",
+    "section": "3.1",
+    "question": "¿Qué pretendía la descentralización?",
+    "options": [
+      "Facilitar la creación de autonomías",
+      "Concentrar toda autoridad en una provincia",
+      "Eliminar las identidades regionales",
+      "Prohibir todos los estatutos"
+    ],
+    "correct": 0,
+    "explanation": "Se reconocieron nacionalidades históricas."
+  },
+  {
+    "id": "HIS-044",
+    "section": "3.1",
+    "question": "¿Qué incluyeron las reformas laborales?",
+    "options": [
+      "Mejoras obreras y seguros sociales",
+      "Eliminación de los seguros",
+      "Prohibición total del trabajo",
+      "Fin de toda negociación"
+    ],
+    "correct": 0,
+    "explanation": "Se ampliaron derechos y protección de los trabajadores."
+  },
+  {
+    "id": "HIS-045",
+    "section": "3.1",
+    "question": "¿Qué prioridad recibió la enseñanza?",
+    "options": [
+      "Creación de escuelas públicas y puestos docentes",
+      "Cierre de escuelas públicas",
+      "Supresión de maestros",
+      "Enseñanza exclusivamente militar"
+    ],
+    "correct": 0,
+    "explanation": "La República amplió la educación pública."
+  },
+  {
+    "id": "HIS-046",
+    "section": "3.1",
+    "question": "¿Qué valores se promovieron en la formación docente?",
+    "options": [
+      "Laicidad y coeducación",
+      "Caciquismo y turnismo",
+      "Censura y autoritarismo",
+      "Exclusión de las niñas"
+    ],
+    "correct": 0,
+    "explanation": "La enseñanza republicana impulsó laicidad y coeducación."
+  },
+  {
+    "id": "HIS-047",
+    "section": "3.1",
+    "question": "¿Por qué algunos campesinos y obreros criticaban al Gobierno?",
+    "options": [
+      "Por la lentitud de las reformas",
+      "Porque las reformas eran demasiado rápidas para ellos",
+      "Porque preferían eliminar los sindicatos",
+      "Porque deseaban volver a la guerra de Marruecos"
+    ],
+    "correct": 0,
+    "explanation": "La aplicación lenta frustró a sectores que esperaban cambios."
+  },
+  {
+    "id": "HIS-048",
+    "section": "3.1",
+    "question": "¿Qué sindicatos se mencionan?",
+    "options": [
+      "UGT y CNT",
+      "CEDA y PNV",
+      "IRA y FET",
+      "PNV y Falange"
+    ],
+    "correct": 0,
+    "explanation": "UGT y CNT agrupaban a obreros y campesinos."
+  },
+  {
+    "id": "HIS-049",
+    "section": "3.1",
+    "question": "¿Quién dirigió la intentona golpista de 1932?",
+    "options": [
+      "General Sanjurjo",
+      "General Berenguer",
+      "José Canalejas",
+      "Alejandro Lerroux"
+    ],
+    "correct": 0,
+    "explanation": "La intentona se conoce como Sanjurjada."
+  },
+  {
+    "id": "HIS-050",
+    "section": "3.1",
+    "question": "¿En qué localidad ocurrió la revuelta campesina de 1933?",
+    "options": [
+      "Casas Viejas",
+      "Guernica",
+      "Burgos",
+      "Paracuellos"
+    ],
+    "correct": 0,
+    "explanation": "Casas Viejas, en Cádiz, fue escenario de una revuelta reprimida."
+  },
+  {
+    "id": "HIS-051",
+    "section": "3.2",
+    "question": "¿Cuándo se celebraron las elecciones que dieron paso al Bienio Conservador?",
+    "options": [
+      "Noviembre de 1933",
+      "Abril de 1931",
+      "Febrero de 1936",
+      "Junio de 1902"
+    ],
+    "correct": 0,
+    "explanation": "Las elecciones de 1933 supusieron un giro hacia la derecha."
+  },
+  {
+    "id": "HIS-052",
+    "section": "3.2",
+    "question": "¿Qué orientación marcó el resultado electoral?",
+    "options": [
+      "Giro a la derecha",
+      "Triunfo del Frente Popular",
+      "Restauración inmediata del rey",
+      "Fin de la República"
+    ],
+    "correct": 0,
+    "explanation": "El resultado favoreció a fuerzas conservadoras y de centro."
+  },
+  {
+    "id": "HIS-053",
+    "section": "3.2",
+    "question": "¿Quién encabezaba la CEDA?",
+    "options": [
+      "Gil Robles",
+      "Alejandro Lerroux",
+      "Manuel Azaña",
+      "Niceto Alcalá Zamora"
+    ],
+    "correct": 0,
+    "explanation": "Gil Robles dirigía la CEDA."
+  },
+  {
+    "id": "HIS-054",
+    "section": "3.2",
+    "question": "¿Qué partido dirigía Alejandro Lerroux?",
+    "options": [
+      "Partido Radical",
+      "CEDA",
+      "PNV",
+      "Falange"
+    ],
+    "correct": 0,
+    "explanation": "Lerroux lideraba el Partido Radical."
+  },
+  {
+    "id": "HIS-055",
+    "section": "3.2",
+    "question": "¿Quién presidió el Gobierno de coalición?",
+    "options": [
+      "Alejandro Lerroux",
+      "Gil Robles",
+      "Francisco Franco",
+      "Largo Caballero"
+    ],
+    "correct": 0,
+    "explanation": "Lerroux fue presidente del Gobierno."
+  },
+  {
+    "id": "HIS-056",
+    "section": "3.2",
+    "question": "¿Qué ocurrió con la reforma agraria durante el bienio?",
+    "options": [
+      "Fue paralizada",
+      "Se aceleró sin restricciones",
+      "Desaparecieron todos los latifundios",
+      "Se trasladó a Marruecos"
+    ],
+    "correct": 0,
+    "explanation": "El nuevo Gobierno frenó reformas anteriores."
+  },
+  {
+    "id": "HIS-057",
+    "section": "3.2",
+    "question": "¿Qué medida afectó a los sublevados de 1932?",
+    "options": [
+      "Fueron amnistiados",
+      "Se les nombró maestros",
+      "Se les expulsó de España permanentemente",
+      "Se eliminó su nacionalidad"
+    ],
+    "correct": 0,
+    "explanation": "El Gobierno amnistió a los implicados en la Sanjurjada."
+  },
+  {
+    "id": "HIS-058",
+    "section": "3.2",
+    "question": "¿Qué desencadenó las protestas de octubre de 1934?",
+    "options": [
+      "Entrada de ministros de la CEDA en el Gobierno",
+      "Proclamación de la República",
+      "El desastre de Annual",
+      "La aprobación de la Constitución de 1931"
+    ],
+    "correct": 0,
+    "explanation": "Sindicatos de izquierda rechazaron esa incorporación."
+  },
+  {
+    "id": "HIS-059",
+    "section": "3.2",
+    "question": "¿En qué región se declaró una revolución social en 1934?",
+    "options": [
+      "Asturias",
+      "Galicia",
+      "Extremadura",
+      "Canarias"
+    ],
+    "correct": 0,
+    "explanation": "En Asturias se produjo la insurrección obrera."
+  },
+  {
+    "id": "HIS-060",
+    "section": "3.2",
+    "question": "¿Qué se proclamó en Cataluña en octubre de 1934?",
+    "options": [
+      "El Estado catalán dentro de una República federal española",
+      "La monarquía absoluta",
+      "El Frente Popular nacional",
+      "La dictadura de Primo de Rivera"
+    ],
+    "correct": 0,
+    "explanation": "La proclamación catalana fue reprimida."
+  },
+  {
+    "id": "HIS-061",
+    "section": "3.2",
+    "question": "¿Qué pasó con el Estatuto catalán?",
+    "options": [
+      "Fue suspendido",
+      "Se extendió a toda Europa",
+      "Se convirtió en Constitución nacional",
+      "Se aprobó por primera vez en 1939"
+    ],
+    "correct": 0,
+    "explanation": "Fue suspendido tras la insurrección."
+  },
+  {
+    "id": "HIS-062",
+    "section": "3.2",
+    "question": "¿Quién fue detenido como presidente de la Generalitat?",
+    "options": [
+      "Lluís Companys",
+      "Manuel Azaña",
+      "Gil Robles",
+      "José Canalejas"
+    ],
+    "correct": 0,
+    "explanation": "Companys fue detenido tras los acontecimientos."
+  },
+  {
+    "id": "HIS-063",
+    "section": "3.3",
+    "question": "¿Qué contribuyó a convocar elecciones en 1936?",
+    "options": [
+      "Desacuerdos y casos de corrupción en el Gobierno",
+      "La victoria de Primo de Rivera",
+      "La coronación de Alfonso XIII",
+      "La derrota de Annual"
+    ],
+    "correct": 0,
+    "explanation": "La crisis de la coalición gubernamental propició elecciones."
+  },
+  {
+    "id": "HIS-064",
+    "section": "3.3",
+    "question": "¿Cuándo se celebraron esas elecciones?",
+    "options": [
+      "Febrero de 1936",
+      "Noviembre de 1933",
+      "Abril de 1931",
+      "Julio de 1936"
+    ],
+    "correct": 0,
+    "explanation": "Las elecciones de febrero dieron la victoria al Frente Popular."
+  },
+  {
+    "id": "HIS-065",
+    "section": "3.3",
+    "question": "¿Qué era el Frente Popular?",
+    "options": [
+      "Coalición de partidos de izquierda",
+      "Partido monárquico único",
+      "Junta militar de Burgos",
+      "Organización rural de propietarios"
+    ],
+    "correct": 0,
+    "explanation": "Los partidos de izquierda concurrieron juntos."
+  },
+  {
+    "id": "HIS-066",
+    "section": "3.3",
+    "question": "¿Quién ocupó la presidencia de la República?",
+    "options": [
+      "Manuel Azaña",
+      "Santiago Casares Quiroga",
+      "Alejandro Lerroux",
+      "Gil Robles"
+    ],
+    "correct": 0,
+    "explanation": "Azaña fue presidente de la República en 1936."
+  },
+  {
+    "id": "HIS-067",
+    "section": "3.3",
+    "question": "¿Quién presidía el Gobierno?",
+    "options": [
+      "Santiago Casares Quiroga",
+      "Manuel Azaña",
+      "José Canalejas",
+      "Alfonso XIII"
+    ],
+    "correct": 0,
+    "explanation": "Casares Quiroga presidía el Gobierno."
+  },
+  {
+    "id": "HIS-068",
+    "section": "3.3",
+    "question": "¿Qué reforma quiso recuperar especialmente el Frente Popular?",
+    "options": [
+      "La agraria",
+      "La eliminación de escuelas",
+      "La suspensión constitucional",
+      "La prohibición del sufragio"
+    ],
+    "correct": 0,
+    "explanation": "Retomó las reformas del primer bienio, especialmente la agraria."
+  },
+  {
+    "id": "HIS-069",
+    "section": "3.3",
+    "question": "¿A quién concedió amnistía el nuevo Gobierno?",
+    "options": [
+      "Condenados por los sucesos de Asturias y Cataluña",
+      "Todos los caciques de la Restauración",
+      "Únicamente ministros conservadores",
+      "Solo políticos exiliados en 1902"
+    ],
+    "correct": 0,
+    "explanation": "La amnistía afectó a los condenados por los hechos de 1934."
+  },
+  {
+    "id": "HIS-070",
+    "section": "3.3",
+    "question": "¿Qué estatutos autonómicos se preparaban?",
+    "options": [
+      "País Vasco y Galicia",
+      "Canarias y Murcia",
+      "Madrid y Castilla",
+      "Aragón y Extremadura"
+    ],
+    "correct": 0,
+    "explanation": "Los apuntes mencionan los proyectos vasco y gallego."
+  },
+  {
+    "id": "HIS-071",
+    "section": "3.3",
+    "question": "¿Qué caracterizó la última etapa republicana?",
+    "options": [
+      "Gran polarización social y política",
+      "Consenso político total",
+      "Ausencia de conflictos",
+      "Estabilidad durante décadas"
+    ],
+    "correct": 0,
+    "explanation": "La sociedad estaba cada vez más enfrentada."
+  },
+  {
+    "id": "HIS-072",
+    "section": "3.3",
+    "question": "¿Qué organización política se identifica con el fascismo?",
+    "options": [
+      "Falange",
+      "UGT",
+      "IRA",
+      "PNV"
+    ],
+    "correct": 0,
+    "explanation": "Falange representaba el fascismo español."
+  },
+  {
+    "id": "HIS-073",
+    "section": "3.3",
+    "question": "¿Qué asesinato aceleró la crisis previa al golpe según el tema?",
+    "options": [
+      "José Calvo Sotelo",
+      "Antonio Maura",
+      "Alfonso XIII",
+      "General Berenguer"
+    ],
+    "correct": 0,
+    "explanation": "La muerte de Calvo Sotelo agravó la crisis de julio de 1936."
+  },
+  {
+    "id": "HIS-074",
+    "section": "4.1",
+    "question": "¿En qué año comenzó la Guerra Civil?",
+    "options": [
+      "1936",
+      "1931",
+      "1934",
+      "1939"
+    ],
+    "correct": 0,
+    "explanation": "El golpe fallido de julio de 1936 desencadenó la guerra."
+  },
+  {
+    "id": "HIS-075",
+    "section": "4.1",
+    "question": "¿Cuándo se extendió el golpe a la península?",
+    "options": [
+      "18 de julio de 1936",
+      "14 de abril de 1931",
+      "12 de abril de 1931",
+      "1 de abril de 1939"
+    ],
+    "correct": 0,
+    "explanation": "La sublevación se extendió a la península el 18 de julio."
+  },
+  {
+    "id": "HIS-076",
+    "section": "4.1",
+    "question": "¿Por qué derivó el golpe en una guerra civil?",
+    "options": [
+      "Porque no consiguió imponerse en todo el país",
+      "Porque ya había terminado la República en 1931",
+      "Porque triunfó inmediatamente en todas las provincias",
+      "Porque fue una elección municipal"
+    ],
+    "correct": 0,
+    "explanation": "El golpe no triunfó plenamente y dividió el país."
+  },
+  {
+    "id": "HIS-077",
+    "section": "4.1",
+    "question": "¿Cuándo terminó la Guerra Civil?",
+    "options": [
+      "Abril de 1939",
+      "Julio de 1936",
+      "Febrero de 1936",
+      "Diciembre de 1931"
+    ],
+    "correct": 0,
+    "explanation": "La guerra duró hasta abril de 1939."
+  },
+  {
+    "id": "HIS-078",
+    "section": "4.1",
+    "question": "¿Dónde se estableció la Junta de Defensa Nacional?",
+    "options": [
+      "Burgos",
+      "Barcelona",
+      "Málaga",
+      "Bilbao"
+    ],
+    "correct": 0,
+    "explanation": "Burgos fue sede de la Junta del bando sublevado."
+  },
+  {
+    "id": "HIS-079",
+    "section": "4.1",
+    "question": "¿Quién fue nombrado generalísimo y jefe del Estado sublevado?",
+    "options": [
+      "Francisco Franco",
+      "Manuel Azaña",
+      "Largo Caballero",
+      "Alejandro Lerroux"
+    ],
+    "correct": 0,
+    "explanation": "La Junta reconoció a Franco como máximo dirigente."
+  },
+  {
+    "id": "HIS-080",
+    "section": "4.1",
+    "question": "¿Cuál se convirtió en el único partido legal del bando sublevado?",
+    "options": [
+      "FET de las JONS",
+      "CEDA",
+      "Partido Republicano Radical",
+      "PNV"
+    ],
+    "correct": 0,
+    "explanation": "La FET de las JONS fue el partido único."
+  },
+  {
+    "id": "HIS-081",
+    "section": "4.1",
+    "question": "¿Qué países apoyaron al bando sublevado?",
+    "options": [
+      "Alemania e Italia",
+      "URSS y México",
+      "Francia y Portugal exclusivamente",
+      "Reino Unido y Estados Unidos"
+    ],
+    "correct": 0,
+    "explanation": "Alemania e Italia proporcionaron apoyo a los sublevados."
+  },
+  {
+    "id": "HIS-082",
+    "section": "4.1",
+    "question": "¿Qué fuerzas integraron el bando republicano?",
+    "options": [
+      "Republicanos, socialistas, comunistas, anarquistas y nacionalistas de izquierda",
+      "Solo monárquicos conservadores",
+      "Solo militares falangistas",
+      "Únicamente la CEDA"
+    ],
+    "correct": 0,
+    "explanation": "La coalición republicana reunía diferentes tendencias."
+  },
+  {
+    "id": "HIS-083",
+    "section": "4.1",
+    "question": "¿Qué diferencia interna dividía a los republicanos?",
+    "options": [
+      "Salvar la República o impulsar una revolución social",
+      "Restaurar dos monarquías rivales",
+      "Apoyar todos a Franco",
+      "Eliminar todos los sindicatos"
+    ],
+    "correct": 0,
+    "explanation": "Moderados y radicales tenían objetivos diferentes."
+  },
+  {
+    "id": "HIS-084",
+    "section": "4.1",
+    "question": "¿Quién encabezó el Gobierno republicano en otoño de 1936?",
+    "options": [
+      "Francisco Largo Caballero",
+      "Francisco Franco",
+      "Antonio Maura",
+      "José Canalejas"
+    ],
+    "correct": 0,
+    "explanation": "Largo Caballero intentó reforzar el Gobierno."
+  },
+  {
+    "id": "HIS-085",
+    "section": "4.1",
+    "question": "¿Qué apoyo internacional recibió la República?",
+    "options": [
+      "URSS y Brigadas Internacionales",
+      "Alemania nazi e Italia fascista",
+      "Solo el ejército de Burgos",
+      "La Junta de Defensa Nacional"
+    ],
+    "correct": 0,
+    "explanation": "La URSS y voluntarios internacionales apoyaron a la República."
+  },
+  {
+    "id": "HIS-086",
+    "section": "4.2",
+    "question": "¿En qué ciudad ocurrió una grave matanza tras su conquista en agosto de 1936?",
+    "options": [
+      "Badajoz",
+      "Salamanca",
+      "Mérida exclusivamente",
+      "Valencia"
+    ],
+    "correct": 0,
+    "explanation": "La toma de Badajoz fue seguida de una represión brutal."
+  },
+  {
+    "id": "HIS-087",
+    "section": "4.2",
+    "question": "¿Qué general se menciona en relación con la toma de Badajoz?",
+    "options": [
+      "Yagüe",
+      "Berenguer",
+      "Sanjurjo",
+      "Primo de Rivera"
+    ],
+    "correct": 0,
+    "explanation": "Yagüe mandaba las tropas sublevadas en ese episodio."
+  },
+  {
+    "id": "HIS-088",
+    "section": "4.2",
+    "question": "¿Qué ciudad bombardeó la Legión Cóndor?",
+    "options": [
+      "Guernica",
+      "Burgos",
+      "Cádiz",
+      "Salamanca"
+    ],
+    "correct": 0,
+    "explanation": "Guernica sufrió el bombardeo de la aviación alemana."
+  },
+  {
+    "id": "HIS-089",
+    "section": "4.2",
+    "question": "¿Qué artista convirtió Guernica en símbolo del horror bélico?",
+    "options": [
+      "Pablo Picasso",
+      "Diego Velázquez",
+      "Francisco de Goya",
+      "Salvador Dalí"
+    ],
+    "correct": 0,
+    "explanation": "Picasso representó el sufrimiento provocado por el bombardeo."
+  },
+  {
+    "id": "HIS-090",
+    "section": "4.2",
+    "question": "¿Qué fue la Desbandá?",
+    "options": [
+      "La huida de miles de civiles de Málaga hacia Almería",
+      "La aprobación de la Constitución",
+      "La victoria electoral de 1931",
+      "El exilio de Alfonso XIII"
+    ],
+    "correct": 0,
+    "explanation": "La población civil huyó tras la caída de Málaga."
+  },
+  {
+    "id": "HIS-091",
+    "section": "4.2",
+    "question": "¿Dónde se ejecutó a presos del bando sublevado?",
+    "options": [
+      "Paracuellos del Jarama",
+      "Annual",
+      "Casas Viejas",
+      "Guernica"
+    ],
+    "correct": 0,
+    "explanation": "Paracuellos fue escenario de ejecuciones durante la guerra."
+  },
+  {
+    "id": "HIS-092",
+    "section": "4.2",
+    "question": "¿Cuál fue una consecuencia política de la guerra?",
+    "options": [
+      "Dictadura de Franco y pérdida de libertades",
+      "Consolidación inmediata de la democracia",
+      "Restauración del sufragio republicano",
+      "Autonomía universal inmediata"
+    ],
+    "correct": 0,
+    "explanation": "La derrota republicana dio paso a la dictadura."
+  },
+  {
+    "id": "HIS-093",
+    "section": "4.2",
+    "question": "¿Cuál fue una consecuencia económica?",
+    "options": [
+      "Destrucción, escasez y hambre de posguerra",
+      "Prosperidad inmediata",
+      "Ausencia de daños",
+      "Industrialización instantánea"
+    ],
+    "correct": 0,
+    "explanation": "La guerra devastó ciudades, campos e infraestructuras."
+  },
+  {
+    "id": "HIS-094",
+    "section": "4.2",
+    "question": "¿Qué consecuencia demográfica tuvo la guerra?",
+    "options": [
+      "Muertes y exilio de miles de españoles",
+      "Aumento inmediato de la población joven",
+      "Fin de toda emigración",
+      "Ausencia de víctimas"
+    ],
+    "correct": 0,
+    "explanation": "La guerra y la represión causaron pérdidas humanas y exilio."
+  },
+  {
+    "id": "HIS-095",
+    "section": "4.2",
+    "question": "¿A qué países se dirigieron muchos exiliados según el tema?",
+    "options": [
+      "Francia y México",
+      "Alemania e Italia exclusivamente",
+      "Canadá y Australia exclusivamente",
+      "Japón y Corea"
+    ],
+    "correct": 0,
+    "explanation": "Francia y México acogieron a muchos exiliados."
+  },
+  {
+    "id": "HIS-096",
+    "section": "4.2",
+    "question": "¿Qué consecuencia social perduró durante décadas?",
+    "options": [
+      "División, miedo y trauma familiar",
+      "Conciliación inmediata de todas las familias",
+      "Desaparición de la memoria histórica",
+      "Ausencia de represión"
+    ],
+    "correct": 0,
+    "explanation": "El conflicto dejó una profunda fractura social."
+  },
+  {
+    "id": "HIS-097",
+    "section": "4.2",
+    "question": "¿Qué estudia la memoria histórica en este contexto?",
+    "options": [
+      "El recuerdo y reconocimiento de quienes sufrieron la guerra y la represión",
+      "Solo los resultados electorales de 1902",
+      "La producción de maquinaria agrícola",
+      "Los turnos del Partido Liberal"
+    ],
+    "correct": 0,
+    "explanation": "El debate sobre las víctimas y la memoria persiste."
+  },
+  {
+    "id": "HIS-98",
+    "section": "3",
+    "question": "¿Qué institución ejercía el poder judicial según los apuntes?",
+    "options": [
+      "Tribunal Supremo",
+      "Cortes",
+      "Consejo de Ministros",
+      "CEDA"
+    ],
+    "correct": 0,
+    "explanation": "El Tribunal Supremo representaba el poder judicial en el esquema de los apuntes."
+  },
+  {
+    "id": "HIS-99",
+    "section": "3.1",
+    "question": "¿Qué grupos se opusieron a las reformas por motivos diferentes?",
+    "options": [
+      "Terratenientes, Iglesia y parte de los obreros",
+      "Únicamente las Brigadas Internacionales",
+      "Solo el Gobierno provisional",
+      "Exclusivamente los maestros rurales"
+    ],
+    "correct": 0,
+    "explanation": "Sectores conservadores rechazaban las reformas y otros sectores las consideraban demasiado lentas."
+  },
+  {
+    "id": "HIS-100",
+    "section": "4.2",
+    "question": "¿Qué recursos quedaron dañados tras la guerra?",
+    "options": [
+      "Infraestructuras, fábricas, campos y viviendas",
+      "Solo monumentos antiguos",
+      "Únicamente escuelas rurales",
+      "Ninguno de ellos"
+    ],
+    "correct": 0,
+    "explanation": "Los daños materiales agravaron la pobreza y las dificultades de posguerra."
+  }
+]

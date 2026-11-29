@@ -6,6 +6,7 @@ import { resolveRenderedReferences } from '../../lib/navigation/rendered-referen
 import StudyAnnotations from './StudyAnnotations.astro';
 import ReadingSync from './ReadingSync.astro';
 import StudyReader from './StudyReader.astro';
+import AuroraQuiz from './AuroraQuiz.astro';
 import { annotateStudyHtml } from '../../lib/study-annotations.mjs';
 import { historyAnnotations } from '../../lib/history-study-annotations.mjs';
 const html = await Astro.slots.render('default');
@@ -14,7 +15,14 @@ const resolvedHtml = context ? resolveRenderedReferences(html, context.index) : 
 const sources = import.meta.glob<string>('/src/content/docs/**/*.{md,mdx}', { query: '?raw', import: 'default', eager: true });
 const path = Astro.locals.starlightRoute.entry.filePath;
 const isAuroraIndex = context?.current.id === 'doc-000014';
-const isStudy = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/aurora/')) && !isAuroraIndex;
+const isQuiz = context?.current.id === 'doc-000015';
+const isStudy = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/aurora/')) && !isAuroraIndex && !isQuiz;
+const quizUrl = context?.index.nodes['doc-000015']?.url;
+const quizSources = Object.entries(sources).filter(([file]) => file.startsWith('/src/content/docs/aurora/')).flatMap(([file,text]) => {
+  const id = text.match(/^\s*id:\s*(doc-\d+)/m)?.[1];
+  const node = id ? context?.index.nodes[id] : undefined;
+  return node && id && id !== 'doc-000014' && id !== 'doc-000015' ? [{id,title:node.title,url:node.url,text:text.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, '')}] : [];
+});
 const source = path ? sources[`/${path.replace(/^\/+/, '')}`] : undefined;
 // Inert copies of the actual compiled examples, before the client folds any rows.
 const examples = path?.endsWith('.mdx') ? parse(resolvedHtml).querySelectorAll('[data-example-file]').map(example => {
@@ -23,6 +31,9 @@ const examples = path?.endsWith('.mdx') ? parse(resolvedHtml).querySelectorAll('
 }).join('') : '';
 ---
 {context && path && source !== undefined && <WikiEditor path={path} source={source} title={context.current.title} documentId={context.current.id} examples={examples} />}
+{isStudy && quizUrl && <p><a class="aurora-test-link" href={`${quizUrl}?doc=${context?.current.id}`}>Hacer preguntas tipo test</a></p>}
 {isStudy && <StudyAnnotations />}
 {isStudy ? <div data-reading-scope><StudyReader />{context?.current.id === 'doc-000013' && <ReadingSync />}<DefaultMarkdownContent><Fragment set:html={context?.current.id === 'doc-000013' ? annotateStudyHtml(resolvedHtml, historyAnnotations) : resolvedHtml} /></DefaultMarkdownContent></div> : <DefaultMarkdownContent><Fragment set:html={resolvedHtml} /></DefaultMarkdownContent>}
-{isAuroraIndex && <section aria-label="Apuntes de Aurora"><h2>Documentos</h2><ul>{Object.values(context!.index.nodes).filter(node => node.id !== context!.current.id && node.url.startsWith(context!.current.url)).map(node => <li><a href={node.url}>{node.title}</a></li>)}</ul></section>}
+{isQuiz && <AuroraQuiz sources={quizSources} quizUrl={quizUrl} />}
+{isAuroraIndex && <section aria-label="Apuntes de Aurora"><h2>Documentos</h2><ul>{quizSources.map(node => <li><a href={node.url}>{node.title}</a>{quizUrl && <a class="aurora-test-link" href={`${quizUrl}?doc=${node.id}`}>Hacer preguntas tipo test</a>}</li>)}</ul>{quizUrl && <p><a href={quizUrl}>Preguntas online</a></p>}</section>}
+<style>.aurora-test-link {display:inline-block;margin:.35rem .5rem;padding:.55rem .8rem;border-radius:.45rem;background:#1756b5;color:white;font-weight:700;text-decoration:none;min-height:44px}.aurora-test-link:hover {background:#12438d;color:white}</style>
