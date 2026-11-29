@@ -176,3 +176,15 @@ test('Aurora: tarjetas de repaso abiertas enlazadas al documento', () => {
   const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
   assert.ok(doc.querySelector('a[href*="mode=cards"]'));
 });
+
+test('Eco: los títulos conservan el rango lógico sin selección nativa y el audio se prepara antes del primer gesto', () => {
+  const reader=readFileSync('src/components/navigation/StudyReader.astro','utf8');
+  assert.match(reader,/chosenHeading = heading/);
+  assert.match(reader,/if \(chosenHeading !== undefined\) chosenRange = sectionRange\(chosenHeading\)/);
+  assert.doesNotMatch(reader,/selection\?\.addRange\(chosenRange\)/);
+  assert.match(reader,/const playback = audio\.play\(\);[^\n]*\n\s*closeMenu\(\)/);
+  const doc=new JSDOM(readFileSync('dist/aurora/republica-y-guerra-civil/index.html','utf8')).window.document;
+  const audio=doc.querySelector('reading-sync audio');
+  assert.match(audio.getAttribute('src'),/narracion\.mp3/);
+  assert.equal(audio.getAttribute('preload'),'metadata');
+});
