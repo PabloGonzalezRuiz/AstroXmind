@@ -120,3 +120,25 @@ test('el audio publicado corresponde al documento compilado y a sus marcas', () 
   const other = readFileSync('dist/clases-astro/index.html', 'utf8');
   assert.ok(!other.includes('<reading-sync '));
 });
+
+test('Eco: el apartado 3.2 termina antes del 3.3 y conserva sus subapartados', () => {
+  const document = new JSDOM('<main><h2>3.</h2><h3>3.2.</h3><p>Conservador.</p><h4>Detalle</h4><p>Contenido.</p><h3>3.3.</h3><p>Frente Popular.</p></main>').window.document;
+  const root = document.querySelector('main');
+  const headings = [...root.querySelectorAll('h2,h3,h4,h5,h6')];
+  const heading = headings[1];
+  const boundary = headings.slice(headings.indexOf(heading) + 1).find(candidate => Number(candidate.tagName.slice(1)) <= Number(heading.tagName.slice(1)));
+  const range = document.createRange();
+  range.setStartBefore(heading);
+  range.setEndBefore(boundary);
+  const segments = readingSegments(root, true);
+  const indexes = [...root.querySelectorAll('.reading-fragment')].filter(part => range.intersectsNode(part)).map(part => Number(part.dataset.readingIndex));
+  assert.deepEqual([...new Set(indexes)].map(index => segments[index].text), ['3.2.', 'Conservador.', 'Detalle', 'Contenido.']);
+});
+
+test('Eco: la vigilancia del límite no depende exclusivamente de la animación de pantalla', () => {
+  const reader = readFileSync('src/components/navigation/StudyReader.astro', 'utf8');
+  assert.match(reader, /addEventListener\('timeupdate', \(\) => audioBoundary\?\.\(\)\)/);
+  assert.match(reader, /addEventListener\('ended', \(\) => audioBoundary\?\.\(\)\)/);
+  assert.match(reader, /addEventListener\('visibilitychange', \(\) => audioBoundary\?\.\(\)\)/);
+  assert.match(reader, /generation\+\+; pendingHeading = undefined; stopAudio\(\)/);
+});
