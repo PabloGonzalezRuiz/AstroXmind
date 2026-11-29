@@ -53,7 +53,11 @@
         return r.json();
       }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(() => {});
       let audioFrame = 0;
-      const stopAudio = () => { cancelAnimationFrame(audioFrame); audio?.pause(); };
+      let audioBoundary: (() => void) | null = null;
+      const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null; audio?.pause(); };
+      audio?.addEventListener('timeupdate', () => audioBoundary?.());
+      audio?.addEventListener('ended', () => audioBoundary?.());
+      document.addEventListener('visibilitychange', () => audioBoundary?.());
       const speakPiper = (from: number, to: number, loop: boolean) => {
         if (!audio || !cues[from] || !cues[to] || !root.querySelector('.reading-fragment')) {
           status.textContent = 'Eco: espera a que esté disponible la narración DaveFX.';
@@ -62,13 +66,18 @@
         stop();
         const run = generation;
         const start = cues[from].start, end = cues[to].end;
-        const tick = () => {
+        const checkBoundary = () => {
           if (run !== generation) return;
           if (audio.currentTime >= end - 0.025 || audio.ended) {
             if (loop) { audio.currentTime = start; if (audio.paused) void audio.play().catch(stop); }
             else { stop(); status.textContent = 'Lectura terminada'; return; }
           }
-          audioFrame = requestAnimationFrame(tick);
+        };
+        audioBoundary = checkBoundary;
+        const tick = () => {
+          if (run !== generation) return;
+          checkBoundary();
+          if (run === generation) audioFrame = requestAnimationFrame(tick);
         };
         audio.currentTime = start;
         this.dataset.playing = 'true';
@@ -89,7 +98,7 @@
         if (!indexes.length) return;
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
-      const stop = () => { generation++; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
+      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
       const sleepSelect = this.querySelector<HTMLSelectElement>('[data-sleep-select]');
       const sleepCustom = this.querySelector<HTMLElement>('[data-sleep-custom]');
       const sleepMinutes = this.querySelector<HTMLInputElement>('[data-sleep-minutes]');
@@ -225,7 +234,7 @@
         if (!cue || !audio.readyState) { pendingHeading = heading; return; }
         pendingHeading = undefined;
         generation++;
-        cancelAnimationFrame(audioFrame);
+        stopAudio();
         delete this.dataset.playing;
         audio.currentTime = cue.start + 0.001;
       };
