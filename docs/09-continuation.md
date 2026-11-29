@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## Eco · restauración de la versión anterior (29-11-2026)
+
+Pablo comunica que después de los cambios #60–#62 la lectura no arranca en su móvil. Se restauran exclusivamente StudyReader, ReadingSync, la biblioteca study-reader y sus pruebas a los blobs de main `ebe7bbda267a72fe131a9bccc38c99e57214da9c` (versión anterior a #60; incluye #54 para límites de bucle). No se revierten las preguntas, tarjetas, navegación ni datos.
+
+Se retiran del lector las modificaciones de arranque y Wake Lock #60–#62 hasta validar de nuevo la reproducción ordinaria en dispositivo físico. La pantalla puede apagarse como antes; el bucle con pantalla bloqueada continúa pendiente. La prioridad es la reproducción estable; no introducir nueva lógica hasta recibir confirmación de Pablo/Aurora.
+
 ## Aurora · AURORA-11B · Tarjetas de repaso (29-11-2026)
 
 - Complemento de Preguntas online, con 55 preguntas abiertas y respuestas modelo de Historia. Acceso directo desde Aurora, desde los apuntes y mediante selector de modos.
