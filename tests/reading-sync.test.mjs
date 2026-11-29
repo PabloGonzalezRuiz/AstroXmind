@@ -206,3 +206,27 @@ test('Eco: bucle inicia desde gesto directo de audio y conserva menú si falla',
   assert.match(loop,/catch\(failed\)/);
   assert.match(reader,/if \(loop\) \{ startSelectedLoop\(cues\[from\]\.start, cues\[to\]\.end\); return; \}/);
 });
+
+
+test('Aurora: Siguiente precede la corrección y cada pregunta tiene una cita literal en su apartado', () => {
+  const bank=JSON.parse(readFileSync('src/data/aurora/republica-quiz.json','utf8'));
+  const document=new JSDOM(readFileSync('dist/aurora/preguntas-online/index.html','utf8')).window.document;
+  const quiz=document.querySelector('aurora-quiz');
+  const source=JSON.parse(quiz.dataset.sources).find(s=>s.id==='doc-000013').text;
+  const headings=[...source.matchAll(/^#{1,6}[ \t]+(\d+(?:\.\d+)*)\.?[ \t]+(.+?)[ \t]*$/gm)];
+  const norm=s=>s.replace(/\s+/g,' ').trim();
+  for(const q of bank){
+    const i=headings.findIndex(h=>h[1]===q.section);
+    assert.ok(i>=0,q.id);
+    const section=source.slice(headings[i].index+headings[i][0].length,headings[i+1]?.index??source.length);
+    assert.ok(q.sourceExcerpt && norm(section).includes(norm(q.sourceExcerpt)),q.id);
+  }
+  const next=quiz.querySelector('[data-next]');
+  const feedback=quiz.querySelector('[data-feedback]');
+  assert.ok(next.compareDocumentPosition(feedback)&4);
+  assert.ok(next.hidden && feedback.hidden);
+  const details=feedback.querySelector('details[data-source]');
+  assert.ok(details && !details.open);
+  assert.ok(details.querySelector('summary') && details.querySelector('blockquote[data-source-excerpt]'));
+  assert.equal(details.querySelector('a'),null);
+});
