@@ -16,6 +16,7 @@
     </label>
     <span data-sleep-custom hidden><label>Minutos <input type="number" min="1" max="720" step="1" value="20" data-sleep-minutes /></label> <button type="button" data-sleep-start>Activar</button></span>
     <output data-sleep-countdown aria-live="off">Desactivado</output>
+    <small data-screen-status hidden aria-live="polite"></small>
     </div>
   </div>
   <div class="study-menu" hidden data-reading-ignore role="group" aria-label="Opciones de lectura del texto seleccionado">
@@ -26,7 +27,7 @@
   </div>
 </study-reader>
 <script>
-  import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
+  import { studyRangeText, nextStudyChunk, createSleepTimer, createStudyWakeLock } from '../../lib/study-reader.mjs';
   import { spokenReadingText } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
@@ -49,6 +50,14 @@
       let pendingHeading: HTMLElement | null | undefined;
       const sync = scope?.querySelector<HTMLElement>('reading-sync');
       const audio = sync?.querySelector('audio');
+      const screenStatus = this.querySelector<HTMLElement>('[data-screen-status]');
+      const screenLock = createStudyWakeLock('wakeLock' in navigator ? () => navigator.wakeLock.request('screen') : undefined, state => {
+        if (!screenStatus) return;
+        screenStatus.hidden = state === 'inactive';
+        screenStatus.textContent = state === 'active' ? 'Pantalla activa durante la lectura' : state === 'requesting' ? 'Manteniendo pantalla…' : state === 'unavailable' ? 'El dispositivo no permite mantener la pantalla activa' : '';
+      });
+      const syncWakeLock = () => void screenLock.sync(document.visibilityState === 'visible' && (usingDeviceVoice || Boolean(audio && !audio.paused && !audio.ended)));
+      document.addEventListener('visibilitychange', syncWakeLock);
       let cues: {start: number; end: number}[] = [];
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
         if (!r.ok) throw new Error('Audio no disponible');
@@ -107,7 +116,7 @@
         if (!indexes.length) { fallback(); return; }
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
-      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); if (usingDeviceVoice) { usingDeviceVoice = false; speechSynthesis.cancel(); } delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
+      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); if (usingDeviceVoice) { usingDeviceVoice = false; speechSynthesis.cancel(); } delete this.dataset.playing; syncWakeLock(); status.textContent = 'Lectura detenida'; };
       const sleepSelect = this.querySelector<HTMLSelectElement>('[data-sleep-select]');
       const sleepCustom = this.querySelector<HTMLElement>('[data-sleep-custom]');
       const sleepMinutes = this.querySelector<HTMLInputElement>('[data-sleep-minutes]');
@@ -150,9 +159,9 @@
         if (!sleepMinutes?.reportValidity()) return;
         startSleep(sleepMinutes.valueAsNumber);
       });
-      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; });
-      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; });
-      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; });
+      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; syncWakeLock(); });
+      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; syncWakeLock(); });
+      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; syncWakeLock(); });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);
@@ -163,17 +172,18 @@
         stop();
         const run = generation;
         usingDeviceVoice = true;
+        syncWakeLock();
         const spoken: string = spokenReadingText(text);
         const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
         const next = (index: number) => {
           if (run !== generation) return;
-          if (index < 0 || index >= chunks.length) { usingDeviceVoice = false; delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
+          if (index < 0 || index >= chunks.length) { usingDeviceVoice = false; syncWakeLock(); delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
           const utterance = new SpeechSynthesisUtterance(chunks[index].trim());
           utterance.lang = 'es-ES';
           const voice = speechSynthesis.getVoices().find(v => v.lang === 'es-ES');
           if (voice) utterance.voice = voice;
           utterance.onend = () => next(nextStudyChunk(index, chunks.length, loop));
-          utterance.onerror = () => { if (run === generation) { usingDeviceVoice = false; delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
+          utterance.onerror = () => { if (run === generation) { usingDeviceVoice = false; syncWakeLock(); delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
           speechSynthesis.speak(utterance);
         };
         this.dataset.playing = 'true';
@@ -319,6 +329,7 @@
   .eco-sleep [hidden] { display: none; }
   .eco-sleep select, .eco-sleep input { max-width: 10rem; background: var(--sl-color-bg); color: var(--sl-color-text); border: 1px solid var(--sl-color-gray-4); padding: .3rem; border-radius: .3rem; }
   .eco-sleep input { width: 5rem; }
+  [data-screen-status] {font-size:.78rem; color:var(--sl-color-gray-2)}
   .eco-sleep output { font-variant-numeric: tabular-nums; font-weight: 600; }
   .study-controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
   .study-menu { position: fixed; z-index: 10000; background: var(--sl-color-bg); color: var(--sl-color-text); padding: .4rem; border: 1px solid var(--sl-color-gray-4); border-radius: .5rem; box-shadow: 0 3px 12px #0004; }
