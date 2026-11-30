@@ -31,3 +31,7 @@ Obtener Markdown estructurado conforme a estas reglas y, cuando corresponda, con
 ## Estado
 
 Criterios acordados; implementación y revisión del bloque I de TAI 2025 pendientes. No se certifica que los datos existentes ya cumplan estas reglas. Incorporar futuras reglas con ID estable, fecha, ejemplos y pruebas de regresión.
+
+## Excepción: transcripción fiel
+
+Cuando se solicite una transcripción lo más fiel posible (como los apuntes de Aurora), no aplicar automáticamente la segmentación ni la reorganización editorial. Preservar la estructura de origen. El protocolo específico de transcripción se definirá aparte; no modificar Aurora.
