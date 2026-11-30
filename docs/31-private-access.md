@@ -8,6 +8,8 @@ Estado 23-11-2026: candidata en rama `feature/private-01`, no publicada. Se prep
 
 ## Contrato
 
+- Corrección de estabilidad (30-11-2026): el retorno a una pestaña y la comprobación periódica de la misma sesión validada no reconstruyen el panel. Las comprobaciones simultáneas de foco y visibilidad comparten una solicitud en curso; si falla, se deniega o cambian las credenciales, el panel se oculta y se limpia. Una comprobación sin respuesta caduca a los 15 segundos. El acceso inicial y las operaciones sobre el almacén conservan sus verificaciones independientes. Prueba de regresión con datos ficticios; aceptación visual real pendiente.
+
 - Reutiliza el token de grano fino configurado en el editor. No se piden credenciales nuevas ni se amplían permisos.
 - El menú Área privada permanece oculto inicialmente, hasta que GitHub confirme la identidad autenticada y esta corresponda al ID estable autorizado de la cuenta propietaria. No basta con consultar una rama de un repositorio público.
 - Validación en cada entrada, retorno/foco, cambio del token en la pestaña o entre pestañas, y periódicamente mientras la página sea visible. Fallos de red, token inválido y otra identidad ocultan el menú y el panel. Resultados atrasados de una validación no restauran una sesión eliminada.

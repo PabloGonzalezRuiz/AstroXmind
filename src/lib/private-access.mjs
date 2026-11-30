@@ -27,6 +27,8 @@ export function installPrivateAccess(document) {
   const menuStatuses = [...document.querySelectorAll('[data-private-menu-status]')];
   if (!menus.length && !panels.length) return;
   let revision = 0;
+  let tokenAutorizado = '';
+  let pendiente;
   function update(authorized, text) {
     for (const element of [...menus, ...panels]) element.hidden = !authorized;
     for (const status of statuses) { status.hidden = authorized; status.textContent = text; }
@@ -34,16 +36,37 @@ export function installPrivateAccess(document) {
     if (!authorized) window.dispatchEvent(new window.Event(text === 'Comprobando autorización con GitHub…' ? 'astroxmind:private-access-checking' : 'astroxmind:private-access-revoked'));
   }
   async function refresh() {
+    const token = readToken(window);
+    if (pendiente?.token === token) return;
+    pendiente = undefined;
     const current = ++revision;
-    update(false, 'Comprobando autorización con GitHub…');
+    // La misma sesión ya verificada no necesita desmontar la interfaz.
+    // Cualquier cambio de identidad o fallo sigue cerrando el acceso.
+    if (!token || token !== tokenAutorizado) {
+      tokenAutorizado = '';
+      update(false, 'Comprobando autorización con GitHub…');
+    }
+    let timeout;
     try {
-      const token = readToken(window);
       if (!token) { update(false, 'Acceso restringido. Configura tu token de GitHub.'); return; }
-      const result = await validatePrivateIdentity(window, token);
+      pendiente = { token, current };
+      const result = await Promise.race([
+        validatePrivateIdentity(window, token),
+        new Promise((_, reject) => { timeout = window.setTimeout(() => reject(Error('Tiempo de comprobación agotado')), 15000); }),
+      ]);
       if (current !== revision || token !== readToken(window)) return;
-      update(result.authorized, result.message);
+      if (!result.authorized || tokenAutorizado !== token) {
+        tokenAutorizado = result.authorized ? token : '';
+        update(result.authorized, result.message);
+      }
     } catch {
-      if (current === revision) update(false, 'No se ha podido comprobar la autorización con GitHub.');
+      if (current === revision && token === readToken(window)) {
+        tokenAutorizado = '';
+        update(false, 'No se ha podido comprobar la autorización con GitHub.');
+      }
+    } finally {
+      window.clearTimeout(timeout);
+      if (pendiente?.current === current) pendiente = undefined;
     }
   }
   watchToken(window, refresh);
@@ -52,9 +75,8 @@ export function installPrivateAccess(document) {
   window.addEventListener('pageshow', refresh);
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') void refresh();
-    else { ++revision; update(false, 'Autorización pendiente de comprobación.'); }
   });
   const timer = window.setInterval(() => { if (document.visibilityState === 'visible') void refresh(); }, 60000);
-  window.addEventListener('pagehide', event => { ++revision; update(false, 'Autorización pendiente de comprobación.'); if (!event.persisted) window.clearInterval(timer); });
+  window.addEventListener('pagehide', event => { ++revision; pendiente = undefined; tokenAutorizado = ''; update(false, 'Autorización pendiente de comprobación.'); if (!event.persisted) window.clearInterval(timer); });
   void refresh();
 }

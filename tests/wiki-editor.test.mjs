@@ -101,6 +101,40 @@ test('entrada directa al área privada: sin datos privados ni autorización obso
   } finally { window.close(); }
 });
 
+test('volver a la pestaña conserva el asistente y agrupa controles simultáneos de acceso', async () => {
+  const dom = new JSDOM(renderPage('privado'), {url: 'https://example.test/AstroXmind/privado/', pretendToBeVisual: true});
+  const {window} = dom;
+  try {
+    const doc = window.document;
+    const panel = doc.querySelector('[data-private-authorized]');
+    let requests = 0, revoked = 0, release;
+    window.addEventListener('astroxmind:private-access-revoked', () => revoked++);
+    window.fetch = async () => { requests++; return {ok: true, json: async () => ({id: 4293401})}; };
+    saveToken(window, fakeToken);
+    installPrivateAccess(doc);
+    await settle();
+    assert.equal(panel.hidden, false);
+    const baseline = revoked;
+    window.fetch = () => { requests++; return new Promise(resolve => { release = resolve; }); };
+    Object.defineProperty(doc, 'visibilityState', { configurable: true, value: 'hidden' });
+    doc.dispatchEvent(new window.Event('visibilitychange'));
+    Object.defineProperty(doc, 'visibilityState', { configurable: true, value: 'visible' });
+    doc.dispatchEvent(new window.Event('visibilitychange'));
+    window.dispatchEvent(new window.Event('focus'));
+    assert.equal(requests, 2);
+    assert.equal(panel.hidden, false);
+    release({ok: true, json: async () => ({id: 4293401})});
+    await settle();
+    assert.equal(panel.hidden, false);
+    assert.equal(revoked, baseline);
+    window.dispatchEvent(new window.Event('focus'));
+    release({ok: false, status: 401});
+    await settle();
+    assert.equal(panel.hidden, true);
+    assert.equal(revoked, baseline + 1);
+  } finally { window.close(); }
+});
+
 test('inspector stays inside the editor and viewport even beside the right sidebar', () => {
   const bounds = inspectorBounds({left:605,bottom:65}, {left:43,right:836}, {left:0,top:0,right:1084,bottom:708});
   assert.ok(bounds.left >= 43 && bounds.left + bounds.width <= 836);
