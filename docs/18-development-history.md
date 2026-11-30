@@ -1,5 +1,9 @@
 # Historia completa de desarrollo desde el proyecto vacío
 
+## H-AURORA-01 · Cierre de fase (30-11-2026)
+
+Fase Aurora aceptada por el usuario y congelada funcionalmente. Base de código: [`ad2d846`](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67. No introducir nuevas funcionalidades ni refactorizar Aurora en este cierre. [Acta y criterios de reutilización](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-hito-aurora.md). La hoja de ruta general de AstroXmind conserva sus prioridades; la extracción de componentes Aurora queda aplazada hasta autorización expresa.
+
 Reconstruida el 17-11-2026 a partir del historial alcanzable desde main `2cdba361920b58a5002faa063e46660f22ff36ef`, archivos activos y auditorías versionadas. Las fechas/mensajes originales están en [registro completo de commits](history/commits-through-2cdba36.md). Esta narración agrupa cambios por finalidad; no afirma que cada prototipo siga activo.
 
 ## 1. Gobierno y primera instalación — 14-11-2026
