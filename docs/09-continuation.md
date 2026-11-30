@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## H-AURORA-01 · Cierre de fase (30-11-2026)
+
+Fase Aurora aceptada por el usuario y congelada funcionalmente. Base de código: [`ad2d846`](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67. No introducir nuevas funcionalidades ni refactorizar Aurora en este cierre. [Acta y criterios de reutilización](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-hito-aurora.md). La hoja de ruta general de AstroXmind conserva sus prioridades; la extracción de componentes Aurora queda aplazada hasta autorización expresa.
+
 ## Eco · arranque del bucle en iPhone (29-11-2026)
 
 Pablo valida que la selección en dos pasos funciona, pero el botón de bucle no inicia audio. Se aísla exclusivamente el arranque de bucle: índices del resaltado lógico, solicitud de reproducción en el mismo gesto sin cancelación de voz del sistema, posición diferida si faltan metadatos, menú conservado hasta confirmación del inicio y mensaje visible de fallo/reintento. Se conserva la ruta de lectura completa #63 y el menú #64. Pendiente validar en iPhone; no confundir pruebas de escritorio con aceptación táctil.
