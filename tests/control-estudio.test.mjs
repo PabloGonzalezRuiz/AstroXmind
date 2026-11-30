@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {nuevoSeguimiento,registrarEvento,registrarPreguntaOficial,vincular,construirGuia} from '../src/lib/control-estudio.mjs';
+const h={registros:[{id:'hist:2018:1',codigo:'X',titulo:'Tema',bloque:1,ruta:['Tema'],estudio1:0,estudio2:null,preguntas:[{id:'Q1',literal:'q1'},{id:'Q1',literal:'q1'}]}]};
+const doc={id:'doc-1',titulo:'Tema actual',pertenencias:[{codigo:'B1'}]};
+test('conserva estudio antiguo y deduplica preguntas sin declararlas verificadas',()=>{const [r]=construirGuia(h,nuevoSeguimiento());assert.equal(r.frecuencia,1);assert.equal(r.oficiales,0);assert.equal(r.repasos,0);assert.equal(r.historial[0].estudio1,0);assert.equal(r.historial[0].estudio2,null);});
+test('vínculo explícito conserva historial y agrega estadísticas por identidad estable',()=>{let s=registrarEvento(nuevoSeguimiento(),{id:'e1',tipo:'repaso',nodoId:'hist:2018:1',fecha:'2026-11-30T12:00:00Z'});s=vincular(s,'hist:2018:1','doc-1',['doc-1']);s=registrarPreguntaOficial(s,{id:'Q1',nodoId:'doc-1',anio:2025});s=registrarEvento(s,{id:'e2',tipo:'test',nodoId:'doc-1',preguntaId:'Q1',acierto:false,fecha:'2026-11-30T12:00:00Z'});const [r]=construirGuia(h,s,[doc]);assert.equal(r.id,'doc-1');assert.equal(r.repasos,1);assert.equal(r.frecuencia,1);assert.equal(r.oficiales,1);assert.equal(r.fallos,1);assert.equal(r.exito,0);assert.throws(()=>registrarEvento(s,s.eventos[0]));});
+test('no se mezclan dos filas con igual código sin decisión',()=>{const h2={registros:[h.registros[0],{...h.registros[0],id:'hist:2018:2'}]};assert.equal(construirGuia(h2,nuevoSeguimiento()).length,2);});
