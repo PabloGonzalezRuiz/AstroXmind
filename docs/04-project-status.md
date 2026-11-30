@@ -1,5 +1,11 @@
 # Estado real de AstroXmind
 
+## Cierre CALL-05 / IDX-01 · 30-11-2026
+
+Pablo ha aceptado las cinco pruebas visuales y el cierre formal de la creación de TAI 2025 LIBRE. Catálogo privado: 203 documentos (202 nodos editoriales y raíz técnica). Verificados hashes de ambos PDF archivados y cotejo íntegro del anexo V (F02/F03), programa oficial (33 temas, 5387 caracteres sin espacios) y transcripción y evidencia CPS. No se certifica ausencia de rectificaciones posteriores ni se incorporan cortes reales. Recargas #68 aceptadas por Pablo. La aceptación consta en el expediente privado; no equivale a COVER-01.
+
+Siguiente: [TEM-RAW-01 (#70)](https://github.com/PabloGonzalezRuiz/AstroXmind/issues/70), definir preparación por fases y recibir los DOCX de teoría; no importar preguntas ni segunda convocatoria todavía. [ECO-TREE-01 (#69)](https://github.com/PabloGonzalezRuiz/AstroXmind/issues/69) queda aplazado. Mantener REUSE-01 y originales intactos.
+
 ## Auditoría vigente · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.

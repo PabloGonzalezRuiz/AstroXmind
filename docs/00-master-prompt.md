@@ -1,5 +1,11 @@
 # Prompt maestro de continuidad
 
+## Cierre CALL-05 / IDX-01 · 30-11-2026
+
+Pablo ha aceptado las cinco pruebas visuales y el cierre formal de la creación de TAI 2025 LIBRE. Catálogo privado: 203 documentos (202 nodos editoriales y raíz técnica). Verificados hashes de ambos PDF archivados y cotejo íntegro del anexo V (F02/F03), programa oficial (33 temas, 5387 caracteres sin espacios) y transcripción y evidencia CPS. No se certifica ausencia de rectificaciones posteriores ni se incorporan cortes reales. Recargas #68 aceptadas por Pablo. La aceptación consta en el expediente privado; no equivale a COVER-01.
+
+Siguiente: [TEM-RAW-01 (#70)](https://github.com/PabloGonzalezRuiz/AstroXmind/issues/70), definir preparación por fases y recibir los DOCX de teoría; no importar preguntas ni segunda convocatoria todavía. [ECO-TREE-01 (#69)](https://github.com/PabloGonzalezRuiz/AstroXmind/issues/69) queda aplazado. Mantener REUSE-01 y originales intactos.
+
 **Normativa editorial TEM-01:** consultar y mantener [Criterios de transformación editorial](40-criterios-transformacion-editorial.md) antes de segmentar o estructurar textos para la wiki. Registro de reglas acordadas; no implica crear un laboratorio ni una interfaz.
 
 ## Auditoría vigente · H-ASTRO-01 · 30-11-2026
