@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## H-AURORA-01 · Cierre de fase (30-11-2026)
+
+Fase Aurora aceptada por el usuario y congelada funcionalmente. Base de código: [`ad2d846`](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67. No introducir nuevas funcionalidades ni refactorizar Aurora en este cierre. [Acta y criterios de reutilización](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-hito-aurora.md). La hoja de ruta general de AstroXmind conserva sus prioridades; la extracción de componentes Aurora queda aplazada hasta autorización expresa.
+
 ## Auditoría vigente · 27-11-2026 — H-CATALOGO-01
 
 Base auditada: [main ec1c44c](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ec1c44ceddabd8781ac1027c0f864ba67ece37a7), PR #36 fusionado. [CI #412](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/46008687160) y [Build #445](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/46008687162) concluyeron correctamente sobre su rama. No se ha repetido el build local ni confirmado el despliegue de ese SHA en esta auditoría. La comprobación privada se apoya en la evidencia registrada en continuidad (26–27/11), no en una nueva escritura ni aceptación.
