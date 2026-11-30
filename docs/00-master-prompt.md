@@ -1,5 +1,7 @@
 # Prompt maestro de continuidad
 
+**Normativa editorial TEM-01:** consultar y mantener [Criterios de transformación editorial](40-criterios-transformacion-editorial.md) antes de segmentar o estructurar textos para la wiki. Registro de reglas acordadas; no implica crear un laboratorio ni una interfaz.
+
 ## Auditoría vigente · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.
