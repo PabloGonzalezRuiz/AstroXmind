@@ -414,6 +414,8 @@ test('ED-04B rechaza revisión obsoleta y no fuerza el guardado si falla el avan
 test('programa aceptado conserva visor de solo lectura y bloquea edición',async()=>{
   const {op,modelo,datos,versionId,enc}=borradorEditable();
   datos.programaBorrador.estado='ACEPTADO';
+  datos.faseActual='ACEPTADO';
+  datos.criteriosCPS={estado:'aceptado',fechaDocumento:'2026-05-18',ruta:'criterios.pdf',derivados:[],primeraParte:{umbralInicialPorcentaje:50,sueloPorcentaje:30,objetivoGeneral:3,objetivoDiscapacidad:1},segundaParte:{sueloPorcentaje:30,objetivoGeneral:1,objetivoDiscapacidad:1}};
   modelo.versions.find(v=>v.id===versionId).status='accepted';
   const html=readFileSync(new URL('../dist/oposiciones/index.html',import.meta.url),'utf8');
   const {window}=new JSDOM(html,{url:'https://example.test/AstroXmind/oposiciones/?o=tai&anio=2025#programa-desglosado'});
@@ -422,6 +424,9 @@ test('programa aceptado conserva visor de solo lectura y bloquea edición',async
   const doc=window.document;doc.querySelector('[data-private-authorized]').hidden=false;instalarOposiciones(doc);
   for(let i=0;i<100&&!doc.querySelector('#programa-desglosado');i++)await new Promise(r=>setTimeout(r,10));
   const section=doc.querySelector('#programa-desglosado');assert.ok(section);
+  assert.match(doc.querySelector('[data-ficha-convocatoria]').textContent,/Documento de 2026-05-18 · Aceptado/);
+  assert.match(doc.querySelector('[data-convocatoria-list]').textContent,/Documento de 2026-05-18 · Aceptado/);
+  assert.ok(![...doc.querySelectorAll('button')].some(b=>b.textContent==='Eliminar PDF y reiniciar'));
   assert.match(section.textContent,/ACEPTADO.*Solo lectura/);assert.match(section.querySelector('.programa-arbol').textContent,/Redes/);
   assert.match(section.querySelector('[data-editor-contextual]').textContent,/trabajar en copia/);
   assert.ok(mocked.calls.every(c=>c.options.method==='GET'));

@@ -601,7 +601,7 @@ export function instalarOposiciones(document) {
       campo('Desempate final', datos.modalidad === 'PROMOCION_INTERNA' ? 'Antigüedad global, nota de oposición y méritos según colectivo; consultar anexo VI, apartado 4.' : 'Mayor puntuación directa práctica; más aciertos en práctica, luego en teoría; menos errores en práctica, luego en teoría; finalmente orden de actuación.');
     } else campo('Reglas detalladas', 'Perfil de corrección no disponible. Consultar el BOE.');
     if (c?.primeraParte && c?.segundaParte) {
-      campo('Criterios CPS', `Documento de ${c.fechaDocumento} · Pendiente de revisión`);
+      campo('Criterios CPS', `Documento de ${c.fechaDocumento} · ${c.estado === 'aceptado' ? 'Aceptado' : 'Pendiente de revisión'}`);
       campo('Teoría · selección CPS', `Umbral inicial: ${c.primeraParte.umbralInicialPorcentaje}%. Objetivo: ${c.primeraParte.objetivoGeneral} generales y ${c.primeraParte.objetivoDiscapacidad} discapacidad. Suelo: ${c.primeraParte.sueloPorcentaje}%.`);
       campo('Práctica · selección CPS', `Objetivo: ${c.segundaParte.objetivoGeneral} generales y ${c.segundaParte.objetivoDiscapacidad} discapacidad. Suelo: ${c.segundaParte.sueloPorcentaje}%.`);
       campo('Transformación CPS', 'El corte equivale a 25 puntos; el máximo a 50. Las puntuaciones aprobadas se transforman proporcionalmente. Empates en el corte: pasan todos.');
@@ -670,7 +670,7 @@ export function instalarOposiciones(document) {
       titulo.append(anual); li.append(titulo);
       if (!esDetalle) {
         const resumen = document.createElement('p');
-        resumen.textContent = datos.pdfOficial ? `PDF registrado · ${datos.pdfOficial.plazas?.total ?? '—'} plazas · ${datos.pdfOficial.temas ?? '—'} temas · ${datos.criteriosCPS ? 'Criterios CPS incorporados' : 'Criterios CPS pendientes'} · Pendiente de revisión` : 'Paso 1 pendiente · PDF oficial pendiente de subir';
+        resumen.textContent = datos.pdfOficial ? `PDF registrado · ${datos.pdfOficial.plazas?.total ?? '—'} plazas · ${datos.pdfOficial.temas ?? '—'} temas · ${datos.criteriosCPS ? 'Criterios CPS incorporados' : 'Criterios CPS pendientes'} · ${datos.faseActual === 'ACEPTADO' ? 'Aceptado' : 'Pendiente de revisión'}` : 'Paso 1 pendiente · PDF oficial pendiente de subir';
         li.append(resumen);
         const abrir = document.createElement('a'); abrir.href = anual.href; abrir.textContent = 'Abrir / continuar convocatoria'; li.append(abrir);
         return li;
@@ -691,9 +691,9 @@ export function instalarOposiciones(document) {
             status.textContent = `Convocatoria ${datos.anio} lista para volver a subir.`; tokenActivo = ''; await cargar();
           } catch (error) { if (actual === revision) { status.textContent = error.message; reset.disabled = false; actualizarDisponibilidad(); editButton.disabled = false; finalizarCarga(); } }
         });
-        li.append(' · ', reset);
+        if (datos.faseActual !== 'ACEPTADO') li.append(' · ', reset);
         if (datos.pdfOficial.derivados) {
-          li.append(` · ${datos.pdfOficial.publicacion} · ${datos.pdfOficial.referencia} · ${datos.pdfOficial.temas} temas · Pendiente de revisión`);
+          li.append(` · ${datos.pdfOficial.publicacion} · ${datos.pdfOficial.referencia} · ${datos.pdfOficial.temas} temas · ${datos.faseActual === 'ACEPTADO' ? 'Aceptado' : 'Pendiente de revisión'}`);
           const resumen = document.createElement('p');
           const p = datos.pdfOficial.plazas, e = datos.pdfOficial.examen;
           resumen.textContent = [p && `Plazas: ${p.total} (general: ${p.general}; discapacidad: ${p.discapacidad})`, e && `Examen: ${e.teoria} preguntas teóricas, ${e.practica} prácticas, ${e.duracionMinutos} min; penalización ${e.penalizacion.numerador}/${e.penalizacion.denominador}`, ...(datos.pdfOficial.bloques || []).map(b=>`${b.numero}. ${b.titulo}: ${b.temas} temas`)].filter(Boolean).join(' · ');
@@ -706,7 +706,7 @@ export function instalarOposiciones(document) {
           if(datos.modalidad === 'PROMOCION_INTERNA') {
             const aviso = document.createElement('p'); aviso.textContent = 'Pendiente de adaptar y validar el analizador CPS de promoción interna. No se mezclan los criterios de ingreso libre.'; paso3.append(aviso);
           } else if(datos.criteriosCPS){
-            const c=datos.criteriosCPS, resumen=document.createElement('p'); resumen.textContent=`Documento de ${c.fechaDocumento} · Pendiente de revisión · Umbral teórico inicial: ${c.primeraParte.umbralInicialPorcentaje}% · Suelo: ${c.primeraParte.sueloPorcentaje}% · Cortes reales pendientes.`; paso3.append(resumen);
+            const c=datos.criteriosCPS, resumen=document.createElement('p'); resumen.textContent=`Documento de ${c.fechaDocumento} · ${c.estado === 'aceptado' ? 'Aceptado' : 'Pendiente de revisión'} · Umbral teórico inicial: ${c.primeraParte.umbralInicialPorcentaje}% · Suelo: ${c.primeraParte.sueloPorcentaje}% · Cortes reales pendientes.`; paso3.append(resumen);
             const archivos=document.createElement('ul'); for(const path of [c.ruta,...c.derivados]){const item=document.createElement('li'), a=document.createElement('a'); a.href=githubUrl(path); a.textContent=path.split('/').at(-1); a.target='_blank'; a.rel='noopener noreferrer'; item.append(a); archivos.append(item);} paso3.append(archivos);
           }else{
             const p=document.createElement('p'); p.textContent='Sube el PDF publicado por la CPS para completar las reglas de evaluación. No sustituye las bases de la convocatoria.'; paso3.append(p);
