@@ -11,6 +11,7 @@ import { eventoRevisionEditor } from './editor-contextual.mjs';
 import { abrirModeloPrograma, prepararGuardadoPrograma } from './programa-editor-browser.mjs';
 import { prepararRevisionEditor, abrirRevisionEditor, leerPuntero } from './editor-persistencia.mjs';
 import { abrirCatalogoConocimiento } from './almacen-conocimiento.mjs';
+import { validarSeguimiento } from './control-estudio.mjs';
 import { crearCacheConocimiento } from './cache-conocimiento.mjs';
 
 const repository = 'PabloGonzalezRuiz/AstroXmind-Datos';
@@ -817,4 +818,28 @@ export function instalarOposiciones(document) {
   if (panel.hidden && readToken(window) && (authStatus.textContent.includes('Comprobando') || authStatus.textContent.includes('Comprueba la conexión'))) iniciarCarga('Comprobando acceso a GitHub…');
   else if (panel.hidden) finalizarCarga();
   void cargar();
+}
+
+/** Abre exclusivamente la fuente histórica y el seguimiento personal desde el mismo HEAD. */
+export async function abrirControlEstudio(window,token){
+  const snapshot=await instantanea(window,token);
+  async function leer(ruta){
+    vigente(window,token);const a=await obtener(window,token,`/contents/${ruta}?ref=${snapshot.head}`);
+    if(a.encoding!=='base64'||typeof a.content!=='string'||a.size>900000)throw Error('Archivo de seguimiento ilegible.');
+    return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(window.atob(a.content),c=>c.charCodeAt(0)));
+  }
+  const [historico,seguimiento]=await Promise.all(['ControlEstudio/historico-2018.json','ControlEstudio/seguimiento.json'].map(async ruta=>JSON.parse(await leer(ruta))));
+  if(historico.schemaVersion!==1||!Array.isArray(historico.registros))throw Error('Fuente histórica inválida.');
+  validarSeguimiento(seguimiento);
+  let consumido=false;
+  return {historico,seguimiento,async documentos(){
+    const catalogo=parse(await leer('Conocimiento/catalogo.yaml'),{maxAliasCount:0});
+    if(!Array.isArray(catalogo.documentos)||!catalogo.documentos.every(id=>/^doc-[a-f0-9-]+$/.test(id)))throw Error('Catálogo inválido.');
+    const docs=[];for(let i=0;i<catalogo.documentos.length;i+=8)docs.push(...await Promise.all(catalogo.documentos.slice(i,i+8).map(async id=>parse(await leer(`Conocimiento/Documentos/${id}/metadatos.yaml`),{maxAliasCount:0}))));
+    vigente(window,token);return docs;
+  },async guardar(next){
+    if(consumido)throw Error('Vuelve a abrir el seguimiento antes de guardar.');
+    validarSeguimiento(next);consumido=true;
+    return persistirArchivos(window,token,snapshot,[{ruta:'ControlEstudio/seguimiento.json',yaml:JSON.stringify(next,null,2)+'\n'}],'Control de estudio: guardar seguimiento');
+  }};
 }

@@ -1,0 +1,41 @@
+const assert = (ok, msg) => { if (!ok) throw Error(msg); };
+export const nuevoSeguimiento = () => ({schemaVersion:1, eventos:[], vinculos:{}, prioridades:{}, preguntasOficiales:[]});
+export function validarSeguimiento(s) {
+  assert(s?.schemaVersion===1 && Array.isArray(s.eventos) && Array.isArray(s.preguntasOficiales) && s.vinculos && s.prioridades,'Seguimiento inválido.');
+  assert(new Set(s.eventos.map(e=>e.id)).size===s.eventos.length,'Eventos duplicados.');
+  for(const e of s.eventos) assert(typeof e.id==='string' && typeof e.nodoId==='string' && Number.isFinite(Date.parse(e.fecha)) && (e.tipo==='repaso'||(e.tipo==='test'&&typeof e.preguntaId==='string'&&typeof e.acierto==='boolean')),'Evento inválido.');
+  return s;
+}
+export function destino(id,s){return Object.hasOwn(s.vinculos,id)?s.vinculos[id]:id;}
+export function registrarEvento(s,e){
+  validarSeguimiento(s); const next=structuredClone(s);
+  if(next.eventos.some(x=>x.id===e.id)) throw Error('Evento ya registrado.');
+  next.eventos.push(e);return validarSeguimiento(next);
+}
+export function vincular(s,historico,doc,idsCatalogo){
+  assert(historico.startsWith('hist:')&&idsCatalogo.includes(doc),'Vínculo inválido.');
+  assert(!Object.hasOwn(s.vinculos,historico)||s.vinculos[historico]===doc,'El registro ya tiene un destino distinto.');
+  return {...s,vinculos:{...s.vinculos,[historico]:doc}};
+}
+export function registrarPreguntaOficial(s,p){
+  assert(p&&typeof p.id==='string'&&p.id.trim()&&typeof p.nodoId==='string'&&Number.isInteger(p.anio),'Pregunta oficial inválida.');
+  if(s.preguntasOficiales.some(x=>x.id===p.id&&x.nodoId===p.nodoId))return s;
+  return {...s,preguntasOficiales:[...s.preguntasOficiales,p]};
+}
+/** @param {any} historico @param {any} s @param {any[]} documentos */
+export function construirGuia(historico,s,documentos=[]){
+  validarSeguimiento(s);const grupos=new Map();
+  const group=(id)=>{if(!grupos.has(id))grupos.set(id,{id,titulo:id,codigo:'',bloque:null,ruta:[],historial:[],preguntas:new Map(),eventos:[],estadoEditorial:'sin confirmar'});return grupos.get(id);};
+  for(const d of documentos){const g=group(d.id);g.titulo=d.titulo;g.codigo=d.pertenencias?.map(p=>p.codigo).filter(Boolean).join(' · ')||'';g.estadoEditorial='catalogado';}
+  for(const r of historico.registros){const g=group(destino(r.id,s));if(g.estadoEditorial!=='catalogado'){g.titulo=r.titulo;g.codigo=r.codigo;g.bloque=r.bloque;g.ruta=r.ruta;}
+    g.historial.push(r);for(const p of r.preguntas){const key=p.id||p.literal.toLowerCase();g.preguntas.set(key,{id:key,historica:true,validada:false});}}
+  for(const p of s.preguntasOficiales){const g=group(destino(p.nodoId,s));g.preguntas.set(p.id,{id:p.id,historica:false,validada:true,anio:p.anio});}
+  for(const e of s.eventos)group(destino(e.nodoId,s)).eventos.push(e);
+  return [...grupos.values()].map(g=>{
+    const tests=g.eventos.filter(e=>e.tipo==='test'),repasos=g.eventos.filter(e=>e.tipo==='repaso'),aciertos=tests.filter(e=>e.acierto).length;
+    const preguntas=[...g.preguntas.values()];const frecuencia=preguntas.length;
+    const importancia=s.prioridades[g.id]??(frecuencia>=3?'ALTA':frecuencia?'MEDIA':'BAJA');
+    const ultimo=repasos.map(e=>e.fecha).sort().at(-1)??null;
+    return {...g,preguntas,frecuencia,oficiales:preguntas.filter(p=>p.validada).length,repasos:repasos.length,ultimo,tests:tests.length,aciertos,fallos:tests.length-aciertos,exito:tests.length?Math.round(aciertos/tests.length*100):null,importancia,estado:repasos.length===0?'Sin repasos registrados':tests.length>=3&&aciertos/tests.length>=.8?'Consolidado':'En estudio'};
+  }).sort((a,b)=>b.frecuencia-a.frecuencia||a.repasos-b.repasos||a.titulo.localeCompare(b.titulo,'es'));
+}

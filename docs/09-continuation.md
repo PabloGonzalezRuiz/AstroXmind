@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## EST-01 · Control de estudio y flujo de teoría 2025 (30-11-2026)
+
+Implementación inicial en revisión: [contrato EST-01](40-control-estudio.md). Índice histórico y seguimiento personal en almacén privado, sin altas en el catálogo ni importación de preguntas. Se preparan guía, repasos, frecuencia, prioridades y contrato de futuros test. Siguiente: validar la entrega y acordar códigos de pregunta incluyendo reservas; después procesar preguntas 2025 contra RAW/OneDrive conservando padres y aprobación editorial.
+
 ## Cierre CALL-05 / IDX-01 · 30-11-2026
 
 Pablo ha aceptado las cinco pruebas visuales y el cierre formal de la creación de TAI 2025 LIBRE. Catálogo privado: 203 documentos (202 nodos editoriales y raíz técnica). Verificados hashes de ambos PDF archivados y cotejo íntegro del anexo V (F02/F03), programa oficial (33 temas, 5387 caracteres sin espacios) y transcripción y evidencia CPS. No se certifica ausencia de rectificaciones posteriores ni se incorporan cortes reales. Recargas #68 aceptadas por Pablo. La aceptación consta en el expediente privado; no equivale a COVER-01.
