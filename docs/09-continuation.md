@@ -1,5 +1,14 @@
 # Reanudar AstroXmind
 
+## PRIORIDAD 1 · 01-12-2026 · TEM-RAW-01 — Perfeccionar filtro DOCX → MD RAW
+
+Decisión de Pablo (30-11-2026): mañana comenzar exclusivamente por el DOCX de Constitución `T01.Constitucion 1978/Blq1T01LaCnsttcionEspanolaDe1978.docx`. Los 25 DOCX del bloque I se descargaron y verificaron, conservando rutas originales; el corpus y plan se guardaron como `TAI-RAW-B01-completo.zip` (aún no incorporado al repositorio privado). Pandoc 3.1.11.1 ya produjo una extracción de prueba.
+
+- Objetivo inmediato: MD RAW limpio que preserve el contenido y la jerarquía semántica; estudiar con Pablo si conservar listas anidadas y cómo representarlas. Eliminar cabeceras/pies de página, separadores y adornos de Word no semánticos; no confundir cabeceras de página con títulos de contenido.
+- Revisar poco a poco el resultado de extracción y cada regla, mostrando antes/después, diferencias y casos dudosos. Conservar imágenes y marcas en derivados o metadatos hasta decidir su tratamiento; no perder información de forma silenciosa.
+- Preferir Pandoc y filtros AST Lua/Python deterministas, versionados y reproducibles. Separar limpieza técnica de transformación editorial, segmentación e incorporación definitiva.
+- No aplicar masivamente a los otros 24 DOCX, importar preguntas, promover contenido ni crear carpetas definitivas en el repositorio privado hasta aceptación del piloto y acuerdo de estructura. EST-01 queda detrás de esta prioridad.
+
 ## EST-01 · Control de estudio y flujo de teoría 2025 (30-11-2026)
 
 Implementación inicial en revisión: [contrato EST-01](40-control-estudio.md). Índice histórico y seguimiento personal en almacén privado, sin altas en el catálogo ni importación de preguntas. Se preparan guía, repasos, frecuencia, prioridades y contrato de futuros test. Siguiente: validar la entrega y acordar códigos de pregunta incluyendo reservas; después procesar preguntas 2025 contra RAW/OneDrive conservando padres y aprobación editorial.
