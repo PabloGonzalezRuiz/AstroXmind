@@ -1,0 +1,58 @@
+# Laboratorio de interoperabilidad XMind — referencia técnica
+
+Fecha: 2026-12-01. Estado: investigación en curso. Alcance: XMind Desktop, archivos nativos y conversión PMD/AstroXmind. No es una especificación oficial de XMind. Resultados registrados a partir de las auditorías de sesión; no generalizar a otras versiones sin repetir las pruebas.
+
+## Índice
+- XM-COPY-01: copia entre documentos, identidad y estilos.
+- XM-IMAGE-01: recursos gráficos y dimensiones.
+- XM-MATRIX-01: matrices y persistencia.
+- Próximas pruebas y requisitos del conversor.
+
+## XM-COPY-01
+Método: abrir dos documentos independientes, seleccionar una rama de 55 nodos, copiar y pegar en el nodo central del destino, guardar y comparar los archivos nativos.
+| Propiedad | Resultado registrado |
+|---|---|
+| Jerarquía, títulos y orden | 55/55 conservados |
+| Identificadores nativos | 0/55 conservados; regenerados |
+| Marcadores personalizados | 55/55 conservados |
+| Notas e identificadores AstroXmind contenidos en ellas | 55/55 conservados |
+| Estilos heredados | Adaptación al tema de destino (rojo a azul en la raíz de la rama) |
+
+### Copiar estilo
+Seleccionar nodo origen, Ctrl+Alt+C; seleccionar nodo destino, Ctrl+Alt+V; guardar y comparar. El nodo seleccionado recuperó el estilo; los 54 descendientes no cambiaron. La auditoría registró 20 propiedades explícitas en destino. IDs, notas y marcadores permanecieron intactos.
+Implicación: distinguir identidad del concepto, identidad de aparición e ID nativo. No asumir que pegar estilo aplica formato recursivo. Resolver herencia y estilos explícitos por separado.
+
+## XM-IMAGE-01
+Método: insertar JPG local, guardar, copiar nodo a otro documento y comparar recurso y metadatos. Después sustituir por ilustración predefinida y guardar; realizar redimensionamiento en una copia.
+- JPG de prueba: 979 × 685 píxeles, 67.437 bytes. Copia binaria idéntica, misma huella SHA-256, referencia y asociación al nodo; ID nativo regenerado.
+- En las muestras, los recursos se almacenan en resources/ con nombre basado en SHA-256; image.src contiene la referencia xap:resources/...
+- Sustitución por ilustración SVG de 15.154 bytes: mismo nodo y marcadores, referencia nueva y recurso JPG anterior eliminado al guardar en esa muestra. No demuestra que se elimine un recurso aún utilizado por otros nodos.
+- Redimensionamiento manual del JPG: image.width = 129.0868002609784 e image.height = 90.32120345124639; proporción conservada. La imagen sin ajuste no tenía dimensiones explícitas.
+- Pendiente: copia entre documentos de SVG y de dimensiones explícitas.
+Implicación: conservar bytes, tipo, referencia, dimensiones opcionales; deduplicar por contenido y no eliminar recursos todavía referenciados.
+
+## XM-MATRIX-01
+Auditoría previa de guardado nativo v0.2: 393/393 IDs, 29/29 recursos de marcadores, 7/7 hojas y 4/4 matrices conservados; títulos, jerarquía, orden, notas y asociación de celdas a columnas sin cambios registrados. Nueve definiciones de estilo modificadas internamente; cotejo detallado pendiente. Esto demuestra persistencia de guardado, no copia de Matrix ni reversibilidad PMD.
+Contrato provisional: [Matrix en PMD](41-matrix-pmd.md).
+
+## Registro de pruebas
+- [x] 1.1 Preparación de documentos.
+- [x] 1.2 Copia de rama.
+- [x] 2.1 Jerarquía y contenido.
+- [x] 2.2 Identificadores.
+- [x] 2.3 Marcadores.
+- [x] 2.4 Estilos heredados y copia de estilo.
+- [x] 2.5 Notas e imágenes: pruebas básicas, con reservas indicadas.
+- [ ] 2.6 Relaciones, Summary y Boundary.
+- [ ] 3.1 Copia de Matrix.
+- [ ] 3.2 Auditoría final.
+Progreso de pruebas principales: 7/10, no equivale a certificación completa.
+
+### Próximo experimento 2.6.A
+En una copia de prueba, crear relación entre dos nodos con etiqueta REL.TEST; guardar. Comparar IDs de extremos, etiqueta, geometría y estilo. Copiar ambos extremos juntos y después solo uno para determinar remapeo y referencias huérfanas. Repetir para Summary y Boundary; después Matrix completa y parcial.
+
+## Protocolo reproducible
+Registrar versión exacta de Desktop, SO, archivo de origen/destino (hash), pasos, cambios visuales, diferencias JSON y hashes de recursos. Abrir .xmind como ZIP, inspeccionar entradas JSON y recursos sin modificar originales. Comparar por ruta estructural y por identidad propia, no únicamente por ID nativo. Clasificar cada resultado como observado, inferido o pendiente. Crear fixtures sintéticos sin datos personales, imágenes privadas ni temario; publicar únicamente fixtures autorizados. No se han adjuntado binarios originales a esta referencia.
+
+## Aplicación al proyecto
+Convertir cada hallazgo en requisito y prueba de regresión de XMind ↔ PMD ↔ XMind. Prioridad: Matrix y árboles XMind como fuente preferente; filtrado DOCX RAW aplazado. Mantener esta referencia independiente del estado operativo y actualizarla tras cada experimento.
