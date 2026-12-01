@@ -137,7 +137,7 @@ Estas son consecuencias de diseño, no funcionalidades ya implementadas ni garan
 - [x] 2.5 Notas e imágenes: alcance básico.
 - [x] 2.6 Relaciones, Summary y Boundary.
 - [x] 3.1 Copia de Matrix: alcance básico.
-- [ ] 3.2 Auditoría final: consolidación terminada; catálogo empírico de propiedades y contrato de copia e identidad publicados; requisitos del conversor publicados; registro de limitaciones priorizadas publicado; hoja de ruta e hito pendientes.
+- [ ] 3.2 Auditoría final: consolidación terminada; catálogo empírico de propiedades y contrato de copia e identidad publicados; requisitos del conversor publicados; registro de limitaciones priorizadas publicado; hoja de ruta y continuidad actualizadas; hito pendiente.
 
 Progreso de pruebas principales: 9/10. No equivale a certificación integral. La revisión de consolidación comprobó integridad ZIP y lectura de content.json de 22 muestras (incluidos archivos auxiliares), y volvió a comparar rama de 55 nodos, estilos y JPG redimensionado. Los archivos originales no se publican. Las pruebas históricas de guardado y capturas se conservan como evidencia registrada, no como una ejecución nueva de XMind.
 
