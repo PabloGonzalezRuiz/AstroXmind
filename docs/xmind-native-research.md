@@ -44,9 +44,9 @@ Contrato provisional: [Matrix en PMD](41-matrix-pmd.md).
 - [x] 2.4 Estilos heredados y copia de estilo.
 - [x] 2.5 Notas e imágenes: pruebas básicas, con reservas indicadas.
 - [x] 2.6 Relaciones, Summary y Boundary.
-- [ ] 3.1 Copia de Matrix.
+- [x] 3.1 Copia de Matrix.
 - [ ] 3.2 Auditoría final.
-Progreso de pruebas principales: 8/10, no equivale a certificación completa.
+Progreso de pruebas principales: 9/10, no equivale a certificación completa.
 
 ### Próximo experimento 2.6.A
 En una copia de prueba, crear relación entre dos nodos con etiqueta REL.TEST; guardar. Comparar IDs de extremos, etiqueta, geometría y estilo. Copiar ambos extremos juntos y después solo uno para determinar remapeo y referencias huérfanas. Repetir para Summary y Boundary; después Matrix completa y parcial.
@@ -99,3 +99,7 @@ Inspección directa de AX.MATRIX.PARTIAL.xmind: ZIP íntegro; raíz `org.xmind.u
 
 ### XM-MATRIX-01 · 3.1.C — Reordenación de columnas
 Comparación directa de AX.MATRIX.COPY.xmind y AX.MATRIX.REORDER.xmind: ambos ZIP íntegros. La definición `extensions[provider=org.xmind.ui.spreadsheet]` de columnas pasa de leading-column Procedimiento, column Activo, column Estado a column Estado, column Activo, leading-column Procedimiento. Los nueve subárboles de fila (`children`) son exactamente iguales en JSON, con sus 18 celdas, IDs, títulos, labels y marcadores; todas las propiedades de la raíz Matrix salvo extensions son idénticas. La columna principal conserva su tipo leading-column aunque aparezca al final de la definición. Requisito: conservar el orden declarado y el tipo de columna por separado; resolver asociación de celdas por labels, no por índice. No se aportó captura para confirmar el orden visual efectivo. Siguiente 3.1.D: estilos explícitos de celdas y encabezados.
+
+
+### XM-MATRIX-01 · 3.1.D — Estilos explícitos y orden visual
+AX.MATRIX.STYLES.xmind: ZIP íntegro; inspección directa del content.json. Cuatro nodos con style.properties: ART/Estado `fill-pattern: solid` (sin color explícito svg:fill); NUM/Estado `fo:color: #E32C2DFF`; FMT/Estado `fo:font-weight: 700`; ART (nodo de fila) `fo:text-decoration: line-through underline`. La captura confirma relleno, texto rojo, negrita y decoración. No se verificó un estilo independiente del encabezado de columna. El usuario no pudo modificar anchura; no concluir que XMind no lo admite. La definición de columnas permanece Estado, Activo, leading-column Procedimiento, pero la captura muestra Procedimiento, Estado, Activo: leading-column se presenta a la izquierda en esta muestra independientemente de su posición declarada. Requisito: conservar orden nativo y proyectar columna principal primero, aplicar estilos por nodo y resolver valores heredados; no inventar anchuras. Fase 3.1 completada en alcance básico, con reservas sobre encabezados y dimensiones; 9/10 principales. Pendiente 3.2 auditoría final y verificación round-trip como fase de implementación separada.
