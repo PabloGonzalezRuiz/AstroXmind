@@ -1,5 +1,16 @@
 # Instrucciones de continuidad
 
+## Actualización vigente · 01-12-2026 · XMind / Matrix
+
+Prevalece sobre estados y órdenes históricos inferiores. Véase [auditoría y contrato de continuidad](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-12-01-xmind-matrix.md).
+
+- CALL-05 / IDX-01: cierre aceptado el 30-11; 203 documentos (raíz técnica incluida), 33 temas. No equivale a COVER-01.
+- XMind base experimental TAI.LBR.2025 v0.2: siete hojas, cuatro Matrix nativas, 393 nodos, 29 marcadores, nueve clases de formato y 16 reglas. Validación visual y guardado estructural registrados; cotejo detallado de estilos pendiente. No confundir prototipo externo con funcionalidad publicada.
+- MATRIX-01: representación reversible PMD; MATRIX-02: renderizador específico que reutilice infraestructura TreeTable, máxima fidelidad visual a XMind; MATRIX-03: pruebas XMind ↔ PMD ↔ XMind. Después motor de reglas, procedimientos e integración con editor. No reducir Matrix a tabla Markdown.
+- TEM-RAW-01 (#70) conserva prioridad explícita del piloto Constitución; Matrix es la siguiente fase del experimento XMind, sin resolver unilateralmente la prioridad relativa. No procesar masivamente ni importar preguntas sin aceptación.
+- Auditoría del SHA 2e74ed162ae641993b9f598fea303291cbee23a4: CI, Wiki Build y Pages exitosos según Actions; no se repitió build local ni prueba visual de la wiki. Solo cambios documentales; conservar originales privados e historia.
+
+
 **ED-04C (26-11-2026):** integración visual contextual implementada en PR #17; el editor único abre el programa desde Paso 3 con identidad/versiones explícitas, guarda revisiones inmutables, notifica y verifica el estado del paso sin recargar. Pruebas locales simuladas; sin escritura en TAI 2025. Tras CI y publicación, ED-05 es la aceptación manual con expediente real y fixtures de retirada segura. No confundir revisión editorial con aprobación oficial; CALL-05 posterior.
 
 **IDX-01 (26-11-2026, aprobado por Pablo):** antes de TEM-01 completar índice global inverso sobre catálogo Markdown/YAML, sin duplicar fuente canónica; consultas por UUID, convocatoria/versión, jerarquía, referencias y concepto. Motor puro y contrato de retirada reversible ya implementados ([docs/38-indice-conocimiento.md](docs/38-indice-conocimiento.md)); falta conectar catálogo y almacén real con revisión esperada, archivo histórico y commit atómico. No purgar documentos ni modificar expedientes reales durante las pruebas. Reanudar ED-04C visual y ED-05; validar IDX-01 antes de importación masiva, mantener PROG-03 y DIST-02 aplazados.

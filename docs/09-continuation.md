@@ -1,5 +1,16 @@
 # Reanudar AstroXmind
 
+## Actualización vigente · 01-12-2026 · XMind / Matrix
+
+Prevalece sobre estados y órdenes históricos inferiores. Véase [auditoría y contrato de continuidad](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-12-01-xmind-matrix.md).
+
+- CALL-05 / IDX-01: cierre aceptado el 30-11; 203 documentos (raíz técnica incluida), 33 temas. No equivale a COVER-01.
+- XMind base experimental TAI.LBR.2025 v0.2: siete hojas, cuatro Matrix nativas, 393 nodos, 29 marcadores, nueve clases de formato y 16 reglas. Validación visual y guardado estructural registrados; cotejo detallado de estilos pendiente. No confundir prototipo externo con funcionalidad publicada.
+- MATRIX-01: representación reversible PMD; MATRIX-02: renderizador específico que reutilice infraestructura TreeTable, máxima fidelidad visual a XMind; MATRIX-03: pruebas XMind ↔ PMD ↔ XMind. Después motor de reglas, procedimientos e integración con editor. No reducir Matrix a tabla Markdown.
+- TEM-RAW-01 (#70) conserva prioridad explícita del piloto Constitución; Matrix es la siguiente fase del experimento XMind, sin resolver unilateralmente la prioridad relativa. No procesar masivamente ni importar preguntas sin aceptación.
+- Auditoría del SHA 2e74ed162ae641993b9f598fea303291cbee23a4: CI, Wiki Build y Pages exitosos según Actions; no se repitió build local ni prueba visual de la wiki. Solo cambios documentales; conservar originales privados e historia.
+
+
 ## PRIORIDAD 1 · 01-12-2026 · TEM-RAW-01 — Perfeccionar filtro DOCX → MD RAW
 
 Decisión de Pablo (30-11-2026): mañana comenzar exclusivamente por el DOCX de Constitución `T01.Constitucion 1978/Blq1T01LaCnsttcionEspanolaDe1978.docx`. Los 25 DOCX del bloque I se descargaron y verificaron, conservando rutas originales; el corpus y plan se guardaron como `TAI-RAW-B01-completo.zip` (aún no incorporado al repositorio privado). Pandoc 3.1.11.1 ya produjo una extracción de prueba.
