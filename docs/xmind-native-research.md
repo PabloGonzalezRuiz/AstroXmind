@@ -3,6 +3,7 @@
 Fecha: 2026-12-01. Entorno: XMind Desktop 27.01.05089, Windows. Investigación empírica, no especificación oficial. Alcance: campaña XM-COPY-01, recursos gráficos, marcadores y Matrix. La consolidación vuelve a consultar los archivos de prueba disponibles; el registro histórico se conserva en Git. No extrapolar a otras versiones sin repetir pruebas.
 
 ## Índice
+- [Catálogo empírico de propiedades JSON](xmind-json-property-catalog.md)
 - [Resumen de resultados](#resumen-de-resultados)
 - [Copia, identidad y estilos](#xm-copy-01)
 - [Marcadores](#marcadores-personalizados)
@@ -133,7 +134,7 @@ Estas son consecuencias de diseño, no funcionalidades ya implementadas ni garan
 - [x] 2.5 Notas e imágenes: alcance básico.
 - [x] 2.6 Relaciones, Summary y Boundary.
 - [x] 3.1 Copia de Matrix: alcance básico.
-- [ ] 3.2 Auditoría final: consolidación terminada; catálogo formal de propiedades, contrato del conversor, hoja de ruta e hito pendientes.
+- [ ] 3.2 Auditoría final: consolidación terminada; catálogo empírico de propiedades publicado; contrato del conversor, hoja de ruta e hito pendientes.
 
 Progreso de pruebas principales: 9/10. No equivale a certificación integral. La revisión de consolidación comprobó integridad ZIP y lectura de content.json de 22 muestras (incluidos archivos auxiliares), y volvió a comparar rama de 55 nodos, estilos y JPG redimensionado. Los archivos originales no se publican. Las pruebas históricas de guardado y capturas se conservan como evidencia registrada, no como una ejecución nueva de XMind.
 
