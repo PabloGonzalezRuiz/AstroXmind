@@ -137,9 +137,9 @@ Estas son consecuencias de diseño, no funcionalidades ya implementadas ni garan
 - [x] 2.5 Notas e imágenes: alcance básico.
 - [x] 2.6 Relaciones, Summary y Boundary.
 - [x] 3.1 Copia de Matrix: alcance básico.
-- [ ] 3.2 Auditoría final: consolidación terminada; catálogo empírico de propiedades y contrato de copia e identidad publicados; requisitos del conversor publicados; registro de limitaciones priorizadas publicado; hoja de ruta y continuidad actualizadas; hito pendiente.
+- [x] 3.2 Auditoría final: consolidación terminada; catálogo empírico de propiedades y contrato de copia e identidad publicados; requisitos del conversor publicados; registro de limitaciones priorizadas publicado; hoja de ruta y continuidad actualizadas; [hito H-XMIND-01](audits/2026-12-01-h-xmind-01.md) establecido.
 
-Progreso de pruebas principales: 9/10. No equivale a certificación integral. La revisión de consolidación comprobó integridad ZIP y lectura de content.json de 22 muestras (incluidos archivos auxiliares), y volvió a comparar rama de 55 nodos, estilos y JPG redimensionado. Los archivos originales no se publican. Las pruebas históricas de guardado y capturas se conservan como evidencia registrada, no como una ejecución nueva de XMind.
+Progreso de campaña documental y experimental básica: 10/10. No equivale a certificación integral. La revisión de consolidación comprobó integridad ZIP y lectura de content.json de 22 muestras (incluidos archivos auxiliares), y volvió a comparar rama de 55 nodos, estilos y JPG redimensionado. Los archivos originales no se publican. Las pruebas históricas de guardado y capturas se conservan como evidencia registrada, no como una ejecución nueva de XMind.
 
 ## Protocolo reproducible
 Registrar versión exacta de Desktop, SO, archivo de origen/destino (hash), pasos, cambios visuales, diferencias JSON y hashes de recursos. Abrir .xmind como ZIP, inspeccionar entradas JSON y recursos sin modificar originales. Comparar por ruta estructural y por identidad propia, no únicamente por ID nativo. Clasificar cada resultado como observado, inferido o pendiente. Crear fixtures sintéticos sin datos personales, imágenes privadas ni temario; publicar únicamente fixtures autorizados. No se han adjuntado binarios originales a esta referencia.
