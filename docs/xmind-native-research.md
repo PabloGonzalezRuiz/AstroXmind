@@ -19,7 +19,7 @@ Método: abrir dos documentos independientes, seleccionar una rama de 55 nodos, 
 | Estilos heredados | Adaptación al tema de destino (rojo a azul en la raíz de la rama) |
 
 ### Copiar estilo
-Seleccionar nodo origen, Ctrl+Alt+C; seleccionar nodo destino, Ctrl+Alt+V; guardar y comparar. El nodo seleccionado recuperó el estilo; los 54 descendientes no cambiaron. La auditoría registró 20 propiedades explícitas en destino. IDs, notas y marcadores permanecieron intactos.
+Seleccionar nodo origen, Ctrl+Alt+C; seleccionar nodo destino, Ctrl+Alt+V; guardar y comparar. El nodo seleccionado recuperó el estilo; los 54 descendientes no cambiaron en sus propiedades almacenadas, aunque visualmente heredaron el nuevo color. La auditoría registró 21 propiedades explícitas en destino. IDs, notas y marcadores permanecieron intactos.
 Implicación: distinguir identidad del concepto, identidad de aparición e ID nativo. No asumir que pegar estilo aplica formato recursivo. Resolver herencia y estilos explícitos por separado.
 
 ## XM-IMAGE-01
@@ -56,3 +56,6 @@ Registrar versión exacta de Desktop, SO, archivo de origen/destino (hash), paso
 
 ## Aplicación al proyecto
 Convertir cada hallazgo en requisito y prueba de regresión de XMind ↔ PMD ↔ XMind. Prioridad: Matrix y árboles XMind como fuente preferente; filtrado DOCX RAW aplazado. Mantener esta referencia independiente del estado operativo y actualizarla tras cada experimento.
+
+## XM-REL-01 — Relaciones (2.6.A/B)
+XMind Desktop 27.01.05089, muestras del 01-12-2026. Comparación directa de content.json y comprobación ZIP de AX.RELATION.TEST, AX.RELATION.COPY y AX.RELATION.COPY.V2. Cada hoja contiene 60 nodos. La relación se almacena en la colección de hoja `relationships`, con `id`, `end1Id`, `end2Id`, `title`; no hay geometría ni estilo explícitos en esta muestra. Guardar una copia completa conserva IDs de hoja, raíz, relación y extremos. Copiar la rama completa a un mapa nuevo regenera todos esos IDs, mantiene REL.TEST y resuelve ambos extremos a los nodos correctos. Requisito del conversor: remapear referencias a partir del mapa de IDs de la operación, sin perder relaciones internas. Pendiente 2.6.C: copiar solo uno de los extremos y comprobar si la relación desaparece, queda huérfana o se transforma. Después Summary y Boundary. Progreso principal 7/10.
