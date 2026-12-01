@@ -1,5 +1,7 @@
 # Documentación de AstroXmind
 
+**Investigación técnica reutilizable:** [Laboratorio de interoperabilidad XMind](xmind-native-research.md) — experimentos, resultados, reproducción y pruebas pendientes.
+
 ## Decisión vigente · 01-12-2026 · Prioridad Matrix
 
 El usuario autoriza avanzar en Matrix, conversión reversible, motor de transformación e integración de sus árboles XMind. Los árboles elaborados por el usuario sustituyen al DOCX como fuente preferente del temario. TEM-RAW-01 (#70) y el filtrado DOCX → MD RAW quedan aplazados, no descartados; conservar corpus, reglas y evidencias. Esta decisión sustituye cualquier prioridad RAW anterior, sin eliminar el flujo de elaboración, trazabilidad ni aprobación editorial.
