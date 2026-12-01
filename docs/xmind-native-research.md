@@ -43,10 +43,10 @@ Contrato provisional: [Matrix en PMD](41-matrix-pmd.md).
 - [x] 2.3 Marcadores.
 - [x] 2.4 Estilos heredados y copia de estilo.
 - [x] 2.5 Notas e imágenes: pruebas básicas, con reservas indicadas.
-- [ ] 2.6 Relaciones, Summary y Boundary.
+- [x] 2.6 Relaciones, Summary y Boundary.
 - [ ] 3.1 Copia de Matrix.
 - [ ] 3.2 Auditoría final.
-Progreso de pruebas principales: 7/10, no equivale a certificación completa.
+Progreso de pruebas principales: 8/10, no equivale a certificación completa.
 
 ### Próximo experimento 2.6.A
 En una copia de prueba, crear relación entre dos nodos con etiqueta REL.TEST; guardar. Comparar IDs de extremos, etiqueta, geometría y estilo. Copiar ambos extremos juntos y después solo uno para determinar remapeo y referencias huérfanas. Repetir para Summary y Boundary; después Matrix completa y parcial.
@@ -83,3 +83,7 @@ Inspección directa de AX.BOUNDARY.TEST.xmind: ZIP íntegro. El rootTopic contie
 
 ### XM-BOUNDARY-01 · E.2 — Copia de miembros sin padre
 Comparación directa de AX.BOUNDARY.TEST.xmind y AX.BOUNDARY.COPY.xmind: ambos ZIP íntegros. El nuevo rootTopic (be5bc44f7058bc0b744dabd0b0) tiene seis hijos attached: cuatro predeterminados y los dos copiados. Boundary conserva título BOUNDARY.TEST, cambia id de 42ac4121-3b54-46c9-86e3-e5211be64a49 a 41bde6d3-7171-4e81-a1d0-b84b1fc03ab0 y rango de `(0,1)` a `(4,5)`. Los dos miembros tienen nuevos IDs y el intervalo apunta exclusivamente a ellos, no a los temas predeterminados homónimos. La captura confirma conservación visual. Requisito: remapear por identidad y posición, no por título. Pendiente E.3: intercalar un hermano y comprobar expansión del intervalo.
+
+
+### XM-BOUNDARY-01 · E.3 — Inserción por reordenación
+AX.BOUNDARY.REORDER.xmind: verificación ZIP correcta y lectura directa de content.json. El descriptor conserva id `41bde6d3-7171-4e81-a1d0-b84b1fc03ab0`, título BOUNDARY.TEST y cambia de `(4,5)` (copia registrada) a `(3,5)`. Los hijos en índices 3, 4 y 5 son respectivamente Tema principal 1 (4a6a18c5-80ed-4668-8acd-ecf6240ac245), Tema principal 4 (4738306ca99bad497a95b80df9) y Tema principal 2 (774dfb60-275a-4303-b71e-0d0a314256b6). La captura confirma inclusión del hermano intercalado. Igual que Summary, en esta operación el intervalo continuo se amplía. Fase 2.6 completada según alcance previsto; 8/10 pruebas principales. Siguiente 3.1: copia de Matrix entre documentos. No implica certificación de todas las operaciones ni round-trip PMD.
