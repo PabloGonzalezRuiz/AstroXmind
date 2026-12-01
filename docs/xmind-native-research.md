@@ -79,3 +79,7 @@ Inspección directa de AX.SUMMARY.REORDER.xmind: ZIP íntegro. `summaries[0]` co
 
 ## XM-BOUNDARY-01 — Boundary nativo (2.6.E.1)
 Inspección directa de AX.BOUNDARY.TEST.xmind: ZIP íntegro. El rootTopic contiene `boundaries: [{"id":"42ac4121-3b54-46c9-86e3-e5211be64a49","range":"(0,1)","title":"BOUNDARY.TEST"}]`. Los índices 0 y 1 corresponden a Tema principal 1 y 2. A diferencia de Summary, el título reside directamente en el descriptor, sin topicId ni nodo especial asociado en esta muestra. Summary previo conserva rango `(3,5)` e identificadores. No hay estilo explícito en el descriptor Boundary. Reutilizar lógica de intervalos y validación de hermanos, diferenciando representación del título. Pendiente comprobar copia de ambos miembros sin padre y reordenación. No se certifica todavía round-trip PMD.
+
+
+### XM-BOUNDARY-01 · E.2 — Copia de miembros sin padre
+Comparación directa de AX.BOUNDARY.TEST.xmind y AX.BOUNDARY.COPY.xmind: ambos ZIP íntegros. El nuevo rootTopic (be5bc44f7058bc0b744dabd0b0) tiene seis hijos attached: cuatro predeterminados y los dos copiados. Boundary conserva título BOUNDARY.TEST, cambia id de 42ac4121-3b54-46c9-86e3-e5211be64a49 a 41bde6d3-7171-4e81-a1d0-b84b1fc03ab0 y rango de `(0,1)` a `(4,5)`. Los dos miembros tienen nuevos IDs y el intervalo apunta exclusivamente a ellos, no a los temas predeterminados homónimos. La captura confirma conservación visual. Requisito: remapear por identidad y posición, no por título. Pendiente E.3: intercalar un hermano y comprobar expansión del intervalo.
