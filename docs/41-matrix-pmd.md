@@ -1,5 +1,10 @@
 # MATRIX-01 · Contrato PMD Matrix (borrador v0.1)
 
+## Reanudación prioritaria · Matrix Astro · 03-12-2026
+
+Orden explícito del usuario al cierre de sesión: comenzar la próxima sesión por **MATRIX-02A — componente Matrix.astro**, sin esperar al escritor nativo. [Auditoría y lista de tareas](audits/2026-12-03-matrix-handoff.md). Prevalece sobre instrucciones históricas de reanudación. TS-CORE-01–05 completadas según hoja canónica; 06.1–06.4 verificadas en su alcance experimental; 06.5 escritor pendiente. No confundir transporte JSON con sintaxis PMD estable. [Hoja TS vigente](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/8a48e3a8bfe44543bb1dd6daf0e06f3da794fc9a/docs/ts-core-roadmap.md).
+
+
 Prioridad autorizada 01-12-2026. Fuente preferente: árboles XMind del usuario. RAW DOCX aplazado.
 
 ## Evidencia nativa
