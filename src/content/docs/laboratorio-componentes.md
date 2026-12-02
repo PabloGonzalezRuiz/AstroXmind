@@ -48,13 +48,9 @@ Ejemplos sintéticos del contrato Matrix. Son tablas Markdown de referencia, no 
 
 ### M02 · Jerarquía y estilos por nivel
 
-| ID / Selector | Clase | Prioridad | Activo |
-| --- | --- | ---: | :---: |
-| **Nivel 0 · Reglas** | | | |
-| 　**Nivel 1 · Temas** | F01 | 10 | Sí |
-| 　　*Nivel 2 · Artículos* | F02 | 20 | Sí |
-| 　　　Nivel 3 · Excepción | F03 | 30 | No |
-| 　**Nivel 1 · Bloques** | F04 | 10 | Sí |
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr style="background:#334155;color:#fff"><th scope="col">ID / Selector</th><th scope="col">Clase</th><th scope="col">Prioridad</th><th scope="col">Activo</th></tr></thead><tbody><tr style="background:#1e293b;color:#ffffff"><th scope="row" style="text-align:left;padding-left:0.6rem;color:inherit;background:inherit">Reglas</th><td style="color:inherit;background:inherit"></td><td style="color:inherit;background:inherit"></td><td style="color:inherit;background:inherit"></td></tr><tr style="background:#dbeafe;color:#1e3a8a"><th scope="row" style="text-align:left;padding-left:1.45rem;color:inherit;background:inherit">Temas</th><td style="color:inherit;background:inherit">F01</td><td style="color:inherit;background:inherit">10</td><td style="color:inherit;background:inherit">Sí</td></tr><tr style="background:#dcfce7;color:#14532d"><th scope="row" style="text-align:left;padding-left:2.3rem;color:inherit;background:inherit">Artículos</th><td style="color:inherit;background:inherit">F02</td><td style="color:inherit;background:inherit">20</td><td style="color:inherit;background:inherit">Sí</td></tr><tr style="background:#fef3c7;color:#78350f"><th scope="row" style="text-align:left;padding-left:3.15rem;color:inherit;background:inherit">Excepción</th><td style="color:inherit;background:inherit">F03</td><td style="color:inherit;background:inherit">30</td><td style="color:inherit;background:inherit">No</td></tr><tr style="background:#dbeafe;color:#1e3a8a"><th scope="row" style="text-align:left;padding-left:1.45rem;color:inherit;background:inherit">Bloques</th><td style="color:inherit;background:inherit">F04</td><td style="color:inherit;background:inherit">10</td><td style="color:inherit;background:inherit">Sí</td></tr></tbody></table></div>
+
+Paleta provisional: raíz azul oscuro, nivel 1 azul claro, nivel 2 verde y nivel 3 ámbar. Colores de demostración mediante HTML/CSS, no estilos PMD ejecutables.
 
 ### M03 · Marcadores y combinaciones de reglas
 
