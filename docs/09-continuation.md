@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Continuidad 02-12-2026 · G0.3
+
+[G0.3 AstroXmind](audits/2026-12-02-g0-3-astroxmind.md) cerrada en alcance de auditoría estática. Base protegida dac1a75, CI/Build/Pages verdes en ese SHA. Integración incremental: núcleo TypeScript independiente, adaptador de aplicación, Matrix aislada, lectura/simulación antes de escritura. Mantener TreeTable, editor, identidades, catálogo y persistencia actuales; programa aceptado solo lectura. Node 22/24 y TS 5.8/6 requieren prueba aislada; no cambiar dependencias globalmente. Puertas AX-INT-00–06 y AX-R01–08 documentadas. Siguiente G0.4 inventariar reutilización, luego G0.5–G0.7. No modificar código ni catálogo privado sin autorización y validación.
+
 ## Continuidad 02-12-2026 · G0.2
 
 [G0.2 TypeScript](audits/2026-12-02-g0-2-typescript.md) cerrada en alcance de auditoría estática. TypeScript es dirección preferente del usuario; decisión de responsabilidades pendiente de G0.6. Rama activa ecf6c09 con parser, IR TS 1.0, validación, estilos, CLI, exportadores XMind/SVG; main solo especificaciones. CI/distribución/preflight fallan, probe SDK correcto. TS-REC-01 recuperar lint y verificar, después evaluar backend ZIP/JSON nativo y API de biblioteca; no ejecutar cambios sin autorización. Mantener publicación NO-GO. Siguiente G0.3 auditar AstroXmind y compatibilidad real, después G0.4–G0.7. No fusionar ramas ni modificar catálogo privado. Python queda como referencia reutilizable, reparto final pendiente.
