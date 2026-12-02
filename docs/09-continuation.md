@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Continuidad 02-12-2026 · G0.2
+
+[G0.2 TypeScript](audits/2026-12-02-g0-2-typescript.md) cerrada en alcance de auditoría estática. TypeScript es dirección preferente del usuario; decisión de responsabilidades pendiente de G0.6. Rama activa ecf6c09 con parser, IR TS 1.0, validación, estilos, CLI, exportadores XMind/SVG; main solo especificaciones. CI/distribución/preflight fallan, probe SDK correcto. TS-REC-01 recuperar lint y verificar, después evaluar backend ZIP/JSON nativo y API de biblioteca; no ejecutar cambios sin autorización. Mantener publicación NO-GO. Siguiente G0.3 auditar AstroXmind y compatibilidad real, después G0.4–G0.7. No fusionar ramas ni modificar catálogo privado. Python queda como referencia reutilizable, reparto final pendiente.
+
 ## Continuidad 02-12-2026 · G0.1
 
 G0.1 cerrada en alcance de auditoría estática: [xmind-md Python](audits/2026-12-02-g0-1-python.md). Main IR 1.0; rama architecture/pmd-ir-roadmap con PMD 1.0 e IR 1.1, TreeTable y catálogo, CI verde en ambas bases auditadas. Sin Matrix ni códec inverso; no fusionar ramas todavía. Siguiente G0.2 (TypeScript), después G0.3 (AstroXmind), antes de decidir responsabilidades. No se repitieron pruebas locales ni se modificó código.
