@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Continuidad 02-12-2026 · G0.1
+
+G0.1 cerrada en alcance de auditoría estática: [xmind-md Python](audits/2026-12-02-g0-1-python.md). Main IR 1.0; rama architecture/pmd-ir-roadmap con PMD 1.0 e IR 1.1, TreeTable y catálogo, CI verde en ambas bases auditadas. Sin Matrix ni códec inverso; no fusionar ramas todavía. Siguiente G0.2 (TypeScript), después G0.3 (AstroXmind), antes de decidir responsabilidades. No se repitieron pruebas locales ni se modificó código.
+
 ## Cierre de jornada 01-12-2026 · Reanudar 02-12-2026
 
 [Auditoría de estado y plan de mañana](audits/2026-12-01-end-of-day.md). Base auditada `a0a1942`: CI, Wiki Build y Pages completados con éxito según Actions; no se repitió compilación local ni aceptación visual. H-XMIND-01 cerrado documentalmente; Matrix y conversor pendientes de implementación. Primera tarea mañana: G0, inventariar código, ramas, versiones, pruebas y contratos de xmind-md, xmind-md-ts y AstroXmind; definir responsabilidades y plan de reutilización antes de MATRIX-01. No iniciar importaciones privadas ni reactivar TEM-RAW-01. Revisar estado de Actions del nuevo HEAD al reanudar. Las prioridades inferiores son históricas cuando discrepan.
