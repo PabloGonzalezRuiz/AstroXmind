@@ -1,5 +1,10 @@
 # Laboratorio de interoperabilidad XMind — referencia técnica consolidada
 
+## Dirección vigente · TS-CORE · 02-12-2026
+
+El usuario establece ocho fases en este orden: TS-CORE-01 conocimiento XMind, 02 reparación CI TypeScript, 03 inventario reutilizable AstroXmind, 04 parser PMD Python, 05 separación CLI/núcleo, 06 códec nativo, 07 conformidad, 08 integración progresiva. [Hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/ts-core-roadmap.md) y [laboratorio transferido](https://github.com/PabloGonzalezRuiz/xmind-md-ts/tree/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/research/xmind). Siete documentos copiados con igualdad de contenido y blob SHA verificada. TypeScript motor preferente; Python referencia; AstroXmind consumidor. G0.1–G0.3 conservados; G0.4–G0.7 se integran en TS-CORE-03/06, sin darlos por cerrados. Siguiente TS-CORE-02 tras sincronización documental. Mantener TreeTable, editores, navegación, identidades, catálogo y persistencia; programa aceptado solo lectura; TEM-RAW-01 aplazado. Este orden prevalece sobre prioridades históricas incompatibles. No modificar código ni datos privados en TS-CORE-01.
+
+
 Fecha: 2026-12-01. Entorno: XMind Desktop 27.01.05089, Windows. Investigación empírica, no especificación oficial. Alcance: campaña XM-COPY-01, recursos gráficos, marcadores y Matrix. La consolidación vuelve a consultar los archivos de prueba disponibles; el registro histórico se conserva en Git. No extrapolar a otras versiones sin repetir pruebas.
 
 ## Índice
