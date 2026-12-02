@@ -1,0 +1,53 @@
+---
+// Demostración visual sintética; no importa el códec ni accede al catálogo.
+const columns = [
+  { label: 'Estado', kind: 'column' },
+  { label: 'Activo', kind: 'column' },
+  { label: 'Referencia', kind: 'leading-column' },
+];
+const visual = [...columns.filter(c => c.kind === 'leading-column'), ...columns.filter(c => c.kind === 'column')];
+const rows = [
+  { id: 'row-1', title: 'R01', marker: 'Prioridad 1', cells: [{ id: 'cell-active-1', label: 'Activo', title: 'true' }, { id: 'cell-state-1', label: 'Estado', title: 'Pendiente' }] },
+  { id: 'row-2', title: 'R02', marker: null, cells: [{ id: 'cell-state-2', label: 'Estado', title: 'Hecho' }, { id: 'cell-active-2', label: 'Activo', title: 'false' }] },
+];
+---
+<section class="matrix-demo" aria-label="Ejemplo Matrix por niveles">
+  <div class="matrix-legend" aria-label="Leyenda de niveles">
+    <span class="level-0">Nivel 0 · Matrix</span>
+    <span class="level-1">Nivel 1 · Fila</span>
+    <span class="level-2">Nivel 2 · Celda</span>
+  </div>
+  <div class="matrix-scroll" tabindex="0" role="region" aria-label="Tabla Matrix; desplazar horizontalmente si es necesario">
+    <table class="matrix-table">
+      <caption class="level-0">Matrix · Registro de ejemplo</caption>
+      <thead><tr>{visual.map(column => <th scope="col">{column.label}{column.kind === 'leading-column' && <small>Columna principal</small>}</th>)}</tr></thead>
+      <tbody>{rows.map(row => <tr>{visual.map(column => column.kind === 'leading-column' ? (
+        <th scope="row" class="level-1" data-native-id={row.id}><strong>{row.title}</strong>{row.marker && <small class="marker">◆ {row.marker}</small>}</th>
+      ) : (
+        <td class="level-2" data-native-id={row.cells.find(cell => cell.label === column.label)?.id}>{row.cells.find(cell => cell.label === column.label)?.title ?? '—'}</td>
+      ))}</tr>)}</tbody>
+    </table>
+  </div>
+  <p class="matrix-order"><strong>Orden declarado:</strong> {columns.map(c => c.label).join(' → ')}<br/><strong>Orden visual:</strong> {visual.map(c => c.label).join(' → ')}</p>
+</section>
+
+<style>
+  .matrix-demo { --matrix-root: #244886; --matrix-root-text: #fff; --matrix-row: #dce8f9; --matrix-row-text: #18395f; --matrix-cell: #f0f5fc; --matrix-cell-text: #20394c; --matrix-border: #b6c8df; border: 1px solid var(--matrix-border); border-radius: .65rem; padding: 1rem; }
+  .matrix-legend { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .85rem; }
+  .matrix-legend span { border: 1px solid var(--matrix-border); border-radius: .3rem; padding: .2rem .55rem; font-size: .82rem; font-weight: 600; }
+  .level-0 { background: var(--matrix-root); color: var(--matrix-root-text); }
+  .level-1 { background: var(--matrix-row); color: var(--matrix-row-text); }
+  .level-2 { background: var(--matrix-cell); color: var(--matrix-cell-text); }
+  .matrix-scroll { overflow-x: auto; max-width: 100%; }
+  .matrix-scroll:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 3px; }
+  .matrix-table { display: table; width: 100%; min-width: 25rem; border-collapse: separate; border-spacing: 0; margin: 0; font-size: .95rem; }
+  .matrix-table caption { font-weight: 700; text-align: left; padding: .75rem; border-radius: .35rem .35rem 0 0; }
+  .matrix-table th, .matrix-table td { border: 1px solid var(--matrix-border); padding: .65rem .85rem; text-align: left; vertical-align: middle; }
+  .matrix-table thead th { background: var(--matrix-row); color: var(--matrix-row-text); font-weight: 700; }
+  .matrix-table tbody th { position: sticky; left: 0; z-index: 1; }
+  .matrix-table small { display: block; font-size: .72rem; font-weight: 500; margin-top: .2rem; }
+  .marker { color: #854d0e; }
+  .matrix-order { font-size: .85rem; margin-bottom: 0; color: var(--sl-color-gray-2); }
+  :global([data-theme='dark']) .matrix-demo { --matrix-root: #315a9c; --matrix-row: #243f63; --matrix-row-text: #e4efff; --matrix-cell: #1c2b40; --matrix-cell-text: #dce8f7; --matrix-border: #425b7d; }
+  :global([data-theme='dark']) .marker { color: #fcd34d; }
+</style>

@@ -52,6 +52,18 @@ test('404 has no misleading document context',()=>{
  assert.equal(page.querySelector('nav[aria-label="Recorrido de lectura"]'),null);
 });
 
+test('Matrix visual demo distinguishes levels and resolves cells by label',()=>{
+ const page=readPage(index.nodes['doc-000016'].url);
+ const demo=page.querySelector('.matrix-demo');
+ assert.ok(demo);
+ assert.equal(demo.querySelector('.matrix-table caption').classList.contains('level-0'),true);
+ assert.deepEqual(demo.querySelectorAll('thead th').map(t=>t.text.trim()),['ReferenciaColumna principal','Estado','Activo']);
+ assert.deepEqual(demo.querySelectorAll('tbody tr').map(row=>row.querySelectorAll('td').map(c=>c.text.trim())),[['Pendiente','true'],['Hecho','false']]);
+ assert.equal(demo.querySelectorAll('tbody th.level-1').length,2);
+ assert.equal(demo.querySelectorAll('tbody td.level-2').length,4);
+ assert.equal(demo.querySelectorAll('[data-native-id]').length,6);
+});
+
 
 test('Navegación demonstrates an automatic component, stable MDX/Markdown links and unique explicit node IDs',()=>{
  const page=readPage(index.nodes['doc-000010'].url);

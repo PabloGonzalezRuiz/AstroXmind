@@ -1,0 +1,23 @@
+---
+navigation:
+  id: doc-000016
+  parent: doc-000002
+  order: 20
+title: Matrix · formato por niveles
+description: Demostración visual de una Matrix nativa con niveles diferenciados.
+---
+import MatrixLevels from '../../../components/examples/MatrixLevels.astro';
+
+## Ejemplo visual
+
+<MatrixLevels />
+
+## Niveles
+
+- **Nivel 0:** raíz de Matrix, cabecera azul intensa.
+- **Nivel 1:** filas y columna principal, azul medio.
+- **Nivel 2:** celdas, azul claro.
+
+La columna principal se muestra primero aunque su declaración nativa aparezca al final. Las otras celdas se asocian por etiqueta, no por posición de sus nodos.
+
+Este ejemplo usa datos ficticios y estilos CSS ilustrativos. No modifica TreeTable ni el temario, y todavía no es el renderizador Matrix integrado. El [códec experimental TypeScript](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/8a48e3a8bfe44543bb1dd6daf0e06f3da794fc9a/docs/native-matrix.md) se desarrolla por separado.
