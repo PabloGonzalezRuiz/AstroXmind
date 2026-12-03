@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## MATRIX-03 · Aceptación mínima Desktop completada
+
+Confirmadas apertura de ambas salidas V3 y relectura de copia Etiquetas guardada: 14/14 IDs, rutas, dos matrices y cabeceras conservadas, edición de un subtema posicional, cero diagnósticos. Columna conservadora guardada previamente 12/12. Cierre del alcance experimental mínimo; no de edición arbitraria de Matrix. Siguiente piloto pregunta→temario.
+
 ## MATRIX-03 · Guardado Desktop columna con bordes
 
 Cotejo de la copia conservadora con el adjunto EtiquetasV2: 12/12 IDs y rutas, una modificación de título, cero diagnósticos. El nombre del adjunto no corresponde a la estructura; aceptación de Matrix etiquetada pendiente. Escritor compartido ajustado para conservar método ZIP por entrada y marcar directorios DOS; validar salida del código en Desktop.

@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## MATRIX-03 · Aceptación mínima Desktop completada · 03-12-2026
+
+Ambas salidas del escritor V3 abren correctamente según capturas del usuario. La copia guardada de etiquetas contiene 14/14 identidades y rutas intactas, las dos matrices originales, bordes y tres cabeceras explícitas conservados; solo se modificó un título de subtema de la Matrix posicional, con normalización titleUnedited y miniatura regenerada. Cero diagnósticos. Junto al cotejo de 12/12 topics de la copia conservadora por columnas, queda validado el circuito experimental mínimo de reconstrucción vinculada y guardado. No certifica edición estructural general ni renombrado de cabeceras mediante escritor. 230 pruebas locales. Siguiente: piloto pregunta→temario.
+
 ## MATRIX-03 · Validación Desktop por columnas · 03-12-2026
 
 La copia conservadora abrió y el usuario guardó una modificación: 12/12 IDs y rutas intactos, orientación y bordes conservados, cero diagnósticos. El adjunto EtiquetasV2 corresponde a columnas, no a la matriz etiquetada. Se incorpora conservación del método de compresión ZIP y flag DOS de directorio al escritor compartido; pendiente aceptación de su nueva salida y de Matrix con etiquetas. No declarar cierre general.
