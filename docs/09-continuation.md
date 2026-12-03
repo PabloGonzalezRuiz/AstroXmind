@@ -1,5 +1,12 @@
 # Reanudar AstroXmind
 
+## STRUCT-02.3 · Directorio reversible experimental · 03-12-2026
+
+Clasificador por SHA-256 de bytes y catálogo, nivel genérico independiente del tipo editorial, conflictos de nivel/tipo/representación diagnosticados y desconocidos conservados; representación sola no crea documento. Herramientas de procesamiento locales en rama `feature/struct-02-directorio-reversible` (`6e1f63f`, scripts/struct02), diez pruebas unitarias correctas y clasificación de los siete marcadores de prueba 08 correcta. Adaptador de empaquetado usa Node para semántica y Python ZIP sin dependencias; no es integración de wiki ni implementación general de importación editada.
+
+Copia privada `TAI.LBR.2025-Directorio-reversible.xmind`: 203/203 documentos (1 raíz, 4 bloques, 33 temas, 165 apartados), IDs, orden, títulos de presentación y notas de identidad originales preservados; añade N1–N4 en sus niveles respectivos y disponibilidad de las 42 definiciones del catálogo en hoja Convocatoria; 13 PNG nuevos, seis hojas auxiliares intactas. Metadata de origen reversible en notas de identidad; relectura independiente del ZIP devuelve el árbol editorial original exactamente, CRC correcto, métodos ZIP y restantes entradas originales conservados. Dos generaciones producen igual SHA-256. No acepta cambios editoriales sin conciliación explícita. Archivo no publicado en repositorio público ni catálogo aceptado alterado. Pendiente apertura y guardado Desktop, cotejo de persistencia y CI de rama antes de integrar. Siguiente: preparar archivos individuales por tema y piloto pregunta→temario.
+
+
 ## STRUCT-02.2 · Prueba 08 aceptada en Desktop · 03-12-2026
 
 Apertura visual confirmada por Pablo: MTR sobre nodo Matriz. Guardado V2 recibido y cotejado: 11/11 IDs, rutas, títulos y asignaciones intactos, siete grupos/definiciones exactos, siete PNG byte a byte idénticos, Matriz asignada al nodo esperado, ningún atributo de topic modificado. CRC correcto y mismo inventario ZIP; manifiesto semánticamente igual, content.json/manifest.json/metadata.json STORED. Desktop actualiza revisionId, IDs de tema y miniatura. Cierra el ensayo mínimo de creación externa de marcador y guardado, no la implementación general del motor de clasificación. Siguiente: validar clasificación por hash y catálogo (niveles y representaciones coexistentes), generar Directorio reversible y archivos por tema, luego piloto pregunta→temario. No publicar copias privadas.
