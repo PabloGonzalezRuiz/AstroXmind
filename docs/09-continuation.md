@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TS-CORE-06.5 · Guardado Desktop verificado
+
+Cotejo de TreeTableV3 recibido: 30/30 IDs y topología idéntica, 27 topics originales sin cambios de atributos, una modificación de título solicitada, relación gráfica preservada. Desktop normaliza IDs de estilos, nota plain y atributos auxiliares; contenido semántico conservado, cero diagnósticos. Cierre del ensayo incremental TreeTable, no de escritura Matrix general ni hipervínculos. Siguiente MATRIX-03, manteniendo el piloto prioritario.
+
 ## TS-CORE-06.5 · Escritor incremental ampliado
 
 226 pruebas locales; notas, etiquetas, estilos, TreeTable arriba/izquierda y relaciones de hoja. Archivo experimental privado `Laboratorio-TreeTable-Escritor-06.5.xmind`, 27→30 topics, cero diagnósticos. Solicitar apertura y guardado Desktop; no publicar archivo original ni copia. Pendientes: hipervínculos navegables y escritor Matrix, piloto pregunta→temario.

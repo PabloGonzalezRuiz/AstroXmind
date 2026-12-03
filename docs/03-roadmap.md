@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TS-CORE-06.5 · Guardado Desktop verificado · 03-12-2026
+
+Pablo abrió la copia experimental, cambió «Pregunta de prueba» a «Pregunta modificada», guardó y devolvió TreeTableV3. Cotejo de solo lectura: 30/30 IDs de topics, misma hoja, orden, padres y colecciones; 27 topics preexistentes sin cambios de atributos; relación gráfica íntegra y etiqueta/estructura/propiedades de estilo/texto de nota conservados. Desktop regenera ID de estilo nuevo, 15 IDs de estilos de tema, revisionId y miniatura; simplifica nota a plain y omite class/titleUnedited en topics nuevos. No son pérdidas de identidad de topics. Seis entradas ZIP, cero diagnósticos. Aceptado el escritor incremental en este subconjunto; hipervínculos navegables y edición Matrix siguen pendientes. No publicar archivos privados.
+
 ## TS-CORE-06.5 · Escritor incremental ampliado · 03-12-2026
 
 226 pruebas locales; nuevas ramas con notas, etiquetas, estilos explícitos, ambas orientaciones TreeTable y relaciones nativas en una hoja. Copia experimental del laboratorio: 27→30 topics, cero diagnósticos; falta aceptación Desktop y navegación mediante hipervínculos, especialmente entre hojas. La relación gráfica no sustituye al enlace navegable. Siguiente: validar copia abierta/guardada, MATRIX-03 y piloto pregunta→temario. El escritor Matrix específico no está cerrado.
