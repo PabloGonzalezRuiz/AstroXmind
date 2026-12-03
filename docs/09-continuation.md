@@ -1,8 +1,12 @@
 # Reanudar AstroXmind
 
+## TREE-VIEW-01 · Árbol de contenido · aplazado
+
+[Hoja específica de representación de árboles](42-tree-representation.md). El árbol estructural XMind alimenta documentos y navegación por marcadores; los árboles que constituyan contenido se muestran inicialmente como listas Markdown jerárquicas sin perder IDs ni referencias. Futuro componente Tree gráfico y accesible, después de estabilizar Matrix y el piloto completo. No confundir Tree con TreeTable ni con NAV-XMIND-01.
+
 ## TREE-TITLE-01 · Orientación de TreeTable · 03-12-2026
 
-Observación de Pablo: XMind permite título arriba o título a la izquierda en tabla árbol. La wiki carece actualmente de parámetro equivalente: Props de tree-table-model.ts únicamente expone numbering, collapsible, folded y levelClasses. Incorporar orientación de cabecera como propiedad de presentación (propuesta titlePosition=top|left), conservar comportamiento actual por defecto y comprobar su correspondencia nativa mediante dos fixtures Desktop. Validar también plegado, numeración, referencias, vista previa y editor que comparten renderizador. No implementado; planificar después del trabajo Matrix en curso sin alterar el piloto prioritario salvo dependencia indispensable.
+Observación de Pablo: XMind permite título arriba o título a la izquierda en tabla árbol. La wiki carece actualmente de parámetro equivalente: Props de tree-table-model.ts únicamente expone numbering, collapsible, folded y levelClasses. Incorporar orientación de cabecera como propiedad de presentación (propuesta titlePosition=top|left), conservar comportamiento actual por defecto y correspondencia nativa confirmada en Laboratorio TreeTableV2: `org.xmind.ui.treetable.toptitle` arriba y `org.xmind.ui.treetable` izquierda; 13 nodos por rama. Validar también plegado, numeración, referencias, vista previa y editor que comparten renderizador. No implementado; planificar después del trabajo Matrix en curso sin alterar el piloto prioritario salvo dependencia indispensable.
 
 ## LINK-XMIND-01 · Navegación y relaciones · 03-12-2026
 
