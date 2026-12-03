@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## STRUCT-02.4 · Tema piloto aceptado en Desktop · 03-12-2026
+
+Cotejo del tema Constitución guardado por Pablo: 6/6 IDs editoriales, orden, títulos, marcadores asignados y notas intactos, siete hojas conservadas (239 nodos totales), CRC válido y mismo inventario ZIP. Hoja 95.Catálogo: 42/42 definiciones, asignaciones y hashes de PNG exactos, ningún recurso cambiado ni eliminado. Desktop poda definiciones no asignadas en la hoja 01.Tema, pero las muestras conservan los recursos en el archivo. Aceptación del piloto individual y conservación del catálogo portátil; no implica que la paleta global se instale automáticamente. El lote de 33 temas fue verificado estructuralmente, no abierto individualmente en Desktop. Siguiente: piloto integral pregunta→temario→XMind.
+
+
 ## STRUCT-02.4 · Guardado del Directorio y exportación por tema · 03-12-2026
 
 Guardado Desktop recibido: los 203 documentos mantienen IDs, rutas, títulos, marcadores asignados y notas; reconstrucción exacta del árbol editorial mediante readDirectory. Las otras seis hojas mantienen IDs, títulos, marcadores y notas. CRC válido. Hallazgo: Desktop elimina definiciones sin asignación en cada hoja; en Convocatoria conserva 8/42 (4 tipos + N1–N4), y elimina nueve recursos PNG sin uso en ninguna hoja. No equivale a pérdida de nodos ni de los marcadores asignados; las definiciones no asignadas no son una biblioteca persistente.
