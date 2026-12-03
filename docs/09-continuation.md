@@ -1,5 +1,17 @@
 # Reanudar AstroXmind
 
+## TREE-TITLE-01 · Orientación de TreeTable · 03-12-2026
+
+Observación de Pablo: XMind permite título arriba o título a la izquierda en tabla árbol. La wiki carece actualmente de parámetro equivalente: Props de tree-table-model.ts únicamente expone numbering, collapsible, folded y levelClasses. Incorporar orientación de cabecera como propiedad de presentación (propuesta titlePosition=top|left), conservar comportamiento actual por defecto y comprobar su correspondencia nativa mediante dos fixtures Desktop. Validar también plegado, numeración, referencias, vista previa y editor que comparten renderizador. No implementado; planificar después del trabajo Matrix en curso sin alterar el piloto prioritario salvo dependencia indispensable.
+
+## LINK-XMIND-01 · Navegación y relaciones · 03-12-2026
+
+Preservar hipervínculos internos y relaciones gráficas como entidades diferentes: IDs de extremos, etiqueta, dirección, estilo y metadatos nativos. Resolver destinos por identidad estable a documento/fragmento, abrir ancestros plegados cuando corresponda y conservar enlaces recíprocos explícitos. Dibujar relaciones cuando la vista lo permita y presentar enlaces de relación navegables entre documentos. Validar ida y vuelta Desktop/wiki/Desk­top en el piloto, sin convertir todas las flechas en hipervínculos nativos ni afirmar soporte integral ya implementado.
+
+## XM-LICENSE-01 · Comparación de ediciones · aplazado
+
+Por decisión de Pablo, comparar capacidades de XMind gratuito/de pago y representación independiente en PMD/wiki solo al final, una vez funcional el flujo principal; respetar condiciones de licencia y verificar qué propiedades se conservan al abrir/guardar. No bloquea Matrix ni piloto.
+
 ## NODE-DOC-01 · Unidad documental y estructura nativa · 03-12-2026
 
 Decisión acordada con Pablo: todos los topics XMind conservan su ID nativo, pero solo los nodos con marcador estructural propio reconocido (Convocatoria, Bloque, Tema, Apartado, Subapartado) generan documento independiente; los demás se integran en el documento ancestro correspondiente. La clasificación documental es independiente de structureClass y de la profundidad visual; validar jerarquía editorial y señalar conflictos, sin reclasificar silenciosamente. Los componentes Matrix y TreeTable conservan su subárbol e IDs internos, sin crear páginas por fila/celda. No interpretar etiquetas de columna como marcadores documentales. XMind sigue siendo el editor de cambios de tipo/estructura; promover, integrar o reclasificar desde la wiki queda aplazado por decisión expresa del usuario. Mantener el requisito de reimportar cambios sin duplicar identidades ni perder referencias. No implementado aún.
