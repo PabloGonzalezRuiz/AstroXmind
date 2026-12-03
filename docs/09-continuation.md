@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## MATRIX-03 · Guardado Desktop columna con bordes
+
+Cotejo de la copia conservadora con el adjunto EtiquetasV2: 12/12 IDs y rutas, una modificación de título, cero diagnósticos. El nombre del adjunto no corresponde a la estructura; aceptación de Matrix etiquetada pendiente. Escritor compartido ajustado para conservar método ZIP por entrada y marcar directorios DOS; validar salida del código en Desktop.
+
 ## NODE-DOC-02 · Niveles genéricos
 
 Requisito de Pablo: N1…Nn crean documentos sin exigir convocatoria, combinables con los marcadores editoriales (convocatoria 1, bloque 2, tema 3, apartado 4, subapartado 5). Separar tipo de nivel, respetar identidad/orden y navegación común; ver [contrato](42-tree-representation.md). Pendiente implementación, mantener prioridad MATRIX-03.

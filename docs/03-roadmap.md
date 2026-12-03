@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## MATRIX-03 · Validación Desktop por columnas · 03-12-2026
+
+La copia conservadora abrió y el usuario guardó una modificación: 12/12 IDs y rutas intactos, orientación y bordes conservados, cero diagnósticos. El adjunto EtiquetasV2 corresponde a columnas, no a la matriz etiquetada. Se incorpora conservación del método de compresión ZIP y flag DOS de directorio al escritor compartido; pendiente aceptación de su nueva salida y de Matrix con etiquetas. No declarar cierre general.
+
 ## NODE-DOC-02 · Marcadores de nivel genéricos · 03-12-2026
 
 Ampliar NODE-DOC-01 con N1, N2, N3… que crean documentos independientes fuera o dentro de convocatorias. Equivalencia inicial: convocatoria=1, bloque=2, tema=3, apartado=4, subapartado=5; niveles posteriores genéricos. Separar nivel y tipo, conservar IDs/orden, integrar ambos en el mismo árbol y recorrido; validar conflictos sin reclasificar. [Contrato específico](42-tree-representation.md#node-doc-02--niveles-documentales-genéricos). Pendiente; no desplaza MATRIX-03 ni piloto.
