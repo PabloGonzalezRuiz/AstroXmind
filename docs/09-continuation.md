@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TS-CORE-06.5 · Escritor incremental ampliado
+
+226 pruebas locales; notas, etiquetas, estilos, TreeTable arriba/izquierda y relaciones de hoja. Archivo experimental privado `Laboratorio-TreeTable-Escritor-06.5.xmind`, 27→30 topics, cero diagnósticos. Solicitar apertura y guardado Desktop; no publicar archivo original ni copia. Pendientes: hipervínculos navegables y escritor Matrix, piloto pregunta→temario.
+
 ## MATRIX-02A · Aceptación visual mínima · 03-12-2026
 
 Usuario confirma que ve bien la [wiki publicada](https://pablogonzalezruiz.github.io/AstroXmind/componentes/matrix/#orientación-por-filas-y-columnas). `f12ef217`: 106 pruebas locales, CI, Wiki Build y Pages correctos. Aceptación mínima completada; contraste oscuro, fidelidad completa y revisión Desktop avanzada no bloquean el piloto. Continuar TS-CORE-06.5 (escritor nativo mínimo de copia experimental), luego MATRIX-03 y circuito pregunta→temario. No publicar originales privados.

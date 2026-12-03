@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TS-CORE-06.5 · Escritor incremental ampliado · 03-12-2026
+
+226 pruebas locales; nuevas ramas con notas, etiquetas, estilos explícitos, ambas orientaciones TreeTable y relaciones nativas en una hoja. Copia experimental del laboratorio: 27→30 topics, cero diagnósticos; falta aceptación Desktop y navegación mediante hipervínculos, especialmente entre hojas. La relación gráfica no sustituye al enlace navegable. Siguiente: validar copia abierta/guardada, MATRIX-03 y piloto pregunta→temario. El escritor Matrix específico no está cerrado.
+
 ## MATRIX-02A · Aceptación visual mínima · 03-12-2026
 
 Pablo acepta visualmente el laboratorio publicado en [la wiki](https://pablogonzalezruiz.github.io/AstroXmind/componentes/matrix/#orientación-por-filas-y-columnas): filas, columnas, ambas variantes de bordes y cabeceras explícitas. Commit `f12ef217`, 106 pruebas locales, CI, Wiki Build y Pages correctos; HTML publicado comprobado. Cierre del alcance visual mínimo, no de fidelidad exhaustiva ni round-trip. Revisar contraste de cabeceras por filas en modo oscuro como mejora posterior. Siguiente dependencia: TS-CORE-06.5 escritor nativo mínimo y piloto pregunta→temario; MATRIX-03 requiere verificación Desktop.
