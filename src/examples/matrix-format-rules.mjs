@@ -37,3 +37,18 @@ export const diagnosticMatrix={root:{id:'demo-diagnostics',title:'Vacíos y diag
   {topic:{id:'case-2',title:'C02'},slots:[{columnKey:'id',status:'resolved',topics:[{id:'case-2',title:'C02'}]},{columnKey:'value',status:'resolved',topics:[{id:'value-2',title:''}]},{columnKey:'flag',status:'missing',topics:[]}]},
   {topic:{id:'case-3',title:'C03'},slots:[{columnKey:'id',status:'resolved',topics:[{id:'case-3',title:'C03'}]},{columnKey:'value',status:'ambiguous',topics:[{id:'value-3a',title:'A'},{id:'value-3b',title:'B'}]},{columnKey:'flag',status:'resolved',topics:[{id:'flag-3',title:'true'}]}]},
 ],diagnostics:[{code:'MATRIX_CELL_MISSING',detail:'C02 / Activo'},{code:'MATRIX_CELL_DUPLICATE',detail:'C03 / Valor'}]};
+
+/** Synthetic examples: root labels and column headings are independent. */
+const labelColumns = [
+  {key:'leading',label:'Encabezado principal',kind:/** @type {const} */('leading-column')},
+  {key:'one',label:'Etiqueta 1',kind:/** @type {const} */('column')},
+  {key:'two',label:'Etiqueta 2',kind:/** @type {const} */('column')},
+];
+/** @param {'merged'|'unmerged'} borders @returns {import('../lib/matrix-view.mjs').MatrixProjection} */
+export function labelsMatrix(borders) {
+  const id='demo-labels-'+borders;
+  return {root:{id,title:'Matrix con etiquetas',raw:{structureClass:'org.xmind.ui.spreadsheet',labels:['Etiqueta del nodo']}},presentation:{borders},columns:labelColumns,visualColumns:labelColumns,rows:['Fila A','Fila B'].map((title,index)=>{
+    const topic={id:id+'-'+index,title};
+    return {topic,slots:[{columnKey:'leading',status:'resolved',topics:[topic]},{columnKey:'one',status:'resolved',topics:[{id:topic.id+'-one',title:'Contenido 1'}]},{columnKey:'two',status:'resolved',topics:[{id:topic.id+'-two',title:'Contenido 2'}]}]};
+  })};
+}
