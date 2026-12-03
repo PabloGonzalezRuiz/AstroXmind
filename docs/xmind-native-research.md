@@ -152,3 +152,7 @@ Registrar versión exacta de Desktop, SO, archivo de origen/destino (hash), paso
 ## Aplicación al proyecto
 
 Convertir cada hallazgo en requisito y prueba de regresión de XMind ↔ PMD ↔ XMind. Prioridad: Matrix y árboles XMind como fuente preferente; filtrado DOCX RAW aplazado. Mantener esta referencia independiente del estado operativo y actualizarla tras cada experimento.
+
+## Importación Markdown nativa desde Desktop (observación de Pablo, 03-12-2026)
+
+Ruta comprobada por el usuario: abrir primero un mapa, incluso vacío; menú hamburguesa superior izquierdo → Archivo → Importar → Markdown. Desde la pantalla inicial sin mapa abierto, el usuario solo localizó una opción asistida por IA, cuyo resultado considera menos fiable. Para fixtures de laboratorio usar la importación nativa desde un mapa abierto, no la interpretación generativa. Observación de interfaz de la versión del usuario; no generalizar a otros clientes/versiones sin verificar.
