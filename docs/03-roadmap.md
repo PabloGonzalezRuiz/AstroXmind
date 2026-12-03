@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## NODE-DOC-02 · Marcadores de nivel genéricos · 03-12-2026
+
+Ampliar NODE-DOC-01 con N1, N2, N3… que crean documentos independientes fuera o dentro de convocatorias. Equivalencia inicial: convocatoria=1, bloque=2, tema=3, apartado=4, subapartado=5; niveles posteriores genéricos. Separar nivel y tipo, conservar IDs/orden, integrar ambos en el mismo árbol y recorrido; validar conflictos sin reclasificar. [Contrato específico](42-tree-representation.md#node-doc-02--niveles-documentales-genéricos). Pendiente; no desplaza MATRIX-03 ni piloto.
+
 ## MATRIX-03 · Conversión reversible experimental · 03-12-2026
 
 TS reconoce Matrix por filas y columnas, asociación posicional/etiquetas, bordes y vacíos legítimos. Transporte JSON dentro de bloque Markdown `xmind-matrix` experimental y reconstrucción ZIP vinculada al original, con edición controlada de títulos existentes. Cinco archivos de laboratorio, seis Matrix: igualdad semántica JSON sin cambios, identidad y rutas preservadas con edición. Pendiente apertura/guardado Desktop de muestras y ampliación a edición de celdas/estructura completa; no declarar gramática PMD estable ni exportación autónoma. Siguiente piloto pregunta→temario cuando la muestra mínima esté aceptada.

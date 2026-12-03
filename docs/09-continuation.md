@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## NODE-DOC-02 · Niveles genéricos
+
+Requisito de Pablo: N1…Nn crean documentos sin exigir convocatoria, combinables con los marcadores editoriales (convocatoria 1, bloque 2, tema 3, apartado 4, subapartado 5). Separar tipo de nivel, respetar identidad/orden y navegación común; ver [contrato](42-tree-representation.md). Pendiente implementación, mantener prioridad MATRIX-03.
+
 ## MATRIX-03 · Reconstrucción experimental
 
 Seis Matrix en cinco mapas, incluyendo orientaciones y etiquetas, reconstruidas sin pérdida de contenido JSON; edición de título conservando IDs y rutas. Transporte Markdown cercado experimental ligado al ZIP original. Copias privadas `Matrix-03-Columna-Bordes.xmind` y `Matrix-03-Etiquetas.xmind` para apertura y guardado Desktop. No publicar copias ni confundir esta fase con PMD estable o edición general de estructura.
