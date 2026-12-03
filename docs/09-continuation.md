@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## NAV-XMIND-01 · requisito aplazado · 03-12-2026
+
+Lector secuencial de árboles registrado en [hoja de ruta](03-roadmap.md#nav-xmind-01--lector-secuencial-de-árboles--03-12-2026). No interrumpe MATRIX-02A ni el piloto pregunta→temario. El componente Matrix existe; falta aceptación visual y cotejo V3. Conservar navegación y lectura actuales hasta implementar el lector independiente.
+
 ## MATRIX-02A · componente visual · 03-12-2026
 
 Componente independiente `src/components/Matrix.astro`, adaptador de presentación `src/lib/matrix-view.mjs` y fixture público v0.1 `src/examples/matrix-format-rules.mjs`. Vista `/componentes/matrix/`: 16 reglas, nueve formatos, niveles, marcadores textuales, columnas por slots tipados, casos de vacío/ausente/ambiguo. No ejecuta reglas ni lee el ZIP; consume proyección compatible con TS-CORE-06.4 sin incorporar sus dependencias. Se conserva laboratorio estático como referencia. No se toca TreeTable ni datos privados. Aceptación visual y cotejo V3 pendientes; siguiente piloto pregunta→temario según prioridad vigente.
