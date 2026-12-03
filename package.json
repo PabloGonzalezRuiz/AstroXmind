@@ -8,7 +8,7 @@
     "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs",
     "preview": "astro preview",
     "package:wiki": "npm run build && node scripts/package-local-wiki.mjs",
-    "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && astro check",
+    "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && npm run test:matrix && astro check",
     "navigation:check": "node scripts/navigation.mjs check",
     "navigation:id": "node scripts/navigation.mjs id",
     "test:navigation": "node --test tests/navigation.test.mjs tests/references.test.mjs tests/navigation-order.test.mjs",
@@ -19,7 +19,8 @@
     "test:programa": "node --test tests/programa-oficial.test.mjs tests/programa-generacion.test.mjs",
     "test:editor-programa": "node --test tests/editor-programa.test.mjs tests/editor-estructura.test.mjs tests/editor-v2.test.mjs tests/editor-identidad.test.mjs tests/editor-persistencia.test.mjs tests/arbol-convocatoria.test.mjs tests/editor-apertura.test.mjs tests/indice-conocimiento.test.mjs tests/cache-conocimiento.test.mjs tests/guias-sangria.test.mjs",
     "benchmark:indice": "node scripts/benchmark-indice.mjs",
-    "test:estudio": "node --test tests/control-estudio.test.mjs"
+    "test:estudio": "node --test tests/control-estudio.test.mjs",
+    "test:matrix": "node --test tests/matrix-view.test.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",
