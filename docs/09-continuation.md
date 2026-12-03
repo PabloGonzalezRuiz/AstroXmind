@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## NODE-DOC-01 · Unidad documental y estructura nativa · 03-12-2026
+
+Decisión acordada con Pablo: todos los topics XMind conservan su ID nativo, pero solo los nodos con marcador estructural propio reconocido (Convocatoria, Bloque, Tema, Apartado, Subapartado) generan documento independiente; los demás se integran en el documento ancestro correspondiente. La clasificación documental es independiente de structureClass y de la profundidad visual; validar jerarquía editorial y señalar conflictos, sin reclasificar silenciosamente. Los componentes Matrix y TreeTable conservan su subárbol e IDs internos, sin crear páginas por fila/celda. No interpretar etiquetas de columna como marcadores documentales. XMind sigue siendo el editor de cambios de tipo/estructura; promover, integrar o reclasificar desde la wiki queda aplazado por decisión expresa del usuario. Mantener el requisito de reimportar cambios sin duplicar identidades ni perder referencias. No implementado aún.
+
+Evidencia de laboratorio: MatrixColumna, MatrixColumnaMasbordes, MatrixFila y MatrixEtiquetas utilizan los mismos topics con IDs propios y children.attached; structureClass diferencia spreadsheet y spreadsheet.column. La extensión org.xmind.ui.extended-style contiene matrix-cell-merging=unmerged en las variantes con bordes. MatrixEtiquetas conserva los encabezados en org.xmind.ui.spreadsheet → columns → column/leading-column, separados de labels del topic. Siguiente: cotejo visual MATRIX-02A, transporte de parámetros Matrix y escritor mínimo TS-CORE-06.5 para piloto pregunta→temario; validar exportación y guardado Desktop antes de declarar round-trip.
+
 ## NAV-XMIND-01 · requisito aplazado · 03-12-2026
 
 Lector secuencial de árboles registrado en [hoja de ruta](03-roadmap.md#nav-xmind-01--lector-secuencial-de-árboles--03-12-2026). No interrumpe MATRIX-02A ni el piloto pregunta→temario. El componente Matrix existe; falta aceptación visual y cotejo V3. Conservar navegación y lectura actuales hasta implementar el lector independiente.
