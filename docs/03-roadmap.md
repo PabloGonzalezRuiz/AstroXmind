@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## MATRIX-03 · Conversión reversible experimental · 03-12-2026
+
+TS reconoce Matrix por filas y columnas, asociación posicional/etiquetas, bordes y vacíos legítimos. Transporte JSON dentro de bloque Markdown `xmind-matrix` experimental y reconstrucción ZIP vinculada al original, con edición controlada de títulos existentes. Cinco archivos de laboratorio, seis Matrix: igualdad semántica JSON sin cambios, identidad y rutas preservadas con edición. Pendiente apertura/guardado Desktop de muestras y ampliación a edición de celdas/estructura completa; no declarar gramática PMD estable ni exportación autónoma. Siguiente piloto pregunta→temario cuando la muestra mínima esté aceptada.
+
 ## TS-CORE-06.5 · Guardado Desktop verificado · 03-12-2026
 
 Pablo abrió la copia experimental, cambió «Pregunta de prueba» a «Pregunta modificada», guardó y devolvió TreeTableV3. Cotejo de solo lectura: 30/30 IDs de topics, misma hoja, orden, padres y colecciones; 27 topics preexistentes sin cambios de atributos; relación gráfica íntegra y etiqueta/estructura/propiedades de estilo/texto de nota conservados. Desktop regenera ID de estilo nuevo, 15 IDs de estilos de tema, revisionId y miniatura; simplifica nota a plain y omite class/titleUnedited en topics nuevos. No son pérdidas de identidad de topics. Seis entradas ZIP, cero diagnósticos. Aceptado el escritor incremental en este subconjunto; hipervínculos navegables y edición Matrix siguen pendientes. No publicar archivos privados.

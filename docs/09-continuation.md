@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## MATRIX-03 · Reconstrucción experimental
+
+Seis Matrix en cinco mapas, incluyendo orientaciones y etiquetas, reconstruidas sin pérdida de contenido JSON; edición de título conservando IDs y rutas. Transporte Markdown cercado experimental ligado al ZIP original. Copias privadas `Matrix-03-Columna-Bordes.xmind` y `Matrix-03-Etiquetas.xmind` para apertura y guardado Desktop. No publicar copias ni confundir esta fase con PMD estable o edición general de estructura.
+
 ## TS-CORE-06.5 · Guardado Desktop verificado
 
 Cotejo de TreeTableV3 recibido: 30/30 IDs y topología idéntica, 27 topics originales sin cambios de atributos, una modificación de título solicitada, relación gráfica preservada. Desktop normaliza IDs de estilos, nota plain y atributos auxiliares; contenido semántico conservado, cero diagnósticos. Cierre del ensayo incremental TreeTable, no de escritura Matrix general ni hipervínculos. Siguiente MATRIX-03, manteniendo el piloto prioritario.
