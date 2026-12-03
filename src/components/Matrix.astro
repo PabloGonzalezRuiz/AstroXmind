@@ -1,15 +1,16 @@
 ---
-import { matrixView, matrixTopicStyle, matrixMarkers } from '../lib/matrix-view.mjs';
+import { matrixView, matrixTopicStyle, matrixMarkers, matrixPresentation } from '../lib/matrix-view.mjs';
 import type { MatrixProjection } from '../lib/matrix-view.mjs';
 interface Props { matrix: MatrixProjection; showLegend?: boolean; }
 const { matrix, showLegend = true } = Astro.props;
 const { columns, rows } = matrixView(matrix);
+const presentation = matrixPresentation(matrix);
 ---
-<section class="matrix" aria-label={matrix.root.title ?? 'Matrix'} data-matrix-id={matrix.root.id ?? undefined}>
+<section class="matrix" aria-label={matrix.root.title ?? 'Matrix'} data-matrix-id={matrix.root.id ?? undefined} data-borders={presentation.borders} data-native-orientation={presentation.orientation}>
   {showLegend && <div class="legend" aria-label="Niveles de Matrix"><span class="nivel-0">Nivel 0 · Matrix</span><span class="nivel-1">Nivel 1 · Fila</span><span class="nivel-2">Nivel 2 · Celda</span></div>}
   <div class="matrix-scroll" tabindex="0" role="region" aria-label="Tabla Matrix desplazable">
     <table class="matrix-table">
-      <caption class="nivel-0" style={matrixTopicStyle(matrix.root)}>{matrix.root.title ?? 'Matrix'}</caption>
+      <caption class="nivel-0" style={matrixTopicStyle(matrix.root)}>{matrix.root.title ?? 'Matrix'}{presentation.labels.length > 0 && <span class="root-labels">{presentation.labels.map(label => <span class="root-label">{label}</span>)}</span>}</caption>
       <thead><tr>{columns.map(column => <th scope="col" data-column-key={column.key}>{column.label}{column.kind === 'leading-column' && <small>Columna principal</small>}</th>)}</tr></thead>
       <tbody>{rows.map(row => <tr data-row-id={row.topic.id ?? undefined}>
         {row.slots.map(slot => {
@@ -39,6 +40,10 @@ const { columns, rows } = matrixView(matrix);
   .matrix-table thead th {position:sticky;top:0;z-index:2;background:var(--matrix-root);color:var(--matrix-root-text);text-align:left;padding:.6rem;}
   .matrix-table thead th:first-child {left:0;z-index:3;}
   .matrix-table th,.matrix-table td {border:0;border-bottom:1px solid var(--matrix-edge);border-right:1px solid var(--matrix-edge);vertical-align:middle;padding:.45rem;}
+  .matrix[data-borders='merged'] .matrix-table td {border-color:transparent;}
+  .matrix[data-borders='merged'] .matrix-table tbody th {border-bottom-color:transparent;}
+  .root-labels {display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.35rem;}
+  .root-label {background:rgba(255,255,255,.22);color:inherit;border-radius:1rem;padding:.1rem .5rem;font-size:.78rem;font-weight:500;}
   .matrix-table tbody th {position:sticky;left:0;z-index:1;text-align:left;}
   .matrix-table small {display:block;font-size:.72rem;font-weight:500;}
   .matrix-topic {display:block;padding:.25rem .45rem;border:1px solid transparent;border-radius:.3rem;overflow-wrap:anywhere;white-space:pre-wrap;}
