@@ -1,5 +1,12 @@
 # Reanudar AstroXmind
 
+## STRUCT-02.4 · Guardado del Directorio y exportación por tema · 03-12-2026
+
+Guardado Desktop recibido: los 203 documentos mantienen IDs, rutas, títulos, marcadores asignados y notas; reconstrucción exacta del árbol editorial mediante readDirectory. Las otras seis hojas mantienen IDs, títulos, marcadores y notas. CRC válido. Hallazgo: Desktop elimina definiciones sin asignación en cada hoja; en Convocatoria conserva 8/42 (4 tipos + N1–N4), y elimina nueve recursos PNG sin uso en ninguna hoja. No equivale a pérdida de nodos ni de los marcadores asignados; las definiciones no asignadas no son una biblioteca persistente.
+
+Solución experimental V2: hoja técnica independiente 95.Catálogo con 42 muestras, una por marcador, agrupadas por categoría; recupera los nueve PNG retirados y conserva las siete hojas del archivo guardado. No se clasifica la hoja técnica como temario. Exportados 33 mapas de tema en cuatro carpetas de bloques, 198 IDs editoriales únicos (33 temas y 165 apartados), cada uno con cinco hojas auxiliares y catálogo de muestras, conserva niveles absolutos y metadatos de origen. Se conserva el padre externo en la identidad del tema; no se considera importación de convocatoria completa. Verificados CRC, contenido de cada paquete y unicidad de IDs dentro del lote. Prueba piloto Constitución, 6 nodos editoriales. Copias privadas entregadas; no publicar fuentes ni tocar catálogo aceptado. Código en rama feature/struct-02-directorio-reversible (`b26c3c5`). Pendiente abrir/guardar V2 y tema piloto para confirmar conservación de 42 muestras y archivo individual; después ejecutar circuito pregunta→temario.
+
+
 ## STRUCT-02.3 · Directorio reversible experimental · 03-12-2026
 
 Clasificador por SHA-256 de bytes y catálogo, nivel genérico independiente del tipo editorial, conflictos de nivel/tipo/representación diagnosticados y desconocidos conservados; representación sola no crea documento. Herramientas de procesamiento locales en rama `feature/struct-02-directorio-reversible` (`6e1f63f`, scripts/struct02), diez pruebas unitarias correctas y clasificación de los siete marcadores de prueba 08 correcta. Adaptador de empaquetado usa Node para semántica y Python ZIP sin dependencias; no es integración de wiki ni implementación general de importación editada.
