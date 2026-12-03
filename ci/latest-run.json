@@ -1,8 +1,8 @@
 {
   "workflow": "AstroXmind · CI",
-  "run_id": 47073190595,
+  "run_id": 47073699694,
   "run_attempt": 1,
-  "run_url": "https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47073190595",
-  "head_sha": "d69f5ac1b38b4de230fd63b4eb41c56b3c5da28f",
-  "job_conclusion": "success"
+  "run_url": "https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47073699694",
+  "head_sha": "900b02d203fb6b7b818215cd0bced2e5b4bf7953",
+  "job_conclusion": "cancelled"
 }
