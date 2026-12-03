@@ -8,7 +8,7 @@ description: Componente Matrix reutilizable, con formato por niveles y muestra d
 ---
 import Matrix from '../../../components/Matrix.astro';
 import ComponentExample from '../../../components/ComponentExample.astro';
-import { rulesMatrix, catalogMatrix, diagnosticMatrix } from '../../../examples/matrix-format-rules.mjs';
+import { rulesMatrix, catalogMatrix, diagnosticMatrix, labelsMatrix } from '../../../examples/matrix-format-rules.mjs';
 import rulesSource from '../../../examples/matrix-format-rules.mjs?raw';
 
 ## 92.Reglas de formato
@@ -32,3 +32,15 @@ Los valores literales `0` y `false`, el texto vacío, una celda ausente y una as
 La columna principal aparece a la izquierda; los slots se asocian por clave de columna, procedente de la proyección por etiquetas del núcleo TypeScript. Los códigos de marcador son ilustrativos, no iconos nativos. No se inventa el estado Activo ausente en la base v0.1. El ejemplo no ejecuta las reglas ni importa el mapa privado V3.
 
 [Catálogo visual provisional y casos de prueba](../../laboratorio-componentes/#matrix--catálogo-visual-provisional).
+
+## Etiquetas y bordes
+
+Las etiquetas del nodo aparecen junto a su título; los nombres de columna pertenecen a la estructura de la Matrix. El parámetro de presentación `borders` permite cotejar las dos variantes, sin cambiar las identidades ni las asociaciones de las celdas del modelo. Los ejemplos son sintéticos.
+
+### Más bordes
+
+<Matrix matrix={labelsMatrix('unmerged')} showLegend={false} />
+
+### Menos bordes
+
+<Matrix matrix={labelsMatrix('merged')} showLegend={false} />
