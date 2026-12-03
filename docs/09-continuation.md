@@ -1,5 +1,14 @@
 # Reanudar AstroXmind
 
+## STRUCT-02.2 · Marcadores personalizados · reanudación 03-12-2026
+
+HEAD inicial `3b68e1d3`: CI #614, Wiki Build #647 y Pages #477 correctos. STRUCT-02.1 registrado como extracción privada de 203 documentos; STRUCT-02.2 pendiente de aceptación. Catálogo candidato: 42 PNG, 42 claves y hashes únicos, 42/42 SHA-256 verificados (13 nuevos: N1–N12 y Matriz). TreeTable, Matrix y Tree coexisten con niveles y tipos editoriales.
+
+Prueba 06 de traslado: cotejo de las copias guardadas 04B y 06: 11/11 IDs, rutas y títulos idénticos; seis marcadores pasan de Bloque a Convocatoria (el de Convocatoria ya existía), seis grupos/definiciones intactos; todas las entradas ZIP salvo content.json idénticas y CRC correcto. Los seis PNG coinciden de forma unívoca con el catálogo, pero sus UUID difieren de los de referencia en los seis casos. Resolver semántica por hash real de bytes y clave de catálogo; UUID nativo es referencia local, no identidad semántica portable. Conservar desconocidos y diagnosticar conflictos.
+
+Prueba 07: importación múltiple PNG por Desktop confirmada en sesión anterior. Prueba 08 pendiente de Desktop: copia experimental privada con un único marcador Matriz creado y asignado externamente, un grupo nuevo, un PNG por SHA-256 y su entrada de manifiesto; todas las demás entradas y métodos ZIP originales conservados (salvo content.json y manifest.json), CRC correcto, igualdad estructural exacta al retirar las dos adiciones. No se afirma que Desktop abra o guarde todavía. Solicitar abrir la copia, comprobar marcador sobre Matriz y guardar otra copia para cotejo. No publicar archivos privados ni modificar el original. Tras aceptar, avanzar a Directorio reversible y archivos individuales por tema; luego piloto pregunta→temario. Investigación SVG XMindMark/XMind Viewer aplazada al final.
+
+
 ## MATRIX-03 · Aceptación mínima Desktop completada
 
 Confirmadas apertura de ambas salidas V3 y relectura de copia Etiquetas guardada: 14/14 IDs, rutas, dos matrices y cabeceras conservadas, edición de un subtema posicional, cero diagnósticos. Columna conservadora guardada previamente 12/12. Cierre del alcance experimental mínimo; no de edición arbitraria de Matrix. Siguiente piloto pregunta→temario.
