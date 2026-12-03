@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 import { getNavigationContext } from '../src/lib/navigation/context.mjs';
+import { matrixView, matrixTopicStyle } from '../src/lib/matrix-view.mjs';
+import { rulesMatrix, catalogMatrix, diagnosticMatrix } from '../src/examples/matrix-format-rules.mjs';
 
 const index=JSON.parse(readFileSync(new URL('../dist/navigation.json',import.meta.url),'utf8'));
 const base='/AstroXmind/';
@@ -50,6 +52,36 @@ test('404 has no misleading document context',()=>{
  const page=parse(readFileSync(new URL('../dist/404.html',import.meta.url),'utf8'));
  assert.equal(page.querySelector('nav[aria-label="Ruta de ubicación"]'),null);
  assert.equal(page.querySelector('nav[aria-label="Recorrido de lectura"]'),null);
+});
+
+test('Matrix links projected slots by key, preserves literal values and known style literals',()=>{
+ const rules=matrixView(rulesMatrix);
+ assert.equal(rules.rows.length,16);
+ assert.equal(matrixView(catalogMatrix).rows.length,9);
+ assert.deepEqual(rules.columns.map(c=>c.key),['selector','class','priority']);
+ assert.equal(rules.rows[0].slots[1].topics[0].title,'F01');
+ assert.match(matrixTopicStyle(rules.rows[0].slots[1].topics[0]),/font-size:24pt/);
+ const cases=matrixView(diagnosticMatrix).rows;
+ assert.equal(cases[0].slots[1].topics[0].title,'0');
+ assert.equal(cases[0].slots[2].topics[0].title,'false');
+ assert.equal(cases[1].slots[1].topics[0].title,'');
+ assert.equal(cases[1].slots[2].status,'missing');
+ assert.equal(cases[2].slots[1].status,'ambiguous');
+ assert.equal(cases[2].slots[1].topics.length,2);
+});
+
+test('Matrix wiki renders both catalogs, levels and diagnostics without TreeTable',()=>{
+ const page=readPage(index.nodes['doc-000016'].url);
+ const tables=page.querySelectorAll('.matrix-table');
+ assert.equal(tables.length,3);
+ assert.equal(tables[0].querySelectorAll('tbody tr').length,16);
+ assert.equal(tables[1].querySelectorAll('tbody tr').length,9);
+ assert.equal(tables[0].querySelectorAll('caption.nivel-0').length,1);
+ assert.equal(tables[0].querySelectorAll('tbody th.nivel-1').length,16);
+ assert.equal(tables[0].querySelectorAll('tbody td.nivel-2').length,32);
+ assert.equal(tables[2].querySelectorAll('[data-status="ambiguous"] .matrix-topic').length,2);
+ assert.equal(tables[2].querySelectorAll('[data-status="missing"]').length,1);
+ assert.ok(page.querySelector('.matrix-diagnostics'));
 });
 
 

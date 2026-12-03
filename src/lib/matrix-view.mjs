@@ -1,0 +1,59 @@
+/**
+ * Read-only presentation adapter for the native Matrix projection from TS-CORE-06.4.
+ * @typedef {{id:string|null,title:string|null,raw?:Record<string,unknown>}} MatrixTopic
+ * @typedef {{key:string,label:string,kind:'leading-column'|'column'}} MatrixColumn
+ * @typedef {{columnKey:string,status:'resolved'|'missing'|'ambiguous',topics:MatrixTopic[]}} MatrixSlot
+ * @typedef {{topic:MatrixTopic,slots:MatrixSlot[]}} MatrixRow
+ * @typedef {{root:MatrixTopic,columns:MatrixColumn[],visualColumns:MatrixColumn[],rows:MatrixRow[],diagnostics?:{code:string,detail:string}[]}} MatrixProjection
+ */
+
+/** @param {unknown} value */
+const record = value => value !== null && typeof value === 'object' && !Array.isArray(value) ? /** @type {Record<string,unknown>} */ (value) : {};
+/** @param {unknown} value */
+const color = value => typeof value === 'string' && /^#(?:[\da-f]{3}|[\da-f]{6}|[\da-f]{8})$/i.test(value) ? value : null;
+
+/** Interpret only known, bounded literal style properties. Do not execute CSS or infer theme inheritance. @param {MatrixTopic} topic */
+export function matrixTopicStyle(topic) {
+  const props = record(record(topic.raw?.style).properties);
+  const css = /** @type {string[]} */ ([]);
+  const fill = color(props['svg:fill']);
+  const text = color(props['fo:color']);
+  const border = color(props['border-line-color']);
+  if(fill) css.push(`background-color:${fill}`);
+  if(text) css.push(`color:${text}`);
+  if(border) css.push(`border-color:${border}`);
+  const size=props['fo:font-size'];
+  if(typeof size==='string' && /^\d{1,2}(?:\.\d)?(?:pt)?$/.test(size) && Number.parseFloat(size)>=8 && Number.parseFloat(size)<=32) css.push(`font-size:${Number.parseFloat(size)}pt`);
+  const weight=props['fo:font-weight'];
+  if(typeof weight==='string' && /^[1-9]00$/.test(weight)) css.push(`font-weight:${weight}`);
+  if(props['fo:font-style']==='italic') css.push('font-style:italic');
+  const decoration=props['fo:text-decoration'];
+  if(typeof decoration==='string' && ['underline','line-through','line-through underline','underline line-through'].includes(decoration)) css.push(`text-decoration:${decoration}`);
+  return css.join(';');
+}
+
+/** @param {MatrixTopic} topic */
+export function matrixMarkers(topic){
+  const markers=topic.raw?.markers;
+  return Array.isArray(markers) ? markers.map(m=>record(m).markerId).filter(id=>typeof id==='string' && id.length>0) : [];
+}
+
+/** @param {MatrixProjection} matrix */
+export function matrixView(matrix) {
+  const keys=new Set(matrix.columns.map(c=>c.key));
+  if(keys.size!==matrix.columns.length) throw new Error('Matrix: claves de columna duplicadas');
+  const leading=matrix.columns.filter(c=>c.kind==='leading-column');
+  if(leading.length!==1) throw new Error('Matrix: se requiere una columna principal');
+  const byKey=new Map(matrix.columns.map(c=>[c.key,c]));
+  const order=matrix.visualColumns.map(c=>c.key);
+  if(order.length!==keys.size || new Set(order).size!==keys.size || order.some(k=>!keys.has(k)) || order[0]!==leading[0].key) throw new Error('Matrix: orden visual incompatible');
+  const columns=order.map(k=>byKey.get(k)).filter(c=>c!==undefined);
+  const rows=matrix.rows.map(row=>({topic:row.topic,slots:columns.map(column=>{
+    const matches=row.slots.filter(s=>s.columnKey===column.key);
+    if(matches.length!==1) return {column,status:matches.length?'ambiguous':'missing',topics:matches.flatMap(m=>m.topics)};
+    const slot=matches[0];
+    const status=slot.status==='resolved'&&slot.topics.length===1?'resolved':slot.topics.length>1||slot.status==='ambiguous'?'ambiguous':'missing';
+    return {column,status,topics:slot.topics};
+  })}));
+  return {columns,rows};
+}

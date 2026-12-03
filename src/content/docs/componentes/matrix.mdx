@@ -1,0 +1,34 @@
+---
+navigation:
+  id: doc-000016
+  parent: doc-000002
+  order: 20
+title: Matrix · reglas de formato
+description: Componente Matrix reutilizable, con formato por niveles y muestra de las reglas de formato.
+---
+import Matrix from '../../../components/Matrix.astro';
+import ComponentExample from '../../../components/ComponentExample.astro';
+import { rulesMatrix, catalogMatrix, diagnosticMatrix } from '../../../examples/matrix-format-rules.mjs';
+import rulesSource from '../../../examples/matrix-format-rules.mjs?raw';
+
+## 92.Reglas de formato
+
+El componente representa los 16 selectores y las nueve clases recuperados de la base experimental v0.1. Los colores por nivel organizan la lectura: raíz, fila principal y celda. Los estilos explícitos de cada formato conservan sus colores y tipografía en la muestra.
+
+<ComponentExample filename="matrix-format-rules.mjs" language="js" source={rulesSource}>
+  <Matrix matrix={rulesMatrix} />
+</ComponentExample>
+
+## Catálogo de formatos
+
+<Matrix matrix={catalogMatrix} />
+
+## Vacíos y diagnósticos
+
+<Matrix matrix={diagnosticMatrix} />
+
+Los valores literales `0` y `false`, el texto vacío, una celda ausente y una asociación ambigua se distinguen. En la asociación ambigua se conservan ambos candidatos.
+
+La columna principal aparece a la izquierda; los slots se asocian por clave de columna, procedente de la proyección por etiquetas del núcleo TypeScript. Los códigos de marcador son ilustrativos, no iconos nativos. No se inventa el estado Activo ausente en la base v0.1. El ejemplo no ejecuta las reglas ni importa el mapa privado V3.
+
+[Catálogo visual provisional y casos de prueba](../../laboratorio-componentes/#matrix--catálogo-visual-provisional).

@@ -1,0 +1,51 @@
+---
+import { matrixView, matrixTopicStyle, matrixMarkers } from '../lib/matrix-view.mjs';
+import type { MatrixProjection } from '../lib/matrix-view.mjs';
+interface Props { matrix: MatrixProjection; showLegend?: boolean; }
+const { matrix, showLegend = true } = Astro.props;
+const { columns, rows } = matrixView(matrix);
+---
+<section class="matrix" aria-label={matrix.root.title ?? 'Matrix'} data-matrix-id={matrix.root.id ?? undefined}>
+  {showLegend && <div class="legend" aria-label="Niveles de Matrix"><span class="nivel-0">Nivel 0 · Matrix</span><span class="nivel-1">Nivel 1 · Fila</span><span class="nivel-2">Nivel 2 · Celda</span></div>}
+  <div class="matrix-scroll" tabindex="0" role="region" aria-label="Tabla Matrix desplazable">
+    <table class="matrix-table">
+      <caption class="nivel-0" style={matrixTopicStyle(matrix.root)}>{matrix.root.title ?? 'Matrix'}</caption>
+      <thead><tr>{columns.map(column => <th scope="col" data-column-key={column.key}>{column.label}{column.kind === 'leading-column' && <small>Columna principal</small>}</th>)}</tr></thead>
+      <tbody>{rows.map(row => <tr data-row-id={row.topic.id ?? undefined}>
+        {row.slots.map(slot => {
+          const leading = slot.column.kind === 'leading-column';
+          const Tag = leading ? 'th' : 'td';
+          return <Tag scope={leading ? 'row' : undefined} class:list={[leading ? 'nivel-1' : 'nivel-2', 'matrix-slot']} data-column-key={slot.column.key} data-status={slot.status}>
+            {slot.status !== 'resolved' && <small class="diagnostic">{slot.status === 'ambiguous' ? 'Ambigua' : 'Ausente'}</small>}
+            {slot.topics.map(topic => <div class="matrix-topic" data-native-id={topic.id ?? undefined} style={matrixTopicStyle(topic)}><span class="topic-title">{topic.title ?? '—'}</span>{topic.title === '' && <small class="empty">Vacía</small>}{matrixMarkers(topic).length > 0 && <span class="markers">{matrixMarkers(topic).map(marker => <span class="marker" title={`Marcador ${marker}`}>◆ {marker}</span>)}</span>}</div>)}
+          </Tag>;
+        })}
+      </tr>)}</tbody>
+    </table>
+  </div>
+  {matrix.diagnostics?.length ? <details class="matrix-diagnostics"><summary>Diagnósticos ({matrix.diagnostics.length})</summary><ul>{matrix.diagnostics.map(item => <li><code>{item.code}</code> {item.detail}</li>)}</ul></details> : null}
+</section>
+<style>
+  .matrix { --matrix-root:#284872;--matrix-root-text:#fff;--matrix-row:#dceaf9;--matrix-row-text:#234c80;--matrix-cell:#e4f2dc;--matrix-cell-text:#244a37;--matrix-edge:#9aaec3; margin:1rem 0; min-width:0; }
+  .legend {display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.6rem;}
+  .legend span {border:1px solid var(--matrix-edge);border-radius:.3rem;padding:.25rem .55rem;font-size:.8rem;font-weight:600;}
+  .nivel-0 {background:var(--matrix-root);color:var(--matrix-root-text);}
+  .nivel-1 {background:var(--matrix-row);color:var(--matrix-row-text);}
+  .nivel-2 {background:var(--matrix-cell);color:var(--matrix-cell-text);}
+  .matrix-scroll {overflow:auto;max-width:100%;max-height:65vh;border:1px solid var(--matrix-edge);border-radius:.45rem;}
+  .matrix-scroll:focus-visible {outline:2px solid var(--sl-color-text-accent);outline-offset:3px;}
+  .matrix-table {display:table;width:100%;min-width:28rem;border-spacing:0;border-collapse:separate;margin:0;font-size:.9rem;}
+  .matrix-table caption {background:var(--matrix-root);color:var(--matrix-root-text);font-weight:750;text-align:left;padding:.8rem;}
+  .matrix-table thead th {position:sticky;top:0;z-index:2;background:var(--matrix-root);color:var(--matrix-root-text);text-align:left;padding:.6rem;}
+  .matrix-table thead th:first-child {left:0;z-index:3;}
+  .matrix-table th,.matrix-table td {border:0;border-bottom:1px solid var(--matrix-edge);border-right:1px solid var(--matrix-edge);vertical-align:middle;padding:.45rem;}
+  .matrix-table tbody th {position:sticky;left:0;z-index:1;text-align:left;}
+  .matrix-table small {display:block;font-size:.72rem;font-weight:500;}
+  .matrix-topic {display:block;padding:.25rem .45rem;border:1px solid transparent;border-radius:.3rem;overflow-wrap:anywhere;white-space:pre-wrap;}
+  .matrix-topic + .matrix-topic {margin-top:.25rem;}
+  .markers {display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.25rem;}
+  .marker {font-size:.72rem;color:inherit;border:1px solid currentColor;padding:.1rem .25rem;border-radius:.2rem;}
+  .diagnostic {font-weight:700;color:#9a3412;}
+  :global([data-theme='dark']) .matrix {--matrix-root:#315a9c;--matrix-row:#243f63;--matrix-row-text:#e4efff;--matrix-cell:#233c34;--matrix-cell-text:#e4f2dc;--matrix-edge:#486078;}
+  :global([data-theme='dark']) .diagnostic {color:#fbbf24;}
+</style>
