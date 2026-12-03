@@ -73,7 +73,7 @@ test('Matrix links projected slots by key, preserves literal values and known st
 test('Matrix wiki renders both catalogs, levels and diagnostics without TreeTable',()=>{
  const page=readPage(index.nodes['doc-000016'].url);
  const tables=page.querySelectorAll('.matrix-table');
- assert.equal(tables.length,3);
+ assert.equal(tables.length,5);
  assert.equal(tables[0].querySelectorAll('tbody tr').length,16);
  assert.equal(tables[1].querySelectorAll('tbody tr').length,9);
  assert.equal(tables[0].querySelectorAll('caption.nivel-0').length,1);
@@ -82,6 +82,14 @@ test('Matrix wiki renders both catalogs, levels and diagnostics without TreeTabl
  assert.equal(tables[2].querySelectorAll('[data-status="ambiguous"] .matrix-topic').length,2);
  assert.equal(tables[2].querySelectorAll('[data-status="missing"]').length,1);
  assert.ok(page.querySelector('.matrix-diagnostics'));
+ for(const [table,mode] of [[tables[3],'unmerged'],[tables[4],'merged']]){
+  assert.equal(table.closest('.matrix').getAttribute('data-borders'),mode);
+  assert.equal(table.querySelector('.root-label')?.textContent,'Etiqueta del nodo');
+  assert.deepEqual([...table.querySelectorAll('thead th')].map(th=>th.getAttribute('data-column-key')),['leading','one','two']);
+  assert.equal(table.querySelectorAll('tbody tr').length,2);
+  assert.equal(table.querySelector('thead th[data-column-key="one"]').textContent,'Etiqueta 1');
+  assert.equal(table.querySelector('thead th[data-column-key="two"]').textContent,'Etiqueta 2');
+ }
 });
 
 
