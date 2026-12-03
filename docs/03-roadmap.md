@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TREE-VIEW-01 · Árbol de contenido · aplazado
+
+[Hoja específica de representación de árboles](42-tree-representation.md). El árbol estructural XMind alimenta documentos y navegación por marcadores; los árboles que constituyan contenido se muestran inicialmente como listas Markdown jerárquicas sin perder IDs ni referencias. Futuro componente Tree gráfico y accesible, después de estabilizar Matrix y el piloto completo. No confundir Tree con TreeTable ni con NAV-XMIND-01.
+
 ## NAV-XMIND-01 · Lector secuencial de árboles · 03-12-2026
 
 Requisito aceptado por Pablo: conservar un árbol plegable lateral con los títulos de todos los nodos y presentar un único nodo activo en el área de lectura, con modo pantalla completa. Recorrido lineal en preorden (nodo, descendientes en orden original, siguiente hermano/rama); lista derivada de IDs estables, independiente de si el origen es XMind, Excel o PMD. Selección directa sincronizada con posición, anterior/siguiente y árbol; navegación por botones y teclado, y avance opcional al insistir con rueda/desplazamiento después de llegar al final, evitando saltos accidentales. Lectura TTS continua entre nodos, conservando posición y controles; salto manual actualiza el punto de lectura. Mantener contenido complejo, Matrix y TreeTable dentro del nodo, sin que su desplazamiento interno provoque cambio de nodo. Probar límites, nodos vacíos, ramas plegadas, móvil, foco y continuidad TTS. Registrar contrato ahora; implementar tras estabilizar importación y piloto funcional, sin desplazar Matrix ni el circuito pregunta→temario. Pendiente de implementación.
