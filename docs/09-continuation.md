@@ -1,5 +1,12 @@
 # Reanudar AstroXmind
 
+## PILOTO-QT-01 · Pregunta histórica → fragmento → XMind · 03-12-2026
+
+Primer caso real: TAI libre, examen 14-12-2024, modelo A, primera parte pregunta 1. Respuesta B comprobada en [plantilla INAP](https://sede.inap.gob.es/notas-inap/ficheros/Plantilla%20Cuestionario_TAI_LI_2024_A_definitiva.pdf). Enunciado y opciones parafraseados desde transcripción pública (PDF del cuestionario oficial no accesible en la consulta); no afirmar literalidad. Fragmento normativo de [BOE, versión 17-02-2024](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20240217&tn=0), arts. 19, 20.1.b, 28.1 y 33. Destino: apartado Derechos y deberes fundamentales de Constitución, TAI 2025. Estado EN_REVISION; no promover ni alterar catálogo aceptado.
+
+Registro JSON neutral `pregunta-piloto.json` y copia privada `TAI-Piloto-Pregunta-2024-A-P01.xmind`: añade TreeTable de cuatro artículos al apartado, usa estilos existentes F02/F03/F04/F00, marcadores Contenido, Tabla árbol, En revisión; pestaña 02.Preguntas con enunciado, cuatro opciones, solución plegada y referencias recíprocas nativas xmind:#ID entre hojas. Proyección y relectura exacta del registro (notas JSON y verificación de títulos/opciones/filas), seis IDs editoriales originales y hojas auxiliares intactos al retirar adiciones, todos los recursos y CRC conservados. No confundir JSON neutral con PMD estable, ni comprobación local de referencias con navegación Desktop. Código genérico de laboratorio en rama feature/struct-02-directorio-reversible (`31d01f8`). Pendiente abrir/guardar Desktop, probar links, plegado inicial y TreeTable; después segunda pregunta incremental sin duplicar fragmentos. No publicar copias privadas.
+
+
 ## STRUCT-02.4 · Tema piloto aceptado en Desktop · 03-12-2026
 
 Cotejo del tema Constitución guardado por Pablo: 6/6 IDs editoriales, orden, títulos, marcadores asignados y notas intactos, siete hojas conservadas (239 nodos totales), CRC válido y mismo inventario ZIP. Hoja 95.Catálogo: 42/42 definiciones, asignaciones y hashes de PNG exactos, ningún recurso cambiado ni eliminado. Desktop poda definiciones no asignadas en la hoja 01.Tema, pero las muestras conservan los recursos en el archivo. Aceptación del piloto individual y conservación del catálogo portátil; no implica que la paleta global se instale automáticamente. El lote de 33 temas fue verificado estructuralmente, no abierto individualmente en Desktop. Siguiente: piloto integral pregunta→temario→XMind.
