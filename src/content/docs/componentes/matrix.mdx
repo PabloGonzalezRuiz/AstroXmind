@@ -8,7 +8,7 @@ description: Componente Matrix reutilizable, con formato por niveles y muestra d
 ---
 import Matrix from '../../../components/Matrix.astro';
 import ComponentExample from '../../../components/ComponentExample.astro';
-import { rulesMatrix, catalogMatrix, diagnosticMatrix, labelsMatrix } from '../../../examples/matrix-format-rules.mjs';
+import { rulesMatrix, catalogMatrix, diagnosticMatrix, labelsMatrix, simpleMatrix } from '../../../examples/matrix-format-rules.mjs';
 import rulesSource from '../../../examples/matrix-format-rules.mjs?raw';
 
 ## 92.Reglas de formato
@@ -44,3 +44,16 @@ Las etiquetas del nodo aparecen junto a su título; los nombres de columna perte
 ### Menos bordes
 
 <Matrix matrix={labelsMatrix('merged')} showLegend={false} />
+
+## Orientación por filas y columnas
+
+Los cuatro ejemplos posicionales conservan la misma jerarquía. La combinación de espacios finales sin contenido es una aproximación visual pendiente de cotejo en Desktop.
+
+<Matrix matrix={simpleMatrix('rows','merged')} />
+<Matrix matrix={simpleMatrix('rows','unmerged')} />
+<Matrix matrix={simpleMatrix('columns','merged')} />
+<Matrix matrix={simpleMatrix('columns','unmerged')} />
+
+### Columnas con cabeceras explícitas
+
+<Matrix matrix={{...labelsMatrix('unmerged'),orientation:'columns'}} />

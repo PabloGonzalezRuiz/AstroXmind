@@ -73,7 +73,7 @@ test('Matrix links projected slots by key, preserves literal values and known st
 test('Matrix wiki renders both catalogs, levels and diagnostics without TreeTable',()=>{
  const page=readPage(index.nodes['doc-000016'].url);
  const tables=page.querySelectorAll('.matrix-table');
- assert.equal(tables.length,5);
+ assert.equal(tables.length,10);
  assert.equal(tables[0].querySelectorAll('tbody tr').length,16);
  assert.equal(tables[1].querySelectorAll('tbody tr').length,9);
  assert.equal(tables[0].querySelectorAll('caption.nivel-0').length,1);
@@ -90,6 +90,15 @@ test('Matrix wiki renders both catalogs, levels and diagnostics without TreeTabl
   assert.equal(table.querySelector('thead th[data-column-key="one"]').textContent,'Etiqueta 1');
   assert.equal(table.querySelector('thead th[data-column-key="two"]').textContent,'Etiqueta 2');
  }
+ assert.equal(tables[5].querySelectorAll('tbody tr').length,5);
+ assert.equal(tables[7].querySelectorAll('tbody tr').length,3);
+ assert.ok(tables[5].querySelector('[colspan="3"]'));
+ assert.ok(tables[7].querySelector('[rowspan="3"]'));
+ assert.equal(tables[6].querySelectorAll('[colspan]').length,0);
+ assert.equal(tables[8].querySelectorAll('[rowspan]').length,0);
+ assert.equal(tables[9].querySelectorAll('tbody tr').length,3);
+ assert.equal(tables[9].querySelectorAll('tbody tr')[0].querySelectorAll('th[scope="col"]').length,2);
+ assert.equal(tables[9].querySelectorAll('tbody tr')[1].querySelector('.matrix-axis').text,'Etiqueta 1');
 });
 
 

@@ -52,3 +52,13 @@ export function labelsMatrix(borders) {
     return {topic,slots:[{columnKey:'leading',status:'resolved',topics:[topic]},{columnKey:'one',status:'resolved',topics:[{id:topic.id+'-one',title:'Contenido 1'}]},{columnKey:'two',status:'resolved',topics:[{id:topic.id+'-two',title:'Contenido 2'}]}]};
   })};
 }
+
+/** @param {'rows'|'columns'} orientation @param {'merged'|'unmerged'} cellMerging @returns {import('../lib/matrix-view.mjs').MatrixProjection} */
+export function simpleMatrix(orientation,cellMerging){
+  /** @type {import('../lib/matrix-view.mjs').MatrixColumn[]} */
+  const columns=[{key:'p0',label:'',kind:'leading-column'},{key:'p1',label:'',kind:'column'},{key:'p2',label:'',kind:'column'}];
+  return {root:{id:`demo-${orientation}-${cellMerging}`,title:`${orientation==='rows'?'Filas':'Columnas'} · ${cellMerging==='merged'?'menos bordes':'más bordes'}`},orientation,cellMerging,layout:'positional',columns,visualColumns:columns,rows:[1,2,3,4,5].map(n=>{
+    const topic={id:`topic-${n}`,title:`Tema ${n}`};
+    return {topic,slots:columns.map((column,i)=>({columnKey:column.key,status:i===0||n===3?'resolved':'missing',topics:i===0?[topic]:n===3?[{id:`topic-${n}-${i}`,title:`Subtema ${i}`}]:[]}))};
+  })};
+}

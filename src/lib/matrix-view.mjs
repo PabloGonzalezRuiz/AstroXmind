@@ -4,7 +4,7 @@
  * @typedef {{key:string,label:string,kind:'leading-column'|'column'}} MatrixColumn
  * @typedef {{columnKey:string,status:'resolved'|'missing'|'ambiguous',topics:MatrixTopic[]}} MatrixSlot
  * @typedef {{topic:MatrixTopic,slots:MatrixSlot[]}} MatrixRow
- * @typedef {{root:MatrixTopic,columns:MatrixColumn[],visualColumns:MatrixColumn[],rows:MatrixRow[],presentation?:{borders?:'merged'|'unmerged'},diagnostics?:{code:string,detail:string}[]}} MatrixProjection
+ * @typedef {{root:MatrixTopic,columns:MatrixColumn[],visualColumns:MatrixColumn[],rows:MatrixRow[],orientation?:'rows'|'columns',cellMerging?:'merged'|'unmerged',layout?:'labeled'|'positional',presentation?:{borders?:'merged'|'unmerged'},diagnostics?:{code:string,detail:string}[]}} MatrixProjection
  */
 
 /** @param {unknown} value */
@@ -64,7 +64,23 @@ export function matrixPresentation(matrix) {
   const extensions=Array.isArray(raw.extensions)?raw.extensions:[];
   const extended=extensions.find(e=>record(e).provider==='org.xmind.ui.extended-style');
   const nativeBorders=record(record(extended).content)['matrix-cell-merging'];
-  const borders=matrix.presentation?.borders ?? (nativeBorders==='unmerged'?'unmerged':raw.structureClass==='org.xmind.ui.spreadsheet'||raw.structureClass==='org.xmind.ui.spreadsheet.column'?'merged':'unmerged');
+  const borders=matrix.cellMerging ?? matrix.presentation?.borders ?? (nativeBorders==='unmerged'?'unmerged':raw.structureClass==='org.xmind.ui.spreadsheet'||raw.structureClass==='org.xmind.ui.spreadsheet.column'?'merged':'unmerged');
   const labels=Array.isArray(raw.labels)?raw.labels.filter(label=>typeof label==='string'):[];
-  return {borders,labels,orientation:raw.structureClass==='org.xmind.ui.spreadsheet.column'?'column':'row'};
+  return {borders,labels,orientation:matrix.orientation==='columns'||(matrix.orientation===undefined&&raw.structureClass==='org.xmind.ui.spreadsheet.column')?'column':'row'};
+}
+
+/** Derive display coordinates from slots, keeping the original identities and associations. @param {MatrixProjection} matrix */
+export function matrixGrid(matrix){
+  const {columns,rows}=matrixView(matrix);
+  const presentation=matrixPresentation(matrix);
+  const vertical=presentation.orientation==='column';
+  const positional=matrix.layout==='positional';
+  const slots=rows.map(row=>row.slots.map((slot,i)=>({...slot,leading:i===0,span:1,hidden:false})));
+  if(positional&&presentation.borders==='merged') for(const row of slots){
+    let last=row.length-1;
+    while(last>0&&row[last].status==='missing'&&row[last].topics.length===0) last--;
+    row[last].span=row.length-last;
+    for(let i=last+1;i<row.length;i++) row[i].hidden=true;
+  }
+  return {presentation,vertical,positional,columns,rows:vertical?columns.map((column,i)=>({label:column.label,key:column.key,topicId:null,cells:slots.map(row=>row[i])})):rows.map((row,i)=>({label:'',key:'',topicId:row.topic.id,cells:slots[i]}))};
 }
