@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## STRUCT-02.2 · Prueba 08 aceptada en Desktop · 03-12-2026
+
+Apertura visual confirmada por Pablo: MTR sobre nodo Matriz. Guardado V2 recibido y cotejado: 11/11 IDs, rutas, títulos y asignaciones intactos, siete grupos/definiciones exactos, siete PNG byte a byte idénticos, Matriz asignada al nodo esperado, ningún atributo de topic modificado. CRC correcto y mismo inventario ZIP; manifiesto semánticamente igual, content.json/manifest.json/metadata.json STORED. Desktop actualiza revisionId, IDs de tema y miniatura. Cierra el ensayo mínimo de creación externa de marcador y guardado, no la implementación general del motor de clasificación. Siguiente: validar clasificación por hash y catálogo (niveles y representaciones coexistentes), generar Directorio reversible y archivos por tema, luego piloto pregunta→temario. No publicar copias privadas.
+
+
 ## STRUCT-02.2 · Marcadores personalizados · reanudación 03-12-2026
 
 HEAD inicial `3b68e1d3`: CI #614, Wiki Build #647 y Pages #477 correctos. STRUCT-02.1 registrado como extracción privada de 203 documentos; STRUCT-02.2 pendiente de aceptación. Catálogo candidato: 42 PNG, 42 claves y hashes únicos, 42/42 SHA-256 verificados (13 nuevos: N1–N12 y Matriz). TreeTable, Matrix y Tree coexisten con niveles y tipos editoriales.
