@@ -4,7 +4,7 @@
  * @typedef {{key:string,label:string,kind:'leading-column'|'column'}} MatrixColumn
  * @typedef {{columnKey:string,status:'resolved'|'missing'|'ambiguous',topics:MatrixTopic[]}} MatrixSlot
  * @typedef {{topic:MatrixTopic,slots:MatrixSlot[]}} MatrixRow
- * @typedef {{root:MatrixTopic,columns:MatrixColumn[],visualColumns:MatrixColumn[],rows:MatrixRow[],diagnostics?:{code:string,detail:string}[]}} MatrixProjection
+ * @typedef {{root:MatrixTopic,columns:MatrixColumn[],visualColumns:MatrixColumn[],rows:MatrixRow[],presentation?:{borders?:'merged'|'unmerged'},diagnostics?:{code:string,detail:string}[]}} MatrixProjection
  */
 
 /** @param {unknown} value */
@@ -56,4 +56,15 @@ export function matrixView(matrix) {
     return {column,status,topics:slot.topics};
   })}));
   return {columns,rows};
+}
+
+/** Presentation metadata is separate from semantic topics and column-slot identity. @param {MatrixProjection} matrix */
+export function matrixPresentation(matrix) {
+  const raw=record(matrix.root.raw);
+  const extensions=Array.isArray(raw.extensions)?raw.extensions:[];
+  const extended=extensions.find(e=>record(e).provider==='org.xmind.ui.extended-style');
+  const nativeBorders=record(record(extended).content)['matrix-cell-merging'];
+  const borders=matrix.presentation?.borders ?? (nativeBorders==='unmerged'?'unmerged':raw.structureClass==='org.xmind.ui.spreadsheet'||raw.structureClass==='org.xmind.ui.spreadsheet.column'?'merged':'unmerged');
+  const labels=Array.isArray(raw.labels)?raw.labels.filter(label=>typeof label==='string'):[];
+  return {borders,labels,orientation:raw.structureClass==='org.xmind.ui.spreadsheet.column'?'column':'row'};
 }
