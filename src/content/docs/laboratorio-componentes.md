@@ -37,6 +37,8 @@ Añade una anotación entre corchetes a la etiqueta, por ejemplo `[numbering=ara
 
 ## Matrix · catálogo visual provisional
 
+[Ver el componente Matrix real y sus ejemplos por niveles](../componentes/matrix/). Se conserva este catálogo estático como referencia histórica.
+
 Ejemplos sintéticos del contrato Matrix. Son tablas Markdown de referencia, no una ejecución de un componente Matrix: en esta rama todavía no existe dicho componente. La sangría representa niveles; no implica plegado ni herencia ejecutable.
 
 ### M01 · Matriz plana
