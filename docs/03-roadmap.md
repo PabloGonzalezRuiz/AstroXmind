@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## MATRIX-02A · Aceptación visual mínima · 03-12-2026
+
+Pablo acepta visualmente el laboratorio publicado en [la wiki](https://pablogonzalezruiz.github.io/AstroXmind/componentes/matrix/#orientación-por-filas-y-columnas): filas, columnas, ambas variantes de bordes y cabeceras explícitas. Commit `f12ef217`, 106 pruebas locales, CI, Wiki Build y Pages correctos; HTML publicado comprobado. Cierre del alcance visual mínimo, no de fidelidad exhaustiva ni round-trip. Revisar contraste de cabeceras por filas en modo oscuro como mejora posterior. Siguiente dependencia: TS-CORE-06.5 escritor nativo mínimo y piloto pregunta→temario; MATRIX-03 requiere verificación Desktop.
+
 ## TREE-VIEW-01 · Árbol de contenido · aplazado
 
 [Hoja específica de representación de árboles](42-tree-representation.md). El árbol estructural XMind alimenta documentos y navegación por marcadores; los árboles que constituyan contenido se muestran inicialmente como listas Markdown jerárquicas sin perder IDs ni referencias. Futuro componente Tree gráfico y accesible, después de estabilizar Matrix y el piloto completo. No confundir Tree con TreeTable ni con NAV-XMIND-01.
