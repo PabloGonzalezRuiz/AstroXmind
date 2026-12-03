@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## MATRIX-02A · Cotejo V3 estructural · 03-12-2026
+
+Cotejo local de solo lectura con copia autorizada del V3: extracción de content.json, reconstrucción del modelo de topics attached para el ensayo; ejecución de projectNativeMatrices de TS 06.4 (8a48e3a) y matrixView/matrixPresentation de Astro. Cuatro matrices válidas, 64 filas y 169 slots resueltos con identidad nativa, cero diagnósticos: configuración 10×2, reglas 16×4, política 29×2, procedimientos 9×3. El fixture público v0.1 de reglas tiene tres columnas y no reproduce la cuarta (Activo) del V3. No se han publicado datos privados ni modificado el XMind. Falta cotejo visual Desktop/wiki y aceptación; este ensayo no sustituye al lector ZIP integral ni certifica round-trip. El códec TS 06.4 solo reconoce spreadsheet; la variante spreadsheet.column requiere ampliación posterior, sin bloquear el piloto si no se utiliza.
+
+Siguiente: cerrar aceptación mínima visual y avanzar al escritor TS-CORE-06.5 necesario para insertar una pregunta y fragmento en una copia experimental. Árbol estructural obligatorio: jerarquía de documentos/apariciones ↔ árbol de topics con marcadores estructurales; preservar identidad y orden. TREE-VIEW-01 y exportación genérica de wikis externas mediante adaptadores quedan al final del desarrollo funcional, no son dependencias del piloto. Diseñar el modelo neutral sin implementar adaptadores ahora.
+
 ## TREE-VIEW-01 · Árbol de contenido · aplazado
 
 [Hoja específica de representación de árboles](42-tree-representation.md). El árbol estructural XMind alimenta documentos y navegación por marcadores; los árboles que constituyan contenido se muestran inicialmente como listas Markdown jerárquicas sin perder IDs ni referencias. Futuro componente Tree gráfico y accesible, después de estabilizar Matrix y el piloto completo. No confundir Tree con TreeTable ni con NAV-XMIND-01.
