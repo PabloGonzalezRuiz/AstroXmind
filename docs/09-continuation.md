@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01 · Fuentes y navegación contextual · 04-12-2026
+
+Decisión acordada: incorporar una rama **Fuentes** bajo la raíz de la convocatoria, separada del programa oficial. Mantener **Legislación** (títulos de fondo negro y texto blanco, según referencia Constitución) y una segunda categoría documental cuyo nombre queda pendiente. Conservar cada fuente íntegra, con sus fragmentos atomizados e identidades estables; no copiar ni repartir la ley entre apartados. Comparar varios XMind de referencia antes de generalizar estilos.
+
+Separar jerarquía estructural de referencias de estudio: cada nodo tiene un padre estructural, pero puede ser referenciado desde múltiples apartados, temas o preguntas mediante enlaces de muchos a muchos y referencias inversas. Cada extremo mantiene su identidad propia. El origen del recorrido determina el padre contextual, las migas de pan, Volver, Anterior y Siguiente. Ejemplo: al abrir un artículo desde un apartado, continuar por el itinerario de ese apartado; al abrirlo desde Legislación, continuar por el orden de la ley. Mantener el contexto al recorrer vínculos, sin modificar la jerarquía ni duplicar contenido. Reutilizar el contrato de navegación contextual de NAV-XMIND-01 y LINK-XMIND-01; validar múltiples orígenes, retorno y conservación de referencias en el piloto. Decisión de diseño, no implementación certificada.
+
 ## Reanudación prioritaria · 04-12-2026
 
 La prioridad vigente es cerrar el piloto pregunta→temario, no perfeccionar el exportador SVG ni modificar las fuentes de XMind. Abrir la copia privada del piloto, comprobar enlaces recíprocos entre hojas, plegado inicial de solución y TreeTable, guardar una copia y cotejar identidades/recursos; después repetir con segunda pregunta sin duplicar fragmentos. Las dos copias privadas de recepción RAW del tema 01 recibidas al cierre quedan como material de trabajo pendiente de cotejo, sin declarar aceptación. Seguir el perfil visual de referencia SVG-STYLE-01 cuando se diseñen plantillas, sin convertirlo en dependencia inmediata.
