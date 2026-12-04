@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.7 · Vista de estudio mínima · 04-12-2026
+
+Pablo solicita eliminar avisos de procedencia y encabezados redundantes de la vista, manteniéndolos en la fuente. Artículos elaborados muestran primero la TreeTable, sin «Elaboración de estudio» ni literal jurídico duplicado; al final un control «Texto oficial (BOE)» plegado contiene el literal íntegro, fuente y versión. Artículos sin elaboración muestran directamente el literal y enlace discreto, sin rótulos ni secciones vacías. No alterar los MD/MDX ni el estado de desarrollo.
+
 ## SOURCE-NAV-01.6 · Controles fuera del itinerario de lectura · 04-12-2026
 
 En Fuentes, situar el editor y menú Acciones en la cabecera antes del título. Reubicar la edición nativa de Starlight y metadatos de pie después de los controles de navegación, para que nada administrativo quede entre contenido y Anterior/Siguiente. Conservar editor, fuente íntegra y guardado. Migas compactas: «… / padre inmediato»; desplegable con la ruta completa, sin repetir visualmente el nodo actual ni Subir. En móvil reemplazar «En esta página/Sinopsis» por índice de la norma completo y plegable, con rama actual abierta. La futura lectura continua debe representar exclusivamente el índice contextual activo, incluyendo nodos de encabezado y omitiendo los fragmentos ajenos; mantener vista individual, contexto natural y alternativo, sincronización de árbol y posición. Lectura automática encadenada entre documentos queda aplazada por Pablo.

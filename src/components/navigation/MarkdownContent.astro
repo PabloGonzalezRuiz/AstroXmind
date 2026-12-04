@@ -9,9 +9,12 @@ import StudyReader from './StudyReader.astro';
 import AuroraStudyModes from './AuroraStudyModes.astro';
 import { annotateStudyHtml } from '../../lib/study-annotations.mjs';
 import { historyAnnotations } from '../../lib/history-study-annotations.mjs';
+import { legislationStudyView } from '../../lib/legislation-study-view.mjs';
 const html = await Astro.slots.render('default');
 const context = Astro.locals.documentNavigation;
-const resolvedHtml = context ? resolveRenderedReferences(html, context.index) : html;
+const referenceHtml = context ? resolveRenderedReferences(html, context.index) : html;
+const isLegislationArticle = Boolean(context?.current.url.includes('/fuentes/legislacion/') && /\.Articulo\d+$/.test(context.current.id));
+const resolvedHtml = isLegislationArticle ? legislationStudyView(referenceHtml) : referenceHtml;
 const sources = import.meta.glob<string>('/src/content/docs/**/*.{md,mdx}', { query: '?raw', import: 'default', eager: true });
 const path = Astro.locals.starlightRoute.entry.filePath;
 const editorInHeader = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/fuentes/'));
@@ -38,3 +41,9 @@ const examples = path?.endsWith('.mdx') ? parse(resolvedHtml).querySelectorAll('
 {isQuiz && <AuroraStudyModes sources={quizSources} quizUrl={quizUrl} />}
 {isAuroraIndex && <section aria-label="Apuntes de Aurora"><h2>Documentos</h2><ul>{quizSources.map(node => <li><a href={node.url}>{node.title}</a>{quizUrl && <><a class="aurora-test-link" href={`${quizUrl}?doc=${node.id}`}>Hacer preguntas tipo test</a><a class="aurora-test-link" href={`${quizUrl}?doc=${node.id}&mode=cards`}>Tarjetas de repaso</a></>}</li>)}</ul>{quizUrl && <p><a href={quizUrl}>Preguntas online</a></p>}</section>}
 <style>.aurora-test-link {display:inline-block;margin:.35rem .5rem;padding:.55rem .8rem;border-radius:.45rem;background:#1756b5;color:white;font-weight:700;text-decoration:none;min-height:44px}.aurora-test-link:hover {background:#12438d;color:white}</style>
+<style is:global>
+  .legislation-official { margin-block: 1rem; border: 1px solid var(--sl-color-hairline); border-radius: .4rem; padding: .5rem .75rem; }
+  .legislation-official > summary { cursor: pointer; color: var(--sl-color-text-accent); font-size: .88rem; font-weight: 600; }
+  .legislation-official[open] .legislation-literal { margin-block: .75rem; }
+  .legislation-provenance { font-size: .8rem; color: var(--sl-color-gray-3); margin-block: .75rem; }
+</style>

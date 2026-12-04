@@ -99,7 +99,20 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  for(const article of manifest.filter(r=>/^BOE-A-1978-31229#a\d+$/.test(r.source_id))){
   const page=readPage(index.nodes[article.id].url);
   assert.ok(page.querySelector('h1.legislation-title'));
-  assert.equal(Boolean(page.querySelector('astro-xmind-tree-table')),article.status!=='sin-elaborar');
+  const hasStudy=article.status!=='sin-elaborar';
+  const body=page.querySelector('.sl-markdown-content');
+  assert.equal(Boolean(body.querySelector('astro-xmind-tree-table')),hasStudy);
+  assert.ok(body.querySelector('.legislation-literal').text.trim());
+  assert.ok(body.querySelector('.legislation-provenance a[href]'));
+  assert.ok(!body.querySelector('h2#texto-legal-consolidado-boe'));
+  assert.ok(!body.querySelector('h2[id="elaboración-de-estudio"]'));
+  assert.ok(!/Elaboración importada|Sin elaboración detectada/.test(body.text));
+  const official=body.querySelector('details.legislation-official');
+  assert.equal(Boolean(official),hasStudy);
+  if(hasStudy){
+   assert.equal(official.hasAttribute('open'),false);
+   assert.ok(body.innerHTML.indexOf('astro-xmind-tree-table')<body.innerHTML.indexOf('legislation-official'));
+  }
  }
 });
 
