@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000112
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo080
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 930
 title: "⚪ Artículo 80"
 slug: fuentes/legislacion/000_constitucion-1978/0930-articulo-080

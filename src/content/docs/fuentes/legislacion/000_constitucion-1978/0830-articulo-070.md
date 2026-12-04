@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000102
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo070
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 830
 title: "⚪ Artículo 70"
 slug: fuentes/legislacion/000_constitucion-1978/0830-articulo-070

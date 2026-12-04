@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000205
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo162
+  parent: Constitucion1978.TituloIX
   order: 1860
 title: "⚪ Artículo 162"
 slug: fuentes/legislacion/000_constitucion-1978/1860-articulo-162

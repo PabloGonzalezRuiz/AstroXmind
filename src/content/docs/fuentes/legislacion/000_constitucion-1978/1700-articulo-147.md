@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000189
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo147
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1700
 title: "⚪ Artículo 147"
 slug: fuentes/legislacion/000_constitucion-1978/1700-articulo-147

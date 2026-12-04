@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000032
-  parent: doc-000031
+  id: Constitucion1978.TituloI.Articulo010
+  parent: Constitucion1978.TituloI
   order: 130
 title: "⚪ Artículo 10"
 slug: fuentes/legislacion/000_constitucion-1978/0130-articulo-010

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000164
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo127
+  parent: Constitucion1978.TituloVI
   order: 1450
 title: "⚪ Artículo 127"
 slug: fuentes/legislacion/000_constitucion-1978/1450-articulo-127

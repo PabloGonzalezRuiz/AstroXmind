@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000018
-  parent: doc-000017
+  id: Fuentes.Legislacion
+  parent: Fuentes
   order: 10
 title: "Legislación"
 slug: fuentes/legislacion
@@ -9,4 +9,4 @@ slug: fuentes/legislacion
 
 Normas independientes del programa de cada oposición.
 
-[Constitución Española de 1978](doc:doc-000019).
+[Constitución Española de 1978](doc:Constitucion1978).

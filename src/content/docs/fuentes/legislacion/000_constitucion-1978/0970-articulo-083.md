@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000116
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo083
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 970
 title: "⚪ Artículo 83"
 slug: fuentes/legislacion/000_constitucion-1978/0970-articulo-083

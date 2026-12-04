@@ -21,6 +21,17 @@ test('stable document/fragment references follow current URLs after a rename',()
  assert.equal(resolveDocumentReference(makeIndex(),'doc:doc-000001').href,'/base/');
 });
 
+test('semantic document IDs are actual identities and resolve references and fragments',()=>{
+ const entriesWithIds=[
+  {title:'Constitución',url:'/ce/',navigation:{id:'Constitucion1978',parent:null}},
+  {title:'Artículo 1',url:'/ce/a1/',navigation:{id:'Constitucion1978.Articulo001',parent:'Constitucion1978',order:10}},
+ ];
+ const index=buildNavigationIndex(entriesWithIds);
+ assert.equal(index.nodes['Constitucion1978.Articulo001'].parent,'Constitucion1978');
+ assert.deepEqual(resolveDocumentReference(index,'doc:Constitucion1978.Articulo001#ref-detalle'),{documentId:'Constitucion1978.Articulo001',fragment:'ref-detalle',href:'/ce/a1/#ref-detalle'});
+ assert.throws(()=>parseDocumentReference('doc:Constitucion1978..Articulo001'),/inválida/);
+});
+
 test('reference syntax rejects implicit heading slugs, traversal and invalid IDs',()=>{
  for(const reference of ['doc:article','doc:doc-000002#heading','doc:doc-000002#ref-UPPER','doc:doc-000002#ref-../escape','doc:doc-000002?x=1','javascript:alert(1)','doc:doc-000002#'])assert.throws(()=>parseDocumentReference(reference),/inválida/);
  assert.throws(()=>resolveDocumentReference(makeIndex(),'doc:doc-999999'),/desconocido/);

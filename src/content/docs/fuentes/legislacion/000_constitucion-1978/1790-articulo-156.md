@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000198
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo156
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1790
 title: "⚪ Artículo 156"
 slug: fuentes/legislacion/000_constitucion-1978/1790-articulo-156

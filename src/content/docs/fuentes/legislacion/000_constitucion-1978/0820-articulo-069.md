@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000101
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo069
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 820
 title: "⚪ Artículo 69"
 slug: fuentes/legislacion/000_constitucion-1978/0820-articulo-069

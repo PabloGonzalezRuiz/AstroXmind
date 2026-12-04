@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000219
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaSegunda
+  parent: Constitucion1978
   order: 2000
 title: "Disposición transitoria segunda"
 slug: fuentes/legislacion/000_constitucion-1978/2000-disposicion-transitoria-segunda

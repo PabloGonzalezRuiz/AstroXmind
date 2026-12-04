@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000154
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo117
+  parent: Constitucion1978.TituloVI
   order: 1350
 title: "⚪ Artículo 117"
 slug: fuentes/legislacion/000_constitucion-1978/1350-articulo-117

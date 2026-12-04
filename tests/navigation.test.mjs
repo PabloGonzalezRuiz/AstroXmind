@@ -70,6 +70,16 @@ test('ID allocator reserves and never reuses issued IDs, including IDs with no a
  const dir=mkdtempSync(join(tmpdir(),'astro-nav-id-'));try{const ledger=join(dir,'navigation-ids.json');writeFileSync(ledger,JSON.stringify({version:1,issued:[id(1),id(42)]}));assert.equal(reserveNavigationId(ledger),id(43));assert.equal(reserveNavigationId(ledger),id(44));assert.deepEqual(JSON.parse(readFileSync(ledger)).issued,[id(1),id(42),id(43),id(44)]);}finally{rmSync(dir,{recursive:true,force:true});}
 });
 
+test('numeric allocator coexists with permanent readable document identities',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'astro-nav-semantic-'));
+ try{
+  const ledger=join(dir,'navigation-ids.json');
+  writeFileSync(ledger,JSON.stringify({version:1,issued:[id(1),id(42),'Constitucion1978','Constitucion1978.Articulo001']}));
+  assert.equal(reserveNavigationId(ledger),id(43));
+  assert.ok(JSON.parse(readFileSync(ledger)).issued.includes('Constitucion1978.Articulo001'));
+ }finally{rmSync(dir,{recursive:true,force:true});}
+});
+
 test('loader constructs an identical tree from a flat folder and rejects unreserved or invalid metadata',()=>{
  const dir=mkdtempSync(join(tmpdir(),'astro-nav-flat-'));try{
   const folder=join(dir,'src/content/docs');mkdirSync(folder,{recursive:true});writeFileSync(join(dir,'navigation-ids.json'),JSON.stringify({version:1,issued:[id(1),id(2),id(3)]}));

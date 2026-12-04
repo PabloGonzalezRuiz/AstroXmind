@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000204
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo161
+  parent: Constitucion1978.TituloIX
   order: 1850
 title: "⚪ Artículo 161"
 slug: fuentes/legislacion/000_constitucion-1978/1850-articulo-161

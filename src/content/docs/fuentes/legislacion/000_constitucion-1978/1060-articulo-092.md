@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000125
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo092
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1060
 title: "⚪ Artículo 92"
 slug: fuentes/legislacion/000_constitucion-1978/1060-articulo-092

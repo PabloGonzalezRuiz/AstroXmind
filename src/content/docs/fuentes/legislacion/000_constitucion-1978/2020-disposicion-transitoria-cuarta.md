@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000221
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaCuarta
+  parent: Constitucion1978
   order: 2020
 title: "Disposición transitoria cuarta"
 slug: fuentes/legislacion/000_constitucion-1978/2020-disposicion-transitoria-cuarta

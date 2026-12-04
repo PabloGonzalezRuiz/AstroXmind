@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000214
-  parent: doc-000019
+  id: Constitucion1978.DisposicionAdicionalPrimera
+  parent: Constitucion1978
   order: 1950
 title: "Disposición adicional primera"
 slug: fuentes/legislacion/000_constitucion-1978/1950-disposicion-adicional-primera

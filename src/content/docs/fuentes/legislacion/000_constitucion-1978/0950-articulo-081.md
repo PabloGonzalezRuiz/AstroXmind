@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000114
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo081
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 950
 title: "⚪ Artículo 81"
 slug: fuentes/legislacion/000_constitucion-1978/0950-articulo-081

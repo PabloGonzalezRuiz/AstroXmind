@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000120
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo087
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1010
 title: "⚪ Artículo 87"
 slug: fuentes/legislacion/000_constitucion-1978/1010-articulo-087

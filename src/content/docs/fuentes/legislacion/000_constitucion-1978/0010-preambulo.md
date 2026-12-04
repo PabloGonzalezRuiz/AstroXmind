@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000020
-  parent: doc-000019
+  id: Constitucion1978.Preambulo
+  parent: Constitucion1978
   order: 10
 title: "Preámbulo"
 slug: fuentes/legislacion/000_constitucion-1978/0010-preambulo

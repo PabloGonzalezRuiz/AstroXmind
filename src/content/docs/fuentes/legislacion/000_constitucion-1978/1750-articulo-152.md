@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000194
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo152
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1750
 title: "⚪ Artículo 152"
 slug: fuentes/legislacion/000_constitucion-1978/1750-articulo-152

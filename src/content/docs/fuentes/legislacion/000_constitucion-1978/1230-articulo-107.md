@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000142
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo107
+  parent: Constitucion1978.TituloIV
   order: 1230
 title: "⚪ Artículo 107"
 slug: fuentes/legislacion/000_constitucion-1978/1230-articulo-107

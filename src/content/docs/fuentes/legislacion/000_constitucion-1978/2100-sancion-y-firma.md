@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000229
-  parent: doc-000019
+  id: Constitucion1978.SancionYFirma
+  parent: Constitucion1978
   order: 2100
 title: "Sanción y firma"
 slug: fuentes/legislacion/000_constitucion-1978/2100-sancion-y-firma

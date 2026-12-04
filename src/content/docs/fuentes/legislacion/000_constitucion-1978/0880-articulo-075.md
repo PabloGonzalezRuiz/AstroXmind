@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000107
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo075
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 880
 title: "⚪ Artículo 75"
 slug: fuentes/legislacion/000_constitucion-1978/0880-articulo-075

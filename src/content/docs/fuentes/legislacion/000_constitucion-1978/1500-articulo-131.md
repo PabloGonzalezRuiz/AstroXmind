@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000169
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo131
+  parent: Constitucion1978.TituloVII
   order: 1500
 title: "⚪ Artículo 131"
 slug: fuentes/legislacion/000_constitucion-1978/1500-articulo-131

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000183
-  parent: doc-000180
+  id: Constitucion1978.TituloVIII.CapituloII.Articulo142
+  parent: Constitucion1978.TituloVIII.CapituloII
   order: 1640
 title: "⚪ Artículo 142"
 slug: fuentes/legislacion/000_constitucion-1978/1640-articulo-142

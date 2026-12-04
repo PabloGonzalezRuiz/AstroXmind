@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000146
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo110
+  parent: Constitucion1978.TituloV
   order: 1270
 title: "⚪ Artículo 110"
 slug: fuentes/legislacion/000_constitucion-1978/1270-articulo-110

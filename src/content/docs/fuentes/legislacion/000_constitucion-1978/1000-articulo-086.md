@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000119
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo086
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1000
 title: "⚪ Artículo 86"
 slug: fuentes/legislacion/000_constitucion-1978/1000-articulo-086

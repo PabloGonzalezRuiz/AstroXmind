@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000187
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo145
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1680
 title: "⚪ Artículo 145"
 slug: fuentes/legislacion/000_constitucion-1978/1680-articulo-145

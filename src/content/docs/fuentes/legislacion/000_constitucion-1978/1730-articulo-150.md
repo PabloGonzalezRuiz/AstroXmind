@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000192
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo150
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1730
 title: "⚪ Artículo 150"
 slug: fuentes/legislacion/000_constitucion-1978/1730-articulo-150

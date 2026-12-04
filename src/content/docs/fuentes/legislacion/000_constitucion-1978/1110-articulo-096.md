@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000130
-  parent: doc-000126
+  id: Constitucion1978.TituloIII.CapituloIII.Articulo096
+  parent: Constitucion1978.TituloIII.CapituloIII
   order: 1110
 title: "⚪ Artículo 96"
 slug: fuentes/legislacion/000_constitucion-1978/1110-articulo-096

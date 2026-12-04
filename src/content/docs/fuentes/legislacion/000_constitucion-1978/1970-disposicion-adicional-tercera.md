@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000216
-  parent: doc-000019
+  id: Constitucion1978.DisposicionAdicionalTercera
+  parent: Constitucion1978
   order: 1970
 title: "Disposición adicional tercera"
 slug: fuentes/legislacion/000_constitucion-1978/1970-disposicion-adicional-tercera

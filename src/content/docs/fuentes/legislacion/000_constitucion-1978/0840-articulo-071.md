@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000103
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo071
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 840
 title: "⚪ Artículo 71"
 slug: fuentes/legislacion/000_constitucion-1978/0840-articulo-071

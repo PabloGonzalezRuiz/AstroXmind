@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000181
-  parent: doc-000180
+  id: Constitucion1978.TituloVIII.CapituloII.Articulo140
+  parent: Constitucion1978.TituloVIII.CapituloII
   order: 1620
 title: "⚪ Artículo 140"
 slug: fuentes/legislacion/000_constitucion-1978/1620-articulo-140

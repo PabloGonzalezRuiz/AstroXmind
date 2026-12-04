@@ -62,6 +62,17 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  assert.equal(manifest.length,211);
  const bySource=new Map(manifest.map(r=>[r.source_id,r]));
  const id=key=>bySource.get('BOE-A-1978-31229'+(key?'#'+key:'')).id;
+ assert.equal(id(''),'Constitucion1978');
+ assert.equal(id('preambulo'),'Constitucion1978.Preambulo');
+ assert.equal(id('a1'),'Constitucion1978.TituloPreliminar.Articulo001');
+ assert.equal(index.nodes[id('a1')].parent,'Constitucion1978.TituloPreliminar');
+ assert.equal(id('a24'),'Constitucion1978.TituloI.CapituloII.Seccion1.Articulo024');
+ assert.equal(id('a99'),'Constitucion1978.TituloIV.Articulo099');
+ assert.ok(manifest.filter(r=>r.id!==id('')).every(r=>r.id.startsWith(r.parent_id+'.')));
+ assert.equal(id('csegundo-2'),'Constitucion1978.TituloIII.CapituloII');
+ assert.ok(manifest.every(r=>r.id.startsWith('Constitucion1978')));
+ assert.equal(index.nodes['doc-000019'],undefined);
+ assert.ok(readPage(index.nodes['Fuentes.Legislacion'].url).querySelector('a[data-doc-reference="doc:Constitucion1978"]'));
  assert.equal(getNavigationContext(index,id('a13')).next.id,id('csegundo'));
  assert.equal(getNavigationContext(index,id('csegundo')).next.id,id('a14'));
  assert.equal(getNavigationContext(index,id('a80')).next.id,id('csegundo-2'));

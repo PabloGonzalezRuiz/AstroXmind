@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000222
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaQuinta
+  parent: Constitucion1978
   order: 2030
 title: "Disposición transitoria quinta"
 slug: fuentes/legislacion/000_constitucion-1978/2030-disposicion-transitoria-quinta

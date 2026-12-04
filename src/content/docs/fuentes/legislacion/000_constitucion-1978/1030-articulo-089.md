@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000122
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo089
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1030
 title: "⚪ Artículo 89"
 slug: fuentes/legislacion/000_constitucion-1978/1030-articulo-089

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000140
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo105
+  parent: Constitucion1978.TituloIV
   order: 1210
 title: "⚪ Artículo 105"
 slug: fuentes/legislacion/000_constitucion-1978/1210-articulo-105

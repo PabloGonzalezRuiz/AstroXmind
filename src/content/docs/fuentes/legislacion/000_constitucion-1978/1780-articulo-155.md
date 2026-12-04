@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000197
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo155
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1780
 title: "⚪ Artículo 155"
 slug: fuentes/legislacion/000_constitucion-1978/1780-articulo-155

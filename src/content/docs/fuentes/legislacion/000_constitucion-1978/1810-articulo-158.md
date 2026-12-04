@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000200
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo158
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1810
 title: "⚪ Artículo 158"
 slug: fuentes/legislacion/000_constitucion-1978/1810-articulo-158

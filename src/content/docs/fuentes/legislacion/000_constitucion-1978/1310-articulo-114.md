@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000150
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo114
+  parent: Constitucion1978.TituloV
   order: 1310
 title: "⚪ Artículo 114"
 slug: fuentes/legislacion/000_constitucion-1978/1310-articulo-114

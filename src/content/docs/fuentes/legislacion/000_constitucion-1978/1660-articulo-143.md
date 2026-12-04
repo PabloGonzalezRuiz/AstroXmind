@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000185
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo143
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1660
 title: "⚪ Artículo 143"
 slug: fuentes/legislacion/000_constitucion-1978/1660-articulo-143

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000106
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo074
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 870
 title: "⚪ Artículo 74"
 slug: fuentes/legislacion/000_constitucion-1978/0870-articulo-074

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000109
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo077
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 900
 title: "⚪ Artículo 77"
 slug: fuentes/legislacion/000_constitucion-1978/0900-articulo-077

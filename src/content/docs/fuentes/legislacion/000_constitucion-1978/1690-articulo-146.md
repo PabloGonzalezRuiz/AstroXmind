@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000188
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo146
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1690
 title: "⚪ Artículo 146"
 slug: fuentes/legislacion/000_constitucion-1978/1690-articulo-146

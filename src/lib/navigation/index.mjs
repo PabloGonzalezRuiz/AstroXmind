@@ -1,5 +1,6 @@
 /** Navigation identity is editorial metadata, never inferred from folders or URLs. */
-export const NAVIGATION_ID_PATTERN = /^doc-[0-9]{6}$/;
+// Los documentos nuevos pueden usar identidades semánticas estables.
+export const NAVIGATION_ID_PATTERN = /^(?:doc-[0-9]{6}|[A-Z][A-Za-z0-9]*(?:\.[A-Z][A-Za-z0-9]*)*)$/;
 /** Fuentes tiene numeración propia del contenido; el orden editorial no se imprime. */
 export function visibleNumberLabel(node) {
   return /\/fuentes\//.test(node.url) ? null : node.numberLabel;
@@ -31,7 +32,7 @@ function compareNodes(a, b) {
 export function validateNavigation(value, context = 'documento') {
   if (!value || typeof value !== 'object' || Array.isArray(value)) fail(`${context}: falta el bloque navigation.`);
   if (Object.keys(value).some(key => !['id', 'parent', 'order', 'created', 'modified'].includes(key))) fail(`${context}: propiedad navigation desconocida.`);
-  if (!NAVIGATION_ID_PATTERN.test(value.id ?? '')) fail(`${context}: id debe tener formato doc-000001.`);
+  if (!NAVIGATION_ID_PATTERN.test(value.id ?? '')) fail(`${context}: id debe tener formato doc-000001 o identificador semántico con puntos.`);
   if (value.parent !== null && (typeof value.parent !== 'string' || !NAVIGATION_ID_PATTERN.test(value.parent))) fail(`${value.id}: parent debe ser otro ID o null.`);
   if (value.order !== undefined && (!Number.isSafeInteger(value.order) || value.order < 0)) fail(`${value.id}: order debe ser entero no negativo.`);
   return { id: value.id, parent: value.parent, order: value.order ?? null, created: value.created === undefined ? null : normalizeNavigationDate(value.created, value.id + '.created'), modified: value.modified === undefined ? null : normalizeNavigationDate(value.modified, value.id + '.modified') };

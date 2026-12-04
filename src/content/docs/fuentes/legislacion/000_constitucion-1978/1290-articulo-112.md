@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000148
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo112
+  parent: Constitucion1978.TituloV
   order: 1290
 title: "⚪ Artículo 112"
 slug: fuentes/legislacion/000_constitucion-1978/1290-articulo-112

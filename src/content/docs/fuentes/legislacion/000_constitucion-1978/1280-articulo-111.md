@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000147
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo111
+  parent: Constitucion1978.TituloV
   order: 1280
 title: "⚪ Artículo 111"
 slug: fuentes/legislacion/000_constitucion-1978/1280-articulo-111

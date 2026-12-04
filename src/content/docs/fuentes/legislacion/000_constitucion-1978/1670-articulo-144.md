@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000186
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo144
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1670
 title: "⚪ Artículo 144"
 slug: fuentes/legislacion/000_constitucion-1978/1670-articulo-144

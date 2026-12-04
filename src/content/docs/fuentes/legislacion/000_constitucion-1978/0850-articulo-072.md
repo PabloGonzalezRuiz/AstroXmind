@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000104
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo072
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 850
 title: "⚪ Artículo 72"
 slug: fuentes/legislacion/000_constitucion-1978/0850-articulo-072

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000156
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo119
+  parent: Constitucion1978.TituloVI
   order: 1370
 title: "⚪ Artículo 119"
 slug: fuentes/legislacion/000_constitucion-1978/1370-articulo-119

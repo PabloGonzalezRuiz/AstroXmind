@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000136
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo101
+  parent: Constitucion1978.TituloIV
   order: 1170
 title: "⚪ Artículo 101"
 slug: fuentes/legislacion/000_constitucion-1978/1170-articulo-101

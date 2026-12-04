@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000118
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo085
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 990
 title: "⚪ Artículo 85"
 slug: fuentes/legislacion/000_constitucion-1978/0990-articulo-085

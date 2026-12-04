@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000128
-  parent: doc-000126
+  id: Constitucion1978.TituloIII.CapituloIII.Articulo094
+  parent: Constitucion1978.TituloIII.CapituloIII
   order: 1090
 title: "⚪ Artículo 94"
 slug: fuentes/legislacion/000_constitucion-1978/1090-articulo-094

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000034
-  parent: doc-000033
+  id: Constitucion1978.TituloI.CapituloI.Articulo011
+  parent: Constitucion1978.TituloI.CapituloI
   order: 150
 title: "⚪ Artículo 11"
 slug: fuentes/legislacion/000_constitucion-1978/0150-articulo-011

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000191
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo149
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1720
 title: "⚪ Artículo 149"
 slug: fuentes/legislacion/000_constitucion-1978/1720-articulo-149

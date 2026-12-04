@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000220
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaTercera
+  parent: Constitucion1978
   order: 2010
 title: "Disposición transitoria tercera"
 slug: fuentes/legislacion/000_constitucion-1978/2010-disposicion-transitoria-tercera

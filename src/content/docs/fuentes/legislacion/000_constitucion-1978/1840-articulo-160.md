@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000203
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo160
+  parent: Constitucion1978.TituloIX
   order: 1840
 title: "⚪ Artículo 160"
 slug: fuentes/legislacion/000_constitucion-1978/1840-articulo-160

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000170
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo132
+  parent: Constitucion1978.TituloVII
   order: 1510
 title: "⚪ Artículo 132"
 slug: fuentes/legislacion/000_constitucion-1978/1510-articulo-132

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000124
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo091
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1050
 title: "⚪ Artículo 91"
 slug: fuentes/legislacion/000_constitucion-1978/1050-articulo-091

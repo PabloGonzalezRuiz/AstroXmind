@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.4 · Identidad semántica real · 04-12-2026
+
+Por decisión expresa de Pablo, migrar ahora los identificadores internos reales de las 211 páginas de Constitución y los dos índices Fuentes/Legislación antes de que haya vínculos de convocatoria. No son alias: navigation.id, navigation.parent, manifiesto, referencias y registro de emisión usan los identificadores semánticos. Cada identificador indica la ubicación natural completa (no se usa para inferir la jerarquía). Ejemplos: Constitucion1978, Constitucion1978.Preambulo, Constitucion1978.TituloPreliminar.Articulo001, Constitucion1978.TituloI.CapituloII.Seccion1.Articulo024, Constitucion1978.TituloIV.Articulo099. El esquema conserva relaciones y orden explícitos. No modificar los IDs numéricos de otros proyectos ni reutilizar los retirados. Rutas públicas y orden no cambian.
+
 ## SOURCE-NAV-01.3 · Índices de contexto y numeración visible · 04-12-2026
 
 Pablo aprueba motor común con índices de recorridos separados por compendio/convocatoria y referencias a IDs estables: cada documento guarda su padre y orden naturales; los índices de contexto se mantienen sin duplicar cabeceras ni obligar a modificar todos los artículos cuando cambia una convocatoria. En navegación contextual mostrar las alternativas «Siguiente en el temario» y «Siguiente en la Constitución», manteniendo el origen del recorrido activo; generar Anterior/Siguiente desde el índice, no almacenarlos como punteros redundantes. Aún pendiente de implementación multicontexto.

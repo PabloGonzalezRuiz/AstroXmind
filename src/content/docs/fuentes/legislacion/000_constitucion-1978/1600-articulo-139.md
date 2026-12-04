@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000179
-  parent: doc-000176
+  id: Constitucion1978.TituloVIII.CapituloI.Articulo139
+  parent: Constitucion1978.TituloVIII.CapituloI
   order: 1600
 title: "⚪ Artículo 139"
 slug: fuentes/legislacion/000_constitucion-1978/1600-articulo-139

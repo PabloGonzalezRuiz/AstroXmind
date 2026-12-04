@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000211
-  parent: doc-000209
+  id: Constitucion1978.TituloX.Articulo167
+  parent: Constitucion1978.TituloX
   order: 1920
 title: "⚪ Artículo 167"
 slug: fuentes/legislacion/000_constitucion-1978/1920-articulo-167

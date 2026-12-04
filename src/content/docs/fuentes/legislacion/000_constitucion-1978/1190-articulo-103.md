@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000138
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo103
+  parent: Constitucion1978.TituloIV
   order: 1190
 title: "⚪ Artículo 103"
 slug: fuentes/legislacion/000_constitucion-1978/1190-articulo-103

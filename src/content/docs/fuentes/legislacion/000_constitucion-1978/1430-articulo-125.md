@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000162
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo125
+  parent: Constitucion1978.TituloVI
   order: 1430
 title: "⚪ Artículo 125"
 slug: fuentes/legislacion/000_constitucion-1978/1430-articulo-125

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000127
-  parent: doc-000126
+  id: Constitucion1978.TituloIII.CapituloIII.Articulo093
+  parent: Constitucion1978.TituloIII.CapituloIII
   order: 1080
 title: "⚪ Artículo 93"
 slug: fuentes/legislacion/000_constitucion-1978/1080-articulo-093

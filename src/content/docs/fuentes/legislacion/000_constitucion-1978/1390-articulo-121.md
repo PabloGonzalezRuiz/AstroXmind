@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000158
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo121
+  parent: Constitucion1978.TituloVI
   order: 1390
 title: "⚪ Artículo 121"
 slug: fuentes/legislacion/000_constitucion-1978/1390-articulo-121

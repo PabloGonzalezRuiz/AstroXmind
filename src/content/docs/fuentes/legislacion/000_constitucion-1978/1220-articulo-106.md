@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000141
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo106
+  parent: Constitucion1978.TituloIV
   order: 1220
 title: "⚪ Artículo 106"
 slug: fuentes/legislacion/000_constitucion-1978/1220-articulo-106

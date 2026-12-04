@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000207
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo164
+  parent: Constitucion1978.TituloIX
   order: 1880
 title: "⚪ Artículo 164"
 slug: fuentes/legislacion/000_constitucion-1978/1880-articulo-164

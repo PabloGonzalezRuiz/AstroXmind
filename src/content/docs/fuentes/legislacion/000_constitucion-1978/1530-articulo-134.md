@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000172
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo134
+  parent: Constitucion1978.TituloVII
   order: 1530
 title: "⚪ Artículo 134"
 slug: fuentes/legislacion/000_constitucion-1978/1530-articulo-134

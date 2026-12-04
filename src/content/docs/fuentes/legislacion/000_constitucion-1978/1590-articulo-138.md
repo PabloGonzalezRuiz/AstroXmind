@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000178
-  parent: doc-000176
+  id: Constitucion1978.TituloVIII.CapituloI.Articulo138
+  parent: Constitucion1978.TituloVIII.CapituloI
   order: 1590
 title: "⚪ Artículo 138"
 slug: fuentes/legislacion/000_constitucion-1978/1590-articulo-138

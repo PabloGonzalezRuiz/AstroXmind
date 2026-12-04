@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000149
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo113
+  parent: Constitucion1978.TituloV
   order: 1300
 title: "⚪ Artículo 113"
 slug: fuentes/legislacion/000_constitucion-1978/1300-articulo-113

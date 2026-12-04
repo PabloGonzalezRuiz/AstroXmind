@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000035
-  parent: doc-000033
+  id: Constitucion1978.TituloI.CapituloI.Articulo012
+  parent: Constitucion1978.TituloI.CapituloI
   order: 160
 title: "⚪ Artículo 12"
 slug: fuentes/legislacion/000_constitucion-1978/0160-articulo-012

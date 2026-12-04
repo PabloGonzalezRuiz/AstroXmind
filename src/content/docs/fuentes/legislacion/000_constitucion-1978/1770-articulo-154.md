@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000196
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo154
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1770
 title: "⚪ Artículo 154"
 slug: fuentes/legislacion/000_constitucion-1978/1770-articulo-154

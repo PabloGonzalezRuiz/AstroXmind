@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000190
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo148
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1710
 title: "⚪ Artículo 148"
 slug: fuentes/legislacion/000_constitucion-1978/1710-articulo-148

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000152
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo116
+  parent: Constitucion1978.TituloV
   order: 1330
 title: "⚪ Artículo 116"
 slug: fuentes/legislacion/000_constitucion-1978/1330-articulo-116

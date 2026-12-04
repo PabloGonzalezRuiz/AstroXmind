@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000182
-  parent: doc-000180
+  id: Constitucion1978.TituloVIII.CapituloII.Articulo141
+  parent: Constitucion1978.TituloVIII.CapituloII
   order: 1630
 title: "⚪ Artículo 141"
 slug: fuentes/legislacion/000_constitucion-1978/1630-articulo-141

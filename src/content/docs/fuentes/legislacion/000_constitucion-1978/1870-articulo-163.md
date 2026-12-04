@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000206
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo163
+  parent: Constitucion1978.TituloIX
   order: 1870
 title: "⚪ Artículo 163"
 slug: fuentes/legislacion/000_constitucion-1978/1870-articulo-163

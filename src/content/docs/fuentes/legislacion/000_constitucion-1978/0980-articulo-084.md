@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000117
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo084
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 980
 title: "⚪ Artículo 84"
 slug: fuentes/legislacion/000_constitucion-1978/0980-articulo-084

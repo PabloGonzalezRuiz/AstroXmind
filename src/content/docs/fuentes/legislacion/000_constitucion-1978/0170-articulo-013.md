@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000036
-  parent: doc-000033
+  id: Constitucion1978.TituloI.CapituloI.Articulo013
+  parent: Constitucion1978.TituloI.CapituloI
   order: 170
 title: "⚪ Artículo 13"
 slug: fuentes/legislacion/000_constitucion-1978/0170-articulo-013

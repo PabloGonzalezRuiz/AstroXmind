@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000105
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo073
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 860
 title: "⚪ Artículo 73"
 slug: fuentes/legislacion/000_constitucion-1978/0860-articulo-073

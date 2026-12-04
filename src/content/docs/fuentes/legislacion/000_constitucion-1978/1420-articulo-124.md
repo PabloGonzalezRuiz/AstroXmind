@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000161
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo124
+  parent: Constitucion1978.TituloVI
   order: 1420
 title: "⚪ Artículo 124"
 slug: fuentes/legislacion/000_constitucion-1978/1420-articulo-124

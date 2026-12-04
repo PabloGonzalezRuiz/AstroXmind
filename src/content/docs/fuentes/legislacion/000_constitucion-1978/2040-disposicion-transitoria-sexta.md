@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000223
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaSexta
+  parent: Constitucion1978
   order: 2040
 title: "Disposición transitoria sexta"
 slug: fuentes/legislacion/000_constitucion-1978/2040-disposicion-transitoria-sexta

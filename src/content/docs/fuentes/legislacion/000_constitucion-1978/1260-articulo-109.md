@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000145
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo109
+  parent: Constitucion1978.TituloV
   order: 1260
 title: "⚪ Artículo 109"
 slug: fuentes/legislacion/000_constitucion-1978/1260-articulo-109

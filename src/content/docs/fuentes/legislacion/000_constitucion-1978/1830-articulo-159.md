@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000202
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo159
+  parent: Constitucion1978.TituloIX
   order: 1830
 title: "⚪ Artículo 159"
 slug: fuentes/legislacion/000_constitucion-1978/1830-articulo-159

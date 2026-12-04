@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000137
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo102
+  parent: Constitucion1978.TituloIV
   order: 1180
 title: "⚪ Artículo 102"
 slug: fuentes/legislacion/000_constitucion-1978/1180-articulo-102

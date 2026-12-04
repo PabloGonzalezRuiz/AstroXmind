@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000212
-  parent: doc-000209
+  id: Constitucion1978.TituloX.Articulo168
+  parent: Constitucion1978.TituloX
   order: 1930
 title: "⚪ Artículo 168"
 slug: fuentes/legislacion/000_constitucion-1978/1930-articulo-168

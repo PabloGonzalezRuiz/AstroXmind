@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000225
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaOctava
+  parent: Constitucion1978
   order: 2060
 title: "Disposición transitoria octava"
 slug: fuentes/legislacion/000_constitucion-1978/2060-disposicion-transitoria-octava

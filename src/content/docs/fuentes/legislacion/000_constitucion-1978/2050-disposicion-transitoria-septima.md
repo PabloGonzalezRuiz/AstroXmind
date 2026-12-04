@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000224
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaSeptima
+  parent: Constitucion1978
   order: 2050
 title: "Disposición transitoria séptima"
 slug: fuentes/legislacion/000_constitucion-1978/2050-disposicion-transitoria-septima

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000144
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo108
+  parent: Constitucion1978.TituloV
   order: 1250
 title: "⚪ Artículo 108"
 slug: fuentes/legislacion/000_constitucion-1978/1250-articulo-108

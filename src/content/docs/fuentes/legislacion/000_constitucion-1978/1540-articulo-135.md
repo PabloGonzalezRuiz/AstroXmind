@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000173
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo135
+  parent: Constitucion1978.TituloVII
   order: 1540
 title: "⚪ Artículo 135"
 slug: fuentes/legislacion/000_constitucion-1978/1540-articulo-135

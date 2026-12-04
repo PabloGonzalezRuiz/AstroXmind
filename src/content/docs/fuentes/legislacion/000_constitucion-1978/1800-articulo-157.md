@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000199
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo157
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1800
 title: "⚪ Artículo 157"
 slug: fuentes/legislacion/000_constitucion-1978/1800-articulo-157

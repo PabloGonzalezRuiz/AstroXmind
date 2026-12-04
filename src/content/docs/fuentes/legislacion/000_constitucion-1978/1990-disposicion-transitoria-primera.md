@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000218
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaPrimera
+  parent: Constitucion1978
   order: 1990
 title: "Disposición transitoria primera"
 slug: fuentes/legislacion/000_constitucion-1978/1990-disposicion-transitoria-primera

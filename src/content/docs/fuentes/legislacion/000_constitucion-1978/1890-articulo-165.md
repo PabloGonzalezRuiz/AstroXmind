@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000208
-  parent: doc-000201
+  id: Constitucion1978.TituloIX.Articulo165
+  parent: Constitucion1978.TituloIX
   order: 1890
 title: "⚪ Artículo 165"
 slug: fuentes/legislacion/000_constitucion-1978/1890-articulo-165

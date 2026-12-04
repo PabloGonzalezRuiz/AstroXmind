@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000228
-  parent: doc-000019
+  id: Constitucion1978.DisposicionFinal
+  parent: Constitucion1978
   order: 2090
 title: "Disposición final"
 slug: fuentes/legislacion/000_constitucion-1978/2090-disposicion-final

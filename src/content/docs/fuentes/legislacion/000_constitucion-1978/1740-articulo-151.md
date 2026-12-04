@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000193
-  parent: doc-000184
+  id: Constitucion1978.TituloVIII.CapituloIII.Articulo151
+  parent: Constitucion1978.TituloVIII.CapituloIII
   order: 1740
 title: "⚪ Artículo 151"
 slug: fuentes/legislacion/000_constitucion-1978/1740-articulo-151

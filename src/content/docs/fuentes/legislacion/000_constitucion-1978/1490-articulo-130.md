@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000168
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo130
+  parent: Constitucion1978.TituloVII
   order: 1490
 title: "⚪ Artículo 130"
 slug: fuentes/legislacion/000_constitucion-1978/1490-articulo-130

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000151
-  parent: doc-000143
+  id: Constitucion1978.TituloV.Articulo115
+  parent: Constitucion1978.TituloV
   order: 1320
 title: "⚪ Artículo 115"
 slug: fuentes/legislacion/000_constitucion-1978/1320-articulo-115

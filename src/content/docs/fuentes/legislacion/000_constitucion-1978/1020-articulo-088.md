@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000121
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo088
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1020
 title: "⚪ Artículo 88"
 slug: fuentes/legislacion/000_constitucion-1978/1020-articulo-088

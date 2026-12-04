@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000111
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo079
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 920
 title: "⚪ Artículo 79"
 slug: fuentes/legislacion/000_constitucion-1978/0920-articulo-079

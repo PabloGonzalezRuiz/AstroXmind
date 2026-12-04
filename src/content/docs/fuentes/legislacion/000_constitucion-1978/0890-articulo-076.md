@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000108
-  parent: doc-000097
+  id: Constitucion1978.TituloIII.CapituloI.Articulo076
+  parent: Constitucion1978.TituloIII.CapituloI
   order: 890
 title: "⚪ Artículo 76"
 slug: fuentes/legislacion/000_constitucion-1978/0890-articulo-076

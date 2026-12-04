@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000123
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo090
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 1040
 title: "⚪ Artículo 90"
 slug: fuentes/legislacion/000_constitucion-1978/1040-articulo-090

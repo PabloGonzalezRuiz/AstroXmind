@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000019
-  parent: doc-000018
+  id: Constitucion1978
+  parent: Fuentes.Legislacion
   order: 0
 title: "Constitución Española de 1978"
 slug: fuentes/legislacion/000_constitucion-1978

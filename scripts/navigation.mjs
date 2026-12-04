@@ -9,7 +9,7 @@ export function reserveNavigationId(ledgerPath) {
   const fd = openSync(lock, 'wx');
   try {
     const issued = readIssuedIds(ledgerPath);
-    const next = issued.reduce((max, id) => Math.max(max, Number(id.slice(4))), 0) + 1;
+    const next = issued.filter(id => /^doc-[0-9]{6}$/.test(id)).reduce((max, id) => Math.max(max, Number(id.slice(4))), 0) + 1;
     if (next > 999999) throw new Error('Navegación: espacio de IDs agotado; ampliar el contrato antes de asignar más.');
     const id = `doc-${String(next).padStart(6, '0')}`;
     writeFileSync(temporary, JSON.stringify({ version: 1, issued: [...issued, id] }, null, 2) + '\n');

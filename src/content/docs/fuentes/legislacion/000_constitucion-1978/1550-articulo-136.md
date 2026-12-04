@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000174
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo136
+  parent: Constitucion1978.TituloVII
   order: 1550
 title: "⚪ Artículo 136"
 slug: fuentes/legislacion/000_constitucion-1978/1550-articulo-136

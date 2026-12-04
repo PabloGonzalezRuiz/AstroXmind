@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000163
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo126
+  parent: Constitucion1978.TituloVI
   order: 1440
 title: "⚪ Artículo 126"
 slug: fuentes/legislacion/000_constitucion-1978/1440-articulo-126

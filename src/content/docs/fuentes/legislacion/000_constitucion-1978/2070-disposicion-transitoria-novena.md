@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000226
-  parent: doc-000019
+  id: Constitucion1978.DisposicionTransitoriaNovena
+  parent: Constitucion1978
   order: 2070
 title: "Disposición transitoria novena"
 slug: fuentes/legislacion/000_constitucion-1978/2070-disposicion-transitoria-novena

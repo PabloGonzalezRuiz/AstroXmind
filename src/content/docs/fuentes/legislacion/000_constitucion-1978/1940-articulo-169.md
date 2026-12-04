@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000213
-  parent: doc-000209
+  id: Constitucion1978.TituloX.Articulo169
+  parent: Constitucion1978.TituloX
   order: 1940
 title: "⚪ Artículo 169"
 slug: fuentes/legislacion/000_constitucion-1978/1940-articulo-169

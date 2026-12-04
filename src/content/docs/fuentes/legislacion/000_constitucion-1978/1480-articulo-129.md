@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000167
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo129
+  parent: Constitucion1978.TituloVII
   order: 1480
 title: "⚪ Artículo 129"
 slug: fuentes/legislacion/000_constitucion-1978/1480-articulo-129

@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000129
-  parent: doc-000126
+  id: Constitucion1978.TituloIII.CapituloIII.Articulo095
+  parent: Constitucion1978.TituloIII.CapituloIII
   order: 1100
 title: "⚪ Artículo 95"
 slug: fuentes/legislacion/000_constitucion-1978/1100-articulo-095

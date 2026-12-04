@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000155
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo118
+  parent: Constitucion1978.TituloVI
   order: 1360
 title: "⚪ Artículo 118"
 slug: fuentes/legislacion/000_constitucion-1978/1360-articulo-118

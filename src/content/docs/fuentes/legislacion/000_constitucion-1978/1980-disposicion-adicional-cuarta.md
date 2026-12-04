@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000217
-  parent: doc-000019
+  id: Constitucion1978.DisposicionAdicionalCuarta
+  parent: Constitucion1978
   order: 1980
 title: "Disposición adicional cuarta"
 slug: fuentes/legislacion/000_constitucion-1978/1980-disposicion-adicional-cuarta

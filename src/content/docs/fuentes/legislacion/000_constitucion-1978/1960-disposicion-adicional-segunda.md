@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000215
-  parent: doc-000019
+  id: Constitucion1978.DisposicionAdicionalSegunda
+  parent: Constitucion1978
   order: 1960
 title: "Disposición adicional segunda"
 slug: fuentes/legislacion/000_constitucion-1978/1960-disposicion-adicional-segunda

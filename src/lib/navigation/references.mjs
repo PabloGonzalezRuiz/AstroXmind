@@ -1,8 +1,8 @@
-import { getNode } from './index.mjs';
+import { getNode, NAVIGATION_ID_PATTERN } from './index.mjs';
 export const REFERENCE_TARGET_PATTERN = /^ref-[a-z][a-z0-9-]*$/;
 export function parseDocumentReference(value) {
-  const match = typeof value === 'string' && value.match(/^doc:(doc-[0-9]{6})(?:#(ref-[a-z][a-z0-9-]*))?$/);
-  if (!match) throw new Error(`Referencia documental inválida: ${value}. Usar doc:doc-000001 o doc:doc-000001#ref-apartado.`);
+  const match = typeof value === 'string' && value.match(/^doc:([^#]+)(?:#(ref-[a-z][a-z0-9-]*))?$/);
+  if (!match || !NAVIGATION_ID_PATTERN.test(match[1])) throw new Error(`Referencia documental inválida: ${value}. Usar doc:doc-000001 o doc:Constitucion1978.Articulo001#ref-apartado.`);
   return { documentId: match[1], fragment: match[2] ?? null };
 }
 export function resolveDocumentReference(index, value) {

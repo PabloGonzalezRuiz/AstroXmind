@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000210
-  parent: doc-000209
+  id: Constitucion1978.TituloX.Articulo166
+  parent: Constitucion1978.TituloX
   order: 1910
 title: "⚪ Artículo 166"
 slug: fuentes/legislacion/000_constitucion-1978/1910-articulo-166

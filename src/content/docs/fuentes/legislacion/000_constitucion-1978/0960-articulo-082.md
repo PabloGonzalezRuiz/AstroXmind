@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000115
-  parent: doc-000113
+  id: Constitucion1978.TituloIII.CapituloII.Articulo082
+  parent: Constitucion1978.TituloIII.CapituloII
   order: 960
 title: "⚪ Artículo 82"
 slug: fuentes/legislacion/000_constitucion-1978/0960-articulo-082

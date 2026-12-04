@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000171
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo133
+  parent: Constitucion1978.TituloVII
   order: 1520
 title: "⚪ Artículo 133"
 slug: fuentes/legislacion/000_constitucion-1978/1520-articulo-133

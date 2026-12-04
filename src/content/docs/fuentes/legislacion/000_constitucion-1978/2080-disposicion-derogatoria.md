@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000227
-  parent: doc-000019
+  id: Constitucion1978.DisposicionDerogatoria
+  parent: Constitucion1978
   order: 2080
 title: "Disposición derogatoria"
 slug: fuentes/legislacion/000_constitucion-1978/2080-disposicion-derogatoria

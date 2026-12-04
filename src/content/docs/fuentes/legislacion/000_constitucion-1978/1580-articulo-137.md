@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000177
-  parent: doc-000176
+  id: Constitucion1978.TituloVIII.CapituloI.Articulo137
+  parent: Constitucion1978.TituloVIII.CapituloI
   order: 1580
 title: "⚪ Artículo 137"
 slug: fuentes/legislacion/000_constitucion-1978/1580-articulo-137

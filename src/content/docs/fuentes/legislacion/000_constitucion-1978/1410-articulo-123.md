@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000160
-  parent: doc-000153
+  id: Constitucion1978.TituloVI.Articulo123
+  parent: Constitucion1978.TituloVI
   order: 1410
 title: "⚪ Artículo 123"
 slug: fuentes/legislacion/000_constitucion-1978/1410-articulo-123

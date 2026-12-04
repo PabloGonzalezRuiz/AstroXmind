@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000135
-  parent: doc-000131
+  id: Constitucion1978.TituloIV.Articulo100
+  parent: Constitucion1978.TituloIV
   order: 1160
 title: "⚪ Artículo 100"
 slug: fuentes/legislacion/000_constitucion-1978/1160-articulo-100

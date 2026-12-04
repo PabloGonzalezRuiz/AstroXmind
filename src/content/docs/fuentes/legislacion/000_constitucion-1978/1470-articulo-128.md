@@ -1,7 +1,7 @@
 ---
 navigation:
-  id: doc-000166
-  parent: doc-000165
+  id: Constitucion1978.TituloVII.Articulo128
+  parent: Constitucion1978.TituloVII
   order: 1470
 title: "⚪ Artículo 128"
 slug: fuentes/legislacion/000_constitucion-1978/1470-articulo-128
