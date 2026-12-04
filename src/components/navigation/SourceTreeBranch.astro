@@ -1,0 +1,25 @@
+---
+import NavigationLabel from './NavigationLabel.astro';
+import type { NavigationIndex } from '../../lib/navigation/types';
+interface Props { index: NavigationIndex; id: string; currentId: string; }
+const { index, id, currentId } = Astro.props;
+const node = index.nodes[id];
+const current = index.nodes[currentId];
+const expanded = id === currentId || current.ancestors.includes(id);
+---
+<li>
+  {node.children.length > 0 ? <details open={expanded}>
+    <summary><a href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a></summary>
+    <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>
+  </details> : <a class="leaf" href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a>}
+</li>
+<style>
+  li { list-style: none; margin-block: .2rem; }
+  ul { padding-inline-start: .7rem; margin-inline-start: .35rem; border-inline-start: 1px solid var(--sl-color-hairline); }
+  summary { cursor: pointer; min-height: 2rem; padding-block: .3rem; padding-inline-start: .25rem; }
+  summary::marker { color: var(--sl-color-text-accent); }
+  a { color: var(--sl-color-text); text-decoration: none; border-radius: .25rem; padding: .3rem .4rem; overflow-wrap: anywhere; }
+  .leaf { display: block; min-height: 2rem; }
+  a:hover { background: var(--sl-color-gray-6); }
+  a[aria-current] { color: var(--sl-color-text-invert); background: var(--sl-color-text-accent); font-weight: 600; }
+</style>

@@ -32,6 +32,8 @@ export default defineConfig({
         Hero: './src/components/navigation/Hero.astro',
         Sidebar: './src/components/navigation/Sidebar.astro',
         Pagination: './src/components/navigation/Pagination.astro',
+        Footer: './src/components/navigation/Footer.astro',
+        MobileTableOfContents: './src/components/navigation/MobileTableOfContents.astro',
       },
     }),
     mdx({ extendMarkdownConfig: false, remarkPlugins }),

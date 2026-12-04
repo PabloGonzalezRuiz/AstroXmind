@@ -1,0 +1,16 @@
+---
+import EditLink from '@astrojs/starlight/components/EditLink.astro';
+import LastUpdated from '@astrojs/starlight/components/LastUpdated.astro';
+import Pagination from './Pagination.astro';
+---
+<footer class="document-footer">
+  <Pagination />
+  <div class="page-meta">
+    <EditLink />
+    <LastUpdated />
+  </div>
+</footer>
+<style>
+  .document-footer { display: flex; flex-direction: column; gap: 1.5rem; }
+  .page-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 3rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+</style>

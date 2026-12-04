@@ -1,0 +1,36 @@
+---
+import DefaultMobileTOC from '@astrojs/starlight/components/MobileTableOfContents.astro';
+import SourceTreeBranch from './SourceTreeBranch.astro';
+const context = Astro.locals.documentNavigation;
+const source = context?.breadcrumbs.find(node => node.parent === 'Fuentes.Legislacion');
+---
+{context && source ? <nav class="source-mobile-tree" aria-label="Índice de la norma" data-pagefind-ignore>
+  <details data-source-tree>
+    <summary><strong>Índice de la norma ▾</strong><span>{context.current.title}</span></summary>
+    <div class="source-tree-dropdown">
+      <ul><SourceTreeBranch index={context.index} id={source.id} currentId={context.current.id} /></ul>
+    </div>
+  </details>
+</nav> : <DefaultMobileTOC />}
+<script>
+  document.querySelectorAll<HTMLDetailsElement>('[data-source-tree]').forEach(tree => {
+    tree.addEventListener('toggle', () => {
+      if (tree.open) tree.querySelector('[aria-current="page"]')?.scrollIntoView({block:'nearest'});
+    });
+    document.addEventListener('click', event => { if (!tree.contains(event.target as Node)) tree.open = false; });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && tree.open) { tree.open = false; tree.querySelector('summary')?.focus(); }
+    });
+  });
+</script>
+<style>
+  .source-mobile-tree { position: fixed; top: calc(var(--sl-nav-height) - 1px); inset-inline: 0; z-index: var(--sl-z-index-toc); background: var(--sl-color-bg-nav); border-block: 1px solid var(--sl-color-hairline); }
+  summary { display: flex; align-items: center; gap: .75rem; min-height: var(--sl-mobile-toc-height); padding: .35rem .75rem; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display:none; }
+  summary strong { flex-shrink: 0; border: 1px solid var(--sl-color-gray-5); padding: .4rem .55rem; border-radius: .4rem; }
+  summary span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: var(--sl-text-xs); }
+  .source-tree-dropdown { max-height: 75dvh; overflow-y: auto; overscroll-behavior: contain; padding: .7rem; background: var(--sl-color-bg); box-shadow: var(--sl-shadow-md); }
+  .source-tree-dropdown > ul { padding: 0; margin: 0; }
+  @media(min-width:50rem) { .source-mobile-tree { inset-inline-start: var(--sl-content-inline-start, 0); } }
+  @media(min-width:72rem) { .source-mobile-tree { display:none; } }
+</style>

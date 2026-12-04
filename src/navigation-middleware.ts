@@ -10,6 +10,9 @@ export const onRequest = defineRouteMiddleware((context) => {
   const index = getNavigationIndex();
   if (!index.nodes[id]) return;
   context.locals.documentNavigation = getNavigationContext(index, id);
+  if (index.nodes[id].ancestors.includes('Fuentes.Legislacion') && !route.toc) {
+    route.toc = { minHeadingLevel: 2, maxHeadingLevel: 3, items: [] };
+  }
   // The home page also participates, even with Starlight's splash template.
   route.hasSidebar = true;
 });

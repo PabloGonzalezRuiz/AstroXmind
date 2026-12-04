@@ -2,15 +2,21 @@
 import NavigationLabel from './NavigationLabel.astro';
 const context = Astro.locals.documentNavigation;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const compact = Boolean(context?.current.url.includes('/fuentes/'));
+const earlier = context?.breadcrumbs.slice(0, -2) ?? [];
 ---
-{context && <nav aria-label="Ruta de ubicación" class="breadcrumbs" data-pagefind-ignore>
+{context && <nav aria-label="Ruta de ubicación" class:list={['breadcrumbs', { compact }]} data-pagefind-ignore>
   <a href={context.current.url} data-reading-return hidden>← Volver al punto de lectura</a>
-  <ol>{context.breadcrumbs.map((node) => <li>
+  {compact ? <ol class="compact-path">
+    {earlier.length > 0 && <li><details class="ancestor-path"><summary aria-label="Mostrar ruta completa">…</summary><ol class="full-path">{earlier.map(node => <li><a href={node.url}><NavigationLabel {node} /></a></li>)}</ol></details></li>}
+    {context.parent && <li><a class="parent" href={context.parent.url}><NavigationLabel node={context.parent} /></a></li>}
+    <li class="current-location"><span aria-current="page"><NavigationLabel node={context.current} /></span></li>
+  </ol> : <ol>{context.breadcrumbs.map((node) => <li>
     {node.id === context.current.id
       ? <span aria-current="page"><NavigationLabel {node} /></span>
       : <a href={node.url}><NavigationLabel {node} /></a>}
-  </li>)}</ol>
-  {context.parent && <a class="parent" href={context.parent.url}>↑ Subir a <NavigationLabel node={context.parent} /></a>}
+  </li>)}</ol>}
+  {!compact && context.parent && <a class="parent" href={context.parent.url}>↑ Subir a <NavigationLabel node={context.parent} /></a>}
   <a class="export" href={`${base}/rama/${context.current.id}.html`}>Imprimir o descargar esta rama</a>
 </nav>}
 <style>
@@ -20,5 +26,16 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   [aria-current] { color: var(--sl-color-gray-2); }
   .parent, .export { display: inline-block; margin-top: .5rem; }
   .export { margin-inline-start: .75rem; }
+  .compact { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; }
+  .compact .parent, .compact .export { margin: 0; }
+  .compact-path { align-items: center; margin: 0; }
+  .compact-path > li { display: flex; align-items: center; }
+  .compact-path .current-location { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .compact-path .current-location::before { content: none; }
+  .ancestor-path { position: relative; }
+  .ancestor-path summary { cursor: pointer; list-style: none; min-width: 2rem; text-align: center; border: 1px solid var(--sl-color-hairline); border-radius: .3rem; padding: .15rem .4rem; }
+  .ancestor-path summary::-webkit-details-marker { display: none; }
+  .full-path { position: absolute; z-index: 20; inset-inline-start: 0; min-width: min(18rem, 80vw); display: grid; padding: .6rem; border: 1px solid var(--sl-color-hairline); border-radius: .4rem; background: var(--sl-color-bg); box-shadow: 0 4px 12px #0003; }
+  .full-path > li + li::before { content: none; }
   @media print { .parent, .export { display: none; } }
 </style>

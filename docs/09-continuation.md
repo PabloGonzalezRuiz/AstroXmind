@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.6 · Controles fuera del itinerario de lectura · 04-12-2026
+
+En Fuentes, situar el editor y menú Acciones en la cabecera antes del título. Reubicar la edición nativa de Starlight y metadatos de pie después de los controles de navegación, para que nada administrativo quede entre contenido y Anterior/Siguiente. Conservar editor, fuente íntegra y guardado. Migas compactas: «… / padre inmediato»; desplegable con la ruta completa, sin repetir visualmente el nodo actual ni Subir. En móvil reemplazar «En esta página/Sinopsis» por índice de la norma completo y plegable, con rama actual abierta. La futura lectura continua debe representar exclusivamente el índice contextual activo, incluyendo nodos de encabezado y omitiendo los fragmentos ajenos; mantener vista individual, contexto natural y alternativo, sincronización de árbol y posición. Lectura automática encadenada entre documentos queda aplazada por Pablo.
+
 ## SOURCE-NAV-01.5 · Acceso inmediato al recorrido · 04-12-2026
 
 Pablo solicita que Anterior y Siguiente aparezcan justo después del contenido, antes de ubicación, hermanos e hijos; especialmente importante en encabezados legislativos sin texto. Priorizar Siguiente con botón grande y destacado, primero en orden DOM/táctil y encima de Anterior en móvil; escritorio Anterior a la izquierda y Siguiente a la derecha. Indicar fin de norma sin generar un salto fuera de ella. Mantener el recorrido natural existente y el resto de controles debajo.

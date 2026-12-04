@@ -14,6 +14,7 @@ const context = Astro.locals.documentNavigation;
 const resolvedHtml = context ? resolveRenderedReferences(html, context.index) : html;
 const sources = import.meta.glob<string>('/src/content/docs/**/*.{md,mdx}', { query: '?raw', import: 'default', eager: true });
 const path = Astro.locals.starlightRoute.entry.filePath;
+const editorInHeader = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/fuentes/'));
 const isAuroraIndex = context?.current.id === 'doc-000014';
 const isQuiz = context?.current.id === 'doc-000015';
 const isStudy = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/aurora/')) && !isAuroraIndex && !isQuiz;
@@ -30,7 +31,7 @@ const examples = path?.endsWith('.mdx') ? parse(resolvedHtml).querySelectorAll('
   return example.outerHTML;
 }).join('') : '';
 ---
-{context && path && source !== undefined && <WikiEditor path={path} source={source} title={context.current.title} documentId={context.current.id} examples={examples} />}
+{context && path && source !== undefined && !editorInHeader && <WikiEditor path={path} source={source} title={context.current.title} documentId={context.current.id} examples={examples} />}
 {isStudy && quizUrl && <p><a class="aurora-test-link" href={`${quizUrl}?doc=${context?.current.id}`}>Hacer preguntas tipo test</a><a class="aurora-test-link" href={`${quizUrl}?doc=${context?.current.id}&mode=cards`}>Tarjetas de repaso</a></p>}
 {isStudy && <StudyAnnotations />}
 {isStudy ? <div data-reading-scope><StudyReader />{context?.current.id === 'doc-000013' && <ReadingSync />}<DefaultMarkdownContent><Fragment set:html={context?.current.id === 'doc-000013' ? annotateStudyHtml(resolvedHtml, historyAnnotations) : resolvedHtml} /></DefaultMarkdownContent></div> : <DefaultMarkdownContent><Fragment set:html={resolvedHtml} /></DefaultMarkdownContent>}
