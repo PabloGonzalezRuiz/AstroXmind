@@ -39,6 +39,7 @@ for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()
  const footer=page.querySelector('[data-document-footer]');
  const reading=footer?.querySelector('nav[aria-label="Recorrido de lectura"]');
  if(reading) assert.equal(footer.querySelector('[data-document-navigator]')?.firstElementChild,reading);
+ if(context.next) assert.equal(reading?.firstElementChild?.getAttribute('rel'),'next');
  assert.equal(reading?.querySelector('[rel="prev"]')?.getAttribute('href')??null,context.previous?.url??null);
  assert.equal(reading?.querySelector('[rel="next"]')?.getAttribute('href')??null,context.next?.url??null);
  // Exactly one contextual region per document, including the splash home.
@@ -79,6 +80,7 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  assert.equal(getNavigationContext(index,id('a80')).next.id,id('csegundo-2'));
  assert.equal(getNavigationContext(index,id('csegundo-2')).next.id,id('a81'));
  assert.equal(getNavigationContext(index,id('firma')).next,null);
+ assert.ok(readPage(index.nodes[id('firma')].url).querySelector('.end-of-source'));
  assert.deepEqual(manifest.filter(r=>r.status==='tabla-origen').length,61);
  assert.deepEqual(manifest.filter(r=>r.status==='arbol-origen').length,7);
  assert.deepEqual(manifest.filter(r=>r.status==='sin-elaborar').length,101);

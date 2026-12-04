@@ -2,7 +2,7 @@
 
 ## SOURCE-NAV-01.5 · Acceso inmediato al recorrido · 04-12-2026
 
-Pablo solicita que Anterior y Siguiente aparezcan justo después del contenido, antes de ubicación, hermanos e hijos; especialmente importante en encabezados legislativos sin texto. Mantener el recorrido natural existente y el resto de controles debajo.
+Pablo solicita que Anterior y Siguiente aparezcan justo después del contenido, antes de ubicación, hermanos e hijos; especialmente importante en encabezados legislativos sin texto. Priorizar Siguiente con botón grande y destacado, primero en orden DOM/táctil y encima de Anterior en móvil; escritorio Anterior a la izquierda y Siguiente a la derecha. Indicar fin de norma sin generar un salto fuera de ella. Mantener el recorrido natural existente y el resto de controles debajo.
 
 ## SOURCE-NAV-01.4 · Identidad semántica real · 04-12-2026
 
