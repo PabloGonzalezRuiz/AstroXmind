@@ -1,0 +1,2112 @@
+[
+  {
+    "id": "doc-000019",
+    "source_id": "BOE-A-1978-31229",
+    "source_version": null,
+    "parent_id": "doc-000018",
+    "order": 0,
+    "status": "estructura",
+    "filename": "0000-constitucion-espanola-de-1978.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978"
+  },
+  {
+    "id": "doc-000020",
+    "source_id": "BOE-A-1978-31229#preambulo",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 10,
+    "status": "estructura",
+    "filename": "0010-preambulo.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0010-preambulo"
+  },
+  {
+    "id": "doc-000021",
+    "source_id": "BOE-A-1978-31229#tpreliminar",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 20,
+    "status": "estructura",
+    "filename": "0020-titulo-preliminar.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0020-titulo-preliminar"
+  },
+  {
+    "id": "doc-000022",
+    "source_id": "BOE-A-1978-31229#a1",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 30,
+    "status": "tabla-origen",
+    "filename": "0030-articulo-001.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0030-articulo-001"
+  },
+  {
+    "id": "doc-000023",
+    "source_id": "BOE-A-1978-31229#a2",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 40,
+    "status": "tabla-origen",
+    "filename": "0040-articulo-002.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0040-articulo-002"
+  },
+  {
+    "id": "doc-000024",
+    "source_id": "BOE-A-1978-31229#a3",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 50,
+    "status": "tabla-origen",
+    "filename": "0050-articulo-003.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0050-articulo-003"
+  },
+  {
+    "id": "doc-000025",
+    "source_id": "BOE-A-1978-31229#a4",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 60,
+    "status": "tabla-origen",
+    "filename": "0060-articulo-004.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0060-articulo-004"
+  },
+  {
+    "id": "doc-000026",
+    "source_id": "BOE-A-1978-31229#a5",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 70,
+    "status": "tabla-origen",
+    "filename": "0070-articulo-005.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0070-articulo-005"
+  },
+  {
+    "id": "doc-000027",
+    "source_id": "BOE-A-1978-31229#a6",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 80,
+    "status": "tabla-origen",
+    "filename": "0080-articulo-006.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0080-articulo-006"
+  },
+  {
+    "id": "doc-000028",
+    "source_id": "BOE-A-1978-31229#a7",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 90,
+    "status": "tabla-origen",
+    "filename": "0090-articulo-007.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0090-articulo-007"
+  },
+  {
+    "id": "doc-000029",
+    "source_id": "BOE-A-1978-31229#a8",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 100,
+    "status": "tabla-origen",
+    "filename": "0100-articulo-008.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0100-articulo-008"
+  },
+  {
+    "id": "doc-000030",
+    "source_id": "BOE-A-1978-31229#a9",
+    "source_version": "19781229",
+    "parent_id": "doc-000021",
+    "order": 110,
+    "status": "tabla-origen",
+    "filename": "0110-articulo-009.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0110-articulo-009"
+  },
+  {
+    "id": "doc-000031",
+    "source_id": "BOE-A-1978-31229#ti",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 120,
+    "status": "estructura",
+    "filename": "0120-titulo-i-de-los-derechos-y-deberes-fundamentales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0120-titulo-i-de-los-derechos-y-deberes-fundamentales"
+  },
+  {
+    "id": "doc-000032",
+    "source_id": "BOE-A-1978-31229#a10",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 130,
+    "status": "sin-elaborar",
+    "filename": "0130-articulo-010.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0130-articulo-010"
+  },
+  {
+    "id": "doc-000033",
+    "source_id": "BOE-A-1978-31229#cprimero",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 140,
+    "status": "estructura",
+    "filename": "0140-capitulo-primero-de-los-espanoles-y-los-extranjeros.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0140-capitulo-primero-de-los-espanoles-y-los-extranjeros"
+  },
+  {
+    "id": "doc-000034",
+    "source_id": "BOE-A-1978-31229#a11",
+    "source_version": "19781229",
+    "parent_id": "doc-000033",
+    "order": 150,
+    "status": "sin-elaborar",
+    "filename": "0150-articulo-011.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0150-articulo-011"
+  },
+  {
+    "id": "doc-000035",
+    "source_id": "BOE-A-1978-31229#a12",
+    "source_version": "19781229",
+    "parent_id": "doc-000033",
+    "order": 160,
+    "status": "sin-elaborar",
+    "filename": "0160-articulo-012.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0160-articulo-012"
+  },
+  {
+    "id": "doc-000036",
+    "source_id": "BOE-A-1978-31229#a13",
+    "source_version": "19920828",
+    "parent_id": "doc-000033",
+    "order": 170,
+    "status": "sin-elaborar",
+    "filename": "0170-articulo-013.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0170-articulo-013"
+  },
+  {
+    "id": "doc-000037",
+    "source_id": "BOE-A-1978-31229#csegundo",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 180,
+    "status": "estructura",
+    "filename": "0180-capitulo-segundo-derechos-y-libertades.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0180-capitulo-segundo-derechos-y-libertades"
+  },
+  {
+    "id": "doc-000038",
+    "source_id": "BOE-A-1978-31229#a14",
+    "source_version": "19781229",
+    "parent_id": "doc-000037",
+    "order": 190,
+    "status": "tabla-origen",
+    "filename": "0190-articulo-014.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0190-articulo-014"
+  },
+  {
+    "id": "doc-000039",
+    "source_id": "BOE-A-1978-31229#s1",
+    "source_version": "19781229",
+    "parent_id": "doc-000037",
+    "order": 200,
+    "status": "estructura",
+    "filename": "0200-seccion-1-a-de-los-derechos-fundamentales-y-de-las-libertades-publicas.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0200-seccion-1-a-de-los-derechos-fundamentales-y-de-las-libertades-publicas"
+  },
+  {
+    "id": "doc-000040",
+    "source_id": "BOE-A-1978-31229#a15",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 210,
+    "status": "tabla-origen",
+    "filename": "0210-articulo-015.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0210-articulo-015"
+  },
+  {
+    "id": "doc-000041",
+    "source_id": "BOE-A-1978-31229#a16",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 220,
+    "status": "arbol-origen",
+    "filename": "0220-articulo-016.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0220-articulo-016"
+  },
+  {
+    "id": "doc-000042",
+    "source_id": "BOE-A-1978-31229#a17",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 230,
+    "status": "arbol-origen",
+    "filename": "0230-articulo-017.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0230-articulo-017"
+  },
+  {
+    "id": "doc-000043",
+    "source_id": "BOE-A-1978-31229#a18",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 240,
+    "status": "tabla-origen",
+    "filename": "0240-articulo-018.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0240-articulo-018"
+  },
+  {
+    "id": "doc-000044",
+    "source_id": "BOE-A-1978-31229#a19",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 250,
+    "status": "tabla-origen",
+    "filename": "0250-articulo-019.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0250-articulo-019"
+  },
+  {
+    "id": "doc-000045",
+    "source_id": "BOE-A-1978-31229#a20",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 260,
+    "status": "arbol-origen",
+    "filename": "0260-articulo-020.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0260-articulo-020"
+  },
+  {
+    "id": "doc-000046",
+    "source_id": "BOE-A-1978-31229#a21",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 270,
+    "status": "arbol-origen",
+    "filename": "0270-articulo-021.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0270-articulo-021"
+  },
+  {
+    "id": "doc-000047",
+    "source_id": "BOE-A-1978-31229#a22",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 280,
+    "status": "tabla-origen",
+    "filename": "0280-articulo-022.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0280-articulo-022"
+  },
+  {
+    "id": "doc-000048",
+    "source_id": "BOE-A-1978-31229#a23",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 290,
+    "status": "tabla-origen",
+    "filename": "0290-articulo-023.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0290-articulo-023"
+  },
+  {
+    "id": "doc-000049",
+    "source_id": "BOE-A-1978-31229#a24",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 300,
+    "status": "tabla-origen",
+    "filename": "0300-articulo-024.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0300-articulo-024"
+  },
+  {
+    "id": "doc-000050",
+    "source_id": "BOE-A-1978-31229#a25",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 310,
+    "status": "tabla-origen",
+    "filename": "0310-articulo-025.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0310-articulo-025"
+  },
+  {
+    "id": "doc-000051",
+    "source_id": "BOE-A-1978-31229#a26",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 320,
+    "status": "tabla-origen",
+    "filename": "0320-articulo-026.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0320-articulo-026"
+  },
+  {
+    "id": "doc-000052",
+    "source_id": "BOE-A-1978-31229#a27",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 330,
+    "status": "tabla-origen",
+    "filename": "0330-articulo-027.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0330-articulo-027"
+  },
+  {
+    "id": "doc-000053",
+    "source_id": "BOE-A-1978-31229#a28",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 340,
+    "status": "tabla-origen",
+    "filename": "0340-articulo-028.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0340-articulo-028"
+  },
+  {
+    "id": "doc-000054",
+    "source_id": "BOE-A-1978-31229#a29",
+    "source_version": "19781229",
+    "parent_id": "doc-000039",
+    "order": 350,
+    "status": "tabla-origen",
+    "filename": "0350-articulo-029.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0350-articulo-029"
+  },
+  {
+    "id": "doc-000055",
+    "source_id": "BOE-A-1978-31229#s2",
+    "source_version": "19781229",
+    "parent_id": "doc-000037",
+    "order": 360,
+    "status": "estructura",
+    "filename": "0360-seccion-2-a-de-los-derechos-y-deberes-de-los-ciudadanos.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0360-seccion-2-a-de-los-derechos-y-deberes-de-los-ciudadanos"
+  },
+  {
+    "id": "doc-000056",
+    "source_id": "BOE-A-1978-31229#a30",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 370,
+    "status": "tabla-origen",
+    "filename": "0370-articulo-030.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0370-articulo-030"
+  },
+  {
+    "id": "doc-000057",
+    "source_id": "BOE-A-1978-31229#a31",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 380,
+    "status": "tabla-origen",
+    "filename": "0380-articulo-031.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0380-articulo-031"
+  },
+  {
+    "id": "doc-000058",
+    "source_id": "BOE-A-1978-31229#a32",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 390,
+    "status": "tabla-origen",
+    "filename": "0390-articulo-032.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0390-articulo-032"
+  },
+  {
+    "id": "doc-000059",
+    "source_id": "BOE-A-1978-31229#a33",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 400,
+    "status": "tabla-origen",
+    "filename": "0400-articulo-033.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0400-articulo-033"
+  },
+  {
+    "id": "doc-000060",
+    "source_id": "BOE-A-1978-31229#a34",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 410,
+    "status": "tabla-origen",
+    "filename": "0410-articulo-034.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0410-articulo-034"
+  },
+  {
+    "id": "doc-000061",
+    "source_id": "BOE-A-1978-31229#a35",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 420,
+    "status": "tabla-origen",
+    "filename": "0420-articulo-035.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0420-articulo-035"
+  },
+  {
+    "id": "doc-000062",
+    "source_id": "BOE-A-1978-31229#a36",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 430,
+    "status": "tabla-origen",
+    "filename": "0430-articulo-036.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0430-articulo-036"
+  },
+  {
+    "id": "doc-000063",
+    "source_id": "BOE-A-1978-31229#a37",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 440,
+    "status": "tabla-origen",
+    "filename": "0440-articulo-037.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0440-articulo-037"
+  },
+  {
+    "id": "doc-000064",
+    "source_id": "BOE-A-1978-31229#a38",
+    "source_version": "19781229",
+    "parent_id": "doc-000055",
+    "order": 450,
+    "status": "tabla-origen",
+    "filename": "0450-articulo-038.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0450-articulo-038"
+  },
+  {
+    "id": "doc-000065",
+    "source_id": "BOE-A-1978-31229#ctercero",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 460,
+    "status": "estructura",
+    "filename": "0460-capitulo-tercero-de-los-principios-rectores-de-la-politica-social-y-economica.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0460-capitulo-tercero-de-los-principios-rectores-de-la-politica-social-y-economica"
+  },
+  {
+    "id": "doc-000066",
+    "source_id": "BOE-A-1978-31229#a39",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 470,
+    "status": "arbol-origen",
+    "filename": "0470-articulo-039.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0470-articulo-039"
+  },
+  {
+    "id": "doc-000067",
+    "source_id": "BOE-A-1978-31229#a40",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 480,
+    "status": "arbol-origen",
+    "filename": "0480-articulo-040.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0480-articulo-040"
+  },
+  {
+    "id": "doc-000068",
+    "source_id": "BOE-A-1978-31229#a41",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 490,
+    "status": "tabla-origen",
+    "filename": "0490-articulo-041.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0490-articulo-041"
+  },
+  {
+    "id": "doc-000069",
+    "source_id": "BOE-A-1978-31229#a42",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 500,
+    "status": "tabla-origen",
+    "filename": "0500-articulo-042.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0500-articulo-042"
+  },
+  {
+    "id": "doc-000070",
+    "source_id": "BOE-A-1978-31229#a43",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 510,
+    "status": "tabla-origen",
+    "filename": "0510-articulo-043.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0510-articulo-043"
+  },
+  {
+    "id": "doc-000071",
+    "source_id": "BOE-A-1978-31229#a44",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 520,
+    "status": "tabla-origen",
+    "filename": "0520-articulo-044.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0520-articulo-044"
+  },
+  {
+    "id": "doc-000072",
+    "source_id": "BOE-A-1978-31229#a45",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 530,
+    "status": "tabla-origen",
+    "filename": "0530-articulo-045.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0530-articulo-045"
+  },
+  {
+    "id": "doc-000073",
+    "source_id": "BOE-A-1978-31229#a46",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 540,
+    "status": "tabla-origen",
+    "filename": "0540-articulo-046.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0540-articulo-046"
+  },
+  {
+    "id": "doc-000074",
+    "source_id": "BOE-A-1978-31229#a47",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 550,
+    "status": "tabla-origen",
+    "filename": "0550-articulo-047.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0550-articulo-047"
+  },
+  {
+    "id": "doc-000075",
+    "source_id": "BOE-A-1978-31229#a48",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 560,
+    "status": "tabla-origen",
+    "filename": "0560-articulo-048.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0560-articulo-048"
+  },
+  {
+    "id": "doc-000076",
+    "source_id": "BOE-A-1978-31229#a49",
+    "source_version": "20240217",
+    "parent_id": "doc-000065",
+    "order": 570,
+    "status": "tabla-origen",
+    "filename": "0570-articulo-049.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0570-articulo-049"
+  },
+  {
+    "id": "doc-000077",
+    "source_id": "BOE-A-1978-31229#a50",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 580,
+    "status": "tabla-origen",
+    "filename": "0580-articulo-050.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0580-articulo-050"
+  },
+  {
+    "id": "doc-000078",
+    "source_id": "BOE-A-1978-31229#a51",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 590,
+    "status": "tabla-origen",
+    "filename": "0590-articulo-051.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0590-articulo-051"
+  },
+  {
+    "id": "doc-000079",
+    "source_id": "BOE-A-1978-31229#a52",
+    "source_version": "19781229",
+    "parent_id": "doc-000065",
+    "order": 600,
+    "status": "tabla-origen",
+    "filename": "0600-articulo-052.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0600-articulo-052"
+  },
+  {
+    "id": "doc-000080",
+    "source_id": "BOE-A-1978-31229#ccuarto",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 610,
+    "status": "estructura",
+    "filename": "0610-capitulo-cuarto-de-las-garantias-de-las-libertades-y-derechos-fundamentales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0610-capitulo-cuarto-de-las-garantias-de-las-libertades-y-derechos-fundamentales"
+  },
+  {
+    "id": "doc-000081",
+    "source_id": "BOE-A-1978-31229#a53",
+    "source_version": "19781229",
+    "parent_id": "doc-000080",
+    "order": 620,
+    "status": "tabla-origen",
+    "filename": "0620-articulo-053.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0620-articulo-053"
+  },
+  {
+    "id": "doc-000082",
+    "source_id": "BOE-A-1978-31229#a54",
+    "source_version": "19781229",
+    "parent_id": "doc-000080",
+    "order": 630,
+    "status": "tabla-origen",
+    "filename": "0630-articulo-054.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0630-articulo-054"
+  },
+  {
+    "id": "doc-000083",
+    "source_id": "BOE-A-1978-31229#cquinto",
+    "source_version": "19781229",
+    "parent_id": "doc-000031",
+    "order": 640,
+    "status": "estructura",
+    "filename": "0640-capitulo-quinto-de-la-suspension-de-los-derechos-y-libertades.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0640-capitulo-quinto-de-la-suspension-de-los-derechos-y-libertades"
+  },
+  {
+    "id": "doc-000084",
+    "source_id": "BOE-A-1978-31229#a55",
+    "source_version": "19781229",
+    "parent_id": "doc-000083",
+    "order": 650,
+    "status": "arbol-origen",
+    "filename": "0650-articulo-055.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0650-articulo-055"
+  },
+  {
+    "id": "doc-000085",
+    "source_id": "BOE-A-1978-31229#tii",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 660,
+    "status": "estructura",
+    "filename": "0660-titulo-ii-de-la-corona.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0660-titulo-ii-de-la-corona"
+  },
+  {
+    "id": "doc-000086",
+    "source_id": "BOE-A-1978-31229#a56",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 670,
+    "status": "tabla-origen",
+    "filename": "0670-articulo-056.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0670-articulo-056"
+  },
+  {
+    "id": "doc-000087",
+    "source_id": "BOE-A-1978-31229#a57",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 680,
+    "status": "tabla-origen",
+    "filename": "0680-articulo-057.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0680-articulo-057"
+  },
+  {
+    "id": "doc-000088",
+    "source_id": "BOE-A-1978-31229#a58",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 690,
+    "status": "tabla-origen",
+    "filename": "0690-articulo-058.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0690-articulo-058"
+  },
+  {
+    "id": "doc-000089",
+    "source_id": "BOE-A-1978-31229#a59",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 700,
+    "status": "tabla-origen",
+    "filename": "0700-articulo-059.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0700-articulo-059"
+  },
+  {
+    "id": "doc-000090",
+    "source_id": "BOE-A-1978-31229#a60",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 710,
+    "status": "tabla-origen",
+    "filename": "0710-articulo-060.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0710-articulo-060"
+  },
+  {
+    "id": "doc-000091",
+    "source_id": "BOE-A-1978-31229#a61",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 720,
+    "status": "tabla-origen",
+    "filename": "0720-articulo-061.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0720-articulo-061"
+  },
+  {
+    "id": "doc-000092",
+    "source_id": "BOE-A-1978-31229#a62",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 730,
+    "status": "tabla-origen",
+    "filename": "0730-articulo-062.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0730-articulo-062"
+  },
+  {
+    "id": "doc-000093",
+    "source_id": "BOE-A-1978-31229#a63",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 740,
+    "status": "tabla-origen",
+    "filename": "0740-articulo-063.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0740-articulo-063"
+  },
+  {
+    "id": "doc-000094",
+    "source_id": "BOE-A-1978-31229#a64",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 750,
+    "status": "tabla-origen",
+    "filename": "0750-articulo-064.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0750-articulo-064"
+  },
+  {
+    "id": "doc-000095",
+    "source_id": "BOE-A-1978-31229#a65",
+    "source_version": "19781229",
+    "parent_id": "doc-000085",
+    "order": 760,
+    "status": "tabla-origen",
+    "filename": "0760-articulo-065.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0760-articulo-065"
+  },
+  {
+    "id": "doc-000096",
+    "source_id": "BOE-A-1978-31229#tiii",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 770,
+    "status": "estructura",
+    "filename": "0770-titulo-iii-de-las-cortes-generales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0770-titulo-iii-de-las-cortes-generales"
+  },
+  {
+    "id": "doc-000097",
+    "source_id": "BOE-A-1978-31229#cprimero-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000096",
+    "order": 780,
+    "status": "estructura",
+    "filename": "0780-capitulo-primero-de-las-camaras.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0780-capitulo-primero-de-las-camaras"
+  },
+  {
+    "id": "doc-000098",
+    "source_id": "BOE-A-1978-31229#a66",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 790,
+    "status": "tabla-origen",
+    "filename": "0790-articulo-066.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0790-articulo-066"
+  },
+  {
+    "id": "doc-000099",
+    "source_id": "BOE-A-1978-31229#a67",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 800,
+    "status": "tabla-origen",
+    "filename": "0800-articulo-067.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0800-articulo-067"
+  },
+  {
+    "id": "doc-000100",
+    "source_id": "BOE-A-1978-31229#a68",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 810,
+    "status": "tabla-origen",
+    "filename": "0810-articulo-068.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0810-articulo-068"
+  },
+  {
+    "id": "doc-000101",
+    "source_id": "BOE-A-1978-31229#a69",
+    "source_version": "20260520",
+    "parent_id": "doc-000097",
+    "order": 820,
+    "status": "sin-elaborar",
+    "filename": "0820-articulo-069.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0820-articulo-069"
+  },
+  {
+    "id": "doc-000102",
+    "source_id": "BOE-A-1978-31229#a70",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 830,
+    "status": "sin-elaborar",
+    "filename": "0830-articulo-070.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0830-articulo-070"
+  },
+  {
+    "id": "doc-000103",
+    "source_id": "BOE-A-1978-31229#a71",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 840,
+    "status": "sin-elaborar",
+    "filename": "0840-articulo-071.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0840-articulo-071"
+  },
+  {
+    "id": "doc-000104",
+    "source_id": "BOE-A-1978-31229#a72",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 850,
+    "status": "sin-elaborar",
+    "filename": "0850-articulo-072.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0850-articulo-072"
+  },
+  {
+    "id": "doc-000105",
+    "source_id": "BOE-A-1978-31229#a73",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 860,
+    "status": "sin-elaborar",
+    "filename": "0860-articulo-073.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0860-articulo-073"
+  },
+  {
+    "id": "doc-000106",
+    "source_id": "BOE-A-1978-31229#a74",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 870,
+    "status": "sin-elaborar",
+    "filename": "0870-articulo-074.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0870-articulo-074"
+  },
+  {
+    "id": "doc-000107",
+    "source_id": "BOE-A-1978-31229#a75",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 880,
+    "status": "sin-elaborar",
+    "filename": "0880-articulo-075.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0880-articulo-075"
+  },
+  {
+    "id": "doc-000108",
+    "source_id": "BOE-A-1978-31229#a76",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 890,
+    "status": "sin-elaborar",
+    "filename": "0890-articulo-076.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0890-articulo-076"
+  },
+  {
+    "id": "doc-000109",
+    "source_id": "BOE-A-1978-31229#a77",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 900,
+    "status": "sin-elaborar",
+    "filename": "0900-articulo-077.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0900-articulo-077"
+  },
+  {
+    "id": "doc-000110",
+    "source_id": "BOE-A-1978-31229#a78",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 910,
+    "status": "tabla-origen",
+    "filename": "0910-articulo-078.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0910-articulo-078"
+  },
+  {
+    "id": "doc-000111",
+    "source_id": "BOE-A-1978-31229#a79",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 920,
+    "status": "sin-elaborar",
+    "filename": "0920-articulo-079.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0920-articulo-079"
+  },
+  {
+    "id": "doc-000112",
+    "source_id": "BOE-A-1978-31229#a80",
+    "source_version": "19781229",
+    "parent_id": "doc-000097",
+    "order": 930,
+    "status": "sin-elaborar",
+    "filename": "0930-articulo-080.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0930-articulo-080"
+  },
+  {
+    "id": "doc-000113",
+    "source_id": "BOE-A-1978-31229#csegundo-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000096",
+    "order": 940,
+    "status": "estructura",
+    "filename": "0940-capitulo-segundo-de-la-elaboracion-de-las-leyes.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0940-capitulo-segundo-de-la-elaboracion-de-las-leyes"
+  },
+  {
+    "id": "doc-000114",
+    "source_id": "BOE-A-1978-31229#a81",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 950,
+    "status": "sin-elaborar",
+    "filename": "0950-articulo-081.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0950-articulo-081"
+  },
+  {
+    "id": "doc-000115",
+    "source_id": "BOE-A-1978-31229#a82",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 960,
+    "status": "sin-elaborar",
+    "filename": "0960-articulo-082.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0960-articulo-082"
+  },
+  {
+    "id": "doc-000116",
+    "source_id": "BOE-A-1978-31229#a83",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 970,
+    "status": "sin-elaborar",
+    "filename": "0970-articulo-083.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0970-articulo-083"
+  },
+  {
+    "id": "doc-000117",
+    "source_id": "BOE-A-1978-31229#a84",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 980,
+    "status": "sin-elaborar",
+    "filename": "0980-articulo-084.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0980-articulo-084"
+  },
+  {
+    "id": "doc-000118",
+    "source_id": "BOE-A-1978-31229#a85",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 990,
+    "status": "sin-elaborar",
+    "filename": "0990-articulo-085.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/0990-articulo-085"
+  },
+  {
+    "id": "doc-000119",
+    "source_id": "BOE-A-1978-31229#a86",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1000,
+    "status": "sin-elaborar",
+    "filename": "1000-articulo-086.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1000-articulo-086"
+  },
+  {
+    "id": "doc-000120",
+    "source_id": "BOE-A-1978-31229#a87",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1010,
+    "status": "sin-elaborar",
+    "filename": "1010-articulo-087.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1010-articulo-087"
+  },
+  {
+    "id": "doc-000121",
+    "source_id": "BOE-A-1978-31229#a88",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1020,
+    "status": "sin-elaborar",
+    "filename": "1020-articulo-088.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1020-articulo-088"
+  },
+  {
+    "id": "doc-000122",
+    "source_id": "BOE-A-1978-31229#a89",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1030,
+    "status": "sin-elaborar",
+    "filename": "1030-articulo-089.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1030-articulo-089"
+  },
+  {
+    "id": "doc-000123",
+    "source_id": "BOE-A-1978-31229#a90",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1040,
+    "status": "sin-elaborar",
+    "filename": "1040-articulo-090.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1040-articulo-090"
+  },
+  {
+    "id": "doc-000124",
+    "source_id": "BOE-A-1978-31229#a91",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1050,
+    "status": "sin-elaborar",
+    "filename": "1050-articulo-091.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1050-articulo-091"
+  },
+  {
+    "id": "doc-000125",
+    "source_id": "BOE-A-1978-31229#a92",
+    "source_version": "19781229",
+    "parent_id": "doc-000113",
+    "order": 1060,
+    "status": "sin-elaborar",
+    "filename": "1060-articulo-092.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1060-articulo-092"
+  },
+  {
+    "id": "doc-000126",
+    "source_id": "BOE-A-1978-31229#ctercero-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000096",
+    "order": 1070,
+    "status": "estructura",
+    "filename": "1070-capitulo-tercero-de-los-tratados-internacionales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1070-capitulo-tercero-de-los-tratados-internacionales"
+  },
+  {
+    "id": "doc-000127",
+    "source_id": "BOE-A-1978-31229#a93",
+    "source_version": "19781229",
+    "parent_id": "doc-000126",
+    "order": 1080,
+    "status": "sin-elaborar",
+    "filename": "1080-articulo-093.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1080-articulo-093"
+  },
+  {
+    "id": "doc-000128",
+    "source_id": "BOE-A-1978-31229#a94",
+    "source_version": "19781229",
+    "parent_id": "doc-000126",
+    "order": 1090,
+    "status": "sin-elaborar",
+    "filename": "1090-articulo-094.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1090-articulo-094"
+  },
+  {
+    "id": "doc-000129",
+    "source_id": "BOE-A-1978-31229#a95",
+    "source_version": "19781229",
+    "parent_id": "doc-000126",
+    "order": 1100,
+    "status": "sin-elaborar",
+    "filename": "1100-articulo-095.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1100-articulo-095"
+  },
+  {
+    "id": "doc-000130",
+    "source_id": "BOE-A-1978-31229#a96",
+    "source_version": "19781229",
+    "parent_id": "doc-000126",
+    "order": 1110,
+    "status": "sin-elaborar",
+    "filename": "1110-articulo-096.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1110-articulo-096"
+  },
+  {
+    "id": "doc-000131",
+    "source_id": "BOE-A-1978-31229#tiv",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1120,
+    "status": "estructura",
+    "filename": "1120-titulo-iv-del-gobierno-y-de-la-administracion.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1120-titulo-iv-del-gobierno-y-de-la-administracion"
+  },
+  {
+    "id": "doc-000132",
+    "source_id": "BOE-A-1978-31229#a97",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1130,
+    "status": "tabla-origen",
+    "filename": "1130-articulo-097.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1130-articulo-097"
+  },
+  {
+    "id": "doc-000133",
+    "source_id": "BOE-A-1978-31229#a98",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1140,
+    "status": "tabla-origen",
+    "filename": "1140-articulo-098.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1140-articulo-098"
+  },
+  {
+    "id": "doc-000134",
+    "source_id": "BOE-A-1978-31229#a99",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1150,
+    "status": "tabla-origen",
+    "filename": "1150-articulo-099.mdx",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1150-articulo-099"
+  },
+  {
+    "id": "doc-000135",
+    "source_id": "BOE-A-1978-31229#a100",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1160,
+    "status": "sin-elaborar",
+    "filename": "1160-articulo-100.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1160-articulo-100"
+  },
+  {
+    "id": "doc-000136",
+    "source_id": "BOE-A-1978-31229#a101",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1170,
+    "status": "sin-elaborar",
+    "filename": "1170-articulo-101.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1170-articulo-101"
+  },
+  {
+    "id": "doc-000137",
+    "source_id": "BOE-A-1978-31229#a102",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1180,
+    "status": "sin-elaborar",
+    "filename": "1180-articulo-102.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1180-articulo-102"
+  },
+  {
+    "id": "doc-000138",
+    "source_id": "BOE-A-1978-31229#a103",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1190,
+    "status": "sin-elaborar",
+    "filename": "1190-articulo-103.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1190-articulo-103"
+  },
+  {
+    "id": "doc-000139",
+    "source_id": "BOE-A-1978-31229#a104",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1200,
+    "status": "sin-elaborar",
+    "filename": "1200-articulo-104.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1200-articulo-104"
+  },
+  {
+    "id": "doc-000140",
+    "source_id": "BOE-A-1978-31229#a105",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1210,
+    "status": "sin-elaborar",
+    "filename": "1210-articulo-105.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1210-articulo-105"
+  },
+  {
+    "id": "doc-000141",
+    "source_id": "BOE-A-1978-31229#a106",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1220,
+    "status": "sin-elaborar",
+    "filename": "1220-articulo-106.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1220-articulo-106"
+  },
+  {
+    "id": "doc-000142",
+    "source_id": "BOE-A-1978-31229#a107",
+    "source_version": "19781229",
+    "parent_id": "doc-000131",
+    "order": 1230,
+    "status": "sin-elaborar",
+    "filename": "1230-articulo-107.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1230-articulo-107"
+  },
+  {
+    "id": "doc-000143",
+    "source_id": "BOE-A-1978-31229#tv",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1240,
+    "status": "estructura",
+    "filename": "1240-titulo-v-de-las-relaciones-entre-el-gobierno-y-las-cortes-generales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1240-titulo-v-de-las-relaciones-entre-el-gobierno-y-las-cortes-generales"
+  },
+  {
+    "id": "doc-000144",
+    "source_id": "BOE-A-1978-31229#a108",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1250,
+    "status": "sin-elaborar",
+    "filename": "1250-articulo-108.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1250-articulo-108"
+  },
+  {
+    "id": "doc-000145",
+    "source_id": "BOE-A-1978-31229#a109",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1260,
+    "status": "sin-elaborar",
+    "filename": "1260-articulo-109.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1260-articulo-109"
+  },
+  {
+    "id": "doc-000146",
+    "source_id": "BOE-A-1978-31229#a110",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1270,
+    "status": "sin-elaborar",
+    "filename": "1270-articulo-110.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1270-articulo-110"
+  },
+  {
+    "id": "doc-000147",
+    "source_id": "BOE-A-1978-31229#a111",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1280,
+    "status": "sin-elaborar",
+    "filename": "1280-articulo-111.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1280-articulo-111"
+  },
+  {
+    "id": "doc-000148",
+    "source_id": "BOE-A-1978-31229#a112",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1290,
+    "status": "sin-elaborar",
+    "filename": "1290-articulo-112.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1290-articulo-112"
+  },
+  {
+    "id": "doc-000149",
+    "source_id": "BOE-A-1978-31229#a113",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1300,
+    "status": "sin-elaborar",
+    "filename": "1300-articulo-113.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1300-articulo-113"
+  },
+  {
+    "id": "doc-000150",
+    "source_id": "BOE-A-1978-31229#a114",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1310,
+    "status": "sin-elaborar",
+    "filename": "1310-articulo-114.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1310-articulo-114"
+  },
+  {
+    "id": "doc-000151",
+    "source_id": "BOE-A-1978-31229#a115",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1320,
+    "status": "sin-elaborar",
+    "filename": "1320-articulo-115.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1320-articulo-115"
+  },
+  {
+    "id": "doc-000152",
+    "source_id": "BOE-A-1978-31229#a116",
+    "source_version": "19781229",
+    "parent_id": "doc-000143",
+    "order": 1330,
+    "status": "sin-elaborar",
+    "filename": "1330-articulo-116.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1330-articulo-116"
+  },
+  {
+    "id": "doc-000153",
+    "source_id": "BOE-A-1978-31229#tvi",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1340,
+    "status": "estructura",
+    "filename": "1340-titulo-vi-del-poder-judicial.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1340-titulo-vi-del-poder-judicial"
+  },
+  {
+    "id": "doc-000154",
+    "source_id": "BOE-A-1978-31229#a117",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1350,
+    "status": "sin-elaborar",
+    "filename": "1350-articulo-117.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1350-articulo-117"
+  },
+  {
+    "id": "doc-000155",
+    "source_id": "BOE-A-1978-31229#a118",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1360,
+    "status": "sin-elaborar",
+    "filename": "1360-articulo-118.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1360-articulo-118"
+  },
+  {
+    "id": "doc-000156",
+    "source_id": "BOE-A-1978-31229#a119",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1370,
+    "status": "sin-elaborar",
+    "filename": "1370-articulo-119.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1370-articulo-119"
+  },
+  {
+    "id": "doc-000157",
+    "source_id": "BOE-A-1978-31229#a120",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1380,
+    "status": "sin-elaborar",
+    "filename": "1380-articulo-120.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1380-articulo-120"
+  },
+  {
+    "id": "doc-000158",
+    "source_id": "BOE-A-1978-31229#a121",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1390,
+    "status": "sin-elaborar",
+    "filename": "1390-articulo-121.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1390-articulo-121"
+  },
+  {
+    "id": "doc-000159",
+    "source_id": "BOE-A-1978-31229#a122",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1400,
+    "status": "sin-elaborar",
+    "filename": "1400-articulo-122.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1400-articulo-122"
+  },
+  {
+    "id": "doc-000160",
+    "source_id": "BOE-A-1978-31229#a123",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1410,
+    "status": "sin-elaborar",
+    "filename": "1410-articulo-123.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1410-articulo-123"
+  },
+  {
+    "id": "doc-000161",
+    "source_id": "BOE-A-1978-31229#a124",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1420,
+    "status": "sin-elaborar",
+    "filename": "1420-articulo-124.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1420-articulo-124"
+  },
+  {
+    "id": "doc-000162",
+    "source_id": "BOE-A-1978-31229#a125",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1430,
+    "status": "sin-elaborar",
+    "filename": "1430-articulo-125.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1430-articulo-125"
+  },
+  {
+    "id": "doc-000163",
+    "source_id": "BOE-A-1978-31229#a126",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1440,
+    "status": "sin-elaborar",
+    "filename": "1440-articulo-126.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1440-articulo-126"
+  },
+  {
+    "id": "doc-000164",
+    "source_id": "BOE-A-1978-31229#a127",
+    "source_version": "19781229",
+    "parent_id": "doc-000153",
+    "order": 1450,
+    "status": "sin-elaborar",
+    "filename": "1450-articulo-127.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1450-articulo-127"
+  },
+  {
+    "id": "doc-000165",
+    "source_id": "BOE-A-1978-31229#tvii",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1460,
+    "status": "estructura",
+    "filename": "1460-titulo-vii-economia-y-hacienda.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1460-titulo-vii-economia-y-hacienda"
+  },
+  {
+    "id": "doc-000166",
+    "source_id": "BOE-A-1978-31229#a128",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1470,
+    "status": "sin-elaborar",
+    "filename": "1470-articulo-128.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1470-articulo-128"
+  },
+  {
+    "id": "doc-000167",
+    "source_id": "BOE-A-1978-31229#a129",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1480,
+    "status": "sin-elaborar",
+    "filename": "1480-articulo-129.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1480-articulo-129"
+  },
+  {
+    "id": "doc-000168",
+    "source_id": "BOE-A-1978-31229#a130",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1490,
+    "status": "sin-elaborar",
+    "filename": "1490-articulo-130.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1490-articulo-130"
+  },
+  {
+    "id": "doc-000169",
+    "source_id": "BOE-A-1978-31229#a131",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1500,
+    "status": "sin-elaborar",
+    "filename": "1500-articulo-131.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1500-articulo-131"
+  },
+  {
+    "id": "doc-000170",
+    "source_id": "BOE-A-1978-31229#a132",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1510,
+    "status": "sin-elaborar",
+    "filename": "1510-articulo-132.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1510-articulo-132"
+  },
+  {
+    "id": "doc-000171",
+    "source_id": "BOE-A-1978-31229#a133",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1520,
+    "status": "sin-elaborar",
+    "filename": "1520-articulo-133.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1520-articulo-133"
+  },
+  {
+    "id": "doc-000172",
+    "source_id": "BOE-A-1978-31229#a134",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1530,
+    "status": "sin-elaborar",
+    "filename": "1530-articulo-134.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1530-articulo-134"
+  },
+  {
+    "id": "doc-000173",
+    "source_id": "BOE-A-1978-31229#a135",
+    "source_version": "20110927",
+    "parent_id": "doc-000165",
+    "order": 1540,
+    "status": "sin-elaborar",
+    "filename": "1540-articulo-135.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1540-articulo-135"
+  },
+  {
+    "id": "doc-000174",
+    "source_id": "BOE-A-1978-31229#a136",
+    "source_version": "19781229",
+    "parent_id": "doc-000165",
+    "order": 1550,
+    "status": "sin-elaborar",
+    "filename": "1550-articulo-136.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1550-articulo-136"
+  },
+  {
+    "id": "doc-000175",
+    "source_id": "BOE-A-1978-31229#tviii",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1560,
+    "status": "estructura",
+    "filename": "1560-titulo-viii-de-la-organizacion-territorial-del-estado.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1560-titulo-viii-de-la-organizacion-territorial-del-estado"
+  },
+  {
+    "id": "doc-000176",
+    "source_id": "BOE-A-1978-31229#cprimero-3",
+    "source_version": "19781229",
+    "parent_id": "doc-000175",
+    "order": 1570,
+    "status": "estructura",
+    "filename": "1570-capitulo-primero-principios-generales.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1570-capitulo-primero-principios-generales"
+  },
+  {
+    "id": "doc-000177",
+    "source_id": "BOE-A-1978-31229#a137",
+    "source_version": "19781229",
+    "parent_id": "doc-000176",
+    "order": 1580,
+    "status": "sin-elaborar",
+    "filename": "1580-articulo-137.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1580-articulo-137"
+  },
+  {
+    "id": "doc-000178",
+    "source_id": "BOE-A-1978-31229#a138",
+    "source_version": "19781229",
+    "parent_id": "doc-000176",
+    "order": 1590,
+    "status": "sin-elaborar",
+    "filename": "1590-articulo-138.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1590-articulo-138"
+  },
+  {
+    "id": "doc-000179",
+    "source_id": "BOE-A-1978-31229#a139",
+    "source_version": "19781229",
+    "parent_id": "doc-000176",
+    "order": 1600,
+    "status": "sin-elaborar",
+    "filename": "1600-articulo-139.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1600-articulo-139"
+  },
+  {
+    "id": "doc-000180",
+    "source_id": "BOE-A-1978-31229#csegundo-3",
+    "source_version": "19781229",
+    "parent_id": "doc-000175",
+    "order": 1610,
+    "status": "estructura",
+    "filename": "1610-capitulo-segundo-de-la-administracion-local.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1610-capitulo-segundo-de-la-administracion-local"
+  },
+  {
+    "id": "doc-000181",
+    "source_id": "BOE-A-1978-31229#a140",
+    "source_version": "19781229",
+    "parent_id": "doc-000180",
+    "order": 1620,
+    "status": "sin-elaborar",
+    "filename": "1620-articulo-140.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1620-articulo-140"
+  },
+  {
+    "id": "doc-000182",
+    "source_id": "BOE-A-1978-31229#a141",
+    "source_version": "19781229",
+    "parent_id": "doc-000180",
+    "order": 1630,
+    "status": "sin-elaborar",
+    "filename": "1630-articulo-141.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1630-articulo-141"
+  },
+  {
+    "id": "doc-000183",
+    "source_id": "BOE-A-1978-31229#a142",
+    "source_version": "19781229",
+    "parent_id": "doc-000180",
+    "order": 1640,
+    "status": "sin-elaborar",
+    "filename": "1640-articulo-142.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1640-articulo-142"
+  },
+  {
+    "id": "doc-000184",
+    "source_id": "BOE-A-1978-31229#ctercero-3",
+    "source_version": "19781229",
+    "parent_id": "doc-000175",
+    "order": 1650,
+    "status": "estructura",
+    "filename": "1650-capitulo-tercero-de-las-comunidades-autonomas.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1650-capitulo-tercero-de-las-comunidades-autonomas"
+  },
+  {
+    "id": "doc-000185",
+    "source_id": "BOE-A-1978-31229#a143",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1660,
+    "status": "sin-elaborar",
+    "filename": "1660-articulo-143.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1660-articulo-143"
+  },
+  {
+    "id": "doc-000186",
+    "source_id": "BOE-A-1978-31229#a144",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1670,
+    "status": "sin-elaborar",
+    "filename": "1670-articulo-144.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1670-articulo-144"
+  },
+  {
+    "id": "doc-000187",
+    "source_id": "BOE-A-1978-31229#a145",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1680,
+    "status": "sin-elaborar",
+    "filename": "1680-articulo-145.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1680-articulo-145"
+  },
+  {
+    "id": "doc-000188",
+    "source_id": "BOE-A-1978-31229#a146",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1690,
+    "status": "sin-elaborar",
+    "filename": "1690-articulo-146.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1690-articulo-146"
+  },
+  {
+    "id": "doc-000189",
+    "source_id": "BOE-A-1978-31229#a147",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1700,
+    "status": "sin-elaborar",
+    "filename": "1700-articulo-147.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1700-articulo-147"
+  },
+  {
+    "id": "doc-000190",
+    "source_id": "BOE-A-1978-31229#a148",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1710,
+    "status": "sin-elaborar",
+    "filename": "1710-articulo-148.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1710-articulo-148"
+  },
+  {
+    "id": "doc-000191",
+    "source_id": "BOE-A-1978-31229#a149",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1720,
+    "status": "sin-elaborar",
+    "filename": "1720-articulo-149.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1720-articulo-149"
+  },
+  {
+    "id": "doc-000192",
+    "source_id": "BOE-A-1978-31229#a150",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1730,
+    "status": "sin-elaborar",
+    "filename": "1730-articulo-150.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1730-articulo-150"
+  },
+  {
+    "id": "doc-000193",
+    "source_id": "BOE-A-1978-31229#a151",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1740,
+    "status": "sin-elaborar",
+    "filename": "1740-articulo-151.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1740-articulo-151"
+  },
+  {
+    "id": "doc-000194",
+    "source_id": "BOE-A-1978-31229#a152",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1750,
+    "status": "sin-elaborar",
+    "filename": "1750-articulo-152.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1750-articulo-152"
+  },
+  {
+    "id": "doc-000195",
+    "source_id": "BOE-A-1978-31229#a153",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1760,
+    "status": "sin-elaborar",
+    "filename": "1760-articulo-153.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1760-articulo-153"
+  },
+  {
+    "id": "doc-000196",
+    "source_id": "BOE-A-1978-31229#a154",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1770,
+    "status": "sin-elaborar",
+    "filename": "1770-articulo-154.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1770-articulo-154"
+  },
+  {
+    "id": "doc-000197",
+    "source_id": "BOE-A-1978-31229#a155",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1780,
+    "status": "sin-elaborar",
+    "filename": "1780-articulo-155.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1780-articulo-155"
+  },
+  {
+    "id": "doc-000198",
+    "source_id": "BOE-A-1978-31229#a156",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1790,
+    "status": "sin-elaborar",
+    "filename": "1790-articulo-156.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1790-articulo-156"
+  },
+  {
+    "id": "doc-000199",
+    "source_id": "BOE-A-1978-31229#a157",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1800,
+    "status": "sin-elaborar",
+    "filename": "1800-articulo-157.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1800-articulo-157"
+  },
+  {
+    "id": "doc-000200",
+    "source_id": "BOE-A-1978-31229#a158",
+    "source_version": "19781229",
+    "parent_id": "doc-000184",
+    "order": 1810,
+    "status": "sin-elaborar",
+    "filename": "1810-articulo-158.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1810-articulo-158"
+  },
+  {
+    "id": "doc-000201",
+    "source_id": "BOE-A-1978-31229#tix",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1820,
+    "status": "estructura",
+    "filename": "1820-titulo-ix-del-tribunal-constitucional.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1820-titulo-ix-del-tribunal-constitucional"
+  },
+  {
+    "id": "doc-000202",
+    "source_id": "BOE-A-1978-31229#a159",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1830,
+    "status": "sin-elaborar",
+    "filename": "1830-articulo-159.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1830-articulo-159"
+  },
+  {
+    "id": "doc-000203",
+    "source_id": "BOE-A-1978-31229#a160",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1840,
+    "status": "sin-elaborar",
+    "filename": "1840-articulo-160.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1840-articulo-160"
+  },
+  {
+    "id": "doc-000204",
+    "source_id": "BOE-A-1978-31229#a161",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1850,
+    "status": "sin-elaborar",
+    "filename": "1850-articulo-161.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1850-articulo-161"
+  },
+  {
+    "id": "doc-000205",
+    "source_id": "BOE-A-1978-31229#a162",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1860,
+    "status": "sin-elaborar",
+    "filename": "1860-articulo-162.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1860-articulo-162"
+  },
+  {
+    "id": "doc-000206",
+    "source_id": "BOE-A-1978-31229#a163",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1870,
+    "status": "sin-elaborar",
+    "filename": "1870-articulo-163.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1870-articulo-163"
+  },
+  {
+    "id": "doc-000207",
+    "source_id": "BOE-A-1978-31229#a164",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1880,
+    "status": "sin-elaborar",
+    "filename": "1880-articulo-164.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1880-articulo-164"
+  },
+  {
+    "id": "doc-000208",
+    "source_id": "BOE-A-1978-31229#a165",
+    "source_version": "19781229",
+    "parent_id": "doc-000201",
+    "order": 1890,
+    "status": "sin-elaborar",
+    "filename": "1890-articulo-165.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1890-articulo-165"
+  },
+  {
+    "id": "doc-000209",
+    "source_id": "BOE-A-1978-31229#tx",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1900,
+    "status": "estructura",
+    "filename": "1900-titulo-x-de-la-reforma-constitucional.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1900-titulo-x-de-la-reforma-constitucional"
+  },
+  {
+    "id": "doc-000210",
+    "source_id": "BOE-A-1978-31229#a166",
+    "source_version": "19781229",
+    "parent_id": "doc-000209",
+    "order": 1910,
+    "status": "sin-elaborar",
+    "filename": "1910-articulo-166.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1910-articulo-166"
+  },
+  {
+    "id": "doc-000211",
+    "source_id": "BOE-A-1978-31229#a167",
+    "source_version": "19781229",
+    "parent_id": "doc-000209",
+    "order": 1920,
+    "status": "sin-elaborar",
+    "filename": "1920-articulo-167.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1920-articulo-167"
+  },
+  {
+    "id": "doc-000212",
+    "source_id": "BOE-A-1978-31229#a168",
+    "source_version": "19781229",
+    "parent_id": "doc-000209",
+    "order": 1930,
+    "status": "sin-elaborar",
+    "filename": "1930-articulo-168.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1930-articulo-168"
+  },
+  {
+    "id": "doc-000213",
+    "source_id": "BOE-A-1978-31229#a169",
+    "source_version": "19781229",
+    "parent_id": "doc-000209",
+    "order": 1940,
+    "status": "sin-elaborar",
+    "filename": "1940-articulo-169.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1940-articulo-169"
+  },
+  {
+    "id": "doc-000214",
+    "source_id": "BOE-A-1978-31229#primera",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1950,
+    "status": "estructura",
+    "filename": "1950-disposicion-adicional-primera.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1950-disposicion-adicional-primera"
+  },
+  {
+    "id": "doc-000215",
+    "source_id": "BOE-A-1978-31229#segunda",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1960,
+    "status": "estructura",
+    "filename": "1960-disposicion-adicional-segunda.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1960-disposicion-adicional-segunda"
+  },
+  {
+    "id": "doc-000216",
+    "source_id": "BOE-A-1978-31229#tercera",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1970,
+    "status": "estructura",
+    "filename": "1970-disposicion-adicional-tercera.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1970-disposicion-adicional-tercera"
+  },
+  {
+    "id": "doc-000217",
+    "source_id": "BOE-A-1978-31229#cuarta",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1980,
+    "status": "estructura",
+    "filename": "1980-disposicion-adicional-cuarta.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1980-disposicion-adicional-cuarta"
+  },
+  {
+    "id": "doc-000218",
+    "source_id": "BOE-A-1978-31229#primera-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 1990,
+    "status": "estructura",
+    "filename": "1990-disposicion-transitoria-primera.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/1990-disposicion-transitoria-primera"
+  },
+  {
+    "id": "doc-000219",
+    "source_id": "BOE-A-1978-31229#segunda-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2000,
+    "status": "estructura",
+    "filename": "2000-disposicion-transitoria-segunda.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2000-disposicion-transitoria-segunda"
+  },
+  {
+    "id": "doc-000220",
+    "source_id": "BOE-A-1978-31229#tercera-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2010,
+    "status": "estructura",
+    "filename": "2010-disposicion-transitoria-tercera.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2010-disposicion-transitoria-tercera"
+  },
+  {
+    "id": "doc-000221",
+    "source_id": "BOE-A-1978-31229#cuarta-2",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2020,
+    "status": "estructura",
+    "filename": "2020-disposicion-transitoria-cuarta.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2020-disposicion-transitoria-cuarta"
+  },
+  {
+    "id": "doc-000222",
+    "source_id": "BOE-A-1978-31229#quinta",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2030,
+    "status": "estructura",
+    "filename": "2030-disposicion-transitoria-quinta.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2030-disposicion-transitoria-quinta"
+  },
+  {
+    "id": "doc-000223",
+    "source_id": "BOE-A-1978-31229#sexta",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2040,
+    "status": "estructura",
+    "filename": "2040-disposicion-transitoria-sexta.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2040-disposicion-transitoria-sexta"
+  },
+  {
+    "id": "doc-000224",
+    "source_id": "BOE-A-1978-31229#septima",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2050,
+    "status": "estructura",
+    "filename": "2050-disposicion-transitoria-septima.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2050-disposicion-transitoria-septima"
+  },
+  {
+    "id": "doc-000225",
+    "source_id": "BOE-A-1978-31229#octava",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2060,
+    "status": "estructura",
+    "filename": "2060-disposicion-transitoria-octava.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2060-disposicion-transitoria-octava"
+  },
+  {
+    "id": "doc-000226",
+    "source_id": "BOE-A-1978-31229#novena",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2070,
+    "status": "estructura",
+    "filename": "2070-disposicion-transitoria-novena.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2070-disposicion-transitoria-novena"
+  },
+  {
+    "id": "doc-000227",
+    "source_id": "BOE-A-1978-31229#dd",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2080,
+    "status": "estructura",
+    "filename": "2080-disposicion-derogatoria.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2080-disposicion-derogatoria"
+  },
+  {
+    "id": "doc-000228",
+    "source_id": "BOE-A-1978-31229#df",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2090,
+    "status": "estructura",
+    "filename": "2090-disposicion-final.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2090-disposicion-final"
+  },
+  {
+    "id": "doc-000229",
+    "source_id": "BOE-A-1978-31229#firma",
+    "source_version": "19781229",
+    "parent_id": "doc-000019",
+    "order": 2100,
+    "status": "estructura",
+    "filename": "2100-sancion-y-firma.md",
+    "slug": "fuentes/legislacion/000_constitucion-1978/2100-sancion-y-firma"
+  }
+]

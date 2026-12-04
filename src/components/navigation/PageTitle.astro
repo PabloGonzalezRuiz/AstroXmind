@@ -5,7 +5,8 @@ import { annotateText } from '../../lib/study-annotations.mjs';
 import { historyTitleAnnotations } from '../../lib/history-study-annotations.mjs';
 ---
 <Breadcrumbs />
-{Astro.locals.documentNavigation?.current.id === 'doc-000013' ? <h1 id="_top" set:html={annotateText(Astro.locals.starlightRoute.entry.data.title, historyTitleAnnotations)} /> : <DefaultPageTitle />}
+{Astro.locals.documentNavigation?.current.id === 'doc-000013' ? <h1 id="_top" set:html={annotateText(Astro.locals.starlightRoute.entry.data.title, historyTitleAnnotations)} /> : Astro.url.pathname.includes('/fuentes/legislacion/') ? <h1 id="_top" class="legislation-title">{Astro.locals.starlightRoute.entry.data.title}</h1> : <DefaultPageTitle />}
 <style>
   h1 { margin-top: 1rem; font-size: var(--sl-text-h1); line-height: var(--sl-line-height-headings); font-weight: 600; color: var(--sl-color-white); }
+  .legislation-title { background: #080808; color: #fff; padding: .8rem 1rem; border-radius: .25rem; }
 </style>

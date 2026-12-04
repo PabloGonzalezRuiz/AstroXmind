@@ -4,10 +4,15 @@ import type { NavigationIndex } from '../../lib/navigation/types';
 interface Props { index: NavigationIndex; id: string; currentId: string; }
 const { index, id, currentId } = Astro.props;
 const node = index.nodes[id];
+// Las fuentes extensas no saturan el árbol de otras secciones de la wiki.
+// Al abrir Fuentes, se despliega su jerarquía íntegra.
+const current = index.nodes[currentId];
+const isSources = /\/fuentes\/$/.test(node.url);
+const showChildren = !isSources || current.id === id || current.ancestors.includes(id);
 ---
 <li>
   <a href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a>
-  {node.children.length > 0 && <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>}
+  {showChildren && node.children.length > 0 && <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>}
 </li>
 <style>
   li { list-style: none; margin-block: .25rem; }

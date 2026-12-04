@@ -20,7 +20,10 @@ for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()
  assert.equal(breadcrumbs.querySelector('[aria-current="page"] .navigation-title').text,context.current.title);
  assert.equal(breadcrumbs.querySelector('.parent')?.getAttribute('href')??null,context.parent?.url??null);
  const tree=page.querySelector('nav[aria-label="Árbol de documentos"]');
- assert.deepEqual(links(tree),index.traversal.map(key=>index.nodes[key].url));
+ const sources=Object.values(index.nodes).find(node=>/\/fuentes\/$/.test(node.url));
+ const showSources=!sources || id===sources.id || context.current.ancestors.includes(sources.id);
+ const visible=index.traversal.filter(key=>showSources || !index.nodes[key].ancestors.includes(sources.id));
+ assert.deepEqual(links(tree),visible.map(key=>index.nodes[key].url));
  assert.equal(tree.querySelectorAll('[aria-current="page"]').length,1);
  assert.equal(tree.querySelector('[aria-current="page"]').getAttribute('href'),context.current.url);
  for(const anchor of tree.querySelectorAll('a')){
@@ -52,6 +55,26 @@ test('404 has no misleading document context',()=>{
  const page=parse(readFileSync(new URL('../dist/404.html',import.meta.url),'utf8'));
  assert.equal(page.querySelector('nav[aria-label="Ruta de ubicación"]'),null);
  assert.equal(page.querySelector('nav[aria-label="Recorrido de lectura"]'),null);
+});
+
+test('Constitución: cada nodo tiene página propia y el recorrido cruza capítulos en orden legal',()=>{
+ const manifest=JSON.parse(readFileSync(new URL('../docs/constitucion-fuente-manifest.json',import.meta.url),'utf8'));
+ assert.equal(manifest.length,211);
+ const bySource=new Map(manifest.map(r=>[r.source_id,r]));
+ const id=key=>bySource.get('BOE-A-1978-31229'+(key?'#'+key:'')).id;
+ assert.equal(getNavigationContext(index,id('a13')).next.id,id('csegundo'));
+ assert.equal(getNavigationContext(index,id('csegundo')).next.id,id('a14'));
+ assert.equal(getNavigationContext(index,id('a80')).next.id,id('csegundo-2'));
+ assert.equal(getNavigationContext(index,id('csegundo-2')).next.id,id('a81'));
+ assert.equal(getNavigationContext(index,id('firma')).next,null);
+ assert.deepEqual(manifest.filter(r=>r.status==='tabla-origen').length,61);
+ assert.deepEqual(manifest.filter(r=>r.status==='arbol-origen').length,7);
+ assert.deepEqual(manifest.filter(r=>r.status==='sin-elaborar').length,101);
+ for(const article of manifest.filter(r=>/^BOE-A-1978-31229#a\d+$/.test(r.source_id))){
+  const page=readPage(index.nodes[article.id].url);
+  assert.ok(page.querySelector('h1.legislation-title'));
+  assert.equal(Boolean(page.querySelector('astro-xmind-tree-table')),article.status!=='sin-elaborar');
+ }
 });
 
 test('Matrix links projected slots by key, preserves literal values and known style literals',()=>{

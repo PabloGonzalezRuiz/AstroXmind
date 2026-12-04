@@ -1,0 +1,10 @@
+---
+navigation:
+  id: doc-000219
+  parent: doc-000019
+  order: 2000
+title: "Disposición transitoria segunda"
+slug: fuentes/legislacion/000_constitucion-1978/2000-disposicion-transitoria-segunda
+---
+
+Los territorios que en el pasado hubiesen plebiscitado afirmativamente proyectos de Estatuto de autonomía y cuenten, al tiempo de promulgarse esta Constitución, con regímenes provisionales de autonomía podrán proceder inmediatamente en la forma que se prevé en el apartado 2 del artículo 148, cuando así lo acordaren, por mayoría absoluta, sus órganos preautonómicos colegiados superiores, comunicándolo al Gobierno. El proyecto de Estatuto será elaborado de acuerdo con lo establecido en el artículo 151, número 2, a convocatoria del órgano colegiado preautonómico.

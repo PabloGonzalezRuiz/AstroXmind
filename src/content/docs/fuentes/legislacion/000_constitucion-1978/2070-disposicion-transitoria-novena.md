@@ -1,0 +1,10 @@
+---
+navigation:
+  id: doc-000226
+  parent: doc-000019
+  order: 2070
+title: "Disposición transitoria novena"
+slug: fuentes/legislacion/000_constitucion-1978/2070-disposicion-transitoria-novena
+---
+
+A los tres años de la elección por vez primera de los miembros del Tribunal Constitucional se procederá por sorteo para la designación de un grupo de cuatro miembros de la misma procedencia electiva que haya de cesar y renovarse. A estos solos efectos se entenderán agrupados como miembros de la misma procedencia a los dos designados a propuesta del Gobierno y a los dos que proceden de la formulada por el Consejo General del Poder Judicial. Del mismo modo se procederá transcurridos otros tres años entre los dos grupos no afectados por el sorteo anterior. A partir de entonces se estará a lo establecido en el número 3 del artículo 159.

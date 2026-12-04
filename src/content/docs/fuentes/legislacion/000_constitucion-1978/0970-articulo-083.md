@@ -1,0 +1,25 @@
+---
+navigation:
+  id: doc-000116
+  parent: doc-000113
+  order: 970
+title: "⚪ Artículo 83"
+slug: fuentes/legislacion/000_constitucion-1978/0970-articulo-083
+---
+
+⚪ **Sin elaboración detectada.** Texto normativo; no indica exclusión del programa.
+
+## Texto legal consolidado (BOE)
+
+Las leyes de bases no podrán en ningún caso:
+
+a) Autorizar la modificación de la propia ley de bases.
+
+b) Facultar para dictar normas con carácter retroactivo.
+
+## Elaboración de estudio
+
+<!-- Pendiente; no equivale a contenido fuera de temario. -->
+
+
+[Texto oficial del BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83). Versión: 19781229.

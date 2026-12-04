@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.2 · Primera wiki de la Constitución · 04-12-2026
+
+Piloto autorizado para publicar: Fuentes / Legislación / 000_constitucion-1978, 211 documentos (169 artículos) y dos índices superiores. Identidades legales permanentes y editoriales en manifiesto, nombres autoordenables y jerarquía oficial. 61 artículos con TreeTable nativa (verde), 7 con árbol nativo adaptado a TreeTable (amarillo), 101 con texto BOE sin elaboración detectada (blanco). No equivalen a porcentajes de revisión ni cobertura de una convocatoria. Los 68 artículos importados aparecen como TreeTable de estudio, separados del literal jurídico; el resto como Markdown. Títulos legislativos negro/blanco. No publicar originales XMind/SVG ni preguntas privadas; la proyección editorial de esta fuente sí fue autorizada.
+
+Recorrido por defecto de cada norma: preorden de su árbol, incluidos encabezados. Anterior y Siguiente no salen de la norma; subir sigue disponible. El contexto alternativo de convocatoria todavía requiere implementar las relaciones explícitas. La conversión didáctica de los artículos pendientes y adaptación fina de estilos se aplazan hasta revisión visual. La rama Fuentes no se expande automáticamente al navegar otras secciones de la wiki.
+
 ## SOURCE-NAV-01.1 · Fuente compartida y granularidad legislativa · 04-12-2026
 
 Precisión que sustituye la ubicación inicial de Fuentes: raíz común de AstroXmind independiente de cualquier convocatoria; las convocatorias enlazan a ella. Cada norma tiene entidad permanente y su propia carpeta. Markdown fragmentado como contenido principal; XMind como intercambio. Crear un documento incluso para encabezados estructurales de título, capítulo y sección, así como preámbulo, artículos y disposiciones. Nombres autoordenables con prefijo de lectura espaciado (ceros a la izquierda), ID estable independiente del nombre, padre lógico y orden explícitos. Separar texto oficial de elaboración didáctica; no equiparar ausencia de elaboración con exclusión del programa ni presencia con completitud certificada. Propuestas de vinculación semiautomática revisables, sin imponer vínculos dudosos.
