@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.3 · Índices de contexto y numeración visible · 04-12-2026
+
+Pablo aprueba motor común con índices de recorridos separados por compendio/convocatoria y referencias a IDs estables: cada documento guarda su padre y orden naturales; los índices de contexto se mantienen sin duplicar cabeceras ni obligar a modificar todos los artículos cuando cambia una convocatoria. En navegación contextual mostrar las alternativas «Siguiente en el temario» y «Siguiente en la Constitución», manteniendo el origen del recorrido activo; generar Anterior/Siguiente desde el índice, no almacenarlos como punteros redundantes. Aún pendiente de implementación multicontexto.
+
+Preferencia visual: en Fuentes no mostrar la numeración jerárquica editorial de la wiki (p. ej. 6.1.1.1 Preámbulo). Mostrar los nombres originales, conservar sus números legales y los prefijos de archivo, y mantener orden e identidades internas intactos. Aplicar a árbol, migas, controles y exportaciones de rama.
+
 ## SOURCE-NAV-01.2 · Primera wiki de la Constitución · 04-12-2026
 
 Piloto autorizado para publicar: Fuentes / Legislación / 000_constitucion-1978, 211 documentos (169 artículos) y dos índices superiores. Identidades legales permanentes y editoriales en manifiesto, nombres autoordenables y jerarquía oficial. 61 artículos con TreeTable nativa (verde), 7 con árbol nativo adaptado a TreeTable (amarillo), 101 con texto BOE sin elaboración detectada (blanco). No equivalen a porcentajes de revisión ni cobertura de una convocatoria. Los 68 artículos importados aparecen como TreeTable de estudio, separados del literal jurídico; el resto como Markdown. Títulos legislativos negro/blanco. No publicar originales XMind/SVG ni preguntas privadas; la proyección editorial de esta fuente sí fue autorizada.

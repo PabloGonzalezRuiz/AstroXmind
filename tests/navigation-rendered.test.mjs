@@ -47,7 +47,7 @@ for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()
   assert.equal(label.querySelector('.navigation-title').text,node.title);
   assert.equal(label.getAttribute('data-navigation-number')??null,node.numberLabel);
   assert.equal(Boolean(label.querySelector('.navigation-pending')),node.pendingOrder);
-  assert.equal(label.querySelector('.navigation-number')?.text.trim()??null,node.numberLabel===null?null:node.numberLabel+'.');
+  assert.equal(label.querySelector('.navigation-number')?.text.trim()??null,/\/fuentes\//.test(node.url)||node.numberLabel===null?null:node.numberLabel+'.');
  }
 });
 

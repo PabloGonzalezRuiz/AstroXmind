@@ -1,10 +1,12 @@
 ---
 import type { NavigationNode } from '../../lib/navigation/types';
+import { visibleNumberLabel } from '../../lib/navigation/index.mjs';
 interface Props { node: NavigationNode; }
 const { node } = Astro.props;
+const number = visibleNumberLabel(node);
 ---
 <span class="navigation-label" data-navigation-id={node.id} data-navigation-number={node.numberLabel ?? undefined} data-navigation-pending={node.pendingOrder ? 'true' : undefined}>
-  {node.numberLabel !== null && <span class="navigation-number">{node.numberLabel}. </span>}
+  {number !== null && <span class="navigation-number">{number}. </span>}
   <span class="navigation-title">{node.title}</span>
   {node.pendingOrder && <small class="navigation-pending"> Pendiente de ordenar</small>}
 </span>

@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { extname } from 'node:path';
 import { parse } from 'node-html-parser';
+import { visibleNumberLabel } from '../src/lib/navigation/index.mjs';
 
 const mime = new Map([
   ['.png', 'image/png'], ['.jpg', 'image/jpeg'], ['.jpeg', 'image/jpeg'],
@@ -16,7 +17,8 @@ function escapeHtml(value) {
 }
 
 function readableName(node) {
-  return escapeHtml(node.numberLabel ? `${node.numberLabel}. ${node.title}` : node.title);
+  const number = visibleNumberLabel(node);
+  return escapeHtml(number ? `${number}. ${node.title}` : node.title);
 }
 
 function extractPage(html) {

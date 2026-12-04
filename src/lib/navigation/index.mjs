@@ -1,5 +1,9 @@
 /** Navigation identity is editorial metadata, never inferred from folders or URLs. */
 export const NAVIGATION_ID_PATTERN = /^doc-[0-9]{6}$/;
+/** Fuentes tiene numeración propia del contenido; el orden editorial no se imprime. */
+export function visibleNumberLabel(node) {
+  return /\/fuentes\//.test(node.url) ? null : node.numberLabel;
+}
 const fail = message => { throw new Error(`Navegación: ${message}`); };
 
 /** Explicit YAML timestamp, with milliseconds and timezone; no filesystem/Git defaults. */
