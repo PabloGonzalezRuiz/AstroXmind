@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { JSDOM } from 'jsdom';
+import { parse } from 'node-html-parser';
 import { installWikiEditor, renderEditorMarkdown, positionPageActions } from '../src/lib/wiki-editor.mjs';
 import { createMdxPreview, splitEditorMdx } from '../src/lib/wiki-editor-mdx.mjs';
 import { annotateMarkdown, interpolateScroll } from '../src/lib/wiki-editor-sync.mjs';
@@ -600,17 +601,16 @@ test('every rendered document has exactly one page editor with the actual comple
   const index = JSON.parse(readFileSync(new URL('../dist/navigation.json', import.meta.url), 'utf8'));
   for (const id of index.traversal) {
     const route = index.nodes[id].url.replace('/AstroXmind/', '').replace(/\/$/, '');
-    const dom = new JSDOM(renderPage(route), { url: `https://example.test${index.nodes[id].url}` });
-    try {
-      const roots = dom.window.document.querySelectorAll('[data-wiki-editor]');
-      assert.equal(roots.length, 1, id);
-      const root = roots[0];
-      assert.equal(root.dataset.documentId, id);
-      const original = readFileSync(new URL(`../${root.dataset.sourcePath}`, import.meta.url), 'utf8');
-      assert.equal(root.querySelector('textarea').value, original.replace(/\r\n/g, '\n'));
-      assert.doesNotThrow(() => validatePageSource(original, id));
-      assert.equal(root.querySelector('[data-editor-workspace]').hasAttribute('open'), false);
-    } finally { dom.window.close(); }
+    // Comprobación estática de todas las páginas; evita crear centenares de
+    // ventanas JSDOM para una prueba que no ejecuta comportamiento del navegador.
+    const roots = parse(renderPage(route)).querySelectorAll('[data-wiki-editor]');
+    assert.equal(roots.length, 1, id);
+    const root = roots[0];
+    assert.equal(root.getAttribute('data-document-id'), id);
+    const original = readFileSync(new URL(`../${root.getAttribute('data-source-path')}`, import.meta.url), 'utf8');
+    assert.equal(root.querySelector('textarea').text, original.replace(/\r\n/g, '\n'));
+    assert.doesNotThrow(() => validatePageSource(original, id));
+    assert.equal(root.querySelector('[data-editor-workspace]').hasAttribute('open'), false);
   }
 });
 
