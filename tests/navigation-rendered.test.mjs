@@ -38,6 +38,7 @@ for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()
  assert.equal(page.querySelector('[data-document-footer] [rel="up"]')?.getAttribute('href')??null,context.parent?.url??null);
  const footer=page.querySelector('[data-document-footer]');
  const reading=footer?.querySelector('nav[aria-label="Recorrido de lectura"]');
+ if(reading) assert.equal(footer.querySelector('[data-document-navigator]')?.firstElementChild,reading);
  assert.equal(reading?.querySelector('[rel="prev"]')?.getAttribute('href')??null,context.previous?.url??null);
  assert.equal(reading?.querySelector('[rel="next"]')?.getAttribute('href')??null,context.next?.url??null);
  // Exactly one contextual region per document, including the splash home.

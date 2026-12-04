@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## SOURCE-NAV-01.5 · Acceso inmediato al recorrido · 04-12-2026
+
+Pablo solicita que Anterior y Siguiente aparezcan justo después del contenido, antes de ubicación, hermanos e hijos; especialmente importante en encabezados legislativos sin texto. Mantener el recorrido natural existente y el resto de controles debajo.
+
 ## SOURCE-NAV-01.4 · Identidad semántica real · 04-12-2026
 
 Por decisión expresa de Pablo, migrar ahora los identificadores internos reales de las 211 páginas de Constitución y los dos índices Fuentes/Legislación antes de que haya vínculos de convocatoria. No son alias: navigation.id, navigation.parent, manifiesto, referencias y registro de emisión usan los identificadores semánticos. Cada identificador indica la ubicación natural completa (no se usa para inferir la jerarquía). Ejemplos: Constitucion1978, Constitucion1978.Preambulo, Constitucion1978.TituloPreliminar.Articulo001, Constitucion1978.TituloI.CapituloII.Seccion1.Articulo024, Constitucion1978.TituloIV.Articulo099. El esquema conserva relaciones y orden explícitos. No modificar los IDs numéricos de otros proyectos ni reutilizar los retirados. Rutas públicas y orden no cambian.
