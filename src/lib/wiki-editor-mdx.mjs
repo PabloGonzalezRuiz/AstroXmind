@@ -1,6 +1,6 @@
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
 import { annotateMarkdown, markSourceRange } from './wiki-editor-sync.mjs';
-import { buildTreeTableRows, renderTreeTableHtml } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { buildTreeTableProfiles, renderTreeTableHtml } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { gfmFromMarkdown } from 'mdast-util-gfm';
 import { gfm } from 'micromark-extension-gfm';
@@ -101,15 +101,17 @@ export function treeNodeRanges(part) {
 function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
   if (part.unclosed) throw Error('TreeTable: falta la etiqueta de cierre </TreeTable>.');
   const props = treeProperties(part.opening);
-  const rows = buildTreeTableRows(renderMarkdown(part.markdown), props);
+  const { rows, alternate } = buildTreeTableProfiles(renderMarkdown(part.markdown), props);
   const template = doc.createElement('template');
-  template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`);
+  template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`, alternate);
   const element = template.content.firstElementChild;
   markSourceRange(element, part.start, part.end);
   // Map pre-order keys to exact list-item label ranges (not their descendants).
   for (const range of treeNodeRanges(part)) {
     const cell = element.querySelector(`[data-tree-key="${range.key}"]`);
     if (cell) markSourceRange(cell, range.start, range.end);
+    const alternateCell = element.querySelector('template[data-tree-alternate]')?.content.querySelector(`[data-tree-key="${range.key}"]`);
+    if (alternateCell) markSourceRange(alternateCell, range.start, range.end);
   }
   return element;
 }
