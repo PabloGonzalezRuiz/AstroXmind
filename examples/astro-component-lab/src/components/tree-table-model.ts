@@ -21,15 +21,18 @@ type HtmlNode = {
 type NodeRole = 'content' | 'descriptor' | 'heading';
 type ReadableMode = 'auto' | 'true' | 'false';
 type Numbering = { enabled?: boolean; tiered?: boolean; start?: number };
-type TreeNode = { role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
-type TableCell = { profile: 'classic' | 'study'; descriptorCase: 'original' | 'uppercase'; enumerationCase: 'original' | 'capitalize'; floating: boolean; numberingLayout: 'inline' | 'separate'; role: NodeRole; readable: boolean; referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
+type FoldMode = 'auto' | 'branch' | 'numbered';
+type TreeNode = { foldMode?: FoldMode; enumerated?: boolean; role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
+type TableCell = { foldMode: 'branch' | 'numbered'; enumerated: boolean; hiddenCount: number; profile: 'classic' | 'study'; descriptorCase: 'original' | 'uppercase'; enumerationCase: 'original' | 'capitalize'; floating: boolean; numberingLayout: 'inline' | 'separate'; role: NodeRole; readable: boolean; referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
 type NumberingMode = 'none' | 'siblings' | 'path';
-export interface Props { profile?: 'classic' | 'study'; descriptorCase?: 'auto' | 'original' | 'uppercase'; enumerationCase?: 'auto' | 'original' | 'capitalize'; floating?: 'auto' | 'true' | 'false'; numberingLayout?: 'inline' | 'separate'; numbering?: NumberingMode; collapsible?: boolean | 'true' | 'false'; folded?: boolean | 'true' | 'false'; levelClasses?: string }
+export interface Props { foldMode?: FoldMode; profile?: 'classic' | 'study'; descriptorCase?: 'auto' | 'original' | 'uppercase'; enumerationCase?: 'auto' | 'original' | 'capitalize'; floating?: 'auto' | 'true' | 'false'; numberingLayout?: 'inline' | 'separate'; numbering?: NumberingMode; collapsible?: boolean | 'true' | 'false'; folded?: boolean | 'true' | 'false'; levelClasses?: string }
 export type PropertyOrigin = { kind: 'node' | 'component' | 'level' | 'default' | 'counter'; key?: string; level?: number };
 export type NodeProperty = { value: string | boolean | number | null; origin: PropertyOrigin; explicit: boolean; effective: boolean; fallback?: { value: NodeProperty['value']; origin: PropertyOrigin } };
 export type NodeInspection = { key: string; parent: string; level: number; label: string; hasChildren: boolean; properties: Record<string, NodeProperty> };
 
 export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspection?: Map<string, NodeInspection>): TableCell[][] {
+  const foldMode = props.foldMode ?? 'auto';
+  if (!componentProperties.foldMode.values.includes(foldMode)) throw new Error('TreeTable: foldMode debe ser auto, branch o numbered.');
   const profile = props.profile ?? 'classic';
   const descriptorCase = props.descriptorCase ?? 'auto';
   const enumerationCase = props.enumerationCase ?? 'auto';
@@ -116,7 +119,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     return `<${tag}>${content}</${tag}>`;
   }
 
-  function extractAttributes(labelHtml: string): { role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
+  function extractAttributes(labelHtml: string): { foldMode?: FoldMode; role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
     // Only a trailing, plain-text annotation is metadata; inline code stays literal.
     const match = labelHtml.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
     if (!match) {
@@ -146,6 +149,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     if (options.numbering !== undefined && !nodeProperties.numbering.values.includes(options.numbering)) throw new Error('TreeTable: numbering de nodo debe ser arabic o none.');
     if (options.role !== undefined && !nodeProperties.role.values.includes(options.role)) throw new Error('TreeTable: role debe ser content, descriptor o heading.');
     if (options.readable !== undefined && !nodeProperties.readable.values.includes(options.readable)) throw new Error('TreeTable: readable debe ser auto, true o false.');
+    if (options.foldMode !== undefined && !nodeProperties.foldMode.values.includes(options.foldMode)) throw new Error('TreeTable: foldMode no válido.');
     const start = options.start === undefined ? undefined : Number(options.start);
     if (start !== undefined && (!startPattern.test(options.start) || !Number.isSafeInteger(start) || start < nodeProperties.start.constraints.minimum || start > nodeProperties.start.constraints.maximum)) {
       throw new Error('TreeTable: start de numeración debe ser un entero mayor que cero.');
@@ -154,6 +158,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       throw new Error('TreeTable: id debe tener formato ref-nombre, con letras minúsculas, números y guiones.');
     }
     return {
+      foldMode: options.foldMode as FoldMode | undefined,
       role: options.role as NodeRole | undefined,
       readable: options.readable as ReadableMode | undefined,
       referenceId: options.id,
@@ -187,9 +192,9 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         const message = error instanceof Error ? error.message : String(error);
         throw new Error(`${message} Nodo: «${context || '(sin texto)'}».`, { cause: error });
       }
-      const { labelHtml, role, readable, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
+      const { labelHtml, role, readable, foldMode: nodeFoldMode, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
       const children = nestedLists.flatMap(parseList);
-      return { role, readable, referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
+      return { role, readable, foldMode: nodeFoldMode, referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
     });
   }
 
@@ -207,6 +212,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
   const referenceIds = new Set<string>();
   const defaultValue = (value: NodeProperty['value'], kind: PropertyOrigin['kind'] = 'default'): NodeProperty => ({ value, origin: { kind }, explicit: false, effective: true });
   const defaults = {
+    foldMode: defaultValue(foldMode, Object.hasOwn(props,'foldMode') ? 'component' : 'default'),
     numbering: defaultValue(nodeProperties.numbering.default), tiered: defaultValue(nodeProperties.tiered.default),
     collapsible: defaultValue(defaultCollapsible, Object.hasOwn(props, 'collapsible') ? 'component' : 'default'),
     folded: defaultValue(defaultFolded, Object.hasOwn(props, 'folded') ? 'component' : 'default'), class: defaultValue(null),
@@ -230,12 +236,15 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         collapsible: resolve(node.collapsible, inherited.collapsible), folded: resolve(node.folded, inherited.folded),
         class: resolve(node.nodeClass, configuredClasses.has(level) ? { ...defaultValue(configuredClasses.get(level)!, 'level'), origin: { kind: 'level', level } } : inherited.class),
         id: resolve(node.referenceId, defaultValue(null)),
+        foldMode: resolve(node.foldMode,inherited.foldMode),
         role: resolve(node.role, defaultValue('content')),
         readable: resolve(node.readable, defaultValue('auto')),
       };
       node.role = properties.role.value as NodeRole;
       node.effectiveReadable = properties.readable.value === 'auto' ? node.role !== 'descriptor' : properties.readable.value === 'true';
       const enabled = properties.numbering.value === 'arabic';
+      node.enumerated = enabled;
+      node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;
       if (!enabled && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: start y tiered requieren numeración activa, propia o heredada.');
       let nextPath: number[] = [];
       properties.start = resolve(node.numbering?.start, defaultValue(enabled ? current + 1 : null, 'counter'));
@@ -252,8 +261,11 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       properties.start.effective = enabled;
       properties.collapsible.effective = node.children.length > 0;
       properties.folded.effective = node.collapsible && node.children.length > 0;
-      inspection?.set(node.key, { key: node.key, parent, level, label: parse(node.labelHtml).text, hasChildren: node.children.length > 0, properties });
       resolveNodes(node.children, properties, node.key, level + 1, nextPath);
+      const canFold = node.foldMode === 'numbered' ? node.children.some(child=>child.enumerated) : node.children.length > 0;
+      properties.collapsible.effective = canFold;
+      properties.folded.effective = Boolean(node.collapsible && canFold);
+      inspection?.set(node.key, { key: node.key, parent, level, label: parse(node.labelHtml).text, hasChildren: node.children.length > 0, properties });
     }
   }
   resolveNodes(tree, defaults);
@@ -273,14 +285,16 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     const span = spans.get(node)!;
     const isLeaf = node.children.length === 0;
     const colspan = isLeaf ? Math.max(1, depth - level) : undefined;
+    const hiddenCount = node.foldMode === 'numbered' ? node.children.filter(child=>child.enumerated).length : node.children.length;
     rows[firstRow].push({
+      foldMode: node.foldMode === 'numbered' ? 'numbered' : 'branch', enumerated: Boolean(node.enumerated), hiddenCount,
       profile, descriptorCase: descriptorCase === 'auto' ? (study ? 'uppercase' : 'original') : descriptorCase,
       enumerationCase: enumerationCase === 'auto' ? (study ? 'capitalize' : 'original') : enumerationCase,
       floating: floating === 'auto' ? study : floating === 'true',
       numberingLayout, role: node.role!, readable: node.effectiveReadable!,
       labelHtml: node.labelHtml, referenceId: node.referenceId,
-      key: node.key!, parent: node.parent!, collapsible: Boolean(node.collapsible && node.children.length),
-      folded: Boolean(node.folded && node.collapsible && node.children.length),
+      key: node.key!, parent: node.parent!, collapsible: Boolean(node.collapsible && hiddenCount),
+      folded: Boolean(node.folded && node.collapsible && hiddenCount),
       level, resolvedClass: node.resolvedClass,
       numberLabel: numbering === 'none' ? undefined : node.numberLabel,
       rowspan: span > 1 ? span : undefined,
@@ -332,7 +346,9 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,
       `data-tree-role="${cell.role}"`, `data-tree-readable="${cell.readable}"`,
-      cell.numberLabel && 'data-tree-enumerated="true"',
+      cell.enumerated && 'data-tree-enumerated="true"',
+      cell.collapsible && `data-tree-fold-mode="${cell.foldMode}"`,
+      cell.collapsible && `data-tree-hidden-count="${cell.hiddenCount}"`,
       `data-tree-key="${cell.key}"`, `data-tree-parent="${cell.parent}"`, `data-tree-level="${cell.level}"`,
       cell === header && 'data-tree-header="true"', cell !== header && cell.rowspan && `rowspan="${cell.rowspan}"`, colspan > 1 && `colspan="${colspan}"`,
       `class="nivel-${cell.level}${semantic ? ' ' + escapeAttr(semantic) : ''}"`,
@@ -341,7 +357,9 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
     const label = cell.profile === 'study' ? studyLabelHtml(cell.labelHtml) : cell.labelHtml;
     const labelClass = ['tree-label',cell.role === 'descriptor' && cell.descriptorCase === 'uppercase' ? 'tree-uppercase' : '',cell.role !== 'descriptor' && cell.numberLabel && cell.enumerationCase === 'capitalize' ? 'tree-capitalize' : ''].filter(Boolean).join(' ');
     const content = enhanced ? `<span class="${labelClass}">${label}</span>` : label;
-    const inner = `${cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : ''}${cell.numberLabel && !hasNumberCell ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : ''}${content}`;
+    const button = cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : '';
+    const prefix = cell.numberLabel && !hasNumberCell ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : '';
+    const inner = cell.profile === 'study' ? `${prefix}${content}${button}${cell.collapsible ? '<span class="tree-fold-summary" aria-hidden="true" hidden></span>' : ''}` : `${button}${prefix}${content}`;
     return `${numberCell}<td ${attrs}>${enhanced ? `<div class="tree-cell-content${cell.floating && cell !== header && (cell.rowspan ?? 1) > 1 ? ' tree-sticky' : ''}">${inner}</div>` : inner}</td>`;
   };
   const bodyRows = rows.map(row=>row.filter(cell=>cell!==header)).filter(row=>row.length);
