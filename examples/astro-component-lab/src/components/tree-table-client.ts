@@ -65,6 +65,9 @@ class AstroXmindTreeTable extends HTMLElement {
     });
     const body = this.querySelector('tbody')!;
     const cells = Array.from(body.querySelectorAll<HTMLTableCellElement>('td[data-tree-key]'));
+    const numbers = new Map(Array.from(body.querySelectorAll<HTMLTableCellElement>('td[data-tree-number-for]')).map(cell => [cell.dataset.treeNumberFor!,cell]));
+    const numberedLevels = new Set(cells.filter(cell => numbers.has(cell.dataset.treeKey!)).map(cell => Number(cell.dataset.treeLevel)));
+    const widthAt = (level: number) => numberedLevels.has(level) ? 2 : 1;
     const children = new Map<string, HTMLTableCellElement[]>();
     const toggleAll = this.querySelector<HTMLButtonElement>('.tree-toggle-all')!;
     const foldableKeys = cells.filter(cell => cell.querySelector('.tree-toggle')).map(cell => cell.dataset.treeKey!);
@@ -93,12 +96,17 @@ class AstroXmindTreeTable extends HTMLElement {
       const place = (cell: HTMLTableCellElement, firstRow: number): number => {
         const key = cell.dataset.treeKey!;
         const descendants = collapsed.has(key) ? [] : (children.get(key) ?? []);
+        const number = numbers.get(key);
+        if (number) (rows[firstRow] ??= []).push(number);
         (rows[firstRow] ??= []).push(cell);
         let span = 0;
         for (const child of descendants) span += place(child, firstRow + span);
         span = Math.max(1, span);
         cell.rowSpan = span;
-        cell.colSpan = descendants.length ? 1 : depth - Number(cell.dataset.treeLevel);
+        const level = Number(cell.dataset.treeLevel);
+        const logicalWidth = descendants.length ? 1 : depth - level;
+        cell.colSpan = Array.from({length:logicalWidth}, (_,i)=>widthAt(level+i)).reduce((sum,w)=>sum+w,0) - Number(Boolean(number));
+        if (number) number.rowSpan = span;
         return span;
       };
       let row = 0;
