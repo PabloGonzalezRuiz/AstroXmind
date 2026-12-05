@@ -136,10 +136,21 @@ class AstroXmindTreeTable extends HTMLElement {
           if (box.height > 0 && box.top <= boundary + 2 && box.bottom > boundary) boundary = box.bottom;
         }
       }
-      // Touch scrolling can lag the animation frame during inertial scrolling.
-      // Leave extra clearance on narrow/touch viewports without changing cell geometry.
-      const clearance = window.matchMedia?.('(max-width: 700px) and (pointer: coarse)').matches ? 16 : 4;
-      const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + clearance;
+      // On narrow layouts Starlight renders its secondary sticky bar as
+      // starlight-mobile-toc (not mobile-starlight-toc). Its visible bottom,
+      // not a guessed clearance, is the upper boundary for floating labels.
+      if (!isFullscreen() && window.matchMedia?.('(max-width: 700px)').matches) {
+        boundary = Math.max(boundary, window.visualViewport?.offsetTop ?? 0);
+        const bars = document.querySelectorAll<HTMLElement>('starlight-mobile-toc, .mobile-starlight-toc, mobile-starlight-toc, header.header');
+        for (const bar of bars) {
+          const box = bar.getBoundingClientRect();
+          const style = getComputedStyle(bar);
+          if (box.height > 0 && box.bottom > 0 && style.visibility !== 'hidden' && style.display !== 'none') {
+            boundary = Math.max(boundary, box.bottom);
+          }
+        }
+      }
+      const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + 4;
       for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
         const cell = item.closest('td')!;
         const box = cell.getBoundingClientRect();
