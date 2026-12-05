@@ -7,6 +7,14 @@ import { nodeAt, planNodeEdit, renderNodeInspector } from './wiki-editor-node-in
 const descriptor = catalog.components['tree-table'];
 const properties = descriptor.properties.component;
 
+// Presentation defaults are profile-dependent. Explicit declarations always win.
+export function effectiveOpeningValue(name, props) {
+  if(Object.hasOwn(props,name)) return props[name];
+  const study = props.profile === 'study';
+  if(name === 'numberingLayout') return study ? 'separate' : 'inline';
+  return properties[name].default;
+}
+
 export function openingAt(source, path, start, end = start) {
   if (!path?.endsWith('.mdx')) return null;
   const aliases = catalogComponentAliases(source, path);
@@ -92,7 +100,7 @@ export function installOpeningInspector(root, input, history, renderMarkdown) {
       group.append(element('legend', property.label));
       const enabled = element('input'); enabled.type = 'checkbox'; enabled.checked = Object.hasOwn(part.props, name); enabled.dataset.inspectorExplicit = name;
       const label = element('label'); label.append(enabled, ' Declarar explícitamente'); group.append(label);
-      const value = String(part.props[name] ?? property.default);
+      const value = String(effectiveOpeningValue(name, part.props));
       let control;
       if (property.type === 'boolean') { control = element('input'); control.type = 'checkbox'; control.checked = value === 'true'; }
       else if (property.type === 'enum') {
@@ -120,6 +128,19 @@ export function installOpeningInspector(root, input, history, renderMarkdown) {
       }
       enabled.addEventListener('change', () => { control.disabled = !enabled.checked; });
       controls.set(name, { enabled, control, property }); fields.append(group);
+    }
+    if(part && !part.error) {
+      const currentProps = () => Object.fromEntries([...controls].filter(([,c])=>c.enabled.checked).map(([name,c])=>[name,c.property.type==='boolean'?String(c.control.checked):c.control.value]));
+      const refreshDefaults = () => {
+        const props = currentProps();
+        for(const [name,c] of controls) if(!c.enabled.checked) {
+          const value = effectiveOpeningValue(name,props);
+          if(c.property.type==='boolean') c.control.checked = value===true || value==='true';
+          else c.control.value=String(value);
+        }
+      };
+      for(const c of controls.values()) { c.enabled.addEventListener('change',refreshDefaults); c.control.addEventListener('change',refreshDefaults); }
+      refreshDefaults();
     }
     const wasHidden = panel.hidden;
     panel.hidden = false; toggle.setAttribute('aria-expanded', 'true');
