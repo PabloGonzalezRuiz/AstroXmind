@@ -75,3 +75,5 @@ astro-xmind-tree-table[data-tree-profile="study"] .tree-toggle:hover, astro-xmin
    TreeTable has its own scrollport; keep the actual table formatting context. */
 astro-xmind-tree-table[data-tree-floating="true"] .tree-table-scroll > table.xmind-tree-table { display: table; overflow: visible; }
 astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-start: 0; }
+
+.tree-actions > .tree-study[aria-pressed="true"] { background: #39495c; color: #fff; border-color: #9aacc2; }
