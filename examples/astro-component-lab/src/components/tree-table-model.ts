@@ -18,9 +18,11 @@ type HtmlNode = {
   text?: string;
   getAttribute?: (name: string) => string | undefined;
 };
+type NodeRole = 'content' | 'descriptor' | 'heading';
+type ReadableMode = 'auto' | 'true' | 'false';
 type Numbering = { enabled?: boolean; tiered?: boolean; start?: number };
-type TreeNode = { referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
-type TableCell = { referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
+type TreeNode = { role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
+type TableCell = { role: NodeRole; readable: boolean; referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
 type NumberingMode = 'none' | 'siblings' | 'path';
 export interface Props { numbering?: NumberingMode; collapsible?: boolean | 'true' | 'false'; folded?: boolean | 'true' | 'false'; levelClasses?: string }
 export type PropertyOrigin = { kind: 'node' | 'component' | 'level' | 'default' | 'counter'; key?: string; level?: number };
@@ -99,7 +101,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     return `<${tag}>${content}</${tag}>`;
   }
 
-  function extractAttributes(labelHtml: string): { referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
+  function extractAttributes(labelHtml: string): { role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
     // Only a trailing, plain-text annotation is metadata; inline code stays literal.
     const match = labelHtml.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
     if (!match) {
@@ -127,6 +129,8 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       }
     }
     if (options.numbering !== undefined && !nodeProperties.numbering.values.includes(options.numbering)) throw new Error('TreeTable: numbering de nodo debe ser arabic o none.');
+    if (options.role !== undefined && !nodeProperties.role.values.includes(options.role)) throw new Error('TreeTable: role debe ser content, descriptor o heading.');
+    if (options.readable !== undefined && !nodeProperties.readable.values.includes(options.readable)) throw new Error('TreeTable: readable debe ser auto, true o false.');
     const start = options.start === undefined ? undefined : Number(options.start);
     if (start !== undefined && (!startPattern.test(options.start) || !Number.isSafeInteger(start) || start < nodeProperties.start.constraints.minimum || start > nodeProperties.start.constraints.maximum)) {
       throw new Error('TreeTable: start de numeración debe ser un entero mayor que cero.');
@@ -135,6 +139,8 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       throw new Error('TreeTable: id debe tener formato ref-nombre, con letras minúsculas, números y guiones.');
     }
     return {
+      role: options.role as NodeRole | undefined,
+      readable: options.readable as ReadableMode | undefined,
       referenceId: options.id,
       labelHtml: labelHtml.slice(0, match.index).trimEnd(),
       numbering: options.numbering !== undefined || options.tiered !== undefined || start !== undefined
@@ -166,9 +172,9 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         const message = error instanceof Error ? error.message : String(error);
         throw new Error(`${message} Nodo: «${context || '(sin texto)'}».`, { cause: error });
       }
-      const { labelHtml, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
+      const { labelHtml, role, readable, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
       const children = nestedLists.flatMap(parseList);
-      return { referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
+      return { role, readable, referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
     });
   }
 
@@ -209,7 +215,11 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         collapsible: resolve(node.collapsible, inherited.collapsible), folded: resolve(node.folded, inherited.folded),
         class: resolve(node.nodeClass, configuredClasses.has(level) ? { ...defaultValue(configuredClasses.get(level)!, 'level'), origin: { kind: 'level', level } } : inherited.class),
         id: resolve(node.referenceId, defaultValue(null)),
+        role: resolve(node.role, defaultValue('content')),
+        readable: resolve(node.readable, defaultValue('auto')),
       };
+      node.role = properties.role.value as NodeRole;
+      node.effectiveReadable = properties.readable.value === 'auto' ? node.role !== 'descriptor' : properties.readable.value === 'true';
       const enabled = properties.numbering.value === 'arabic';
       if (!enabled && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: start y tiered requieren numeración activa, propia o heredada.');
       let nextPath: number[] = [];
@@ -249,6 +259,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     const isLeaf = node.children.length === 0;
     const colspan = isLeaf ? Math.max(1, depth - level) : undefined;
     rows[firstRow].push({
+      role: node.role!, readable: node.effectiveReadable!,
       labelHtml: node.labelHtml, referenceId: node.referenceId,
       key: node.key!, parent: node.parent!, collapsible: Boolean(node.collapsible && node.children.length),
       folded: Boolean(node.folded && node.collapsible && node.children.length),
@@ -281,6 +292,7 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
       cell.referenceId && `id="${escapeAttr(idPrefix + cell.referenceId)}"`,
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,
+      `data-tree-role="${cell.role}"`, `data-tree-readable="${cell.readable}"`,
       `data-tree-key="${cell.key}"`, `data-tree-parent="${cell.parent}"`, `data-tree-level="${cell.level}"`,
       cell.rowspan && `rowspan="${cell.rowspan}"`, cell.colspan && `colspan="${cell.colspan}"`,
       `class="nivel-${cell.level}${semantic ? ' ' + escapeAttr(semantic) : ''}"`,
@@ -288,4 +300,12 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
     return `<td ${attrs}>${cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : ''}${cell.numberLabel ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : ''}${cell.labelHtml}</td>`;
   }).join('')}</tr>`).join('');
   return `<astro-xmind-tree-table><div class="tree-table-frame"><div class="tree-table-scroll" role="region" aria-label="Tabla jerárquica" tabindex="0"><table class="xmind-tree-table"><tbody>${cells}</tbody></table></div><div class="tree-actions-layer"><div class="tree-actions"><button class="tree-toggle-all" type="button" aria-label="Plegar todo" title="Plegar todo" hidden><span aria-hidden="true">−</span></button><button class="tree-fullscreen" type="button" aria-label="Ver tabla a pantalla completa" title="Ver tabla a pantalla completa" aria-pressed="false" hidden><svg class="fullscreen-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h-5v5M16 3h5v5M3 16v5h5M16 21h5v-5" /></svg><svg class="fullscreen-contract" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h5V3M16 3v5h5M3 16h5v5M16 21v-5h5" /></svg></button></div></div></div></astro-xmind-tree-table>`;
+}
+
+/** Proyección de lectura independiente de la geometría y del plegado visual.
+ * key es local a la instancia; referenceId es el destino persistente si existe.
+ * El lector no debe recuperar texto del DOM renderizado.
+ */
+export function treeReadingSegments(rows: TableCell[][]) {
+  return rows.flat().filter(cell => cell.readable).sort((a,b) => Number(a.key)-Number(b.key)).map(cell => ({ key: cell.key, referenceId: cell.referenceId, text: parse(cell.labelHtml.replace(/<br\s*\/?\s*>/gi, ' ')).text.replace(/\s+/g,' ').trim() })).filter(segment => segment.text.length > 0);
 }
