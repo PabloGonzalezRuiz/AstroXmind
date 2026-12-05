@@ -1,10 +1,10 @@
 ---
-import { buildTreeTableRows, renderTreeTableHtml, type Props } from './tree-table-model';
+import { buildTreeTableProfiles, renderTreeTableHtml, type Props } from './tree-table-model';
 import './tree-table.css';
 const props: Props = Astro.props;
-const rows = buildTreeTableRows(await Astro.slots.render('default'), props);
+const {rows, alternate} = buildTreeTableProfiles(await Astro.slots.render('default'), props);
 ---
-<Fragment set:html={renderTreeTableHtml(rows)} />
+<Fragment set:html={renderTreeTableHtml(rows, '', alternate)} />
 <script>
   import './tree-table-client';
 </script>
