@@ -11,6 +11,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
     const page = parse(html);
     const ids = new Set();
     for (const element of page.querySelectorAll('[id]')) {
+      if (element.closest('template')) continue;
       const target = element.getAttribute('id');
       if (ids.has(target)) throw new Error(`Referencias: ID de destino duplicado ${target} en ${id}.`);
       if (target.startsWith('ref-') && !REFERENCE_TARGET_PATTERN.test(target)) throw new Error(`Referencias: ID de destino inválido ${target} en ${id}.`);
@@ -21,6 +22,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
   const references = [];
   for (const [source, {page, ids}] of pages) {
     for (const anchor of page.querySelectorAll('a[href]')) {
+      if (anchor.closest('template')) continue;
       const href = anchor.getAttribute('href');
       if (href.startsWith('doc:')) throw new Error(`Referencias: enlace sin resolver en ${source}; usar Markdown o DocLink para MDX.`);
       const reference = anchor.getAttribute('data-doc-reference');
