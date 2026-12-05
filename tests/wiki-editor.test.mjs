@@ -746,3 +746,20 @@ test('TT-03.6: floating labels follow viewport and stop at the cell boundary', a
     assert.equal(item.style.getPropertyValue('--tree-sticky-offset'),'0px');
   } finally {dom.window.close();}
 });
+
+
+test('TT-03.8: toggle study on the same table without losing state or references', () => {
+  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+  try {
+    const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
+    const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table');
+    const button=table.querySelector('.tree-study');const frame=table.querySelector('.tree-table-frame');assert.equal(button.hidden,false);assert.equal(button.getAttribute('aria-pressed'),'true');
+    table.querySelector('#ref-tt-estudio-extensa .tree-toggle').click();
+    const folded=Array.from(table.captureReadingState().folded);assert.ok(folded.length);
+    button.click();assert.equal(button.getAttribute('aria-pressed'),'false');assert.equal(table.dataset.treeProfile,undefined);assert.equal(table.querySelector('.tree-table-frame'),frame);
+    button.click();assert.equal(button.getAttribute('aria-pressed'),'true');assert.equal(table.dataset.treeProfile,'study');assert.deepEqual(Array.from(table.captureReadingState().folded),folded);assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);assert.ok(table.querySelector('#ref-tt-estudio-observacion'));assert.ok(table.revealTarget('ref-tt-estudio-primero'));
+    const classic=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(el=>!el.dataset.treeProfile&&el.querySelector('.tree-study'));assert.ok(classic);classic.querySelector('.tree-study').click();assert.equal(classic.dataset.treeProfile,'study');assert.equal(classic.dataset.treeFloating,'true');
+  } finally {dom.window.close();}
+});
