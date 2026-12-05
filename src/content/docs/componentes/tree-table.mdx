@@ -66,6 +66,65 @@ Esta tabla está escrita directamente en el MDX de esta página. Abre **Acciones
 
 Prueba a cambiar `start=3` por `start=7`, añadir otro punto o cambiar `folded=true` por `folded=false`. Puedes experimentar sin guardar y cerrar descartando los cambios.
 
+
+## Validación V14 · perfil de estudio
+
+Ejemplo sintético de aceptación TT-03.6; no reproduce un artículo legal. Abre y cierra las enumeraciones, comprueba los textos sin número y desplázate hasta los últimos apartados. La raíz horizontal, el color por niveles y las celdas numéricas deben permanecer coherentes. El contenido original no cambia con las mayúsculas visuales.
+
+<TreeTable profile="study" numbering="siblings" collapsible="true">
+
+- Laboratorio V14 [role=heading; id=ref-tt-estudio-cabecera; foldMode=branch]
+  - Nombramiento [role=descriptor; foldMode=numbered]
+    - primer elemento de la lista [numbering=arabic; foldMode=numbered]
+      - primera condición [numbering=arabic]
+      - segunda condición [numbering=arabic; id=ref-tt-estudio-condicion]
+      - condición común sin número [numbering=none; id=ref-tt-estudio-comun]
+    - segundo elemento de la lista [numbering=arabic]
+    - texto común que debe permanecer visible [numbering=none; id=ref-tt-estudio-cola]
+  - Enumeración extensa [role=descriptor; foldMode=numbered; id=ref-tt-estudio-extensa]
+    - Elemento 01 de la enumeración [numbering=arabic; id=ref-tt-estudio-primero]
+    - Elemento 02 de la enumeración [numbering=arabic]
+    - Elemento 03 de la enumeración [numbering=arabic]
+    - Elemento 04 de la enumeración [numbering=arabic]
+    - Elemento 05 de la enumeración [numbering=arabic]
+    - Elemento 06 de la enumeración [numbering=arabic]
+    - Elemento 07 de la enumeración [numbering=arabic]
+    - Elemento 08 de la enumeración [numbering=arabic]
+    - Elemento 09 de la enumeración [numbering=arabic]
+    - Elemento 10 de la enumeración [numbering=arabic]
+    - Elemento 11 de la enumeración [numbering=arabic]
+    - Elemento 12 de la enumeración [numbering=arabic]
+    - Elemento 13 de la enumeración [numbering=arabic]
+    - Elemento 14 de la enumeración [numbering=arabic]
+    - Elemento 15 de la enumeración [numbering=arabic]
+    - Elemento 16 de la enumeración [numbering=arabic]
+    - Elemento 17 de la enumeración [numbering=arabic]
+    - Elemento 18 de la enumeración [numbering=arabic]
+    - Elemento 19 de la enumeración [numbering=arabic]
+    - Elemento 20 de la enumeración [numbering=arabic]
+    - Elemento 21 de la enumeración [numbering=arabic]
+    - Elemento 22 de la enumeración [numbering=arabic]
+    - Elemento 23 de la enumeración [numbering=arabic]
+    - Elemento 24 de la enumeración [numbering=arabic]
+    - Elemento 25 de la enumeración [numbering=arabic]
+    - Elemento 26 de la enumeración [numbering=arabic]
+    - Elemento 27 de la enumeración [numbering=arabic]
+    - Elemento 28 de la enumeración [numbering=arabic]
+    - Elemento 29 de la enumeración [numbering=arabic]
+    - Elemento 30 de la enumeración [numbering=arabic]
+    - primera observación no enumerada [numbering=none; id=ref-tt-estudio-observacion]
+    - segunda observación no enumerada [numbering=none]
+  - Apartado posterior uno [role=descriptor]
+    - contenido posterior independiente
+  - Apartado posterior dos [role=descriptor]
+    - contenido de comprobación
+  - Apartado posterior tres [role=descriptor]
+    - final de la tabla [id=ref-tt-estudio-final]
+
+</TreeTable>
+
+**Comprobaciones:** en Nombramiento, pliega solo la enumeración interna del primer elemento y verifica que la condición común se conserva. Pliega después Nombramiento: el texto común debe seguir visible. En Enumeración extensa, pliega los 30 elementos y comprueba que las dos observaciones y los tres apartados posteriores permanecen. Repite en pantalla completa. El inspector permite modificar el perfil y las propiedades de esta tabla desde el editor de página sin guardar.
+
 ## Numeración gradual · ruta desde el padre
 
 <ComponentExample practice source={Demo1Source} filename="gradual.mdx">
