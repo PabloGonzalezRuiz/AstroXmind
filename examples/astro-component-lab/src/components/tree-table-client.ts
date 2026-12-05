@@ -96,6 +96,14 @@ class AstroXmindTreeTable extends HTMLElement {
       const place = (cell: HTMLTableCellElement, firstRow: number): number => {
         const key = cell.dataset.treeKey!;
         const descendants = collapsed.has(key) ? [] : (children.get(key) ?? []);
+        if (cell.dataset.treeHeader === 'true') {
+          (rows[firstRow] ??= []).push(cell);
+          cell.rowSpan = 1;
+          cell.colSpan = Array.from({length:Math.max(1,depth-1)},(_,i)=>widthAt(i+1)).reduce((sum,w)=>sum+w,0);
+          let span = 1;
+          for (const child of descendants) span += place(child, firstRow + span);
+          return span;
+        }
         const number = numbers.get(key);
         if (number) (rows[firstRow] ??= []).push(number);
         (rows[firstRow] ??= []).push(cell);
