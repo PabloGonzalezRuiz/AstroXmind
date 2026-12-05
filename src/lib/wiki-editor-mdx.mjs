@@ -117,9 +117,11 @@ function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
 }
 
 function namespaceIds(element, prefix) {
-  const ids = new Map([...element.querySelectorAll('[id]')].map(node => [node.id, prefix + node.id]));
-  for (const node of element.querySelectorAll('[id]')) node.id = ids.get(node.id);
-  for (const node of element.querySelectorAll('[href], [aria-labelledby], [aria-controls], [aria-describedby]')) {
+  const roots = [element, ...Array.from(element.querySelectorAll('template[data-tree-alternate]'), template => template.content)];
+  const select = selector => roots.flatMap(root => Array.from(root.querySelectorAll(selector)));
+  const ids = new Map(select('[id]').map(node => [node.id, prefix + node.id]));
+  for (const node of select('[id]')) node.id = ids.get(node.id);
+  for (const node of select('[href], [aria-labelledby], [aria-controls], [aria-describedby]')) {
     const href = node.getAttribute('href');
     if (href?.startsWith('#') && ids.has(href.slice(1))) node.setAttribute('href', '#' + ids.get(href.slice(1)));
     for (const attr of ['aria-labelledby', 'aria-controls', 'aria-describedby']) {
