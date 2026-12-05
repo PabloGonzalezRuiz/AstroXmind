@@ -705,3 +705,21 @@ test('TT-03.5: inspector exposes study defaults and preserves explicit overrides
   assert.equal(effectiveOpeningValue('numberingLayout',{profile:'study',numberingLayout:'inline'}),'inline');
   assert.equal(effectiveOpeningValue('floating',{profile:'study'}),'auto');
 });
+
+
+test('TT-03.6: published study table folds selectively and reveals the active reading node', () => {
+  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+  try {
+    const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
+    const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table');
+    assert.equal(table.dataset.treeProfile,'study');
+    const byId=id=>table.querySelector('#ref-tt-estudio-'+id);
+    const button=byId('extensa').querySelector('.tree-toggle');
+    assert.ok(byId('primero'));button.click();assert.equal(button.getAttribute('aria-expanded'),'false');assert.equal(byId('primero'),null);assert.ok(byId('observacion'));assert.ok(byId('final'));
+    const target=table.revealTarget('ref-tt-estudio-primero');assert.ok(target);assert.ok(byId('primero'));assert.equal(button.getAttribute('aria-expanded'),'true');
+    table.setReadingTarget(target.dataset.treeKey);button.click();assert.ok(byId('primero'));table.setReadingTarget(null);button.click();assert.equal(byId('primero'),null);
+    assert.ok(byId('cola'));assert.equal(byId('extensa').dataset.treeHiddenCount,'30');
+  } finally {dom.window.close();}
+});
