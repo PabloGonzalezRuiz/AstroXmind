@@ -64,3 +64,9 @@ astro-xmind-tree-table[data-tree-profile="study"] [data-tree-role="descriptor"] 
 astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { position: relative; display: block; transform: translateY(var(--tree-sticky-offset, 0px)); }
 astro-xmind-tree-table[data-tree-profile="study"] .tree-table-frame:fullscreen, astro-xmind-tree-table[data-tree-profile="study"] .tree-table-frame.is-fullscreen { background: #18212c; }
 @media (max-width: 700px) { astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table { min-width: 32rem; } astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td { padding: .4rem .5rem; } }
+
+/* Study controls stay under their label and travel with the floating content. */
+astro-xmind-tree-table[data-tree-profile="study"] .tree-cell-content:has(> .tree-toggle:not([hidden])) { padding-top: 0; }
+astro-xmind-tree-table[data-tree-profile="study"] .tree-toggle:not([hidden]) { position: static; display: flex; align-items: center; justify-content: center; margin: .15rem 0 0 auto; border: 0; opacity: .8; font-size: 1.15rem; width: 1.65rem; height: 1.65rem; }
+astro-xmind-tree-table[data-tree-profile="study"] .tree-toggle:hover, astro-xmind-tree-table[data-tree-profile="study"] .tree-toggle:focus-visible { opacity: 1; background: #ffffff19; }
+.tree-fold-summary:not([hidden]) { display: block; text-align: right; font-size: .75rem; opacity: .8; }

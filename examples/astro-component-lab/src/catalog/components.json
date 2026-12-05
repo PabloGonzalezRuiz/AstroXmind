@@ -162,6 +162,23 @@
               "false": "Desactivada"
             },
             "inheritance": "none"
+          },
+          "foldMode": {
+            "label": "Tipo de plegado",
+            "description": "Branch oculta toda la rama; numbered oculta los hijos enumerados y sus descendientes, conservando los restantes.",
+            "type": "enum",
+            "default": "auto",
+            "values": [
+              "auto",
+              "branch",
+              "numbered"
+            ],
+            "valueLabels": {
+              "auto": "Según perfil",
+              "branch": "Rama completa",
+              "numbered": "Solo enumeración"
+            },
+            "inheritance": "component-to-descendants"
           }
         },
         "node": {
@@ -270,6 +287,23 @@
               "false": "No"
             },
             "inheritance": "none"
+          },
+          "foldMode": {
+            "label": "Tipo de plegado",
+            "description": "Branch oculta toda la rama; numbered oculta los hijos enumerados y sus descendientes, conservando los restantes.",
+            "type": "enum",
+            "default": "auto",
+            "values": [
+              "auto",
+              "branch",
+              "numbered"
+            ],
+            "valueLabels": {
+              "auto": "Según perfil",
+              "branch": "Rama completa",
+              "numbered": "Solo enumeración"
+            },
+            "inheritance": "parent-or-component"
           }
         }
       },
