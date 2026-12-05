@@ -8,6 +8,7 @@ class AstroXmindTreeTable extends HTMLElement {
   revealNode(key: string): HTMLElement | null { return this.revealReadingKey?.(key) ?? null; }
   private findAndReveal?: (id: string) => HTMLElement | null;
   revealTarget(id: string): HTMLElement | null { return this.findAndReveal?.(id) ?? null; }
+  private bodyCleanup?: () => void;
   private floatingCleanup?: () => void;
   private floatingReconnect?: () => void;
   disconnectedCallback() { this.floatingCleanup?.(); }
@@ -70,6 +71,67 @@ class AstroXmindTreeTable extends HTMLElement {
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
       }
     });
+    const scroller = this.querySelector<HTMLElement>('.tree-table-scroll')!;
+    const studyButton = this.querySelector<HTMLButtonElement>('.tree-study');
+    const alternate = this.querySelector<HTMLTemplateElement>('template[data-tree-alternate]');
+    const syncStudy = () => {
+      if (!studyButton) return;
+      const active = this.dataset.treeProfile === 'study';
+      studyButton.setAttribute('aria-pressed',String(active));
+      studyButton.title = active ? 'Volver al modo clásico' : 'Activar modo estudio';
+      studyButton.setAttribute('aria-label',studyButton.title);
+    };
+    if(studyButton && alternate) {
+      studyButton.hidden=false;
+      syncStudy();
+      studyButton.addEventListener('click',()=>{
+        const state=this.captureReadingState?.();
+        const previousProfile=this.dataset.treeProfile === 'study' ? 'study':'classic';
+        const previousFloating=this.dataset.treeFloating === 'true';
+        const previousLayout=this.dataset.numberingLayout === 'separate' ? 'separate':'inline';
+        const nextProfile=alternate.dataset.treeAlternate!;
+        const nextFloating=alternate.dataset.treeFloating === 'true';
+        const nextLayout=alternate.dataset.numberingLayout!;
+        const body=this.querySelector('tbody')!;
+        // Snapshot all cells (including detached folded cells), not only visible rows.
+        const oldRows=this.fullProjection?.();
+        const nextBody=alternate.content.querySelector('tbody');
+        if(!oldRows || !nextBody) return;
+        const anchor = [...body.querySelectorAll<HTMLElement>('td[data-tree-key]')].find(cell=>cell.getBoundingClientRect().bottom>Math.max(0,scroller.getBoundingClientRect().top));
+        const anchorKey=anchor?.dataset.treeKey;
+        const anchorTop=anchor?.getBoundingClientRect().top;
+        const highlighted=[...body.querySelectorAll<HTMLElement>('.editor-source-highlight[data-tree-key]')].map(cell=>cell.dataset.treeKey);
+        this.bodyCleanup?.();
+        this.floatingCleanup?.();
+        // Keep frame, scrollport, fullscreen and action buttons alive.
+        body.replaceChildren(...Array.from(nextBody.children));
+        nextBody.replaceChildren(...oldRows);
+        alternate.dataset.treeAlternate=previousProfile;
+        alternate.dataset.treeFloating=String(previousFloating);
+        alternate.dataset.numberingLayout=previousLayout;
+        if(nextProfile==='study') this.dataset.treeProfile='study'; else delete this.dataset.treeProfile;
+        if(nextFloating) this.dataset.treeFloating='true'; else delete this.dataset.treeFloating;
+        if(nextLayout==='separate') this.dataset.numberingLayout='separate'; else delete this.dataset.numberingLayout;
+        this.initializeBody(frame,isFullscreen);
+        if(state) this.restoreReadingState?.(state);
+        if(this.activeReadingKey) this.revealReadingKey?.(this.activeReadingKey);
+        for(const cell of body.querySelectorAll<HTMLElement>('td[data-tree-key]')) if(highlighted.includes(cell.dataset.treeKey)) cell.classList.add('editor-source-highlight');
+        const nextAnchor=anchorKey===undefined?undefined:body.querySelector<HTMLElement>(`[data-tree-key="${anchorKey}"]`);
+        if(nextAnchor && anchorTop!==undefined) {
+          const delta=nextAnchor.getBoundingClientRect().top-anchorTop;
+          if(Math.abs(delta)>1) {
+            if(isFullscreen()) scroller.scrollTop+=delta;
+            else window.scrollBy({top:delta,behavior:'instant'});
+          }
+        }
+        syncStudy();
+        studyButton.focus({preventScroll:true});
+      });
+    }
+    this.initializeBody(frame,isFullscreen);
+  }
+  private fullProjection?: () => HTMLTableRowElement[];
+  private initializeBody(frame: HTMLElement,isFullscreen:()=>boolean) {
     const body = this.querySelector('tbody')!;
     const cells = Array.from(body.querySelectorAll<HTMLTableCellElement>('td[data-tree-key]'));
     const numbers = new Map(Array.from(body.querySelectorAll<HTMLTableCellElement>('td[data-tree-number-for]')).map(cell => [cell.dataset.treeNumberFor!,cell]));
@@ -151,11 +213,11 @@ class AstroXmindTreeTable extends HTMLElement {
     const scheduleFloating = () => {
       if (!floatingFrame && this.hasAttribute('data-tree-floating')) floatingFrame = requestAnimationFrame(updateFloating);
     };
-    const redraw = () => {
+    const redraw = (forceExpanded = false) => {
       const rows: HTMLTableCellElement[][] = [];
       const place = (cell: HTMLTableCellElement, firstRow: number): number => {
         const key = cell.dataset.treeKey!;
-        const descendants = (children.get(key) ?? []).filter(child => !collapsed.has(key) || !hidesChild(cell,child));
+        const descendants = (children.get(key) ?? []).filter(child => forceExpanded || !collapsed.has(key) || !hidesChild(cell,child));
         if (cell.dataset.treeHeader === 'true') {
           (rows[firstRow] ??= []).push(cell);
           cell.rowSpan = 1;
@@ -187,6 +249,7 @@ class AstroXmindTreeTable extends HTMLElement {
       syncToggleAll();
       scheduleFloating();
     };
+    this.fullProjection = () => { redraw(true); return [...body.rows]; };
     const scroller = this.querySelector<HTMLElement>('.tree-table-scroll')!;
     const syncToggle = (cell: HTMLTableCellElement) => {
       const button = cell.querySelector<HTMLButtonElement>('.tree-toggle');
@@ -211,6 +274,8 @@ class AstroXmindTreeTable extends HTMLElement {
       scroller.scrollLeft = x;
       scroller.scrollTop = y;
     };
+    const handlers = new AbortController();
+    this.bodyCleanup = () => handlers.abort();
     for (const cell of cells) {
       const button = cell.querySelector<HTMLButtonElement>('.tree-toggle');
       if (!button) continue;
@@ -235,10 +300,10 @@ class AstroXmindTreeTable extends HTMLElement {
           }
         }
         if (hadFocus) button.focus({ preventScroll: true });
-      });
+      },{signal:handlers.signal});
     }
+    toggleAll.hidden = !foldableKeys.length;
     if (foldableKeys.length) {
-      toggleAll.hidden = false;
       syncToggleAll();
       toggleAll.addEventListener('click', () => {
         this.restoreReadingState?.({
@@ -246,7 +311,7 @@ class AstroXmindTreeTable extends HTMLElement {
           x: scroller.scrollLeft,
           y: scroller.scrollTop,
         });
-      });
+      },{signal:handlers.signal});
     }
     this.revealReadingKey = (key) => {
       const target = byKey.get(key);
@@ -274,6 +339,8 @@ class AstroXmindTreeTable extends HTMLElement {
       this.revealReadingKey?.(cell.dataset.treeKey!);
       return target ?? null;
     };
+    this.floatingCleanup=undefined;
+    this.floatingReconnect=undefined;
     if (this.hasAttribute('data-tree-floating')) {
       const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(scheduleFloating);
       observer?.observe(frame);
