@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { test } from 'node:test';
 import Ajv from 'ajv';
+import { JSDOM } from 'jsdom';
 import catalog from '../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
 import schema from '../examples/astro-component-lab/src/catalog/components.schema.json' with { type: 'json' };
 import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
@@ -48,7 +49,7 @@ test('catalog import, stylesheet, enum defaults and all rule references are cons
 });
 
 test('TreeTable component properties match actual defaults and accepted values', () => {
-  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'folded', 'levelClasses', 'numbering']);
+  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'folded', 'levelClasses', 'numbering', 'numberingLayout']);
   const html = '<ul><li>Raíz [numbering=arabic; tiered=true]<ul><li>Hijo</li></ul></li></ul>';
   assert.equal(rows(html)[0].numberLabel, undefined);
   assert.equal(rows(html)[0].collapsible, false);
@@ -110,4 +111,48 @@ test('TT-03.1: local reading semantics and structural numbering are independent 
   assert.match(renderTreeTableHtml(cells), /data-tree-role="descriptor" data-tree-readable="false"/);
   assert.throws(() => rows(single('X [role=bad]')), /role/);
   assert.throws(() => rows(single('X [readable=bad]')), /readable/);
+});
+
+test('TT-03.2: separate numbering has no gaps or duplicate semantic cells', () => {
+  const html = '<ul><li>Raíz<ul><li>A [numbering=arabic; tiered=true]<ul><li>B</li><li>C [numbering=none]</li></ul></li><li>Cola [numbering=none]</li></ul></li><li>Final</li></ul>';
+  const classic = buildTreeTableRows(html, {numbering:'path'});
+  const separate = buildTreeTableRows(html, {numbering:'path', numberingLayout:'separate'});
+  assert.deepEqual(treeReadingSegments(classic), treeReadingSegments(separate));
+  const doc = new JSDOM(renderTreeTableHtml(separate)).window.document;
+  assert.equal(doc.querySelectorAll('td[data-tree-number-for]').length, 2);
+  assert.equal(doc.querySelectorAll('td[data-tree-key]').length, 6);
+  assert.equal(doc.querySelectorAll('td.tree-number-cell[aria-hidden="true"]').length, 2);
+  const grid = [];
+  for (const [r,tr] of [...doc.querySelectorAll('tr')].entries()) {
+    grid[r] ??= [];
+    let col = 0;
+    for (const cell of tr.cells) {
+      while(grid[r][col]) col++;
+      for(let y=r;y<r+cell.rowSpan;y++) {
+        grid[y] ??= [];
+        for(let x=col;x<col+cell.colSpan;x++) {
+          assert.equal(grid[y][x],undefined,'overlap');
+          grid[y][x]=true;
+        }
+      }
+      col+=cell.colSpan;
+    }
+  }
+  assert.ok(grid.every(row=>row.length===5 && Array.from(row).every(Boolean)));
+  assert.equal(new JSDOM(renderTreeTableHtml(classic)).window.document.querySelectorAll('.tree-number-cell').length,0);
+  assert.throws(()=>buildTreeTableRows(html,{numberingLayout:'bad'}),/numberingLayout/);
+});
+
+test('TT-03.2: explicit single root heading spans the numbered content grid only in separate mode', () => {
+  const html = '<ul><li>Artículo 159 [role=heading; id=ref-articulo; collapsible=true]<ul><li>A [numbering=arabic]<ul><li>B</li></ul></li><li>C [numbering=none]</li></ul></li></ul>';
+  const separate = buildTreeTableRows(html,{numbering:'path',numberingLayout:'separate'});
+  const doc = new JSDOM(renderTreeTableHtml(separate)).window.document;
+  const header = doc.querySelector('td[data-tree-header]');
+  assert.equal(header.id,'ref-articulo');
+  assert.equal(header.colSpan,4);
+  assert.equal(header.rowSpan,1);
+  assert.equal(doc.querySelector('tr').cells.length,1);
+  assert.equal(doc.querySelectorAll('td[data-tree-key]').length,4);
+  assert.equal(treeReadingSegments(separate)[0].text,'Artículo 159');
+  assert.equal(new JSDOM(renderTreeTableHtml(buildTreeTableRows(html,{numbering:'path'}))).window.document.querySelector('[data-tree-header]'),null);
 });

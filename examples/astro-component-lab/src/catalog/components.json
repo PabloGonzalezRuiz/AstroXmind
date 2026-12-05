@@ -81,6 +81,21 @@
               ],
               "entryPattern": "^(0|[1-9]\\d*)\\s*:\\s*([A-Za-z_][A-Za-z0-9_-]*)$"
             }
+          },
+          "numberingLayout": {
+            "label": "Distribución de numeración",
+            "description": "Inline conserva el formato clásico; separate reserva columnas únicamente en niveles numerados.",
+            "type": "enum",
+            "default": "inline",
+            "values": [
+              "inline",
+              "separate"
+            ],
+            "valueLabels": {
+              "inline": "Integrada",
+              "separate": "Celda independiente"
+            },
+            "inheritance": "none"
           }
         },
         "node": {
