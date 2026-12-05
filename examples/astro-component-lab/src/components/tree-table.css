@@ -41,3 +41,5 @@ astro-xmind-tree-table { display: block; }
 /* Numeración separada: únicamente se reserva espacio en niveles numerados. */
 .xmind-tree-table td.tree-number-cell { min-width: 0; width: 1%; padding: .65rem .45rem; white-space: nowrap; text-align: center; vertical-align: top; }
 .tree-number-cell .tree-number { margin: 0; }
+
+.xmind-tree-table td[data-tree-header="true"] { text-align: left; vertical-align: top; }
