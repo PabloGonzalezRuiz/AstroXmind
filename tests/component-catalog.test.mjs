@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import Ajv from 'ajv';
 import catalog from '../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
 import schema from '../examples/astro-component-lab/src/catalog/components.schema.json' with { type: 'json' };
-import { buildTreeTableRows } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
@@ -63,7 +63,7 @@ test('TreeTable component properties match actual defaults and accepted values',
 });
 
 test('node numbering dependencies, inheritance, cut and counter agree with the catalog', () => {
-  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'folded', 'id', 'numbering', 'start', 'tiered']);
+  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'folded', 'id', 'numbering', 'readable', 'role', 'start', 'tiered']);
   assert.equal(tree.properties.node.start.inheritance, 'none');
   for (const annotation of ['start=2', 'tiered=true', 'tiered=false', 'numbering=none; start=2']) assert.throws(() => rows(single(`Raíz [${annotation}]`)), /requieren numeración activa/);
   for (const start of ['0', '-1', '1.5', '9007199254740992']) assert.throws(() => rows(single(`Raíz [numbering=arabic; start=${start}]`)), /entero mayor/);
@@ -100,4 +100,14 @@ test('reference IDs are local, validated and not inherited', () => {
   assert.equal(cells[1].referenceId, undefined);
   assert.throws(() => rows(single('A [id=bad]')), /ref-nombre/);
   assert.throws(() => rows('<ul><li>A [id=ref-a]</li><li>B [id=ref-a]</li></ul>'), /id duplicado/);
+});
+
+test('TT-03.1: local reading semantics and structural numbering are independent of folding', () => {
+  const html = '<ul><li>Rótulo [role=descriptor; id=ref-rotulo; collapsible=true; folded=true]<ul><li>Texto 159 [numbering=arabic; id=ref-texto]</li><li>Otro [readable=false]</li><li>Leer [role=descriptor; readable=true]</li></ul></li></ul>';
+  const cells = buildTreeTableRows(html, { numbering: 'siblings' });
+  assert.deepEqual(treeReadingSegments(cells).map(s => s.text), ['Texto 159', 'Leer']);
+  assert.equal(cells.flat()[0].readable, false);
+  assert.match(renderTreeTableHtml(cells), /data-tree-role="descriptor" data-tree-readable="false"/);
+  assert.throws(() => rows(single('X [role=bad]')), /role/);
+  assert.throws(() => rows(single('X [readable=bad]')), /readable/);
 });
