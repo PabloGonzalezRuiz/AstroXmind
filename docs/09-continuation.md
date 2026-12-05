@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-03.7 · primera entrega · 05-12-2026
+
+TT-MOBILE-01 cerrada explícitamente por Pablo tras `1f00f7a` y publicación #515. TT-03.7 en aceptación: [laboratorio](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#enumeraciones-originales-y-editoriales) y [puente TS](https://github.com/PabloGonzalezRuiz/xmind-md-ts/tree/feature/native-original-enumeration). Entregables privados `AstroXmindResourceBundle-v0.4.xrb` y `TT-03.7-Piloto-159-Enumeracion-Original.xmind` (cinco apartados marcados, 51 nodos, cero diagnósticos). Abrir/guardar Desktop, verificar persistencia del icono y realizar muestras de numeración automática alfabética, romana, viñetas/prefijos/sufijos; cotejar extensiones antes de implementar mapeos. Aceptar visualmente en wiki. No iniciar TT-03.8 hasta cerrar o acordar el alcance pendiente. Los bloques inferiores son históricos cuando discrepan.
+
 ## TT-MOBILE-01 · Segunda barra identificada · 05-12-2026
 
 Pablo confirma que la versión anterior sigue fallando en iPhone: el texto queda oculto exactamente por la barra «En esta página». Causa reproducida en HTML real de Starlight: el host `mobile-starlight-toc` puede tener altura cero porque contiene un `nav` fijo. Se mide ahora directamente `mobile-starlight-toc > nav`, además de cabecera y variante `nav.source-mobile-tree`, sin umbral arbitrario de ancho. Regresiones con host real de altura cero, dos barras, barra oculta y cambios de viewport: check y build locales correctos, 325/325 pruebas. Pendiente aceptación física; no iniciar TT-03.7 todavía.

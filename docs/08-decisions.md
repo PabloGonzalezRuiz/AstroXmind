@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## TT-03.7 · 05-12-2026
+
+TT-MOBILE-01 aceptada por Pablo. Marcador Enumeración original identifica por SHA-256 de recurso, no por el nombre ni por aspecto; XRB v0.4 lo incorpora al grupo Procesamiento. El título literal se mantiene íntegro y el escritor experimental modifica solo asignación de marcador. El adaptador conserva formatos nativos no reconocidos sin convertirlos a arábigos. La proyección wiki solo separa prefijos explícitos, conserva ambiguos con diagnóstico y no duplica el contador. No adelantar certificación TT-05/06.
+
 ## Decisiones consolidadas · 05-12-2026
 
 V14 congelada; TT-03.1–03.6 integradas, estabilizar móvil antes de ampliar. TT-03.7: el marcador personalizado Enumeración original conserva el prefijo literal en el mismo nodo XMind; se proyecta en celda propia en wiki y se lee una vez. Editorial automática no legible. Esta rectificación sustituye la propuesta de nodo/celda literal adicional en XMind. Lectura prima sobre plegado visual. Motor de navegación único con perfiles declarativos. TM-CONV aplazada hasta pruebas de lectura y estabilización; descriptor como función semántica y cabeceras nativas como hipótesis por comprobar. [Contrato](43-tree-table-consolidacion.md) y [orden vigente](audits/2026-12-05-state-handoff.md). No publicar originales ni cambiar catálogo aceptado.

@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## Continuidad TT-03.7 · 05-12-2026
+
+TT-MOBILE-01 cerrada por aceptación explícita de Pablo en iPhone tras `1f00f7a` (CI #665, Build #698, Pages #515 correctos). La primera tarea abierta ahora es TT-03.7: implementada la separación original/editorial en Astro y el puente nativo experimental en [TS `6fc0ba4`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/6fc0ba4ba71fad58f211f2bce48d632c3f35c67d), pendiente de validación Desktop del catálogo v0.4 y de los patrones automáticos no arábigos. Después TT-03.8/04, TT-05, TT-06 y resto de la cola consolidada. No declarar cierre general de enumeraciones ni avanzar a otra fase sin autorización.
+
 ## Orden vigente consolidado · 05-12-2026
 
 [Auditoría y lista completa ordenada](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). Base `5ce18d5`: CI/Build/Pages correctos. TT-03.1–03.6 integradas; TT-03.7 no implementada. Prioridad: **TT-MOBILE-01**, aceptación y corrección si procede de flotabilidad iPhone. Después TT-03.7, TT-03.8/04, TT-05, TT-06, TT-07, piloto pregunta→temario y resto de backlog. TREETABLE-AI-01 existe en rama de investigación, no aceptada. TM-CONV queda aplazada hasta estabilización y lectura. Esta secuencia prevalece sobre todas las prioridades históricas inferiores.

@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-03.7 · 05-12-2026
+
+TT-MOBILE-01: CI #665, Build #698 y Pages #515 correctos en `1f00f7a`, aceptación física posterior de Pablo. TT-03.7: `npm run check` local correcto; compilación 238 páginas y 325/325 pruebas renderizadas tras ajustar los recuentos de ejemplos; 12/12 pruebas de catálogo, incluida enumeración mixta, diagnóstico y lectura. TS: 234 pruebas completas, tipos/lint/build; 4 pruebas específicas después de integrar roles descriptivos. XRB v0.4: 44 iconos (43 intactos + nuevo). Piloto 159 privado: 51 IDs/títulos/rutas, cinco prefijos marcados, CRC y diagnósticos correctos. Pendiente aceptación Desktop y wiki visual.
+
 ## TT-MOBILE-01 · Regresión de barra real · 05-12-2026
 
 Prueba física negativa de Pablo tras `ecb21be`. Las dos pruebas anteriores falseaban la geometría del host mediante un elemento artificial; con HTML real y `nav` fijo, ambas fallan antes de corregir. Tras medir el elemento fijo real y omitir barras ocultas, pasan ambas y el conjunto 325/325; check sin errores ni advertencias. Aceptación iPhone aún pendiente.

@@ -67,6 +67,27 @@ Esta tabla está escrita directamente en el MDX de esta página. Abre **Acciones
 Prueba a cambiar `start=3` por `start=7`, añadir otro punto o cambiar `folded=true` por `folded=false`. Puedes experimentar sin guardar y cerrar descartando los cambios.
 
 
+## Enumeraciones originales y editoriales
+
+El prefijo de un original pertenece al texto: `numberingOrigin=original` lo conserva y lo presenta en una celda del mismo nivel. La numeración editorial se añade con `numbering=arabic`: celda gris oscuro, no forma parte del texto legible. No se separan prefijos automáticamente sin la marca. Las cifras dentro del propio contenido se conservan. Los formatos ambiguos permanecen en el título, con diagnóstico en el modelo.
+
+<TreeTable profile="study" numbering="siblings" collapsible="true">
+
+- Enumeraciones de prueba [role=heading; foldMode=branch]
+  - Originales y editoriales mezcladas [role=descriptor; foldMode=numbered]
+    - 1\. Primer apartado literal [numberingOrigin=original; id=ref-tt-original]
+    - Segmento editorial añadido [numbering=arabic; id=ref-tt-editorial]
+    - a) Alternativa literal [numberingOrigin=original]
+    - IV. Epígrafe romano literal [numberingOrigin=original]
+    - • Viñeta original [numberingOrigin=original]
+    - 2024 es parte del contenido, sin enumeración
+    - Segundo segmento editorial [numbering=arabic]
+    - Texto común, no enumerado
+
+</TreeTable>
+
+En Markdown, escapar `1\.` o `1\)` cuando comiencen un título evita que el parser los convierta en una lista Markdown anidada. Esta barra no forma parte del texto de origen. La marca es local y no se hereda.
+
 ## Validación V14 · perfil de estudio
 
 Ejemplo sintético de aceptación TT-03.6; no reproduce un artículo legal. Abre y cierra las enumeraciones, comprueba los textos sin número y desplázate hasta los últimos apartados. La raíz horizontal, el color por niveles y las celdas numéricas deben permanecer coherentes. El contenido original no cambia con las mayúsculas visuales.

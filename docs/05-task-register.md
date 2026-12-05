@@ -1,5 +1,9 @@
 # Registro de tareas
 
+## TT-03.7 · 05-12-2026
+
+TT-MOBILE-01: cerrada por aceptación iPhone (1f00f7a). TT-03.7: primera entrega implementada y probada localmente, falta aceptación del marcador y catálogo v0.4, cotejo de guardado y mapeo de enumeración automática no arábiga. TT-03.8/04 queda a continuación.
+
 ## Cola operativa · 05-12-2026
 
 [Registro priorizado con puertas de cierre](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). TT-03.1–03.6: integradas y verificadas por CI; aceptación móvil pendiente. TT-MOBILE-01: primera tarea abierta; TT-03.7: pendiente implementación del marcador; TT-03.8/04: estabilización y aceptación; TT-05–07: pendientes; PILOTO-QT-01: validación Desktop e incremento; TREETABLE-AI-01: investigación abierta. Mantener backlog histórico y no confundir requisitos con entregas.

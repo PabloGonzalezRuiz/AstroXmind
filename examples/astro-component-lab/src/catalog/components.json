@@ -204,6 +204,15 @@
             "default": false,
             "inheritance": "parent"
           },
+          "numberingOrigin": {
+            "label": "Procedencia de enumeración",
+            "description": "Original separa un prefijo literal confirmado del título sin renumerarlo; editorial conserva el contador automático. No se hereda. Si el prefijo es ambiguo se conserva el título completo.",
+            "type": "enum",
+            "default": "editorial",
+            "values": ["original", "editorial"],
+            "valueLabels": {"original": "Original de la fuente", "editorial": "Editorial (estudio)"},
+            "inheritance": "none"
+          },
           "start": {
             "label": "Número inicial",
             "description": "Fija o reinicia el contador del grupo de hermanos. Sin valor explícito continúa el contador, que empieza en uno por grupo.",

@@ -21,9 +21,10 @@ type HtmlNode = {
 type NodeRole = 'content' | 'descriptor' | 'heading';
 type ReadableMode = 'auto' | 'true' | 'false';
 type Numbering = { enabled?: boolean; tiered?: boolean; start?: number };
+type NumberingOrigin = 'original' | 'editorial';
 type FoldMode = 'auto' | 'branch' | 'numbered';
-type TreeNode = { foldMode?: FoldMode; enumerated?: boolean; role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
-type TableCell = { foldMode: 'branch' | 'numbered'; enumerated: boolean; hiddenCount: number; profile: 'classic' | 'study'; descriptorCase: 'original' | 'uppercase'; enumerationCase: 'original' | 'capitalize'; floating: boolean; numberingLayout: 'inline' | 'separate'; role: NodeRole; readable: boolean; referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
+type TreeNode = { foldMode?: FoldMode; enumerated?: boolean; role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; originalLabelHtml?: string; enumerationDiagnostic?: string; numberingOrigin?: NumberingOrigin; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
+type TableCell = { foldMode: 'branch' | 'numbered'; enumerated: boolean; hiddenCount: number; profile: 'classic' | 'study'; descriptorCase: 'original' | 'uppercase'; enumerationCase: 'original' | 'capitalize'; floating: boolean; numberingLayout: 'inline' | 'separate'; role: NodeRole; readable: boolean; referenceId?: string; labelHtml: string; originalLabelHtml?: string; enumerationDiagnostic?: string; numberingOrigin: NumberingOrigin; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
 type NumberingMode = 'none' | 'siblings' | 'path';
 export interface Props { foldMode?: FoldMode; profile?: 'classic' | 'study'; descriptorCase?: 'auto' | 'original' | 'uppercase'; enumerationCase?: 'auto' | 'original' | 'capitalize'; floating?: 'auto' | 'true' | 'false'; numberingLayout?: 'inline' | 'separate'; numbering?: NumberingMode; collapsible?: boolean | 'true' | 'false'; folded?: boolean | 'true' | 'false'; levelClasses?: string }
 export type PropertyOrigin = { kind: 'node' | 'component' | 'level' | 'default' | 'counter'; key?: string; level?: number };
@@ -119,7 +120,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     return `<${tag}>${content}</${tag}>`;
   }
 
-  function extractAttributes(labelHtml: string): { foldMode?: FoldMode; role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
+  function extractAttributes(labelHtml: string): { foldMode?: FoldMode; role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; numberingOrigin?: NumberingOrigin; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
     // Only a trailing, plain-text annotation is metadata; inline code stays literal.
     const match = labelHtml.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
     if (!match) {
@@ -149,6 +150,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     if (options.numbering !== undefined && !nodeProperties.numbering.values.includes(options.numbering)) throw new Error('TreeTable: numbering de nodo debe ser arabic o none.');
     if (options.role !== undefined && !nodeProperties.role.values.includes(options.role)) throw new Error('TreeTable: role debe ser content, descriptor o heading.');
     if (options.readable !== undefined && !nodeProperties.readable.values.includes(options.readable)) throw new Error('TreeTable: readable debe ser auto, true o false.');
+    if (options.numberingOrigin !== undefined && !nodeProperties.numberingOrigin.values.includes(options.numberingOrigin)) throw new Error('TreeTable: numberingOrigin debe ser original o editorial.');
     if (options.foldMode !== undefined && !nodeProperties.foldMode.values.includes(options.foldMode)) throw new Error('TreeTable: foldMode no válido.');
     const start = options.start === undefined ? undefined : Number(options.start);
     if (start !== undefined && (!startPattern.test(options.start) || !Number.isSafeInteger(start) || start < nodeProperties.start.constraints.minimum || start > nodeProperties.start.constraints.maximum)) {
@@ -161,6 +163,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       foldMode: options.foldMode as FoldMode | undefined,
       role: options.role as NodeRole | undefined,
       readable: options.readable as ReadableMode | undefined,
+      numberingOrigin: options.numberingOrigin as NumberingOrigin | undefined,
       referenceId: options.id,
       labelHtml: labelHtml.slice(0, match.index).trimEnd(),
       numbering: options.numbering !== undefined || options.tiered !== undefined || start !== undefined
@@ -192,9 +195,9 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         const message = error instanceof Error ? error.message : String(error);
         throw new Error(`${message} Nodo: «${context || '(sin texto)'}».`, { cause: error });
       }
-      const { labelHtml, role, readable, foldMode: nodeFoldMode, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
+      const { labelHtml, role, readable, numberingOrigin, foldMode: nodeFoldMode, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
       const children = nestedLists.flatMap(parseList);
-      return { role, readable, foldMode: nodeFoldMode, referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
+      return { role, readable, numberingOrigin, foldMode: nodeFoldMode, referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
     });
   }
 
@@ -239,11 +242,25 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         foldMode: resolve(node.foldMode,inherited.foldMode),
         role: resolve(node.role, defaultValue('content')),
         readable: resolve(node.readable, defaultValue('auto')),
+        numberingOrigin: resolve(node.numberingOrigin, defaultValue('editorial')),
       };
       node.role = properties.role.value as NodeRole;
       node.effectiveReadable = properties.readable.value === 'auto' ? node.role !== 'descriptor' : properties.readable.value === 'true';
-      const enabled = properties.numbering.value === 'arabic';
+      const original = properties.numberingOrigin.value === 'original';
+      if (original && (node.numbering?.enabled === true || node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: enumeración original incompatible con contador automático explícito.');
+      const enabled = !original && properties.numbering.value === 'arabic';
       node.enumerated = enabled;
+      if (original) {
+        // Only explicit provenance enables splitting; never guess from an unmarked title.
+        // Keep the entire original HTML for lossless reading, including inline content.
+        const prefix = /^((?:\d+(?:\.\d+)*[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)]|[•◦▪‣–—]))(?:\s|&nbsp;)+(?=\S)/u.exec(node.labelHtml);
+        if (prefix) {
+          node.originalLabelHtml = node.labelHtml;
+          node.numberLabel = prefix[1];
+          node.labelHtml = node.labelHtml.slice(prefix[0].length);
+          node.enumerated = true;
+        } else node.enumerationDiagnostic = 'original-prefix-ambiguous';
+      }
       node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;
       if (!enabled && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: start y tiered requieren numeración activa, propia o heredada.');
       let nextPath: number[] = [];
@@ -265,7 +282,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       const canFold = node.foldMode === 'numbered' ? node.children.some(child=>child.enumerated) : node.children.length > 0;
       properties.collapsible.effective = canFold;
       properties.folded.effective = Boolean(node.collapsible && canFold);
-      inspection?.set(node.key, { key: node.key, parent, level, label: parse(node.labelHtml).text, hasChildren: node.children.length > 0, properties });
+      inspection?.set(node.key, { key: node.key, parent, level, label: parse(node.originalLabelHtml ?? node.labelHtml).text, hasChildren: node.children.length > 0, properties });
     }
   }
   resolveNodes(tree, defaults);
@@ -292,11 +309,12 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       enumerationCase: enumerationCase === 'auto' ? (study ? 'capitalize' : 'original') : enumerationCase,
       floating: floating === 'auto' ? study : floating === 'true',
       numberingLayout, role: node.role!, readable: node.effectiveReadable!,
+      numberingOrigin: node.numberingOrigin ?? 'editorial', originalLabelHtml: node.originalLabelHtml, enumerationDiagnostic: node.enumerationDiagnostic,
       labelHtml: node.labelHtml, referenceId: node.referenceId,
       key: node.key!, parent: node.parent!, collapsible: Boolean(node.collapsible && hiddenCount),
       folded: Boolean(node.folded && node.collapsible && hiddenCount),
       level, resolvedClass: node.resolvedClass,
-      numberLabel: numbering === 'none' ? undefined : node.numberLabel,
+      numberLabel: numbering === 'none' && node.numberingOrigin !== 'original' ? undefined : node.numberLabel,
       rowspan: span > 1 ? span : undefined,
       colspan: colspan && colspan > 1 ? colspan : undefined,
     });
@@ -340,12 +358,15 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
     const semantic = cell.resolvedClass && cell.resolvedClass !== 'none' ? cell.resolvedClass : '';
     const hasNumberCell = separate && Boolean(cell.numberLabel);
     const colspan = cell === header ? headerWidth : separate ? Array.from({length: cell.colspan ?? 1}, (_,i) => widthAt(cell.level+i)).reduce((sum,w)=>sum+w,0) - Number(hasNumberCell) : cell.colspan ?? 1;
-    const numberCell = hasNumberCell ? `<td class="tree-number-cell nivel-${cell.level}" data-tree-number-for="${cell.key}"${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''} aria-hidden="true"><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
+    const original = cell.numberingOrigin === 'original';
+    const numberCell = hasNumberCell ? `<td class="tree-number-cell nivel-${cell.level}${original && semantic ? ' ' + escapeAttr(semantic) : ''}" data-tree-number-for="${cell.key}" data-tree-number-origin="${cell.numberingOrigin}"${original && semantic ? ` data-tree-class="${escapeAttr(semantic)}"` : ''}${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''}${original ? '' : ' aria-hidden="true"'}><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
     const attrs = [
       cell.referenceId && `id="${escapeAttr(idPrefix + cell.referenceId)}"`,
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,
       `data-tree-role="${cell.role}"`, `data-tree-readable="${cell.readable}"`,
+      original && 'data-tree-number-origin="original"',
+      cell.enumerationDiagnostic && `data-tree-enumeration-diagnostic="${cell.enumerationDiagnostic}"`,
       cell.enumerated && 'data-tree-enumerated="true"',
       cell.collapsible && `data-tree-fold-mode="${cell.foldMode}"`,
       cell.collapsible && `data-tree-hidden-count="${cell.hiddenCount}"`,
@@ -358,7 +379,7 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
     const labelClass = ['tree-label',cell.role === 'descriptor' && cell.descriptorCase === 'uppercase' ? 'tree-uppercase' : '',cell.role !== 'descriptor' && cell.numberLabel && cell.enumerationCase === 'capitalize' ? 'tree-capitalize' : ''].filter(Boolean).join(' ');
     const content = enhanced ? `<span class="${labelClass}">${label}</span>` : label;
     const button = cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : '';
-    const prefix = cell.numberLabel && !hasNumberCell ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : '';
+    const prefix = cell.numberLabel && !hasNumberCell ? `<span class="tree-number" data-tree-number-origin="${cell.numberingOrigin}"${original ? '' : ' aria-hidden="true"'}>${escapeAttr(cell.numberLabel)}</span> ` : '';
     const inner = cell.profile === 'study' ? `${prefix}${content}${button}${cell.collapsible ? '<span class="tree-fold-summary" aria-hidden="true" hidden></span>' : ''}` : `${button}${prefix}${content}`;
     return `${numberCell}<td ${attrs}>${enhanced ? `<div class="tree-cell-content${cell.floating && cell !== header && (cell.rowspan ?? 1) > 1 ? ' tree-sticky' : ''}">${inner}</div>` : inner}</td>`;
   };
@@ -372,5 +393,5 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
  * El lector no debe recuperar texto del DOM renderizado.
  */
 export function treeReadingSegments(rows: TableCell[][]) {
-  return rows.flat().filter(cell => cell.readable).sort((a,b) => Number(a.key)-Number(b.key)).map(cell => ({ key: cell.key, referenceId: cell.referenceId, text: parse(cell.labelHtml.replace(/<br\s*\/?\s*>/gi, ' ')).text.replace(/\s+/g,' ').trim() })).filter(segment => segment.text.length > 0);
+  return rows.flat().filter(cell => cell.readable || (cell.numberingOrigin === 'original' && cell.numberLabel)).sort((a,b) => Number(a.key)-Number(b.key)).map(cell => ({ key: cell.key, referenceId: cell.referenceId, text: parse((cell.readable ? cell.originalLabelHtml ?? cell.labelHtml : cell.numberLabel ?? '').replace(/<br\s*\/?\s*>/gi, ' ')).text.replace(/\s+/g,' ').trim() })).filter(segment => segment.text.length > 0);
 }

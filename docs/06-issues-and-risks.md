@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## Actualización 05-12-2026
+
+TT-MOBILE-01 cerrada: el usuario confirma representación correcta en iPhone y explica el solapamiento de barras en pantalla estrecha; conservar regresión del `nav` real. TT-03.7 sigue abierta para aceptación y formatos automáticos no arábigos. El puente TS conserva extensiones no mapeadas y emite diagnóstico; no deducir procedencia por prefijo, nombre o color.
+
 ## Incidencias abiertas · 05-12-2026
 
 - TT-MOBILE-01: último cambio `5ce18d5` mide el límite visible de la barra superior/TOC; regresión automatizada verde. Comprobar Safari iPhone físico (tacto e inercia) y desplazamiento inicial al plegar. No dar por resuelto por CI.

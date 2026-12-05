@@ -64,7 +64,7 @@ test('TreeTable component properties match actual defaults and accepted values',
 });
 
 test('node numbering dependencies, inheritance, cut and counter agree with the catalog', () => {
-  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'foldMode', 'folded', 'id', 'numbering', 'readable', 'role', 'start', 'tiered']);
+  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'foldMode', 'folded', 'id', 'numbering', 'numberingOrigin', 'readable', 'role', 'start', 'tiered']);
   assert.equal(tree.properties.node.start.inheritance, 'none');
   for (const annotation of ['start=2', 'tiered=true', 'tiered=false', 'numbering=none; start=2']) assert.throws(() => rows(single(`Raíz [${annotation}]`)), /requieren numeración activa/);
   for (const start of ['0', '-1', '1.5', '9007199254740992']) assert.throws(() => rows(single(`Raíz [numbering=arabic; start=${start}]`)), /entero mayor/);
@@ -111,6 +111,21 @@ test('TT-03.1: local reading semantics and structural numbering are independent 
   assert.match(renderTreeTableHtml(cells), /data-tree-role="descriptor" data-tree-readable="false"/);
   assert.throws(() => rows(single('X [role=bad]')), /role/);
   assert.throws(() => rows(single('X [readable=bad]')), /readable/);
+});
+
+test('TT-03.7: original labels remain literal and readable; editorial numbers do not', () => {
+  const html='<ul><li>Rama [role=heading]<ul><li>1. <strong>Original</strong> [numberingOrigin=original]</li><li>Editorial [numbering=arabic]</li><li>a) Alternativa [numberingOrigin=original]</li><li>IV. Romano [numberingOrigin=original; readable=false]</li><li>• Viñeta [numberingOrigin=original]</li><li>2024 es el año</li><li>Prefijo ambiguo [numberingOrigin=original]</li><li>Otra editorial [numbering=arabic]</li></ul></li></ul>';
+  const table=buildTreeTableRows(html,{profile:'study',numbering:'siblings',collapsible:true});
+  const cells=table.flat();
+  assert.deepEqual(cells.map(c=>c.numberLabel),[undefined,'1.','1.','a)','IV.','•',undefined,undefined,'2.']);
+  assert.deepEqual(treeReadingSegments(table).map(s=>s.text),['Rama','1. Original','Editorial','a) Alternativa','IV.','• Viñeta','2024 es el año','Prefijo ambiguo','Otra editorial']);
+  const doc=new JSDOM(renderTreeTableHtml(table)).window.document;
+  const labels=[...doc.querySelectorAll('td[data-tree-number-for]')];
+  assert.deepEqual(labels.map(c=>[c.textContent,c.dataset.treeNumberOrigin,c.hasAttribute('aria-hidden')]),[['1.','original',false],['1.','editorial',true],['a)','original',false],['IV.','original',false],['•','original',false],['2.','editorial',true]]);
+  assert.equal(doc.querySelector('[data-tree-key="1"]').textContent,'Original');
+  assert.equal(doc.querySelector('[data-tree-key="7"]').dataset.treeEnumerationDiagnostic,'original-prefix-ambiguous');
+  assert.throws(()=>rows(single('a) Original [numberingOrigin=original; numbering=arabic]')),/incompatible/);
+  assert.equal(rows(single('a) Original [numberingOrigin=original]'),{profile:'study'})[0].numberLabel,'a)');
 });
 
 test('TT-03.2: separate numbering has no gaps or duplicate semantic cells', () => {

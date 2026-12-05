@@ -1,5 +1,9 @@
 # Estado real de AstroXmind
 
+## TT-03.7 · 05-12-2026
+
+TT-MOBILE-01 aceptada físicamente en iPhone por Pablo. TT-03.7: proyección original/editorial implementada en wiki, puente TS experimental y catálogo XRB v0.4 preparados. Original conserva prefijo y semántica; editorial conserva contador arábigo. Formatos originales numéricos, alfabéticos, romanos y viñetas probados; numeración automática alternativa nativa pendiente de evidencia. Pendiente aceptación visual y guardar/reimportar Desktop. No equivale al round-trip general TT-05 ni al lector real TT-06.
+
 ## Estado auditado · 05-12-2026
 
 [Informe integral](audits/2026-12-05-state-handoff.md). `5ce18d5` en main: CI #662, Build #695 y Pages #512 exitosos. TT-03.1–03.6 integradas con regresiones; corrección de límite TOC móvil publicada, aceptación Safari iOS pendiente. TT-03.7 solo documentada. TT-05/06/07 pendientes de integración y aceptación. Matrix y Directorio tienen aceptación experimental limitada; piloto pregunta-temario espera prueba Desktop. SOURCE-NAV-01 publicado, distinto de navegación continua. TREETABLE-AI-01 en rama de investigación, prompt provisional. COVER-01 no cerrado. Las secciones inferiores son históricas cuando discrepan.

@@ -1,5 +1,9 @@
 # Changelog
 
+## TT-03.7 · 05-12-2026
+
+TT-MOBILE-01 aceptada por Pablo. Primera implementación de procedencia original/editorial, celda y lectura diferenciadas, catálogo e inspector; laboratorio de enumeraciones mixtas. Puente experimental nativo y XRB v0.4; aceptación Desktop y formatos automáticos alternativos pendientes.
+
 ## Corte de estado · 05-12-2026
 
 Base funcional `5ce18d5`: integración TT-03.1–03.6, perfil estudio, numeración independiente, plegado selectivo, inspector y laboratorio V14; correcciones de flotabilidad Chrome y límite TOC móvil. CI, Build y Pages correctos. Pendiente aceptación iPhone, TT-03.7 y continuidad. [Auditoría](docs/audits/2026-12-05-state-handoff.md).

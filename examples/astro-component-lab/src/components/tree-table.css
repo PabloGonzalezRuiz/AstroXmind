@@ -55,6 +55,7 @@ astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.nivel-3:n
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.nivel-4:not([data-tree-class]) { background: #273545; }
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.nivel-5:not([data-tree-class]) { background: #202b38; }
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.tree-number-cell { min-width: 0; width: 1%; padding-inline: .4rem; text-align: center; }
+astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.tree-number-cell[data-tree-number-origin="editorial"] { background: #202020; color: #fff; }
 astro-xmind-tree-table[data-tree-profile="study"] .tree-number { font-weight: 600; }
 .tree-uppercase { text-transform: uppercase; }
 .tree-capitalize { text-transform: capitalize; }

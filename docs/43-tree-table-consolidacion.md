@@ -1,5 +1,9 @@
 # H-TREETABLE / TT-02 — Contrato semántico y consolidación
 
+## TT-03.7 · primera implementación · 05-12-2026
+
+TT-MOBILE-01 cerrada por aceptación del usuario. `numberingOrigin=original` declara localmente el prefijo literal, se separa en la celda del nivel en perfil de estudio y se lee una sola vez; numeración automática editorial en gris oscuro, excluida de la proyección de lectura. Prefijos ambiguos no se borran ni renumeran. Puente experimental [TS](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/feature/native-original-enumeration/docs/native-enumeration.md) y catálogo XRB v0.4. No confundir Markdown de proyección con título nativo exacto (este permanece en la envolvente). Pendientes aceptación visual, apertura/guardado Desktop y patrones automáticos no arábigos. TT-05/06 todavía no certificados.
+
 ## Estado de implementación · 05-12-2026
 
 TT-03.1–03.6 integradas en main (`e165e48`, `3b634d5`, `d4f5be6`, `b4278c0`, `f7c2ed3`, `5008159`). Corrección de flotabilidad Chrome `bf23fd7` y límite TOC móvil `5ce18d5`; CI/Build/Pages correctos, aceptación iPhone pendiente. El texto inferior conserva diseño e inventario inicial, no describe necesariamente toda la implementación actual. TT-03.7 sigue pendiente y rige su última rectificación: marcador Enumeración original. TT-05–07 no certificados. [Auditoría vigente](audits/2026-12-05-state-handoff.md).

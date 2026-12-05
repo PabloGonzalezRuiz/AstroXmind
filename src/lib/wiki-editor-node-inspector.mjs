@@ -112,8 +112,9 @@ export function renderNodeInspector({ doc, fields, message, target, jump }) {
     refresh();
   }
   function updateRules(){
-    const number=controls.get('numbering');const active=number.getValue()==='arabic';
+    const number=controls.get('numbering');const origin=controls.get('numberingOrigin');const original=origin.getValue()==='original';const active=!original&&number.getValue()==='arabic';
     number.refresh();
+    if(original) { number.source.textContent+=' · El prefijo original se conserva; no activar un contador automático en este nodo.'; }
     const hidden=(target.props.numbering??descriptor.properties.component.numbering.default)==='none';
     if(active&&hidden)number.source.textContent+=' · Al aplicar una declaración de numeración, se activará su presentación en la tabla.';
     for(const key of ['start','tiered']){const c=controls.get(key);if(!active&&c.enable.checked){c.enable.checked=false;c.setValue(c.state.fallback?.value??null);}c.refresh();c.enable.disabled=!active;c.control.disabled=!active||!c.enable.checked;if(!active)c.source.textContent+=' · Requiere numeración activa.';else if(key==='tiered'&&target.props.numbering==='siblings')c.source.textContent+=' · La ruta solo se muestra con numbering="path" en la etiqueta.';}
@@ -125,7 +126,7 @@ export function renderNodeInspector({ doc, fields, message, target, jump }) {
     mode.refresh();
     const effectiveMode=mode.getValue()==='auto'?(target.props.profile==='study'?'numbered':'branch'):mode.getValue();
     if(mode.getValue()==='auto') mode.source.textContent += effectiveMode==='numbered'?' · Efectivo: solo enumeración.':' · Efectivo: rama completa.';
-    if(effectiveMode==='numbered' && ![...target.nodes.values()].some(n=>n.parent===target.node.key && n.properties.numbering.value==='arabic')) {
+    if(effectiveMode==='numbered' && ![...target.nodes.values()].some(n=>n.parent===target.node.key && (n.properties.numbering.value==='arabic' || n.properties.numberingOrigin.value==='original'))) {
       collapsible.source.textContent+=' · No hay hijos enumerados para plegar.';
       fold.source.textContent+=' · Sin enumeración plegable en este nodo.';
     }
