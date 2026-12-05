@@ -104,6 +104,16 @@ class AstroXmindTreeTable extends HTMLElement {
         this.bodyCleanup?.();
         this.floatingCleanup?.();
         // Keep frame, scrollport, fullscreen and action buttons alive.
+        // The build annotates citations only in the active projection. Carry
+        // their stable identities to the alternate projection before mounting.
+        const oldCells=new Map(oldRows.flatMap(row=>Array.from(row.querySelectorAll<HTMLTableCellElement>('td[data-tree-key]'))).map(cell=>[cell.dataset.treeKey,cell]));
+        for(const cell of nextBody.querySelectorAll<HTMLTableCellElement>('td[data-tree-key]')) {
+          const old=oldCells.get(cell.dataset.treeKey);
+          if(!old) continue;
+          const oldLinks=Array.from(old.querySelectorAll<HTMLAnchorElement>('a[data-doc-reference]'));
+          const newLinks=Array.from(cell.querySelectorAll<HTMLAnchorElement>('a[data-doc-reference]'));
+          if(oldLinks.length===newLinks.length) oldLinks.forEach((link,i)=>{if(link.id&&link.dataset.docReference===newLinks[i].dataset.docReference)newLinks[i].id=link.id;});
+        }
         body.replaceChildren(...Array.from(nextBody.children));
         nextBody.replaceChildren(...oldRows);
         alternate.dataset.treeAlternate=previousProfile;
