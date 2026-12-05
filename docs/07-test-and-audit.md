@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-MOBILE-01 · Regresión de barra real · 05-12-2026
+
+Prueba física negativa de Pablo tras `ecb21be`. Las dos pruebas anteriores falseaban la geometría del host mediante un elemento artificial; con HTML real y `nav` fijo, ambas fallan antes de corregir. Tras medir el elemento fijo real y omitir barras ocultas, pasan ambas y el conjunto 325/325; check sin errores ni advertencias. Aceptación iPhone aún pendiente.
+
 ## Regresión TT-MOBILE-01 · 05-12-2026
 
 La prueba nueva falla antes de corregir (110 != 154 px) ante cambio de viewport sin scroll documental y pasa tras escuchar `visualViewport.resize/scroll`; comprueba también offsetTop. Check local correcto (0 errores/advertencias, 1 sugerencia); build local correcto (238 páginas, 325/325 pruebas). No sustituye una prueba física iPhone; aceptación abierta.

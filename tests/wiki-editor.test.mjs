@@ -758,13 +758,21 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const table=cell.closest('astro-xmind-tree-table');const scroll=table.querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
-    const bar=window.document.querySelector('starlight-mobile-toc')??window.document.body.appendChild(window.document.createElement('starlight-mobile-toc'));
+    const host=window.document.querySelector('mobile-starlight-toc');assert.ok(host);
+    const bar=host.querySelector('nav');assert.ok(bar);
+    const header=window.document.querySelector('header.header');assert.ok(header);
+    // The host contains a fixed-position nav and has no layout height.
+    host.getBoundingClientRect=()=>rect(0,0);
+    header.getBoundingClientRect=()=>rect(0,58);
     bar.style.display='block';bar.style.visibility='visible';bar.getBoundingClientRect=()=>rect(58,106);
     scroll.getBoundingClientRect=()=>rect(-200,1000);
     cell.getBoundingClientRect=()=>rect(-120,800);
     item.getBoundingClientRect=()=>{const offset=parseFloat(item.style.getPropertyValue('--tree-sticky-offset'))||0;return rect(-112+offset,-72+offset);};
     window.dispatchEvent(new window.Event('scroll'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
-    assert.ok(item.getBoundingClientRect().top>=110);
+    assert.equal(item.getBoundingClientRect().top,110);
+    bar.style.display='none';
+    window.dispatchEvent(new window.Event('resize'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
+    assert.equal(item.getBoundingClientRect().top,62);
   } finally {dom.window.close();}
 });
 
@@ -781,7 +789,9 @@ test('TT mobile: changing visual viewport updates floating labels without a docu
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const scroll=cell.closest('astro-xmind-tree-table').querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
-    const bar=window.document.querySelector('starlight-mobile-toc')??window.document.body.appendChild(window.document.createElement('starlight-mobile-toc'));
+    const host=window.document.querySelector('mobile-starlight-toc');assert.ok(host);
+    const bar=host.querySelector('nav');assert.ok(bar);
+    host.getBoundingClientRect=()=>rect(0,0);
     let bottom=106;
     bar.style.display='block';bar.style.visibility='visible';bar.getBoundingClientRect=()=>rect(58,bottom);
     scroll.getBoundingClientRect=()=>rect(-200,1000);

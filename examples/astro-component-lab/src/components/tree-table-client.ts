@@ -131,17 +131,12 @@ class AstroXmindTreeTable extends HTMLElement {
         if (ancestor === frame && isFullscreen()) break;
       }
       if (!isFullscreen()) {
-        for (const header of document.querySelectorAll<HTMLElement>('header.header, .mobile-starlight-toc, mobile-starlight-toc')) {
-          const box = header.getBoundingClientRect();
-          if (box.height > 0 && box.top <= boundary + 2 && box.bottom > boundary) boundary = box.bottom;
-        }
-      }
-      // On narrow layouts Starlight renders its secondary sticky bar as
-      // starlight-mobile-toc (not mobile-starlight-toc). Its visible bottom,
-      // not a guessed clearance, is the upper boundary for floating labels.
-      if (!isFullscreen() && window.matchMedia?.('(max-width: 700px)').matches) {
         boundary = Math.max(boundary, window.visualViewport?.offsetTop ?? 0);
-        const bars = document.querySelectorAll<HTMLElement>('starlight-mobile-toc, .mobile-starlight-toc, mobile-starlight-toc, header.header');
+        // Starlight's custom element is only a host: its fixed nav is out of
+        // flow, so the host can have zero height even when the bar is visible.
+        // Measure the rendered nav itself, including our source-tree variant.
+        // Visibility, not a hardcoded viewport breakpoint, decides coverage.
+        const bars = document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, nav.source-mobile-tree');
         for (const bar of bars) {
           const box = bar.getBoundingClientRect();
           const style = getComputedStyle(bar);

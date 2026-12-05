@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-MOBILE-01 · Segunda barra identificada · 05-12-2026
+
+Pablo confirma que la versión anterior sigue fallando en iPhone: el texto queda oculto exactamente por la barra «En esta página». Causa reproducida en HTML real de Starlight: el host `mobile-starlight-toc` puede tener altura cero porque contiene un `nav` fijo. Se mide ahora directamente `mobile-starlight-toc > nav`, además de cabecera y variante `nav.source-mobile-tree`, sin umbral arbitrario de ancho. Regresiones con host real de altura cero, dos barras, barra oculta y cambios de viewport: check y build locales correctos, 325/325 pruebas. Pendiente aceptación física; no iniciar TT-03.7 todavía.
+
 ## TT-MOBILE-01 · Corrección preparada · 05-12-2026
 
 Reproducida en prueba JSDOM la falta de recálculo ante eventos `visualViewport.resize/scroll` sin desplazamiento del documento (110 frente a 154 px esperados). El cliente ya escucha ambos eventos, con limpieza/reconexión. `npm run check` correcto; `npm run build`: 238 páginas y 325/325 pruebas correctas. Falta verificar despliegue y probar en Safari iPhone físico; no iniciar TT-03.7 hasta aceptación/autorización.
