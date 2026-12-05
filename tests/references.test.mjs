@@ -72,3 +72,12 @@ test('cached Markdown URLs are resolved again at render time using stable identi
  assert.equal(rendered.querySelector('a').getAttribute('href'),'/base/renamed/#ref-detail');
  assert.ok(rendered.querySelector('code').text.includes('doc:doc-999999'));
 });
+
+
+test('inert alternate TreeTable projections are not duplicate destinations or citations', () => {
+  const active='<h2 id="ref-detail">Detail</h2>';
+  const inert='<template data-tree-alternate="study"><table><tbody><tr><td id="ref-detail">Detail</td></tr></tbody></table><a href="doc:invalid">Inactive</a></template>';
+  const result=validateRenderedReferences(makeIndex(),pages(undefined,active+inert));
+  assert.equal(result.references.length,1);
+  assert.throws(()=>validateRenderedReferences(makeIndex(),pages(undefined,inert)),/destino inexistente/);
+});
