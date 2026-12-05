@@ -2,6 +2,10 @@ interface TreeReadingState { folded: string[]; x: number; y: number }
 class AstroXmindTreeTable extends HTMLElement {
   captureReadingState?: () => TreeReadingState;
   restoreReadingState?: (state: TreeReadingState) => void;
+  private activeReadingKey?: string;
+  setReadingTarget(key: string | null) { this.activeReadingKey = key ?? undefined; if(key) this.revealReadingKey?.(key); }
+  private revealReadingKey?: (key: string) => HTMLElement | null;
+  revealNode(key: string): HTMLElement | null { return this.revealReadingKey?.(key) ?? null; }
   private findAndReveal?: (id: string) => HTMLElement | null;
   revealTarget(id: string): HTMLElement | null { return this.findAndReveal?.(id) ?? null; }
   private floatingCleanup?: () => void;
@@ -86,6 +90,20 @@ class AstroXmindTreeTable extends HTMLElement {
       siblings.push(cell);
       depth = Math.max(depth, Number(cell.dataset.treeLevel) + 1);
     }
+    const byKey = new Map(cells.map(cell=>[cell.dataset.treeKey!,cell]));
+    const hidesChild = (parent: HTMLTableCellElement, child: HTMLTableCellElement) => parent.dataset.treeFoldMode !== 'numbered' || child.dataset.treeEnumerated === 'true';
+    const hidesReading = (key:string) => {
+      let child = this.activeReadingKey ? byKey.get(this.activeReadingKey) : undefined;
+      const seen = new Set<string>();
+      while (child?.dataset.treeParent && !seen.has(child.dataset.treeKey!)) {
+        seen.add(child.dataset.treeKey!);
+        const parent = byKey.get(child.dataset.treeParent);
+        if (!parent) break;
+        if(parent.dataset.treeKey === key) return hidesChild(parent,child);
+        child=parent;
+      }
+      return false;
+    };
     const allCollapsed = () => foldableKeys.every(key => collapsed.has(key));
     const syncToggleAll = () => {
       const expand = allCollapsed();
@@ -120,7 +138,7 @@ class AstroXmindTreeTable extends HTMLElement {
       const rows: HTMLTableCellElement[][] = [];
       const place = (cell: HTMLTableCellElement, firstRow: number): number => {
         const key = cell.dataset.treeKey!;
-        const descendants = collapsed.has(key) ? [] : (children.get(key) ?? []);
+        const descendants = (children.get(key) ?? []).filter(child => !collapsed.has(key) || !hidesChild(cell,child));
         if (cell.dataset.treeHeader === 'true') {
           (rows[firstRow] ??= []).push(cell);
           cell.rowSpan = 1;
@@ -158,15 +176,18 @@ class AstroXmindTreeTable extends HTMLElement {
       if (!button) return;
       const expanded = !collapsed.has(cell.dataset.treeKey!);
       button.setAttribute('aria-expanded', String(expanded));
-      button.setAttribute('aria-label', expanded ? 'Plegar rama' : 'Desplegar rama');
-      button.querySelector('span')!.textContent = expanded ? '−' : '+';
+      const kind = cell.dataset.treeFoldMode === 'numbered' ? 'enumeración' : 'rama';
+      button.setAttribute('aria-label', (expanded ? 'Plegar ' : 'Desplegar ')+kind);
+      button.querySelector('span')!.textContent = this.dataset.treeProfile === 'study' ? (expanded ? '⌄' : '›') : (expanded ? '−' : '+');
+      const summary=cell.querySelector<HTMLElement>('.tree-fold-summary');
+      if(summary){summary.hidden=expanded;summary.textContent='… ('+(cell.dataset.treeHiddenCount ?? '0')+')';}
     };
     this.captureReadingState = () => ({ folded: [...collapsed], x: scroller.scrollLeft, y: scroller.scrollTop });
     this.restoreReadingState = ({ folded, x, y }) => {
       collapsed.clear();
       const foldedKeys = new Set(folded);
       for (const cell of cells) {
-        if (foldedKeys.has(cell.dataset.treeKey!)) collapsed.add(cell.dataset.treeKey!);
+        if (foldedKeys.has(cell.dataset.treeKey!) && foldableKeys.includes(cell.dataset.treeKey!) && !hidesReading(cell.dataset.treeKey!)) collapsed.add(cell.dataset.treeKey!);
         syncToggle(cell);
       }
       redraw();
@@ -180,10 +201,22 @@ class AstroXmindTreeTable extends HTMLElement {
       syncToggle(cell);
       button.addEventListener('click', () => {
         const key = cell.dataset.treeKey!;
+        if (!collapsed.has(key) && hidesReading(key)) return;
+        const study = this.dataset.treeProfile === 'study';
+        const anchor = button.getBoundingClientRect().top;
         if (collapsed.has(key)) collapsed.delete(key); else collapsed.add(key);
         syncToggle(cell);
         const hadFocus = document.activeElement === button;
         redraw();
+        if (study) {
+          updateFloating();
+          const delta = button.getBoundingClientRect().top-anchor;
+          if (Math.abs(delta)>1) {
+            if(isFullscreen()) scroller.scrollTop += delta;
+            else window.scrollBy({top:delta,behavior:'instant'});
+            updateFloating();
+          }
+        }
         if (hadFocus) button.focus({ preventScroll: true });
       });
     }
@@ -198,6 +231,20 @@ class AstroXmindTreeTable extends HTMLElement {
         });
       });
     }
+    this.revealReadingKey = (key) => {
+      const target = byKey.get(key);
+      if(!target) return null;
+      let child=target;
+      let changed=false;
+      while(child.dataset.treeParent) {
+        const parent=byKey.get(child.dataset.treeParent);
+        if(!parent) break;
+        if(hidesChild(parent,child) && collapsed.delete(parent.dataset.treeKey!)){syncToggle(parent);changed=true;}
+        child=parent;
+      }
+      if(changed) redraw();
+      return target;
+    };
     this.findAndReveal = (id) => {
       // Folded cells are detached from the DOM but remain in this instance's map.
       let target: HTMLElement | undefined;
@@ -207,15 +254,7 @@ class AstroXmindTreeTable extends HTMLElement {
         return target !== undefined;
       });
       if (!cell) return null;
-      const byKey = new Map(cells.map(cell => [cell.dataset.treeKey!, cell]));
-      let parent = cell.dataset.treeParent;
-      while (parent) {
-        collapsed.delete(parent);
-        const ancestor = byKey.get(parent)!;
-        syncToggle(ancestor);
-        parent = ancestor.dataset.treeParent;
-      }
-      redraw();
+      this.revealReadingKey?.(cell.dataset.treeKey!);
       return target ?? null;
     };
     if (this.hasAttribute('data-tree-floating')) {
