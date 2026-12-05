@@ -723,3 +723,26 @@ test('TT-03.6: published study table folds selectively and reveals the active re
     assert.ok(byId('cola'));assert.equal(byId('extensa').dataset.treeHiddenCount,'30');
   } finally {dom.window.close();}
 });
+
+
+test('TT-03.6: floating labels follow viewport and stop at the cell boundary', async () => {
+  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+  try {
+    const {window}=dom;
+    const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
+    const table=cell.closest('astro-xmind-tree-table');const scroll=table.querySelector('.tree-table-scroll');
+    const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
+    let y=-120,end=800;
+    scroll.getBoundingClientRect=()=>rect(-200,1000);
+    cell.getBoundingClientRect=()=>rect(y,end);
+    item.getBoundingClientRect=()=>{const offset=parseFloat(item.style.getPropertyValue('--tree-sticky-offset'))||0;return rect(y+8+offset,y+48+offset);};
+    window.dispatchEvent(new window.Event('scroll'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
+    assert.ok(parseFloat(item.style.getPropertyValue('--tree-sticky-offset'))>=116);
+    end=20;window.dispatchEvent(new window.Event('scroll'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
+    assert.ok(item.getBoundingClientRect().bottom<=end);
+    y=300;end=1000;window.dispatchEvent(new window.Event('scroll'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
+    assert.equal(item.style.getPropertyValue('--tree-sticky-offset'),'0px');
+  } finally {dom.window.close();}
+});

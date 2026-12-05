@@ -116,19 +116,36 @@ class AstroXmindTreeTable extends HTMLElement {
     // overflow containers where CSS position:sticky alone cannot follow the page.
     let floatingFrame = 0;
     const updateFloating = () => {
+      if (floatingFrame) cancelAnimationFrame(floatingFrame);
       floatingFrame = 0;
       if (!this.hasAttribute('data-tree-floating')) return;
       const scroll = this.querySelector<HTMLElement>('.tree-table-scroll')!;
-      const styles = getComputedStyle(document.documentElement);
-      const nav = parseFloat(styles.getPropertyValue('--sl-nav-height')) || 0;
-      const toc = parseFloat(styles.getPropertyValue('--sl-mobile-toc-height')) || 0;
-      const top = Math.max(scroll.getBoundingClientRect().top, isFullscreen() ? 0 : nav + toc) + 4;
+      // Measure real scrollports and fixed/sticky headers in CSS pixels.
+      // Custom properties may use rem/calc and must not be parsed as px.
+      let boundary = 0;
+      for (let ancestor: HTMLElement | null = scroll; ancestor; ancestor = ancestor.parentElement) {
+        const style = getComputedStyle(ancestor);
+        if (/(auto|scroll|hidden|clip)/.test(style.overflowY || style.overflow)) {
+          boundary = Math.max(boundary, ancestor.getBoundingClientRect().top + ancestor.clientTop);
+        }
+        if (ancestor === frame && isFullscreen()) break;
+      }
+      if (!isFullscreen()) {
+        for (const header of document.querySelectorAll<HTMLElement>('header.header, .mobile-starlight-toc, mobile-starlight-toc')) {
+          const box = header.getBoundingClientRect();
+          if (box.height > 0 && box.top <= boundary + 2 && box.bottom > boundary) boundary = box.bottom;
+        }
+      }
+      const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + 4;
       for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
         const cell = item.closest('td')!;
         const box = cell.getBoundingClientRect();
-        const padding = parseFloat(getComputedStyle(cell).paddingTop) || 0;
-        const max = Math.max(0,box.height - item.offsetHeight - padding - (parseFloat(getComputedStyle(cell).paddingBottom)||0));
-        item.style.setProperty('--tree-sticky-offset',Math.min(max,Math.max(0,top-box.top-padding))+'px');
+        const style = getComputedStyle(cell);
+        const previous = parseFloat(item.style.getPropertyValue('--tree-sticky-offset')) || 0;
+        const naturalTop = item.getBoundingClientRect().top - previous;
+        const end = box.bottom - (parseFloat(style.paddingBottom)||0) - (parseFloat(style.borderBottomWidth)||0);
+        const max = Math.max(0,end - naturalTop - item.getBoundingClientRect().height);
+        item.style.setProperty('--tree-sticky-offset',Math.min(max,Math.max(0,top-naturalTop))+'px');
       }
     };
     const scheduleFloating = () => {
