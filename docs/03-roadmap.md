@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TT-03.8 / TT-04 · aceptación móvil reabierta · 05-12-2026
+
+Pablo informa de corte al flotar en FrameEjemplo (artículo 159) tras `4279462` pese a la aceptación anterior de la página directa. Corregido desplazamiento vertical anidado de FrameEjemplo en móvil y geometría/listeners de flotación; 327 pruebas renderizadas y check correctos. Pendiente nueva aceptación física antes de TT-05.
+
 ## TT-03.8 / TT-04 · estabilización entregada · 05-12-2026
 
 Corregido empaquetado TS en `1995feb` (verificación local completa e instalación limpia), documentación de perfiles y semántica, sincronización de ambas celdas del nodo y catálogo FrameEjemplo con 12 ejemplos. Artículo 159 experimental: equivalencia de secuencia legible con fuente oficial conservada, prueba automática. Check/build locales correctos, 326 pruebas renderizadas y 13 de catálogo. Puerta vigente: despliegue y aceptación visual de la entrega; siguiente TT-05 round-trip oficial, previa autorización. Mantener los formatos automáticos no arábigos y Desktop como validaciones de ampliación pendientes, no certificar TT-06.

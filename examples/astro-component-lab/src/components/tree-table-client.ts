@@ -151,9 +151,13 @@ class AstroXmindTreeTable extends HTMLElement {
         const box = cell.getBoundingClientRect();
         const style = getComputedStyle(cell);
         const previous = parseFloat(item.style.getPropertyValue('--tree-sticky-offset')) || 0;
-        const naturalTop = item.getBoundingClientRect().top - previous;
+        // The layout offset is not affected by the previous transform. During
+        // asynchronous touch scrolling the compositor can report a stale
+        // transformed rect, so do not feed it back into the next translation.
+        const itemBox = item.getBoundingClientRect();
+        const naturalTop = item.offsetParent === cell ? box.top + cell.clientTop + item.offsetTop : itemBox.top - previous;
         const end = box.bottom - (parseFloat(style.paddingBottom)||0) - (parseFloat(style.borderBottomWidth)||0);
-        const max = Math.max(0,end - naturalTop - item.getBoundingClientRect().height);
+        const max = Math.max(0,end - naturalTop - itemBox.height);
         item.style.setProperty('--tree-sticky-offset',Math.min(max,Math.max(0,top-naturalTop))+'px');
       }
     };
@@ -286,10 +290,13 @@ class AstroXmindTreeTable extends HTMLElement {
     if (this.hasAttribute('data-tree-floating')) {
       const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(scheduleFloating);
       const viewport = window.visualViewport;
+      const scrollports = new Set<HTMLElement>();
       // Mobile browser chrome can change the visible viewport independently
       // of document scrolling or layout viewport resizing.
       this.floatingCleanup = () => {
         observer?.disconnect();
+        for (const port of scrollports) port.removeEventListener('scroll',scheduleFloating);
+        scrollports.clear();
         window.removeEventListener('scroll',scheduleFloating,true);
         window.removeEventListener('resize',scheduleFloating);
         viewport?.removeEventListener('scroll',scheduleFloating);
@@ -300,7 +307,18 @@ class AstroXmindTreeTable extends HTMLElement {
       };
       this.floatingReconnect = () => {
         observer?.observe(frame);
-        observer?.observe(scroller);
+        // Listen directly to nested scrollers as well as window capture.
+        // A preview can change from a bounded scrollport to page scrolling
+        // at a responsive breakpoint; retain its listener in either mode.
+        for (let port: HTMLElement | null = scroller; port; port = port.parentElement) {
+          const style = getComputedStyle(port);
+          if (port === scroller || port.hasAttribute('data-editor-result') || /(auto|scroll|hidden|clip)/.test(style.overflowY || style.overflow)) {
+            scrollports.add(port);
+            port.addEventListener('scroll',scheduleFloating,{passive:true});
+            observer?.observe(port);
+          }
+        }
+        for (const bar of document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, nav.source-mobile-tree')) observer?.observe(bar);
         window.addEventListener('scroll',scheduleFloating,{passive:true,capture:true});
         window.addEventListener('resize',scheduleFloating,{passive:true});
         viewport?.addEventListener('scroll',scheduleFloating,{passive:true});

@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-MOBILE-02 · 05-12-2026
+
+TT-03.8/04 en aceptación reabierta por corte de flotación en [FrameEjemplo](https://pablogonzalezruiz.github.io/AstroXmind/frame-ejemplo/), elegir `articulo-159`. En pantalla estrecha, el resultado usa desplazamiento de página y conserva el horizontal de la tabla; en panel acotado se escucha cada scrollport y se mide posición natural no transformada. Check y 327 pruebas correctos. Comprobar publicación y pedir a Pablo reproducir la captura de artículo 159; no iniciar TT-05 hasta su aceptación.
+
 ## TT-03.8 / TT-04 · entrega para aceptación · 05-12-2026
 
 Verificar CI/Build/Pages de esta entrega y CI TS [`1995feb`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/1995feb44a29ecbab6d1b573da0fbeb2bbe08d32). [TreeTable](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/) documentada; [FrameEjemplo](https://pablogonzalezruiz.github.io/AstroXmind/frame-ejemplo/) contiene `articulo-159` y `estudio-enumeraciones`. Comprobar ambos perfiles, plegado selectivo, fullscreen y tocar/clicar celda numérica en editor (mismo nodo resaltado). Pruebas locales correctas, literal 159 cotejado. Solicitar aceptación visual de Pablo. **Siguiente TT-05** previa autorización: round-trip oficial XMind ↔ PMD ↔ AstroXmind, incluida validación Desktop y diagnóstico de patrones nativos no mapeados; no adelantar TT-06. Los bloques inferiores son históricos cuando discrepan.

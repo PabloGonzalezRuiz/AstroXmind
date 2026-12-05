@@ -832,3 +832,37 @@ test('TT mobile: changing visual viewport updates floating labels without a docu
     assert.equal(item.getBoundingClientRect().top,184);
   } finally {dom.window.close();}
 });
+
+test('TT mobile: real FrameEjemplo follows its nested scrollport without window capture or transform feedback', async () => {
+  const dom=new JSDOM(renderPage('frame-ejemplo'),{url:'https://example.test/AstroXmind/frame-ejemplo/',runScripts:'outside-only',pretendToBeVisual:true});
+  const componentPage=new JSDOM(renderPage('componentes/tree-table'));
+  try {
+    const {window}=dom;
+    // Model an embedded touch scroll whose event is available at the port,
+    // but does not trigger a listener on the outer window.
+    const add=window.addEventListener.bind(window);
+    window.addEventListener=(type,listener,options)=>{if(type!=='scroll'||!options?.capture)add(type,listener,options);};
+    const scripts=[...componentPage.window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const practice=window.document.querySelector('[data-practice-editor]');installWikiEditor(practice);
+    const picker=practice.querySelector('[data-practice-select]');picker.value='tree-table/articulo-159';picker.dispatchEvent(new window.Event('change'));
+    const preview=practice.querySelector('[data-editor-result]');const table=preview.querySelector('astro-xmind-tree-table[data-tree-floating]');
+    const number=table.querySelector('td[data-tree-number-origin="original"][data-tree-number-for]');
+    const cell=table.querySelector(`td[data-tree-key="${number.dataset.treeNumberFor}"]`);
+    const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
+    let y=-120,end=400,barBottom=106;
+    const bar=window.document.querySelector('mobile-starlight-toc > nav');assert.ok(bar);
+    bar.style.display='block';bar.style.visibility='visible';bar.getBoundingClientRect=()=>rect(58,barBottom);
+    preview.style.overflowY='auto';preview.getBoundingClientRect=()=>rect(40,700);
+    table.querySelector('.tree-table-scroll').getBoundingClientRect=()=>rect(-200,1000);
+    const items=[cell,number].map(td=>{const item=td.querySelector('.tree-sticky');assert.ok(item);
+      td.getBoundingClientRect=()=>rect(y,end);Object.defineProperty(item,'offsetParent',{value:td});Object.defineProperty(item,'offsetTop',{value:8});
+      // Simulate a stale compositor transform: the height is current, the top is not.
+      item.getBoundingClientRect=()=>rect(-112,-72);return item;});
+    const flush=()=>new Promise(r=>window.requestAnimationFrame(()=>r()));
+    const tops=()=>items.map(i=>y+8+parseFloat(i.style.getPropertyValue('--tree-sticky-offset')));
+    await flush();assert.deepEqual(tops(),[110,110]);
+    y=-170;barBottom=120;preview.dispatchEvent(new window.Event('scroll'));await flush();assert.deepEqual(tops(),[124,124]);
+    y=-220;preview.dispatchEvent(new window.Event('scroll'));await flush();assert.deepEqual(tops(),[124,124]);
+  } finally {componentPage.window.close();dom.window.close();}
+});

@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-MOBILE-02 · 05-12-2026
+
+Base `4279462`: CI #668, Build #701, Pages #518 correctos; usuario reporta corte móvil en FrameEjemplo artículo 159. Verificado en Chrome que la previsualización tiene scrollport vertical de 70vh. Corrección: viewport estrecho usa scroll de página; listeners directos y cálculo desde offsetTop no transformado cuando pertenece a la celda. Nueva regresión JSDOM de FrameEjemplo comprueba número y contenido, ambos bajo el límite de las barras ante scroll interno sin captura exterior y geometría transformada atrasada. 327/327 pruebas renderizadas, check sin errores/advertencias. No acredita Safari físico, aceptación pendiente.
+
 ## TT-03.8 / TT-04 · 05-12-2026
 
 TS `1995feb`: `npm run verify` completo local, 234 pruebas, API portátil, ejemplos e instalación limpia; prueba de funciones de enumeraciones desde paquete instalado. Astro: `npm run check` sin errores/advertencias (1 sugerencia); 13 pruebas de catálogo, 326 pruebas renderizadas y 238 páginas compiladas. Artículo 159: lectura concatena todos los apartados exactamente contra texto legal guardado, normalizando espacios únicamente; cinco originales, cero diagnósticos. FrameEjemplo: 12 ejemplos; prueba de selección y resaltado de ambas celdas. CI/Pages de esta nueva entrega y aceptación visual aún por confirmar.

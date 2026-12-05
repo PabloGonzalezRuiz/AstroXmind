@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## TT-MOBILE-02 · FrameEjemplo · 05-12-2026
+
+Regresión comunicada por Pablo con captura del artículo 159 en iPhone: texto y número flotantes cortados bajo «En esta página». FrameEjemplo introduce un scrollport vertical de 70vh; el ensayo Chrome confirma ese contenedor, no reproduce iOS físicamente. En móvil se elimina el límite y se usa desplazamiento vertical de la página, conservando el horizontal propio de TreeTable. Los paneles acotados mantienen listeners directos y observación de geometría, sin depender de un rectángulo transformado potencialmente atrasado. Nueva regresión con HTML real de FrameEjemplo, scrollport y rectángulo simulado. Falta aceptación iPhone; TT-05 en espera.
+
 ## TT-03.8 / TT-04 · 05-12-2026
 
 Discrepancia TS `docs/native-writer.md` corregida en `1995feb` con lista estricta explícita (sin relajar controles) y prueba de exportaciones de API instalada. Paquete instalación limpia comprobado localmente; CI remoto pendiente de cotejo. Selección de la celda numérica y su contenido corregida con regresión. Falta validar visualmente el nuevo ejemplo y mantener puerta Desktop/round-trip TT-05.

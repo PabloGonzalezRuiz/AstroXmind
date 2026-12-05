@@ -191,5 +191,8 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
     .editor-source { border-inline-end: 0; }
     [data-active-view='split'] .editor-panels { grid-template-rows: repeat(2, minmax(0, 1fr)); }
     [data-active-view='split'] .practice-workspace .editor-panels { grid-template-rows: auto; }
+    /* A practice table follows the page's vertical scroll on small screens.
+       Keep the TreeTable's own horizontal scroll, not a second vertical pane. */
+    .practice-workspace [data-editor-result] { max-height: none; overflow: visible; }
   }
 </style>
