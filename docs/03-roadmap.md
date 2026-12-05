@@ -313,3 +313,16 @@ La primera entrega de edición incluye Markdown y resultado en dos paneles, con 
 El editor completo está publicado en todas las páginas documentales. La [guía actual](27-editor-github-pages-pat.md) sustituye el estado histórico del prototipo `d87deba`.
 
 **Separación de expedientes (23-11-2026):** la oposición tiene un listado de tarjetas por año/modalidad y un alta independiente. Tras crear el YAML F00 se abre el expediente; sus pasos comienzan con el PDF oficial (Paso 1), luego criterios CPS (Paso 2). No se ofrecen duplicados, tampoco F00 sin PDF. Consultar `docs/32-oposiciones.md`. Compilación local y 65 pruebas correctas; pendiente comprobación en Pages.
+
+
+## TM-CONV — Convergencia TreeTable / Matrix (aplazada)
+
+Requisito del usuario (05-12-2026): abordar después de estabilizar TreeTable (incluida TT-03.8 y validación visual) y realizar las pruebas de lectura/TTS. No interrumpir el circuito actual.
+
+- TM-CONV-01: inventariar Matrix y TreeTable, sus contratos, ejemplos reales y capacidades XMind; identificar funcionalidades de TreeTable transferibles (perfil estudio, flotabilidad, plegado, legibilidad/TTS, referencias, navegación, numeración y accesibilidad).
+- TM-CONV-02: estudiar especialmente las descripciones/descriptores de Matrix como apartado o eje propio y su correspondencia con los nodos descriptivos de TreeTable; conservar texto, jerarquía, orden, procedencia de numeración y distinción entre contenido legible y descriptivo.
+- TM-CONV-03: definir modelo semántico común y conversiones TreeTable ↔ Matrix, considerando ambas orientaciones de Matrix, formas de agrupación, relaciones y casos sin equivalencia exacta. Diagnosticar y evitar pérdidas silenciosas; probar reversibilidad con fixtures reales y XMind Desktop.
+- TM-CONV-04: laboratorio de conmutación dinámica entre las dos vistas del mismo contenido sin duplicar la fuente ni alterar el documento; preservar referencias, posición y estado cuando sea compatible. Aplicar funcionalidades comunes sin duplicar lógica.
+- TM-CONV-05: evaluar convergencia hacia un componente único con perfiles de representación (árbol-tabla/matriz) frente a dos adaptadores sobre un núcleo común. Mantener compatibilidad con los componentes y formatos existentes; no imponer unificación hasta demostrar fidelidad y usabilidad.
+
+Estado: propuesta registrada; no iniciada. Criterio de aceptación: validación visual y semántica, lectura coherente en ambos perfiles, ida/vuelta sin pérdidas para casos representables y tratamiento explícito de los demás.
