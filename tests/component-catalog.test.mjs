@@ -49,7 +49,7 @@ test('catalog import, stylesheet, enum defaults and all rule references are cons
 });
 
 test('TreeTable component properties match actual defaults and accepted values', () => {
-  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'folded', 'levelClasses', 'numbering', 'numberingLayout']);
+  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'descriptorCase', 'enumerationCase', 'floating', 'folded', 'levelClasses', 'numbering', 'numberingLayout', 'profile']);
   const html = '<ul><li>Raíz [numbering=arabic; tiered=true]<ul><li>Hijo</li></ul></li></ul>';
   assert.equal(rows(html)[0].numberLabel, undefined);
   assert.equal(rows(html)[0].collapsible, false);
@@ -155,4 +155,21 @@ test('TT-03.2: explicit single root heading spans the numbered content grid only
   assert.equal(doc.querySelectorAll('td[data-tree-key]').length,4);
   assert.equal(treeReadingSegments(separate)[0].text,'Artículo 159');
   assert.equal(new JSDOM(renderTreeTableHtml(buildTreeTableRows(html,{numbering:'path'}))).window.document.querySelector('[data-tree-header]'),null);
+});
+
+test('TT-03.3: study presentation is opt-in and does not change readable text', () => {
+  const html = '<ul><li>Rótulo [role=descriptor]<ul><li>ministros y secretarios de estado [numbering=arabic]</li><li>Literal<br> siguiente</li></ul></li></ul>';
+  const classic = buildTreeTableRows(html,{numbering:'siblings'});
+  const study = buildTreeTableRows(html,{numbering:'siblings',profile:'study'});
+  assert.deepEqual(treeReadingSegments(classic),treeReadingSegments(study));
+  const doc = new JSDOM(renderTreeTableHtml(study)).window.document;
+  assert.ok(doc.querySelector('[data-tree-profile="study"][data-numbering-layout="separate"]'));
+  assert.ok(doc.querySelector('[data-tree-role="descriptor"] .tree-uppercase'));
+  assert.ok(doc.querySelector('[data-tree-role="descriptor"] .tree-sticky'));
+  assert.ok(doc.querySelector('.tree-capitalize'));
+  assert.match(doc.querySelector('.tree-capitalize').innerHTML,/ministros(?:&nbsp;|\u00a0)y secretarios de(?:&nbsp;|\u00a0)estado/);
+  assert.equal(new JSDOM(renderTreeTableHtml(classic)).window.document.querySelector('.tree-sticky'),null);
+  const override = new JSDOM(renderTreeTableHtml(buildTreeTableRows(html,{profile:'study',numberingLayout:'inline',descriptorCase:'original',floating:'false'}))).window.document;
+  assert.equal(override.querySelector('.tree-uppercase,.tree-sticky,.tree-number-cell'),null);
+  assert.throws(()=>buildTreeTableRows(html,{profile:'bad'}),/profile/);
 });

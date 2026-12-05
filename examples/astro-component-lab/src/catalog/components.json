@@ -84,7 +84,7 @@
           },
           "numberingLayout": {
             "label": "Distribución de numeración",
-            "description": "Inline conserva el formato clásico; separate reserva columnas únicamente en niveles numerados.",
+            "description": "Inline conserva el formato clásico; separate reserva columnas únicamente en niveles numerados. Si se omite, study usa separate.",
             "type": "enum",
             "default": "inline",
             "values": [
@@ -94,6 +94,72 @@
             "valueLabels": {
               "inline": "Integrada",
               "separate": "Celda independiente"
+            },
+            "inheritance": "none"
+          },
+          "profile": {
+            "label": "Perfil visual",
+            "description": "Classic conserva el aspecto histórico; study aplica el perfil de estudio V14.",
+            "type": "enum",
+            "default": "classic",
+            "values": [
+              "classic",
+              "study"
+            ],
+            "valueLabels": {
+              "classic": "Clásico",
+              "study": "Estudio"
+            },
+            "inheritance": "none"
+          },
+          "descriptorCase": {
+            "label": "Mayúsculas de descriptores",
+            "description": "Auto aplica mayúsculas solo en estudio, sin modificar texto original.",
+            "type": "enum",
+            "default": "auto",
+            "values": [
+              "auto",
+              "original",
+              "uppercase"
+            ],
+            "valueLabels": {
+              "auto": "Según perfil",
+              "original": "Original",
+              "uppercase": "Mayúsculas"
+            },
+            "inheritance": "none"
+          },
+          "enumerationCase": {
+            "label": "Capitalización de enumeraciones",
+            "description": "Auto aplica capitalización visual solo en estudio.",
+            "type": "enum",
+            "default": "auto",
+            "values": [
+              "auto",
+              "original",
+              "capitalize"
+            ],
+            "valueLabels": {
+              "auto": "Según perfil",
+              "original": "Original",
+              "capitalize": "Cada palabra"
+            },
+            "inheritance": "none"
+          },
+          "floating": {
+            "label": "Flotabilidad",
+            "description": "Auto activa padres y números flotantes en estudio, sin modificar la jerarquía.",
+            "type": "enum",
+            "default": "auto",
+            "values": [
+              "auto",
+              "true",
+              "false"
+            ],
+            "valueLabels": {
+              "auto": "Según perfil",
+              "true": "Activada",
+              "false": "Desactivada"
             },
             "inheritance": "none"
           }

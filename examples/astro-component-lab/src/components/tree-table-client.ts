@@ -4,8 +4,11 @@ class AstroXmindTreeTable extends HTMLElement {
   restoreReadingState?: (state: TreeReadingState) => void;
   private findAndReveal?: (id: string) => HTMLElement | null;
   revealTarget(id: string): HTMLElement | null { return this.findAndReveal?.(id) ?? null; }
+  private floatingCleanup?: () => void;
+  private floatingReconnect?: () => void;
+  disconnectedCallback() { this.floatingCleanup?.(); }
   connectedCallback() {
-    if (this.dataset.ready) return;
+    if (this.dataset.ready) { this.floatingReconnect?.(); return; }
     this.dataset.ready = 'true';
     const frame = this.querySelector<HTMLElement>('.tree-table-frame')!;
     const fullscreenButton = this.querySelector<HTMLButtonElement>('.tree-fullscreen')!;
@@ -91,6 +94,28 @@ class AstroXmindTreeTable extends HTMLElement {
       toggleAll.title = label;
       toggleAll.querySelector('span')!.textContent = expand ? '+' : '−';
     };
+    // Sticky offsets are constrained to the cell, including within horizontal
+    // overflow containers where CSS position:sticky alone cannot follow the page.
+    let floatingFrame = 0;
+    const updateFloating = () => {
+      floatingFrame = 0;
+      if (!this.hasAttribute('data-tree-floating')) return;
+      const scroll = this.querySelector<HTMLElement>('.tree-table-scroll')!;
+      const styles = getComputedStyle(document.documentElement);
+      const nav = parseFloat(styles.getPropertyValue('--sl-nav-height')) || 0;
+      const toc = parseFloat(styles.getPropertyValue('--sl-mobile-toc-height')) || 0;
+      const top = Math.max(scroll.getBoundingClientRect().top, isFullscreen() ? 0 : nav + toc) + 4;
+      for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
+        const cell = item.closest('td')!;
+        const box = cell.getBoundingClientRect();
+        const padding = parseFloat(getComputedStyle(cell).paddingTop) || 0;
+        const max = Math.max(0,box.height - item.offsetHeight - padding - (parseFloat(getComputedStyle(cell).paddingBottom)||0));
+        item.style.setProperty('--tree-sticky-offset',Math.min(max,Math.max(0,top-box.top-padding))+'px');
+      }
+    };
+    const scheduleFloating = () => {
+      if (!floatingFrame && this.hasAttribute('data-tree-floating')) floatingFrame = requestAnimationFrame(updateFloating);
+    };
     const redraw = () => {
       const rows: HTMLTableCellElement[][] = [];
       const place = (cell: HTMLTableCellElement, firstRow: number): number => {
@@ -125,6 +150,7 @@ class AstroXmindTreeTable extends HTMLElement {
         return tr;
       }));
       syncToggleAll();
+      scheduleFloating();
     };
     const scroller = this.querySelector<HTMLElement>('.tree-table-scroll')!;
     const syncToggle = (cell: HTMLTableCellElement) => {
@@ -192,6 +218,17 @@ class AstroXmindTreeTable extends HTMLElement {
       redraw();
       return target ?? null;
     };
+    if (this.hasAttribute('data-tree-floating')) {
+      const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(scheduleFloating);
+      observer?.observe(frame);
+      observer?.observe(scroller);
+      window.addEventListener('scroll', scheduleFloating, {passive:true,capture:true});
+      window.addEventListener('resize', scheduleFloating, {passive:true});
+      frame.addEventListener('fullscreenchange', scheduleFloating);
+      this.floatingCleanup = () => { observer?.disconnect(); window.removeEventListener('scroll',scheduleFloating,true); window.removeEventListener('resize',scheduleFloating); frame.removeEventListener('fullscreenchange',scheduleFloating); if(floatingFrame) cancelAnimationFrame(floatingFrame); floatingFrame=0; };
+      this.floatingReconnect = () => { observer?.observe(frame); observer?.observe(scroller); window.addEventListener('scroll',scheduleFloating,{passive:true,capture:true}); window.addEventListener('resize',scheduleFloating,{passive:true}); frame.addEventListener('fullscreenchange',scheduleFloating); scheduleFloating(); };
+      scheduleFloating();
+    }
     if (collapsed.size) redraw();
   }
 }
