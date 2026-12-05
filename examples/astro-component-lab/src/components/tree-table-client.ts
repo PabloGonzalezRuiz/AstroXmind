@@ -290,14 +290,30 @@ class AstroXmindTreeTable extends HTMLElement {
     };
     if (this.hasAttribute('data-tree-floating')) {
       const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(scheduleFloating);
-      observer?.observe(frame);
-      observer?.observe(scroller);
-      window.addEventListener('scroll', scheduleFloating, {passive:true,capture:true});
-      window.addEventListener('resize', scheduleFloating, {passive:true});
-      frame.addEventListener('fullscreenchange', scheduleFloating);
-      this.floatingCleanup = () => { observer?.disconnect(); window.removeEventListener('scroll',scheduleFloating,true); window.removeEventListener('resize',scheduleFloating); frame.removeEventListener('fullscreenchange',scheduleFloating); if(floatingFrame) cancelAnimationFrame(floatingFrame); floatingFrame=0; };
-      this.floatingReconnect = () => { observer?.observe(frame); observer?.observe(scroller); window.addEventListener('scroll',scheduleFloating,{passive:true,capture:true}); window.addEventListener('resize',scheduleFloating,{passive:true}); frame.addEventListener('fullscreenchange',scheduleFloating); scheduleFloating(); };
-      scheduleFloating();
+      const viewport = window.visualViewport;
+      // Mobile browser chrome can change the visible viewport independently
+      // of document scrolling or layout viewport resizing.
+      this.floatingCleanup = () => {
+        observer?.disconnect();
+        window.removeEventListener('scroll',scheduleFloating,true);
+        window.removeEventListener('resize',scheduleFloating);
+        viewport?.removeEventListener('scroll',scheduleFloating);
+        viewport?.removeEventListener('resize',scheduleFloating);
+        frame.removeEventListener('fullscreenchange',scheduleFloating);
+        if(floatingFrame) cancelAnimationFrame(floatingFrame);
+        floatingFrame=0;
+      };
+      this.floatingReconnect = () => {
+        observer?.observe(frame);
+        observer?.observe(scroller);
+        window.addEventListener('scroll',scheduleFloating,{passive:true,capture:true});
+        window.addEventListener('resize',scheduleFloating,{passive:true});
+        viewport?.addEventListener('scroll',scheduleFloating,{passive:true});
+        viewport?.addEventListener('resize',scheduleFloating,{passive:true});
+        frame.addEventListener('fullscreenchange',scheduleFloating);
+        scheduleFloating();
+      };
+      this.floatingReconnect();
     }
     if (collapsed.size) redraw();
   }

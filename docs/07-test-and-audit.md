@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## Regresión TT-MOBILE-01 · 05-12-2026
+
+La prueba nueva falla antes de corregir (110 != 154 px) ante cambio de viewport sin scroll documental y pasa tras escuchar `visualViewport.resize/scroll`; comprueba también offsetTop. Check local correcto (0 errores/advertencias, 1 sugerencia); build local correcto (238 páginas, 325/325 pruebas). No sustituye una prueba física iPhone; aceptación abierta.
+
 ## Evidencia vigente · 05-12-2026
 
 Base funcional `5ce18d596390bbea38336835e2c01fa927bf26f5`: [CI #662](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846729), [Build #695](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846704), [Pages #512](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846716), todos completados con éxito. CI incluye instalación bloqueada, check/build y laboratorio independiente. Historial y diffs confirman TT-03.1–03.6 y regresión de TOC móvil. No se repitieron pruebas locales ni aceptación iPhone/XMind/audio en la auditoría. [Informe y puertas de aceptación](audits/2026-12-05-state-handoff.md). Los estados inferiores no prevalecen frente a esta evidencia fechada.

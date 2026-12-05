@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-MOBILE-01 · Corrección preparada · 05-12-2026
+
+Reproducida en prueba JSDOM la falta de recálculo ante eventos `visualViewport.resize/scroll` sin desplazamiento del documento (110 frente a 154 px esperados). El cliente ya escucha ambos eventos, con limpieza/reconexión. `npm run check` correcto; `npm run build`: 238 páginas y 325/325 pruebas correctas. Falta verificar despliegue y probar en Safari iPhone físico; no iniciar TT-03.7 hasta aceptación/autorización.
+
 ## Próxima sesión · 05-12-2026
 
 **Primera tarea pendiente: TT-MOBILE-01**. Solicitar autorización de Pablo antes de ejecutarla. Base funcional `5ce18d5`, CI/Build/Pages verdes. Abrir [laboratorio V14](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/), comprobar el borde real de TOC en Safari iPhone, desplazamiento táctil/inercial y plegado; corregir si reproduce y pedir aceptación real. No retocar el prototipo V14 ni confundir regresión automatizada con prueba física. A continuación TT-03.7, TT-03.8/04 y demás [cola consolidada](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). Prioridades anteriores quedan como historial.

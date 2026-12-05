@@ -767,3 +767,31 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     assert.ok(item.getBoundingClientRect().top>=110);
   } finally {dom.window.close();}
 });
+
+test('TT mobile: changing visual viewport updates floating labels without a document scroll', async () => {
+  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+  try {
+    const {window}=dom;
+    window.matchMedia=()=>({matches:true});
+    const viewport=new window.EventTarget();
+    Object.defineProperty(window,'visualViewport',{value:viewport});
+    viewport.offsetTop=0;
+    const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
+    const scroll=cell.closest('astro-xmind-tree-table').querySelector('.tree-table-scroll');
+    const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
+    const bar=window.document.querySelector('starlight-mobile-toc')??window.document.body.appendChild(window.document.createElement('starlight-mobile-toc'));
+    let bottom=106;
+    bar.style.display='block';bar.style.visibility='visible';bar.getBoundingClientRect=()=>rect(58,bottom);
+    scroll.getBoundingClientRect=()=>rect(-200,1000);
+    cell.getBoundingClientRect=()=>rect(-120,800);
+    item.getBoundingClientRect=()=>{const offset=parseFloat(item.style.getPropertyValue('--tree-sticky-offset'))||0;return rect(-112+offset,-72+offset);};
+    const flush=()=>new Promise(r=>window.requestAnimationFrame(()=>r()));
+    await flush();assert.equal(item.getBoundingClientRect().top,110);
+    bottom=150;viewport.dispatchEvent(new window.Event('resize'));await flush();
+    assert.equal(item.getBoundingClientRect().top,154);
+    viewport.offsetTop=180;viewport.dispatchEvent(new window.Event('scroll'));await flush();
+    assert.equal(item.getBoundingClientRect().top,184);
+  } finally {dom.window.close();}
+});
