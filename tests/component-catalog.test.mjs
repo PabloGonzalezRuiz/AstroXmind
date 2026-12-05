@@ -49,7 +49,7 @@ test('catalog import, stylesheet, enum defaults and all rule references are cons
 });
 
 test('TreeTable component properties match actual defaults and accepted values', () => {
-  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'descriptorCase', 'enumerationCase', 'floating', 'folded', 'levelClasses', 'numbering', 'numberingLayout', 'profile']);
+  assert.deepEqual(Object.keys(tree.properties.component).sort(), ['collapsible', 'descriptorCase', 'enumerationCase', 'floating', 'foldMode', 'folded', 'levelClasses', 'numbering', 'numberingLayout', 'profile']);
   const html = '<ul><li>Raíz [numbering=arabic; tiered=true]<ul><li>Hijo</li></ul></li></ul>';
   assert.equal(rows(html)[0].numberLabel, undefined);
   assert.equal(rows(html)[0].collapsible, false);
@@ -64,7 +64,7 @@ test('TreeTable component properties match actual defaults and accepted values',
 });
 
 test('node numbering dependencies, inheritance, cut and counter agree with the catalog', () => {
-  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'folded', 'id', 'numbering', 'readable', 'role', 'start', 'tiered']);
+  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'foldMode', 'folded', 'id', 'numbering', 'readable', 'role', 'start', 'tiered']);
   assert.equal(tree.properties.node.start.inheritance, 'none');
   for (const annotation of ['start=2', 'tiered=true', 'tiered=false', 'numbering=none; start=2']) assert.throws(() => rows(single(`Raíz [${annotation}]`)), /requieren numeración activa/);
   for (const start of ['0', '-1', '1.5', '9007199254740992']) assert.throws(() => rows(single(`Raíz [numbering=arabic; start=${start}]`)), /entero mayor/);
@@ -172,4 +172,20 @@ test('TT-03.3: study presentation is opt-in and does not change readable text', 
   const override = new JSDOM(renderTreeTableHtml(buildTreeTableRows(html,{profile:'study',numberingLayout:'inline',descriptorCase:'original',floating:'false'}))).window.document;
   assert.equal(override.querySelector('.tree-uppercase,.tree-sticky,.tree-number-cell'),null);
   assert.throws(()=>buildTreeTableRows(html,{profile:'bad'}),/profile/);
+});
+
+test('TT-03.4: selective folding is structural even when numbers are invisible', () => {
+  const html='<ul><li>Rama<ul><li>A [numbering=arabic]<ul><li>B</li></ul></li><li>Cola [numbering=none]</li></ul></li></ul>';
+  const study=buildTreeTableRows(html,{profile:'study',collapsible:true,numbering:'none'});
+  const cells=study.flat();
+  assert.equal(cells[0].foldMode,'numbered');
+  assert.equal(cells[0].hiddenCount,1);
+  assert.equal(cells.find(c=>c.labelHtml==='A').enumerated,true);
+  assert.equal(cells.find(c=>c.labelHtml==='Cola').enumerated,false);
+  const doc=new JSDOM(renderTreeTableHtml(study)).window.document;
+  assert.equal(doc.querySelector('[data-tree-key="0"]').dataset.treeFoldMode,'numbered');
+  assert.deepEqual(treeReadingSegments(study).map(s=>s.text),['Rama','A','B','Cola']);
+  assert.equal(buildTreeTableRows(html,{collapsible:true}).flat()[0].foldMode,'branch');
+  assert.equal(buildTreeTableRows(html,{profile:'study',collapsible:true,foldMode:'branch'}).flat()[0].hiddenCount,2);
+  assert.throws(()=>buildTreeTableRows(html,{foldMode:'bad'}),/foldMode/);
 });
