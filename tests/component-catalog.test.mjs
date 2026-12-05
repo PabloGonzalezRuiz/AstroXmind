@@ -4,7 +4,10 @@ import { test } from 'node:test';
 import Ajv from 'ajv';
 import catalog from '../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
 import schema from '../examples/astro-component-lab/src/catalog/components.schema.json' with { type: 'json' };
-import { buildTreeTableRows } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { buildTreeTableRows, renderTreeTableHtml } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { JSDOM } from 'jsdom';
+import { readingSegments } from '../src/lib/reading-sync.mjs';
+import { studyRangeText } from '../src/lib/study-reader.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
@@ -63,7 +66,7 @@ test('TreeTable component properties match actual defaults and accepted values',
 });
 
 test('node numbering dependencies, inheritance, cut and counter agree with the catalog', () => {
-  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'folded', 'id', 'numbering', 'start', 'tiered']);
+  assert.deepEqual(Object.keys(tree.properties.node).sort(), ['class', 'collapsible', 'descriptive', 'folded', 'id', 'numbering', 'start', 'tiered']);
   assert.equal(tree.properties.node.start.inheritance, 'none');
   for (const annotation of ['start=2', 'tiered=true', 'tiered=false', 'numbering=none; start=2']) assert.throws(() => rows(single(`Raíz [${annotation}]`)), /requieren numeración activa/);
   for (const start of ['0', '-1', '1.5', '9007199254740992']) assert.throws(() => rows(single(`Raíz [numbering=arabic; start=${start}]`)), /entero mayor/);
@@ -100,4 +103,25 @@ test('reference IDs are local, validated and not inherited', () => {
   assert.equal(cells[1].referenceId, undefined);
   assert.throws(() => rows(single('A [id=bad]')), /ref-nombre/);
   assert.throws(() => rows('<ul><li>A [id=ref-a]</li><li>B [id=ref-a]</li></ul>'), /id duplicado/);
+});
+
+test('descriptive es local: etiqueta visible, estilo canónico y lectura exclusiva del contenido', () => {
+  const inspection = new Map();
+  const cells = buildTreeTableRows('<ul><li>Composición [descriptive=true; class=Custom]<ul><li>Texto literal.</li><li>Otro texto.</li></ul></li><li>[descriptive=true]<ul><li>Texto de descripción vacía.</li></ul></li></ul>', {}, inspection);
+  const flat = cells.flat();
+  assert.equal(flat[0].descriptive, true);
+  assert.equal(inspection.get(flat[0].key).properties.descriptive.value, true);
+  assert.equal(flat[1].descriptive, undefined);
+  const document = new JSDOM('<main>' + renderTreeTableHtml(cells) + '</main>').window.document;
+  const main = document.querySelector('main');
+  assert.equal(main.querySelectorAll('[data-tree-descriptive=true]').length, 2);
+  assert.equal(main.querySelector('.tree-descriptive-label').textContent, 'Composición');
+  assert.ok(!main.textContent.includes('[descriptive='));
+  const expected = ['Texto literal.', 'Otro texto.', 'Texto de descripción vacía.'];
+  assert.deepEqual(readingSegments(main).map(x => x.text), expected);
+  const range = document.createRange();
+  range.selectNodeContents(main);
+  assert.equal(studyRangeText(main, range), expected.join('\n'));
+  assert.throws(() => rows(single('X [descriptive=maybe]')), /descriptive debe ser true o false/);
+  assert.equal(rows(single('X [descriptive=false]'))[0].descriptive, false);
 });

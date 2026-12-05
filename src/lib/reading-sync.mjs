@@ -4,7 +4,7 @@ export function readingSegments(root, decorate = false) {
   const segments = [];
   const document = root.ownerDocument;
   const title = document.querySelector('h1#_top');
-  const blocks = [...(title ? [title] : []), ...root.querySelectorAll('h2,h3,h4,p,li')];
+  const blocks = [...(title ? [title] : []), ...root.querySelectorAll('h2,h3,h4,p,li,astro-xmind-tree-table td[data-tree-key]')];
   let pageBreak = false;
   let previousTag = '';
   for (const block of blocks) {

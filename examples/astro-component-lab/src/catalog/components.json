@@ -48,6 +48,10 @@
           }
         },
         "node": {
+          "descriptive": {
+            "label": "Descriptivo", "description": "Celda editorial: aplica el estilo descriptivo y excluye solo su etiqueta de la lectura. No se hereda.",
+            "type": "boolean", "default": false, "inheritance": "none"
+          },
           "numbering": {
             "label": "Numeración", "description": "Activa la numeración arábiga o la corta para este nodo y su rama; puede reactivarse más abajo sin recuperar el prefijo de un abuelo.",
             "type": "enum", "default": "none", "values": ["arabic", "none"],

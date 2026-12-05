@@ -19,8 +19,8 @@ type HtmlNode = {
   getAttribute?: (name: string) => string | undefined;
 };
 type Numbering = { enabled?: boolean; tiered?: boolean; start?: number };
-type TreeNode = { referenceId?: string; labelHtml: string; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
-type TableCell = { referenceId?: string; labelHtml: string; level: number; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
+type TreeNode = { referenceId?: string; labelHtml: string; children: TreeNode[]; descriptive?: boolean; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
+type TableCell = { referenceId?: string; labelHtml: string; level: number; descriptive?: boolean; numberLabel?: string; rowspan?: number; colspan?: number; key: string; parent: string; collapsible: boolean; folded: boolean; resolvedClass?: string };
 type NumberingMode = 'none' | 'siblings' | 'path';
 export interface Props { numbering?: NumberingMode; collapsible?: boolean | 'true' | 'false'; folded?: boolean | 'true' | 'false'; levelClasses?: string }
 export type PropertyOrigin = { kind: 'node' | 'component' | 'level' | 'default' | 'counter'; key?: string; level?: number };
@@ -99,7 +99,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     return `<${tag}>${content}</${tag}>`;
   }
 
-  function extractAttributes(labelHtml: string): { referenceId?: string; labelHtml: string; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
+  function extractAttributes(labelHtml: string): { referenceId?: string; labelHtml: string; descriptive?: boolean; numbering?: Numbering; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
     // Only a trailing, plain-text annotation is metadata; inline code stays literal.
     const match = labelHtml.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
     if (!match) {
@@ -121,7 +121,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       if (Object.hasOwn(options, key)) throw new Error(`TreeTable: propiedad duplicada «${key}».`);
       options[option[1]] = option[2];
     }
-    for (const name of ['tiered', 'collapsible', 'folded']) {
+    for (const name of ['tiered', 'collapsible', 'folded', 'descriptive']) {
       if (options[name] !== undefined && !['true', 'false'].includes(options[name])) {
         throw new Error(`TreeTable: ${name} debe ser true o false.`);
       }
@@ -136,6 +136,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     }
     return {
       referenceId: options.id,
+      descriptive: options.descriptive === undefined ? undefined : options.descriptive === 'true',
       labelHtml: labelHtml.slice(0, match.index).trimEnd(),
       numbering: options.numbering !== undefined || options.tiered !== undefined || start !== undefined
         ? { enabled: options.numbering === undefined ? undefined : options.numbering === 'arabic', tiered: options.tiered === undefined ? undefined : options.tiered === 'true', start }
@@ -160,15 +161,15 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       let attributes;
       try {
         attributes = extractAttributes(rawLabel);
-        if (!attributes.labelHtml) throw new Error('TreeTable: cada elemento debe tener contenido.');
+        if (!attributes.labelHtml && !attributes.descriptive) throw new Error('TreeTable: cada elemento debe tener contenido.');
       } catch (error) {
         const context = parse(rawLabel).text.trim().replace(/\s+/g, ' ').slice(0, 100);
         const message = error instanceof Error ? error.message : String(error);
         throw new Error(`${message} Nodo: «${context || '(sin texto)'}».`, { cause: error });
       }
-      const { labelHtml, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId } = attributes;
+      const { labelHtml, numbering: parsedNumbering, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass, referenceId, descriptive } = attributes;
       const children = nestedLists.flatMap(parseList);
-      return { referenceId, labelHtml, children, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
+      return { referenceId, labelHtml, children, descriptive, numbering: parsedNumbering, numberLabel: undefined, collapsible: nodeCollapsible, folded: nodeFolded, nodeClass };
     });
   }
 
@@ -209,6 +210,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         collapsible: resolve(node.collapsible, inherited.collapsible), folded: resolve(node.folded, inherited.folded),
         class: resolve(node.nodeClass, configuredClasses.has(level) ? { ...defaultValue(configuredClasses.get(level)!, 'level'), origin: { kind: 'level', level } } : inherited.class),
         id: resolve(node.referenceId, defaultValue(null)),
+        descriptive: resolve(node.descriptive, defaultValue(false)),
       };
       const enabled = properties.numbering.value === 'arabic';
       if (!enabled && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: start y tiered requieren numeración activa, propia o heredada.');
@@ -249,7 +251,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     const isLeaf = node.children.length === 0;
     const colspan = isLeaf ? Math.max(1, depth - level) : undefined;
     rows[firstRow].push({
-      labelHtml: node.labelHtml, referenceId: node.referenceId,
+      labelHtml: node.labelHtml, referenceId: node.referenceId, descriptive: node.descriptive,
       key: node.key!, parent: node.parent!, collapsible: Boolean(node.collapsible && node.children.length),
       folded: Boolean(node.folded && node.collapsible && node.children.length),
       level, resolvedClass: node.resolvedClass,
@@ -281,11 +283,12 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
       cell.referenceId && `id="${escapeAttr(idPrefix + cell.referenceId)}"`,
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,
+      cell.descriptive && 'data-tree-descriptive="true" data-reading-ignore',
       `data-tree-key="${cell.key}"`, `data-tree-parent="${cell.parent}"`, `data-tree-level="${cell.level}"`,
       cell.rowspan && `rowspan="${cell.rowspan}"`, cell.colspan && `colspan="${cell.colspan}"`,
       `class="nivel-${cell.level}${semantic ? ' ' + escapeAttr(semantic) : ''}"`,
     ].filter(Boolean).join(' ');
-    return `<td ${attrs}>${cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : ''}${cell.numberLabel ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : ''}${cell.labelHtml}</td>`;
+    return `<td ${attrs}>${cell.collapsible ? '<button class="tree-toggle" type="button" aria-expanded="true" aria-label="Plegar rama" hidden><span aria-hidden="true">−</span></button>' : ''}${cell.numberLabel ? `<span class="tree-number">${escapeAttr(cell.numberLabel)}</span> ` : ''}${cell.descriptive ? `<span class="tree-descriptive-label">${cell.labelHtml}</span>` : cell.labelHtml}</td>`;
   }).join('')}</tr>`).join('');
   return `<astro-xmind-tree-table><div class="tree-table-frame"><div class="tree-table-scroll" role="region" aria-label="Tabla jerárquica" tabindex="0"><table class="xmind-tree-table"><tbody>${cells}</tbody></table></div><div class="tree-actions-layer"><div class="tree-actions"><button class="tree-toggle-all" type="button" aria-label="Plegar todo" title="Plegar todo" hidden><span aria-hidden="true">−</span></button><button class="tree-fullscreen" type="button" aria-label="Ver tabla a pantalla completa" title="Ver tabla a pantalla completa" aria-pressed="false" hidden><svg class="fullscreen-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h-5v5M16 3h5v5M3 16v5h5M16 21h5v-5" /></svg><svg class="fullscreen-contract" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h5V3M16 3v5h5M3 16h5v5M16 21v-5h5" /></svg></button></div></div></div></astro-xmind-tree-table>`;
 }

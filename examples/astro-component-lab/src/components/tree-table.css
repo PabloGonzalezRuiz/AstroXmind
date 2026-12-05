@@ -37,3 +37,5 @@ astro-xmind-tree-table { display: block; }
 .xmind-tree-table td.nivel-3:not([data-tree-class]) { background: #fff; color: #475569; font-style: italic; }
 .xmind-tree-table td.nivel-4:not([data-tree-class]), .xmind-tree-table td.nivel-5:not([data-tree-class]), .xmind-tree-table td.nivel-6:not([data-tree-class]) { background: #f1f5f9; color: #334155; }
 @media (max-width: 700px) { .xmind-tree-table { min-width: 42rem; } }
+.xmind-tree-table td[data-tree-descriptive="true"] { background: #ffffff33; color: var(--sl-color-text, #334155); font-weight: 700; font-style: normal; font-size: 0.9rem; text-align: left; min-width: 0; }
+.tree-descriptive-label { display: block; max-width: 12ch; width: min-content; text-transform: uppercase; }
