@@ -119,6 +119,16 @@ export function renderNodeInspector({ doc, fields, message, target, jump }) {
     for(const key of ['start','tiered']){const c=controls.get(key);if(!active&&c.enable.checked){c.enable.checked=false;c.setValue(c.state.fallback?.value??null);}c.refresh();c.enable.disabled=!active;c.control.disabled=!active||!c.enable.checked;if(!active)c.source.textContent+=' · Requiere numeración activa.';else if(key==='tiered'&&target.props.numbering==='siblings')c.source.textContent+=' · La ruta solo se muestra con numbering="path" en la etiqueta.';}
     const fold=controls.get('folded'),collapsible=controls.get('collapsible');fold.refresh();if(!target.node.hasChildren||collapsible.getValue()!=='true')fold.source.textContent+=' · No efectivo en este nodo; puede heredarse.';
     collapsible.refresh();if(!target.node.hasChildren)collapsible.source.textContent+=' · Una hoja no muestra control de plegado.';
+    const role=controls.get('role'), readable=controls.get('readable'), mode=controls.get('foldMode');
+    readable.refresh();
+    if(readable.getValue()==='auto') readable.source.textContent += role.getValue()==='descriptor' ? ' · No se leerá este descriptor; sus descendientes se evalúan por separado.' : ' · Este nodo es legible.';
+    mode.refresh();
+    const effectiveMode=mode.getValue()==='auto'?(target.props.profile==='study'?'numbered':'branch'):mode.getValue();
+    if(mode.getValue()==='auto') mode.source.textContent += effectiveMode==='numbered'?' · Efectivo: solo enumeración.':' · Efectivo: rama completa.';
+    if(effectiveMode==='numbered' && ![...target.nodes.values()].some(n=>n.parent===target.node.key && n.properties.numbering.value==='arabic')) {
+      collapsible.source.textContent+=' · No hay hijos enumerados para plegar.';
+      fold.source.textContent+=' · Sin enumeración plegable en este nodo.';
+    }
   }
   updateRules();
   message.textContent='Personaliza una propiedad para sobrescribirla; desmárcala para restaurar la herencia. Los valores heredados se muestran deshabilitados.';
