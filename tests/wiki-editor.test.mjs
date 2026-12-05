@@ -8,7 +8,7 @@ import { createMdxPreview, splitEditorMdx } from '../src/lib/wiki-editor-mdx.mjs
 import { annotateMarkdown, interpolateScroll } from '../src/lib/wiki-editor-sync.mjs';
 import { editIndentation, installEditorKeys } from '../src/lib/wiki-editor-keys.mjs';
 import { planComponentTransformation } from '../src/lib/wiki-editor-transform.mjs';
-import { inspectorBounds, openingAt, planOpeningEdit } from '../src/lib/wiki-editor-inspector.mjs';
+import { inspectorBounds, openingAt, planOpeningEdit, effectiveOpeningValue } from '../src/lib/wiki-editor-inspector.mjs';
 import { nodeAt, planNodeEdit } from '../src/lib/wiki-editor-node-inspector.mjs';
 import { matchesPublishedSource, waitForPublication } from '../src/lib/wiki-editor-publication.mjs';
 import { installGitHubSettings } from '../src/lib/github-settings.mjs';
@@ -696,4 +696,12 @@ test('configuration and whole-page editor automatically load and save the real p
     assert.equal(input.value, remote + '\nNuevo cambio');
     assert.equal(root.querySelector('[data-pat-load]').hidden, false);
   } finally { dom.window.close(); settings.window.close(); }
+});
+
+
+test('TT-03.5: inspector exposes study defaults and preserves explicit overrides', () => {
+  assert.equal(effectiveOpeningValue('numberingLayout',{}),'inline');
+  assert.equal(effectiveOpeningValue('numberingLayout',{profile:'study'}),'separate');
+  assert.equal(effectiveOpeningValue('numberingLayout',{profile:'study',numberingLayout:'inline'}),'inline');
+  assert.equal(effectiveOpeningValue('floating',{profile:'study'}),'auto');
 });
