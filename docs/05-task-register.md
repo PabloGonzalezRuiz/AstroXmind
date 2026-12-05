@@ -1,5 +1,10 @@
 # Registro de tareas
 
+## Aceptación TT-03.7 · 05-12-2026
+
+TT-03.7: cierre funcional por aceptación expresa de Pablo del alcance implementado. Registrar seguimiento de aceptación Desktop, formatos automáticos no arábigos y empaquetado TS en estabilización. Siguiente TT-03.8/04, previa autorización.
+
+
 ## TT-03.7 · 05-12-2026
 
 TT-MOBILE-01: cerrada por aceptación iPhone (1f00f7a). TT-03.7: primera entrega implementada y probada localmente, falta aceptación del marcador y catálogo v0.4, cotejo de guardado y mapeo de enumeración automática no arábiga. TT-03.8/04 queda a continuación.

@@ -1,5 +1,10 @@
 # Hoja de ruta
 
+## Aceptación TT-03.7 · 05-12-2026
+
+TT-03.7 aceptada expresamente por Pablo (05-12-2026) en su alcance entregado. Siguiente TT-03.8/TT-04: estabilización y aceptación del componente; incluir resolución de la discrepancia del empaquetado TS. Mantener el cotejo Desktop y formatos automáticos no arábigos como validaciones de ampliación pendientes, sin afirmar que se realizaron.
+
+
 ## Continuidad TT-03.7 · 05-12-2026
 
 TT-MOBILE-01 cerrada por aceptación explícita de Pablo en iPhone tras `1f00f7a` (CI #665, Build #698, Pages #515 correctos). La primera tarea abierta ahora es TT-03.7: implementada la separación original/editorial en Astro y el puente nativo experimental en [TS `6fc0ba4`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/6fc0ba4ba71fad58f211f2bce48d632c3f35c67d), pendiente de validación Desktop del catálogo v0.4 y de los patrones automáticos no arábigos. Después TT-03.8/04, TT-05, TT-06 y resto de la cola consolidada. No declarar cierre general de enumeraciones ni avanzar a otra fase sin autorización.

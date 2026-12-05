@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## Aceptación TT-03.7 · 05-12-2026
+
+**Primera tarea pendiente: TT-03.8/TT-04** (previa autorización). Pablo acepta TT-03.7 en su alcance entregado; Astro CI/Build/Pages correctos. Resolver verificación del paquete TS y completar el laboratorio/documentación; conservar guardado Desktop y formatos automáticos no arábigos como validaciones pendientes. Después TT-05 y TT-06. Los bloques inferiores son históricos cuando discrepan.
+
+
 ## TT-03.7 · primera entrega · 05-12-2026
 
 TT-MOBILE-01 cerrada explícitamente por Pablo tras `1f00f7a` y publicación #515. TT-03.7 en aceptación: [laboratorio](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#enumeraciones-originales-y-editoriales) y [puente TS](https://github.com/PabloGonzalezRuiz/xmind-md-ts/tree/feature/native-original-enumeration). Entregables privados `AstroXmindResourceBundle-v0.4.xrb` y `TT-03.7-Piloto-159-Enumeracion-Original.xmind` (cinco apartados marcados, 51 nodos, cero diagnósticos). Abrir/guardar Desktop, verificar persistencia del icono y realizar muestras de numeración automática alfabética, romana, viñetas/prefijos/sufijos; cotejar extensiones antes de implementar mapeos. Aceptar visualmente en wiki. No iniciar TT-03.8 hasta cerrar o acordar el alcance pendiente. Los bloques inferiores son históricos cuando discrepan.

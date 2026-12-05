@@ -1,5 +1,10 @@
 # Decisiones vigentes
 
+## Aceptación TT-03.7 · 05-12-2026
+
+Pablo da por buena TT-03.7 en el alcance entregado. Se permite pasar a la estabilización TT-03.8/04 previa autorización, sin declarar verificación física Desktop ni soporte de formatos automáticos aún no cotejados.
+
+
 ## TT-03.7 · 05-12-2026
 
 TT-MOBILE-01 aceptada por Pablo. Marcador Enumeración original identifica por SHA-256 de recurso, no por el nombre ni por aspecto; XRB v0.4 lo incorpora al grupo Procesamiento. El título literal se mantiene íntegro y el escritor experimental modifica solo asignación de marcador. El adaptador conserva formatos nativos no reconocidos sin convertirlos a arábigos. La proyección wiki solo separa prefijos explícitos, conserva ambiguos con diagnóstico y no duplica el contador. No adelantar certificación TT-05/06.

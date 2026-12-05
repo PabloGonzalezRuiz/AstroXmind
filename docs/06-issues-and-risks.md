@@ -1,5 +1,10 @@
 # Incidencias y riesgos vigentes
 
+## Aceptación TT-03.7 · 05-12-2026
+
+TT-03.7 aceptada en su alcance entregado. CI TS #650 no es verde: verify:package rechaza docs/native-writer.md, presente en package.json pero ausente de lista de verificación. Resolver coherencia sin ampliar publicación privada. Guardado Desktop y formatos automáticos alternativos sin evidencia.
+
+
 ## Actualización 05-12-2026
 
 TT-MOBILE-01 cerrada: el usuario confirma representación correcta en iPhone y explica el solapamiento de barras en pantalla estrecha; conservar regresión del `nav` real. TT-03.7 sigue abierta para aceptación y formatos automáticos no arábigos. El puente TS conserva extensiones no mapeadas y emite diagnóstico; no deducir procedencia por prefijo, nombre o color.

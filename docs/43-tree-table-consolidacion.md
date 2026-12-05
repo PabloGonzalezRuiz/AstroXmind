@@ -1,5 +1,10 @@
 # H-TREETABLE / TT-02 — Contrato semántico y consolidación
 
+## Aceptación TT-03.7 · 05-12-2026
+
+TT-03.7 aceptada por Pablo en el alcance entregado el 05-12-2026. La wiki distingue originales/editoriales con pruebas y publicación correctas; puente TS experimental probado. La aceptación no certifica guardado Desktop, formatos automáticos no arábigos ni TT-05/06.
+
+
 ## TT-03.7 · primera implementación · 05-12-2026
 
 TT-MOBILE-01 cerrada por aceptación del usuario. `numberingOrigin=original` declara localmente el prefijo literal, se separa en la celda del nivel en perfil de estudio y se lee una sola vez; numeración automática editorial en gris oscuro, excluida de la proyección de lectura. Prefijos ambiguos no se borran ni renumeran. Puente experimental [TS](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/feature/native-original-enumeration/docs/native-enumeration.md) y catálogo XRB v0.4. No confundir Markdown de proyección con título nativo exacto (este permanece en la envolvente). Pendientes aceptación visual, apertura/guardado Desktop y patrones automáticos no arábigos. TT-05/06 todavía no certificados.

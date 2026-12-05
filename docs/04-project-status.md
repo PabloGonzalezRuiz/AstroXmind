@@ -1,5 +1,10 @@
 # Estado real de AstroXmind
 
+## Aceptación TT-03.7 · 05-12-2026
+
+TT-03.7: primera entrega aceptada por Pablo; Astro CI #666, Build #699 y Pages #516 correctos. TS 234/234 pruebas, pero CI #650 falla en verify:package por discrepancia de documentación native-writer.md. El guardado Desktop y formatos automáticos no arábigos siguen sin evidencia.
+
+
 ## TT-03.7 · 05-12-2026
 
 TT-MOBILE-01 aceptada físicamente en iPhone por Pablo. TT-03.7: proyección original/editorial implementada en wiki, puente TS experimental y catálogo XRB v0.4 preparados. Original conserva prefijo y semántica; editorial conserva contador arábigo. Formatos originales numéricos, alfabéticos, romanos y viñetas probados; numeración automática alternativa nativa pendiente de evidencia. Pendiente aceptación visual y guardar/reimportar Desktop. No equivale al round-trip general TT-05 ni al lector real TT-06.
