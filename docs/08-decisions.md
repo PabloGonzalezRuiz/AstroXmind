@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+Mantener lista estricta de paquete TS, incorporar solo la ruta pública `docs/native-writer.md` ya declarada en package.json. Separar ejemplos públicos sintéticos/literales de originales privados. Artículo 159 es laboratorio de proyección del texto oficial conservado, no una importación del mapa privado ni aprobación editorial del temario. Una celda numérica y su contenido comparten identidad y selección en editor. TT-05/06 conservan puertas independientes.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 Pablo da por buena TT-03.7 en el alcance entregado. Se permite pasar a la estabilización TT-03.8/04 previa autorización, sin declarar verificación física Desktop ni soporte de formatos automáticos aún no cotejados.

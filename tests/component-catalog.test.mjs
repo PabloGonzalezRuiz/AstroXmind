@@ -6,12 +6,27 @@ import { JSDOM } from 'jsdom';
 import catalog from '../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
 import schema from '../examples/astro-component-lab/src/catalog/components.schema.json' with { type: 'json' };
 import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
+import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
 const read = path => readFileSync(new URL(path, root), 'utf8');
 const rows = (html, props) => buildTreeTableRows(html, props).flat();
 const single = label => `<ul><li>${label}</li></ul>`;
+
+test('TT-04: editable article 159 projection reads the exact legal text, without editorial labels', () => {
+  const path='src/examples/tree-table/articulo-159.mdx';
+  const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);
+  assert.ok(part);
+  const model=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening));
+  const source=read('src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.md');
+  const literal=source.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0];
+  const normalize=s=>s.replace(/\s+/gu,' ').trim();
+  assert.equal(normalize(treeReadingSegments(model).map(s=>s.text).join(' ')),normalize(literal));
+  assert.deepEqual(model.flat().filter(c=>c.numberingOrigin==='original').map(c=>c.numberLabel),['1.','2.','3.','4.','5.']);
+  assert.equal(model.flat().filter(c=>c.enumerationDiagnostic).length,0);
+});
 
 test('catalog validates against versioned schema and rejects malformed descriptors', () => {
   const validate = new Ajv({ allErrors: true, allowUnionTypes: true }).compile(schema);

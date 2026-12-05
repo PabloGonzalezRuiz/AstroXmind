@@ -1,5 +1,9 @@
 # Registro de tareas
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+Implementación y pruebas locales completas en el alcance de estabilización y documentación; solicitar aceptación visual tras verificar publicación. Tarea siguiente TT-05, no iniciada. Validación Desktop y formatos automáticos no arábigos quedan como ampliación pendiente del códec, no se confunden con aprobación de wiki.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 TT-03.7: cierre funcional por aceptación expresa de Pablo del alcance implementado. Registrar seguimiento de aceptación Desktop, formatos automáticos no arábigos y empaquetado TS en estabilización. Siguiente TT-03.8/04, previa autorización.

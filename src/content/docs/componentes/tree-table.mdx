@@ -4,7 +4,7 @@ navigation:
   parent: doc-000002
   order: 10
 title: TreeTable · tabla jerárquica
-description: Componente Astro con numeración local o gradual y comienzos configurables por nodo.
+description: Tabla jerárquica Astro con perfiles clásico y de estudio, enumeraciones, plegado selectivo y semántica de lectura.
 ---
 
 import articleStyles from "../../../../examples/astro-component-lab/src/styles/article-example.css?raw";
@@ -39,6 +39,28 @@ import DemoLargeSource from "../../../examples/tree-table/grande.mdx?raw";
 Cada ejemplo ofrece **Resultado** y **Código** como referencia de solo lectura. Debajo, abre **Banco de pruebas (FrameEjemplo)** para editar una copia con vista previa, inspector y herramientas de Markdown. El selector **Ejemplo** permite probar cualquiera de las tablas del catálogo sin salir del marco. **Restablecer ejemplo** recupera exactamente el código original del ejemplo seleccionado; estas pruebas no se guardan en GitHub ni modifican la demostración.
 
 TreeTable representa una lista Markdown como tabla jerárquica. Las clases `nivel-0`, `nivel-1` y siguientes indican profundidad. La numeración se marca en cada nodo con una anotación entre corchetes. Los corchetes se escriben directamente en MDX, sin escapes.
+
+## Perfiles de presentación y lectura
+
+| Propiedad del componente | Perfil clásico (predeterminado) | Perfil estudio |
+| --- | --- | --- |
+| `profile` | `classic` | `study` |
+| `numberingLayout` | `inline` | `separate` |
+| `floating` | `false` (auto) | `true` (auto) |
+| `descriptorCase` | `original` (auto) | `uppercase` (auto) |
+| `enumerationCase` | `original` (auto) | `capitalize` (auto) |
+| `foldMode` | `branch` (auto) | `numbered` (auto) |
+
+Las propiedades explícitas prevalecen sobre los valores del perfil. `collapsible` sigue siendo independiente de este: actívalo para habilitar el plegado. El perfil cambia la presentación, no el texto, su identidad ni su orden. En estudio, los rótulos descriptivos pueden flotar dentro de su propia celda y respetan las barras de navegación visibles.
+
+| Anotación de nodo | Efecto semántico |
+| --- | --- |
+| `role=content` / `descriptor` / `heading` | Contenido, rótulo auxiliar o encabezado. No se hereda. |
+| `readable=auto` / `true` / `false` | Auto excluye descriptores; los demás se leen por defecto. Excepción local, no heredada. |
+| `numberingOrigin=original` | Prefijo literal confirmado, no se hereda y no consume el contador editorial. |
+| `foldMode=branch` / `numbered` | Plegar toda la rama o solo hijos enumerados y sus subárboles. Puede heredarse. |
+
+El modelo de lectura conserva el orden del árbol independientemente del plegado; no pronuncia números editoriales ni descriptores excluidos. La reproducción de audio y el resaltado en tiempo real pertenecen a la fase TT-06, no a esta demostración.
 
 ## Ver la tabla a pantalla completa
 
@@ -87,6 +109,10 @@ El prefijo de un original pertenece al texto: `numberingOrigin=original` lo cons
 </TreeTable>
 
 En Markdown, escapar `1\.` o `1\)` cuando comiencen un título evita que el parser los convierta en una lista Markdown anidada. Esta barra no forma parte del texto de origen. La marca es local y no se hereda.
+
+## Artículo 159 · laboratorio de estudio
+
+En el [Banco de pruebas FrameEjemplo](/AstroXmind/frame-ejemplo/), selecciona **articulo-159** para editar una proyección experimental del [texto legal conservado](doc:Constitucion1978.TituloIX.Articulo159). Las cinco etiquetas originales se separan de los números editoriales; el encabezado documental no forma parte del texto que se lee. La prueba automática coteja la secuencia legible con el literal completo del artículo, normalizando únicamente espacios y saltos de línea. No sustituye a la elaboración de estudio oficial ni importa el mapa privado. Selecciona **estudio-enumeraciones** para un ejemplo sintético breve.
 
 ## Validación V14 · perfil de estudio
 
@@ -189,7 +215,7 @@ La anotación entre corchetes es texto literal de Markdown/MDX; no hay que escap
 - `numbering=arabic` activa la numeración decimal para ese nodo.
 - `tiered=true` muestra la ruta de antecesores, por ejemplo `2.4.1.`; si se omite, muestra solo el número entre hermanos.
 - `start=N` establece el número inicial. Los siguientes nodos numerados continúan desde él; volver a `start=1` reinicia la secuencia.
-- El componente acepta `numbering="siblings"` o `numbering="path"`; con `numbering="none"` (valor por defecto) no muestra números.
+- El componente acepta `numbering="siblings"` o `numbering="path"`; con `numbering="none"` (valor por defecto) no muestra números editoriales. Los prefijos originales explícitos permanecen visibles.
 - `collapsible=true` habilita el plegado y `collapsible=false` lo deshabilita en esa rama. Puedes indicarlo en `<TreeTable collapsible="true">` o sobrescribirlo en un nodo con `[collapsible=true]` o `[collapsible=false]`.
 - `folded=true` inicia plegada una rama que se puede plegar; `folded=false` la inicia abierta. Puedes definir el valor en el componente con `folded="true"` o sobrescribirlo en un nodo. Ambos valores se heredan y una hoja carece de botón.
 - En el ejemplo, pulsa **+** en **Rama con plegado inicial** para ver su hijo. El control global **− / +**, junto a pantalla completa, pliega o despliega todas las ramas plegables de la tabla.
@@ -235,6 +261,8 @@ El botón se sitúa en la esquina superior izquierda, fuera del flujo del texto.
 ## Correspondencia con XMind
 
 En el JSON compartido, los nodos numerados llevan una extensión `org.xmind.ui.numbering` con `pattern: "numeral-arabic"`. Para la numeración gradual XMind añade `tiered: true` en la extensión del nodo correspondiente. AstroXmind representa esos datos como `[numbering=arabic]` y `[numbering=arabic; tiered=true]`. El JSON de referencia no muestra el comienzo de numeración; `start=N` es la ampliación del lenguaje para poder configurar el inicio y los reinicios.
+
+El marcador personalizado **Enumeración original** se identifica por el recurso del catálogo XMind, no por el aspecto ni por un UUID global. El puente experimental [native-enumeration](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/feature/native-original-enumeration/docs/native-enumeration.md) mantiene el título del nodo y lo proyecta con `numberingOrigin=original`. Falta certificar apertura/guardado Desktop y mapear otros patrones de contador nativo; no se convierte un formato desconocido silenciosamente en arábigo. El round-trip oficial es TT-05.
 
 ## Archivos de esta prueba
 

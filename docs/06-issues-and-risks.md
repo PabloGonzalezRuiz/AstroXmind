@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+Discrepancia TS `docs/native-writer.md` corregida en `1995feb` con lista estricta explícita (sin relajar controles) y prueba de exportaciones de API instalada. Paquete instalación limpia comprobado localmente; CI remoto pendiente de cotejo. Selección de la celda numérica y su contenido corregida con regresión. Falta validar visualmente el nuevo ejemplo y mantener puerta Desktop/round-trip TT-05.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 TT-03.7 aceptada en su alcance entregado. CI TS #650 no es verde: verify:package rechaza docs/native-writer.md, presente en package.json pero ausente de lista de verificación. Resolver coherencia sin ampliar publicación privada. Guardado Desktop y formatos automáticos alternativos sin evidencia.

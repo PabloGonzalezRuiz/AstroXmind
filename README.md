@@ -2,7 +2,7 @@
 
 ## Estado vigente · 05-12-2026
 
-[Auditoría consolidada](docs/audits/2026-12-05-state-handoff.md) · [Hoja de ruta](docs/03-roadmap.md) · [Reanudación](docs/09-continuation.md). Base funcional `5ce18d5`, CI/Build/Pages correctos. TreeTable TT-03.1–03.6 integradas; siguiente TT-MOBILE-01, aceptación iPhone. Los bloques de prioridad anteriores son históricos.
+[Auditoría consolidada](docs/audits/2026-12-05-state-handoff.md) · [Hoja de ruta](docs/03-roadmap.md) · [Reanudación](docs/09-continuation.md). TreeTable TT-MOBILE-01 y TT-03.7 aceptadas; TT-03.8/04 en aceptación, TT-05 después. Los bloques de prioridad anteriores son históricos.
 
 ## Dirección vigente · TS-CORE · 02-12-2026
 

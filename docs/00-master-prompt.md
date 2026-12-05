@@ -2,7 +2,7 @@
 
 ## Continuidad vigente · 05-12-2026
 
-Leer [auditoría consolidada](audits/2026-12-05-state-handoff.md) y [reanudación](09-continuation.md). TT-03.1–03.6 integradas; aceptación móvil pendiente. Primera tarea TT-MOBILE-01 previa autorización de Pablo; seguir cola vigente y conservar evidencia histórica. No publicar originales privados ni alterar catálogo aceptado.
+Leer [reanudación](09-continuation.md) y [hoja de ruta](03-roadmap.md) para el corte vigente. [Auditoría consolidada](audits/2026-12-05-state-handoff.md) como historial. TT-MOBILE-01 y TT-03.7 aceptadas. TT-03.8/04 en aceptación; TT-05 después previa autorización de Pablo. No publicar originales privados ni alterar catálogo aceptado.
 
 ## Dirección vigente · TS-CORE · 02-12-2026
 

@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+TS `1995feb`: `npm run verify` completo local, 234 pruebas, API portátil, ejemplos e instalación limpia; prueba de funciones de enumeraciones desde paquete instalado. Astro: `npm run check` sin errores/advertencias (1 sugerencia); 13 pruebas de catálogo, 326 pruebas renderizadas y 238 páginas compiladas. Artículo 159: lectura concatena todos los apartados exactamente contra texto legal guardado, normalizando espacios únicamente; cinco originales, cero diagnósticos. FrameEjemplo: 12 ejemplos; prueba de selección y resaltado de ambas celdas. CI/Pages de esta nueva entrega y aceptación visual aún por confirmar.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 Astro `7df945f`: CI #666, Build #699 y Pages #516 correctos. TS `6fc0ba4`: CI #650, 234/234 pruebas, lint, tipos, build y navegador correctos; fracaso final en verify:package por docs/native-writer.md. Aceptación expresa de Pablo registrada; no equivale a apertura/guardado Desktop comprobado.

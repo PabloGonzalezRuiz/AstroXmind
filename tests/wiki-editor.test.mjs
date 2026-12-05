@@ -152,7 +152,7 @@ test('standalone FrameEjemplo has one visible practice, all examples and a compa
     assert.equal(doc.querySelectorAll('[data-frame-ejemplo]').length, 1);
     const frame = doc.querySelector('[data-frame-ejemplo]');
     assert.equal(frame.tagName, 'SECTION');
-    assert.equal(frame.querySelectorAll('[data-practice-select] option').length, 10);
+    assert.equal(frame.querySelectorAll('[data-practice-select] option').length, 12);
     assert.equal(frame.querySelector('[data-pat-save]'), null);
     const practice = frame.querySelector('[data-practice-editor]');
     installWikiEditor(practice);
@@ -199,7 +199,7 @@ test('learning examples are read-only and independent practice copies reset with
     await new Promise(resolve=>setTimeout(resolve,180));assert.match(practice.querySelector('[data-editor-result]').textContent,/Mi práctica/);
     practice.querySelector('[data-practice-reset]').click();assert.equal(input.value,original);assert.match(practice.querySelector('[data-editor-result]').textContent,/TablaArbol/);
     const picker=practice.querySelector('[data-practice-select]');
-    assert.equal(picker.value,'tree-table/base');assert.equal(picker.options.length,10);
+    assert.equal(picker.value,'tree-table/base');assert.equal(picker.options.length,12);
     assert.equal(picker.querySelector('optgroup').label,'Tablas / TreeTable');
     const change=key=>{picker.value=key;picker.dispatchEvent(new window.Event('change'));};
     change('tree-table/plegado');assert.equal(practice.dataset.sourcePath,'src/examples/tree-table/plegado.mdx');
@@ -208,9 +208,34 @@ test('learning examples are read-only and independent practice copies reset with
     window.confirm=()=>false;change('tree-table/base');assert.equal(picker.value,'tree-table/plegado');assert.match(input.value,/Prueba$/);
     practice.querySelector('[data-practice-reset]').click();assert.equal(input.value,selected);
     input.value+='\nOtro cambio';window.confirm=()=>true;change('tree-table/base');assert.equal(input.value,original);
+    change('tree-table/articulo-159');assert.equal(practice.dataset.sourcePath,'src/examples/tree-table/articulo-159.mdx');
+    assert.equal(practice.querySelectorAll('[data-editor-result] td[data-tree-number-for][data-tree-number-origin="original"]').length,5);
+    change('tree-table/estudio-enumeraciones');assert.ok(practice.querySelector('[data-editor-result] [data-tree-number-origin="editorial"][data-tree-number-for]'));
     assert.equal(reference.innerHTML,preserved);assert.equal(calls,0);
     const ids=[...window.document.querySelectorAll('[data-practice-editor] textarea')].map(el=>el.id);assert.equal(ids.length,new Set(ids).size);
   } finally {window.close();}
+});
+
+test('TT-03.8: a separate number cell selects the same authored node and highlights both cells', () => {
+  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/'});
+  try {
+    const root=dom.window.document.querySelector('[data-wiki-editor]');
+    const input=root.querySelector('textarea');
+    installWikiEditor(root);root.querySelector('[data-editor-open]').click();
+    const target=root.querySelector('[data-editor-result]');
+    const number=target.querySelector('td[data-tree-number-for][data-tree-number-origin="original"]');
+    const table=number.closest('astro-xmind-tree-table');
+    const content=table.querySelector(`td[data-tree-key="${number.dataset.treeNumberFor}"]`);
+    number.click();
+    assert.match(input.value.slice(input.selectionStart,input.selectionEnd),/1\\\. Primer apartado literal.*numberingOrigin=original/);
+    assert.ok(number.classList.contains('editor-source-highlight'));assert.ok(content.classList.contains('editor-source-highlight'));
+    const editorial=table.querySelector('td[data-tree-number-for][data-tree-number-origin="editorial"]');
+    editorial.click();
+    assert.match(input.value.slice(input.selectionStart,input.selectionEnd),/Segmento editorial añadido/);
+    assert.ok(editorial.classList.contains('editor-source-highlight'));
+    assert.equal(number.classList.contains('editor-source-highlight'),false);
+    assert.equal(content.classList.contains('editor-source-highlight'),false);
+  } finally {dom.window.close();}
 });
 
 test('node numbering automatically enables hidden table presentation in one transaction', async () => {

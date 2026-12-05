@@ -1,5 +1,9 @@
 # Changelog
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+Corrección de empaquetado TS; selección y resaltado conjuntos de número y contenido; documentación de perfiles, procedencia y lectura; prácticas de FrameEjemplo para artículo 159 y enumeraciones mixtas. Cotejo automático de literal 159. Pruebas locales correctas y aceptación visual pendiente.
+
 ## TT-03.7 · 05-12-2026
 
 TT-MOBILE-01 aceptada por Pablo. Primera implementación de procedencia original/editorial, celda y lectura diferenciadas, catálogo e inspector; laboratorio de enumeraciones mixtas. Puente experimental nativo y XRB v0.4; aceptación Desktop y formatos automáticos alternativos pendientes.

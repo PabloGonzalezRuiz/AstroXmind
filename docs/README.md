@@ -2,7 +2,7 @@
 
 ## Punto de entrada vigente · 05-12-2026
 
-[Auditoría consolidada](audits/2026-12-05-state-handoff.md) · [Hoja de ruta](03-roadmap.md) · [Estado](04-project-status.md) · [Tareas](05-task-register.md) · [Incidencias](06-issues-and-risks.md) · [Pruebas](07-test-and-audit.md) · [Decisiones](08-decisions.md) · [Continuidad](09-continuation.md). Este corte prevalece sobre prioridades históricas. Primera tarea TT-MOBILE-01, previa autorización.
+[Auditoría consolidada](audits/2026-12-05-state-handoff.md) · [Hoja de ruta](03-roadmap.md) · [Estado](04-project-status.md) · [Tareas](05-task-register.md) · [Incidencias](06-issues-and-risks.md) · [Pruebas](07-test-and-audit.md) · [Decisiones](08-decisions.md) · [Continuidad](09-continuation.md). El corte actualizado en continuidad prevalece sobre el histórico. TT-03.8/04 en aceptación; TT-05 después, previa autorización.
 
 ## Dirección vigente · TS-CORE · 02-12-2026
 

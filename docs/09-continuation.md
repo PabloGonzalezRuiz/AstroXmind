@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-03.8 / TT-04 · entrega para aceptación · 05-12-2026
+
+Verificar CI/Build/Pages de esta entrega y CI TS [`1995feb`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/1995feb44a29ecbab6d1b573da0fbeb2bbe08d32). [TreeTable](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/) documentada; [FrameEjemplo](https://pablogonzalezruiz.github.io/AstroXmind/frame-ejemplo/) contiene `articulo-159` y `estudio-enumeraciones`. Comprobar ambos perfiles, plegado selectivo, fullscreen y tocar/clicar celda numérica en editor (mismo nodo resaltado). Pruebas locales correctas, literal 159 cotejado. Solicitar aceptación visual de Pablo. **Siguiente TT-05** previa autorización: round-trip oficial XMind ↔ PMD ↔ AstroXmind, incluida validación Desktop y diagnóstico de patrones nativos no mapeados; no adelantar TT-06. Los bloques inferiores son históricos cuando discrepan.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 **Primera tarea pendiente: TT-03.8/TT-04** (previa autorización). Pablo acepta TT-03.7 en su alcance entregado; Astro CI/Build/Pages correctos. Resolver verificación del paquete TS y completar el laboratorio/documentación; conservar guardado Desktop y formatos automáticos no arábigos como validaciones pendientes. Después TT-05 y TT-06. Los bloques inferiores son históricos cuando discrepan.

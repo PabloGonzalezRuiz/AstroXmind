@@ -1,5 +1,9 @@
 # Estado real de AstroXmind
 
+## TT-03.8 / TT-04 · 05-12-2026
+
+Estabilización implementada: selección de número y contenido como nodo único en editor, documentación de perfil, ejemplo sintético y artículo 159 en FrameEjemplo, texto legal cotejado automáticamente. TS empaquetado corregido y verificado localmente en instalación limpia; CI remoto de la corrección por comprobar. TT-03.8/04 en aceptación visual. TT-05 round-trip oficial y TT-06 lectura real pendientes.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 TT-03.7: primera entrega aceptada por Pablo; Astro CI #666, Build #699 y Pages #516 correctos. TS 234/234 pruebas, pero CI #650 falla en verify:package por discrepancia de documentación native-writer.md. El guardado Desktop y formatos automáticos no arábigos siguen sin evidencia.

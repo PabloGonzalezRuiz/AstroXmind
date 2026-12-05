@@ -1,5 +1,9 @@
 # H-TREETABLE / TT-02 — Contrato semántico y consolidación
 
+## TT-03.8 / TT-04 · estabilización y entrega · 05-12-2026
+
+Documentación de perfiles y semántica en wiki, V14 inline conservada, dos nuevas prácticas en FrameEjemplo. `articulo-159` se genera manualmente desde literal oficial conservado y se comprueba por secuencia legible exacta; el mapa privado no se usa como fuente pública. En edición, número y contenido seleccionan el mismo nodo y ambos se resaltan. TS empaquetado corregido sin ampliar lista de archivos más allá del documento público ya declarado. Validaciones locales correctas; falta aceptación visual de entrega y puertas TT-05/06. No sustituir pruebas Desktop por el laboratorio.
+
 ## Aceptación TT-03.7 · 05-12-2026
 
 TT-03.7 aceptada por Pablo en el alcance entregado el 05-12-2026. La wiki distingue originales/editoriales con pruebas y publicación correctas; puente TS experimental probado. La aceptación no certifica guardado Desktop, formatos automáticos no arábigos ni TT-05/06.

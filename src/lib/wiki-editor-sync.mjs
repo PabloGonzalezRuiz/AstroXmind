@@ -80,6 +80,7 @@ export function installEditorSync(root, input, preview) {
   const win = root.ownerDocument.defaultView;
   let mappedValue = '';
   let active = null;
+  let activeNumber = null;
   let scheduled = false;
   let pending = null;
   const expected = new WeakMap();
@@ -89,8 +90,11 @@ export function installEditorSync(root, input, preview) {
   const end = el => Number(el.dataset.sourceEnd);
   function highlight(element) {
     active?.classList.remove('editor-source-highlight');
+    activeNumber?.classList.remove('editor-source-highlight');
     active = element;
+    activeNumber = element?.matches('td[data-tree-key]') ? [...element.closest('astro-xmind-tree-table').querySelectorAll('td[data-tree-number-for]')].find(cell => cell.dataset.treeNumberFor === element.dataset.treeKey) ?? null : null;
     active?.classList.add('editor-source-highlight');
+    activeNumber?.classList.add('editor-source-highlight');
   }
   function scroll(element, top) {
     const max = Math.max(0, element.scrollHeight - element.clientHeight);
@@ -149,7 +153,11 @@ export function installEditorSync(root, input, preview) {
   });
   preview.addEventListener('click', event => {
     if (!enabled() || event.target.closest('a, button, input, select, textarea, [role="tab"]') || win.getSelection()?.toString()) return;
-    const element = event.target.closest(rangeSelector);
+    const numberCell = event.target.closest('td[data-tree-number-for]');
+    // Both physical cells represent the same authored tree node. Keep the
+    // canonical source range on its content cell; never create a second node.
+    const paired = numberCell && [...numberCell.closest('astro-xmind-tree-table').querySelectorAll('td[data-tree-key]')].find(cell => cell.dataset.treeKey === numberCell.dataset.treeNumberFor && cell.matches(rangeSelector));
+    const element = paired || event.target.closest(rangeSelector);
     if (!element || !preview.contains(element)) return;
     input.focus({ preventScroll: true });
     input.setSelectionRange(start(element), end(element));

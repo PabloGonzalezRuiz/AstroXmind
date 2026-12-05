@@ -2,7 +2,7 @@
 
 ## Continuidad vigente · 05-12-2026
 
-Leer primero [auditoría consolidada](docs/audits/2026-12-05-state-handoff.md), [roadmap](docs/03-roadmap.md) y [reanudación](docs/09-continuation.md). Base `5ce18d5` verde en Actions; TT-03.1–03.6 integradas, aceptación iPhone pendiente. Primera tarea TT-MOBILE-01, únicamente previa autorización de Pablo; después TT-03.7 y siguientes puertas. Las prioridades históricas inferiores no prevalecen. No alterar catálogo aceptado ni originales privados.
+Leer primero [roadmap](docs/03-roadmap.md) y [reanudación](docs/09-continuation.md), que contienen el corte actual; [auditoría consolidada](docs/audits/2026-12-05-state-handoff.md) conserva la evidencia histórica. TT-MOBILE-01 y TT-03.7 aceptadas; TT-03.8/04 entregada para aceptación, TT-05 a continuación previa autorización. No alterar catálogo aceptado ni originales privados.
 
 ## Dirección vigente · TS-CORE · 02-12-2026
 
