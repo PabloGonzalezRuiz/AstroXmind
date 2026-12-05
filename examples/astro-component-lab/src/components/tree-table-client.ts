@@ -136,7 +136,10 @@ class AstroXmindTreeTable extends HTMLElement {
           if (box.height > 0 && box.top <= boundary + 2 && box.bottom > boundary) boundary = box.bottom;
         }
       }
-      const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + 4;
+      // Touch scrolling can lag the animation frame during inertial scrolling.
+      // Leave extra clearance on narrow/touch viewports without changing cell geometry.
+      const clearance = window.matchMedia?.('(max-width: 700px) and (pointer: coarse)').matches ? 16 : 4;
+      const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + clearance;
       for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
         const cell = item.closest('td')!;
         const box = cell.getBoundingClientRect();
