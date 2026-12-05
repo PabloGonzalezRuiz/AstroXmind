@@ -325,8 +325,15 @@ function studyLabelHtml(html: string): string {
   return html.replace(/<br\s*\/?\s*>/gi, ' ').split(/(<[^>]+>)/g).map(part => part.startsWith('<') ? part : part.replace(/\s+/g,' ').replace(/\s+(y|e|o|u)(?=\s)/gi,'&nbsp;$1').replace(/\b(de|desde|para|por|del|al|en|con|sin|a)\s+(?=\S)/gi,'$1&nbsp;')).join('');
 }
 
+/** Both projections use the same source, keys and explicit properties. */
+export function buildTreeTableProfiles(htmlSlot: string, props: Props = {}) {
+  const rows = buildTreeTableRows(htmlSlot,props);
+  const alternate = buildTreeTableRows(htmlSlot,{...props,profile:props.profile === 'study' ? 'classic' : 'study'});
+  return {rows,alternate};
+}
+
 /** Shared HTML contract for Astro SSR and the live editor. Labels come from renderInline. */
-export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string {
+export function renderTreeTableHtml(rows: TableCell[][], idPrefix = '', alternate?: TableCell[][]): string {
   const appearance = rows[0]?.[0];
   const separate = rows.flat().some(cell => cell.numberingLayout === 'separate');
   const numberedLevels = new Set(rows.flat().filter(cell => separate && cell.numberLabel).map(cell => cell.level));
@@ -364,7 +371,11 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
   };
   const bodyRows = rows.map(row=>row.filter(cell=>cell!==header)).filter(row=>row.length);
   const cells = (header ? `<tr>${renderCell(header)}</tr>` : '') + bodyRows.map(row=>`<tr>${row.map(renderCell).join('')}</tr>`).join('');
-  return `<astro-xmind-tree-table${appearance?.profile === 'study' ? ' data-tree-profile="study"' : ''}${appearance?.floating ? ' data-tree-floating="true"' : ''}${separate ? ' data-numbering-layout="separate"' : ''}><div class="tree-table-frame"><div class="tree-table-scroll" role="region" aria-label="Tabla jerárquica" tabindex="0"><table class="xmind-tree-table"><tbody>${cells}</tbody></table></div><div class="tree-actions-layer"><div class="tree-actions"><button class="tree-toggle-all" type="button" aria-label="Plegar todo" title="Plegar todo" hidden><span aria-hidden="true">−</span></button><button class="tree-fullscreen" type="button" aria-label="Ver tabla a pantalla completa" title="Ver tabla a pantalla completa" aria-pressed="false" hidden><svg class="fullscreen-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h-5v5M16 3h5v5M3 16v5h5M16 21h5v-5" /></svg><svg class="fullscreen-contract" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h5V3M16 3v5h5M3 16h5v5M16 21v-5h5" /></svg></button></div></div></div></astro-xmind-tree-table>`;
+  const alternateHtml = alternate ? renderTreeTableHtml(alternate,idPrefix) : '';
+  const altBody = alternateHtml.match(/<tbody>([\s\S]*)<\/tbody>/)?.[1];
+  const altAppearance = alternate?.[0]?.[0];
+  const alternateTemplate = altAppearance && altBody !== undefined ? `<template data-tree-alternate="${altAppearance.profile}" data-tree-floating="${altAppearance.floating}" data-numbering-layout="${altAppearance.numberingLayout}">${'<table><tbody>'+altBody+'</tbody></table>'}</template>` : '';
+  return `<astro-xmind-tree-table${appearance?.profile === 'study' ? ' data-tree-profile="study"' : ''}${appearance?.floating ? ' data-tree-floating="true"' : ''}${separate ? ' data-numbering-layout="separate"' : ''}><div class="tree-table-frame"><div class="tree-table-scroll" role="region" aria-label="Tabla jerárquica" tabindex="0"><table class="xmind-tree-table"><tbody>${cells}</tbody></table></div><div class="tree-actions-layer"><div class="tree-actions">${alternateTemplate ? '<button class="tree-study" type="button" aria-label="Modo estudio" title="Modo estudio" aria-pressed="false" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 6v14M3 4h4a5 5 0 0 1 5 2 5 5 0 0 1 5-2h4v15h-4a5 5 0 0 0-5 2 5 5 0 0 0-5-2H3z"/></svg></button>' : ''}<button class="tree-toggle-all" type="button" aria-label="Plegar todo" title="Plegar todo" hidden><span aria-hidden="true">−</span></button><button class="tree-fullscreen" type="button" aria-label="Ver tabla a pantalla completa" title="Ver tabla a pantalla completa" aria-pressed="false" hidden><svg class="fullscreen-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3h-5v5M16 3h5v5M3 16v5h5M16 21h5v-5" /></svg><svg class="fullscreen-contract" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h5V3M16 3v5h5M3 16h5v5M16 21v-5h5" /></svg></button></div></div>${alternateTemplate}</div></astro-xmind-tree-table>`;
 }
 
 /** Proyección de lectura independiente de la geometría y del plegado visual.
