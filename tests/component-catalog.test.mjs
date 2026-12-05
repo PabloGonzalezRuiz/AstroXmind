@@ -142,3 +142,17 @@ test('TT-03.2: separate numbering has no gaps or duplicate semantic cells', () =
   assert.equal(new JSDOM(renderTreeTableHtml(classic)).window.document.querySelectorAll('.tree-number-cell').length,0);
   assert.throws(()=>buildTreeTableRows(html,{numberingLayout:'bad'}),/numberingLayout/);
 });
+
+test('TT-03.2: explicit single root heading spans the numbered content grid only in separate mode', () => {
+  const html = '<ul><li>Artículo 159 [role=heading; id=ref-articulo; collapsible=true]<ul><li>A [numbering=arabic]<ul><li>B</li></ul></li><li>C [numbering=none]</li></ul></li></ul>';
+  const separate = buildTreeTableRows(html,{numbering:'path',numberingLayout:'separate'});
+  const doc = new JSDOM(renderTreeTableHtml(separate)).window.document;
+  const header = doc.querySelector('td[data-tree-header]');
+  assert.equal(header.id,'ref-articulo');
+  assert.equal(header.colSpan,4);
+  assert.equal(header.rowSpan,1);
+  assert.equal(doc.querySelector('tr').cells.length,1);
+  assert.equal(doc.querySelectorAll('td[data-tree-key]').length,4);
+  assert.equal(treeReadingSegments(separate)[0].text,'Artículo 159');
+  assert.equal(new JSDOM(renderTreeTableHtml(buildTreeTableRows(html,{numbering:'path'}))).window.document.querySelector('[data-tree-header]'),null);
+});
