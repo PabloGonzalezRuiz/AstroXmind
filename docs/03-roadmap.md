@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## Orden vigente consolidado · 05-12-2026
+
+[Auditoría y lista completa ordenada](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). Base `5ce18d5`: CI/Build/Pages correctos. TT-03.1–03.6 integradas; TT-03.7 no implementada. Prioridad: **TT-MOBILE-01**, aceptación y corrección si procede de flotabilidad iPhone. Después TT-03.7, TT-03.8/04, TT-05, TT-06, TT-07, piloto pregunta→temario y resto de backlog. TREETABLE-AI-01 existe en rama de investigación, no aceptada. TM-CONV queda aplazada hasta estabilización y lectura. Esta secuencia prevalece sobre todas las prioridades históricas inferiores.
+
 ## H-TREETABLE · 05-12-2026 · Prioridad vigente
 
 V14 aceptada y congelada; TT-01 experimental completada. TT-02: inventario y contrato semántico documentados en [43-tree-table-consolidacion.md](43-tree-table-consolidacion.md); sintaxis PMD y representación TS pendientes de cotejo en implementación. Siguiente TT-03: consolidar componente oficial compartido SSR/editor, catálogo, CSS y cliente sin regresiones del perfil clásico. TT-04 ejemplos, documentación, CI/Pages y aceptación visual; TT-05 round-trip oficial; TT-06 lectura; TT-07 navegación contextual continua. No publicar originales privados. Flotabilidad móvil y desplazamiento inicial al plegar son incidencias menores. La lectura prima sobre el plegado visual. No declarar implementación ni reversibilidad oficial por cambios documentales. Mantener el resto del backlog.

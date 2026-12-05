@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## Decisiones consolidadas · 05-12-2026
+
+V14 congelada; TT-03.1–03.6 integradas, estabilizar móvil antes de ampliar. TT-03.7: el marcador personalizado Enumeración original conserva el prefijo literal en el mismo nodo XMind; se proyecta en celda propia en wiki y se lee una vez. Editorial automática no legible. Esta rectificación sustituye la propuesta de nodo/celda literal adicional en XMind. Lectura prima sobre plegado visual. Motor de navegación único con perfiles declarativos. TM-CONV aplazada hasta pruebas de lectura y estabilización; descriptor como función semántica y cabeceras nativas como hipótesis por comprobar. [Contrato](43-tree-table-consolidacion.md) y [orden vigente](audits/2026-12-05-state-handoff.md). No publicar originales ni cambiar catálogo aceptado.
+
 ## Decisión vigente · 01-12-2026 · Prioridad Matrix
 
 El usuario autoriza avanzar en Matrix, conversión reversible, motor de transformación e integración de sus árboles XMind. Los árboles elaborados por el usuario sustituyen al DOCX como fuente preferente del temario. TEM-RAW-01 (#70) y el filtrado DOCX → MD RAW quedan aplazados, no descartados; conservar corpus, reglas y evidencias. Esta decisión sustituye cualquier prioridad RAW anterior, sin eliminar el flujo de elaboración, trazabilidad ni aprobación editorial.

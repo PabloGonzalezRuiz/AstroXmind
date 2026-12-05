@@ -1,5 +1,9 @@
 # H-TREETABLE / TT-02 — Contrato semántico y consolidación
 
+## Estado de implementación · 05-12-2026
+
+TT-03.1–03.6 integradas en main (`e165e48`, `3b634d5`, `d4f5be6`, `b4278c0`, `f7c2ed3`, `5008159`). Corrección de flotabilidad Chrome `bf23fd7` y límite TOC móvil `5ce18d5`; CI/Build/Pages correctos, aceptación iPhone pendiente. El texto inferior conserva diseño e inventario inicial, no describe necesariamente toda la implementación actual. TT-03.7 sigue pendiente y rige su última rectificación: marcador Enumeración original. TT-05–07 no certificados. [Auditoría vigente](audits/2026-12-05-state-handoff.md).
+
 Fecha: 05-12-2026. Referencia de aceptación: Piloto-159-TreeTable-V14.html, artículo 159; original Piloto-159-V10-Normalizado(1).xmind. El usuario acepta V14 y descarta la columna de agrupación V11. No publicar los originales privados. La aceptación del prototipo no acredita la implementación oficial ni su round-trip PMD.
 
 ## Inventario comprobado

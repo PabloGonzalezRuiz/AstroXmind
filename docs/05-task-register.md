@@ -1,5 +1,9 @@
 # Registro de tareas
 
+## Cola operativa · 05-12-2026
+
+[Registro priorizado con puertas de cierre](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). TT-03.1–03.6: integradas y verificadas por CI; aceptación móvil pendiente. TT-MOBILE-01: primera tarea abierta; TT-03.7: pendiente implementación del marcador; TT-03.8/04: estabilización y aceptación; TT-05–07: pendientes; PILOTO-QT-01: validación Desktop e incremento; TREETABLE-AI-01: investigación abierta. Mantener backlog histórico y no confundir requisitos con entregas.
+
 ## QUESTION-01 · Pregunta reutilizable para estudio y examen · 03-12-2026
 
 Requisito del usuario: formato único fácil de rellenar, reutilizable en wiki, XMind, repaso y generación de exámenes. Propuesta de contrato neutral PMD/IR: ID estable, convocatoria/año/modalidad/bloque/número, enunciado, opciones con IDs estables, respuesta(s) correcta(s), explicación, fuente y estado de revisión, referencias múltiples a apartados del temario. Separar contenido de presentación y estado de intento. En Astro, candidato Question.astro: enunciado/opciones visibles, solución y explicación plegadas por defecto en repaso; modo examen sin revelar hasta entrega, corrección y selección de preguntas reutilizando los mismos datos. No confundir ocultación visual con seguridad de examen. En XMind, pestaña de preguntas, nodo de pregunta con opciones visibles y rama solución/explicación plegada inicialmente; validar persistencia del plegado y enlaces nativos recíprocos con apartado en Desktop; no asumir soporte de plegado por celda Matrix. Marcadores y sintaxis exacta pendientes de diseño. Identidad independiente de posición y texto; conservar fuente y respuesta oficial, distinguir explicación editorial. Priorizar formato mínimo y un caso real dentro del piloto pregunta→temario; motor de exámenes completo posterior. No implementado todavía.

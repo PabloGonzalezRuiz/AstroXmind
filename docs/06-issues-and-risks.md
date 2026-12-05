@@ -1,5 +1,15 @@
 # Incidencias y riesgos vigentes
 
+## Incidencias abiertas · 05-12-2026
+
+- TT-MOBILE-01: último cambio `5ce18d5` mide el límite visible de la barra superior/TOC; regresión automatizada verde. Comprobar Safari iPhone físico (tacto e inercia) y desplazamiento inicial al plegar. No dar por resuelto por CI.
+- TT-03.7: riesgo de confundir enumeración literal y editorial, duplicar lectura o cambiar jerarquía. Mantener marcador y título original; formatos desconocidos requieren diagnóstico.
+- TT-05/06/07: reversibilidad, audio y navegación continua aún sin aceptación integral; distinguir proyección pura de reproducción real.
+- Pilotaje: enlaces entre hojas, guardado XMind, incremento sin duplicación y catálogo portátil requieren las puertas registradas. Mantener datos privados fuera de Pages.
+- TREETABLE-AI-01: prompt provisional no demuestra estilo personal ni literalidad. Verificar evidencias, cobertura y casos ambiguos antes de incorporar.
+
+[Auditoría y prioridades](audits/2026-12-05-state-handoff.md). Estados y orden anteriores son históricos.
+
 ## Auditoría vigente · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.

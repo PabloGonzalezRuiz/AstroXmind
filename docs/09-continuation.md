@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Próxima sesión · 05-12-2026
+
+**Primera tarea pendiente: TT-MOBILE-01**. Solicitar autorización de Pablo antes de ejecutarla. Base funcional `5ce18d5`, CI/Build/Pages verdes. Abrir [laboratorio V14](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/), comprobar el borde real de TOC en Safari iPhone, desplazamiento táctil/inercial y plegado; corregir si reproduce y pedir aceptación real. No retocar el prototipo V14 ni confundir regresión automatizada con prueba física. A continuación TT-03.7, TT-03.8/04 y demás [cola consolidada](audits/2026-12-05-state-handoff.md#orden-de-ejecución-vigente). Prioridades anteriores quedan como historial.
+
 ## H-TREETABLE · 05-12-2026 · Prioridad vigente
 
 V14 aceptada y congelada; TT-01 experimental completada. TT-02: inventario y contrato semántico documentados en [43-tree-table-consolidacion.md](43-tree-table-consolidacion.md); sintaxis PMD y representación TS pendientes de cotejo en implementación. Siguiente TT-03: consolidar componente oficial compartido SSR/editor, catálogo, CSS y cliente sin regresiones del perfil clásico. TT-04 ejemplos, documentación, CI/Pages y aceptación visual; TT-05 round-trip oficial; TT-06 lectura; TT-07 navegación contextual continua. No publicar originales privados. Flotabilidad móvil y desplazamiento inicial al plegar son incidencias menores. La lectura prima sobre el plegado visual. No declarar implementación ni reversibilidad oficial por cambios documentales. Mantener el resto del backlog.

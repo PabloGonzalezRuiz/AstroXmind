@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## Evidencia vigente · 05-12-2026
+
+Base funcional `5ce18d596390bbea38336835e2c01fa927bf26f5`: [CI #662](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846729), [Build #695](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846704), [Pages #512](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47552846716), todos completados con éxito. CI incluye instalación bloqueada, check/build y laboratorio independiente. Historial y diffs confirman TT-03.1–03.6 y regresión de TOC móvil. No se repitieron pruebas locales ni aceptación iPhone/XMind/audio en la auditoría. [Informe y puertas de aceptación](audits/2026-12-05-state-handoff.md). Los estados inferiores no prevalecen frente a esta evidencia fechada.
+
 ## Actualización vigente · 01-12-2026 · XMind / Matrix
 
 Prevalece sobre estados y órdenes históricos inferiores. Véase [auditoría y contrato de continuidad](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-12-01-xmind-matrix.md).
