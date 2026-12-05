@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## H-TREETABLE · 05-12-2026 · Prioridad vigente
+
+V14 aceptada y congelada; TT-01 experimental completada. TT-02: inventario y contrato semántico documentados en [43-tree-table-consolidacion.md](43-tree-table-consolidacion.md); sintaxis PMD y representación TS pendientes de cotejo en implementación. Siguiente TT-03: consolidar componente oficial compartido SSR/editor, catálogo, CSS y cliente sin regresiones del perfil clásico. TT-04 ejemplos, documentación, CI/Pages y aceptación visual; TT-05 round-trip oficial; TT-06 lectura; TT-07 navegación contextual continua. No publicar originales privados. Flotabilidad móvil y desplazamiento inicial al plegar son incidencias menores. La lectura prima sobre el plegado visual. No declarar implementación ni reversibilidad oficial por cambios documentales. Mantener el resto del backlog.
+
+
 ## SOURCE-NAV-01.7 · Vista de estudio mínima · 04-12-2026
 
 Pablo solicita eliminar avisos de procedencia y encabezados redundantes de la vista, manteniéndolos en la fuente. Artículos elaborados muestran primero la TreeTable, sin «Elaboración de estudio» ni literal jurídico duplicado; al final un control «Texto oficial (BOE)» plegado contiene el literal íntegro, fuente y versión. Artículos sin elaboración muestran directamente el literal y enlace discreto, sin rótulos ni secciones vacías. No alterar los MD/MDX ni el estado de desarrollo.
