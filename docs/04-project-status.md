@@ -1,5 +1,9 @@
 # Estado real de AstroXmind
 
+## STYLE-01 · 05-12-2026 · validado en su alcance
+
+[Cierre y hoja de ruta](43-astroxmind-style-roadmap.md): marcador descriptivo e instalación XRB validados, normalización sobre V9→V10 confirmada; integración general en producción pendiente. Siguiente STYLE-02 cuando Pablo reanude.
+
 ## Prioridad funcional sobre perfeccionamiento técnico · 03-12-2026
 
 Decisión explícita del usuario: adelantar el piloto de elaboración diaria pregunta → fragmento depurado → temario XMind formateado y vinculado; aplazar cualquier fase que no sea dependencia real de ese flujo. MATRIX-02A sigue como inicio inmediato, con alcance mínimo útil y sin exigir catálogo exhaustivo. Después: (1) seleccionar una pregunta y destino real en copia experimental; (2) recuperar y depurar fragmento, producir PMD/IR y aplicar estilos existentes, especialmente TreeTable; (3) exportar o actualizar XMind con el subconjunto necesario del escritor, conservar identidades y contenido existente; (4) referencias recíprocas pregunta/temario, pestaña de preguntas y verificación Desktop; (5) repetir con una segunda pregunta para comprobar incremento sin duplicación. Priorizar una entrega vertical utilizable sobre completar horizontalmente cada fase TS. No exigir sincronización general bidireccional, cobertura total de propiedades nativas, catálogo visual exhaustivo, DSL general, simulación avanzada de temas, npm ni auditoría final global para el piloto. Mantener validación mínima, copias, protección de datos y pruebas de no pérdida en el subconjunto utilizado; no aplazar controles imprescindibles. Integración completa Astro, automatización masiva y conformidad general siguen en backlog. El alcance exacto del escritor mínimo se determinará con el primer fixture; no afirmar que ya existe. Criterio: material nuevo listo para estudiar, no número de fases cerradas.

@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## STYLE · 05-12-2026 · próximo trabajo
+
+[Hoja de ruta específica y cierre STYLE-01](43-astroxmind-style-roadmap.md). V10 aceptada por Pablo; siguiente STYLE-02 agente independiente. Pausa solicitada: no ejecutar hasta reanudación. Los hitos históricos permanecen como backlog.
+
 ## SVG-STYLE-01 · Referencia visual Constitución y exportación propia · 03-12-2026
 
 Pablo establece el mapa de la Constitución como referencia de presentación, no como plantilla rígida: árbol vertical alineado por niveles, conexión jerárquica clara, tipografía manuscrita y títulos en negrita, colores semánticos por categoría/nivel, fondos translúcidos y bordes, alta densidad legible, TreeTable y Matrix integradas con resúmenes visuales. Separar semántica y estilo: perfiles reutilizables con tipografía, escala, paleta, bordes, conexiones y propiedades de disposición; respetar precedencia de estilo explícito, marcador, nivel y valores por defecto según contrato vigente. Evidencia local: tema nativo central/main/sub de 28/20/13 pt, NeverMind Hand, azul oscuro #000229, grises y amarillos suaves, conexiones nativas curvas y alineación por niveles; SVG exportado 2484×10863, 174 foreignObject. No fijar universalmente los valores exactos ni publicar los originales privados.

@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## Cierre de sesión · 05-12-2026
+
+Reanudar por STYLE-02 según [hoja de ruta vigente](43-astroxmind-style-roadmap.md) y [prompt de estilo](44-astroxmind-style-prompt.md). STYLE-01 validado en Desktop (V10 y paquete XRB v0.3). Cambios en ramas de desarrollo, no fusionados. No iniciar nuevos pilotos hasta petición de Pablo. Consultar contratos de ambos repositorios.
+
 ## SOURCE-NAV-01.7 · Vista de estudio mínima · 04-12-2026
 
 Pablo solicita eliminar avisos de procedencia y encabezados redundantes de la vista, manteniéndolos en la fuente. Artículos elaborados muestran primero la TreeTable, sin «Elaboración de estudio» ni literal jurídico duplicado; al final un control «Texto oficial (BOE)» plegado contiene el literal íntegro, fuente y versión. Artículos sin elaboración muestran directamente el literal y enlace discreto, sin rótulos ni secciones vacías. No alterar los MD/MDX ni el estado de desarrollo.
