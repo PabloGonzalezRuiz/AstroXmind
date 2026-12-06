@@ -1,5 +1,16 @@
 # Hoja de ruta
 
+## Actualización operativa · TT-06.5 R5.1 y R6 · 2026-12-06
+
+Base funcional vigente: `ed78ac0bab03bc338043c6f5c8579ad346a772de`, PR #97 fusionado, head `5388316c66b59adb11c75d49f085908e53db1e30`. CI #763 y Build #796 success, ambos OBS-GATE success y laboratorio independiente success. Tras fusión: CI #764 (47706613296) y Pages #592 (47706613288) en cola, Build #797 (47706613270) en ejecución en primera comprobación. Confirmar despliegue de esta revisión o sucesora antes de aceptación física.
+
+- R4.1: aceptación física Windows Chrome OK expresamente comunicada por Pablo tras Ctrl+F5; ya no aparece menú sobre anterior/siguiente. No extrapolar a otros entornos.
+- R5: 90% nominal rechazado auditivamente por Pablo por resultar demasiado rápido. R5.1: 80% nominal mediante length_scale original/(0.8*rate), playbackRate unitario. Multiplicadores relativos 0.75/1/1.25/1.5 equivalen nominalmente a 60/80/100/120% del ritmo original; validar percepción auditiva real.
+- R6: durante sesión TreeTable activa tras primer audio, clic simple sobre nodo legible del plan activo reposiciona por clave canónica; conserva sesión, velocidad, bucle, seguimiento y temporizador; invalida audio anticipado y callbacks antiguos. En pausa cambia resaltado sin reproducir, reanuda desde nuevo nodo. Excluye controles, enlaces, arrastre, selección no colapsada, descriptores y numeración editorial. No inicia lectura con Eco detenido ni amplía plan de selección. No promete salto entre representaciones o Markdown ni cancelación de inferencia en curso.
+- Regresiones: tests/component-catalog.test.mjs y docs/observability/evidence/tt065-r51-r6.json. Pruebas simuladas cubren escala, estado de sesión, temporizador, exclusiones, callback antiguo, pausa, resaltado y restauración. OBS-GATE obligatorio transversal.
+- Próximo paso: confirmar Pages #592 o sucesora, Ctrl+F5 en https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/; R5.1 escuchar a 1× y valorar ritmo/tono, después R6 iniciar lectura de tabla completa y clicar otra celda legible, verificar salto y continuidad, probar pausa y reanudación, excluir plegado/selección y comprobar temporizador. Registrar por dispositivo, navegador, revisión y evidencia saneada. R1–R4 pendientes de aceptación completa, R4.1 OK sólo en Windows Chrome. Incidencia #93 abierta; no cerrar TT-06.5 sin completar banco docs/46-tt065-aceptacion-fisica.md. Agrupación lingüística padre-hijos sigue pendiente. TT-07, Matrix/Tree, TEST01 y piloto pregunta-temario conservan sus puertas.
+
+
 ## Actualización operativa · TT-06.5 R4.1 y R5 · 2026-12-06
 
 Base funcional vigente: `2bb2660860442521265a21ac76ae01f71176c39a`, PR #96 fusionado, head `558fa44db92fbb46994aedfbebbcb69b1b9ed822`. CI #760 y Build #793 concluyeron success, ambos OBS-GATE success y laboratorio independiente success. Tras fusión, CI #761 (47704361110) y Build #794 (47704361033) en cola, Pages #590 (47704360995) en ejecución en la primera comprobación. Confirmar despliegue de esta revisión o sucesora antes de aceptación física.
