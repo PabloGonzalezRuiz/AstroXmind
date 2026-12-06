@@ -35,12 +35,16 @@ Lista permitida estricta; no se exportan mensajes libres, stack, rutas, URL, tí
 
 OBS-01.3/01.5 remoto: pendiente elegir almacén privado, acceso autorizado del asistente, consentimiento/destino explícito, retención, borrado/revocación, límite de volumen, validación de esquema en servidor, método de verificación de versiones y mitigación de entradas falsas. Diseñar panel de frecuencia y comparación por versión sobre agregados. GitHub Pages es estático y no recibe estos eventos. No solicitar ni incluir token de escritura en la web. No activar transmisión remota hasta acordar diseño, consentimiento y destino con Pablo.
 
-### Diseño candidato remoto (no desplegado)
+### Decisión arquitectónica OBS-01.3.3 — GitHub exclusivamente (2026-12-06)
 
-- Canal actual: incidencia pública manual o entrega privada de JSON. No necesita servidor, pero no ofrece recepción automática sin cuenta ni estadísticas de uso completas.
-- Canal recomendado para beta sin cuenta: endpoint propio, no directamente la API de GitHub con credenciales en navegador. Tras consentimiento específico, enviar únicamente el JSON previamente visible. El servidor revalida esquema, límites, fases y revisiones publicadas; descarta campos extra y aplica límite de tamaño y frecuencia. Rechazar cualquier contenido libre. No asociar informe a usuario, cookies, URL consultada o identidad del mapa. Mantener el modo offline si se cancela o falla el envío. El servidor debe almacenar únicamente informe saneado y un identificador de recepción no persistente para retirada solicitada; no registrar cuerpo de solicitud ni direcciones en logs de aplicación. Propuesta de retención a aprobar: 30 días de informes; agregados técnicos 90 días. Acceso privado de lectura para el asistente autorizado; ningún token de almacenamiento en el cliente.
-- Panel: contar informes deduplicados y eventos por fase, código, versión y navegador/plataforma gruesos. Comparar versiones en intervalos y registrar cambios; sin denominador de sesiones consentidas comparables no afirmar tasas de error ni número de visitantes. La herramienta offline actual permite validar estos cálculos sin un servicio remoto.
-- Puertas antes de activación: seleccionar alojamiento y propietario, aprobar retención y revocación, probar límites/rechazo de informes malformados y credenciales, verificar consentimiento y ausencia de peticiones previas, comprobar acceso de lectura del asistente, simular envío interrumpido y eliminación, hacer prueba end-to-end con reporte ficticio. No crear un almacén ni habilitar recogida hasta autorización del destino.
+Decisión aprobada por Pablo González Ruiz: toda la infraestructura de observabilidad de AstroXmind permanecerá dentro de GitHub. Se descartan Cloudflare, Supabase y servidores o almacenes externos, incluso si ello obliga a reducir funcionalidades. Esta restricción prevalece sobre las propuestas previas de alojamiento.
+
+- GitHub Pages: captura local y exportación voluntaria de informes saneados; sin credenciales de escritura incorporadas al cliente.
+- GitHub Actions: validación, deduplicación, agregación y análisis de informes recibidos por canales autorizados.
+- Almacenamiento: repositorio privado de GitHub, pendiente de creación/configuración y permisos de lectura para el asistente. No publicar informes privados en incidencias públicas.
+- Recepción: GitHub Pages es estático y Actions no proporciona un endpoint anónimo de escritura seguro. No prometer recepción automática de visitantes anónimos. Priorizar entrega voluntaria del JSON y posterior incorporación autorizada al almacén privado; incidencia pública solo como alternativa explícita y revisada por el usuario.
+- Mantener consentimiento, saneamiento, límites, retención y eliminación verificable; no activar recogida remota antes de probar el circuito y aprobar la política. Si no puede garantizarse la eliminación del historial Git, evitar almacenar informes individuales como commits y evaluar artefactos privados con caducidad.
+- OBS-01.3.3: decisión adoptada. OBS-01.3.4: pendiente diseñar y configurar almacenamiento y canal autorizado exclusivamente en GitHub. OBS-01.3.5/6: comprobar acceso y circuito integral con informes sintéticos. OBS-GATE sigue siendo obligatorio.
 
 ## Puerta de calidad permanente (OBS-GATE)
 
