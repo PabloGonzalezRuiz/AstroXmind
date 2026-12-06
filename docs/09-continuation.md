@@ -1,5 +1,19 @@
 # Reanudar AstroXmind
 
+## Actualización operativa · TT-06.5 R1–R4 · 2026-12-06
+
+Base funcional vigente: `b83bd5061b99376f429039f86fce79206bc13b66` (PR #95 fusionado; head `fb7d915928d2d322a1865010e272950cc55337c4`). CI #757 y Wiki Build #790 concluyeron success, incluidos ambos OBS-GATE. CI #758, Build #791 y Pages #588 posteriores a la fusión estaban en ejecución en la última comprobación. No afirmar despliegue confirmado hasta comprobar conclusión de Pages y revisión correspondiente.
+
+- R1: dock Eco separado del recorte de representación cuando existe layout; estado de preparación inicial no recurrente; medición gap entre nodos. Pendiente comprobar estabilidad visual, pantalla completa y controles.
+- R2: presíntesis local de un único siguiente segmento, máximo 10000 caracteres, reutilización de audio decodificado; invalidación en stop, pausa y seek; generación protege reproducción tardía. No promete abortar inferencia en worker ni ausencia de pausas acústicas; agrupación lingüística padre-hijos queda como investigación separada preservando resaltado individual y semántica TTS.
+- R3: etiquetas árbol/representación desde título explícito, raíz nativa o única, o cabecera; fallback visible editorial no legible. Identidades XMind/PMD independientes de etiquetas; verificar correspondencia, duplicados y perfiles.
+- R4: menú contextual de selección captura rango al soltar puntero, incluso fuera del texto; ubicación fuera del recorte cuando hay layout, exclusión de controladores anidados. Validar lectura exacta, bucle y desde aquí con ratón, teclado y táctil.
+- Regresiones CI #755 (perfil clásico sin .tree-label, corregido en e2314cf) y #756/Build #789 (prueba compilada confundía síntesis anticipada con audio iniciado, corregida en 71b2bf0); evidencia ampliada en fb7d915. Pruebas en component-catalog.test.mjs y wiki-editor.test.mjs, evidencia docs/observability/evidence/tt065-r1-r4.json.
+- Incidencia #93 permanece abierta. Aceptación física Windows Chrome: R1 parpadeo al cambiar nodos, R2 pausas percibidas, R3 clic navega pero nombres genéricos sin correspondencia, R4 menú no visible al seleccionar. No convertir éxito CI en aceptación física. Tras Pages confirmado, repetir R1 primero (Ctrl+F5, Leer tabla, observar al menos diez cambios), luego R2, R3, R4 uno por uno. Registrar dispositivo, navegador/versión, SHA, resultado y evidencia saneada; seguir banco docs/46-tt065-aceptacion-fisica.md. No cerrar TT-06.5 ni #93 sin revalidación; mantener OBS-GATE transversal.
+- Laboratorio: https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/
+- Continuación: verificar publicación de esta revisión o sucesora, revalidar R1–R4 y completar banco físico; TT-07, Matrix/Tree, TEST01 y piloto pregunta-temario después de puertas respectivas.
+
+
 ## Corte canónico · TT-06.5 / incidencia #93 · 06-12-2026
 
 Base funcional integrada: [2768ab2](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/2768ab202b649ad55913fc44285f5d5ec9da97dc), PR #94 fusionado tras CI #752 y Build #785 correctos, OBS-GATE correcto en ambos. Postfusión: AstroXmind · CI #753: in_progress; Wiki · Build #786: in_progress; Wiki · Deploy GitHub Pages #586: in_progress. Verificar Pages de esta revisión antes de repetir aceptación física. Este corte prevalece sobre los anteriores.
