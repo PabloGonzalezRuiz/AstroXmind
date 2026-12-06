@@ -96,3 +96,7 @@ Referencia publicada: 2cdba36, 17-11-2026. [Arquitectura](02-architecture.md), [
 | Biblioteca AST-027 | Último hito; no paquete npm o repositorio nuevo en este encargo |
 
 Se mantiene el historial de las alternativas exploradas, incluidas galerías semánticas y prototipos de enlaces. No atribuir NAV-04 al producto actual por un prototipo antiguo con ese nombre. El hallazgo reciente de tipado del laboratorio se registra como deuda, sin introducir una corrección funcional en una tarea solo documental.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Contrato vigente: numeración XMind nativa para ambas procedencias, marcador gris original v0.5 y compatibilidad antigua, editorial sin marcador; contador compartido, proyección independiente y títulos nativos sin prefijos duplicados. Mantener plegado aceptado y política TTS independiente. Nombre de exportación editable por el usuario.
