@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## TT-05 · validación Desktop V2 · 06-12-2026
+
+V2 guardada en Desktop recibida y cotejada el 06-12-2026: 51/51 IDs, rutas, padres/orden, títulos, 11 asignaciones de marcadores y extensiones intactos; 50 nodos TreeTable. Propiedades de estilo y tema idénticas; regenerados 15 IDs de estilos de nodos, IDs del tema/hoja, revisionId y miniatura; manifiesto solo reordenado. Nueve entradas ZIP, recursos PNG idénticos, CRC y diagnósticos correctos. Reimportación V2 y vuelta sin cambio idéntica por bytes; segundo ensayo de edición en memoria PRUEBA TT-05→PRUEBA TT-05 V2 preserva todo el resto del JSON y ocho entradas. TS CI #652 y Astro CI #671, Build #704, Pages #521 y auditoría #32 correctos. Cierre de la validación Desktop del alcance vinculado, sin certificar todavía UI ni formatos automáticos no arábigos. Siguiente: integración de importación/exportación en interfaz TT-05, previa autorización.
+
+
 ## TT-05 · primer round-trip vinculado · 06-12-2026
 
 Implementada primera entrega [contrato y procedimiento](44-tree-table-roundtrip.md), núcleo [TS `4cef7f1`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/4cef7f151070d6189c3f8b040d2154050c4e35bf). Piloto 159 privado: 50 referencias, 51 nodos, nueve entradas ZIP, cero diagnósticos. Sin cambios bytes idénticos; edición única PRUEBA→PRUEBA TT-05 desde Astro→PMD→XMind conserva el resto del JSON y ocho entradas. Solicitar apertura/guardado Desktop del entregable `TT-05-Piloto-159-Editado.xmind`, cotejar devolución; pendientes formatos automáticos no arábigos, importación/exportación integrada y generalización segura (original vinculado imprescindible; edición limitada a título plano y marcador de procedencia). No cerrar TT-05 general ni iniciar TT-06 sin autorización.

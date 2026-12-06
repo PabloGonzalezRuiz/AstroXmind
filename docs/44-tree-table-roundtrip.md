@@ -1,5 +1,10 @@
 # TT-05 — Ida y vuelta XMind / PMD / AstroXmind
 
+## TT-05 · validación Desktop V2 · 06-12-2026
+
+V2 guardada en Desktop recibida y cotejada el 06-12-2026: 51/51 IDs, rutas, padres/orden, títulos, 11 asignaciones de marcadores y extensiones intactos; 50 nodos TreeTable. Propiedades de estilo y tema idénticas; regenerados 15 IDs de estilos de nodos, IDs del tema/hoja, revisionId y miniatura; manifiesto solo reordenado. Nueve entradas ZIP, recursos PNG idénticos, CRC y diagnósticos correctos. Reimportación V2 y vuelta sin cambio idéntica por bytes; segundo ensayo de edición en memoria PRUEBA TT-05→PRUEBA TT-05 V2 preserva todo el resto del JSON y ocho entradas. TS CI #652 y Astro CI #671, Build #704, Pages #521 y auditoría #32 correctos. Cierre de la validación Desktop del alcance vinculado, sin certificar todavía UI ni formatos automáticos no arábigos. Siguiente: integración de importación/exportación en interfaz TT-05, previa autorización.
+
+
 ## Alcance de la primera entrega (06-12-2026)
 
 El núcleo [TS `4cef7f1`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/feature/native-treetable-pmd/docs/native-treetable-pmd.md) crea PMD 1.0 vinculado al archivo original, con IDs y padres explícitos. El puente Astro `scripts/tt05-bridge.mjs` utiliza el mismo parser y modelo TreeTable del editor, asigna referencias estables a cada nodo y traduce cambios de título plano o procedencia de enumeración a un plan por ID. No usa números de fila como identidad. El escritor incorpora solo esos cambios en una copia del XMind original; rechaza cambios estructurales, títulos enriquecidos, estilos nuevos y propiedades no soportadas. Formatos automáticos desconocidos quedan opacos y diagnosticados.
