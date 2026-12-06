@@ -444,3 +444,64 @@ test('TT-06.5.11 classic and study selection spans partial cells, excludes edito
   }finally{dom.window.close();}
  }
 });
+
+test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates correct choice',()=>{
+ for(const tag of ['article','astro-xmind-tree-table']){
+  const dom=new JSDOM('<main><button id="outside">Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
+  try{
+   const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().removeAllRanges();window.getSelection().addRange(range);
+   const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
+   assert.equal(window.getSelection().toString(),'dos');
+   const key=(name,shiftKey=false)=>{const e=new window.KeyboardEvent('keydown',{key:name,shiftKey,bubbles:true,cancelable:true});(name==='F10'?root:d.activeElement).dispatchEvent(e);return e.defaultPrevented;};
+   const choice=()=>d.activeElement.dataset.ecoChoice;
+   assert.equal(key('F10',true),true);assert.equal(choice(),'selected');
+   window.getSelection().removeAllRanges();d.dispatchEvent(new window.Event('selectionchange'));
+   assert.equal(key('Tab'),true);assert.equal(choice(),'loop');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'from');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'close');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'selected');
+   assert.equal(key('Tab',true),true);assert.equal(choice(),'close');
+   assert.equal(key('Tab',true),true);assert.equal(choice(),'from');
+   assert.equal(key('Enter'),true);assert.deepEqual(calls,[['from',[{text:'dos tres'}],false]]);assert.equal(d.activeElement,root);
+   window.getSelection().removeAllRanges();window.getSelection().addRange(range);key('F10',true);key('Tab');key('Enter');assert.deepEqual(calls[1],['selected',[{text:'dos'}],true]);
+   window.getSelection().removeAllRanges();window.getSelection().addRange(range);key('F10',true);assert.equal(key('Escape'),true);assert.equal(d.activeElement,root);assert.equal(calls.length,2);assert.equal(frame.querySelector('.eco-selection-menu').hidden,true);
+   clean();
+  }finally{dom.window.close();}
+ }
+});
+
+import {installEcoSelectionMenu} from '../examples/astro-component-lab/src/components/eco-selection-menu.mjs';
+
+test('R6-MD click seeks during synthesis and across mixed representations',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><article><p>Uno</p><astro-xmind-tree-table><table><tr><td data-tree-key="0">Dos</td><td data-tree-key="1">Tres</td></tr></table></astro-xmind-tree-table><p>Cuatro</p></article></main>');
+ try{
+  const {window}=dom,d=window.document,root=d.querySelector('article'),frame=d.querySelector('#frame'),table=root.querySelector('astro-xmind-tree-table'),calls=[];
+  table.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'0',text:'Dos'},{key:'1',text:'Tres'}]));
+  table.captureReadingState=()=>({});table.restoreReadingState=()=>{};table.setReadingTarget=()=>{};table.revealNode=k=>table.querySelector('[data-tree-key="'+k+'"]');
+  const player={reportsPlayback:true,unlock:()=>Promise.resolve(),stop(){},play:(text,end,error,stage)=>calls.push({text,end,stage})};
+  const clean=installMarkdownReading(root,frame,undefined,player);
+  frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();assert.equal(calls[0].text,'Uno');
+  const click=target=>{target.dispatchEvent(new window.MouseEvent('pointerdown',{bubbles:true,button:0}));target.dispatchEvent(new window.MouseEvent('click',{bubbles:true,button:0}));};
+  click(table.querySelector('[data-tree-key="1"]'));assert.equal(calls.at(-1).text,'Tres');calls[0].end();assert.equal(calls.length,2);
+  calls[1].stage('audio-start');click(root.querySelectorAll('p')[1]);assert.equal(calls.at(-1).text,'Cuatro');assert.ok(root.querySelectorAll('p')[1].hasAttribute('data-eco-markdown-active'));
+  calls.at(-1).stage('audio-start');frame.querySelector('[data-eco-pause]').click();const count=calls.length;click(root.querySelector('p'));assert.equal(calls.length,count);assert.ok(root.querySelector('p').hasAttribute('data-eco-markdown-active'));frame.querySelector('[data-eco-pause]').click();await Promise.resolve();assert.equal(calls.at(-1).text,'Uno');clean();
+ }finally{dom.window.close();}
+});
+
+test('TT-06.5.15 every Eco selection opening focuses first action before Enter',()=>{
+ for(const tag of ['article','astro-xmind-tree-table']) for(const method of ['pointerup','contextmenu','F10']){
+  const dom=new JSDOM('<main><button>Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
+  try{
+   const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().removeAllRanges();window.getSelection().addRange(range);
+   const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
+   const target=root.querySelector('p');
+   target.dispatchEvent(method==='F10'?new window.KeyboardEvent('keydown',{key:'F10',shiftKey:true,bubbles:true,cancelable:true}):new window.MouseEvent(method,{bubbles:true,cancelable:true,button:method==='contextmenu'?2:0}));
+   const menu=frame.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);assert.equal(d.activeElement,menu.querySelector('[data-eco-choice="selected"]'));
+   window.getSelection().removeAllRanges();d.dispatchEvent(new window.Event('selectionchange'));
+   d.activeElement.dispatchEvent(new window.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));
+   assert.deepEqual(calls,[['selected',[{text:'dos'}],false]]);assert.equal(menu.hidden,true);assert.equal(d.activeElement,root);clean();
+  }finally{dom.window.close();}
+ }
+});

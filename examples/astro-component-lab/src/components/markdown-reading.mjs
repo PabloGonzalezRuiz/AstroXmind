@@ -58,6 +58,11 @@ export function installMarkdownReading(root,frame,workerUrl,playerOverride){
       const next=[...root.querySelectorAll('h1,h2,h3,h4,h5,h6')].find(h=>!h.closest(excluded)&&Number(h.tagName.slice(1))<=level&&(target.compareDocumentPosition(h)&4));
       if(next)range.setEndBefore(next);return mixedReadingPlan(root,range);
     },
+    keyAt(target,plan){
+      const table=target.closest?.('astro-xmind-tree-table');
+      if(table){const cell=target.closest('td[data-tree-key],td[data-tree-number-for][data-tree-number-origin="original"]');if(!cell||cell.closest('astro-xmind-tree-table')!==table)return null;if(target.closest('.tree-number:not([data-tree-number-origin="original"])')&&cell.dataset.treeNumberOrigin!=='original')return null;if(cell.dataset.treeReadable==='false'&&!target.closest('.tree-number[data-tree-number-origin="original"]'))return null;const key=cell.dataset.treeKey??cell.dataset.treeNumberFor;return plan.find(s=>s.table===table&&s.treeKey===key)?.key??null;}
+      if(target.closest?.(excluded))return null;const block=target.closest?.(blocks);if(!block||!root.contains(block))return null;const matches=plan.filter(s=>!s.table&&s.target===block);return matches.length===1?matches[0].key:null;
+    },
     syncTarget:segment=>segment.target,
     capture:()=>{snapshots.clear();return null;},
     restore(){clear();for(const [table,state] of snapshots)table.restoreReadingState?.(state);snapshots.clear();},

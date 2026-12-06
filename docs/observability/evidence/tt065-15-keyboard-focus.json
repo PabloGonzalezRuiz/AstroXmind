@@ -1,0 +1,17 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Keyboard selection disappears after focus; Tab and Shift+Tab reach menu boundaries, Enter and Escape must not propagate.",
+  "sanitizedResult": "Regression checks cyclic focus, retained semantic snapshot, correct action and no audio on cancellation in both root types.",
+  "limitations": "Simulated DOM keyboard events; actual Chrome focus and keyboard activation require physical revalidation."
+}

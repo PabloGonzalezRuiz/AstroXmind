@@ -1,0 +1,19 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED",
+    "TTS_TREE_TARGET_MISSING"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Stale audio completion after seeking during synthesis and mixed document transitions.",
+  "sanitizedResult": "Regression checks active plan resolution, invalidated completion, mixed target and paused seek without private text export.",
+  "limitations": "Simulated DOM and player; physical mouse/touch and mixed fixture verification pending. Ambiguous repeated prose block targets intentionally not seekable."
+}
