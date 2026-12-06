@@ -1,5 +1,9 @@
 # Instrucciones de continuidad
 
+## OBS-GATE · 06-12-2026 · Requisito transversal obligatorio
+
+Leer [contrato de observabilidad](docs/45-observabilidad.md). Toda funcionalidad nueva o modificada registra fase y códigos de fallo estables, incluidos fallos gestionados, aporta regresión de error y demuestra que el diagnóstico no contiene contenido, tokens, rutas, URLs ni identificadores privados. Declarar límites de detección. Usar el colector común; no crear telemetría ni activar envíos sin autorización específica. OBS-01 es prioridad antes de TT-06; TT-05 UI validada funcionalmente, patrones alternativos pendientes.
+
 ## Continuidad vigente · 05-12-2026
 
 Leer primero [roadmap](docs/03-roadmap.md) y [reanudación](docs/09-continuation.md), que contienen el corte actual; [auditoría consolidada](docs/audits/2026-12-05-state-handoff.md) conserva la evidencia histórica. TT-MOBILE-01 y TT-03.7 aceptadas; TT-03.8/04 entregada para aceptación, TT-05 a continuación previa autorización. No alterar catálogo aceptado ni originales privados.

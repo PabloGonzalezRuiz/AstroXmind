@@ -2,12 +2,14 @@
 import EditLink from '@astrojs/starlight/components/EditLink.astro';
 import LastUpdated from '@astrojs/starlight/components/LastUpdated.astro';
 import Pagination from './Pagination.astro';
+import Diagnostics from './Diagnostics.astro';
 ---
 <footer class="document-footer">
   <Pagination />
   <div class="page-meta">
     <EditLink />
     <LastUpdated />
+    <Diagnostics />
   </div>
 </footer>
 <style>

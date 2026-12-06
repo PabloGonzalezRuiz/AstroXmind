@@ -28,6 +28,7 @@
   </div>
 </study-reader>
 <script>
+  import {reportFailure} from "../../lib/diagnostics.mjs";
   import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
   import { spokenReadingText } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
@@ -64,7 +65,7 @@
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
         if (!r.ok) throw new Error('Audio no disponible');
         return r.json();
-      }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(() => {});
+      }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(error => reportFailure(window,"lectura.audio",error));
       let audioFrame = 0;
       let audioBoundary: (() => void) | null = null;
       const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null; audio?.pause(); };
@@ -102,6 +103,7 @@
         };
         const failed = (error: unknown) => {
           if (run !== generation) return;
+          reportFailure(window,'lectura.audio',error);
           stop();
           reportLoop('No se pudo iniciar el bucle (' + (error instanceof Error ? error.name : 'audio') + '). Pulsa de nuevo.');
         };
@@ -146,7 +148,7 @@
         this.dataset.playing = 'true';
         status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
         closeMenu();
-        void audio.play().then(tick).catch(() => { stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
+        void audio.play().then(tick).catch(error => { reportFailure(window,"lectura.audio",error);stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
       };
       const piperSelection = (mode: 'from' | 'selected' | 'loop' | 'all') => {
         if (mode === 'all') { speakPiper(0, cues.length - 1, false); return; }

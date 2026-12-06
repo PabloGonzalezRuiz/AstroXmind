@@ -16,6 +16,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
   </section>
 </reading-sync>
 <script>
+  import {reportFailure} from '../../lib/diagnostics.mjs';
   import { readingSegments, readingIndexAt } from '../../lib/reading-sync.mjs';
   type Cue = { text: string; start: number; end: number };
   class ReadingSync extends HTMLElement {
@@ -78,7 +79,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
         audio.addEventListener('ended', () => cancelAnimationFrame(frame));
         audio.addEventListener('timeupdate', () => update());
         audio.addEventListener('seeked', () => update(true));
-        audio.addEventListener('error', () => { status.textContent = 'Audio no disponible'; });
+        audio.addEventListener('error', () => { reportFailure(window,'lectura.audio','RESOURCE_ERROR');status.textContent = 'Audio no disponible'; });
         previous.addEventListener('click', () => seek(current - 1));
         next.addEventListener('click', () => seek(current + 1));
         speed.addEventListener('change', () => { audio.playbackRate = Number(speed.value); });
@@ -87,7 +88,8 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
         options.hidden = false;
         previous.disabled = true;
         status.textContent = 'Listo para escuchar';
-      } catch {
+      } catch(error) {
+        reportFailure(window,'lectura.audio',error);
         status.textContent = 'Lectura sincronizada no disponible';
       }
     }

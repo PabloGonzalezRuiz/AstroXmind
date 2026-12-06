@@ -17,6 +17,7 @@ import { reglasIniciales, mdInicial, plantillas } from '../lib/editor-v2.mjs';
   </div>
 </StarlightPage>
 <script>
+  import {reportFailure} from "../lib/diagnostics.mjs";
   import { proyectar, reglasIniciales, mdInicial, plantillas, completarIds, clasificarPorProfundidad, cabecerasConvocatoria } from '../lib/editor-v2.mjs';
   import { installEditorKeys } from '../lib/wiki-editor-keys.mjs';
   import { instalarGuiasSangria } from '../lib/guias-sangria.mjs';
@@ -56,18 +57,18 @@ import { reglasIniciales, mdInicial, plantillas } from '../lib/editor-v2.mjs';
         }
         estado.textContent=nodos.length+' nodos · Vista válida';
         copiar.disabled=exportar.disabled=false;
-      }catch(e){estado.textContent=e instanceof Error?e.message:String(e);copiar.disabled=exportar.disabled=true;}
+      }catch(e){reportFailure(window,"temario.editor",e);estado.textContent=e instanceof Error?e.message:String(e);copiar.disabled=exportar.disabled=true;}
     };
     reglas.addEventListener('input',render);md.addEventListener('input',render);
-    root.querySelector('[data-ids]')?.addEventListener('click',()=>{try{asignar();render();}catch(e){estado.textContent=String(e);}});
+    root.querySelector('[data-ids]')?.addEventListener('click',()=>{try{asignar();render();}catch(e){reportFailure(window,"temario.editor",e);estado.textContent=String(e);}});
     const selector=root.querySelector<HTMLSelectElement>('#v2-plantilla')!;
-    root.querySelector('[data-tipos]')?.addEventListener('click',()=>{try{const perfil=plantillas.find(p=>p.id===selector.value)?.importacion;md.value=clasificarPorProfundidad(reglas.value,md.value,perfil);render();}catch(e){estado.textContent=String(e);}});
+    root.querySelector('[data-tipos]')?.addEventListener('click',()=>{try{const perfil=plantillas.find(p=>p.id===selector.value)?.importacion;md.value=clasificarPorProfundidad(reglas.value,md.value,perfil);render();}catch(e){reportFailure(window,"temario.editor",e);estado.textContent=String(e);}});
     root.querySelector('[data-plantilla]')?.addEventListener('click',()=>{const p=plantillas.find(p=>p.id===selector.value);if(p&&confirm('¿Cargar los estilos de esta plantilla? El Markdown se conservará.')){reglas.value=p.reglas;render();}});
     copiar.addEventListener('click',async()=>{
-      try{asignar();render();await navigator.clipboard.writeText(md.value);estado.textContent='Resultado copiado.';}catch{estado.textContent='No se pudo copiar.';}
+      try{asignar();render();await navigator.clipboard.writeText(md.value);estado.textContent='Resultado copiado.';}catch(e){reportFailure(window,"temario.editor",e);estado.textContent='No se pudo copiar.';}
     });
     exportar.addEventListener('click',()=>{
-      try{asignar();render();}catch(e){estado.textContent=String(e);return;}
+      try{asignar();render();}catch(e){reportFailure(window,"temario.editor",e);estado.textContent=String(e);return;}
       const blob=new Blob([JSON.stringify({version:3,plantilla:selector.value,reglas:reglas.value,markdown:md.value},null,2)],{type:'application/json'});
       const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='editor-temario-convocatoria.json';a.click();URL.revokeObjectURL(url);
     });

@@ -1,15 +1,23 @@
 ---
 import DefaultHead from '@astrojs/starlight/components/Head.astro';
+const release=process.env.GITHUB_SHA ?? 'local';
 ---
 <DefaultHead />
+<meta name="ax-diagnostics-release" content={release} />
 <script>
+  import {installDiagnostics} from '../../lib/diagnostics.mjs';
   import { installReferenceNavigation } from '../../lib/navigation/reference-client.mjs';
   import { installReadingReturn } from '../../lib/navigation/reading-return.mjs';
   import { installReferencePreview } from '../../lib/navigation/reference-preview.mjs';
   import { installPrivateAccess } from '../../lib/private-access.mjs';
-  installReferencePreview(document);
-  installReferenceNavigation(document, { skipInitial: installReadingReturn(document) });
-  installPrivateAccess(document);
+  const diagnostics=installDiagnostics(window,{release:document.querySelector<HTMLMetaElement>('meta[name="ax-diagnostics-release"]')?.content});
+  diagnostics.record('runtime.bootstrap','start');
+  try {
+    installReferencePreview(document);
+    installReferenceNavigation(document, { skipInitial: installReadingReturn(document) });
+    installPrivateAccess(document);
+    diagnostics.record('runtime.bootstrap','ok');
+  } catch(error) { diagnostics.record('runtime.bootstrap','error',error); throw error; }
 </script>
 <style is:global>
   [data-reading-return] { display: inline-block; margin-block-end: .75rem; }

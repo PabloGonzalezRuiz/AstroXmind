@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { micromark } from 'micromark';
 import { installGitHubPageEditor } from './wiki-editor-pat.mjs';
 import { gfm, gfmHtml } from 'micromark-extension-gfm';
@@ -59,7 +60,7 @@ export function installWikiEditor(root) {
         annotateMarkdown(preview, body, input.value.length - body.length);
       }
       sync.refresh();
-    } catch {
+    } catch(error) { reportFailure(window,"editor.preview",error);
       status.textContent = 'No se ha podido actualizar la vista previa. Tu texto sigue en el editor.';
     }
   };

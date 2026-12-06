@@ -31,6 +31,7 @@ const { sources = [] } = Astro.props;
   </details>
 </aurora-flashcards>
 <script>
+  import {reportFailure} from "../../lib/diagnostics.mjs";
   import initial from '../../data/aurora/republica-flashcards.json';
   type Card={id:string;section:string;question:string;answer:string};
   type Source={id:string;title:string;url:string;text:string};
@@ -79,7 +80,7 @@ const { sources = [] } = Astro.props;
       next.addEventListener('click',()=>{if(index+1<run.length){index++;render();}else{flip.hidden=true;get('[data-card-end]').hidden=false;}});
       doc.addEventListener('change',refresh);section.addEventListener('change',()=>{session.hidden=true;});
       const input=get<HTMLTextAreaElement>('[data-card-json]'),status=get('[data-card-status]');
-      get('[data-card-import]').addEventListener('click',()=>{try{const v=JSON.parse(input.value);if(!valid(v))throw new Error('Formato incorrecto. Cada tarjeta necesita id único, section, question y answer.');if(!doc.value)throw new Error('Selecciona unos apuntes.');if(bank.length&&!confirm('¿Sustituir las tarjetas actuales?'))return;localStorage.setItem(key(),JSON.stringify(v));refresh();status.textContent='Tarjetas importadas: '+v.length;}catch(e){status.textContent=e instanceof Error?e.message:'No se pudieron importar.';}});
+      get('[data-card-import]').addEventListener('click',()=>{try{const v=JSON.parse(input.value);if(!valid(v))throw new Error('Formato incorrecto. Cada tarjeta necesita id único, section, question y answer.');if(!doc.value)throw new Error('Selecciona unos apuntes.');if(bank.length&&!confirm('¿Sustituir las tarjetas actuales?'))return;localStorage.setItem(key(),JSON.stringify(v));refresh();status.textContent='Tarjetas importadas: '+v.length;}catch(e){reportFailure(window,"tarjetas.import",e);status.textContent=e instanceof Error?e.message:'No se pudieron importar.';}});
       get('[data-card-prompt]').addEventListener('click',async()=>{const s=source();if(!s)return;const text='Genera 50 tarjetas de repaso para una alumna de 4º ESO, a partir de estos apuntes. Devuelve un array JSON con objetos {id,section,question,answer}, id único, pregunta abierta breve y respuesta modelo fiel al temario. No inventes datos.\n'+s.text;try{await navigator.clipboard.writeText(text);status.textContent='Solicitud copiada. Pégala en tu IA.';}catch{input.value=text;status.textContent='Copia la solicitud manualmente.';}});
       refresh();
     }

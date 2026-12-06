@@ -115,6 +115,13 @@ class AstroXmindTreeTable extends HTMLElement {
     // Sticky offsets are constrained to the cell, including within horizontal
     // overflow containers where CSS position:sticky alone cannot follow the page.
     let floatingFrame = 0;
+    let floatingCheck = 0;
+    const reported = new Set<string>();
+    const geometryWarning = (code: string) => {
+      if (reported.has(code)) return;
+      reported.add(code);
+      window.dispatchEvent(new CustomEvent('astroxmind:component-diagnostic', { detail: { phase: 'treetable.geometry', code } }));
+    };
     const updateFloating = () => {
       if (floatingFrame) cancelAnimationFrame(floatingFrame);
       floatingFrame = 0;
@@ -146,6 +153,8 @@ class AstroXmindTreeTable extends HTMLElement {
         }
       }
       const top = Math.max(boundary, scroll.getBoundingClientRect().top + scroll.clientTop) + 4;
+      window.clearTimeout(floatingCheck);
+      if (!Number.isFinite(top)) { geometryWarning('FLOAT_INVALID_GEOMETRY'); return; }
       for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
         const cell = item.closest('td')!;
         const box = cell.getBoundingClientRect();
@@ -158,8 +167,21 @@ class AstroXmindTreeTable extends HTMLElement {
         const naturalTop = item.offsetParent === cell ? box.top + cell.clientTop + item.offsetTop : itemBox.top - previous;
         const end = box.bottom - (parseFloat(style.paddingBottom)||0) - (parseFloat(style.borderBottomWidth)||0);
         const max = Math.max(0,end - naturalTop - itemBox.height);
+        if (![max, naturalTop, itemBox.height].every(Number.isFinite)) { geometryWarning('FLOAT_INVALID_GEOMETRY'); continue; }
         item.style.setProperty('--tree-sticky-offset',Math.min(max,Math.max(0,top-naturalTop))+'px');
       }
+      // Observe after scrolling settles, not during asynchronous compositor
+      // updates. Only warn if a visible cell has room for its entire label.
+      floatingCheck = window.setTimeout(() => {
+        if (!this.isConnected || isFullscreen()) return;
+        for (const item of this.querySelectorAll<HTMLElement>('.tree-sticky')) {
+          const cell = item.closest('td'); if (!cell) continue;
+          const box=cell.getBoundingClientRect(), label=item.getBoundingClientRect();
+          if (label.height > 0 && label.width > 0 && label.right > 0 && label.left < window.innerWidth && box.top < top - 4 && box.bottom >= top + label.height + 4 && label.top < top - 4) {
+            geometryWarning('FLOAT_POTENTIAL_OVERLAP'); break;
+          }
+        }
+      }, 180);
     };
     const scheduleFloating = () => {
       if (!floatingFrame && this.hasAttribute('data-tree-floating')) floatingFrame = requestAnimationFrame(updateFloating);
@@ -294,6 +316,7 @@ class AstroXmindTreeTable extends HTMLElement {
       // Mobile browser chrome can change the visible viewport independently
       // of document scrolling or layout viewport resizing.
       this.floatingCleanup = () => {
+        window.clearTimeout(floatingCheck);
         observer?.disconnect();
         for (const port of scrollports) port.removeEventListener('scroll',scheduleFloating);
         scrollports.clear();

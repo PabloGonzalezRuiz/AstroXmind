@@ -1,5 +1,9 @@
 # Prompt maestro de continuidad
 
+## OBS-GATE · 06-12-2026
+
+Toda fase nueva o modificada aplica la puerta de observabilidad [OBS-01](45-observabilidad.md): fase, código estable, prueba de fallo reproducible y verificación de privacidad. No activar telemetría de visitantes sin destino y consentimiento acordados; usar informe local voluntario. OBS-01 es prioridad inmediata antes de TT-06.
+
 ## Continuidad vigente · 05-12-2026
 
 Leer [reanudación](09-continuation.md) y [hoja de ruta](03-roadmap.md) para el corte vigente. [Auditoría consolidada](audits/2026-12-05-state-handoff.md) como historial. TT-MOBILE-01 y TT-03.7 aceptadas. TT-03.8/04 en aceptación; TT-05 después previa autorización de Pablo. No publicar originales privados ni alterar catálogo aceptado.

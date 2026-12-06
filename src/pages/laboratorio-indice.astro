@@ -15,6 +15,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
   </section>
 </StarlightPage>
 <script>
+  import {reportFailure} from "../lib/diagnostics.mjs";
  import {instalarLaboratorioIndice} from '../lib/laboratorio-indice.mjs';
  import {abrirAlmacenConocimiento,crearCacheConocimiento} from '../lib/oposiciones.mjs';
  import {readToken,tokenChangedEvent,watchToken} from '../lib/github-connection.mjs';
@@ -26,7 +27,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
   watchToken(window,limpiar);window.addEventListener(tokenChangedEvent,limpiar);window.addEventListener('pagehide',limpiar);
   boton.addEventListener('click',async()=>{const g=++generacion,token=readToken(window);boton.disabled=true;estado.textContent='Comprobando…';
    try{const t=performance.now();const a=await abrirAlmacenConocimiento(window,token,{cache});if(g===generacion&&token===readToken(window))estado.textContent=`Catálogo verificado · ${a.indice.totalDocumentos} documentos · ${(performance.now()-t).toFixed(0)} ms (incluye red).`;}
-   catch(e){if(g===generacion){cache.limpiar();estado.textContent=e instanceof Error?e.message:String(e);}}
+   catch(e){reportFailure(window,"indice.load",e);if(g===generacion){cache.limpiar();estado.textContent=e instanceof Error?e.message:String(e);}}
    finally{if(g===generacion)boton.disabled=false;}
   });
  }

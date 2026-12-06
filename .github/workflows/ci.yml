@@ -26,15 +26,36 @@ jobs:
         with:
           node-version: '24'
       - name: Require committed lockfile
+        id: lockfile
         run: test -f package-lock.json
       - name: Install locked dependencies
+        id: install
         run: npm ci --no-audit --no-fund
       - name: Type and content checks
+        id: check
         run: npm run check
       - name: Build site
+        id: build
         run: npm run build
       - name: Verify generated entrypoint
+        id: verify
         run: test -f dist/index.html
+      - name: Generate phase diagnostics
+        if: always()
+        env:
+          AX_LOCKFILE: ${{ steps.lockfile.outcome }}
+          AX_INSTALL: ${{ steps.install.outcome }}
+          AX_CHECK: ${{ steps.check.outcome }}
+          AX_BUILD: ${{ steps.build.outcome }}
+          AX_VERIFY: ${{ steps.verify.outcome }}
+        run: node scripts/diagnostics-ci.mjs
+      - name: Upload phase diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astroxmind-ci-diagnostics
+          path: astroxmind-ci-diagnostics.json
+          retention-days: 14
 
   component-lab:
     name: Validate standalone component lab
@@ -49,8 +70,26 @@ jobs:
         with:
           node-version: '22'
       - name: Install laboratory dependencies
+        id: install
         run: npm ci --no-audit --no-fund
       - name: Check and build the laboratory
+        id: build
         run: npm run check && npm run build
       - name: Verify generated entrypoint
+        id: verify
         run: test -f dist/index.html
+      - name: Generate phase diagnostics
+        if: always()
+        working-directory: .
+        env:
+          AX_INSTALL: ${{ steps.install.outcome }}
+          AX_BUILD: ${{ steps.build.outcome }}
+          AX_VERIFY: ${{ steps.verify.outcome }}
+        run: node scripts/diagnostics-ci.mjs
+      - name: Upload phase diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astroxmind-lab-diagnostics
+          path: astroxmind-ci-diagnostics.json
+          retention-days: 14

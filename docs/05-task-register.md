@@ -1,5 +1,9 @@
 # Registro de tareas
 
+## OBS-01 · 06-12-2026
+
+OBS-01.1 inventario y contrato inicial implementados; OBS-01.2 registro local y copiar/descargar; OBS-01.4 pruebas de contrato, privacidad y regresión TT-05; OBS-01.5 canal voluntario público y agregación local; OBS-01.3 y panel privado remoto pendientes de acuerdo. Ver [cobertura y trabajo pendiente](45-observabilidad.md); no cerrar hasta aceptación física y ampliación de códigos internos. OBS-GATE transversal obligatorio.
+
 ## TT-05 · interfaz · 06-12-2026
 
 Interfaz local implementada, check/build y prueba automatizada de bundle real; solicitar prueba de usuario abrir V2, editar nodo de ensayo, descargar y guardar en Desktop. Pendiente formatos no arábigos y aceptación antes de cierre TT-05; TT-06 posterior.

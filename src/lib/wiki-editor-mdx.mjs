@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
 import { annotateMarkdown, markSourceRange } from './wiki-editor-sync.mjs';
 import { buildTreeTableRows, renderTreeTableHtml } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
@@ -157,7 +158,7 @@ export function createMdxPreview(root, original, renderMarkdown) {
           const element = liveTrees.get(key) ?? renderLiveTree(doc, part, renderMarkdown, root.hasAttribute('data-practice-editor') ? `${root.dataset.editorId}-` : '');
           nextLiveTrees.set(key, element);
           fragment.append(element);
-        } catch (error) {
+        } catch (error) { reportFailure(doc.defaultView,"editor.preview",error);
           const warning = doc.createElement('p');
           warning.className = 'editor-mdx-warning';
           warning.textContent = error instanceof Error ? error.message : String(error);

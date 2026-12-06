@@ -1,5 +1,11 @@
 # Verificación y auditoría vigentes
 
+## OBS-01 · 06-12-2026
+
+Pruebas de catálogo de fases, códigos saneados, captura de error/rechazo/recurso, límites, borrado, correlación, deduplicación, agregados y metadatos CI; integración TT-05 con bundle real reproduce referencia ausente y alternativa de descarga, sin red ni contenido en el informe. Pendiente verificar artefactos remotos y aceptación del usuario. [Procedimiento](45-observabilidad.md).
+
+Verificación local: `npm run check` (siete pruebas OBS incluidas), compilación de 239 páginas usando bundle fijado disponible y 329 regresiones de HTML generado correctas; ensayo adicional de compositor simulado confirma aviso de recorte detrás de barra con espacio para etiqueta. Núcleo TS aabead4: 239/239 y `npm run verify` completo. Verificar prebuild que recupera el pin, laboratorio separado y CI/Pages remotos.
+
 ## TT-05 UI · diagnóstico de descarga · 06-12-2026
 
 Prueba de enlace real con bundle y página compilada: simular supresión de clic, verificar Blob del tamaño correcto, enlace visible y persistente, consola local de reconstrucción, revocación al editar. El mensaje «preparada» confirma bytes disponibles, no garantiza que el navegador haya guardado el archivo. Captura de Pablo solo muestra 404 favicon; no certifica que se completara la conversión. Favicon añadido; falta aceptación manual.

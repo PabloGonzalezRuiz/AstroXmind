@@ -800,6 +800,14 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     bar.style.display='none';
     window.dispatchEvent(new window.Event('resize'));await new Promise(r=>window.requestAnimationFrame(()=>r()));
     assert.equal(item.getBoundingClientRect().top,62);
+    // Simulate a compositor that continues to display the label beneath the
+    // header despite sufficient space inside the visible cell.
+    const warnings=[];
+    window.addEventListener('astroxmind:component-diagnostic',event=>warnings.push(event.detail));
+    item.getBoundingClientRect=()=>rect(10,50);
+    window.dispatchEvent(new window.Event('scroll'));
+    await new Promise(resolve=>window.setTimeout(resolve,250));
+    assert.ok(warnings.some(d=>d.phase==='treetable.geometry'&&d.code==='FLOAT_POTENTIAL_OVERLAP'));
   } finally {dom.window.close();}
 });
 

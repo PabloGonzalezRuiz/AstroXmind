@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## OBS-01 · primera entrega · 06-12-2026
+
+Pablo confirma la exportación funcional TT-05 y autoriza implementar diagnóstico integral. [Contrato y procedimiento](45-observabilidad.md): al pie de cualquier página, abrir «Diagnóstico de esta página», copiar/descargar el informe y verificar TT05_ASTRO_IDENTITY con fixture sintético. Primera entrega transversal, con agregador offline y formulario beta voluntario, sin transporte automático. Verificar CI, Build, Pages y aceptación manual; luego ampliar fronteras/códigos de TS/Python y layout, decidir destino privado con Pablo. Mantener pendiente la cobertura de formatos nativos no arábigos de TT-05. No iniciar TT-06 hasta acordar cierre OBS-01.
+
+CLI TS [aabead4](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/aabead471a2dc80bfe2b634cfec7081877c5f43f) verificación local completa: 239 tests; rama publicada, CI remoto pendiente. Astro permite diagnóstico por menú cabecera y pie; wrapper CLI de fases Python/TS/Pandoc y aviso geométrico TreeTable instrumentados, con pruebas sintéticas. Mantener pin TS de navegador y tratar integración nativa de códigos restantes como ampliación OBS-01.
+
 ## TT-05 UI · diagnóstico de descarga · 06-12-2026
 
 Pablo informa que no observa la descarga; captura F12 muestra solo 404 de favicon. Antes los errores se capturaban y se mostraban en estado, no en consola. Se añade trazado local `[TT05]` (lectura, proyección, validación, reconstrucción y solicitud de descarga) y enlace Blob real visible, conservado hasta nueva operación/edición, con descarga automática opcional. No registrar ni enviar mapas. Si el navegador bloquea el clic automático, pulsar enlace manual. Favicon incorporado. Pendiente aceptación manual; pedir original y MDX más reciente si la reconstrucción es rechazada.

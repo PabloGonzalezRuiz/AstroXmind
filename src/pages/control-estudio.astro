@@ -22,6 +22,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   </section>
 </StarlightPage>
 <script>
+  import {reportFailure} from "../lib/diagnostics.mjs";
   import { readToken, tokenChangedEvent, watchToken } from '../lib/github-connection.mjs';
   import { abrirControlEstudio } from '../lib/oposiciones.mjs';
   import { construirGuia, registrarEvento, vincular } from '../lib/control-estudio.mjs';
@@ -35,7 +36,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   window.addEventListener('astroxmind:private-access-revoked',clear);
   window.addEventListener('pagehide',clear);
   function button(text: string, click: ()=>void){const b=document.createElement('button');b.type='button';b.textContent=text;b.disabled=busy;b.addEventListener('click',click);return b;}
-  async function run(work: (g:number)=>Promise<void>){if(busy)return;busy=true;load.disabled=true;const g=generation;try{await work(g);}catch(e){if(g===generation)say(e instanceof Error?e.message:'No se pudo completar la operación.');}finally{busy=false;load.disabled=false;if(session)render();}}
+  async function run(work: (g:number)=>Promise<void>){if(busy)return;busy=true;load.disabled=true;const g=generation;try{await work(g);}catch(e){reportFailure(window,"estudio.operation",e);if(g===generation)say(e instanceof Error?e.message:'No se pudo completar la operación.');}finally{busy=false;load.disabled=false;if(session)render();}}
   function render(){if(!session)return;const q=search.value.trim().toLowerCase();let list=construirGuia(session.historico,session.seguimiento,docs).filter((r:any)=>{
     const matches=[r.titulo,r.codigo,...r.ruta,...r.preguntas.map((p:any)=>p.id),...r.historial.flatMap((h:any)=>h.preguntas.map((p:any)=>p.literal))].join(' ').toLowerCase().includes(q);
     return matches&&(filter.value==='all'||filter.value==='pending'&&!r.repasos||filter.value==='frequency'&&r.frecuencia>0||filter.value==='fail'&&r.fallos>0||filter.value==='linked'&&r.estadoEditorial==='catalogado');});

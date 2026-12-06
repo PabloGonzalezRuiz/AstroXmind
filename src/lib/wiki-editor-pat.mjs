@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { parseDocument } from 'yaml';
 import { validateNavigation } from './navigation/index.mjs';
 import { repository, branch, api, readToken, forgetToken, watchToken, githubRequest } from './github-connection.mjs';
@@ -96,7 +97,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
     busy = true;
     controls();
     try { await action(); }
-    catch (error) { message(error.message || 'No se pudo completar la operación.', 'error'); badge('⚠ Operación no confirmada', 'error'); }
+    catch (error) { reportFailure(window,"editor.github",error); message(error.message || 'No se pudo completar la operación.', 'error'); badge('⚠ Operación no confirmada', 'error'); }
     finally { busy = false; controls(); }
   }
   async function open() {

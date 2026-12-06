@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { readToken, watchToken, tokenChangedEvent } from './github-connection.mjs';
 
 // Identidad estable de la cuenta propietaria, no un nombre editable ni una sesión local.
@@ -59,7 +60,7 @@ export function installPrivateAccess(document) {
         tokenAutorizado = result.authorized ? token : '';
         update(result.authorized, result.message);
       }
-    } catch {
+    } catch(error) { reportFailure(window,"private.access",error);
       if (current === revision && token === readToken(window)) {
         tokenAutorizado = '';
         update(false, 'No se ha podido comprobar la autorización con GitHub.');

@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { contextoDesdeUrl, prepararSolicitudContextual, eventoRevisionEditor } from './editor-contextual.mjs';
 
 // El laboratorio permanece independiente. Los datos privados solo se muestran tras una carga autorizada.
@@ -6,7 +7,7 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
   const reglas=q('#v2-reglas'),md=q('#v2-md'),selector=q('#v2-plantilla'),panel=q('.paneles'),barra=q('.barra');
   const estado=q('[data-contexto-estado]'),save=q('[data-guardar-contexto]'),close=q('[data-cerrar-contexto]');
   let ctx;
-  try{ctx=contextoDesdeUrl(w.location.href);}catch(e){panel.hidden=barra.hidden=true;estado.textContent=e.message;return;}
+  try{ctx=contextoDesdeUrl(w.location.href);}catch(e){reportFailure(w,"programa.editor",e);panel.hidden=barra.hidden=true;estado.textContent=e.message;return;}
   if(!ctx)return;
   panel.hidden=barra.hidden=true;reglas.value=md.value='';save.hidden=close.hidden=false;save.disabled=true;
   q('[data-restaurar]').hidden=true;q('[data-laboratorio]').hidden=true;
@@ -26,7 +27,7 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
   save.addEventListener('click',async()=>{
     if(!base||base.soloLecturaOficial||ocupado||incierto||!vigente())return;
     let solicitud;
-    try{solicitud=prepararSolicitudContextual(base,reglas.value,md.value,selector.value);}catch(e){estado.textContent=e.message;return;}
+    try{solicitud=prepararSolicitudContextual(base,reglas.value,md.value,selector.value);}catch(e){reportFailure(w,"programa.editor",e);estado.textContent=e.message;return;}
     const cambios=`${solicitud.altasConfirmadas.length} altas y ${solicitud.bajasConfirmadas.length} bajas editoriales`;
     if(!w.confirm(`¿Guardar esta revisión (${cambios})? Se conservarán los nodos oficiales y el histórico.`))return;
     const botones=[...panel.querySelectorAll('button')];ocupado=true;save.disabled=close.disabled=true;reglas.disabled=md.disabled=selector.disabled=true;for(const b of botones)b.disabled=true;barra.hidden=true;estado.textContent='Guardando revisión…';
@@ -36,7 +37,7 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
       base={...base,...r,primeraApertura:false};estado.textContent='Revisión guardada y verificada: '+r.revision;
       try{w.localStorage.setItem(eventoRevisionEditor,JSON.stringify({...ctx,revision:r.revision}));}catch{/* El guardado ya fue confirmado. */}
       salir();
-    }catch(e){incierto=true;if(vigente())estado.textContent='No se ha confirmado el guardado. Exporta el borrador, comprueba la revisión en el expediente y vuelve a abrir el editor antes de reintentar. '+e.message;else bloquear();}
+    }catch(e){reportFailure(w,"programa.editor",e);incierto=true;if(vigente())estado.textContent='No se ha confirmado el guardado. Exporta el borrador, comprueba la revisión en el expediente y vuelve a abrir el editor antes de reintentar. '+e.message;else bloquear();}
     finally{ocupado=false;close.disabled=false;reglas.disabled=md.disabled=selector.disabled=false;for(const b of botones)b.disabled=false;if(base){barra.hidden=false;validar();}}
   });
   void (async()=>{try{
@@ -45,5 +46,5 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
     base=b;reglas.value=b.plantilla.reglas;md.value=b.markdown;
     if(![...selector.options].some(o=>o.value===b.plantilla.id)){const o=root.ownerDocument.createElement('option');o.value=b.plantilla.id;o.textContent=b.plantilla.id;selector.append(o);}
     selector.value=b.plantilla.id;panel.hidden=barra.hidden=false;save.hidden=!!b.soloLecturaOficial;estado.textContent=b.soloLecturaOficial?'Programa aceptado · copia editorial editable y exportable; el original y el catálogo no se modifican.':b.primeraApertura?'Primera apertura · Confirma las correspondencias al guardar.':'Revisión recuperada: '+b.revision;render();validar();
-  }catch(e){estado.textContent=e.message;save.disabled=true;}})();
+  }catch(e){reportFailure(w,"programa.editor",e);estado.textContent=e.message;save.disabled=true;}})();
 }

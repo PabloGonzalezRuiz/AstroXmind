@@ -14,6 +14,7 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
         <a href={privateUrl}>Procesado de Temarios</a>
       </div>
       <p data-private-menu-status role="status">Comprobando autorización con GitHub…</p>
+      <button type="button" data-header-diagnostics>Diagnóstico técnico</button>
     </nav>
   </details>
   <DefaultSiteTitle />
@@ -24,6 +25,10 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
 </div>
 <script>
   for (const menu of document.querySelectorAll<HTMLDetailsElement>('[data-header-menu]')) {
+    menu.querySelector('[data-header-diagnostics]')?.addEventListener('click',()=>{
+      menu.open=false;
+      document.dispatchEvent(new Event('astroxmind:open-diagnostics'));
+    });
     document.addEventListener('pointerdown', event => {
       if (menu.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
     });
@@ -42,6 +47,8 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
   :global(.title-wrapper:has([data-header-menu][open])) { overflow: visible; }
   .header-menu-panel a { display: block; padding: .6rem; color: var(--sl-color-text); text-decoration: none; border-radius: .25rem; }
   .header-menu-panel a:hover, .header-menu-panel a:focus-visible { background: var(--sl-color-accent-low); }
+  .header-menu-panel button {display:block;width:100%;text-align:start;font:inherit;color:var(--sl-color-text);background:transparent;border:0;border-radius:.25rem;padding:.6rem;cursor:pointer;}
+  .header-menu-panel button:hover,.header-menu-panel button:focus-visible {background:var(--sl-color-accent-low);}
   .header-menu-panel p { margin: .45rem .6rem; font-size: .8rem; white-space: normal; }
   [data-private-menu] p { font-weight: 600; }
   .settings-link { display: inline-flex; align-items: center; gap: .3rem; flex: none; color: var(--sl-color-text); font-size: .75rem; text-decoration: none; padding: .35rem; border-radius: .3rem; }

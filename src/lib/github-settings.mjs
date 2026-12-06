@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { readToken, saveToken, forgetToken, watchToken, checkConnection } from './github-connection.mjs';
 
 export function installGitHubSettings(root) {
@@ -25,7 +26,7 @@ export function installGitHubSettings(root) {
     busy = true;
     controls();
     try { await action(); }
-    catch (error) { message(error.message || 'No se pudo comprobar la conexión.', 'error'); }
+    catch (error) { reportFailure(window,"github.settings",error);message(error.message || 'No se pudo comprobar la conexión.', 'error'); }
     finally { busy = false; controls(); }
   }
 
@@ -66,5 +67,5 @@ export function installGitHubSettings(root) {
     token = readToken(window);
     controls();
     if (token) void run(verify);
-  } catch { message('El navegador no permite almacenar el token.', 'error'); }
+  } catch (error) { reportFailure(window,"github.settings",error);message('El navegador no permite almacenar el token.', 'error'); }
 }

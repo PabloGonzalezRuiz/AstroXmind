@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import {stringify} from 'yaml';
 import {abrirCatalogoConocimiento,rutaCatalogo} from './almacen-conocimiento.mjs';
 
@@ -43,7 +44,7 @@ export function instalarLaboratorioIndice(root,storage){
    for(const d of datos){const tr=nodo('tr',''),doc=indice.documento(d.id);tr.append(nodo('td',doc.titulo),nodo('td',String(doc.pertenencias.length)),nodo('td',convocatoriasDemo.filter(c=>doc.pertenencias.some(p=>p.convocatoriaId===c.id)).map(c=>c.nombre).join(', ')||'Sin pertenencia activa'),nodo('td',String(indice.referenciasEntrantes(d.id).length)));tabla.append(tr);}
  }
  async function cargar(){actual=await almacen.abrir();render();}
- async function ejecutar(fn){if(ocupado)return;ocupado=true;try{await fn();}catch(e){estado.textContent=e.message;plan=null;confirmar.disabled=true;}finally{ocupado=false;}}
+ async function ejecutar(fn){if(ocupado)return;ocupado=true;try{await fn();}catch(e){reportFailure(w,"indice.load",e);estado.textContent=e.message;plan=null;confirmar.disabled=true;}finally{ocupado=false;}}
  q('[data-operacion]').addEventListener('click',()=>void ejecutar(async()=>{
    const tipo=actual.indice.documentosDeConvocatoria(seleccion).length?'retirar':'restaurar';const r=await actual[tipo](seleccion,{revisionEsperada:actual.indice.revision});plan={tipo,call:seleccion,revision:actual.indice.revision};
    impacto.textContent=`${r.plan.documentosAfectados} documentos afectados · ${r.plan.aparicionesRetiradas??r.plan.aparicionesRestauradas} pertenencias · 0 documentos eliminados`;confirmar.disabled=false;estado.textContent='Simulación: no se han guardado cambios.';

@@ -1,0 +1,81 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+import {createDiagnostics,installDiagnostics,diagnosticsFor,reportFailure,diagnosticPhases,sanitizeDiagnosticReport} from '../src/lib/diagnostics.mjs';
+import {ciReport} from '../scripts/diagnostics-ci.mjs';
+import {aggregateReports} from '../scripts/analyze-diagnostics.mjs';
+import {runDiagnosticCommand} from '../scripts/run-with-diagnostics.mjs';
+
+test('diagnóstico estructurado: solo almacena campos y códigos autorizados',()=>{
+  let time=1000;
+  const d=createDiagnostics({release:'abcdef123456',now:()=>time});
+  d.record('xmind.export','start');time+=125;
+  d.record('xmind.export','error',Error('TT05_ASTRO_IDENTITY: documento secreto, github_pat_SECRETO, https://privado.test/ref-xm-123'));
+  d.record('xmind.export','error',new TypeError('github_pat_SECRETO'));
+  d.record('ruta privada','error',Error('SECRET'));
+  d.record('xmind.export','secret',Error('SECRET'));
+  const report=d.report();
+  assert.deepEqual(report.events,[{phase:'xmind.export',outcome:'start',elapsedMs:0},{phase:'xmind.export',outcome:'error',elapsedMs:100,code:'TT05_ASTRO_IDENTITY',type:'Error'},{phase:'xmind.export',outcome:'error',elapsedMs:100,code:'UNKNOWN',type:'TypeError'}]);
+  assert.equal(report.revision,'abcdef123456');
+  assert.doesNotMatch(JSON.stringify(report),/SECRETO|privado|http|ref-xm|documento|SECRET/);
+  report.events[0].phase='SECRET';assert.equal(d.report().events[0].phase,'xmind.export');
+});
+
+test('registro acotado y borrado, sin almacenamiento persistente',()=>{
+  const d=createDiagnostics({release:'https://private.test'});
+  for(let i=0;i<120;i++)d.record('runtime.script','error',Error('test'));
+  assert.equal(d.report().events.length,100);assert.equal(d.report().dropped,20);assert.equal(d.report().revision,'local');
+  d.clear();assert.deepEqual(d.report().events,[]);assert.equal(d.report().dropped,0);
+});
+
+test('captura errores de navegador y rechazos sin copiar contenido, URLs o stack',()=>{
+  const {window}=new JSDOM('<meta name="ax-diagnostics-release" content="abcdef123456"><img>',{url:'https://example.test/private?token=SECRET'});
+  const d=installDiagnostics(window);assert.equal(installDiagnostics(window),d);assert.equal(diagnosticsFor(window),d);
+  window.dispatchEvent(new window.ErrorEvent('error',{message:'SECRET',filename:'https://private.test/SECRET',error:Error('SECRET')}));
+  window.document.querySelector('img').dispatchEvent(new window.Event('error'));
+  window.dispatchEvent(new window.Event('unhandledrejection'));
+  reportFailure(window,'programa.editor',Error('SECRET'));
+  window.dispatchEvent(new window.CustomEvent('astroxmind:component-diagnostic',{detail:{phase:'treetable.geometry',code:'FLOAT_POTENTIAL_OVERLAP',message:'SECRET'}}));
+  window.dispatchEvent(new window.CustomEvent('astroxmind:component-diagnostic',{detail:{phase:'treetable.geometry',code:'SECRET'}}));
+  assert.deepEqual(d.report().events.map(e=>e.phase),['runtime.script','runtime.resource','runtime.promise','programa.editor','treetable.geometry']);
+  assert.equal(d.report().revision,'abcdef123456');assert.doesNotMatch(JSON.stringify(d.report()),/SECRET|https/);
+  assert.equal(window.localStorage.length,0);assert.equal(window.sessionStorage.length,0);
+  window.close();
+});
+
+test('errores desconocidos y objetos con getters no interrumpen la operación',()=>{
+  const d=createDiagnostics();
+  d.record('xmind.read','error',{get message(){throw Error('SECRET');},get name(){throw Error('SECRET');}});
+  assert.equal(d.report().events[0].code,'UNKNOWN');
+  assert.equal(new Set(diagnosticPhases).size,diagnosticPhases.length);
+  d.record('xmind.read','error',{name:'NativeReadError',code:'XMIND_ZIP_INVALID',message:'SECRET'});
+  assert.equal(d.report().events.at(-1).code,'XMIND_ZIP_INVALID');
+  assert.doesNotMatch(JSON.stringify(d.report()),/SECRET/);
+});
+
+test('correlación efímera y fases de CI saneadas',()=>{
+  const d=createDiagnostics();const a=d.begin(),b=d.begin();
+  a.record('xmind.open','start');b.record('xmind.export','start');a.record('xmind.read','ok');
+  assert.deepEqual(d.report().events.map(e=>e.operation),[1,2,1]);
+  assert.deepEqual(ciReport({GITHUB_SHA:'a'.repeat(40),AX_BUILD:'failure',AX_INSTALL:'success',AX_CHECK:'https://SECRET',TOKEN:'SECRET'}),{schemaVersion:1,revision:'a'.repeat(40),phases:[{phase:'install',outcome:'success'},{phase:'build',outcome:'failure'}]});
+});
+
+test('analiza reportes voluntarios deduplicados sin conservar campos arbitrarios',()=>{
+  const d=createDiagnostics({release:'abcdef123456',surface:'xmind',browser:'safari',platform:'ios'});
+  d.record('xmind.export','error','TT05_ASTRO_IDENTITY: SECRET');d.record('xmind.export','error','TT05_ASTRO_IDENTITY: SECRET');
+  const report=d.report(),dirty={...report,token:'SECRET',events:report.events.map(e=>({...e,message:'SECRET'}))};
+  assert.deepEqual(sanitizeDiagnosticReport(dirty),report);
+  const result=aggregateReports([report,dirty,{...report,revision:['abcdef123456']},{...report,revision:'abcdef123457'}]);
+  assert.equal(result.accepted,2);assert.equal(result.rejected,1);assert.equal(result.duplicates,1);
+  assert.equal(result.groups.length,2);assert.equal(result.groups[0].reports,1);assert.equal(result.groups[0].events,2);
+  assert.doesNotMatch(JSON.stringify(result),/SECRET/);
+});
+
+test('diagnóstico CLI conserva resultado y no copia comando, argumentos ni salida',()=>{
+  let time=0;
+  const report=runDiagnosticCommand('python.convert','python',['SECRET'],{now:()=>{time+=100;return time;},spawn:(command,args,options)=>{
+    assert.equal(command,'python');assert.deepEqual(args,['SECRET']);assert.equal(options.shell,false);return {status:2,stdout:'SECRET',stderr:'SECRET'};
+  }});
+  assert.equal(report.phase,'python.convert');assert.equal(report.exitCode,2);assert.equal(report.code,'NONZERO_EXIT');
+  assert.doesNotMatch(JSON.stringify(report),/SECRET/);assert.throws(()=>runDiagnosticCommand('private/SECRET','python',[]),/no registrada/);
+});

@@ -25,10 +25,13 @@ jobs:
         with:
           node-version: '24'
       - name: Install dependencies
+        id: install
         run: npm ci --no-audit --no-fund
       - name: Build Astro wiki
+        id: build
         run: npm run build
       - name: Verify component-only wiki output
+        id: verify
         run: |
           test -s dist/index.html
           test -s dist/clases-astro/index.html
@@ -38,9 +41,25 @@ jobs:
           test ! -e dist/markmap/constitucion-titulo-i.html
           test ! -d dist/bloque-1
       - name: Upload Pages artifact
+        id: upload
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/
+      - name: Generate phase diagnostics
+        if: always()
+        env:
+          AX_INSTALL: ${{ steps.install.outcome }}
+          AX_BUILD: ${{ steps.build.outcome }}
+          AX_VERIFY: ${{ steps.verify.outcome }}
+          AX_UPLOAD: ${{ steps.upload.outcome }}
+        run: node scripts/diagnostics-ci.mjs
+      - name: Upload phase diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astroxmind-pages-diagnostics
+          path: astroxmind-ci-diagnostics.json
+          retention-days: 14
   deploy:
     environment:
       name: github-pages

@@ -1,0 +1,28 @@
+name: Diagnóstico técnico voluntario
+description: Ayuda a identificar incidencias sin compartir documentos ni credenciales.
+title: "[OBS] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta incidencia será pública en GitHub. Revisar y copiar el informe desde «Diagnóstico de esta página». No adjuntar mapas, capturas, contenido privado, tokens, nombres de archivo ni URLs personales. Es posible utilizar AstroXmind sin enviar ningún informe.
+  - type: checkboxes
+    id: consentimiento
+    attributes:
+      label: Publicación voluntaria
+      options:
+        - label: He revisado el informe y decido compartirlo públicamente; no contiene datos privados.
+          required: true
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Informe técnico JSON
+      description: Copia aquí únicamente el informe generado por AstroXmind.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir (opcional)
+      description: Describe solo operaciones genéricas, sin contenido ni identificadores personales.

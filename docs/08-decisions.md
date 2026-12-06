@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## OBS-01 · 06-12-2026
+
+Contrato de diagnóstico por lista permitida, fases y códigos estables, registro efímero sin datos personales ni contenido, informe local explícito y canal beta voluntario. No introducir recogida remota ni servicio de almacenamiento hasta acordar destino y política. OBS-GATE obligatorio para toda fase nueva o modificada. [Contrato](45-observabilidad.md).
+
 ## TT-05 UI · 06-12-2026
 
 Interfaz separada en `/xmind/` utiliza el editor de prácticas, sin token ni persistencia en GitHub. Bundle local compilado desde SHA fijo del núcleo y lockfile, con licencias de componentes; sin código Node en el navegador. Archivos y cambios solo en memoria; exportar descarga una copia.

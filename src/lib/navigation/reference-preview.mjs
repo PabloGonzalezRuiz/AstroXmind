@@ -1,3 +1,4 @@
+import {reportFailure} from '../diagnostics.mjs';
 const citationSelector = 'a[data-doc-reference], [data-reference-relations] a[href]';
 const headings = 'h1, h2, h3, h4, h5, h6';
 
@@ -122,7 +123,7 @@ export function installReferencePreview(document) {
         content.append(paragraph);
       }
       status.textContent = preview.excerpt.length ? '' : 'Este destino no tiene un extracto de texto.';
-    } catch {
+    } catch(error) { reportFailure(window,"navigation.reference",error);
       if (!current.signal.aborted && dialog.open) status.textContent = 'Vista previa no disponible. Puedes abrir el documento completo.';
     }
   });

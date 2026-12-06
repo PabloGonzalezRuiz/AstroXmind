@@ -1,3 +1,4 @@
+import {reportFailure} from './diagnostics.mjs';
 import { parse, stringify } from 'yaml';
 import { readToken, tokenChangedEvent, watchToken } from './github-connection.mjs';
 import { validatePrivateIdentity } from './private-access.mjs';
@@ -690,7 +691,7 @@ export function instalarOposiciones(document) {
             await reiniciarConvocatoria(window, token, seleccionado.datos.id, claveAnual(datos));
             if (actual !== revision || token !== readToken(window)) return;
             status.textContent = `Convocatoria ${datos.anio} lista para volver a subir.`; tokenActivo = ''; await cargar();
-          } catch (error) { if (actual === revision) { status.textContent = error.message; reset.disabled = false; actualizarDisponibilidad(); editButton.disabled = false; finalizarCarga(); } }
+          } catch (error) { reportFailure(window,"programa.editor",error); if (actual === revision) { status.textContent = error.message; reset.disabled = false; actualizarDisponibilidad(); editButton.disabled = false; finalizarCarga(); } }
         });
         if (datos.faseActual !== 'ACEPTADO') li.append(' · ', reset);
         if (datos.pdfOficial.derivados) {
@@ -712,7 +713,7 @@ export function instalarOposiciones(document) {
           }else{
             const p=document.createElement('p'); p.textContent='Sube el PDF publicado por la CPS para completar las reglas de evaluación. No sustituye las bases de la convocatoria.'; paso3.append(p);
             const f=document.createElement('form'), archivo=document.createElement('input'), guardar=document.createElement('button'); archivo.type='file'; archivo.accept='application/pdf,.pdf'; archivo.required=true; archivo.setAttribute('aria-label','PDF oficial de criterios de corrección'); guardar.type='submit'; guardar.textContent='Procesar criterios y guardar en GitHub'; f.append(archivo,guardar); paso3.append(f);
-            f.addEventListener('submit',async event=>{event.preventDefault(); if(panel.hidden||!seleccionado||guardar.disabled)return; const token=readToken(window), actual=++revision; guardar.disabled=true; iniciarCarga('Procesando criterios oficiales de corrección…',false); try{await subirCriteriosCPS(window,token,seleccionado.datos.id,claveAnual(datos),archivo.files[0]); if(actual!==revision||token!==readToken(window))return; status.textContent='Criterios CPS guardados. Pendientes de revisión.';tokenActivo='';await cargar();}catch(error){if(actual===revision){status.textContent=error.message;guardar.disabled=false;finalizarCarga();}}});
+            f.addEventListener('submit',async event=>{event.preventDefault(); if(panel.hidden||!seleccionado||guardar.disabled)return; const token=readToken(window), actual=++revision; guardar.disabled=true; iniciarCarga('Procesando criterios oficiales de corrección…',false); try{await subirCriteriosCPS(window,token,seleccionado.datos.id,claveAnual(datos),archivo.files[0]); if(actual!==revision||token!==readToken(window))return; status.textContent='Criterios CPS guardados. Pendientes de revisión.';tokenActivo='';await cargar();}catch(error){reportFailure(window,"convocatoria.cps",error);if(actual===revision){status.textContent=error.message;guardar.disabled=false;finalizarCarga();}}});
           }
           li.append(paso3);
           if(datos.programaBorrador) li.append(mostrarBorradorPrograma(document,itemConvocatoria,githubUrl,true,seleccionado.datos.nombreCorto));
@@ -739,7 +740,7 @@ export function instalarOposiciones(document) {
       await cargarConvocatorias(token, actual);
       if (actual !== revision || token !== readToken(window)) return;
       button.disabled = false;
-    } catch (error) { if (actual === revision) { tokenActivo = ''; status.textContent = error.message; } }
+    } catch (error) { reportFailure(window,"convocatoria.load",error);if (actual === revision) { tokenActivo = ''; status.textContent = error.message; } }
     finally { if (actual === revision) finalizarCarga(); }
   }
   new window.MutationObserver(() => { if (!panel.hidden) void cargar(); }).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
@@ -754,7 +755,7 @@ export function instalarOposiciones(document) {
       const r=await abrirEditorV2Guardado(window,token,seleccionado.datos.id,claveAnual(datos),datos.programaBorrador.versionId);
       if(actual!==revision||token!==readToken(window)||panel.hidden||!destino.isConnected)return;
       destino.textContent=r?'COMPLETADO técnicamente · Revisión editorial vigente: '+r.revision+' · Expediente en REVISION.':'PENDIENTE · Sin revisión editorial guardada.';
-    }catch(e){if(actual===revision&&token===readToken(window)&&destino.isConnected)destino.textContent='EN_REVISION · '+e.message;}
+    }catch(e){reportFailure(window,"convocatoria.review",e);if(actual===revision&&token===readToken(window)&&destino.isConnected)destino.textContent='EN_REVISION · '+e.message;}
   }
   window.addEventListener('storage',e=>{if(e.key===eventoRevisionEditor)void comprobarRevisionEditorial();});
   document.addEventListener('click',e=>{if(e.target?.closest?.('[data-comprobar-revision-editorial]'))void comprobarRevisionEditorial();});
@@ -776,7 +777,7 @@ export function instalarOposiciones(document) {
       input.value = ''; corto.value = '';
       tokenActivo = '';
       await cargar();
-    } catch (error) { if (actual === revision) { status.textContent = error.message; button.disabled = false; } }
+    } catch (error) { reportFailure(window,"convocatoria.save",error);if (actual === revision) { status.textContent = error.message; button.disabled = false; } }
   });
   editToggle.addEventListener('click', () => { edit.hidden = !edit.hidden; editToggle.setAttribute('aria-expanded', String(!edit.hidden)); });
   yearForm.addEventListener('submit', async event => {
@@ -797,7 +798,7 @@ export function instalarOposiciones(document) {
       status.textContent = esDetalle ? `PDF oficial de ${record.datos.anio} procesado. Revisa los documentos generados.` : 'Convocatoria creada. Comienza por subir el PDF oficial.';
       inicializarAnio(); if (modalidad) modalidad.value = ''; pdf.value = ''; tokenActivo = ''; await cargar();
       if (!esDetalle && revision === actual + 1 && token === readToken(window)) destacarProcesar();
-    } catch (error) { if (actual === revision) { status.textContent = error.message; actualizarDisponibilidad(); editButton.disabled = false; button.disabled = false; finalizarCarga(); if (error.message.includes('Ya existe')) { tokenActivo = ''; await cargar(); } } }
+    } catch (error) { reportFailure(window,"convocatoria.save",error);if (actual === revision) { status.textContent = error.message; actualizarDisponibilidad(); editButton.disabled = false; button.disabled = false; finalizarCarga(); if (error.message.includes('Ya existe')) { tokenActivo = ''; await cargar(); } } }
   });
   edit.addEventListener('submit', async event => {
     event.preventDefault();
@@ -813,7 +814,7 @@ export function instalarOposiciones(document) {
       status.textContent = 'Nombre actualizado. El identificador y los enlaces antiguos se conservan.';
       tokenActivo = '';
       await cargar();
-    } catch (error) { if (actual === revision) { status.textContent = error.message; button.disabled = false; editButton.disabled = false; actualizarDisponibilidad(); } }
+    } catch (error) { reportFailure(window,"convocatoria.save",error);if (actual === revision) { status.textContent = error.message; button.disabled = false; editButton.disabled = false; actualizarDisponibilidad(); } }
   });
   if (panel.hidden && readToken(window) && (authStatus.textContent.includes('Comprobando') || authStatus.textContent.includes('Comprueba la conexión'))) iniciarCarga('Comprobando acceso a GitHub…');
   else if (panel.hidden) finalizarCarga();

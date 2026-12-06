@@ -15,15 +15,19 @@ jobs:
         with:
           node-version: '24'
       - name: Install dependencies
+        id: install
         run: npm ci --no-audit --no-fund
       - name: Build Astro wiki
+        id: build
         run: npm run build
       - name: Upload site artifact
+        id: upload
         uses: actions/upload-artifact@v4
         with:
           name: astro-xmind-site
           path: dist/
       - name: Package local Windows wiki
+        id: package
         if: github.event_name == 'workflow_dispatch'
         run: node scripts/package-local-wiki.mjs
       - name: Upload local Windows wiki
@@ -33,3 +37,18 @@ jobs:
           name: AstroXmind-Wiki-Local
           path: packages/AstroXmind-Wiki-Local.zip
           if-no-files-found: error
+      - name: Generate phase diagnostics
+        if: always()
+        env:
+          AX_INSTALL: ${{ steps.install.outcome }}
+          AX_BUILD: ${{ steps.build.outcome }}
+          AX_UPLOAD: ${{ steps.upload.outcome }}
+          AX_PACKAGE: ${{ steps.package.outcome }}
+        run: node scripts/diagnostics-ci.mjs
+      - name: Upload phase diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: astroxmind-wiki-diagnostics
+          path: astroxmind-ci-diagnostics.json
+          retention-days: 14

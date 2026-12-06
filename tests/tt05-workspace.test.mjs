@@ -5,6 +5,7 @@ import {JSDOM} from 'jsdom';
 import {installWikiEditor} from '../src/lib/wiki-editor.mjs';
 import {installTT05Workspace} from '../src/lib/tt05-workspace.mjs';
 import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
+import {diagnosticsFor} from '../src/lib/diagnostics.mjs';
 
 // Synthetic XMind JSON ZIP: two TreeTables, one opaque resource, no private data.
 const fixture=Buffer.from('UEsDBBQAAAAIAOdZhl3ceVKI9wAAADcCAAAMAAAAY29udGVudC5qc29unZAxa8MwEIX/itCcGNIxayl0KS00W8hwsg77iq0Tp1MJFP/3SjYpFV1Ckaan9+4+vfOXJW+PxqYRUe3OWCWdsCrP/AFVEGY9caS+iDd31RrzC8TV3I80ecGwekEV+hFr4nxLKrgJ99CE34RmFDD1bX1JKrnXLPg4QUrVwjJ015mC7zJ1KoW1zumU4zblntVwaLYeOnPCq7LxaKJkdGCX3c8P4aExP3lSFoKpqiWFIRGHtI2Pwp/kUf6Ahjw7FArDysehxHTFi4UPpaLa4il/n/Yg4ErHy3Ip5xfIVphraN5xyMH/o7C7enJtT68qbLQ2ZStZucvlG1BLAwQUAAAACADnWYZd7KrZzCQAAAAmAAAADQAAAG1hbmlmZXN0Lmpzb26rVkrLzEnVTc0rKcpMLVayUqhWSs7PKwHy9bKK8/NAArW1tQBQSwMEFAAAAAgA51mGXe5A5QUJAAAABwAAABUAAAByZXNvdXJjZXMvZXhhbXBsZS5iaW5Ly6woKS1KBQBQSwECFAMUAAAACADnWYZd3HlSiPcAAAA3AgAADAAAAAAAAAAAAAAAgAEAAAAAY29udGVudC5qc29uUEsBAhQDFAAAAAgA51mGXeyq2cwkAAAAJgAAAA0AAAAAAAAAAAAAAIABIQEAAG1hbmlmZXN0Lmpzb25QSwECFAMUAAAACADnWYZd7kDlBQkAAAAHAAAAFQAAAAAAAAAAAAAAgAFwAQAAcmVzb3VyY2VzL2V4YW1wbGUuYmluUEsFBgAAAAADAAMAuAAAAKwBAAAAAA==','base64');
@@ -47,6 +48,11 @@ test('TT05 UI: actual browser bundle imports multiple tables, edits and exports 
     dom.window.confirm=()=>true;lab.choose(1);assert.match(input.value,/Segunda tabla/);lab.exportFile('xmind');assert.deepEqual(Buffer.from(downloads.at(-1).value),fixture);
     root.querySelector('[data-tt05-close]').click();assert.equal(root.querySelector('[data-tt05-editor]').hidden,true);
     assert.equal(loads,1);assert.equal(network,0);
+    const report=diagnosticsFor(dom.window).report();
+    assert.ok(report.events.some(e=>e.phase==='xmind.export'&&e.code==='TT05_ASTRO_IDENTITY'));
+    assert.ok(report.events.some(e=>e.phase==='xmind.read'&&e.outcome==='ok'));
+    assert.doesNotMatch(JSON.stringify(report),/fixture\.xmind|ref-xm-|Texto editado/);
+    assert.ok(dom.window.document.querySelector('[data-ax-diagnostics]'));
   }finally{dom.window.close();}
 });
 
@@ -67,6 +73,7 @@ test('TT05 UI: keep a real download link when the automatic browser click is sup
     assert.equal(blobs[0].size,fixture.length);assert.equal(revoked.length,0);
     assert.ok(logs.some(args=>args[0]==='[TT05] Reconstrucción verificada'));assert.ok(logs.some(args=>args[0]==='[TT05] Descarga automática no disponible; usar enlace'));
     assert.match(root.querySelector('[data-tt05-status]').textContent,/pulsa el enlace inferior/);
+    assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.code==='DOWNLOAD_FALLBACK'));
     editor.querySelector('textarea').dispatchEvent(new dom.window.Event('input'));assert.equal(panel.hidden,true);assert.deepEqual(revoked,['blob:https://example.test/1']);
   }finally{dom.window.close();}
 });

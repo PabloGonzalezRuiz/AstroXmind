@@ -1,5 +1,9 @@
 # Estado real de AstroXmind
 
+## OBS-01 · 06-12-2026
+
+TT-05 UI aceptada funcionalmente por Pablo (descarga y apertura Desktop), alcance general aún abierto. Primera entrega de [observabilidad](45-observabilidad.md) implementada: registro local, fases TT-05 correlacionadas, fallos gestionados de editores y flujos web, informe CI, beta voluntaria y agregación offline. Pendientes validación de usuario, diagnóstico más fino del núcleo/CLI/layout y destino de recogida privada; sin envío automático.
+
 ## TT-05 · interfaz · 06-12-2026
 
 Implementación de `/xmind/` local integrada con el editor compartido. Desktop V2 validada y round-trip UI reproducido con bundle real; pendiente aceptación manual de la nueva pantalla. No guarda ni importa al catálogo público. Formatos automáticos alternativos siguen pendientes.

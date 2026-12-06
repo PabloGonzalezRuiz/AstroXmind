@@ -1,0 +1,52 @@
+---
+const release=process.env.GITHUB_SHA ?? 'local';
+---
+<div data-ax-diagnostics data-release={release}>
+  <button type="button" data-diagnostics-open>Diagnóstico de esta página</button>
+  <dialog aria-label="Diagnóstico técnico">
+    <h2>Diagnóstico técnico</h2>
+    <p>Registro local de fases y errores de esta página, versión de AstroXmind y familia de navegador y sistema operativo. No incluye mapas, texto, credenciales, direcciones ni contenido de documentos. No se envía automáticamente.</p>
+    <textarea readonly rows="12" aria-label="Informe técnico JSON"></textarea>
+    <div class="actions">
+      <button type="button" data-diagnostics-copy>Copiar informe</button>
+      <button type="button" data-diagnostics-download>Descargar JSON</button>
+      <button type="button" data-diagnostics-clear>Borrar registro</button>
+      <button type="button" data-diagnostics-close>Cerrar</button>
+    </div>
+    <p role="status" data-diagnostics-status></p>
+    <p>Si deseas colaborar como beta tester, revisa el informe antes de compartirlo en una <a href="https://github.com/PabloGonzalezRuiz/AstroXmind/issues/new?template=diagnostico.yml" target="_blank" rel="noopener noreferrer">incidencia pública de GitHub</a>. No adjuntes documentos privados ni credenciales.</p>
+  </dialog>
+</div>
+<script>
+  import {installDiagnostics} from '../../lib/diagnostics.mjs';
+  for(const root of document.querySelectorAll<HTMLElement>('[data-ax-diagnostics]')){
+    const diagnostics=installDiagnostics(window,{release:root.dataset.release});
+    const dialog=root.querySelector('dialog')!;
+    const output=dialog.querySelector('textarea')!;
+    const status=dialog.querySelector<HTMLElement>('[data-diagnostics-status]')!;
+    const refresh=()=>{output.value=JSON.stringify(diagnostics.report(),null,2);status.textContent='';};
+    const open=()=>{refresh();if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}};
+    root.querySelector('[data-diagnostics-open]')?.addEventListener('click',open);
+    document.addEventListener('astroxmind:open-diagnostics',open);
+    root.querySelector('[data-diagnostics-close]')?.addEventListener('click',()=>{if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');});
+    root.querySelector('[data-diagnostics-clear]')?.addEventListener('click',()=>{diagnostics.clear();refresh();});
+    root.querySelector('[data-diagnostics-copy]')?.addEventListener('click',async()=>{
+      refresh();
+      try{await navigator.clipboard.writeText(output.value);status.textContent='Informe copiado.';}
+      catch{output.select();status.textContent='Selecciona y copia el informe manualmente.';}
+    });
+    root.querySelector('[data-diagnostics-download]')?.addEventListener('click',()=>{
+      refresh();
+      const url=URL.createObjectURL(new Blob([output.value],{type:'application/json'}));
+      const link=document.createElement('a');link.href=url;link.download='astroxmind-diagnostico.json';link.click();
+      setTimeout(()=>URL.revokeObjectURL(url),30_000);
+    });
+  }
+</script>
+<style>
+  button {font:inherit;cursor:pointer;padding:.4rem .6rem;border:1px solid var(--sl-color-gray-3);border-radius:.35rem;background:var(--sl-color-bg);color:var(--sl-color-text);}
+  dialog {width:min(90vw,48rem);max-height:85dvh;overflow:auto;background:var(--sl-color-bg);color:var(--sl-color-text);border:1px solid var(--sl-color-gray-4);padding:1rem;border-radius:.5rem;}
+  dialog::backdrop {background:#0009;}
+  textarea {width:100%;font:inherit;font-family:monospace;font-size:.8rem;background:var(--sl-color-bg);color:var(--sl-color-text);}
+  .actions {display:flex;flex-wrap:wrap;gap:.5rem;}
+</style>

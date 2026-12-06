@@ -1,0 +1,110 @@
+// OBS-01: no free-form data is ever stored or exported. The caller chooses
+// a registered phase; errors are reduced to a fixed code and type.
+import {tt05CoreCommit} from './tt05-core-pin.mjs';
+export const diagnosticPhases = Object.freeze([
+  'runtime.script','runtime.promise','runtime.resource','runtime.bootstrap',
+  'xmind.open','xmind.core','xmind.read','xmind.project','xmind.export','xmind.download',
+  'editor.github','editor.preview','programa.editor','temario.editor','convocatoria.load',
+  'convocatoria.cps','convocatoria.review','convocatoria.save','estudio.operation',
+  'indice.load','lectura.audio','quiz.import','tarjetas.import','github.settings','private.access','navigation.reference',
+  'treetable.geometry',
+]);
+const phases = new Set(diagnosticPhases);
+const outcomes = new Set(['start','ok','error','warning']);
+const codes = new Set(['UNKNOWN','RUNTIME_ERROR','RESOURCE_ERROR','UNHANDLED_REJECTION','SIZE_LIMIT',
+  'TT05_ASTRO_SCOPE','TT05_ASTRO_TOPOLOGY','TT05_ASTRO_IDENTITY','TT05_ASTRO_UNSUPPORTED_EDIT','TT05_ASTRO_RICH_TITLE',
+  'XMIND_TOPIC_ID','XMIND_SHEET_ID','XMIND_ARCHIVE_SIZE','XMIND_COMPRESSION','XMIND_DUPLICATE_ENTRY','XMIND_ENTRY_LIMIT','XMIND_ENTRY_NAME','XMIND_JSON_INVALID','XMIND_JSON_LIMIT','XMIND_JSON_MISSING','XMIND_JSON_SHAPE','XMIND_LIMIT_OPTION','XMIND_MANIFEST_ENTRY_MISSING','XMIND_OPTIONAL_MISSING','XMIND_TOPIC_LIMIT','XMIND_TOTAL_LIMIT','XMIND_UNSUPPORTED_FORMAT','XMIND_ZIP_INDEX','XMIND_ZIP_INVALID','XMIND_ZIP_SIZE',
+  'TT05_BINDING','TT05_EDIT_ID','TT05_EXTENSION','TT05_NEW_DIAGNOSTIC','TT05_ORIGIN','TT05_PMD_IDENTITY','TT05_REFERENCE_ID','TT05_RICH_TITLE','TT05_ROUNDTRIP','TT05_SCOPE','TT05_SOURCE','TT05_TITLE_AMBIGUOUS','TT05_TITLE_EMPTY','TT05_TOPOLOGY','TT05_UNSUPPORTED_EDIT',
+  'ENUM_AMBIGUOUS_PREFIX','ENUM_MARKER_COUNTER_CONFLICT','ENUM_NATIVE_UNMAPPED',
+  'DOWNLOAD_FALLBACK','FLOAT_INVALID_GEOMETRY','FLOAT_POTENTIAL_OVERLAP']);
+const types = new Set(['Error','TypeError','RangeError','SyntaxError','ReferenceError','AbortError','SecurityError','NotAllowedError','NetworkError','NativeReadError']);
+const browsers=new Set(['safari','chrome','firefox','edge','other']);
+const platforms=new Set(['ios','android','windows','macos','linux','other']);
+const instances = new WeakMap();
+const limit = 100;
+
+export function diagnosticCode(error) {
+  // Match only the fixed leading code, never retain the message suffix.
+  let candidate='';
+  try { const code=error?.code;if(codes.has(code))return code;const message=typeof error==='string'?error:error?.message;candidate=typeof message==='string'?message:''; } catch { return 'UNKNOWN'; }
+  const prefix = candidate.match(/^[A-Z][A-Z0-9_]+(?=[:\s]|$)/)?.[0];
+  return codes.has(prefix) ? prefix : 'UNKNOWN';
+}
+
+const surfaces=new Set(['xmind','editor-programa','editor-programa-v2','editor-temario-convocatoria','oposiciones','control-estudio','laboratorio-indice','configuracion','privado','frame-ejemplo','wiki']);
+export function createDiagnostics({release='local', surface='wiki', browser='other',platform='other', now=()=>Date.now()}={}) {
+  const revision = typeof release==='string'&&/^[a-f0-9]{7,40}$/.test(release) ? release : 'local';
+  const events = [];
+  const started = now();
+  let dropped = 0;
+  let sequence = 0;
+  function record(phase,outcome,error,operation) {
+      if (!phases.has(phase) || !outcomes.has(outcome)) return;
+      const event = {phase,outcome,elapsedMs:Math.max(0,Math.round((now()-started)/100)*100)};
+      if(Number.isSafeInteger(operation)&&operation>0&&operation<=sequence)event.operation=operation;
+      if (outcome === 'error' || outcome === 'warning') {
+        event.code = diagnosticCode(error);
+        event.type = 'Error';
+        try { const name=error?.name; if(types.has(name))event.type=name; } catch { /* diagnostic never disrupts operation */ }
+      }
+      if (events.length === limit) { events.shift(); dropped++; }
+      events.push(event);
+  }
+  return Object.freeze({
+    record,
+    begin() { const operation=++sequence;return Object.freeze({record:(phase,outcome,error)=>record(phase,outcome,error,operation)}); },
+    report() { return {schemaVersion:1,revision,coreRevision:tt05CoreCommit,surface:surfaces.has(surface)?surface:'wiki',browser:browsers.has(browser)?browser:'other',platform:platforms.has(platform)?platform:'other',events:events.map(event=>({...event})),dropped}; },
+    clear() { events.length=0; dropped=0; },
+  });
+}
+
+export function diagnosticsFor(win,options={}) {
+  if (!win) return createDiagnostics(options);
+  let instance=instances.get(win);
+  if (!instance) {
+    const candidate=win.location?.pathname?.split('/').filter(Boolean).at(-1);
+    const ua=win.navigator?.userAgent??'';
+    const platform=/iPad|iPhone|iPod/i.test(ua)?'ios':/Android/i.test(ua)?'android':/Windows/i.test(ua)?'windows':/Macintosh/i.test(ua)?'macos':/Linux/i.test(ua)?'linux':'other';
+    const browser=/Edg(?:e|A|iOS)?\//i.test(ua)?'edge':/Firefox|FxiOS/i.test(ua)?'firefox':/Chrome|CriOS/i.test(ua)?'chrome':/Safari/i.test(ua)?'safari':'other';
+    instance=createDiagnostics({release:win.document?.querySelector('meta[name="ax-diagnostics-release"]')?.content,surface:candidate,platform,browser,...options}); instances.set(win,instance);
+  }
+  return instance;
+}
+
+const installed=new WeakSet();
+export function installDiagnostics(win,options={}) {
+  const diagnostics=diagnosticsFor(win,options);
+  if (installed.has(win)) return diagnostics;
+  installed.add(win);
+  win.addEventListener('error',event=>{
+    if(event.target===win) diagnostics.record('runtime.script','error','RUNTIME_ERROR');
+    else diagnostics.record('runtime.resource','error','RESOURCE_ERROR');
+  },true);
+  win.addEventListener('unhandledrejection',()=>diagnostics.record('runtime.promise','error','UNHANDLED_REJECTION'));
+  win.addEventListener('astroxmind:component-diagnostic',event=>{
+    const code=event.detail?.code;
+    if(event.detail?.phase==='treetable.geometry'&&(code==='FLOAT_INVALID_GEOMETRY'||code==='FLOAT_POTENTIAL_OVERLAP'))diagnostics.record('treetable.geometry','warning',code);
+  });
+  return diagnostics;
+}
+
+export function reportFailure(win,phase,error) { diagnosticsFor(win).record(phase,'error',error); }
+
+// Revalidate untrusted reports before analysis; no arbitrary keys survive.
+export function sanitizeDiagnosticReport(input) {
+  if(input?.schemaVersion!==1||!Array.isArray(input.events)||input.events.length>limit)return null;
+  if(typeof input.revision!=='string'||!/^[a-f0-9]{7,40}$|^local$/.test(input.revision)||!surfaces.has(input.surface)||!browsers.has(input.browser)||!platforms.has(input.platform))return null;
+  if(typeof input.coreRevision!=='string'||!/^[a-f0-9]{40}$/.test(input.coreRevision))return null;
+  const events=[];
+  for(const event of input.events){
+    if(!event||!phases.has(event.phase)||!outcomes.has(event.outcome)||!Number.isSafeInteger(event.elapsedMs)||event.elapsedMs<0)return null;
+    const clean={phase:event.phase,outcome:event.outcome,elapsedMs:event.elapsedMs};
+    if(Number.isSafeInteger(event.operation)&&event.operation>0)clean.operation=event.operation;
+    if(event.outcome==='error'||event.outcome==='warning'){
+      if(!codes.has(event.code)||!types.has(event.type))return null;
+      clean.code=event.code;clean.type=event.type;
+    }
+    events.push(clean);
+  }
+  return {schemaVersion:1,revision:input.revision,coreRevision:input.coreRevision,surface:input.surface,browser:input.browser,platform:input.platform,events,dropped:Number.isSafeInteger(input.dropped)&&input.dropped>=0?input.dropped:0};
+}

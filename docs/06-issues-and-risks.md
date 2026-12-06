@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## OBS-01 · 06-12-2026
+
+La captura genérica no certifica layout/scroll ni errores anteriores a la carga del módulo. Informe acotado en memoria puede perderse al recargar: pedir copia antes. Códigos desconocidos no exportan mensajes libres. Beta pública únicamente voluntaria; GitHub Issues es público y requiere revisión previa, no confundir con recogida privada automática. Elegir destino, consentimiento, retención y revocación antes de cualquier envío remoto. [Contrato](45-observabilidad.md).
+
 ## TT05-UI-DOWNLOAD · 06-12-2026
 
 Descarga no observada por Pablo; consola solo 404 favicon. No se diagnostica causa definitiva: el antiguo capturador no registraba errores en consola y el enlace temporal se revocaba pronto. Mantener enlace visible y trazado local; comprobar si se genera archivo o se rechaza edición. No recargar una edición sin descargar MDX. No subir originales privados.

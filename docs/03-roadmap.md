@@ -13,6 +13,9 @@ Requisito de Pablo: todas las fases actuales y futuras de AstroXmind deben permi
 
 Mejora relacionada de UX pendiente: diálogo «Guardar como» con nombre sugerido modificable antes de descarga.
 
+**Primera entrega OBS-01.1/02/04/05:** [contrato e inventario](45-observabilidad.md), registro transversal local, TT-05 correlacionado, informes voluntarios y agregador offline, diagnóstico CI; pendiente validar despliegue y usuario, ampliar códigos/fases internas y elegir destino seguro para transporte privado. OBS-01.3 y panel remoto no activados. Prioridad antes de TT-06.
+
+
 ## TT-05 · interfaz local entregada · 06-12-2026
 
 Importación/exportación integrada en `/xmind/`, editor de prácticas, selección de tabla, PMD y XMind descargables, original privado en memoria. Núcleo TS fijado; prueba real V2 y bundle automatizado. Pendiente aceptación manual de Pablo y mapeo de patrones automáticos alternativos. No iniciar TT-06 sin autorización.

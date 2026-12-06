@@ -33,6 +33,7 @@ const { sources = [], quizUrl } = Astro.props;
   </details>
 </aurora-quiz>
 <script>
+  import {reportFailure} from "../../lib/diagnostics.mjs";
   import history from '../../data/aurora/republica-quiz.json';
   type Question = {id:string; section:string; question:string; options:string[]; correct:number; explanation:string; sourceExcerpt?:string};
   type Source = {id:string; title:string;url:string; text:string};
@@ -173,7 +174,7 @@ const { sources = [], quizUrl } = Astro.props;
           if(!doc.value)throw new Error('Selecciona unos apuntes.');
           if(bank.length&&!window.confirm('¿Sustituir el banco actual por el nuevo? Se conservará el historial de notas.'))return;
           localStorage.setItem(key(),JSON.stringify(value));refresh();importStatus.textContent='Banco importado: '+value.length+' preguntas.';
-        }catch(error){importStatus.textContent=error instanceof Error?error.message:'No se pudo importar.';}
+        }catch(error){reportFailure(window,"quiz.import",error);importStatus.textContent=error instanceof Error?error.message:'No se pudo importar.';}
       });
       const makePrompt=async(regenerate=false)=>{
         const s=source();if(!s){importStatus.textContent='Selecciona unos apuntes.';return;}

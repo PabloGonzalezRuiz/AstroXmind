@@ -1,0 +1,47 @@
+# OBS-01 — Observabilidad transversal
+
+## Objetivo y contrato
+
+Toda fase presente o futura debe producir información interpretable para localizar incidencias sin pedir F12. El informe local no es una copia de la consola. Tiene versión de esquema 1, revisión de AstroXmind, revisión fijada del núcleo TS, superficie registrada, familia de navegador/sistema y hasta 100 eventos recientes. Cada evento contiene fase de catálogo, resultado (`start`, `ok`, `error`, `warning`), tiempo relativo redondeado a 100 ms y, en fallos, código y clase permitidos. En TT-05 cada operación recibe un contador efímero por página; sus fases comparten ese contador. No es un ID de usuario ni persiste al recargar.
+
+## Inventario y cobertura de primera entrega
+
+| Área | Puntos instrumentados | Límites y pendientes |
+|---|---|---|
+| Entorno web | Inicio, excepción no gestionada, rechazo de promesa, error de recurso, versión, clasificación de superficie | Errores anteriores a la carga del módulo, geometría silenciosa y caídas completas necesitan pruebas específicas. |
+| TT-05 / XMind / PMD / MDX | Apertura, carga del núcleo, lectura nativa, proyección, restauración/exportación, preparación de descarga; códigos TT05 de identidad, alcance, topología, título enriquecido, cambio no admitido | El interior de ZIP, IR y códec se localiza por fase del adaptador; ampliar catálogo tras cotejo de códigos TS. `ok` descarga no acredita guardado físico. |
+| Editor wiki / TreeTable / Matrix / Tree | Fallo gestionado de vista previa y render de MDX, guardado/consulta GitHub; avisos geométricos TreeTable cuando las medidas no son finitas o una etiqueta puede quedar detrás de la cabecera pese a tener espacio | Aviso heurístico, no acredita ausencia de recortes; validaciones transitorias, layout, plegado y representación requieren diagnósticos de contrato y regresiones por componente. |
+| Oposiciones y catálogo | Carga de convocatoria, revisión, CPS, guardado, editor contextual, índice y laboratorio | Los subprocesos PDF/BOE, F00–F05, identidad y persistencia requieren códigos específicos; no se certifica cobertura interna completa. |
+| Temario y estudio | Editor de temario, control de estudio, importación de cuestionarios y tarjetas | Completar códigos de transformación, vinculación y cobertura cuando se construyan. |
+| Acceso y navegación | Configuración GitHub, comprobación privada, vista previa referencias | No transmitir token, URL, identidad, contenido consultado ni hashes de documentos. |
+| TTS / audio | Lectura sincronizada, errores de audio, descarga de cues y reproducción de selección | Validar iPhone físico y sincronización; un problema visual no siempre emite excepción. |
+| Operación y distribución | CI, laboratorio independiente, Wiki Build y Pages build: resultados de pasos y artefactos JSON (14 días); despliegue en metadata de Actions | No incluye logs ni captura fallos previos a checkout; extender código fino a herramientas CLI/TS/Python, empaquetado y deploy. |
+
+CLI: `npm run diagnostics:run -- <fase> <comando> [argumentos]` permite envolver herramientas TS, Python, Pandoc, PMD, TTS, compilación y empaquetado con una fase registrada; conserva salida y código de retorno del proceso, añade una línea `[OBS]` JSON saneada con código y duración. Compartir solo esa línea, nunca stdout/stderr completos. No sustituye el diagnóstico interno de cada adaptador y no ejecuta nada sin comando local explícito.
+
+El núcleo TS incorpora `--diagnostics-json` para `parse`, `validate` y `export` en [commit `aabead4`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/aabead471a2dc80bfe2b634cfec7081877c5f43f), rama `feature/native-treetable-pmd`; informa del argumento/lectura/parseo/validación/serialización/exportación/escritura y conserva contrato de stdout y códigos de salida. Verificación local completa (239 tests, formato, lint, typecheck, bundle portable, ejemplos e instalación limpia). El pin navegador de TT-05 permanece en `4cef7f1` porque no necesita el cambio CLI.
+
+## Procedimiento para una incidencia
+
+1. Reproducir sin recargar la página; informe en memoria. En el menú superior de AstroXmind, pulsar «Diagnóstico técnico», o al pie «Diagnóstico de esta página».
+2. Leer el JSON, copiar o descargar. Enviar el informe a Timmy en chat, o abrir voluntariamente una incidencia pública de GitHub mediante el formulario. Nunca enviar archivos originales, textos privados, capturas con datos personales o credenciales.
+3. Identificar revisión, superficie, fase, código, secuencia y plataforma. Reproducir con fixture sintético de la misma revisión. Registrar limitaciones si no hay evento o el código es `UNKNOWN`.
+4. Corregir de forma no destructiva, añadir regresión con error inducido y comprobar CI/Build/Pages; pedir aceptación física cuando el fallo depende del navegador o Desktop.
+5. Si existe un conjunto de informes JSON entregados voluntariamente, `npm run diagnostics:analyze -- informe1.json informe2.json` los valida, descarta campos extra y agrupa por versión/superficie/fase/código/clase/plataforma/navegador. Deduplica informes idénticos y distingue recuento de eventos e informes. No equivale al número de personas ni a tasas poblacionales.
+
+## Privacidad y beta
+
+Lista permitida estricta; no se exportan mensajes libres, stack, rutas, URL, títulos, mapas, nombres de archivo, tokens, identificadores originales, contenido, UA literal ni tiempos absolutos. Registro por página en memoria, máximo 100 eventos, botón borrar; sin cookies, persistencia, peticiones, identificador estable ni recogida silenciosa. El formulario público explicita voluntariedad y visibilidad, el usuario decide publicar; puede elegir compartir privadamente en chat. GitHub requiere su propio acceso para publicar; los visitantes sin cuenta conservan el informe descargable. No se crea ninguna incidencia automáticamente. El análisis local no incluye autores ni texto libre.
+
+OBS-01.3/01.5 remoto: pendiente elegir almacén privado, acceso autorizado del asistente, consentimiento/destino explícito, retención, borrado/revocación, límite de volumen, validación de esquema en servidor, método de verificación de versiones y mitigación de entradas falsas. Diseñar panel de frecuencia y comparación por versión sobre agregados. GitHub Pages es estático y no recibe estos eventos. No solicitar ni incluir token de escritura en la web. No activar transmisión remota hasta acordar diseño, consentimiento y destino con Pablo.
+
+### Diseño candidato remoto (no desplegado)
+
+- Canal actual: incidencia pública manual o entrega privada de JSON. No necesita servidor, pero no ofrece recepción automática sin cuenta ni estadísticas de uso completas.
+- Canal recomendado para beta sin cuenta: endpoint propio, no directamente la API de GitHub con credenciales en navegador. Tras consentimiento específico, enviar únicamente el JSON previamente visible. El servidor revalida esquema, límites, fases y revisiones publicadas; descarta campos extra y aplica límite de tamaño y frecuencia. Rechazar cualquier contenido libre. No asociar informe a usuario, cookies, URL consultada o identidad del mapa. Mantener el modo offline si se cancela o falla el envío. El servidor debe almacenar únicamente informe saneado y un identificador de recepción no persistente para retirada solicitada; no registrar cuerpo de solicitud ni direcciones en logs de aplicación. Propuesta de retención a aprobar: 30 días de informes; agregados técnicos 90 días. Acceso privado de lectura para el asistente autorizado; ningún token de almacenamiento en el cliente.
+- Panel: contar informes deduplicados y eventos por fase, código, versión y navegador/plataforma gruesos. Comparar versiones en intervalos y registrar cambios; sin denominador de sesiones consentidas comparables no afirmar tasas de error ni número de visitantes. La herramienta offline actual permite validar estos cálculos sin un servicio remoto.
+- Puertas antes de activación: seleccionar alojamiento y propietario, aprobar retención y revocación, probar límites/rechazo de informes malformados y credenciales, verificar consentimiento y ausencia de peticiones previas, comprobar acceso de lectura del asistente, simular envío interrumpido y eliminación, hacer prueba end-to-end con reporte ficticio. No crear un almacén ni habilitar recogida hasta autorización del destino.
+
+## Puerta de calidad permanente (OBS-GATE)
+
+Toda modificación funcional debe identificar fase y código estable, registrar sus fallos gestionados y distinguir rechazo esperado, error inesperado, advertencia y éxito cuando proceda. El PR especifica (1) fase, (2) error inducido, (3) resultado de informe saneado, (4) regresión, (5) qué no puede detectar. Usar `diagnosticsFor` y `reportFailure` en fronteras de UI; ampliar catálogo cerrado y tests si se precisa otra fase. No usar texto de usuario como código. `npm run check` incluye pruebas de contrato y privacidad. El informe CI es metadato de pasos, no logs. No declarar OBS-01 cerrado por mera instrumentación parcial.
