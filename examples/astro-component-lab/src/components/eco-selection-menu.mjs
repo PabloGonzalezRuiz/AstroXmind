@@ -10,6 +10,8 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
   let snapshot=null,timer=0;
   const ownedSelection=()=>{const sel=win.getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return false;const range=sel.getRangeAt(0);const node=range.commonAncestorContainer;return root.contains(node)&&!(root.matches('astro-xmind-tree-table')===false&&(node.nodeType===1?node:node.parentElement)?.closest('astro-xmind-tree-table'));};
   const hide=()=>{win.clearTimeout(timer);timer=0;menu.hidden=true;snapshot=null;};
+  const controlSelector='.tree-eco-dock,.tree-reading-controls,.eco-selection-menu,[data-eco-sidebar-menu],button,input,select,textarea,[role="button"]';
+  const isControl=event=>event?.composedPath?.().some(node=>node.matches?.(controlSelector))||Boolean(event?.target?.closest?.(controlSelector));
   const capture=()=>{
     try{
       const selected=adapter.plan('selected'),following=adapter.plan('from');
@@ -17,7 +19,7 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     }catch{return null;}
   };
   const show=(event)=>{
-    if(!ownedSelection())return false;const plans=capture();if(!plans){hide();return false;}
+    if(isControl(event)||!ownedSelection())return false;const plans=capture();if(!plans){hide();return false;}
     doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:menu}}));snapshot=plans;placeMenu();menu.hidden=false;
     const selection=win.getSelection(),range=selection?.rangeCount?selection.getRangeAt(0):null;
     const rect=range?.getBoundingClientRect?.();
@@ -27,8 +29,9 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     return true;
   };
   const context=event=>{if(show(event)){event.preventDefault();event.stopPropagation();}};
-  const pointer=event=>{if(event.button!==0||menu.contains(event.target)||!ownedSelection())return;if(show(event))event.stopPropagation();win.clearTimeout(timer);timer=win.setTimeout(()=>{if(ownedSelection()&&menu.hidden)show(event);},0);};
+  const pointer=event=>{if(isControl(event)){if(!menu.contains(event.target))hide();return;}if(event.button!==0||menu.contains(event.target)||!ownedSelection())return;if(show(event))event.stopPropagation();win.clearTimeout(timer);timer=win.setTimeout(()=>{if(ownedSelection()&&menu.hidden)show(event);},0);};
   const key=event=>{
+    if(isControl(event)&&event.key!=='Escape')return;
     if(event.key==='Escape'){hide();return;}
     if(event.key==='ContextMenu'||(event.shiftKey&&event.key==='F10')){if(show(event)){event.preventDefault();event.stopPropagation();menu.querySelector('button').focus();}}
   };
