@@ -124,3 +124,7 @@ Laboratorio: preparar raíz primero; check sin tsconfig propio puede alcanzar mi
 NAV-04 debe probar contexto/ancla de cita y exclusión de código raw; NAV-05/07, retorno/foco/teclado; NAV-06, rama completa y salida sin red. Estas funciones ya están publicadas. La [auditoría más reciente](audits/2026-11-18-nav08-handoff.md) marca el alcance comprobado.
 
 Laboratorio repetido el 18-11 tras preparar la raíz: npm ci correcto, Astro check de 43 archivos sin errores/avisos/hints y build de una página correcto. Se conserva la deuda de aislamiento TypeScript; no se modifica su configuración.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Evidencia de sesión: banco real original/exportado, 27 nodos, 5 originales, 6 editoriales, dos cambios PATATA; jerarquía e IDs de nodos conservados según comparación previa. CI núcleo 47662227571; AstroXmind CI 47667194067, Wiki Build 47667194051, Pages 47667194063, reportadas correctas. Pendiente prueba física Desktop; no se reejecutan aquí. No publicar archivos privados.
