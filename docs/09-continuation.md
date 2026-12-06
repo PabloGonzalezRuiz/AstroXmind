@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06 · Eco común — control flotante · 06-12-2026
+
+Pablo acepta voz DaveFX y separación original/editorial, solicita controles equivalentes a Aurora y autoriza integración GitHub. Primera entrega: dock inferior visible durante lectura, parada, pausa con reanudación desde inicio del nodo, paso anterior/siguiente, velocidad, seguimiento, bucle y temporizador. No modifica Aurora. Siguiente: extraer controles independientes de representación y adaptar documento Markdown, selección precisa intranodo y apartado/descendientes; preservar MP3 histórico y referencias. TEST-01: reutilizar test y tarjetas con identidades propias, sin datos de Aurora. Validación física y CI pendientes; no certificar reproducción en segundo plano.
+
 ## TT-06 · Corrección voz DaveFX local · 06-12-2026
 
 Pablo informa que Chrome carece de voz española local y confirma reutilizar Piper DaveFX, como Aurora. El reproductor TreeTable emplea un worker de inferencia ONNX/WASM y WebAudio, sin depender de `speechSynthesis`. Activos generados desde modelo DaveFX fijado por versión y SHA-256; primera carga aproximada de 90 MiB (modelo, fonemizador y runtime), luego caché HTTP y sesión en memoria. Todo texto permanece en el navegador; no se introduce telemetría ni un endpoint de síntesis. La preparación descarga solo los activos públicos del modelo en el build. Diagnósticos separados `TTS_PIPER_LOAD_FAILED`, `TTS_PIPER_SYNTH_FAILED`, `TTS_PLAY_FAILED`. Pendiente validación física en Chrome/iPhone, pantalla bloqueada y selección intranodo. Aurora conserva su MP3 y marcas históricos intactos.

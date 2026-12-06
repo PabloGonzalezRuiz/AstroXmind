@@ -1,0 +1,21 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css",
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "tests/component-catalog.test.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_PLAY_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Simular fallo Piper y callback tardío tras pausa o parada.",
+  "sanitizedResult": "Sin texto ni identificador; se detiene y restaura el plegado.",
+  "limitations": "Pausa reanuda desde inicio de nodo; layout y reproducción física pendiente."
+}

@@ -83,3 +83,15 @@ astro-xmind-tree-table[data-tree-profile="study"] .tree-toggle:hover, astro-xmin
    TreeTable has its own scrollport; keep the actual table formatting context. */
 astro-xmind-tree-table[data-tree-floating="true"] .tree-table-scroll > table.xmind-tree-table { display: table; overflow: visible; }
 astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-start: 0; }
+
+/* Eco: mismo anclaje y tratamiento visual que el lector de Aurora. */
+.tree-reading-controls [data-tree-read="all"] { display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.7rem 1.1rem;font-weight:700;color:#fff;background:#1756b5;border-color:#1756b5;border-radius:.55rem; }
+.tree-eco-dock[hidden] { display:none !important; }
+.tree-eco-dock { position:fixed;right:max(.75rem,env(safe-area-inset-right));bottom:max(.75rem,env(safe-area-inset-bottom));z-index:10000;max-width:calc(100vw - 1.5rem);display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;padding:.5rem .65rem;background:var(--sl-color-bg,#fff);color:var(--sl-color-text,#0f172a);border:1px solid var(--sl-color-gray-4,#64748b);border-radius:.65rem;box-shadow:0 3px 12px #0004; }
+.tree-eco-dock button { min-height:44px;padding:.4rem .6rem;border:1px solid var(--sl-color-gray-4,#64748b);border-radius:.3rem;background:var(--sl-color-bg,#fff);color:var(--sl-color-text,#0f172a);cursor:pointer; }
+.tree-eco-dock [data-eco-status] { font-size:.85rem; }
+@media(max-width:40rem){.tree-eco-dock{left:max(.75rem,env(safe-area-inset-left));justify-content:space-between;}.tree-reading-controls [data-tree-read="all"]{flex:1 1 100%;}}
+
+.tree-eco-dock select { max-width:9rem;background:var(--sl-color-bg,#fff);color:var(--sl-color-text,#0f172a);border:1px solid var(--sl-color-gray-4,#64748b);border-radius:.3rem;padding:.3rem; }
+.tree-eco-dock label { display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem; }
+.tree-eco-dock { max-height:40vh;overflow:auto; }

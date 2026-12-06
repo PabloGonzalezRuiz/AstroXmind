@@ -42,6 +42,14 @@ test('TT-06 reading controller uses semantic text, loop, cancellation, Piper and
     click('all');await Promise.resolve();assert.equal(spoken[0].text,'Rama');spoken[0].onend();assert.equal(spoken[1].text,'1. Original');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,2);spoken[1].onend();assert.equal(spoken[2].text,'Editorial');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,1);loop.checked=true;spoken[2].onend();assert.equal(spoken[3].text,'Rama');click('stop');assert.equal(restored,1);assert.equal(cancels,1);spoken[3].onend();assert.equal(spoken.length,4);assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,0);
     loop.checked=false;const range=window.document.createRange();range.selectNodeContents(table.querySelector('td[data-tree-key="2"] .tree-label'));window.getSelection().addRange(range);click('selected');await Promise.resolve();assert.equal(spoken.at(-1).text,'Editorial');spoken.at(-1).onerror('TTS_PIPER_SYNTH_FAILED');assert.equal(restored,2);assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PIPER_SYNTH_FAILED'));assert.doesNotMatch(JSON.stringify(diagnosticsFor(window).report()),/Secreto descriptor|Editorial/);
     click('all');await Promise.resolve();spoken.at(-1).onerror('TTS_PIPER_LOAD_FAILED');assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PIPER_LOAD_FAILED'));
+    const dock=table.querySelector('.tree-eco-dock'),pause=dock.querySelector('[data-eco-pause]');
+    assert.equal(dock.hidden,true);click('all');await Promise.resolve();assert.equal(dock.hidden,false);
+    const stale=spoken.at(-1);pause.click();assert.equal(pause.textContent,'Reanudar');stale.onend();assert.equal(spoken.at(-1),stale);
+    pause.click();await Promise.resolve();assert.equal(spoken.at(-1).text,'Rama');assert.notEqual(spoken.at(-1),stale);
+    dock.querySelector('[data-eco-next]').click();assert.equal(spoken.at(-1).text,'1. Original');
+    dock.querySelector('[data-eco-prev]').click();assert.equal(spoken.at(-1).text,'Rama');
+    dock.querySelector('[data-eco-stop]').click();assert.equal(dock.hidden,true);assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,0);
+
   }finally{dom.window.close();}
 });
 
