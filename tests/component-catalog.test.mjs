@@ -450,7 +450,7 @@ test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates 
   const dom=new JSDOM('<main><button id="outside">Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
   try{
    const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
-   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().removeAllRanges();window.getSelection().addRange(range);
    const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
    assert.equal(window.getSelection().toString(),'dos');
    const key=(name,shiftKey=false)=>{const e=new window.KeyboardEvent('keydown',{key:name,shiftKey,bubbles:true,cancelable:true});(name==='F10'?root:d.activeElement).dispatchEvent(e);return e.defaultPrevented;};
@@ -464,8 +464,8 @@ test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates 
    assert.equal(key('Tab',true),true);assert.equal(choice(),'close');
    assert.equal(key('Tab',true),true);assert.equal(choice(),'from');
    assert.equal(key('Enter'),true);assert.deepEqual(calls,[['from',[{text:'dos tres'}],false]]);assert.equal(d.activeElement,root);
-   window.getSelection().addRange(range);key('F10',true);key('Tab');key('Enter');assert.deepEqual(calls[1],['selected',[{text:'dos'}],true]);
-   window.getSelection().addRange(range);key('F10',true);assert.equal(key('Escape'),true);assert.equal(d.activeElement,root);assert.equal(calls.length,2);assert.equal(frame.querySelector('.eco-selection-menu').hidden,true);
+   window.getSelection().removeAllRanges();window.getSelection().addRange(range);key('F10',true);key('Tab');key('Enter');assert.deepEqual(calls[1],['selected',[{text:'dos'}],true]);
+   window.getSelection().removeAllRanges();window.getSelection().addRange(range);key('F10',true);assert.equal(key('Escape'),true);assert.equal(d.activeElement,root);assert.equal(calls.length,2);assert.equal(frame.querySelector('.eco-selection-menu').hidden,true);
    clean();
   }finally{dom.window.close();}
  }
@@ -494,7 +494,7 @@ test('TT-06.5.15 every Eco selection opening focuses first action before Enter',
   const dom=new JSDOM('<main><button>Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
   try{
    const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
-   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().removeAllRanges();window.getSelection().addRange(range);
    const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
    const target=root.querySelector('p');
    target.dispatchEvent(method==='F10'?new window.KeyboardEvent('keydown',{key:'F10',shiftKey:true,bubbles:true,cancelable:true}):new window.MouseEvent(method,{bubbles:true,cancelable:true,button:method==='contextmenu'?2:0}));
