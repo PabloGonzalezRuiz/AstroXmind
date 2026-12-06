@@ -808,8 +808,15 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     window.addEventListener('astroxmind:component-diagnostic',event=>warnings.push(event.detail));
     item.getBoundingClientRect=()=>rect(10,50);
     window.dispatchEvent(new window.Event('scroll'));
-    await new Promise(resolve=>window.setTimeout(resolve,250));
-    assert.ok(warnings.some(d=>d.phase==='treetable.geometry'&&d.code==='FLOAT_POTENTIAL_OVERLAP'));
+    // Wait for the scheduled geometry frame, then for the actual diagnostic.
+    // A fixed delay from scroll can expire before the debounced check under CI load.
+    await new Promise(resolve=>window.requestAnimationFrame(()=>resolve()));
+    const hasOverlapWarning=()=>warnings.some(d=>d.phase==='treetable.geometry'&&d.code==='FLOAT_POTENTIAL_OVERLAP');
+    const deadline=Date.now()+2000;
+    while(!hasOverlapWarning() && Date.now()<deadline) {
+      await new Promise(resolve=>window.setTimeout(resolve,25));
+    }
+    assert.ok(hasOverlapWarning(), 'Expected FLOAT_POTENTIAL_OVERLAP after geometry settles');
   } finally {dom.window.close();}
 });
 
