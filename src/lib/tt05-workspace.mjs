@@ -1,5 +1,5 @@
 import { projectTreeTableForAstro,restoreTreeTableFromAstro } from '../../scripts/tt05-bridge.mjs';
-import {diagnosticsFor} from './diagnostics.mjs';
+import {diagnosticsFor,diagnosticCode} from './diagnostics.mjs';
 
 const structures=new Set(['org.xmind.ui.treetable.toptitle','org.xmind.ui.treetable']);
 const maxBytes=32*1024*1024;
@@ -18,7 +18,7 @@ export function installTT05Workspace(root,{loadCore,download}={}){
   const message=(text,error=false)=>{status.textContent=text;status.dataset.state=error?'error':'ready';};
   const lock=()=>{select.disabled=busy||!session?.tables.length;buttons.forEach(b=>b.disabled=busy||!active);close.disabled=busy||!session;};
   const log=(stage,details={})=>win.console.info(`[TT05] ${stage}`,details);
-  const logError=(stage,error,phase,operation=trace)=>{operation.record(phase,'error',error);win.console.error(`[TT05] ${stage}`,error?.message??String(error));};
+  const logError=(stage,error,phase,operation=trace)=>{operation.record(phase,'error',error,/^(TT05_ASTRO_|XMIND_|EDITOR_SIZE_LIMIT$)/.test(diagnosticCode(error))&&['xmind.read','xmind.project','xmind.export'].includes(phase)?'expected':'unexpected');win.console.error(`[TT05] ${stage}`,error?.message??String(error));};
   const clearDownload=()=>{if(objectUrl)win.URL.revokeObjectURL(objectUrl);objectUrl=null;downloadPanel.hidden=true;downloadLink.removeAttribute('href');downloadLink.removeAttribute('download');};
   const clearEditor=()=>{clearDownload();active=null;input.defaultValue='';input.value='';reset.click();editor.hidden=true;diagnostics.textContent='';};
   const save=download??((name,value,type,operation)=>{
@@ -39,11 +39,11 @@ export function installTT05Workspace(root,{loadCore,download}={}){
     if(busy||!session)return;
     const target=session.tables[index];
     if(!target){select.value=active?String(active.index):'';return;}
-    if(!confirmed&&!allowed()){select.value=active?String(active.index):'';return;}
+    if(!confirmed&&!allowed()){operation.record('xmind.project','cancelled','USER_CANCELLED');select.value=active?String(active.index):'';return;}
     try{
       operation.record('xmind.project','start');
       const projection=projectTreeTableForAstro(core,session.bytes,target.sheetId,target.rootId);
-      if(projection.mdx.length>input.maxLength)throw Error('La tabla supera el límite del editor (120 000 caracteres).');
+      if(projection.mdx.length>input.maxLength)throw Error('EDITOR_SIZE_LIMIT: La tabla supera el límite del editor (120 000 caracteres).');
       clearDownload();active={...target,index};select.value=String(index);
       editor.hidden=false;input.defaultValue=projection.mdx;input.value=projection.mdx;reset.click();
       const warnings=[...session.nativeDiagnostics.map(d=>d.code),...projection.diagnostics.map(d=>`${d.code} (${d.id})`)];
@@ -58,9 +58,9 @@ export function installTT05Workspace(root,{loadCore,download}={}){
 
   async function openFile(file){
     if(!file)return;
-    if(!allowed()){fileInput.value='';return;}
     const operation=trace.begin();
-    if(file.size>maxBytes||file.size<22){operation.record('xmind.open','error','SIZE_LIMIT');message('Tamaño fuera del límite de 32 MiB para archivos XMind.',true);fileInput.value='';return;}
+    if(!allowed()){operation.record('xmind.open','cancelled','USER_CANCELLED');fileInput.value='';return;}
+    if(file.size>maxBytes||file.size<22){operation.record('xmind.open','error','SIZE_LIMIT','expected');message('Tamaño fuera del límite de 32 MiB para archivos XMind.',true);fileInput.value='';return;}
     const run=++generation;busy=true;lock();message('Leyendo XMind local…');
     let phase='xmind.core';
     operation.record('xmind.open','start');
@@ -102,7 +102,7 @@ export function installTT05Workspace(root,{loadCore,download}={}){
       const base=session.name.replace(/\.xmind$/i,'').replace(/[\\/\u0000-\u001f]/g,'_')+'-AstroXmind';
       if(kind==='pmd')save(base+'.pmd.md',result.pmd,'text/markdown;charset=utf-8',operation);
       else if(kind==='xmind')save(base+'.xmind',result.bytes,'application/zip',operation);
-      else throw Error('Formato desconocido.');
+      else throw Error('EXPORT_FORMAT_INVALID: Formato desconocido.');
       message(`Copia ${kind.toUpperCase()} preparada: ${result.edits.length} cambios de nodo; original intacto.${download?'':' Si no se inicia la descarga, pulsa el enlace inferior.'}`);
     }catch(error){logError('Exportación rechazada',error,phase,operation);message(`Exportación rechazada: ${error.message}. Tu edición se conserva.`,true);}
   }

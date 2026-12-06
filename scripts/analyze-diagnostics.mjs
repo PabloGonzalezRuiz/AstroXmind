@@ -13,9 +13,9 @@ export function aggregateReports(inputs){
     const seen=new Set();
     for(const event of report.events){
       if(event.outcome!=='error'&&event.outcome!=='warning')continue;
-      const signature=[report.revision,report.surface,report.browser,report.platform,event.phase,event.code,event.type,event.outcome];
+      const signature=[report.revision,report.surface,report.browser,report.platform,event.phase,event.code,event.type,event.outcome,event.kind??'unspecified'];
       const key=JSON.stringify(signature);
-      const group=groups.get(key)??{revision:report.revision,surface:report.surface,browser:report.browser,platform:report.platform,phase:event.phase,code:event.code,type:event.type,outcome:event.outcome,events:0,reports:0};
+      const group=groups.get(key)??{revision:report.revision,surface:report.surface,browser:report.browser,platform:report.platform,phase:event.phase,code:event.code,type:event.type,outcome:event.outcome,kind:event.kind??'unspecified',events:0,reports:0};
       group.events++;if(!seen.has(key)){group.reports++;seen.add(key);}groups.set(key,group);
     }
   }

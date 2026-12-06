@@ -79,3 +79,20 @@ test('diagnóstico CLI conserva resultado y no copia comando, argumentos ni sali
   assert.equal(report.phase,'python.convert');assert.equal(report.exitCode,2);assert.equal(report.code,'NONZERO_EXIT');
   assert.doesNotMatch(JSON.stringify(report),/SECRET/);assert.throws(()=>runDiagnosticCommand('private/SECRET','python',[]),/no registrada/);
 });
+
+
+test('OBS-01.2: duración correlacionada, rechazo esperado y cancelación sin datos libres',()=>{
+  let t=0;const d=createDiagnostics({now:()=>t,viewport:()=> 'compact'});const a=d.begin(),b=d.begin();
+  a.record('xmind.export','start');t=100;b.record('xmind.export','start');t=300;
+  a.record('xmind.export','error',Error('TT05_ASTRO_IDENTITY: SECRET'),'expected');
+  b.record('xmind.export','cancelled','USER_CANCELLED');
+  const r=d.report();assert.equal(r.viewport,'compact');assert.equal(r.events[2].durationMs,300);assert.equal(r.events[3].durationMs,200);assert.equal(r.events[2].kind,'expected');assert.equal(r.events[3].outcome,'cancelled');
+  assert.deepEqual(sanitizeDiagnosticReport(r),r);assert.doesNotMatch(JSON.stringify(r),/SECRET/);
+  const legacy={...r,events:r.events.slice(0,2)};delete legacy.viewport;assert.deepEqual(sanitizeDiagnosticReport(legacy),legacy);
+});
+test('OBS-01.2: saneamiento de campos opcionales y viewport',()=>{
+ const d=createDiagnostics({viewport:()=> 'SECRET'});const op=d.begin();op.record('matrix.render','error','SECRET','SECRET');
+ const r=d.report();assert.equal(r.viewport,'unknown');assert.equal(r.events[0].code,'UNKNOWN');
+ const dirty={...r,viewport:'SECRET',events:[{...r.events[0],kind:'SECRET',durationMs:-1}]};
+ assert.doesNotMatch(JSON.stringify(sanitizeDiagnosticReport(dirty)),/SECRET|durationMs|kind/);
+});

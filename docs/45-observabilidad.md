@@ -45,3 +45,7 @@ OBS-01.3/01.5 remoto: pendiente elegir almacén privado, acceso autorizado del a
 ## Puerta de calidad permanente (OBS-GATE)
 
 Toda modificación funcional debe identificar fase y código estable, registrar sus fallos gestionados y distinguir rechazo esperado, error inesperado, advertencia y éxito cuando proceda. El PR especifica (1) fase, (2) error inducido, (3) resultado de informe saneado, (4) regresión, (5) qué no puede detectar. Usar `diagnosticsFor` y `reportFailure` en fronteras de UI; ampliar catálogo cerrado y tests si se precisa otra fase. No usar texto de usuario como código. `npm run check` incluye pruebas de contrato y privacidad. El informe CI es metadato de pasos, no logs. No declarar OBS-01 cerrado por mera instrumentación parcial.
+
+## OBS-01.2 — Consolidación incremental
+
+El esquema 1 admite campos opcionales compatibles con informes anteriores: `viewport` (compact/medium/wide/unknown), `durationMs` redondeado por fase correlacionada, `kind` (expected/unexpected) en errores y resultado `cancelled` para cancelaciones explícitas. TT-05 registra cancelaciones y límites editoriales con códigos fijos. El catálogo incluye fases Matrix, Tree, navegación, persistencia y PMD para futura instrumentación: su registro no certifica cobertura. Sin persistencia, red ni identificador de usuario. Los informes anteriores siguen siendo aceptados. La clasificación de errores aún requiere instrumentación de todas las fronteras. Pendiente CI, prueba física y OBS-GATE automatizado.

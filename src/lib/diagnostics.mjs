@@ -7,16 +7,19 @@ export const diagnosticPhases = Object.freeze([
   'editor.github','editor.preview','programa.editor','temario.editor','convocatoria.load',
   'convocatoria.cps','convocatoria.review','convocatoria.save','estudio.operation',
   'indice.load','lectura.audio','quiz.import','tarjetas.import','github.settings','private.access','navigation.reference',
-  'treetable.geometry',
+  'treetable.geometry','matrix.render','tree.render','navigation.scroll','editor.persist','pmd.parse','pmd.validate',
 ]);
 const phases = new Set(diagnosticPhases);
-const outcomes = new Set(['start','ok','error','warning']);
+const outcomes = new Set(['start','ok','error','warning','cancelled']);
+const failureKinds = new Set(['expected','unexpected']);
+const viewports = new Set(['compact','medium','wide','unknown']);
+const viewportClass = width => Number.isFinite(width)&&width>0 ? width<640?'compact':width<1024?'medium':'wide' : 'unknown';
 const codes = new Set(['UNKNOWN','RUNTIME_ERROR','RESOURCE_ERROR','UNHANDLED_REJECTION','SIZE_LIMIT',
   'TT05_ASTRO_SCOPE','TT05_ASTRO_TOPOLOGY','TT05_ASTRO_IDENTITY','TT05_ASTRO_UNSUPPORTED_EDIT','TT05_ASTRO_RICH_TITLE',
   'XMIND_TOPIC_ID','XMIND_SHEET_ID','XMIND_ARCHIVE_SIZE','XMIND_COMPRESSION','XMIND_DUPLICATE_ENTRY','XMIND_ENTRY_LIMIT','XMIND_ENTRY_NAME','XMIND_JSON_INVALID','XMIND_JSON_LIMIT','XMIND_JSON_MISSING','XMIND_JSON_SHAPE','XMIND_LIMIT_OPTION','XMIND_MANIFEST_ENTRY_MISSING','XMIND_OPTIONAL_MISSING','XMIND_TOPIC_LIMIT','XMIND_TOTAL_LIMIT','XMIND_UNSUPPORTED_FORMAT','XMIND_ZIP_INDEX','XMIND_ZIP_INVALID','XMIND_ZIP_SIZE',
   'TT05_BINDING','TT05_EDIT_ID','TT05_EXTENSION','TT05_NEW_DIAGNOSTIC','TT05_ORIGIN','TT05_PMD_IDENTITY','TT05_REFERENCE_ID','TT05_RICH_TITLE','TT05_ROUNDTRIP','TT05_SCOPE','TT05_SOURCE','TT05_TITLE_AMBIGUOUS','TT05_TITLE_EMPTY','TT05_TOPOLOGY','TT05_UNSUPPORTED_EDIT',
   'ENUM_AMBIGUOUS_PREFIX','ENUM_MARKER_COUNTER_CONFLICT','ENUM_NATIVE_UNMAPPED',
-  'DOWNLOAD_FALLBACK','FLOAT_INVALID_GEOMETRY','FLOAT_POTENTIAL_OVERLAP']);
+  'DOWNLOAD_FALLBACK','EDITOR_SIZE_LIMIT','EXPORT_FORMAT_INVALID','USER_CANCELLED','FLOAT_INVALID_GEOMETRY','FLOAT_POTENTIAL_OVERLAP']);
 const types = new Set(['Error','TypeError','RangeError','SyntaxError','ReferenceError','AbortError','SecurityError','NotAllowedError','NetworkError','NativeReadError']);
 const browsers=new Set(['safari','chrome','firefox','edge','other']);
 const platforms=new Set(['ios','android','windows','macos','linux','other']);
@@ -32,17 +35,19 @@ export function diagnosticCode(error) {
 }
 
 const surfaces=new Set(['xmind','editor-programa','editor-programa-v2','editor-temario-convocatoria','oposiciones','control-estudio','laboratorio-indice','configuracion','privado','frame-ejemplo','wiki']);
-export function createDiagnostics({release='local', surface='wiki', browser='other',platform='other', now=()=>Date.now()}={}) {
+export function createDiagnostics({release='local', surface='wiki', browser='other',platform='other', now=()=>Date.now(),viewport=()=> 'unknown'}={}) {
   const revision = typeof release==='string'&&/^[a-f0-9]{7,40}$/.test(release) ? release : 'local';
   const events = [];
   const started = now();
   let dropped = 0;
   let sequence = 0;
-  function record(phase,outcome,error,operation) {
+  function record(phase,outcome,error,operation,kind,durationMs) {
       if (!phases.has(phase) || !outcomes.has(outcome)) return;
       const event = {phase,outcome,elapsedMs:Math.max(0,Math.round((now()-started)/100)*100)};
       if(Number.isSafeInteger(operation)&&operation>0&&operation<=sequence)event.operation=operation;
-      if (outcome === 'error' || outcome === 'warning') {
+      if(Number.isSafeInteger(durationMs)&&durationMs>=0)event.durationMs=durationMs;
+      if(outcome==='error'&&failureKinds.has(kind))event.kind=kind;
+      if (outcome === 'error' || outcome === 'warning' || outcome === 'cancelled') {
         event.code = diagnosticCode(error);
         event.type = 'Error';
         try { const name=error?.name; if(types.has(name))event.type=name; } catch { /* diagnostic never disrupts operation */ }
@@ -52,8 +57,19 @@ export function createDiagnostics({release='local', surface='wiki', browser='oth
   }
   return Object.freeze({
     record,
-    begin() { const operation=++sequence;return Object.freeze({record:(phase,outcome,error)=>record(phase,outcome,error,operation)}); },
-    report() { return {schemaVersion:1,revision,coreRevision:tt05CoreCommit,surface:surfaces.has(surface)?surface:'wiki',browser:browsers.has(browser)?browser:'other',platform:platforms.has(platform)?platform:'other',events:events.map(event=>({...event})),dropped}; },
+    begin() {
+      const operation=++sequence, starts=new Map();
+      return Object.freeze({record(phase,outcome,error,kind){
+        if(!phases.has(phase)||!outcomes.has(outcome))return;
+        let duration;
+        if(outcome==='start')starts.set(phase,now());
+        else if(outcome!=='warning'&&starts.has(phase)){
+          duration=Math.max(0,Math.round((now()-starts.get(phase))/100)*100);starts.delete(phase);
+        }
+        record(phase,outcome,error,operation,kind,duration);
+      }});
+    },
+    report() { let size='unknown';try{const v=viewport();if(viewports.has(v))size=v;}catch{} return {schemaVersion:1,viewport:size,revision,coreRevision:tt05CoreCommit,surface:surfaces.has(surface)?surface:'wiki',browser:browsers.has(browser)?browser:'other',platform:platforms.has(platform)?platform:'other',events:events.map(event=>({...event})),dropped}; },
     clear() { events.length=0; dropped=0; },
   });
 }
@@ -66,7 +82,7 @@ export function diagnosticsFor(win,options={}) {
     const ua=win.navigator?.userAgent??'';
     const platform=/iPad|iPhone|iPod/i.test(ua)?'ios':/Android/i.test(ua)?'android':/Windows/i.test(ua)?'windows':/Macintosh/i.test(ua)?'macos':/Linux/i.test(ua)?'linux':'other';
     const browser=/Edg(?:e|A|iOS)?\//i.test(ua)?'edge':/Firefox|FxiOS/i.test(ua)?'firefox':/Chrome|CriOS/i.test(ua)?'chrome':/Safari/i.test(ua)?'safari':'other';
-    instance=createDiagnostics({release:win.document?.querySelector('meta[name="ax-diagnostics-release"]')?.content,surface:candidate,platform,browser,...options}); instances.set(win,instance);
+    instance=createDiagnostics({release:win.document?.querySelector('meta[name="ax-diagnostics-release"]')?.content,surface:candidate,platform,browser,viewport:()=>viewportClass(win.innerWidth),...options}); instances.set(win,instance);
   }
   return instance;
 }
@@ -88,7 +104,7 @@ export function installDiagnostics(win,options={}) {
   return diagnostics;
 }
 
-export function reportFailure(win,phase,error) { diagnosticsFor(win).record(phase,'error',error); }
+export function reportFailure(win,phase,error,kind='unexpected') { diagnosticsFor(win).record(phase,'error',error,undefined,kind); }
 
 // Revalidate untrusted reports before analysis; no arbitrary keys survive.
 export function sanitizeDiagnosticReport(input) {
@@ -100,11 +116,13 @@ export function sanitizeDiagnosticReport(input) {
     if(!event||!phases.has(event.phase)||!outcomes.has(event.outcome)||!Number.isSafeInteger(event.elapsedMs)||event.elapsedMs<0)return null;
     const clean={phase:event.phase,outcome:event.outcome,elapsedMs:event.elapsedMs};
     if(Number.isSafeInteger(event.operation)&&event.operation>0)clean.operation=event.operation;
-    if(event.outcome==='error'||event.outcome==='warning'){
+    if(Number.isSafeInteger(event.durationMs)&&event.durationMs>=0)clean.durationMs=event.durationMs;
+    if(event.outcome==='error'&&failureKinds.has(event.kind))clean.kind=event.kind;
+    if(event.outcome==='error'||event.outcome==='warning'||event.outcome==='cancelled'){
       if(!codes.has(event.code)||!types.has(event.type))return null;
       clean.code=event.code;clean.type=event.type;
     }
     events.push(clean);
   }
-  return {schemaVersion:1,revision:input.revision,coreRevision:input.coreRevision,surface:input.surface,browser:input.browser,platform:input.platform,events,dropped:Number.isSafeInteger(input.dropped)&&input.dropped>=0?input.dropped:0};
+  return {schemaVersion:1,...(viewports.has(input.viewport)?{viewport:input.viewport}:{}),revision:input.revision,coreRevision:input.coreRevision,surface:input.surface,browser:input.browser,platform:input.platform,events,dropped:Number.isSafeInteger(input.dropped)&&input.dropped>=0?input.dropped:0};
 }
