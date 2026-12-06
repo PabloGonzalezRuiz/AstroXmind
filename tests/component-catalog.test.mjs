@@ -331,3 +331,13 @@ test('TT-06.1 Eco accepts a non-TreeTable adapter and cancels previous sessions'
     spoken[1].error('TTS_PIPER_SYNTH_FAILED');assert.deepEqual(restored,['a','b']);assert.ok(stops>=2);assert.ok(events.some(e=>e.code==='TTS_PIPER_SYNTH_FAILED'));assert.doesNotMatch(JSON.stringify(events),/PRIVATE/);cleanA();cleanB();
   }finally{dom.window.close();}
 });
+
+import {markdownReadingPlan,installMarkdownReading} from '../examples/astro-component-lab/src/components/markdown-reading.mjs';
+test('TT-06.1 Markdown: DOM order, nested lists, exact range and representation isolation',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><article><h2>Título</h2><p>Uno <em>dos</em> tres</p><ul><li>Padre<ul><li>Hijo</li></ul> Cola</li></ul><details><p>PRIVATE literal</p></details><div class="xmind-tree-table"><p>PRIVATE tabla</p></div><p data-reading-ignore>PRIVATE control</p></article></main>');
+ try{const {window}=dom,root=window.document.querySelector('article'),frame=window.document.querySelector('#frame'),spoken=[];
+ assert.deepEqual(markdownReadingPlan(root).map(s=>s.text),['Título','Uno dos tres','Padre','Hijo','Cola']);
+ const range=window.document.createRange();range.setStart(root.querySelector('p').firstChild,1);range.setEnd(root.querySelector('em').firstChild,2);assert.equal(markdownReadingPlan(root,range)[0].text,'no do');window.getSelection().addRange(range);
+ const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end,error)=>spoken.push({text,end,error})});frame.querySelector('[data-tree-read="selected"]').click();await Promise.resolve();assert.equal(spoken[0].text,'no do');assert.equal(root.querySelectorAll('[data-eco-markdown-active]').length,1);spoken[0].error('TTS_PIPER_SYNTH_FAILED');assert.equal(root.querySelectorAll('[data-eco-markdown-active]').length,0);cleanup();
+ }finally{dom.window.close();}
+});

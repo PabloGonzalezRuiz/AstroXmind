@@ -1,0 +1,26 @@
+---
+import '../../../examples/astro-component-lab/src/components/tree-table.css';
+---
+<eco-markdown-reader>
+  <div data-eco-markdown-controls data-reading-ignore></div>
+  <slot />
+</eco-markdown-reader>
+<script>
+  import {installMarkdownReading,markdownReadingPlan} from '../../../examples/astro-component-lab/src/components/markdown-reading.mjs';
+  class EcoMarkdownReader extends HTMLElement {
+    cleanup?: () => void;
+    connectedCallback(){
+      if(this.cleanup)return;
+      const root=this.querySelector('.sl-markdown-content');
+      const frame=this.querySelector('[data-eco-markdown-controls]');
+      if(!root||!frame||!markdownReadingPlan(root).length)return;
+      this.cleanup=installMarkdownReading(root,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
+    }
+    disconnectedCallback(){this.cleanup?.();this.cleanup=undefined;}
+  }
+  if(!customElements.get('eco-markdown-reader'))customElements.define('eco-markdown-reader',EcoMarkdownReader);
+</script>
+<style is:global>
+  eco-markdown-reader { display:block; }
+  [data-eco-markdown-active="true"] { outline:2px solid #f59e0b;outline-offset:3px; }
+</style>

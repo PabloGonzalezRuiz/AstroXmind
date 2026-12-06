@@ -1,0 +1,22 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "src/components/navigation/EcoMarkdownReader.astro",
+    "src/components/navigation/MarkdownContent.astro"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_SELECTION_EMPTY",
+    "TTS_TREE_TARGET_MISSING",
+    "TTS_PIPER_SYNTH_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Fallo Piper durante selección Markdown; restauración del resaltado.",
+  "sanitizedResult": "Sin contenido en diagnóstico compartido; pendiente CI.",
+  "limitations": "Primera integración limitada a Fuentes; TreeTable se lee por separado, no se duplica literal plegado. Aurora no modificada. Menús contextuales y validación física pendientes."
+}

@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.1 · Adaptador Markdown · 06-12-2026
+
+Extracción Eco PR #89 fusionada tras CI #735 y Build #768 correctos. Candidato Markdown integrado en Fuentes mediante EcoMarkdownReader: orden DOM, rango parcial exacto, lectura desde selección, resaltado y exclusión de controles, TreeTable y literal plegado. Aurora intacta. Prueba de selección parcial, listas anidadas y fallo Piper añadida. Pendiente CI, aceptación física y menú contextual TT-06.2; no certificar lectura mixta de representaciones ni segundo plano.
+
 ## TT-06.1 · Extracción Eco · candidato 06-12-2026
 
 Controlador Eco separado del adaptador TreeTable: plan, captura, revelado y restauración son el contrato de representación; sesión, dock, temporizador, bucle y audio compartidos. Regresión nueva con adaptador sintético no TreeTable y sustitución de sesión; conservar pruebas existentes. Pendiente CI antes de integrar, adaptador Markdown real, menús contextuales y pruebas físicas. Aurora intacta. Esta nota registra candidato, no aceptación.
