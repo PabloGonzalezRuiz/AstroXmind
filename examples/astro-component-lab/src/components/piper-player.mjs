@@ -3,7 +3,7 @@ const players=new WeakMap();
 /** A single local worker and audio context per page. No network request contains text. */
 export function piperPlayer(win,workerUrl){
   if(players.has(win))return players.get(win);
-  let context,worker,source,sequence=0,generation=0;
+  let context,worker,source,sequence=0,generation=0,rate=1;
   const pending=new Map();
   function failWorker(){
     for(const entry of pending.values()){win.clearTimeout(entry.timer);entry.reject(Error('TTS_PIPER_LOAD_FAILED'));}pending.clear();
@@ -29,13 +29,14 @@ export function piperPlayer(win,workerUrl){
       return context.resume();
     },
     stop,
+    setRate(value){if([.75,1,1.25,1.5].includes(value)){rate=value;if(source?.playbackRate)source.playbackRate.value=rate;}},
     async play(text,onEnd,onError){
       stop();const token=generation;
       try{
         const wav=await synthesize(text);if(token!==generation)return;
         const decoded=await context.decodeAudioData(wav);if(token!==generation)return;
         if(context.state!=='running')throw Error('TTS_PLAY_FAILED');
-        const current=context.createBufferSource();source=current;current.buffer=decoded;current.connect(context.destination);
+        const current=context.createBufferSource();source=current;current.buffer=decoded;if(current.playbackRate)current.playbackRate.value=rate;current.connect(context.destination);
         current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;onEnd();};current.start();
       }catch(error){if(token===generation)onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
     },
