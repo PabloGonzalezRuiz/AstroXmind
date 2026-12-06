@@ -9,7 +9,7 @@ import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '..
 import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
 import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 import {readTreeReadingPlan,treeReadingRange} from '../src/lib/tree-reading-plan.mjs';
-import {diagnosticsFor,installDiagnostics} from '../src/lib/diagnostics.mjs';
+import {diagnosticsFor,installDiagnostics,sanitizeDiagnosticReport} from '../src/lib/diagnostics.mjs';
 import {installTreeTableReading} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
 import {piperPlayer} from '../examples/astro-component-lab/src/components/piper-player.mjs';
 
@@ -376,7 +376,7 @@ test('TT-06.4 XMind PMD root identity survives label, folding and render prefix;
  const dom=new JSDOM('<main data-eco-document-id="doc-test">'+renderTreeTableHtml(rows,'preview-')+'</main>');try{const root=dom.window.document.querySelector('main'),table=root.querySelector('astro-xmind-tree-table');assert.equal(table.dataset.ecoNativeRoot,'ref-xm-a123');assert.deepEqual(ecoTargetIdentity(root,table),{id:'doc-test#ref-xm-a123',persistent:true});table.querySelector('tbody').replaceChildren();assert.equal(ecoTargetIdentity(root,table).persistent,true);const copy=table.cloneNode(true);root.append(copy);assert.equal(ecoTargetIdentity(root,table).persistent,false);assert.notEqual(ecoTargetIdentity(root,table).id,ecoTargetIdentity(root,copy).id);}finally{dom.window.close();}
 });
 
-import {installDiagnostics,sanitizeDiagnosticReport} from '../src/lib/diagnostics.mjs';
+
 test('TT-06.5 loading dock, cancellation and correlated sanitized timings',async()=>{
  const dom=new JSDOM('<main></main>');try{const {window}=dom,frame=window.document.querySelector('main'),calls=[];const diag=installDiagnostics(window);const player={reportsPlayback:true,unlock:()=>Promise.resolve(),stop(){},play:(text,end,error,stage)=>calls.push({end,error,stage})};const cleanup=installEcoReading({label:'Test',allLabel:'Leer',plan:()=>[{key:'0',text:'PRIVATE SAMPLE'}],capture:()=>0,restore(){},reveal:()=>true},frame,undefined,player);const start=()=>frame.querySelector('[data-tree-read="all"]').click(),dock=frame.querySelector('.tree-eco-dock');start();assert.equal(dock.hidden,false);assert.equal(dock.dataset.ecoState,'loading');assert.equal(dock.querySelector('[data-eco-pause]').disabled,true);assert.equal(dock.querySelector('[data-eco-stop]').disabled,false);await Promise.resolve();calls[0].stage('model-load',123);calls[0].stage('audio-start');assert.equal(dock.dataset.ecoState,'reading');calls[0].error('TTS_PIPER_SYNTH_FAILED');assert.equal(dock.dataset.ecoState,'error');start();await Promise.resolve();dock.querySelector('[data-eco-stop]').click();calls[1].stage('audio-start');assert.equal(dock.hidden,true);const report=sanitizeDiagnosticReport(diag.report());assert.ok(report);assert.ok(report.events.some(e=>e.phase==='lectura.audio.model-load'&&e.durationMs===123&&e.session===1));assert.ok(report.events.some(e=>e.phase==='lectura.audio.session'&&e.outcome==='error'&&e.session===1));assert.ok(report.events.some(e=>e.phase==='lectura.audio.session'&&e.outcome==='cancelled'&&e.session===2));assert.doesNotMatch(JSON.stringify(report),/PRIVATE SAMPLE/);cleanup();}finally{dom.window.close();}
 });
