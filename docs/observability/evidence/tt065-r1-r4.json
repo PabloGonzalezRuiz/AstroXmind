@@ -16,9 +16,10 @@
     "USER_CANCELLED"
   ],
   "tests": [
-    "tests/component-catalog.test.mjs"
+    "tests/component-catalog.test.mjs",
+    "tests/wiki-editor.test.mjs"
   ],
   "inducedFailure": "Cancelación con presíntesis pendiente y callback tardío; destino sin título; selección liberada fuera del texto.",
-  "sanitizedResult": "Pruebas de estado estable, intervalo numérico, caché de un nodo, correspondencia de título y selección exacta sin exportar texto.",
+  "sanitizedResult": "Pruebas de estado estable, intervalo numérico, caché de un nodo, correspondencia de título y selección exacta sin exportar texto. Verificación compilada distingue solicitudes de síntesis de fuentes de audio iniciadas y restaura plegado.",
   "limitations": "Simulación DOM y WebAudio; no demuestra fluidez acústica, geometría real ni aceptación física. Agrupación lingüística pendiente."
 }
