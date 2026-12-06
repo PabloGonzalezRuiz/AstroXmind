@@ -2,8 +2,7 @@
   "files": [
     "examples/astro-component-lab/src/components/tree-table-reading.mjs",
     "examples/astro-component-lab/src/components/tree-table.css",
-    "examples/astro-component-lab/src/components/piper-player.mjs",
-    "tests/component-catalog.test.mjs"
+    "examples/astro-component-lab/src/components/piper-player.mjs"
   ],
   "phases": [
     "lectura.audio"
