@@ -79,3 +79,7 @@ Prueba física: los grupos heredaban foldMode=branch y ocultaban contenido comú
 
 ## TT-05 · Cambio de contrato 06-12-2026
 Pablo acepta los cinco casos del simulador V2. Plegado selectivo por presencia de celda de número, original o editorial; texto no numerado permanece. Lectura independiente. Se mantiene el plegado explícito de rama y el perfil clásico. Nueva especificación XMind pendiente: aceptar contadores nativos de entrada y materializarlos en salida; ambas procedencias como celdas físicas, editorial blanco sobre negro y original negro negrita transparente. No usar metadatos de procedencia adicionales. No certificar exportación ni Desktop por esta entrega de plegado.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+El contrato histórico anterior queda sustituido en lo relativo a columnas artificiales: ambas procedencias usan numeración nativa XMind, original marcada, editorial sin marcador; contador compartido y proyección de celda en wiki. Banco real arábigo reexportado: comparación previa satisfactoria (27 nodos, 5 originales, 6 editoriales, dos PATATA). Desktop final y formatos restantes no certificados.
