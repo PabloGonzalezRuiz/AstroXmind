@@ -423,3 +423,24 @@ test('TT-06.5-R6 click seek preserves active session, pause, controls and exclud
  dock.querySelector('[data-eco-pause]').click();click(cell(1));assert.equal(calls.length,2);assert.equal(dock.dataset.ecoState,'paused');assert.equal(cell(1).getAttribute('data-tree-reading-active'),'true');assert.equal(sleep.value,'5');dock.querySelector('[data-eco-pause]').click();await Promise.resolve();assert.equal(calls.at(-1).text,'Dos');assert.equal(captures,1);assert.equal(restores,0);assert.equal(rates.at(-1),.75);dock.querySelector('[data-eco-stop]').click();assert.equal(restores,1);assert.equal(sleep.value,'0');click(cell(0));assert.equal(calls.length,3);assert.ok(stops>=3);clean();
  }finally{dom.window.close();}
 });
+
+test('TT-06.5.11 classic and study selection spans partial cells, excludes editorial numbers and opens Eco menu',async()=>{
+ for(const profile of ['classic','study']) for(const numberingLayout of ['inline','separate']){
+  const model=buildTreeTableRows('<ul><li>1. Reinicio en uno [numberingOrigin=original; numbering=none]</li><li>Continúa desde dos [numbering=arabic]</li></ul>',{profile,numberingLayout,numbering:'siblings'});
+  const dom=new JSDOM(renderTreeTableHtml(model));try{
+   const {window}=dom,d=window.document,t=d.querySelector('astro-xmind-tree-table'),p=JSON.parse(t.getAttribute('data-tree-reading-plan'));
+   const cells=[...t.querySelectorAll('td[data-tree-key]')];
+   const labelNode=(cell,word)=>{const w=d.createTreeWalker(cell,4);while(w.nextNode())if(w.currentNode.data.includes(word))return w.currentNode;throw Error('missing label');};
+   const a=labelNode(cells[0],'Reinicio'),b=labelNode(cells[1],'Continúa'),range=d.createRange();
+   range.setStart(a,a.data.indexOf('Reinicio')+2);range.setEnd(b,b.data.indexOf('Continúa')+4);
+   assert.deepEqual(treeSelectionPlan(t,p,range).map(x=>x.text),['inicio en uno','Cont']);
+   assert.deepEqual(treeSelectionPlan(t,p,range,true).map(x=>x.text),['inicio en uno',p[1].text]);
+   const number=t.querySelector('[data-tree-number-origin="original"] .tree-number,.tree-number[data-tree-number-origin="original"]');
+   assert.ok(number);const nr=d.createRange();nr.selectNodeContents(number);assert.deepEqual(treeSelectionPlan(t,p,nr).map(x=>x.text),['1.']);
+   const editorial=t.querySelector('[data-tree-number-origin="editorial"]');assert.ok(editorial);nr.selectNodeContents(editorial);assert.deepEqual(treeSelectionPlan(t,p,nr),[]);
+   const spoken=[];t.captureReadingState=()=>({});t.restoreReadingState=()=>{};t.setReadingTarget=()=>{};t.revealNode=k=>t.querySelector('td[data-tree-key="'+k+'"]');
+   const clean=installTreeTableReading(t,t.querySelector('.tree-table-frame'),undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end)=>spoken.push({text,end})});
+   window.getSelection().addRange(range);cells[1].dispatchEvent(new window.MouseEvent('pointerup',{bubbles:true,button:0}));const menu=d.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);menu.querySelector('[data-eco-choice="selected"]').click();await Promise.resolve();assert.equal(spoken[0].text,'inicio en uno');spoken[0].end();assert.equal(spoken[1].text,'Cont');clean();
+  }finally{dom.window.close();}
+ }
+});

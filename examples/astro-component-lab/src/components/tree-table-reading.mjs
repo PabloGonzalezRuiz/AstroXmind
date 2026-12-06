@@ -10,13 +10,15 @@ export function treeSelectionPlan(table,plan,range,following=false){
   for(const cell of cells){
     const key=cell.dataset.treeKey??cell.dataset.treeNumberFor;
     if(!keys.has(key))continue;
-    const label=cell.dataset.treeKey===undefined?cell.querySelector('.tree-number'):cell.querySelector('.tree-label');
+    const label=cell.dataset.treeKey===undefined?cell.querySelector('.tree-number'):(cell.querySelector('.tree-label')??cell);
     const targets=cell.dataset.treeKey!==undefined?[...cell.querySelectorAll('.tree-number[data-tree-number-origin="original"]'),...(cell.dataset.treeReadable==='false'?[]:[label])]:[label];
     for(const target of targets.filter(Boolean)){
       const walker=doc.createTreeWalker(target,4);let selected='',hit=false;
       while(walker.nextNode()){
         const n=walker.currentNode;
         if(n.parentElement?.closest('[aria-hidden="true"],button,[data-reading-ignore]'))continue;
+        // In classic markup the label is the cell itself; numbers have their own target.
+        if(target===cell&&n.parentElement?.closest('.tree-number,.tree-fold-summary'))continue;
         if(range.intersectsNode(n)){
           const start=n===range.startContainer?range.startOffset:0,end=n===range.endContainer?range.endOffset:n.length;
           if(end>start){hit=true;selected+=n.data.slice(start,end);}
