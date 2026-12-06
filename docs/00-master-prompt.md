@@ -1,5 +1,31 @@
 # Prompt maestro de continuidad
 
+## Actualización operativa · TT-06.5 · aceptación R1–R6 en Windows Chrome · 2026-12-06
+
+Base funcional vigente: `ed78ac0bab03bc338043c6f5c8579ad346a772de`, PR #97 fusionado, revisión publicada comprobada `8545a96514f1c3608bfc2da8b4f927fca34113eb`. Pages #592 y #593 success; Build #797 y #798 success; CI #764 cancelado, CI #765 success. CI #763 y Build #796 del PR y ambos OBS-GATE success. La revisión posterior documental no introduce cambios funcionales.
+
+### Consolidación de las siete correcciones
+
+| Corrección | Windows Chrome | Evidencia |
+|---|---|---|
+| R1 estabilidad del reproductor | OK físico | #93 comentario 7465766502 |
+| R2 fluidez mediante presíntesis | OK físico | #93 comentario 7465798207 |
+| R3 títulos semánticos árbol/tabla | OK físico | #93 comentario 7465852800 |
+| R4 menú contextual de selección | OK físico | #93 comentario 7465867405 |
+| R4.1 exclusión de controles Eco | OK físico | #93 comentario 7465424457 |
+| R5.1 ritmo base de DaveFX al 80% nominal | OK físico | #93 comentario 7465759689 |
+| R6 salto directo a nodo durante lectura/pausa | OK físico | #93 comentario 7465759689 |
+
+Siete de siete correcciones aceptadas expresamente por Pablo en Windows Chrome, sin observaciones adicionales. R5 original 90% rechazado y sustituido por R5.1. No extrapolar a Safari iPhone ni Chrome Android; versiones exactas de navegador/SO no facilitadas. No convertir estas siete aceptaciones en 42/42 casos del banco formal. No cerrar TT-06.5 ni incidencia #93 globalmente. Agrupación lingüística padre-hijos permanece como mejora futura; ritmo al 80% queda como configuración base aceptada.
+
+### Continuación
+
+- Completar banco formal docs/46-tt065-aceptacion-fisica.md; asociar evidencias existentes sólo a casos efectivamente comprobados, sin inventar cobertura. Revalidar siete correcciones en iPhone Safari y Android Chrome cuando disponibles.
+- Verificar escenarios de selección parcial, numeración original/editorial, descriptores, plegado/restauración, documentos mixtos y fixture nativo, temporizador, cancelación, navegación y diagnóstico local saneado según banco. Registrar revisión, entorno, versión, resultado y evidencia. Si no existe fixture requerido, marcar BLOQUEADO y crear sintético sin alterar legislación.
+- Laboratorio: https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/
+- OBS-GATE transversal obligatorio. TT-07, Matrix/Tree, TEST01 y piloto pregunta-temario conservan sus puertas respectivas. No certificar aceptación física por CI.
+
+
 ## Actualización operativa · TT-06.5 R5.1 y R6 · 2026-12-06
 
 Base funcional vigente: `ed78ac0bab03bc338043c6f5c8579ad346a772de`, PR #97 fusionado, head `5388316c66b59adb11c75d49f085908e53db1e30`. CI #763 y Build #796 success, ambos OBS-GATE success y laboratorio independiente success. Tras fusión: CI #764 (47706613296) y Pages #592 (47706613288) en cola, Build #797 (47706613270) en ejecución en primera comprobación. Confirmar despliegue de esta revisión o sucesora antes de aceptación física.
