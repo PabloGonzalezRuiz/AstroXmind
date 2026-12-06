@@ -191,3 +191,7 @@ Auditado el 23-11-2026 sobre main `ce797d60`. [Evidencias](audits/2026-11-23-pro
 | DOC-002 | Arquitectura completa, historia, instalación y continuidad | Documentación integral publicada; conciliación de estado del 18-11 preparada en rama |
 
 No reasignar IDs de tareas antiguos. Catorce demos y referencias a nodos ya existen; los backlinks están publicados y la exportación HTML por rama está publicada y la biblioteca sigue pendiente. PR #4 de documentación antigua sigue abierto y no se fusiona por actualizar estos documentos.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Pendientes TT-05: aceptación Desktop; nombre editable de exportación XMind/PMD; certificación romana y alfabética; análisis de IDs de tema visual; cierre y paso a TT-06. No reasignar IDs existentes; conciliar con registro antes de crear otros.
