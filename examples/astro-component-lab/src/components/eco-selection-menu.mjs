@@ -5,8 +5,11 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
   menu.setAttribute('role','group');menu.setAttribute('aria-label','Opciones de lectura Eco');menu.setAttribute('data-reading-ignore','');
   menu.innerHTML='<button type="button" data-eco-choice="selected">Leer selección</button><button type="button" data-eco-choice="loop">Leer selección en bucle</button><button type="button" data-eco-choice="from">Leer desde aquí</button><button type="button" data-eco-choice="close">Cerrar</button>';
   frame.append(menu);
-  let snapshot=null;
-  const hide=()=>{menu.hidden=true;snapshot=null;};
+  const placeMenu=()=>{if(!frame.getClientRects().length)return;const host=doc.fullscreenElement?.contains(frame)?doc.fullscreenElement:frame.closest('.is-fullscreen')??doc.body??frame;if(menu.parentElement!==host)host.append(menu);};
+  doc.addEventListener('fullscreenchange',placeMenu);
+  let snapshot=null,timer=0;
+  const ownedSelection=()=>{const sel=win.getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return false;const range=sel.getRangeAt(0);const node=range.commonAncestorContainer;return root.contains(node)&&!(root.matches('astro-xmind-tree-table')===false&&(node.nodeType===1?node:node.parentElement)?.closest('astro-xmind-tree-table'));};
+  const hide=()=>{win.clearTimeout(timer);timer=0;menu.hidden=true;snapshot=null;};
   const capture=()=>{
     try{
       const selected=adapter.plan('selected'),following=adapter.plan('from');
@@ -14,8 +17,8 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     }catch{return null;}
   };
   const show=(event)=>{
-    const plans=capture();if(!plans){hide();return false;}
-    doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:menu}}));snapshot=plans;menu.hidden=false;
+    if(!ownedSelection())return false;const plans=capture();if(!plans){hide();return false;}
+    doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:menu}}));snapshot=plans;placeMenu();menu.hidden=false;
     const selection=win.getSelection(),range=selection?.rangeCount?selection.getRangeAt(0):null;
     const rect=range?.getBoundingClientRect?.();
     const x=event?.clientX||rect?.left||8,y=event?.clientY||rect?.bottom||8;
@@ -24,7 +27,7 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     return true;
   };
   const context=event=>{if(show(event)){event.preventDefault();event.stopPropagation();}};
-  const pointer=event=>{if(event.button===0&&!menu.contains(event.target)&&show(event))event.stopPropagation();};
+  const pointer=event=>{if(event.button!==0||menu.contains(event.target)||!ownedSelection())return;if(show(event))event.stopPropagation();win.clearTimeout(timer);timer=win.setTimeout(()=>{if(ownedSelection()&&menu.hidden)show(event);},0);};
   const key=event=>{
     if(event.key==='Escape'){hide();return;}
     if(event.key==='ContextMenu'||(event.shiftKey&&event.key==='F10')){if(show(event)){event.preventDefault();event.stopPropagation();menu.querySelector('button').focus();}}
@@ -39,6 +42,6 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     const saved=snapshot;hide();if(!saved||action==='close')return;
     start(action==='from'?'from':'selected',action==='from'?saved.following:saved.selected,action==='loop');
   });
-  root.addEventListener('contextmenu',context);root.addEventListener('pointerup',pointer);doc.addEventListener('keydown',key);doc.addEventListener('pointerdown',outside);doc.addEventListener('selectionchange',selectionChange);
-  return ()=>{doc.removeEventListener('astroxmind:eco-menu-open',other);root.removeEventListener('contextmenu',context);root.removeEventListener('pointerup',pointer);doc.removeEventListener('keydown',key);doc.removeEventListener('pointerdown',outside);doc.removeEventListener('selectionchange',selectionChange);hide();menu.remove();};
+  root.addEventListener('contextmenu',context);doc.addEventListener('pointerup',pointer);doc.addEventListener('keydown',key);doc.addEventListener('pointerdown',outside);doc.addEventListener('selectionchange',selectionChange);
+  return ()=>{doc.removeEventListener('astroxmind:eco-menu-open',other);root.removeEventListener('contextmenu',context);doc.removeEventListener('pointerup',pointer);doc.removeEventListener('fullscreenchange',placeMenu);doc.removeEventListener('keydown',key);doc.removeEventListener('pointerdown',outside);doc.removeEventListener('selectionchange',selectionChange);hide();menu.remove();};
 }
