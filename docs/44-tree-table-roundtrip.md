@@ -1,5 +1,14 @@
 # TT-05 — Ida y vuelta XMind / PMD / AstroXmind
 
+## Corte vigente TT-05 · 06-12-2026
+
+**TT-05 · Plegado por celda — ACEPTADO (06-12-2026).** Pablo confirma en la wiki publicada el anclaje y los cinco grupos: originales (3), editoriales (4), mixto (4), largo (20), sin numeración (0); quedan visibles las observaciones sin número y no hay botón en el grupo sin números. Replegado estable. Base funcional `a323e79c8ffcff824cb229ad1f72979b4853a836`: [CI #700](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182695), [Build #733](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182693), [Pages #550](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182717) correctos; 333/333, cero fallos. [Banco publicado](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#tt05-banco-plegado). La prueba móvil espera la alerta real de solapamiento con límite de 2 s, sin eliminar la aserción.
+
+**Contrato vigente:** en `foldMode=numbered` se pliega todo hijo con celda propia de numeración, sin importar procedencia ni formato; los hijos sin celda quedan visibles. No modificar plegado explícito de rama ni perfil clásico. La procedencia solo determina estilo y lectura: original negro negrita sobre transparente y legible; editorial blanco sobre negro y no legible. **TT-05 general sigue abierto:** siguiente, normalizar entrada/salida XMind: aceptar contadores automáticos nativos de entrada y materializar sus valores, formato y jerarquía; exportar ambas procedencias como celdas físicas editables, sin numeración automática de salida ni metadatos adicionales de procedencia; recuperar tipo por estilo en reimportación. Comprobar formatos alternativos y archivo guardado en Desktop, identidad, texto, estilos, recursos y jerarquía. No certificar esta normalización hasta pruebas reales; no repetir la aceptación de plegado. TT-06 lectura real después del cierre y autorización; OBS-GATE transversal, telemetría remota aplazada.
+
+Los apartados anteriores se conservan como historial cuando discrepan de este corte.
+
+
 ## Estado vigente y siguiente actuación · 06-12-2026
 
 Interfaz local entregada y primeras exportaciones editadas abiertas correctamente en Desktop según aceptación del usuario. No repetir las comprobaciones ya acreditadas; queda ampliar el cotejo de archivos editados, reimportación y patrones nativos alternativos. Verificar conservación de identidad, texto, numeración estructural separada, marcadores y estilos; registrar fallos mediante el colector local y añadir regresiones conforme a OBS-GATE. La aceptación de todos los formatos no está certificada. Telemetría remota y beta pública aplazadas, no bloqueantes. Tras cierre del alcance TT-05 y autorización expresa, TT-06 lectura real y TT-07 navegación. Consultar [orden vigente](03-roadmap.md) y ofrecer botón de activación del siguiente paso al usuario.
@@ -60,7 +69,7 @@ CI, Wiki Build y Pages del commit 3f312c8f correctos. Preparada aceptación visu
 
 ## Corrección de plegado selectivo TT-05
 
-Prueba física: los grupos heredaban foldMode=branch y ocultaban contenido común. Se explicita foldMode=numbered en cada grupo; los prefijos originales conservan su representación y lectura, pero no son objetivos de plegado editorial. Regresión del modelo y del cliente compilado para los cuatro grupos, subárboles mixtos y reapertura. Pendiente CI y nueva aceptación física.
+Prueba física: los grupos heredaban foldMode=branch y ocultaban contenido común. Se explicita foldMode=numbered en cada grupo; los prefijos originales conservan su representación y lectura, pero en aquel contrato histórico no eran objetivos de plegado (sustituido por el criterio vigente de celda propia). Regresión del modelo y del cliente compilado para los cuatro grupos, subárboles mixtos y reapertura. Pendiente CI y nueva aceptación física.
 
 
 ## TT-05 · Cambio de contrato 06-12-2026
