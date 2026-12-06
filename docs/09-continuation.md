@@ -1,5 +1,15 @@
 # Reanudar AstroXmind
 
+## Preparación independiente TT-06 · Work
+
+La proyección semántica de TreeTable se conserva en `data-tree-reading-plan` por instancia, derivada del modelo compartido SSR/editor. `readTreeReadingPlan` valida formato, orden y claves locales; no depende del DOM visible ni pierde nodos retirados temporalmente al plegar. `treeReadingRange` permite rango inclusivo de nodos y continuación. Prueba de catálogo 19/19: original con número, editorial sin número, descriptor omitido, vista plegada/detach y rechazo saneado `TTS_TREE_PLAN_INVALID`. Esta preparación no activa voz, selección parcial, resaltado ni reproducción móvil; no declara TT-06 cerrada. La integración real deberá aprovechar `captureReadingState`, `setReadingTarget`, `revealNode`, `restoreReadingState` del cliente y probar cancelación, bucle y restauración. Mantener el comportamiento de Aurora y sus marcas de Piper.
+
+## Corte Work · TT-05 · 06-12-2026
+
+Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.
+
+Guardar como: implementado para XMind y PMD, nombre editable, extensión fija, descarga explícita, validación de nombres y cancelación que conserva edición. Check local y 5/5 pruebas TT-05 sobre bundle/página compilados correctos. OBS-GATE: `DOWNLOAD_NAME_INVALID` y `USER_CANCELLED`, sin guardar nombres. Pendiente comprobar CI/Pages y aceptación Desktop/navegador; no confundir solicitud de descarga con guardado físico. Formatos nativos no arábigos requieren muestra auténtica antes de afirmar mapeos. TT-06 se prepara en lo independiente de la aceptación de TT-05; no declarar cierre anticipado.
+
 ## TT-05 · Numeración nativa y marcador gris · 06-12-2026
 
 Contrato vigente, sustituye la propuesta de celdas físicas en XMind: numeración automática nativa para ambas procedencias; punto gris v0.5 distingue original legible de editorial no legible. Wiki mantiene celdas independientes y plegado aceptado. Núcleo cdd25c0 con CI verde; puente actualizado para contador compartido y edición sin duplicar número. Banco Desktop original inspeccionado: 5 originales, 6 editoriales, CRC correcto, marcador SHA-256 verificado. Banco reducido reproducible añadido a CI, sin publicar archivo íntegro ni identificadores privados. Pruebas de esta integración y apertura Desktop del resultado pendientes; formatos nativos no arábigos pendientes. TT-05 no cerrado.

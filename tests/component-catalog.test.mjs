@@ -8,12 +8,32 @@ import schema from '../examples/astro-component-lab/src/catalog/components.schem
 import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
 import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
+import {readTreeReadingPlan,treeReadingRange} from '../src/lib/tree-reading-plan.mjs';
+import {diagnosticsFor} from '../src/lib/diagnostics.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
 const read = path => readFileSync(new URL(path, root), 'utf8');
 const rows = (html, props) => buildTreeTableRows(html, props).flat();
 const single = label => `<ul><li>${label}</li></ul>`;
+
+test('TT-06 preparation: semantic plan survives detached cells, scopes keys and diagnoses invalid input',()=>{
+  const model=buildTreeTableRows('<ul><li>Rama<ul><li>1. Original &amp; texto [numberingOrigin=original; numbering=none]</li><li>Editorial [numbering=arabic]</li><li>Descripción [role=descriptor]</li><li>Observación</li></ul></li></ul>',{profile:'study',numbering:'path'});
+  const dom=new JSDOM(renderTreeTableHtml(model)+renderTreeTableHtml(model));
+  try{
+    const [table,other]=dom.window.document.querySelectorAll('astro-xmind-tree-table');
+    const plan=readTreeReadingPlan(table);assert.deepEqual(plan,treeReadingSegments(model));
+    assert.deepEqual(plan.map(s=>s.text),['Rama','1. Original & texto','Editorial','Observación']);
+    table.querySelector('tbody').replaceChildren();assert.deepEqual(readTreeReadingPlan(table),plan);
+    assert.deepEqual(treeReadingRange(plan,plan[1].key,plan[2].key).map(s=>s.text),['1. Original & texto','Editorial']);
+    assert.deepEqual(treeReadingRange(plan,plan[2].key,plan[2].key,true).map(s=>s.text),['Editorial','Observación']);
+    assert.deepEqual(treeReadingRange(plan,'missing'),[]);
+    other.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'1',text:'PRIVATE'},{key:'1',text:'PRIVATE'}]));
+    assert.throws(()=>readTreeReadingPlan(other),/TTS_TREE_PLAN_INVALID/);
+    const report=diagnosticsFor(dom.window).report();assert.ok(report.events.some(e=>e.phase==='lectura.audio'&&e.code==='TTS_TREE_PLAN_INVALID'));assert.doesNotMatch(JSON.stringify(report),/PRIVATE/);
+    assert.deepEqual(readTreeReadingPlan(table),plan);
+  }finally{dom.window.close();}
+});
 
 test('TT05: the explicit bound reference survives a missing annotation separator',()=>{
   const bound=rows(single('PATATA[numbering=none; id=ref-xm-abc]'))[0];

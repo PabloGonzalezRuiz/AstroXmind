@@ -1,0 +1,9 @@
+{
+  "files": ["src/pages/xmind.astro", "src/lib/tt05-workspace.mjs", "src/lib/diagnostics.mjs"],
+  "phases": ["xmind.download"],
+  "codes": ["DOWNLOAD_NAME_INVALID", "USER_CANCELLED"],
+  "tests": ["tests/tt05-workspace.test.mjs"],
+  "inducedFailure": "Introducir un nombre que contiene una barra y solicitar guardado.",
+  "sanitizedResult": "Código estable sin incluir el nombre privado; cancelar conserva la edición.",
+  "limitations": "El navegador gestiona el destino y confirma la descarga; no podemos certificar que haya guardado el archivo físicamente."
+}

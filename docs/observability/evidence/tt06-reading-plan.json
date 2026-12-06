@@ -1,0 +1,9 @@
+{
+  "files": ["examples/astro-component-lab/src/components/tree-table-model.ts", "src/lib/tree-reading-plan.mjs", "src/lib/diagnostics.mjs"],
+  "phases": ["lectura.audio"],
+  "codes": ["TTS_TREE_PLAN_INVALID"],
+  "tests": ["tests/component-catalog.test.mjs"],
+  "inducedFailure": "Introducir dos segmentos con la misma clave local en el plan de una tabla.",
+  "sanitizedResult": "Se emite el código fijo de plan inválido sin registrar el texto ni la clave.",
+  "limitations": "Plan semántico preparatorio, no reproduce voz ni acredita selección parcial, resaltado o recepción física."
+}
