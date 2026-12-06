@@ -1,5 +1,15 @@
 # Reanudar AstroXmind
 
+## Corte canónico · TT-06.5 / Eco · 06-12-2026
+
+Este corte prevalece sobre todos los cortes históricos posteriores. Base funcional integrada: [9dc82be](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/9dc82be8ac3fd483d25d4a9a5535a4330ace4848), PR #92 fusionado tras CI #747 y Build #780 correctos, OBS-GATE correcto en ambos. PR #91 (sincronización y lectura mixta) publicado con Pages #583 correcto. Postfusión #92: AstroXmind · CI #748: in_progress; Wiki · Build #781: in_progress; Wiki · Deploy GitHub Pages #584: in_progress. Verificar Pages de revisión vigente antes de probar.
+
+- TT-06.1–2: controlador Eco compartido, Piper DaveFX local, selección exacta intranodo, menú contextual y bucle; TT-06.3: árbol lateral de página abierta con acciones por apartado/tabla; TT-06.4: jerarquía, resaltado sincronizado, lectura mixta Markdown–TreeTable y restauración. Integración automatizada, no aceptación física.
+- TT-06.4 identidad: documentId y raíz única ref-xm proyectada al contenedor desde modelo PMD; prefijos/plegado no modifican referencia; duplicados ambiguos, tablas sin raíz única y objetivos sin identidad canónica quedan locales. No generar ni modificar IDs nativos unilateralmente.
+- TT-06.5: banco de 42 casos en [docs/46-tt065-aceptacion-fisica.md](46-tt065-aceptacion-fisica.md) (desde AGENTS.md usar ruta docs/46-tt065-aceptacion-fisica.md). Estado NO EJECUTADO. Chrome Windows, Safari iPhone y Chrome Android, con evidencias por dispositivo y SHA. Si falta fixture mixto o nativo, preparar fixture sintético conforme a navegación, no alterar legislación.
+- Mantener OBS-GATE obligatorio, diagnósticos saneados, sin transporte remoto ni datos privados. Aurora intacta. TT-05 arábiga aceptada en alcance piloto; formatos alternativos y guardado Desktop pendientes; TT-03.8/04 aceptadas. No certificar reproducción en segundo plano.
+- Cola vigente: confirmar Pages; ejecutar TT-06.5 por lotes, corregir defectos con pruebas; ampliar selección parcial mixta y casos de identidad sin raíz según contrato; TT-07 navegación continua entre documentos y adaptadores Matrix/Tree; TEST-01 reutilización Aurora con separación de datos y dependencias EXAM/LINK; retomar circuito pregunta-temario, COVER-01 y backlog; DIST al final. Autorización vigente para trabajo automatizable tras pruebas, sin simular aceptación física.
+
 ## TT-06.4 · Identidad nativa XMind/PMD · candidato
 
 PR #91 fusionado en bcd29d2 tras CI #745, Build #778 y OBS-GATE correctos. Candidato siguiente: propagar documentId canónico y raíz única ref-xm desde el modelo al contenedor TreeTable; conservar identidad aunque el DOM se pliegue o use prefijos de vista previa. Copias ambiguas y objetivos sin ancla nativa quedan locales. No modificar IDs nativos ni formato PMD. Pendiente CI, Pages y prueba física; no afirmar persistencia para tablas sin raíz única.

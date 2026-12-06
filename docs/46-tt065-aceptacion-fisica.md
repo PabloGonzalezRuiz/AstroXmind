@@ -1,0 +1,72 @@
+# TT-06.5 · Banco de aceptación física Eco
+
+Estado: preparado, NO ejecutado. Fecha: 06-12-2026. Base funcional: 9dc82be8ac3fd483d25d4a9a5535a4330ace4848. Antes de empezar confirmar Pages de esta revisión o sucesora y anotar SHA, navegador/versión, sistema/versión, dispositivo, orientación y fecha. No usar datos privados ni guardar cambios de producción. Cada caso se registra por dispositivo con OK / FAIL / BLOQUEADO / NO APLICA, evidencia saneada y pasos reproducibles. Ninguna prueba automatizada equivale a aceptación física.
+
+## Entornos y URLs
+
+- W: Windows, Chrome actualizado, ratón y teclado. I: iPhone, Safari, táctil. A: Android, Chrome, táctil. Ejecutar todos salvo aquellos expresamente limitados.
+- T: https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/ (Resultado, ejemplo editable, perfil estudio, banco de numeración y plegado).
+- M: https://pablogonzalezruiz.github.io/AstroXmind/fuentes/legislacion/000_constitucion-1978/1830-articulo-159/ (Markdown legal; no presupone elaboración TreeTable).
+- X: documento de Fuentes que contenga realmente Markdown y TreeTable visibles. Si no existe publicado, marcar BLOQUEADO y crear fixture MDX sintético bajo el procedimiento de navegación; no inventar URL ni alterar legislación.
+- E: vista previa de editor del laboratorio T, sin guardar.
+- N: documento con raíz nativa ref-xm, o fixture sintético si no existe publicado. No confundir referencias HTML ordinarias con identidad nativa.
+- Control Aurora: página previamente utilizada por Pablo, no modificar datos ni audio histórico. Si no está accesible, marcar BLOQUEADO.
+
+## Casos
+
+| ID | Entorno/página | Acción | Resultado esperado |
+|---|---|---|---|
+| 01 | W I A / T | Primera lectura con caché fría | DaveFX local, progreso visible o fallo diagnosticado; sin voz del navegador |
+| 02 | W I A / T | Segunda lectura con caché caliente | Reutilización sin recargar página; anotar tiempos medidos sin umbral inventado |
+| 03 | W I A / T | Leer tabla completa | Orden semántico correcto; un único audio |
+| 04 | W I A / T | Leer contador original | Se pronuncia si pertenece al texto original |
+| 05 | W I A / T | Leer contador editorial | No se pronuncia; seleccionar solo el contador no reproduce contenido ajeno |
+| 06 | W I A / T | Leer descriptor no legible | Se omite, incluidos rótulos visuales |
+| 07 | W I A / T | Plegar rama y leer tabla | Revela nodos necesarios; restaura plegado al finalizar |
+| 08 | W I A / T | Detener en nodo antes plegado | Restaura plegado y elimina resaltado |
+| 09 | W I A / T | Seleccionar palabra dentro de celda | Audio exclusivo de la palabra seleccionada |
+| 10 | W I A / T | Seleccionar dentro de texto con énfasis/enlace | Límites exactos y sin controles |
+| 11 | W I A / T | Selección entre dos celdas, con número original y editorial | Extremos parciales, orden semántico; no lee editorial |
+| 12 | W I A / T | Seleccionar desde mitad de frase y Leer desde aquí | Comienza en el carácter seleccionado y sigue hasta final |
+| 13 | W I A / T | Leer selección en bucle y detener tras dos repeticiones | Exactamente la selección cada vez, sin audio residual |
+| 14 | W / T M | Botón derecho sobre selección | Menú Eco; selección no perdida al pulsar acción |
+| 15 | W / T M | Mayús+F10, Tab, Enter y Escape | Acceso al menú, foco usable, cierre sin audio involuntario |
+| 16 | I A / T M | Selección táctil, ajustar asas, elegir acción | Rango correcto; menú nativo no impide uso de Eco |
+| 17 | W I A / M | Leer documento | Orden de párrafos/listas sin leer controles ni procedencia |
+| 18 | W I A / M | Leer selección parcial y desde selección | Coincide con texto marcado |
+| 19 | W I A / X | Leer documento mixto | Prosa, tabla, prosa; ninguna celda duplicada |
+| 20 | W I A / X | Leer apartado con tabla y subapartados | Incluye descendientes, no siguiente apartado hermano |
+| 21 | W I A / X | Iniciar lectura desde tabla del árbol lateral | Solo esa tabla; nodo activo sincronizado |
+| 22 | W I A / M X | Avanzar entre encabezados | Apartado activo correcto y scroll lateral no mueve ventana por sí solo |
+| 23 | W I A / T M | Pausa y reanudar | Detiene audio; reanuda desde comienzo del segmento, sin duplicar sesiones |
+| 24 | W I A / T M | Anterior/siguiente, también en pausa | Segmento correcto y resaltado coherente |
+| 25 | W I A / T M | Cambiar velocidad | Voz a velocidad elegida sin segunda sesión |
+| 26 | W I A / T M | Desactivar y reactivar seguimiento | No fuerza scroll mientras desactivado; resaltado sigue |
+| 27 | W I A / T | Pantalla completa, girar dispositivo, salir | Dock usable, texto no tapado, plegado conservado |
+| 28 | W I A / T M | Temporizador 5 minutos | Detención al vencimiento, limpia sesión; anotar suspensión del navegador |
+| 29 | W I A / T X | Iniciar otra tabla durante lectura | Cancela sesión anterior, restaura estado y resalta nueva |
+| 30 | W I A / X | Detener durante tabla mixta | Restaura todas las tablas visitadas, limpia árbol y texto |
+| 31 | W I A / T M | Recarga/navegar a otra página durante audio | No queda audio huérfano; sin prometer continuidad entre documentos |
+| 32 | W I A / T M | Cambiar pestaña/app y volver | Registrar si continúa, pausa o se interrumpe; no certificar segundo plano |
+| 33 | I A / T M | Bloquear pantalla y desbloquear | Registrar comportamiento real y capacidad de recuperación |
+| 34 | W I A / T M | Interrupción del audio por otro medio/llamada simulada segura | Registrar recuperación; no doble audio |
+| 35 | W I A / T | Fallo de carga: sin conexión antes de primera carga (perfil de prueba) | Mensaje saneado, sin bloqueo permanente; reintento tras recuperar conexión |
+| 36 | W / E | Editar y plegar vista previa sin guardar; leer | No altera publicado; estado de lectura local |
+| 37 | W I A / N | Plegar/desplegar y cambiar vista | Identidad raíz estable si existe referencia única; no cambia con prefijo de vista |
+| 38 | W / N | Copia de tabla con identidad duplicada, solo fixture local | No declara ambas persistentemente identificadas |
+| 39 | W I A / T M | Fallo/parada y abrir diagnóstico local | Código estable sin texto leído, token, URL privada ni identificador personal |
+| 40 | W I A / Aurora | Comprobar reproducción histórica y menú propio | Sin regresión ni modificaciones de datos |
+| 41 | W I A / X | Selección parcial que atraviesa Markdown y tabla | Exploratoria; registrar limitación actual, no dar por soportada |
+| 42 | W I A / N | Tabla sin raíz única/ref-xm | Fallback explícitamente local, no persistencia falsa |
+
+## Criterios de cierre
+
+Obligatorios: 01–31, 35–40 cuando aplicables, con evidencia de los tres entornos; cualquier fallo de audio doble, lectura editorial/descriptiva, pérdida de selección, restauración, privacidad, navegación o resaltado bloquea el cierre de la capacidad afectada. Casos 32–34 y 41 exploratorios: documentar resultado y limitaciones, no prometer continuidad en segundo plano ni selección mixta exacta. Caso 42 verifica degradación deliberada; no exige inventar IDs. No cerrar TT-06.5 si falta un entorno o fixture necesario. TT-07, Matrix/Tree y navegación entre páginas tienen sus propias puertas.
+
+## Registro de ejecución (copiar por entorno)
+
+| ID | Dispositivo/navegador | SHA | Estado | Observado / esperado | Evidencia saneada / código |
+|---|---|---|---|---|---|
+| 01 | | | NO EJECUTADO | | |
+
+Pablo puede informar por lotes, p. ej. W 01–08 OK; W 09 FAIL: lee frase completa. No incluir contenido privado ni credenciales. Registrar defecto, prioridad, reproducción, revisión correctora y revalidación; no sustituir resultados físicos con CI.
