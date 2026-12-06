@@ -1,5 +1,17 @@
 # Hoja de ruta
 
+## OBS-01 — Observabilidad y diagnóstico transversal · prioridad inmediata · 06-12-2026
+
+Requisito de Pablo: todas las fases actuales y futuras de AstroXmind deben permitir al asistente identificar y diagnosticar errores sin depender de capturas ni de que el usuario abra F12. Aceptación manual inicial TT-05 UI: Pablo confirma exportación «patata dos» y una segunda edición abierta correctamente en Desktop; falta ampliar el cotejo y enumeraciones nativas. La observabilidad se incorpora como siguiente trabajo prioritario, no declara el cierre general TT-05.
+
+- OBS-01.1: inventario de operaciones y contrato común de eventos (versión/commit de AstroXmind y núcleo TS, componente, fase, código estable, severidad, ID de correlación efímero, estado, duración, causa saneada y pasos reproducibles). Cubrir importación, validación, parser PMD/MDX, codecs XMind/ZIP, TreeTable/Matrix/Tree, edición, exportación, render, TTS, navegación, sincronización Git y flujos CI/build/deploy. Distinguir error esperado, excepción inesperada, advertencia y operación exitosa; capturar también errores gestionados que nunca llegan a consola.
+- OBS-01.2: colector local compartido con almacenamiento acotado y botón de copiar/descargar informe; correlacionar fases e incluir versión exacta. La consola no es requisito para el usuario.
+- OBS-01.3: evaluar transporte opcional a un almacén privado accesible por el asistente; consentimiento explícito, destino autenticado, minimización, saneamiento por lista permitida, retención y revocación. Nada de mapas, títulos, texto legal/privado, archivos, tokens, rutas locales completas ni identificadores originales. El editor seguirá funcionando sin red; si el envío falla, conservar diagnóstico local. No habilitar envío ni contratar servicios antes de acordar el destino y la política.
+- OBS-01.4: pruebas sintéticas por fase, reproducción del rechazo TT05_ASTRO_IDENTITY, verificación de privacidad y del informe, consulta de registros por correlación y pruebas de regresión. Documentar cómo investigar cualquier incidencia.
+- Puerta de calidad permanente: toda funcionalidad nueva o modificada debe declarar sus fases, emitir diagnóstico estructurado en sus fallos, aportar prueba de error y demostrar que su diagnóstico es interpretable y no filtra datos privados. Añadir comprobaciones de CI cuando exista la infraestructura. No cerrar OBS-01 hasta verificar end-to-end con el usuario.
+
+Mejora relacionada de UX pendiente: diálogo «Guardar como» con nombre sugerido modificable antes de descarga.
+
 ## TT-05 · interfaz local entregada · 06-12-2026
 
 Importación/exportación integrada en `/xmind/`, editor de prácticas, selección de tabla, PMD y XMind descargables, original privado en memoria. Núcleo TS fijado; prueba real V2 y bundle automatizado. Pendiente aceptación manual de Pablo y mapeo de patrones automáticos alternativos. No iniciar TT-06 sin autorización.
