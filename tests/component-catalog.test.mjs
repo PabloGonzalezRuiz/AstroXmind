@@ -425,8 +425,8 @@ test('TT-06.5-R6 click seek preserves active session, pause, controls and exclud
 });
 
 test('TT-06.5.11 classic and study selection spans partial cells, excludes editorial numbers and opens Eco menu',async()=>{
- for(const profile of ['classic','study']){
-  const model=buildTreeTableRows('<ul><li>1. Reinicio en uno [numberingOrigin=original; numbering=none]</li><li>Continúa desde dos [numbering=arabic]</li></ul>',{profile});
+ for(const profile of ['classic','study']) for(const numberingLayout of ['inline','separate']){
+  const model=buildTreeTableRows('<ul><li>1. Reinicio en uno [numberingOrigin=original; numbering=none]</li><li>Continúa desde dos [numbering=arabic]</li></ul>',{profile,numberingLayout,numbering:'siblings'});
   const dom=new JSDOM(renderTreeTableHtml(model));try{
    const {window}=dom,d=window.document,t=d.querySelector('astro-xmind-tree-table'),p=JSON.parse(t.getAttribute('data-tree-reading-plan'));
    const cells=[...t.querySelectorAll('td[data-tree-key]')];
