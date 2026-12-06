@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-05 UI · diagnóstico de descarga · 06-12-2026
+
+Prueba de enlace real con bundle y página compilada: simular supresión de clic, verificar Blob del tamaño correcto, enlace visible y persistente, consola local de reconstrucción, revocación al editar. El mensaje «preparada» confirma bytes disponibles, no garantiza que el navegador haya guardado el archivo. Captura de Pablo solo muestra 404 favicon; no certifica que se completara la conversión. Favicon añadido; falta aceptación manual.
+
 ## TT05-UI-IDENTITY · 06-12-2026
 
 MDX privado del usuario: 50 nodos/50 referencias reconocidas tras corregir lectura de anotación adyacente; título PATATA intacto. Prueba UI del bundle validó selección/reemplazo de texto sin perder ID, preservación de prefijo original, ausencia de espacio tolerada, y rechazo explícito de ID realmente ausente. Publicación/aceptación pendientes.

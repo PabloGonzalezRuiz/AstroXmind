@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-05 UI · diagnóstico de descarga · 06-12-2026
+
+Pablo informa que no observa la descarga; captura F12 muestra solo 404 de favicon. Antes los errores se capturaban y se mostraban en estado, no en consola. Se añade trazado local `[TT05]` (lectura, proyección, validación, reconstrucción y solicitud de descarga) y enlace Blob real visible, conservado hasta nueva operación/edición, con descarga automática opcional. No registrar ni enviar mapas. Si el navegador bloquea el clic automático, pulsar enlace manual. Favicon incorporado. Pendiente aceptación manual; pedir original y MDX más reciente si la reconstrucción es rechazada.
+
 ## TT-05 UI · corrección de anotación adyacente · 06-12-2026
 
 Pablo reporta TT05_ASTRO_IDENTITY al exportar. MDX recibido conserva los 50 IDs, pero la primera cabecera contiene `PATATA[numbering=…]` sin espacio separador. El modelo no reconocía la anotación. Corrección: admitir anotación final adyacente únicamente con `id=ref-xm-…` explícito, sin inferir identidades; selección de título en editor vinculado excluye lista, prefijo original y anotación. Nueva regresión con bundle real; MDX privado recibido reproyecta 50/50 referencias. Si falta realmente ID, indicar referencia esperada; no restaurar por posición. Repetir prueba de usuario y no cerrar TT-05 general hasta aceptación.

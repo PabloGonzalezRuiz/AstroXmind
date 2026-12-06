@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## TT05-UI-DOWNLOAD · 06-12-2026
+
+Descarga no observada por Pablo; consola solo 404 favicon. No se diagnostica causa definitiva: el antiguo capturador no registraba errores en consola y el enlace temporal se revocaba pronto. Mantener enlace visible y trazado local; comprobar si se genera archivo o se rechaza edición. No recargar una edición sin descargar MDX. No subir originales privados.
+
 ## TT05-UI-IDENTITY · 06-12-2026
 
 Incidencia reproducida a partir del MDX privado aportado: el espacio antes de `[numbering=…; id=ref-xm-…]` se eliminó al editar. La referencia literal seguía presente pero el parser no la reconocía. Se admite solo para anotación final vinculada con referencia explícita, no se asigna por posición. En modo vinculado seleccionar contenido sin identidad ni prefijo original. Pendiente aceptación de la corrección en navegador.
