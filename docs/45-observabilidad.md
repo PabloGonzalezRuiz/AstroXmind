@@ -46,6 +46,12 @@ Decisión aprobada por Pablo González Ruiz: toda la infraestructura de observab
 - Mantener consentimiento, saneamiento, límites, retención y eliminación verificable; no activar recogida remota antes de probar el circuito y aprobar la política. Si no puede garantizarse la eliminación del historial Git, evitar almacenar informes individuales como commits y evaluar artefactos privados con caducidad.
 - OBS-01.3.3: decisión adoptada. OBS-01.3.4: pendiente diseñar y configurar almacenamiento y canal autorizado exclusivamente en GitHub. OBS-01.3.5/6: comprobar acceso y circuito integral con informes sintéticos. OBS-GATE sigue siendo obligatorio.
 
+## Prioridad de desarrollo y aplazamiento de telemetría (2026-12-06)
+
+Decisión de Pablo: la prioridad es detectar, reproducir y corregir errores propios durante el desarrollo, pruebas y despliegue. OBS-01.1, OBS-01.2, OBS-01.4 y OBS-GATE constituyen el alcance prioritario; mantener su instrumentación y regresiones en cada nueva funcionalidad. El núcleo local y CI están operativos según las validaciones previas, sin certificar cobertura exhaustiva: quedan pruebas físicas y fronteras no instrumentadas. Completar las comprobaciones pertinentes de TT-05 y continuar TT-06 sin esperar infraestructura remota.
+
+OBS-01.3 (resto de subfases) y OBS-01.5 (beta pública, almacén privado y panel remoto) quedan aplazadas, opcionales y no bloqueantes hasta decisión expresa de retomarlas. Mantener el prototipo desactivado, sin crear almacenes ni recoger datos reales. La restricción GitHub exclusivamente permanece vigente.
+
 ## Puerta de calidad permanente (OBS-GATE)
 
 Toda modificación funcional debe identificar fase y código estable, registrar sus fallos gestionados y distinguir rechazo esperado, error inesperado, advertencia y éxito cuando proceda. El PR especifica (1) fase, (2) error inducido, (3) resultado de informe saneado, (4) regresión, (5) qué no puede detectar. Usar `diagnosticsFor` y `reportFailure` en fronteras de UI; ampliar catálogo cerrado y tests si se precisa otra fase. No usar texto de usuario como código. `npm run check` incluye pruebas de contrato y privacidad. El informe CI es metadato de pasos, no logs. No declarar OBS-01 cerrado por mera instrumentación parcial.
