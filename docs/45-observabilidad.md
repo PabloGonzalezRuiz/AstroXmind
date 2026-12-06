@@ -57,3 +57,7 @@ Cada cambio funcional requiere un JSON nuevo o modificado en `docs/observability
 ## OBS-01.4 — Regresiones inducidas (primera ampliación)
 
 Pruebas de errores runtime, fronteras gestionadas mediante reportFailure, geometría, informes manipulados, cancelación, TT05 identidad y correlación, límite de tamaño, fallo de carga de núcleo y lectura de archivo. Nuevos códigos CORE_LOAD_FAILED y FILE_READ_FAILED; no conservan mensajes privados. Las pruebas de fronteras genéricas verifican el colector, no certifican cada componente real. Pendientes: Matrix/Tree, navegación y TTS físicos, persistencia real GitHub, arranque previo al colector y validación remota. No se activa transporte.
+
+## OBS-01.4 — Fronteras específicas (segunda ampliación)
+
+Regresiones de Matrix (invariantes del adaptador SSR, código en error de build), marcas de TTS (orden, solapamiento y correspondencia), navegación real en DOM simulado y respuestas GitHub simuladas (401/403/409/422/500 y red). StudyReader registra fallos de reproducción recurrente; bootstrap registra código fijo una vez instalado el colector. No se ha implementado Tree gráfico; no se puede certificar. Pendiente navegador físico (Safari/Android), audio real, guardado real autorizado y fallo anterior a carga del módulo (sin colector no hay registro); no declarar cobertura integral absoluta. No activar transporte.

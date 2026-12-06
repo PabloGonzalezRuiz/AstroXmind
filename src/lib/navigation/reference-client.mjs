@@ -1,3 +1,4 @@
+import {reportFailure} from '../diagnostics.mjs';
 const targetPattern = /^ref-[a-z][a-z0-9-]*$/;
 
 /** Reveal only a requested stable target; normal heading links retain native behaviour. */
@@ -38,15 +39,19 @@ export function installReferenceNavigation(document, { skipInitial = false } = {
   const followHash = async () => {
     const current = ++request;
     let id;
-    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { reportFailure(window,'navigation.reference','REFERENCE_HASH_INVALID','expected'); return; }
+    if (!targetPattern.test(id)) return;
+    try {
     const target = await revealReferenceTarget(document, id);
-    if (!target || current !== request) return;
+    if (current !== request) return;
+    if (!target) { reportFailure(window,'navigation.reference','REFERENCE_TARGET_MISSING','expected'); return; }
     highlighted?.classList.remove('reference-destination');
     highlighted = target;
     target.classList.add('reference-destination');
     if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
     target.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
     target.focus({ preventScroll: true });
+    } catch { if(current===request) reportFailure(window,'navigation.scroll','REFERENCE_SCROLL_FAILED'); }
   };
   window.addEventListener('hashchange', followHash);
   document.addEventListener('click', event => {

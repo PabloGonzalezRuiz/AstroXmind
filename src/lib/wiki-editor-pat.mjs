@@ -169,7 +169,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
     result.hidden = true;
     message('Guardando la página en GitHub…');
     const response = await request(contents, 'PUT', { branch, sha: previous, message: `Editar ${path.split('/').at(-1)} desde AstroXmind [${revision}]`, content: encode(window, markdown) });
-    if (response.status === 409 || response.status === 422) throw Error('La revisión cambió o GitHub rechazó el guardado. Recupera la revisión antes de reintentar.');
+    if (response.status === 409 || response.status === 422) throw Error('GITHUB_CONFLICT: La revisión cambió o GitHub rechazó el guardado. Recupera la revisión antes de reintentar.');
     if (!response.ok) throw Error('No se pudo confirmar el guardado. Recupera la revisión antes de reintentar.');
     const data = await response.json();
     if (!/^[a-f0-9]{40}$/.test(data.content?.sha) || !/^[a-f0-9]{40}$/.test(data.commit?.sha)) throw Error('No se pudo verificar el commit. Recupera la revisión.');

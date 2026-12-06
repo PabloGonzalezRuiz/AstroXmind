@@ -81,3 +81,9 @@ export function spokenReadingText(text) {
     return `Punto ${number}. `;
   }).replaceAll('–', ' a ');
 }
+
+/** Validate the cue timeline and optionally its exact text projection. */
+export function validateReadingCues(cues, segments) {
+  if (!Array.isArray(cues) || !cues.length || (segments && cues.length !== segments.length) || !cues.every((cue,i) => cue && typeof cue.text==='string' && (!segments || cue.text===segments[i].text) && Number.isFinite(cue.start) && Number.isFinite(cue.end) && cue.start>=0 && cue.end>cue.start && (i===0 || cue.start>=cues[i-1].end))) throw Error('TTS_CUES_INVALID: Marcas de lectura incompatibles');
+  return cues;
+}

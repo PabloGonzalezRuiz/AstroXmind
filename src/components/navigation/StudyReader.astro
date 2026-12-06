@@ -30,7 +30,7 @@
 <script>
   import {reportFailure} from "../../lib/diagnostics.mjs";
   import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
-  import { spokenReadingText } from '../../lib/reading-sync.mjs';
+  import { spokenReadingText, validateReadingCues } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
       const scope = this.closest('[data-reading-scope]');
@@ -63,9 +63,9 @@
       const audio = sync?.querySelector('audio');
       let cues: {start: number; end: number}[] = [];
       if (sync?.dataset.cues) void fetch(sync.dataset.cues).then(r => {
-        if (!r.ok) throw new Error('Audio no disponible');
+        if (!r.ok) throw new Error('TTS_CUES_UNAVAILABLE: Audio no disponible');
         return r.json();
-      }).then(value => { if (Array.isArray(value)) { cues = value; if (pendingHeading !== undefined) seekHeading(pendingHeading); } }).catch(error => reportFailure(window,"lectura.audio",error));
+      }).then(value => { cues = validateReadingCues(value); if (pendingHeading !== undefined) seekHeading(pendingHeading); }).catch(error => reportFailure(window,"lectura.audio",error));
       let audioFrame = 0;
       let audioBoundary: (() => void) | null = null;
       const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null; audio?.pause(); };
@@ -93,7 +93,7 @@
           if (run !== generation || needsSeek || audio.seeking) return;
           if (audio.currentTime >= end - 0.025 || audio.ended) {
             seekStart();
-            if (audio.paused) void audio.play().catch(() => { if (run === generation) stop(); });
+            if (audio.paused) void audio.play().catch(() => { if (run === generation) { reportFailure(window,'lectura.audio','TTS_PLAY_FAILED'); stop(); } });
           }
         };
         const tick = () => {
@@ -134,7 +134,7 @@
         const checkBoundary = () => {
           if (run !== generation) return;
           if (audio.currentTime >= end - 0.025 || audio.ended) {
-            if (loop) { audio.currentTime = start; if (audio.paused) void audio.play().catch(stop); }
+            if (loop) { audio.currentTime = start; if (audio.paused) void audio.play().catch(() => { if (run === generation) { reportFailure(window,'lectura.audio','TTS_PLAY_FAILED'); stop(); } }); }
             else { stop(); status.textContent = 'Lectura terminada'; return; }
           }
         };

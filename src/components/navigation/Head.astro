@@ -17,7 +17,7 @@ const release=process.env.GITHUB_SHA ?? 'local';
     installReferenceNavigation(document, { skipInitial: installReadingReturn(document) });
     installPrivateAccess(document);
     diagnostics.record('runtime.bootstrap','ok');
-  } catch(error) { diagnostics.record('runtime.bootstrap','error',error); throw error; }
+  } catch(error) { diagnostics.record('runtime.bootstrap','error','BOOTSTRAP_FAILED',undefined,'unexpected'); throw error; }
 </script>
 <style is:global>
   [data-reading-return] { display: inline-block; margin-block-end: .75rem; }

@@ -1,0 +1,41 @@
+{
+  "files": [
+    "src/lib/diagnostics.mjs",
+    "src/lib/matrix-view.mjs",
+    "src/lib/reading-sync.mjs",
+    "src/components/navigation/ReadingSync.astro",
+    "src/components/navigation/StudyReader.astro",
+    "src/lib/navigation/reference-client.mjs",
+    "src/lib/github-connection.mjs",
+    "src/lib/wiki-editor-pat.mjs",
+    "src/components/navigation/Head.astro",
+    "package.json"
+  ],
+  "phases": [
+    "matrix.render",
+    "lectura.audio",
+    "navigation.reference",
+    "navigation.scroll",
+    "editor.github",
+    "runtime.bootstrap"
+  ],
+  "codes": [
+    "MATRIX_DUPLICATE_COLUMN",
+    "MATRIX_LEADING_COLUMN",
+    "MATRIX_VISUAL_ORDER",
+    "TTS_CUES_INVALID",
+    "TTS_PLAY_FAILED",
+    "REFERENCE_HASH_INVALID",
+    "REFERENCE_TARGET_MISSING",
+    "REFERENCE_SCROLL_FAILED",
+    "GITHUB_NETWORK_FAILED",
+    "GITHUB_CONFLICT",
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/obs-boundaries.test.mjs"
+  ],
+  "inducedFailure": "Matrix inválida, marcas incompatibles, destino ausente, scroll fallido y respuestas GitHub adversas.",
+  "sanitizedResult": "Códigos permitidos y sin texto libre; SSR falla con código fijo; informes saneados.",
+  "limitations": "DOM y red simulados; falta Safari físico, Tree futuro y arranque anterior al colector."
+}

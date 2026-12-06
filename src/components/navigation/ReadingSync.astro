@@ -17,7 +17,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
 </reading-sync>
 <script>
   import {reportFailure} from '../../lib/diagnostics.mjs';
-  import { readingSegments, readingIndexAt } from '../../lib/reading-sync.mjs';
+  import { readingSegments, readingIndexAt, validateReadingCues } from '../../lib/reading-sync.mjs';
   type Cue = { text: string; start: number; end: number };
   class ReadingSync extends HTMLElement {
     connectedCallback() {
@@ -41,12 +41,10 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
       if (!cuesUrl || !audioUrl) return;
       try {
         const response = await fetch(cuesUrl);
-        if (!response.ok) throw new Error('Marcas no disponibles');
+        if (!response.ok) throw new Error('TTS_CUES_UNAVAILABLE: Marcas no disponibles');
         const cues: Cue[] = await response.json();
         const plain = readingSegments(root);
-        if (!Array.isArray(cues) || !cues.length || cues.length !== plain.length || !cues.every((cue, i) => cue.text === plain[i].text && Number.isFinite(cue.start) && Number.isFinite(cue.end))) {
-          throw new Error('El texto ha cambiado');
-        }
+        validateReadingCues(cues, plain);
         const segments = readingSegments(root, true) as { text: string; parts: HTMLElement[] }[];
         let current = -1;
         const update = (scroll = !audio.paused) => {

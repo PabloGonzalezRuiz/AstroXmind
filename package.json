@@ -12,7 +12,7 @@
     "preview": "astro preview",
     "package:wiki": "npm run build && node scripts/package-local-wiki.mjs",
     "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && npm run test:diagnostics && astro check",
-    "test:diagnostics": "node --test tests/diagnostics.test.mjs tests/obs-gate.test.mjs",
+    "test:diagnostics": "node --test tests/diagnostics.test.mjs tests/obs-gate.test.mjs tests/obs-boundaries.test.mjs",
     "obs:gate": "node scripts/obs-gate.mjs",
     "diagnostics:analyze": "node scripts/analyze-diagnostics.mjs",
     "diagnostics:run": "node scripts/run-with-diagnostics.mjs",

@@ -41,12 +41,12 @@ export function matrixMarkers(topic){
 /** @param {MatrixProjection} matrix */
 export function matrixView(matrix) {
   const keys=new Set(matrix.columns.map(c=>c.key));
-  if(keys.size!==matrix.columns.length) throw new Error('Matrix: claves de columna duplicadas');
+  if(keys.size!==matrix.columns.length) throw new Error('MATRIX_DUPLICATE_COLUMN: Matrix: claves de columna duplicadas');
   const leading=matrix.columns.filter(c=>c.kind==='leading-column');
-  if(leading.length!==1) throw new Error('Matrix: se requiere una columna principal');
+  if(leading.length!==1) throw new Error('MATRIX_LEADING_COLUMN: Matrix: se requiere una columna principal');
   const byKey=new Map(matrix.columns.map(c=>[c.key,c]));
   const order=matrix.visualColumns.map(c=>c.key);
-  if(order.length!==keys.size || new Set(order).size!==keys.size || order.some(k=>!keys.has(k)) || order[0]!==leading[0].key) throw new Error('Matrix: orden visual incompatible');
+  if(order.length!==keys.size || new Set(order).size!==keys.size || order.some(k=>!keys.has(k)) || order[0]!==leading[0].key) throw new Error('MATRIX_VISUAL_ORDER: Matrix: orden visual incompatible');
   const columns=order.map(k=>byKey.get(k)).filter(c=>c!==undefined);
   const rows=matrix.rows.map(row=>({topic:row.topic,slots:columns.map(column=>{
     const matches=row.slots.filter(s=>s.columnKey===column.key);
