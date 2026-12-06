@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.4 · Candidato de sincronización Eco · 06-12-2026
+
+Jerarquía de encabezados y tablas en índice lateral local; evento de interfaz efímero Eco, resaltado del apartado/tabla, pausa, limpieza ante fallo/parada y desplazamiento limitado al panel lateral. No contiene texto ni se transmite. Prueba de sesión Markdown con avance y fallo inducido. Pendiente CI, Pages y aceptación física; IDs persistentes, lectura mixta y entre páginas aún abiertos. Aurora intacta.
+
 ## Corte canónico · TT-06.1–3 / Eco · 06-12-2026
 
 Este corte es el vigente y prevalece sobre todos los cortes y candidatos históricos posteriores de este documento. Conservar su historial; no repetir fases integradas por confundirlo con la cola actual.

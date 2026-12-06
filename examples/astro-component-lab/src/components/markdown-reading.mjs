@@ -44,6 +44,7 @@ export function installMarkdownReading(root,frame,workerUrl,playerOverride){
       const next=[...root.querySelectorAll('h1,h2,h3,h4,h5,h6')].find(h=>!h.closest(excluded)&&Number(h.tagName.slice(1))<=level&&(target.compareDocumentPosition(h)&4));
       if(next)range.setEndBefore(next);return markdownReadingPlan(root,range);
     },
+    syncTarget:segment=>segment.target,
     capture:()=>null,
     restore:clear,
     reveal(segment,follow){

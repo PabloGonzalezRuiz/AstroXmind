@@ -1,0 +1,22 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs",
+    "src/lib/eco-sidebar.mjs",
+    "src/components/navigation/Sidebar.astro"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_PIPER_SYNTH_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Fallo de síntesis durante el apartado activo y pausa/reanudación.",
+  "sanitizedResult": "Prueba exige limpiar resaltado de contenido y árbol; eventos locales no contienen texto.",
+  "limitations": "Jerarquía e identidad DOM de página actual, no IDs persistentes ni lectura mixta o entre páginas; validación física pendiente."
+}

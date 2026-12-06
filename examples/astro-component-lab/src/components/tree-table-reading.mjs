@@ -57,6 +57,7 @@ export function installTreeTableReading(table,frame,workerUrl,playerOverride){
       if(!table.contains(range.startContainer)||!table.contains(range.endContainer))return [];
       return treeSelectionPlan(table,plan,range,mode==='from');
     },
+    syncTarget:()=>table,
     capture:()=>table.captureReadingState(),
     restore(saved){clear();table.setReadingTarget(null);table.restoreReadingState(saved);},
     reveal(segment,follow){
