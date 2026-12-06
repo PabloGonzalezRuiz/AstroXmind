@@ -1,11 +1,13 @@
 import {parseTreeReadingPlan,treeReadingRange} from './tree-reading-core.mjs';
+import {piperPlayer} from './piper-player.mjs';
 
 const activeByWindow=new WeakMap();
 
-/** Use the model plan, not the current DOM text. Only voices advertised as
- * local by the browser are eligible; no content is sent by this component. */
-export function installTreeTableReading(table,frame){
+/** Use the model plan, not the current DOM text, and synthesize DaveFX locally.
+ * No content is sent by this component. */
+export function installTreeTableReading(table,frame,workerUrl,playerOverride){
   const doc=table.ownerDocument,win=doc.defaultView;
+  const player=playerOverride??piperPlayer(win,workerUrl);
   const controls=doc.createElement('div');controls.className='tree-reading-controls';controls.setAttribute('role','group');controls.setAttribute('aria-label','Lectura de tabla');
   controls.innerHTML='<button type="button" data-tree-read="all">Leer tabla</button><button type="button" data-tree-read="selected">Leer selección</button><button type="button" data-tree-read="from">Desde selección</button><label><input type="checkbox" data-tree-read-loop> Repetir</label><button type="button" data-tree-read="stop" disabled>Detener</button><span data-tree-read-status role="status" aria-live="polite"></span>';
   frame.prepend(controls);
@@ -16,7 +18,7 @@ export function installTreeTableReading(table,frame){
   function finish(outcome,message,code,kind){
     if(!run)return;
     const saved=run.state;generation++;run=null;
-    if(activeByWindow.get(win)===stop){activeByWindow.delete(win);try{win.speechSynthesis.cancel();}catch{/* no active utterance remains owned by this table */}}
+    if(activeByWindow.get(win)===stop){activeByWindow.delete(win);player.stop();}
     clearHighlight();table.setReadingTarget(null);table.restoreReadingState(saved);
     stopButton.disabled=true;status.textContent=message;diagnostic(outcome,code,kind);
   }
@@ -37,10 +39,7 @@ export function installTreeTableReading(table,frame){
       plan=treeReadingRange(plan,chosen[0].key,chosen.at(-1).key,mode==='from');
     }
     if(!plan.length)return reject('TTS_TREE_SELECTION_EMPTY','No hay contenido legible.');
-    const synth=win.speechSynthesis;
-    if(!synth||typeof win.SpeechSynthesisUtterance!=='function')return reject('TTS_TREE_UNAVAILABLE','El navegador no dispone de síntesis de voz.');
-    let voice;try{const local=synth.getVoices().filter(v=>v.localService&&/^es(?:-|$)/i.test(v.lang));voice=local.find(v=>/^es-ES$/i.test(v.lang))??local[0];}catch{return reject('TTS_TREE_UNAVAILABLE','No se puede consultar la voz del dispositivo.');}
-    if(!voice)return reject('TTS_TREE_VOICE_UNAVAILABLE','No hay una voz española local disponible. Instálala o actívala en el dispositivo.');
+    let unlocked;try{unlocked=player.unlock();}catch{return reject('TTS_TREE_UNAVAILABLE','El navegador no admite el motor Piper local.');}
     activeByWindow.get(win)?.();
     const token=++generation;
     run={state:table.captureReadingState()};activeByWindow.set(win,stop);stopButton.disabled=false;diagnostic('start');
@@ -54,14 +53,11 @@ export function installTreeTableReading(table,frame){
         if(!target)return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');
         highlighted=[target,...table.querySelectorAll(`td[data-tree-number-for="${segment.key}"][data-tree-number-origin="original"]`)];highlighted.forEach(cell=>cell.setAttribute('data-tree-reading-active','true'));
         target.scrollIntoView?.({block:'center',inline:'nearest',behavior:'instant'});
-        status.textContent=`Leyendo ${index+1} de ${plan.length}`;
-        const utterance=new win.SpeechSynthesisUtterance(segment.text);utterance.lang=voice.lang;utterance.voice=voice;
-        utterance.onend=()=>advance(index+1);
-        utterance.onerror=()=>{if(token===generation)finish('error','No se pudo reproducir la lectura.','TTS_PLAY_FAILED','unexpected');};
-        synth.speak(utterance);
+        status.textContent=`DaveFX · preparando/leyendo ${index+1} de ${plan.length}`;
+        player.play(segment.text,()=>advance(index+1),code=>{if(token===generation)finish('error',code==='TTS_PIPER_LOAD_FAILED'?'No se pudo cargar el modelo DaveFX.':'No se pudo reproducir la lectura DaveFX.',code,'unexpected');});
       }catch{if(token===generation)finish('error','No se pudo reproducir la lectura.','TTS_PLAY_FAILED','unexpected');}
     }
-    advance(0);
+    status.textContent='Preparando voz Piper DaveFX…';Promise.resolve(unlocked).then(()=>advance(0),()=>{if(token===generation)finish('error','No se pudo activar el audio.','TTS_PLAY_FAILED','unexpected');});
   }
   for(const button of controls.querySelectorAll('button[data-tree-read]')){
     if(['selected','from'].includes(button.dataset.treeRead))button.addEventListener('pointerdown',event=>event.preventDefault());

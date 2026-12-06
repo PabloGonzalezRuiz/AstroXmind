@@ -1,5 +1,9 @@
 # Lectura completa sincronizada con Piper
 
+## TreeTable · DaveFX dinámico local
+
+Modelo `es_ES-davefx-medium` de Piper (misma voz que Aurora), versión de origen `375a0fe641dea077c2a47b4e9a056d6da521eed3`; `scripts/prepare-piper.mjs` verifica SHA-256 y prepara activos del propio sitio. Dependencias fijadas: `@diffusionstudio/piper-wasm@1.0.0` (fuente y receta: https://github.com/diffusion-studio/piper-wasm), `onnxruntime-web@1.22.0` (fuente: https://github.com/microsoft/onnxruntime), fonemización eSpeak NG (fuente/licencia: https://github.com/espeak-ng/espeak-ng). El modelo tiene ficha pública: https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/es/es_ES/davefx/medium/MODEL_CARD. La inferencia se ejecuta en worker local con un hilo, WebAudio se desbloquea en el clic y se conserva la semántica TreeTable. Los activos se cargan bajo demanda; el modelo no se guarda en Git. No se envían textos ni se usa voz del sistema. El usuario debe aceptar voz y comportamiento físico; no cambiar el reproductor MP3 de Aurora.
+
 ## Auditoría vigente · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.

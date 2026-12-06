@@ -1,0 +1,9 @@
+{
+  "files": ["package.json", "package-lock.json", "scripts/prepare-piper.mjs", "scripts/piper-worker.js", "examples/astro-component-lab/src/components/piper-player.mjs", "examples/astro-component-lab/src/components/tree-table-reading.mjs", "examples/astro-component-lab/src/components/tree-table-client.ts", "src/lib/diagnostics.mjs"],
+  "phases": ["lectura.audio"],
+  "codes": ["TTS_PIPER_LOAD_FAILED", "TTS_PIPER_SYNTH_FAILED", "TTS_PLAY_FAILED", "TTS_TREE_UNAVAILABLE"],
+  "tests": ["tests/component-catalog.test.mjs", "tests/wiki-editor.test.mjs"],
+  "inducedFailure": "Simular un fallo de carga de modelo y síntesis en el reproductor con texto privado.",
+  "sanitizedResult": "Códigos fijos, sin texto ni identificador; se detiene y restaura el plegado.",
+  "limitations": "Pruebas automatizadas de controlador y worker simulado; ensayo real de inferencia Chromium separado; escucha y suspensión física iPhone pendientes."
+}

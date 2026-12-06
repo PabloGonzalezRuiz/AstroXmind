@@ -908,15 +908,16 @@ test('TT05 approved five-group bank folds every numbered cell',()=>{
  }finally{dom.window.close();}
 });
 
-test('TT-06 compiled table reads folded nodes and restores the original fold state',()=>{
+test('TT-06 compiled table reads folded nodes and restores the original fold state',async()=>{
  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
  try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
- const spoken=[];window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};window.speechSynthesis={getVoices:()=>[{lang:'es-ES',localService:true}],speak:u=>spoken.push(u),cancel:()=>{}};
+ const spoken=[],sources=[];window.Worker=class{constructor(url){assert.equal(url,'/AstroXmind/generated/piper/piper-worker.js');}postMessage({id,text}){spoken.push({text});this.onmessage({data:{id,buffer:new window.ArrayBuffer(44)}});}terminate(){}};window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const source={connect(){},disconnect(){},start(){},stop(){}};sources.push(source);return source;}};
+ const flush=()=>new Promise(resolve=>setTimeout(resolve,0));
  const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
  const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
  const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table'),parent=table.querySelector('#ref-tt-estudio-extensa'),button=parent.querySelector('.tree-toggle');button.click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);
- const plan=JSON.parse(table.dataset.treeReadingPlan);table.querySelector('[data-tree-read="all"]').click();
- const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++)spoken[i].onend();assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+1).map(s=>s.text));
+ const plan=JSON.parse(table.dataset.treeReadingPlan);table.querySelector('[data-tree-read="all"]').click();await flush();
+ const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++){sources[i].onended();await flush();}assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+1).map(s=>s.text));
  table.querySelector('[data-tree-read="stop"]').click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);assert.equal(table.querySelector('[data-tree-reading-active]'),null);
  }finally{dom.window.close();}
 });

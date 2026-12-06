@@ -19,7 +19,7 @@ const codes = new Set(['UNKNOWN','TREE_NUMBER_RANGE','TREE_NUMBER_FORMAT_INVALID
   'XMIND_TOPIC_ID','XMIND_SHEET_ID','XMIND_ARCHIVE_SIZE','XMIND_COMPRESSION','XMIND_DUPLICATE_ENTRY','XMIND_ENTRY_LIMIT','XMIND_ENTRY_NAME','XMIND_JSON_INVALID','XMIND_JSON_LIMIT','XMIND_JSON_MISSING','XMIND_JSON_SHAPE','XMIND_LIMIT_OPTION','XMIND_MANIFEST_ENTRY_MISSING','XMIND_OPTIONAL_MISSING','XMIND_TOPIC_LIMIT','XMIND_TOTAL_LIMIT','XMIND_UNSUPPORTED_FORMAT','XMIND_ZIP_INDEX','XMIND_ZIP_INVALID','XMIND_ZIP_SIZE',
   'TT05_BINDING','TT05_EDIT_ID','TT05_EXTENSION','TT05_NEW_DIAGNOSTIC','TT05_ORIGIN','TT05_PMD_IDENTITY','TT05_REFERENCE_ID','TT05_RICH_TITLE','TT05_ROUNDTRIP','TT05_SCOPE','TT05_SOURCE','TT05_TITLE_AMBIGUOUS','TT05_TITLE_EMPTY','TT05_TOPOLOGY','TT05_UNSUPPORTED_EDIT',
   'ENUM_AMBIGUOUS_PREFIX','ENUM_MARKER_COUNTER_CONFLICT','ENUM_NATIVE_UNMAPPED',
-  'DOWNLOAD_FALLBACK','DOWNLOAD_NAME_INVALID','TTS_TREE_PLAN_INVALID','TTS_TREE_SELECTION_EMPTY','TTS_TREE_UNAVAILABLE','TTS_TREE_VOICE_UNAVAILABLE','TTS_TREE_TARGET_MISSING','EDITOR_SIZE_LIMIT','EXPORT_FORMAT_INVALID','USER_CANCELLED','FLOAT_INVALID_GEOMETRY','FLOAT_POTENTIAL_OVERLAP']);
+  'DOWNLOAD_FALLBACK','DOWNLOAD_NAME_INVALID','TTS_TREE_PLAN_INVALID','TTS_TREE_SELECTION_EMPTY','TTS_TREE_UNAVAILABLE','TTS_TREE_VOICE_UNAVAILABLE','TTS_TREE_TARGET_MISSING','TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED','EDITOR_SIZE_LIMIT','EXPORT_FORMAT_INVALID','USER_CANCELLED','FLOAT_INVALID_GEOMETRY','FLOAT_POTENTIAL_OVERLAP']);
 const types = new Set(['Error','TypeError','RangeError','SyntaxError','ReferenceError','AbortError','SecurityError','NotAllowedError','NetworkError','NativeReadError']);
 const browsers=new Set(['safari','chrome','firefox','edge','other']);
 const platforms=new Set(['ios','android','windows','macos','linux','other']);
@@ -104,7 +104,7 @@ export function installDiagnostics(win,options={}) {
       const {outcome,kind}=event.detail;
       if(outcome==='start'||outcome==='ok')diagnostics.record('lectura.audio',outcome);
       else if(outcome==='cancelled'&&code==='USER_CANCELLED')diagnostics.record('lectura.audio',outcome,code,undefined,'expected');
-      else if(outcome==='error'&&['TTS_TREE_PLAN_INVALID','TTS_TREE_SELECTION_EMPTY','TTS_TREE_UNAVAILABLE','TTS_TREE_VOICE_UNAVAILABLE','TTS_TREE_TARGET_MISSING','TTS_PLAY_FAILED'].includes(code))diagnostics.record('lectura.audio',outcome,code,undefined,kind==='expected'?'expected':'unexpected');
+      else if(outcome==='error'&&['TTS_TREE_PLAN_INVALID','TTS_TREE_SELECTION_EMPTY','TTS_TREE_UNAVAILABLE','TTS_TREE_VOICE_UNAVAILABLE','TTS_TREE_TARGET_MISSING','TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED','TTS_PLAY_FAILED'].includes(code))diagnostics.record('lectura.audio',outcome,code,undefined,kind==='expected'?'expected':'unexpected');
     }
   });
   return diagnostics;
