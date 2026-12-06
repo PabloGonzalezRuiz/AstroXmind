@@ -452,7 +452,8 @@ test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates 
    const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
    root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
    const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
-   const key=(name,shiftKey=false)=>{const e=new window.KeyboardEvent('keydown',{key:name,shiftKey,bubbles:true,cancelable:true});d.activeElement.dispatchEvent(e);return e.defaultPrevented;};
+   assert.equal(window.getSelection().toString(),'dos');
+   const key=(name,shiftKey=false)=>{const e=new window.KeyboardEvent('keydown',{key:name,shiftKey,bubbles:true,cancelable:true});(name==='F10'?root:d.activeElement).dispatchEvent(e);return e.defaultPrevented;};
    const choice=()=>d.activeElement.dataset.ecoChoice;
    assert.equal(key('F10',true),true);assert.equal(choice(),'selected');
    window.getSelection().removeAllRanges();d.dispatchEvent(new window.Event('selectionchange'));
