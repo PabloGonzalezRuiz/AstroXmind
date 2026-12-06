@@ -67,10 +67,10 @@ export function installTT05Workspace(root,{loadCore,download}={}){
     try{
       log('Abriendo archivo local',{bytes:file.size});
       operation.record(phase,'start');
-      const api=core??await loadCore();
+      let api;try{api=core??await loadCore();}catch{throw Error('CORE_LOAD_FAILED');}
       operation.record(phase,'ok');phase='xmind.read';operation.record(phase,'start');
       log('Núcleo TypeScript disponible');
-      const bytes=new Uint8Array(await file.arrayBuffer());
+      let bytes;try{bytes=new Uint8Array(await file.arrayBuffer());}catch{throw Error('FILE_READ_FAILED');}
       const native=api.readNativeXMind(bytes);
       if(run!==generation)return;
       const identityError=native.diagnostics.find(d=>['XMIND_TOPIC_ID','XMIND_SHEET_ID'].includes(d.code));
@@ -85,7 +85,7 @@ export function installTT05Workspace(root,{loadCore,download}={}){
       busy=false;lock();
       operation.record('xmind.open','ok');
       if(tables.length===1)choose(0,{confirmed:true,operation});else message(`${file.name}: ${tables.length} tablas árbol encontradas.`);
-    }catch(error){if(run===generation){logError('Error al abrir archivo',error,phase,operation);if(phase!=='xmind.open')operation.record('xmind.open','error',error);message(`No se pudo abrir el archivo: ${error.message}`,true);}}
+    }catch(error){if(run===generation){logError('Error al abrir archivo',error,phase,operation);if(phase!=='xmind.open')operation.record('xmind.open','error',error,/^XMIND_/.test(diagnosticCode(error))?'expected':'unexpected');message(`No se pudo abrir el archivo: ${error.message}`,true);}}
     finally{if(run===generation){busy=false;fileInput.value='';lock();}}
   }
 

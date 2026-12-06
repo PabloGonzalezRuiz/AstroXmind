@@ -49,7 +49,7 @@ test('TT05 UI: actual browser bundle imports multiple tables, edits and exports 
     root.querySelector('[data-tt05-close]').click();assert.equal(root.querySelector('[data-tt05-editor]').hidden,true);
     assert.equal(loads,1);assert.equal(network,0);
     const report=diagnosticsFor(dom.window).report();
-    assert.ok(report.events.some(e=>e.phase==='xmind.export'&&e.code==='TT05_ASTRO_IDENTITY'));
+    const identity=report.events.find(e=>e.phase==='xmind.export'&&e.code==='TT05_ASTRO_IDENTITY');assert.ok(identity);assert.equal(identity.kind,'expected');assert.ok(report.events.some(e=>e.operation===identity.operation&&e.phase==='xmind.export'&&e.outcome==='start'));assert.ok(report.events.some(e=>e.phase==='xmind.project'&&e.outcome==='cancelled'&&e.code==='USER_CANCELLED'));
     assert.ok(report.events.some(e=>e.phase==='xmind.read'&&e.outcome==='ok'));
     assert.doesNotMatch(JSON.stringify(report),/fixture\.xmind|ref-xm-|Texto editado/);
     assert.ok(dom.window.document.querySelector('[data-ax-diagnostics]'));
@@ -76,4 +76,25 @@ test('TT05 UI: keep a real download link when the automatic browser click is sup
     assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.code==='DOWNLOAD_FALLBACK'));
     editor.querySelector('textarea').dispatchEvent(new dom.window.Event('input'));assert.equal(panel.hidden,true);assert.deepEqual(revoked,['blob:https://example.test/1']);
   }finally{dom.window.close();}
+});
+
+
+test('OBS-01.4: TT05 size, core load and file read failures retain diagnostic correlation',async()=>{
+ const dom=new JSDOM(readFileSync(new URL('../dist/xmind/index.html',import.meta.url),'utf8'),{url:'https://example.test/AstroXmind/xmind/'});
+ try{
+ const root=dom.window.document.querySelector('[data-tt05-root]');
+ let fail=true,downloads=0;
+ const lab=installTT05Workspace(root,{loadCore:async()=>{if(fail)throw Error('SECRET');return {};},download:()=>{downloads++;}});
+ await lab.openFile({name:'SECRET.xmind',size:1});
+ await lab.openFile({name:'SECRET.xmind',size:100,arrayBuffer:async()=>{throw Error('SECRET');}});
+ fail=false;
+ await lab.openFile({name:'SECRET.xmind',size:100,arrayBuffer:async()=>{throw Error('SECRET');}});
+ const r=diagnosticsFor(dom.window).report();
+ assert.ok(r.events.some(e=>e.phase==='xmind.open'&&e.code==='SIZE_LIMIT'&&e.kind==='expected'));
+ for(const [phase,code] of [['xmind.core','CORE_LOAD_FAILED'],['xmind.read','FILE_READ_FAILED']]){
+ const failure=r.events.find(e=>e.phase===phase&&e.code===code);assert.ok(failure);assert.equal(failure.kind,'unexpected');
+ assert.ok(r.events.some(e=>e.operation===failure.operation&&e.phase==='xmind.open'&&e.outcome==='error'&&e.code===code));
+ }
+ assert.equal(downloads,0);assert.doesNotMatch(JSON.stringify(r),/SECRET/);
+ }finally{dom.window.close();}
 });

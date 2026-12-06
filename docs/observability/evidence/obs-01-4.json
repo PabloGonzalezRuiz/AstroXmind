@@ -1,0 +1,31 @@
+{
+  "files": [
+    "src/lib/diagnostics.mjs",
+    "src/lib/tt05-workspace.mjs"
+  ],
+  "phases": [
+    "runtime.script",
+    "runtime.promise",
+    "runtime.resource",
+    "xmind.core",
+    "xmind.read",
+    "xmind.open",
+    "xmind.export",
+    "treetable.geometry"
+  ],
+  "codes": [
+    "CORE_LOAD_FAILED",
+    "FILE_READ_FAILED",
+    "TT05_ASTRO_IDENTITY",
+    "SIZE_LIMIT",
+    "RUNTIME_ERROR",
+    "FLOAT_INVALID_GEOMETRY"
+  ],
+  "tests": [
+    "tests/diagnostics.test.mjs",
+    "tests/tt05-workspace.test.mjs"
+  ],
+  "inducedFailure": "Fallos de carga, lectura, identidad, runtime y geometría; informes alterados.",
+  "sanitizedResult": "Códigos fijos, correlación y clasificación sin texto privado; rechazo de informes inválidos.",
+  "limitations": "Fronteras genéricas sintéticas; no certifica Safari físico, todos los componentes ni transporte remoto."
+}

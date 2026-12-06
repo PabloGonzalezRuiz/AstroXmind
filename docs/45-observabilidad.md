@@ -53,3 +53,7 @@ El esquema 1 admite campos opcionales compatibles con informes anteriores: `view
 ## OBS-GATE automatizado
 
 Cada cambio funcional requiere un JSON nuevo o modificado en `docs/observability/evidence/`, con `files`, `phases`, `codes`, `tests`, `inducedFailure`, `sanitizedResult` y `limitations`. Las rutas funcionales cubiertas se determinan por diff Git y deben figurar en la evidencia; las pruebas raíz `tests/*.test.mjs` deben estar modificadas y se ejecutan. CI, Wiki Build y Pages ejecutan `npm run obs:gate` después del build y antes de publicación. Para pruebas del mecanismo usar `npm run test:diagnostics`. La comprobación no demuestra por sí sola que la prueba reproduzca todos los fallos ni que la declaración sea cierta: revisión técnica obligatoria. No modifica protección de rama ni permisos de administrador. Otros repositorios necesitan su propia integración.
+
+## OBS-01.4 — Regresiones inducidas (primera ampliación)
+
+Pruebas de errores runtime, fronteras gestionadas mediante reportFailure, geometría, informes manipulados, cancelación, TT05 identidad y correlación, límite de tamaño, fallo de carga de núcleo y lectura de archivo. Nuevos códigos CORE_LOAD_FAILED y FILE_READ_FAILED; no conservan mensajes privados. Las pruebas de fronteras genéricas verifican el colector, no certifican cada componente real. Pendientes: Matrix/Tree, navegación y TTS físicos, persistencia real GitHub, arranque previo al colector y validación remota. No se activa transporte.

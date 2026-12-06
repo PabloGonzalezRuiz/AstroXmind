@@ -96,3 +96,32 @@ test('OBS-01.2: saneamiento de campos opcionales y viewport',()=>{
  const dirty={...r,viewport:'SECRET',events:[{...r.events[0],kind:'SECRET',durationMs:-1}]};
  assert.doesNotMatch(JSON.stringify(sanitizeDiagnosticReport(dirty)),/SECRET|durationMs|kind/);
 });
+
+
+test('OBS-01.4: fallos runtime inducidos se clasifican y no incluyen datos privados',()=>{
+ const {window}=new JSDOM('<img>',{url:'https://example.test/SECRET'});
+ try{
+ const d=installDiagnostics(window);
+ window.dispatchEvent(new window.ErrorEvent('error',{message:'SECRET'}));
+ window.document.querySelector('img').dispatchEvent(new window.Event('error'));
+ window.dispatchEvent(new window.Event('unhandledrejection'));
+ const r=d.report();
+ assert.deepEqual(r.events.map(e=>[e.code,e.kind]),[['RUNTIME_ERROR','unexpected'],['RESOURCE_ERROR','unexpected'],['UNHANDLED_REJECTION','unexpected']]);
+ assert.deepEqual(sanitizeDiagnosticReport(r),r);assert.doesNotMatch(JSON.stringify(r),/SECRET/);
+ }finally{window.close();}
+});
+test('OBS-01.4: fronteras gestionadas y geometría, informe válido sin texto libre',()=>{
+ const {window}=new JSDOM('');
+ try{const d=installDiagnostics(window);
+ for(const phase of ['editor.github','editor.preview','programa.editor','temario.editor','lectura.audio','navigation.reference','convocatoria.save'])reportFailure(window,phase,Error('RESOURCE_ERROR: SECRET'));
+ window.dispatchEvent(new window.CustomEvent('astroxmind:component-diagnostic',{detail:{phase:'treetable.geometry',code:'FLOAT_INVALID_GEOMETRY',message:'SECRET'}}));
+ const r=d.report();assert.equal(r.events.length,8);assert.ok(r.events.slice(0,7).every(e=>e.kind==='unexpected'&&e.code==='RESOURCE_ERROR'));assert.equal(r.events.at(-1).code,'FLOAT_INVALID_GEOMETRY');
+ assert.deepEqual(sanitizeDiagnosticReport(r),r);assert.doesNotMatch(JSON.stringify(r),/SECRET/);
+ }finally{window.close();}
+});
+test('OBS-01.4: informes alterados se rechazan y cancelaciones no se cuentan como fallos',()=>{
+ const d=createDiagnostics();const op=d.begin();op.record('xmind.open','cancelled','USER_CANCELLED');op.record('xmind.open','error','SIZE_LIMIT','expected');
+ const r=d.report();assert.equal(aggregateReports([r]).groups.length,1);
+ for(const event of [{...r.events[1],code:'SECRET'},{...r.events[1],phase:'private'},{...r.events[1],elapsedMs:-1}])assert.equal(sanitizeDiagnosticReport({...r,events:[event]}),null);
+ assert.equal(sanitizeDiagnosticReport({...r,events:Array(101).fill(r.events[1])}),null);
+});
