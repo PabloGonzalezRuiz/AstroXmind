@@ -1,17 +1,24 @@
 import TreeTable from "../../../examples/astro-component-lab/src/components/TreeTable.astro";
 
-<TreeTable profile="study" numbering="siblings" collapsible="true">
+<TreeTable profile="study" numbering="path" collapsible="true">
 
-- Enumeraciones mixtas [role=heading; readable=false; foldMode=branch]
-  - Caso sintético [role=descriptor; foldMode=numbered]
-    - 1\. Un apartado original [numberingOrigin=original]
-    - Texto editorial numerado [numbering=arabic]
-    - a) Alternativa de origen [numberingOrigin=original]
-    - IV. Epígrafe de origen [numberingOrigin=original]
-    - • Viñeta de origen [numberingOrigin=original]
-    - Otro elemento editorial [numbering=arabic]
-    - El año 2024 forma parte del texto
-  - Apartado posterior [role=descriptor]
-    - Texto posterior independiente
+- Numeración editorial ampliada [role=heading; readable=false; foldMode=branch]
+  - Romano mayúscula [role=descriptor]
+    - Primer caso [numbering=roman-upper; start=4; tiered=true]
+      - Hijo alfabético [numbering=alpha-lower]
+      - Segundo hijo
+    - Segundo caso [numbering=roman-upper; tiered=true]
+    - Observación común [numbering=none]
+  - Romano minúscula [role=descriptor]
+    - Caso nueve [numbering=roman-lower; start=9]
+    - Caso diez [numbering=roman-lower]
+  - Letras mayúsculas [role=descriptor]
+    - Caso veintiséis [numbering=alpha-upper; start=26]
+    - Caso veintisiete [numbering=alpha-upper]
+  - Letras minúsculas [role=descriptor]
+    - Caso uno [numbering=alpha-lower]
+    - Caso dos [numbering=alpha-lower]
+    - IV. Epígrafe literal [numberingOrigin=original]
+    - El año 2024 es contenido
 
 </TreeTable>

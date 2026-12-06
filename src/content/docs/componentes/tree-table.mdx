@@ -110,6 +110,33 @@ El prefijo de un original pertenece al texto: `numberingOrigin=original` lo cons
 
 En Markdown, escapar `1\.` o `1\)` cuando comiencen un título evita que el parser los convierta en una lista Markdown anidada. Esta barra no forma parte del texto de origen. La marca es local y no se hereda.
 
+## Aceptación TT-05 · numeración ampliada
+
+<TreeTable profile="study" numbering="path" collapsible="true">
+
+- Numeración editorial ampliada [role=heading; readable=false; foldMode=branch]
+  - Romano mayúscula [role=descriptor]
+    - Primer caso [numbering=roman-upper; start=4; tiered=true]
+      - Hijo alfabético [numbering=alpha-lower]
+      - Segundo hijo
+    - Segundo caso [numbering=roman-upper; tiered=true]
+    - Observación común [numbering=none]
+  - Romano minúscula [role=descriptor]
+    - Caso nueve [numbering=roman-lower; start=9]
+    - Caso diez [numbering=roman-lower]
+  - Letras mayúsculas [role=descriptor]
+    - Caso veintiséis [numbering=alpha-upper; start=26]
+    - Caso veintisiete [numbering=alpha-upper]
+  - Letras minúsculas [role=descriptor]
+    - Caso uno [numbering=alpha-lower]
+    - Caso dos [numbering=alpha-lower]
+    - IV. Epígrafe literal [numberingOrigin=original]
+    - El año 2024 es contenido
+
+</TreeTable>
+
+Comprobar IV., IV.a., IV.b., V., ix., x., Z., AA., a., b. El IV. literal y el año 2024 se conservan; los contadores editoriales no son contenido legible. Plegar Romano mayúscula y verificar que Observación común permanece. Repetir en pantalla completa y en iPhone. En FrameEjemplo, seleccionar estudio-enumeraciones para editar los valores start y numbering. No implica compatibilidad nativa XMind de patrones no confirmados.
+
 ## Artículo 159 · laboratorio de estudio
 
 En el [Banco de pruebas FrameEjemplo](/AstroXmind/frame-ejemplo/), selecciona **articulo-159** para editar una proyección experimental del [texto legal conservado](doc:Constitucion1978.TituloIX.Articulo159). Las cinco etiquetas originales se separan de los números editoriales; el encabezado documental no forma parte del texto que se lee. La prueba automática coteja la secuencia legible con el literal completo del artículo, normalizando únicamente espacios y saltos de línea. No sustituye a la elaboración de estudio oficial ni importa el mapa privado. Selecciona **estudio-enumeraciones** para un ejemplo sintético breve.

@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/examples/tree-table/estudio-enumeraciones.mdx",
+    "src/content/docs/componentes/tree-table.mdx"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "TREE_NUMBER_FORMAT_INVALID"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "La prueba anterior induce formato inválido; la nueva verifica el ejemplo real.",
+  "sanitizedResult": "Contadores editoriales excluidos de la secuencia legible; diagnóstico fijo para formato inválido.",
+  "limitations": "No sustituye aceptación física ni confirma identificadores nativos XMind."
+}

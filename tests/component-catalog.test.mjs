@@ -239,3 +239,8 @@ test('TT05 editorial counters: roman, alphabetic, mixed paths and reading isolat
  assert.throws(()=>rows(single('X [numbering=invalid]')),/TREE_NUMBER_FORMAT_INVALID/);
  assert.throws(()=>rows(single('I. Original [numberingOrigin=original; numbering=roman-upper]')),/incompatible/);
 });
+
+
+test('TT05 acceptance fixture: expected numbering and literal reading',()=>{
+ const path='src/examples/tree-table/estudio-enumeraciones.mdx';const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);assert.ok(part);const table=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening));const cells=table.flat();assert.deepEqual(cells.filter(c=>c.numberLabel).map(c=>c.numberLabel),['IV.','IV.a.','IV.b.','V.','ix.','x.','Z.','AA.','a.','b.','IV.']);assert.ok(treeReadingSegments(table).some(s=>s.text==='IV. Epígrafe literal'));assert.ok(treeReadingSegments(table).some(s=>s.text==='Caso veintisiete'));assert.ok(!treeReadingSegments(table).some(s=>s.text.startsWith('AA.')));assert.ok(cells.some(c=>c.labelHtml==='Observación común'&&!c.enumerated));
+});
