@@ -1,5 +1,17 @@
 # Reanudar AstroXmind
 
+## TT-06.4 · Candidato mixto e identidad
+
+Plan mixto Markdown–TreeTable de página abierta por orden DOM, plan canónico de cada tabla sin duplicación, una sesión y restauración de tablas al terminar o fallar. Identidad de ancla explícita y fallback posicional marcado no persistente; no certificar IDs de tablas sin ancla ni selección parcial mixta. Prueba y evidencia OBS-GATE añadidas. Pendiente CI del nuevo SHA y validación física. Aurora intacta.
+
+## TT-06.4 · Regresión de prueba jerárquica
+
+CI #743 rechazó el selector de la prueba TT-06.3: el primer li ya no es la tabla al introducir jerarquía. Se corrige para localizar la tabla y comprobar su padre explícitamente, manteniendo las aserciones de destino y bucle. Pendiente nueva ejecución y OBS-GATE.
+
+## TT-06.4 · Candidato de sincronización Eco · 06-12-2026
+
+Jerarquía de encabezados y tablas en índice lateral local; evento de interfaz efímero Eco, resaltado del apartado/tabla, pausa, limpieza ante fallo/parada y desplazamiento limitado al panel lateral. No contiene texto ni se transmite. Prueba de sesión Markdown con avance y fallo inducido. Pendiente CI, Pages y aceptación física; IDs persistentes, lectura mixta y entre páginas aún abiertos. Aurora intacta.
+
 ## Corte canónico · TT-06.1–3 / Eco · 06-12-2026
 
 Este corte es el vigente y prevalece sobre todos los cortes y candidatos históricos posteriores de este documento. Conservar su historial; no repetir fases integradas por confundirlo con la cola actual.

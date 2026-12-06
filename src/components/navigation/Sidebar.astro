@@ -35,3 +35,9 @@ const context = Astro.locals.documentNavigation;
   p { font-weight: 600; margin-bottom: .75rem; }
   ul { padding: 0; }
 </style>
+
+<style is:global>
+[data-eco-local-tree] button[data-eco-active] { outline:2px solid var(--sl-color-text-accent); outline-offset:1px; font-weight:700; }
+[data-eco-local-tree] button[data-eco-active="paused"] { outline-style:dashed; }
+[data-eco-local-tree] ul { padding-inline-start:.85rem; border-inline-start:1px solid var(--sl-color-hairline); }
+</style>

@@ -26,11 +26,13 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   const tickSleep=()=>{if(!deadline)return;const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));countdown.textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');if(!remaining)finish('cancelled','Eco · Temporizador finalizado.','USER_CANCELLED','expected');};
   sleep.addEventListener('change',()=>{win.clearInterval(sleepInterval);deadline=Number(sleep.value)?Date.now()+Number(sleep.value)*60000:0;if(deadline){tickSleep();sleepInterval=win.setInterval(tickSleep,1000);}else clearSleep();});
   const diagnostic=(outcome,code,kind)=>win.dispatchEvent(new win.CustomEvent('astroxmind:component-diagnostic',{detail:{phase:'lectura.audio',outcome,code,kind}}));
+  // Evento local de interfaz: referencias DOM efímeras, nunca texto ni telemetría.
+  const sync=(state,segment=null)=>{if(adapter.selectionRoot)doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-state',{detail:{root:adapter.selectionRoot,target:segment?adapter.syncTarget?.(segment)??adapter.selectionRoot:null,state,follow:dock.querySelector('[data-eco-follow]').checked,index:run?.index??0,length:run?.length??0}}));};
   function finish(outcome,message,code,kind){
     if(!run)return;
     const saved=run.state;generation++;run=null;
     if(activeByWindow.get(win)===stop){activeByWindow.delete(win);player.stop();}
-    adapter.restore(saved);
+    adapter.restore(saved);sync('idle');
     stopButton.disabled=true;clearSleep();dock.hidden=true;paintPause(false);announce(message);diagnostic(outcome,code,kind);
   }
   const stop=()=>finish('cancelled','Lectura detenida','USER_CANCELLED','expected');
@@ -43,16 +45,17 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     activeByWindow.get(win)?.();
     if(repeat!==undefined){loop.checked=repeat;dockLoop.checked=repeat;}
     const token=++generation;
-    run={state:adapter.capture(),paused:false,index:0,playback:0,length:plan.length};activeByWindow.set(win,stop);stopButton.disabled=false;dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);diagnostic('start');
+    run={state:adapter.capture(),paused:false,index:0,playback:0,length:plan.length,segment:null};activeByWindow.set(win,stop);stopButton.disabled=false;dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);diagnostic('start');
     function advance(index){
       if(!run||token!==generation)return;
       if(index===plan.length){if(controls.querySelector('[data-tree-read-loop]').checked)index=0;else return finish('ok','Lectura terminada.');}
-      run.index=index;run.advance=advance;dock.querySelector('[data-eco-prev]').disabled=index===0;dock.querySelector('[data-eco-next]').disabled=index===plan.length-1;if(run.paused)return;
+      run.index=index;run.segment=plan[index];run.advance=advance;dock.querySelector('[data-eco-prev]').disabled=index===0;dock.querySelector('[data-eco-next]').disabled=index===plan.length-1;if(run.paused){sync('paused',run.segment);return;}
       const playback=++run.playback;
       const segment=plan[index];
       try{
         const target=adapter.reveal(segment,dock.querySelector('[data-eco-follow]').checked);
         if(!target)return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');
+        sync('reading',segment);
         announce(`Preparando/leyendo ${index+1} de ${plan.length}`);
         player.play(segment.text,()=>{if(run?.playback===playback&&token===generation&&!run.paused)advance(index+1);},code=>{if(token===generation&&run?.playback===playback&&!run.paused)finish('error',code==='TTS_PIPER_LOAD_FAILED'?'No se pudo cargar el modelo DaveFX.':'No se pudo reproducir la lectura DaveFX.',code,'unexpected');});
       }catch{if(token===generation)finish('error','No se pudo reproducir la lectura.','TTS_PLAY_FAILED','unexpected');}
@@ -72,13 +75,14 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     if(!run)return;
     const current=run;
     if(!current.paused){
-      current.paused=true;current.playback++;player.stop();paintPause(true);announce('Eco · En pausa');return;
+      current.paused=true;current.playback++;player.stop();paintPause(true);sync('paused',current.segment);announce('Eco · En pausa');return;
     }
     current.paused=false;paintPause(false);
     // Reanudar desde el comienzo del nodo actual, incluso si se pausó durante la síntesis.
     try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   });
+  dock.querySelector('[data-eco-follow]').addEventListener('change',()=>{if(run)sync(run.paused?'paused':'reading',run.segment);});
   const request=event=>{const mode=event.detail?.mode;if(mode==='all')start('all',undefined,Boolean(event.detail?.repeat));else if(mode==='section'&&adapter.sectionPlan){let plan;try{plan=adapter.sectionPlan(event.detail.target);}catch{plan=[];}start('selected',plan,Boolean(event.detail?.repeat));}};
   adapter.selectionRoot?.addEventListener('astroxmind:eco-read',request);
   const cleanMenu=adapter.selectionRoot?installEcoSelectionMenu(adapter.selectionRoot,frame,adapter,start):()=>{};
