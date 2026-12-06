@@ -7,14 +7,14 @@ export const diagnosticPhases = Object.freeze([
   'editor.github','editor.preview','programa.editor','temario.editor','convocatoria.load',
   'convocatoria.cps','convocatoria.review','convocatoria.save','estudio.operation',
   'indice.load','lectura.audio','quiz.import','tarjetas.import','github.settings','private.access','navigation.reference',
-  'treetable.geometry','matrix.render','tree.render','navigation.scroll','editor.persist','pmd.parse','pmd.validate',
+  'treetable.geometry','quality.gate','matrix.render','tree.render','navigation.scroll','editor.persist','pmd.parse','pmd.validate',
 ]);
 const phases = new Set(diagnosticPhases);
 const outcomes = new Set(['start','ok','error','warning','cancelled']);
 const failureKinds = new Set(['expected','unexpected']);
 const viewports = new Set(['compact','medium','wide','unknown']);
 const viewportClass = width => Number.isFinite(width)&&width>0 ? width<640?'compact':width<1024?'medium':'wide' : 'unknown';
-const codes = new Set(['UNKNOWN','RUNTIME_ERROR','RESOURCE_ERROR','UNHANDLED_REJECTION','SIZE_LIMIT',
+const codes = new Set(['UNKNOWN','OBS_GATE_REJECTED','RUNTIME_ERROR','RESOURCE_ERROR','UNHANDLED_REJECTION','SIZE_LIMIT',
   'TT05_ASTRO_SCOPE','TT05_ASTRO_TOPOLOGY','TT05_ASTRO_IDENTITY','TT05_ASTRO_UNSUPPORTED_EDIT','TT05_ASTRO_RICH_TITLE',
   'XMIND_TOPIC_ID','XMIND_SHEET_ID','XMIND_ARCHIVE_SIZE','XMIND_COMPRESSION','XMIND_DUPLICATE_ENTRY','XMIND_ENTRY_LIMIT','XMIND_ENTRY_NAME','XMIND_JSON_INVALID','XMIND_JSON_LIMIT','XMIND_JSON_MISSING','XMIND_JSON_SHAPE','XMIND_LIMIT_OPTION','XMIND_MANIFEST_ENTRY_MISSING','XMIND_OPTIONAL_MISSING','XMIND_TOPIC_LIMIT','XMIND_TOTAL_LIMIT','XMIND_UNSUPPORTED_FORMAT','XMIND_ZIP_INDEX','XMIND_ZIP_INVALID','XMIND_ZIP_SIZE',
   'TT05_BINDING','TT05_EDIT_ID','TT05_EXTENSION','TT05_NEW_DIAGNOSTIC','TT05_ORIGIN','TT05_PMD_IDENTITY','TT05_REFERENCE_ID','TT05_RICH_TITLE','TT05_ROUNDTRIP','TT05_SCOPE','TT05_SOURCE','TT05_TITLE_AMBIGUOUS','TT05_TITLE_EMPTY','TT05_TOPOLOGY','TT05_UNSUPPORTED_EDIT',

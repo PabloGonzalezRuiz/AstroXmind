@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -20,6 +22,10 @@ jobs:
       - name: Build Astro wiki
         id: build
         run: npm run build
+      - name: OBS-GATE — Verify diagnostic evidence
+        env:
+          OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
+        run: npm run obs:gate
       - name: Upload site artifact
         id: upload
         uses: actions/upload-artifact@v4

@@ -1,0 +1,22 @@
+{
+  "files": [
+    "src/lib/diagnostics.mjs",
+    ".github/workflows/ci.yml",
+    ".github/workflows/wiki-pages.yml",
+    ".github/workflows/wiki-ci.yml",
+    "package.json",
+    "scripts/obs-gate.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/obs-gate.test.mjs"
+  ],
+  "inducedFailure": "Cambio funcional sin evidencia, código inválido o prueba no modificada.",
+  "sanitizedResult": "Evento de fase quality.gate con código fijo OBS_GATE_REJECTED; no incluye contenido del documento.",
+  "limitations": "No certifica semántica de la prueba ni evita bypass administrativo; validación en CI pendiente."
+}

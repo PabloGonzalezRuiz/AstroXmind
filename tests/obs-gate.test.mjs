@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateGate,functional} from '../scripts/obs-gate.mjs';
+const source='src/lib/example.mjs', evidence='docs/observability/evidence/example.json', regression='tests/example.test.mjs';
+const valid={files:[source],phases:['quality.gate'],codes:['OBS_GATE_REJECTED'],tests:[regression],inducedFailure:'Cambio sin evidencia obligatoria',sanitizedResult:'Código fijo sin datos privados',limitations:'No demuestra cobertura semántica'};
+const run=(changed,entry=valid)=>validateGate(changed,()=>JSON.stringify(entry),()=>true);
+test('OBS-GATE acepta cambio funcional con evidencia y prueba modificada',()=>{assert.deepEqual(run([source,evidence,regression]),{errors:[],tests:[regression]});});
+test('OBS-GATE bloquea cambios sin evidencia y pruebas no modificadas',()=>{assert.ok(run([source]).errors.length);assert.ok(run([source,evidence]).errors.length);});
+test('OBS-GATE rechaza fases, códigos y rutas de prueba no permitidos',()=>{for(const entry of [{...valid,phases:['fake']},{...valid,codes:['UNKNOWN']},{...valid,tests:['../../private.test.mjs']}])assert.ok(run([source,evidence,regression],entry).errors.length);});
+test('OBS-GATE detecta cambios de CI y estilos, excluye documentación y pruebas',()=>{assert.ok(functional('.github/workflows/ci.yml'));assert.ok(functional('src/styles/main.css'));assert.equal(functional('docs/readme.md'),false);assert.equal(functional(regression),false);assert.deepEqual(run(['docs/readme.md']),{errors:[],tests:[]});});

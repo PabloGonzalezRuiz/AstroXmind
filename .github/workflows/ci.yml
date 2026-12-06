@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -37,6 +39,10 @@ jobs:
       - name: Build site
         id: build
         run: npm run build
+      - name: OBS-GATE — Verify diagnostic evidence
+        env:
+          OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
+        run: npm run obs:gate
       - name: Verify generated entrypoint
         id: verify
         run: test -f dist/index.html

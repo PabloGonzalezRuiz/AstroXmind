@@ -1,0 +1,38 @@
+import {execFileSync} from 'node:child_process';
+import {readFileSync,statSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+import {diagnosticPhases,diagnosticCode} from '../src/lib/diagnostics.mjs';
+
+export const functional = p => /^(src\/|scripts\/|examples\/|\.github\/workflows\/)/.test(p) && /\.(?:[cm]?[jt]sx?|astro|mdx|css|scss|json|ya?ml|py|sh|ps1)$/.test(p) && !/(?:^|\/)tests?\//.test(p) || /^(?:package(?:-lock)?\.json|astro\.config\..+|tsconfig.*\.json)$/.test(p);
+const evidencePath = p => /^docs\/observability\/evidence\/[a-z0-9-]+\.json$/.test(p);
+const testPath = p => /^tests\/[a-zA-Z0-9_.-]+\.test\.mjs$/.test(p);
+export function validateGate(changed, read, exists) {
+  const required=changed.filter(functional), errors=[], covered=new Set(), tests=new Set();
+  if(!required.length)return {errors,tests:[]};
+  for(const path of changed.filter(evidencePath)){
+    if(!exists(path))continue;
+    let e;try{e=JSON.parse(read(path));}catch{errors.push('Evidencia JSON inválida: '+path);continue;}
+    if(!e||!Array.isArray(e.files)||!e.files.length||!Array.isArray(e.phases)||!e.phases.length||!e.phases.every(p=>diagnosticPhases.includes(p))||!Array.isArray(e.codes)||!e.codes.length||!e.codes.every(c=>typeof c==='string'&&c!=='UNKNOWN'&&diagnosticCode(c)===c)||!Array.isArray(e.tests)||!e.tests.length||!['inducedFailure','sanitizedResult','limitations'].every(k=>typeof e[k]==='string'&&e[k].trim().length>=12)){
+      errors.push('Contrato de evidencia incompleto: '+path);continue;
+    }
+    for(const p of e.files){if(typeof p!=='string'||!functional(p)||!changed.includes(p))errors.push('Archivo declarado no pertenece al cambio: '+path);else covered.add(p);}
+    for(const p of e.tests){if(typeof p!=='string'||!testPath(p)||!changed.includes(p)||!exists(p))errors.push('Prueba nueva o modificada requerida: '+path);else tests.add(p);}
+  }
+  for(const p of required)if(!covered.has(p))errors.push('Sin evidencia OBS: '+p);
+  return {errors,tests:[...tests].sort()};
+}
+function git(args){return execFileSync('git',args,{encoding:'utf8'}).trim();}
+function main(){
+  try{
+    let base=process.argv[2]||process.env.OBS_BASE||'HEAD^';
+    if(/^0+$/.test(base))base='HEAD^';
+    if(base!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(base))throw Error('Base Git inválida');
+    const changed=execFileSync('git',['diff','--name-only','--no-renames','-z',base,'HEAD','--'],{encoding:'utf8'}).split('\0').filter(Boolean);
+    const exists=p=>{try{return statSync(p).isFile();}catch{return false;}};
+    const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists);
+    if(result.errors.length)throw Error(result.errors.join('\n'));
+    if(result.tests.length)execFileSync(process.execPath,['--test',...result.tests],{stdio:'inherit'});
+    console.log('[OBS-GATE] OK');
+  }catch(error){console.error('[OBS-GATE]',error.message);console.error(JSON.stringify({phase:'quality.gate',outcome:'error',code:'OBS_GATE_REJECTED'}));process.exitCode=1;}
+}
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main();
