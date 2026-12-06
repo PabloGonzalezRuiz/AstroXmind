@@ -1,0 +1,18 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_TARGET_MISSING",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Classic DOM lacks tree-label; partial cross-cell selection includes editorial number.",
+  "sanitizedResult": "Regression asserts nonempty exact semantic range and contextual action, original number retained, editorial omitted; no private text exported.",
+  "limitations": "Simulated DOM and player; physical mouse and touch acceptance remains pending."
+}
