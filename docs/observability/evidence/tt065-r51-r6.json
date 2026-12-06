@@ -1,0 +1,21 @@
+{
+  "files": [
+    "scripts/piper-worker.js",
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_TARGET_MISSING",
+    "TTS_PLAY_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Callback obsoleto tras salto; clic en control, descriptor, número editorial, arrastre y selección residual durante sesión.",
+  "sanitizedResult": "Prueba verifica destino canónico, pausa, resaltado, controles, temporizador, invalidación del audio anterior y restauración final; prueba de escala de síntesis al 80%. No se exportan textos ni audio.",
+  "limitations": "DOM y reproductor simulados; requiere validación física de ratón y táctil, ritmo auditivo y ausencia de audio residual. Saltos limitados a la tabla y plan activo; no amplía una selección."
+}

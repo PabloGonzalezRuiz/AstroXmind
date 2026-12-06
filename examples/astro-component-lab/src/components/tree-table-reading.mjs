@@ -57,6 +57,7 @@ export function installTreeTableReading(table,frame,workerUrl,playerOverride){
       if(!table.contains(range.startContainer)||!table.contains(range.endContainer))return [];
       return treeSelectionPlan(table,plan,range,mode==='from');
     },
+    keyAt(target){const cell=target.closest?.('td[data-tree-key],td[data-tree-number-for][data-tree-number-origin="original"]');if(!cell||cell.closest('astro-xmind-tree-table')!==table)return null;if(target.closest('.tree-number:not([data-tree-number-origin="original"])')&&cell.dataset.treeNumberOrigin!=='original')return null;if(cell.dataset.treeReadable==='false'&&!target.closest('.tree-number[data-tree-number-origin="original"]'))return null;return cell.dataset.treeKey??cell.dataset.treeNumberFor??null;},
     syncTarget:()=>table,
     capture:()=>table.captureReadingState(),
     restore(saved){clear();table.setReadingTarget(null);table.restoreReadingState(saved);},

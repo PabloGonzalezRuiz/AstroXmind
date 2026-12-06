@@ -47,7 +47,7 @@ self.onmessage=({data})=>{
     try{
       const {config,session}=runtime,pcm=[];
       for(const chunk of chunks(text))for(const ids of await phonemes(chunk,runtime)){
-        const feeds={input:new ort.Tensor('int64',ids.map(BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',[BigInt(ids.length)]),scales:new ort.Tensor('float32',[config.inference.noise_scale,config.inference.length_scale/(.9*rate),config.inference.noise_w])};
+        const feeds={input:new ort.Tensor('int64',ids.map(BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',[BigInt(ids.length)]),scales:new ort.Tensor('float32',[config.inference.noise_scale,config.inference.length_scale/(.8*rate),config.inference.noise_w])};
         const result=await session.run(feeds);if(pcm.length)pcm.push(new Float32Array(Math.round(config.audio.sample_rate*.12)));pcm.push(result.output.data);
       }
       const samples=new Float32Array(pcm.reduce((sum,p)=>sum+p.length,0));let offset=0;for(const p of pcm){samples.set(p,offset);offset+=p.length;}
