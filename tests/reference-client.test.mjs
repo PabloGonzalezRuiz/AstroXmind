@@ -1,3 +1,4 @@
+import {evalCompiledModule} from './compiled-module-helper.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -21,7 +22,7 @@ function setup(hash='', page=html){
  const tabs=scripts.find(script=>script.includes('customElements.define("starlight-tabs"'));
  const tree=scripts.find(script=>script.includes('customElements.define("astro-xmind-tree-table"'));
  assert.ok(tabs,'actual Starlight tabs bundle present');assert.ok(tree,'actual TreeTable bundle present');
- window.eval(tabs);window.eval(tree);
+ evalCompiledModule(window,tabs);evalCompiledModule(window,tree);
  return dom;
 }
 

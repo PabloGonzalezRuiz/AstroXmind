@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.1 · Incidencia CI de módulos compartidos · 06-12-2026
+
+PR #90: CI #737 y Build #770 fallan en 17 regresiones renderizadas por evaluar como script clásico un bundle Vite que ahora importa chunks ESM comunes. Corrección candidata: empaquetar el módulo compilado real y sus dependencias locales con esbuild antes de ejecutarlo en JSDOM, sin eliminar aserciones. Pendiente nueva ejecución. No fusionar hasta CI verde.
+
 ## TT-06.1 · Adaptador Markdown · 06-12-2026
 
 Extracción Eco PR #89 fusionada tras CI #735 y Build #768 correctos. Candidato Markdown integrado en Fuentes mediante EcoMarkdownReader: orden DOM, rango parcial exacto, lectura desde selección, resaltado y exclusión de controles, TreeTable y literal plegado. Aurora intacta. Prueba de selección parcial, listas anidadas y fallo Piper añadida. Pendiente CI, aceptación física y menú contextual TT-06.2; no certificar lectura mixta de representaciones ni segundo plano.
