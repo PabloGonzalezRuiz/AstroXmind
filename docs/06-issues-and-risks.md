@@ -101,3 +101,7 @@ Contrastados el 18-11-2026 con main publicado 6734829. [Estado](04-project-statu
 | Editor/StackBlitz | Copia aislada sin persistencia en la wiki ni sincronización automática con GitHub |
 
 Corregidos y publicados: 404 por colección ausente, enlaces sin base, numeración reactivada con prefijo erróneo y URLs de referencias cacheadas tras renombrado y prefijos literales de order en navegación (10/30.30 → ordinales consecutivos). Summary/Boundary sigue pendiente. IDs locales, referencias a nodos y backlinks están publicados.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Incidencia observada: exportación no permite elegir nombre. Requisito: nombre sugerido editable, extensión correcta y cancelación sin pérdida de edición. Hallazgo informado: regeneración de IDs internos del tema visual pese a conservar propiedades; investigar impacto antes de corregir. No afirmar certificación romana/alfabética ni aceptación Desktop.
