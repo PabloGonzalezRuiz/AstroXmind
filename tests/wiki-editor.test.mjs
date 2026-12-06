@@ -1,3 +1,4 @@
+import {evalCompiledModule} from './compiled-module-helper.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
@@ -604,7 +605,7 @@ test('preview clones run the actual Starlight tabs and TreeTable fold controls i
     for (const tag of ['starlight-tabs', 'astro-xmind-tree-table']) {
       const script = scripts.find(script => script.includes(`customElements.define("${tag}"`));
       assert.ok(script, tag);
-      window.eval(script);
+      evalCompiledModule(window,script);
     }
     const root = window.document.querySelector('[data-wiki-editor]');
     const source = root.querySelector('textarea').value;
@@ -741,7 +742,7 @@ test('TT-03.6: published study table folds selectively and reveals the active re
   try {
     const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
     const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
-    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
     const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table');
     assert.equal(table.dataset.treeProfile,'study');
     const byId=id=>table.querySelector('#ref-tt-estudio-'+id);
@@ -759,7 +760,7 @@ test('TT-03.6: floating labels follow viewport and stop at the cell boundary', a
   try {
     const {window}=dom;
     const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
-    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const table=cell.closest('astro-xmind-tree-table');const scroll=table.querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
@@ -783,7 +784,7 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     const {window}=dom;
     window.matchMedia=()=>({matches:true});
     const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
-    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const table=cell.closest('astro-xmind-tree-table');const scroll=table.querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
@@ -829,7 +830,7 @@ test('TT mobile: changing visual viewport updates floating labels without a docu
     Object.defineProperty(window,'visualViewport',{value:viewport});
     viewport.offsetTop=0;
     const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
-    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const scroll=cell.closest('astro-xmind-tree-table').querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
@@ -860,7 +861,7 @@ test('TT mobile: real FrameEjemplo follows its nested scrollport without window 
     const add=window.addEventListener.bind(window);
     window.addEventListener=(type,listener,options)=>{if(type!=='scroll'||!options?.capture)add(type,listener,options);};
     const scripts=[...componentPage.window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
-    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+    const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
     const practice=window.document.querySelector('[data-practice-editor]');installWikiEditor(practice);
     const picker=practice.querySelector('[data-practice-select]');picker.value='tree-table/articulo-159';picker.dispatchEvent(new window.Event('change'));
     const preview=practice.querySelector('[data-editor-result]');const table=preview.querySelector('astro-xmind-tree-table[data-tree-floating]');
@@ -889,7 +890,7 @@ test('TT05 actual compiled table preserves unnumbered content during mixed foldi
  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
  try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
  const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
- const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
  const table=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(t=>t.textContent.includes('Numeración editorial ampliada'));assert.ok(table);
  const cell=text=>[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.textContent.toLowerCase().includes(text.toLowerCase()));
  for(const [group,hidden,kept] of [['Romano mayúscula',['Primer caso','Hijo alfabético','Segundo hijo','Segundo caso'],['Observación común']],['Romano minúscula',['Caso nueve','Caso diez'],[]],['Letras mayúsculas',['Caso veintiséis','Caso veintisiete'],[]],['Letras minúsculas',['Caso uno','Caso dos','Epígrafe literal'],['El año 2024 es contenido']]]){
@@ -902,7 +903,7 @@ test('TT05 approved five-group bank folds every numbered cell',()=>{
  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
  try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
  const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
- const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
  const table=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(t=>/banco de plegado por celda/i.test(t.textContent.replace(/\s+/g,' ')));assert.ok(table);assert.ok(window.document.getElementById('tt05-banco-plegado'));
  for(const [name,count] of [['Solo originales',3],['Solo editoriales',4],['Mixto',4],['Enumeración larga',20],['Sin numeración',0]]){const parent=[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.querySelector('.tree-label')?.textContent.replace(/\s+/g,' ').trim().toLowerCase()===name.toLowerCase());assert.ok(parent);const key=parent.dataset.treeKey;const numbered=()=>[...table.querySelectorAll('td[data-tree-parent="'+key+'"][data-tree-enumerated="true"]')];assert.equal(numbered().length,count);const button=parent.querySelector('.tree-toggle');if(count){assert.ok(button);button.click();assert.equal(numbered().length,0);assert.ok(table.textContent.replace(/\s+/g,' ').includes('Observación final '+name));parent.querySelector('.tree-toggle').click();assert.equal(numbered().length,count);}else assert.equal(button,null);}
  }finally{dom.window.close();}
@@ -914,7 +915,7 @@ test('TT-06 compiled table reads folded nodes and restores the original fold sta
  const spoken=[],sources=[];window.Worker=class{constructor(url){assert.equal(url,'/AstroXmind/generated/piper/piper-worker.js');}postMessage({id,text}){spoken.push({text});this.onmessage({data:{id,buffer:new window.ArrayBuffer(44)}});}terminate(){}};window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const source={connect(){},disconnect(){},start(){},stop(){}};sources.push(source);return source;}};
  const flush=()=>new Promise(resolve=>setTimeout(resolve,0));
  const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
- const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
  const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table'),parent=table.querySelector('#ref-tt-estudio-extensa'),button=parent.querySelector('.tree-toggle');button.click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);
  const plan=JSON.parse(table.dataset.treeReadingPlan);table.querySelector('[data-tree-read="all"]').click();await flush();
  const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++){sources[i].onended();await flush();}assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+1).map(s=>s.text));

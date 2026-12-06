@@ -1,5 +1,21 @@
 # Reanudar AstroXmind
 
+## TT-06.2/3 · candidato de selección y árbol · 06-12-2026
+
+Build #772: 335/335 pruebas renderizadas correctas; OBS-GATE rechaza tres archivos sin evidencia, corregida cobertura documental en candidato. Selección intranodo TreeTable por rangos de texto legible, continuación y exclusión editorial; índice contextual de página abierta en árbol lateral, acciones documento/apartado/tabla y bucle. No afirma navegación entre documentos ni aceptación física. Pendiente CI del nuevo SHA, no fusionar antes. Aurora intacta.
+
+## TT-06.2 · Menú contextual compartido · candidato 06-12-2026
+
+Eco ofrece menú contextual al seleccionar texto y mediante botón derecho o Shift+F10, lectura de selección, bucle y continuación. Captura plan antes de cambio de foco; conserva semántica de cada adaptador y libera menú al desmontar. Markdown admite recorte exacto; TreeTable mantiene nodos completos hasta implementar mapeo seguro de rangos intranodo con numeración original/editorial. Pendiente CI, prueba física móvil/teclado y TT-06.3 árbol lateral. Aurora intacta. No certificar alcance completo.
+
+## TT-06.1 · Incidencia CI de módulos compartidos · 06-12-2026
+
+PR #90: CI #737 y Build #770 fallan en 17 regresiones renderizadas por evaluar como script clásico un bundle Vite que ahora importa chunks ESM comunes. Corrección candidata: empaquetar el módulo compilado real y sus dependencias locales con esbuild antes de ejecutarlo en JSDOM, sin eliminar aserciones. Pendiente nueva ejecución. No fusionar hasta CI verde.
+
+## TT-06.1 · Adaptador Markdown · 06-12-2026
+
+Extracción Eco PR #89 fusionada tras CI #735 y Build #768 correctos. Candidato Markdown integrado en Fuentes mediante EcoMarkdownReader: orden DOM, rango parcial exacto, lectura desde selección, resaltado y exclusión de controles, TreeTable y literal plegado. Aurora intacta. Prueba de selección parcial, listas anidadas y fallo Piper añadida. Pendiente CI, aceptación física y menú contextual TT-06.2; no certificar lectura mixta de representaciones ni segundo plano.
+
 ## TT-06.1 · Extracción Eco · candidato 06-12-2026
 
 Controlador Eco separado del adaptador TreeTable: plan, captura, revelado y restauración son el contrato de representación; sesión, dock, temporizador, bucle y audio compartidos. Regresión nueva con adaptador sintético no TreeTable y sustitución de sesión; conservar pruebas existentes. Pendiente CI antes de integrar, adaptador Markdown real, menús contextuales y pruebas físicas. Aurora intacta. Esta nota registra candidato, no aceptación.
