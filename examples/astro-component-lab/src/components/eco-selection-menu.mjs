@@ -27,7 +27,7 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     const x=event?.clientX||rect?.left||8,y=event?.clientY||rect?.bottom||8;
     menu.style.left=Math.max(8,Math.min(x,win.innerWidth-menu.offsetWidth-8))+'px';
     menu.style.top=Math.max(8,Math.min(y+8,win.innerHeight-menu.offsetHeight-8))+'px';
-    keyboard=true;returnFocus=previous;menu.querySelector('button').focus({preventScroll:true});
+    keyboard=true;returnFocus=previous;const savedRange=range?.cloneRange();menu.querySelector('button').focus({preventScroll:true});if(savedRange&&selection?.isCollapsed){selection.removeAllRanges();selection.addRange(savedRange);}
     return true;
   };
   const context=event=>{if(show(event)){event.preventDefault();event.stopPropagation();}};
