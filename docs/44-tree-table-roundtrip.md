@@ -1,0 +1,33 @@
+# TT-05 — Ida y vuelta XMind / PMD / AstroXmind
+
+## Alcance de la primera entrega (06-12-2026)
+
+El núcleo [TS `4cef7f1`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/feature/native-treetable-pmd/docs/native-treetable-pmd.md) crea PMD 1.0 vinculado al archivo original, con IDs y padres explícitos. El puente Astro `scripts/tt05-bridge.mjs` utiliza el mismo parser y modelo TreeTable del editor, asigna referencias estables a cada nodo y traduce cambios de título plano o procedencia de enumeración a un plan por ID. No usa números de fila como identidad. El escritor incorpora solo esos cambios en una copia del XMind original; rechaza cambios estructurales, títulos enriquecidos, estilos nuevos y propiedades no soportadas. Formatos automáticos desconocidos quedan opacos y diagnosticados.
+
+```mermaid
+flowchart LR
+  A[Original XMind] --> B[PMD vinculado]
+  B --> C[MDX TreeTable]
+  C --> D[Edición por ID]
+  D --> B
+  B --> E[Copia XMind]
+  A --> E
+```
+
+## Reproducir de forma local
+
+Compilar el núcleo TS de la rama indicada con `npm ci` y `npm run build`. En AstroXmind, con dependencias instaladas, usar Node 24, apuntando al `dist/src/core-api.js` de confianza:
+
+```sh
+node scripts/tt05-bridge-cli.mjs export /ruta/core-api.js original.xmind HOJA RAIZ salida
+node scripts/tt05-bridge-cli.mjs restore /ruta/core-api.js original.xmind HOJA RAIZ restaurado salida.mdx
+```
+
+La primera operación produce `salida.pmd.md` y `salida.mdx`. Editar la lista MDX, conservando las anotaciones `id=ref-xm-…` y el enlace a la misma fuente; la segunda devuelve `restaurado.xmind` y su PMD. No sobreescribe archivos existentes. El MDX puede probarse en una copia temporal de FrameEjemplo (no guardar contenido privado en repositorio público). La UI de selección/importación/exportación integrada queda pendiente; no se exige para la prueba local. No convertir este perfil vinculado en PMD autónomo sin diseñar transporte de recursos y preservar el mapa completo.
+
+## Evidencia del piloto real
+
+- 50 nodos asociados a referencias, 51 en la hoja completa, nueve entradas ZIP; diagnósticos cero.
+- Ida/vuelta sin cambios: archivo idéntico byte a byte.
+- Edición desde MDX: único nodo de ensayo `PRUEBA`→`PRUEBA TT-05`; igualdad del JSON restante completo, incluidos IDs, padres, estilos, marcadores, extensiones y otras propiedades; ocho entradas restantes idénticas por hash. Dos restauraciones editadas tienen las nueve entradas lógicamente idénticas; pueden variar fechas ZIP. CRC correcto.
+- Entregables privados `TT-05-Piloto-159-Editado.xmind`, `.pmd.md` y `.mdx`. La prueba no cambia el literal del artículo ni publica el mapa. Pendiente abrir/guardar con XMind Desktop 26.05 y cotejar el archivo devuelto; implementar formatos alternativos y UI integrada antes de certificar el alcance general. TT-06 lectura real permanece pendiente.

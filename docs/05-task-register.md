@@ -1,5 +1,9 @@
 # Registro de tareas
 
+## TT-05 · 06-12-2026
+
+Primer hito implementado: XMind→PMD→Astro→PMD→XMind con edición vinculada. Pendiente apertura/guardado Desktop, cotejo, patrones automáticos alternativos e integración interfaz. No iniciar TT-06.
+
 ## Cierre TT-03.8 / TT-04 · 06-12-2026
 
 Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.

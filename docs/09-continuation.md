@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-05 · primer round-trip vinculado · 06-12-2026
+
+Implementada primera entrega [contrato y procedimiento](44-tree-table-roundtrip.md), núcleo [TS `4cef7f1`](https://github.com/PabloGonzalezRuiz/xmind-md-ts/commit/4cef7f151070d6189c3f8b040d2154050c4e35bf). Piloto 159 privado: 50 referencias, 51 nodos, nueve entradas ZIP, cero diagnósticos. Sin cambios bytes idénticos; edición única PRUEBA→PRUEBA TT-05 desde Astro→PMD→XMind conserva el resto del JSON y ocho entradas. Solicitar apertura/guardado Desktop del entregable `TT-05-Piloto-159-Editado.xmind`, cotejar devolución; pendientes formatos automáticos no arábigos, importación/exportación integrada y generalización segura (original vinculado imprescindible; edición limitada a título plano y marcador de procedencia). No cerrar TT-05 general ni iniciar TT-06 sin autorización.
+
 ## Cierre TT-03.8 / TT-04 · 06-12-2026
 
 Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.

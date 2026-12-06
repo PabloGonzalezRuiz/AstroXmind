@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TT-05 · 06-12-2026
+
+Primera entrega reversible vinculada [documentada](44-tree-table-roundtrip.md): código TS y puente local Astro, piloto real con vuelta exacta y edición de título comprobada. Puertas próximas: prueba Desktop de apertura/guardado y reimportación, otros patrones nativos, integración UI para operación de importación/exportación. TT-06 posterior. No declarar códec universal ni PMD autónomo.
+
 ## Cierre TT-03.8 / TT-04 · 06-12-2026
 
 Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.

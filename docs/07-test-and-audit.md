@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-05 · 06-12-2026
+
+TS local 237/237 pruebas, verify completo e instalación limpia. Astro check correcto y 14 pruebas de catálogo, puente integrado programáticamente con núcleo real. Piloto 159: 50 referencias y 51 nodos; vuelta sin edición idéntica por bytes. Edición única con resto de content.json idéntico, otras ocho entradas por SHA y CRC correcto. Pendiente Desktop y verificación remota de entregas. [Evidencia](44-tree-table-roundtrip.md).
+
 ## Cierre TT-03.8 / TT-04 · 06-12-2026
 
 Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.

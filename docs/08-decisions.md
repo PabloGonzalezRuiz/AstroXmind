@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## TT-05 · 06-12-2026
+
+Usar parser PMD 1.0 existente y extensión explícita vinculada a SHA de XMind; el mapa original conserva recursos y propiedades no mapeadas. Identidad de nodo no derivada de una fila. No ejecutar edición genérica sin verificar alcance, ni publicar mapa privado. La primera entrega acepta títulos planos y marcador original; otras modificaciones se rechazan explícitamente.
+
 ## TT-03.8 / TT-04 · 05-12-2026
 
 Mantener lista estricta de paquete TS, incorporar solo la ruta pública `docs/native-writer.md` ya declarada en package.json. Separar ejemplos públicos sintéticos/literales de originales privados. Artículo 159 es laboratorio de proyección del texto oficial conservado, no una importación del mapa privado ni aprobación editorial del temario. Una celda numérica y su contenido comparten identidad y selección en editor. TT-05/06 conservan puertas independientes.
