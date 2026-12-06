@@ -11,7 +11,7 @@ export function piperPlayer(win,workerUrl){
     for(const entry of pending.values()){win.clearTimeout(entry.timer);entry.reject(Error('TTS_PIPER_LOAD_FAILED'));}pending.clear();
     worker?.terminate();worker=undefined;
   }
-  function synthesize(text,onStage){
+  function synthesize(text,onStage,requestedRate){
     if(!worker){
       try{worker=new win.Worker(workerUrl);}catch{throw Error('TTS_PIPER_LOAD_FAILED');}
       worker.onmessage=({data})=>{const entry=pending.get(data?.id);if(!entry)return;if(['model-load','model-reuse'].includes(data.stage)){entry.onStage?.(data.stage,data.durationMs);return;}pending.delete(data.id);win.clearTimeout(entry.timer);if(data.buffer instanceof win.ArrayBuffer)entry.resolve(data.buffer);else entry.reject(Error(data.code==='TTS_PIPER_SYNTH_FAILED'?'TTS_PIPER_SYNTH_FAILED':'TTS_PIPER_LOAD_FAILED'));};
@@ -19,13 +19,13 @@ export function piperPlayer(win,workerUrl){
     }
     return new Promise((resolve,reject)=>{
       const id=++sequence,timer=win.setTimeout(()=>{failWorker();},120000);pending.set(id,{resolve,reject,timer,onStage});
-      try{worker.postMessage({id,text});}catch{failWorker();}
+      try{worker.postMessage({id,text,rate:requestedRate});}catch{failWorker();}
     });
   }
   function haltSource(){generation++;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
   function stop(){prefetched=null;haltSource();}
-  async function prepare(text,onStage){
-    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(text,onStage);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
+  async function prepare(text,onStage,requestedRate=rate){
+    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(text,onStage,requestedRate);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
   }
   const player={
     unlock(){
@@ -35,17 +35,17 @@ export function piperPlayer(win,workerUrl){
       return context.resume();
     },
     stop,
-    setRate(value){if([.75,1,1.25,1.5].includes(value)){rate=value;if(source?.playbackRate)source.playbackRate.value=rate;}},
+    setRate(value){if([.75,1,1.25,1.5].includes(value)&&rate!==value){rate=value;prefetched=null;}},
     reportsPlayback:true,
     async play(text,onEnd,onError,onStage,nextText){
-      const cached=prefetched?.text===text?prefetched:null;prefetched=null;haltSource();const token=generation;
+      const cached=prefetched?.text===text&&prefetched.rate===rate?prefetched:null;prefetched=null;haltSource();const token=generation;
       const emit=(stage,ms)=>{if(token===generation)onStage?.(stage,ms);};
       try{
         let ready=cached?await cached.promise:await prepare(text,emit);if(token!==generation)return;if(cached&&ready)emit('prefetch-hit',ready.duration);if(!ready)ready=await prepare(text,emit);if(token!==generation)return;const {decoded}=ready;
         if(context.state!=='running')throw Error('TTS_PLAY_FAILED');
-        const current=context.createBufferSource();source=current;current.buffer=decoded;if(current.playbackRate)current.playbackRate.value=rate;current.connect(context.destination);
+        const current=context.createBufferSource();source=current;current.buffer=decoded;if(current.playbackRate)current.playbackRate.value=1;current.connect(context.destination);
         current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;onEnd();};current.start();onStage?.('audio-start');
-        if(token===generation&&typeof nextText==='string'&&nextText.trim()&&nextText.length<=10000){const slot={text:nextText,promise:null};prefetched=slot;slot.promise=prepare(nextText).then(value=>{if(prefetched===slot)emit('prefetch',value.duration);return value;},()=>null);}
+        if(token===generation&&typeof nextText==='string'&&nextText.trim()&&nextText.length<=10000){const slot={text:nextText,rate,promise:null};prefetched=slot;slot.promise=prepare(nextText,undefined,slot.rate).then(value=>{if(prefetched===slot)emit('prefetch',value.duration);return value;},()=>null);}
       }catch(error){if(token===generation)onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
     },
   };
