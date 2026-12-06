@@ -1,5 +1,16 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## Actualización operativa · TT-06.5.15 / R6-MD · 2026-12-07
+
+PR #99 fusionada: `74a354e0775525938e72075d44b33b48506698fd`. Head validado `5e9829095ae2b2eccd88d44ad720571cbb87187c`. CI #779 y Wiki Build #812 success, ambos OBS-GATE success y laboratorio independiente success. Publicación de main pendiente de confirmar.
+
+- TT-06.5.15: FAIL físico W previo (#93 comentario 7466982062), Tab salía del menú y Enter no accionaba opción esperada. Menú Eco compartido enfoca primera acción al abrir mediante selección, botón derecho o teclado; conserva plan semántico antes del foco y restaura rango visual si se colapsa. Tab/Mayús+Tab cíclicos, Enter ejecuta, Escape cierra y recupera foco anterior cuando disponible. Regresiones DOM en TreeTable y Markdown. Revalidación física pendiente; no declarar OK sólo por CI.
+- R6-MD: solicitud de paridad con TreeTable (#93 comentario 7467012921). Adaptador Markdown resuelve destino según plan activo (párrafo, encabezado, lista, celda mixta), sin ampliar selección/bucle. Motor compartido admite salto tras desbloqueo de audio, incluso durante síntesis y pausa, invalida callbacks obsoletos. Bloques de prosa con varios segmentos ambiguos no permiten salto; no se promete durante desbloqueo inicial ni entre documentos. Prueba mixta simulada; fixture físico mixto pendiente de verificar.
+- Banco W 04–14 OK registrados (#93; 11 corregido mediante PR #98, evidencia 7466828367; 10: 7466848835; 12: 7466871755; 13: 7466898065; 14: 7466917122). 11 de 40 aplicables, 5 parciales (01,03,21,23,24), 24 restantes incluyendo 15 FAIL pendiente de revalidación; 16 y 33 no aplican a W. Las siete correcciones R1–R6 aceptadas en W permanecen registradas; revalidar alcance afectado por PR #99. No extrapolar a móvil.
+
+Siguiente: confirmar Pages de merge o sucesor documental. Revalidar 15 en T y M: seleccionar con ratón, foco inicial en Leer selección, Enter directo; Tab y Mayús+Tab dentro del menú, Enter en otra opción, Escape sin audio; conservar rango y comprobar que controles externos no abren menú residual. Revalidar R6-MD en artículo 159: clic en otro párrafo mientras reproduce, durante síntesis y en pausa, sin ampliar plan ni alterar ajustes; verificar también destino mixto cuando exista fixture publicado. Continuar 17 tras 15 (16 reservado a táctil). Mantener #93 y TT-06.5 abiertos. OBS-GATE obligatorio.
+
+
 ## Actualización operativa · TT-06.5.11 · 2026-12-07
 
 PR #98 fusionada: `86685bfd04ac2e478f6c9946122136a32349ad5d`. Head validado `8044a579d6e204c28d0454800e6a00070575e70b`; CI #768 y Wiki Build #801 completos success, ambos OBS-GATE success. CI #767 falló por fixture sin numeración editorial; corregido con numbering=siblings y cuatro combinaciones clásico/estudio × inline/separate. Empaquetado Windows omitido en PR. Publicación de main pendiente de confirmación.
