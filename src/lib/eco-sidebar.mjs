@@ -17,9 +17,13 @@ export function installEcoSidebar(doc){
   const native=table.getAttribute('data-eco-native-root');
   const cells=[...table.querySelectorAll('td[data-tree-key]')];
   const rootCell=native?cells.find(c=>c.id===native||c.id.endsWith(native)):null;
-  const semantic=rootCell?.querySelector('.tree-label')??table.querySelector('td[data-tree-key="0"] .tree-label');
-  const label=semantic?.textContent.trim()||'Tabla '+index;
-  if(semantic&&visible(semantic))return label;
+  const roots=cells.filter(c=>c.getAttribute('data-tree-parent')==='');
+  const cell=rootCell??(roots.length===1?roots[0]:null)??cells.find(c=>c.hasAttribute('data-tree-header'));
+  const semantic=cell?.querySelector('.tree-label')??cell;
+  const copy=semantic?.cloneNode(true);
+  copy?.querySelectorAll('button,.tree-number,.tree-fold-summary,[aria-hidden="true"],[data-reading-ignore]').forEach(n=>n.remove());
+  const label=copy?.textContent.replace(/\s+/g,' ').trim()||'Tabla '+index;
+  if(semantic&&visible(semantic)&&label!=='Tabla '+index)return label;
   const title=doc.createElement('div');title.dataset.ecoTableTitle='';title.setAttribute('data-reading-ignore','');title.className='eco-representation-title';title.textContent=label;table.prepend(title);generatedTitles.push(title);return label;
  };
  const outside=e=>{if(!e.target.closest?.('[data-eco-sidebar-menu]'))closeMenu();};
