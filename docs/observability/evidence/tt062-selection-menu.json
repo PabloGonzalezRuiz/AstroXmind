@@ -1,0 +1,22 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_SELECTION_EMPTY",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Pérdida de selección al pulsar acción contextual; plan capturado antes de foco.",
+  "sanitizedResult": "Sin telemetría ni almacenamiento persistente del rango.",
+  "limitations": "TreeTable conserva selección por nodo completo; recorte intranodo pendiente. Menú táctil y teclado pendientes de prueba física."
+}

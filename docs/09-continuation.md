@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.2 · Menú contextual compartido · candidato 06-12-2026
+
+Eco ofrece menú contextual al seleccionar texto y mediante botón derecho o Shift+F10, lectura de selección, bucle y continuación. Captura plan antes de cambio de foco; conserva semántica de cada adaptador y libera menú al desmontar. Markdown admite recorte exacto; TreeTable mantiene nodos completos hasta implementar mapeo seguro de rangos intranodo con numeración original/editorial. Pendiente CI, prueba física móvil/teclado y TT-06.3 árbol lateral. Aurora intacta. No certificar alcance completo.
+
 ## TT-06.1 · Incidencia CI de módulos compartidos · 06-12-2026
 
 PR #90: CI #737 y Build #770 fallan en 17 regresiones renderizadas por evaluar como script clásico un bundle Vite que ahora importa chunks ESM comunes. Corrección candidata: empaquetar el módulo compilado real y sus dependencias locales con esbuild antes de ejecutarlo en JSDOM, sin eliminar aserciones. Pendiente nueva ejecución. No fusionar hasta CI verde.

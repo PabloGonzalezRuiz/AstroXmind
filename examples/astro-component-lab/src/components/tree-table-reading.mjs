@@ -6,7 +6,7 @@ export function installTreeTableReading(table,frame,workerUrl,playerOverride){
   let highlighted=[];
   const clear=()=>{highlighted.forEach(cell=>cell.removeAttribute('data-tree-reading-active'));highlighted=[];};
   const adapter={
-    label:'Lectura de tabla',allLabel:'Leer tabla',
+    label:'Lectura de tabla',allLabel:'Leer tabla',selectionRoot:table,
     plan(mode){
       const plan=parseTreeReadingPlan(table.getAttribute('data-tree-reading-plan'));
       if(mode==='all')return plan;

@@ -1,4 +1,5 @@
 import {piperPlayer} from './piper-player.mjs';
+import {installEcoSelectionMenu} from './eco-selection-menu.mjs';
 
 const activeByWindow=new WeakMap();
 
@@ -34,12 +35,13 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   }
   const stop=()=>finish('cancelled','Lectura detenida','USER_CANCELLED','expected');
   const reject=(code,message)=>{status.textContent=message;diagnostic('error',code,'expected');};
-  function start(mode){
-    let plan;try{plan=adapter.plan(mode);}catch{return reject('TTS_TREE_PLAN_INVALID','No se puede leer este contenido.');}
+  function start(mode,preparedPlan,repeat){
+    let plan;try{plan=preparedPlan??adapter.plan(mode);}catch{return reject('TTS_TREE_PLAN_INVALID','No se puede leer este contenido.');}
     if(!Array.isArray(plan)||!plan.every(s=>typeof s?.text==='string'&&s.text.trim()&&typeof s.key==='string'))return reject('TTS_TREE_PLAN_INVALID','No se puede leer este contenido.');
     if(!plan.length)return reject('TTS_TREE_SELECTION_EMPTY','No hay contenido legible.');
     let unlocked;try{unlocked=player.unlock();}catch{return reject('TTS_TREE_UNAVAILABLE','El navegador no admite el motor Piper local.');}
     activeByWindow.get(win)?.();
+    if(repeat!==undefined){loop.checked=repeat;dockLoop.checked=repeat;}
     const token=++generation;
     run={state:adapter.capture(),paused:false,index:0,playback:0,length:plan.length};activeByWindow.set(win,stop);stopButton.disabled=false;dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);diagnostic('start');
     function advance(index){
@@ -77,5 +79,6 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   });
-  return ()=>{stop();controls.remove();dock.remove();};
+  const cleanMenu=adapter.selectionRoot?installEcoSelectionMenu(adapter.selectionRoot,frame,adapter,start):()=>{};
+  return ()=>{cleanMenu();stop();controls.remove();dock.remove();};
 }

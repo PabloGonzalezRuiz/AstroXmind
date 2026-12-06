@@ -341,3 +341,13 @@ test('TT-06.1 Markdown: DOM order, nested lists, exact range and representation 
  const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end,error)=>spoken.push({text,end,error})});frame.querySelector('[data-tree-read="selected"]').click();await Promise.resolve();assert.equal(spoken[0].text,'no do');assert.equal(root.querySelectorAll('[data-eco-markdown-active]').length,1);spoken[0].error('TTS_PIPER_SYNTH_FAILED');assert.equal(root.querySelectorAll('[data-eco-markdown-active]').length,0);cleanup();
  }finally{dom.window.close();}
 });
+
+test('TT-06.2 Eco contextual menu retains range after focus loss and starts looping',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><article><p>Uno dos tres</p></article></main>');
+ try{const {window}=dom,root=window.document.querySelector('article'),frame=window.document.querySelector('#frame'),spoken=[];
+ const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end,error)=>spoken.push({text,end,error})});
+ const range=window.document.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
+ const context=new window.MouseEvent('contextmenu',{bubbles:true,cancelable:true,clientX:10,clientY:10});root.querySelector('p').dispatchEvent(context);assert.equal(context.defaultPrevented,true);
+ const menu=frame.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);window.getSelection().removeAllRanges();menu.querySelector('[data-eco-choice="loop"]').click();await Promise.resolve();assert.equal(spoken[0].text,'dos');spoken[0].end();assert.equal(spoken[1].text,'dos');cleanup();assert.equal(frame.querySelector('.eco-selection-menu'),null);
+ }finally{dom.window.close();}
+});

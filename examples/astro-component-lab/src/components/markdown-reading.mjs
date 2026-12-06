@@ -1,6 +1,6 @@
 import {installEcoReading} from './eco-reading.mjs';
 
-const excluded='[data-reading-ignore],[data-tree-readable="false"],[aria-hidden="true"],[hidden],.sr-only,.legislation-provenance,astroxmind-tree-table,.xmind-tree-table,details,button,script,style,nav,pre';
+const excluded='[data-reading-ignore],[data-tree-readable="false"],[aria-hidden="true"],[hidden],.sr-only,.legislation-provenance,astro-xmind-tree-table,.xmind-tree-table,details,button,script,style,nav,pre';
 const blocks='p,li,h1,h2,h3,h4,h5,h6,td,th,blockquote,dt,dd';
 
 /** Orden del DOM, sin repetir texto de listas anidadas ni leer otras representaciones. */
@@ -26,7 +26,7 @@ export function installMarkdownReading(root,frame,workerUrl,playerOverride){
   const win=root.ownerDocument.defaultView;let active=null;
   const clear=()=>{active?.removeAttribute('data-eco-markdown-active');active=null;};
   return installEcoReading({
-    label:'Lectura de documento',allLabel:'Leer documento',
+    label:'Lectura de documento',allLabel:'Leer documento',selectionRoot:root,
     plan(mode){
       if(mode==='all')return markdownReadingPlan(root);
       const selection=win.getSelection();
