@@ -1,3 +1,4 @@
+import {ecoTargetIdentity} from '../../examples/astro-component-lab/src/components/eco-target-identity.mjs';
 /** Índice contextual de lectura de la página abierta, sin navegación ni audio automático. */
 export function installEcoSidebar(doc){
  const sidebar=doc.querySelector('[data-sync-sidebar]'),current=sidebar?.querySelector('a[aria-current="page"]');
@@ -10,7 +11,7 @@ export function installEcoSidebar(doc){
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
  const entries=[];
  const add=(label,target,mode,receiver,parent=list)=>{
-  const li=doc.createElement('li'),button=doc.createElement('button');button.type='button';button.textContent=label;button.title='Opciones de lectura';li.append(button);
+  const li=doc.createElement('li'),button=doc.createElement('button');button.type='button';button.textContent=label;button.title='Opciones de lectura';const identity=ecoTargetIdentity(root,target);button.dataset.ecoTargetId=identity.id;button.dataset.ecoIdentity=identity.persistent?'anchor':'local';li.append(button);
   const actions=doc.createElement('div');actions.hidden=true;
   for(const [text,repeat] of [['Leer',false],['Leer en bucle',true]]){
    const action=doc.createElement('button');action.type='button';action.textContent=text;action.addEventListener('click',()=>{actions.hidden=true;button.setAttribute('aria-expanded','false');receiver.dispatchEvent(new doc.defaultView.CustomEvent('astroxmind:eco-read',{detail:{mode,target,repeat}}));});actions.append(action);
@@ -41,7 +42,7 @@ export function installEcoSidebar(doc){
   if(!['reading','paused'].includes(d.state))return;
   const candidates=entries.filter(e=>e.receiver===d.root);
   if(!candidates.length){clear();owner=null;return;}
-  let entry=candidates.find(e=>e.target===d.target);
+  let entry=entries.find(e=>e.target===d.target&&(e.receiver===d.root||e.receiver===d.target));
   if(!entry&&d.target){
    entry=candidates.filter(e=>e.mode==='section'&&(e.target.compareDocumentPosition(d.target)&4)).at(-1);
   }

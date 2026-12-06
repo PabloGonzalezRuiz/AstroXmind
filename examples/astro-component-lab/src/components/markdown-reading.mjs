@@ -1,4 +1,5 @@
 import {installEcoReading} from './eco-reading.mjs';
+import {parseTreeReadingPlan} from './tree-reading-core.mjs';
 
 const excluded='[data-reading-ignore],[data-tree-readable="false"],[aria-hidden="true"],[hidden],.sr-only,.legislation-provenance,astro-xmind-tree-table,.xmind-tree-table,details,button,script,style,nav,pre';
 const blocks='p,li,h1,h2,h3,h4,h5,h6,td,th,blockquote,dt,dd';
@@ -22,19 +23,32 @@ export function markdownReadingPlan(root,range=null){
   return segments.filter(s=>s.text.trim()).map(s=>({...s,text:s.text.replace(/\s+/g,' ').trim()}));
 }
 
+/** Intercala tablas por posición DOM, sin leer sus celdas dos veces. */
+export function mixedReadingPlan(root,range=null){
+  const prose=markdownReadingPlan(root,range);
+  const tables=[...root.querySelectorAll('astro-xmind-tree-table')].filter(t=>!t.parentElement?.closest(excluded)&&!t.closest('[hidden]')&&(!range||range.intersectsNode(t)));
+  const segments=[...prose];
+  for(const table of tables){
+    const plan=parseTreeReadingPlan(table.getAttribute('data-tree-reading-plan'));
+    for(const segment of plan)segments.push({...segment,treeKey:segment.key,target:table,table});
+  }
+  segments.sort((a,b)=>a.target===b.target?0:(a.target.compareDocumentPosition(b.target)&4)?-1:1);
+  return segments.map((segment,index)=>({...segment,key:String(index)}));
+}
+
 export function installMarkdownReading(root,frame,workerUrl,playerOverride){
-  const win=root.ownerDocument.defaultView;let active=null;
-  const clear=()=>{active?.removeAttribute('data-eco-markdown-active');active=null;};
+  const win=root.ownerDocument.defaultView;let active=null,activeTable=null;const snapshots=new Map();
+  const clear=()=>{active?.removeAttribute('data-eco-markdown-active');active=null;if(activeTable){activeTable.querySelectorAll('[data-tree-reading-active]').forEach(n=>n.removeAttribute('data-tree-reading-active'));activeTable.setReadingTarget?.(null);activeTable=null;}};
   return installEcoReading({
     label:'Lectura de documento',allLabel:'Leer documento',selectionRoot:root,
     plan(mode){
-      if(mode==='all')return markdownReadingPlan(root);
+      if(mode==='all')return mixedReadingPlan(root);
       const selection=win.getSelection();
       if(!selection||selection.isCollapsed||!selection.rangeCount)return [];
       const range=selection.getRangeAt(0).cloneRange();
       if(!root.contains(range.startContainer)||!root.contains(range.endContainer))return [];
       if(!markdownReadingPlan(root,range).length)return [];
-      if(mode==='from')range.setEnd(root,root.childNodes.length);
+      if(mode==='from'){range.setEnd(root,root.childNodes.length);return mixedReadingPlan(root,range);}
       return markdownReadingPlan(root,range);
     },
     sectionPlan(target){
@@ -42,13 +56,14 @@ export function installMarkdownReading(root,frame,workerUrl,playerOverride){
       const level=Number(target.tagName.slice(1));if(!/^H[1-6]$/.test(target.tagName))return [];
       const range=root.ownerDocument.createRange();range.setStartBefore(target);range.setEnd(root,root.childNodes.length);
       const next=[...root.querySelectorAll('h1,h2,h3,h4,h5,h6')].find(h=>!h.closest(excluded)&&Number(h.tagName.slice(1))<=level&&(target.compareDocumentPosition(h)&4));
-      if(next)range.setEndBefore(next);return markdownReadingPlan(root,range);
+      if(next)range.setEndBefore(next);return mixedReadingPlan(root,range);
     },
     syncTarget:segment=>segment.target,
-    capture:()=>null,
-    restore:clear,
+    capture:()=>{snapshots.clear();return null;},
+    restore(){clear();for(const [table,state] of snapshots)table.restoreReadingState?.(state);snapshots.clear();},
     reveal(segment,follow){
       clear();if(!root.contains(segment.target))return false;
+      if(segment.table){const table=segment.table;if(!table.captureReadingState||!table.revealNode)return false;if(!snapshots.has(table))snapshots.set(table,table.captureReadingState());table.setReadingTarget(segment.treeKey);activeTable=table;const cell=table.revealNode(segment.treeKey);if(!cell)return false;cell.setAttribute('data-tree-reading-active','true');table.querySelectorAll('td[data-tree-number-for][data-tree-number-origin="original"]').forEach(n=>{if(n.dataset.treeNumberFor===segment.treeKey)n.setAttribute('data-tree-reading-active','true');});if(follow)cell.scrollIntoView?.({block:'center',inline:'nearest',behavior:'instant'});return true;}
       active=segment.target;active.setAttribute('data-eco-markdown-active','true');
       if(follow)active.scrollIntoView?.({block:'center',inline:'nearest',behavior:'instant'});
       return true;

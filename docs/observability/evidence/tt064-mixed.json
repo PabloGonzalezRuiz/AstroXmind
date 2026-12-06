@@ -1,0 +1,22 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-target-identity.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "src/lib/eco-sidebar.mjs",
+    "src/components/navigation/EcoMarkdownReader.astro"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_TARGET_MISSING",
+    "TTS_PIPER_SYNTH_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Fallo Piper durante tabla en plan mixto; restauración de estado y ausencia de texto duplicado.",
+  "sanitizedResult": "Prueba del recorrido canónico y limpieza local; no transmite contenido.",
+  "limitations": "Identidad de ancla cuando existe; fallback local no persistente. Lectura mixta página actual, selección parcial mixta y persistencia de tablas sin ancla pendientes."
+}
