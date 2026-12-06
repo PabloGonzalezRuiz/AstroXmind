@@ -1,5 +1,18 @@
 # Hoja de ruta
 
+## Orden de ejecución vigente · 06-12-2026
+
+Esta sección prevalece sobre las instrucciones históricas de reanudación. La observabilidad de desarrollo (OBS-01.1/01.2/01.4 y OBS-GATE) es transversal, con núcleo y CI operativos según validaciones anteriores; no equivale a cobertura exhaustiva. La telemetría remota y beta pública quedan aplazadas y no bloquean ninguna fase. Infraestructura exclusivamente GitHub.
+
+1. **TT-05 — Validación final del circuito local:** cotejar exportaciones editadas y reimportación, identidad, numeración nativa (incluidos patrones alternativos), conservación de texto, marcadores y estilos; registrar diagnósticos y regresiones. Aceptación física cuando proceda. No repetir pruebas ya acreditadas.
+2. **TT-06 — Lectura real:** orden semántico/visual y TTS, exclusión de numeración estructural y celdas descriptivas, plegado, selección, bucle y comprobación móvil.
+3. **TT-07 — Navegación contextual continua:** árbol, recorrido, posición, anterior/siguiente y continuidad de lectura.
+4. **Piloto pregunta → temario XMind:** pregunta real, fragmento depurado, inserción incremental y vínculos recíprocos, comprobación Desktop.
+5. Resto del backlog funcional según dependencias; OBS-01.3/01.5 solo por decisión expresa.
+
+**Protocolo de entrega:** al concluir cada actuación, informar de resultados verificables, estado CI, límites y siguiente tarea concreta; presentar en ChatGPT un botón que permita al usuario activar esa tarea. No iniciar la fase siguiente sin autorización. Si hay pruebas físicas pendientes, ofrecer primero el paso de validación correspondiente. Mantener OBS-GATE y añadir diagnóstico y regresión a cada cambio.
+
+
 ## OBS-01 — Observabilidad y diagnóstico transversal · prioridad inmediata · 06-12-2026
 
 Requisito de Pablo: todas las fases actuales y futuras de AstroXmind deben permitir al asistente identificar y diagnosticar errores sin depender de capturas ni de que el usuario abra F12. Aceptación manual inicial TT-05 UI: Pablo confirma exportación «patata dos» y una segunda edición abierta correctamente en Desktop; falta ampliar el cotejo y enumeraciones nativas. La observabilidad se incorpora como siguiente trabajo prioritario, no declara el cierre general TT-05.
@@ -13,7 +26,7 @@ Requisito de Pablo: todas las fases actuales y futuras de AstroXmind deben permi
 
 Mejora relacionada de UX pendiente: diálogo «Guardar como» con nombre sugerido modificable antes de descarga.
 
-**Primera entrega OBS-01.1/02/04/05:** [contrato e inventario](45-observabilidad.md), registro transversal local, TT-05 correlacionado, informes voluntarios y agregador offline, diagnóstico CI; pendiente validar despliegue y usuario, ampliar códigos/fases internas y elegir destino seguro para transporte privado. OBS-01.3 y panel remoto no activados. Prioridad antes de TT-06: únicamente diagnóstico de desarrollo y regresiones, no transporte remoto ni beta pública.
+**Primera entrega OBS-01.1/02/04/05:** [contrato e inventario](45-observabilidad.md), registro transversal local, TT-05 correlacionado, informes voluntarios y agregador offline, diagnóstico CI; validaciones automatizadas anteriores correctas; pendiente aceptación física y ampliar códigos/fases internas según necesidad. Destino remoto aplazado. OBS-01.3 y panel remoto no activados. Prioridad antes de TT-06: únicamente diagnóstico de desarrollo y regresiones, no transporte remoto ni beta pública.
 
 
 ## TT-05 · interfaz local entregada · 06-12-2026
