@@ -1,5 +1,10 @@
 # TT-05 — Ida y vuelta XMind / PMD / AstroXmind
 
+## Estado vigente y siguiente actuación · 06-12-2026
+
+Interfaz local entregada y primeras exportaciones editadas abiertas correctamente en Desktop según aceptación del usuario. No repetir las comprobaciones ya acreditadas; queda ampliar el cotejo de archivos editados, reimportación y patrones nativos alternativos. Verificar conservación de identidad, texto, numeración estructural separada, marcadores y estilos; registrar fallos mediante el colector local y añadir regresiones conforme a OBS-GATE. La aceptación de todos los formatos no está certificada. Telemetría remota y beta pública aplazadas, no bloqueantes. Tras cierre del alcance TT-05 y autorización expresa, TT-06 lectura real y TT-07 navegación. Consultar [orden vigente](03-roadmap.md) y ofrecer botón de activación del siguiente paso al usuario.
+
+
 ## Interfaz local TT-05 UI · 06-12-2026
 
 Abrir [XMind · Importar y exportar](https://pablogonzalezruiz.github.io/AstroXmind/xmind/) (también enlazada desde FrameEjemplo), seleccionar el archivo `.xmind` local (máximo 32 MiB), elegir hoja/tabla nativa y editar la lista en el mismo editor de prácticas con previsualización, plegado y sincronización. Descargar PMD o XMind reconstruido; el archivo original queda en memoria, no se transmite ni se guarda en GitHub. Cambiar archivo/tabla o cerrar requiere confirmación si se modificó el MDX. Los errores no descartan la edición. Los títulos planos y marcador original son los cambios reversibles admitidos; se rechaza estructura o estilo no soportado. El PMD necesita el original vinculado, no es un mapa autónomo.
