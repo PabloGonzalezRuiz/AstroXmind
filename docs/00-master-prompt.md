@@ -1,5 +1,16 @@
 # Prompt maestro de continuidad
 
+## Actualización operativa · TT-06.5.11 · 2026-12-07
+
+PR #98 fusionada: `86685bfd04ac2e478f6c9946122136a32349ad5d`. Head validado `8044a579d6e204c28d0454800e6a00070575e70b`; CI #768 y Wiki Build #801 completos success, ambos OBS-GATE success. CI #767 falló por fixture sin numeración editorial; corregido con numbering=siblings y cuatro combinaciones clásico/estudio × inline/separate. Empaquetado Windows omitido en PR. Publicación de main pendiente de confirmación.
+
+Defecto físico W: selección parcial entre celdas del ejemplo «Solo número entre hermanos» (Tabla 8), sin menú y mensaje «No hay contenido legible» (#93 comentario 7466675842). Causa: perfil clásico sin .tree-label; motor usa celda como fallback, excluye números y resumen de plegado del recorrido de etiqueta, conserva blancos y límites de rango, mantiene objetivos originales separados. Pruebas sobre ambos perfiles y disposiciones de numeración, menú y reproductor simulado. No confundir CI con aceptación física.
+
+Banco W: 04–09 OK físicos previamente registrados en #93 (7466311958, 7466319934, 7466327899, 7466346346, 7466377723, 7466406892). Caso 10 pendiente; 11 FAIL provisional en revisión anterior, pendiente de revalidación; 01,03,12,13,14,21,23,24 parciales; otros casos pendientes salvo 16 y 33 no aplicables a W. Las siete correcciones R1–R6 aceptadas en W permanecen registradas; revalidar sólo alcance afectado por esta modificación. Versiones exactas de navegador/SO y SHA servido en casos 04–09 no comunicados.
+
+Siguiente: confirmar publicación Pages de la fusión o sucesora documental; entonces revalidar 11 en Windows Chrome con Ctrl+F5, selección desde parte de «Reinicio en uno» hasta parte de «Continúa desde dos», verificar menú, extremos exactos, orden y exclusión editorial. Comprobar también selección con número original y mezcla de ambos tipos; si el ejemplo no lo contiene, usar otro del banco. Caso 10 requiere formato enriquecido, no inferirlo del caso 11. No cerrar TT-06.5 ni #93; faltan entornos móviles y resto del banco. OBS-GATE obligatorio.
+
+
 ## Actualización operativa · TT-06.5 · aceptación R1–R6 en Windows Chrome · 2026-12-06
 
 Base funcional vigente: `ed78ac0bab03bc338043c6f5c8579ad346a772de`, PR #97 fusionado, revisión publicada comprobada `8545a96514f1c3608bfc2da8b4f927fca34113eb`. Pages #592 y #593 success; Build #797 y #798 success; CI #764 cancelado, CI #765 success. CI #763 y Build #796 del PR y ambos OBS-GATE success. La revisión posterior documental no introduce cambios funcionales.
