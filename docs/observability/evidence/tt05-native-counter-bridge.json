@@ -1,0 +1,23 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "scripts/tt05-bridge.mjs",
+    "src/lib/tt05-core-pin.mjs",
+    "examples/astro-component-lab/src/catalog/components.json"
+  ],
+  "phases": [
+    "xmind.project",
+    "xmind.export",
+    "editor.preview"
+  ],
+  "codes": [
+    "TT05_ASTRO_UNSUPPORTED_EDIT"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/tt05-workspace.test.mjs"
+  ],
+  "inducedFailure": "Alterar el contador de un nodo vinculado debe rechazar la exportación.",
+  "sanitizedResult": "Prueba prevista de código fijo TT05_ASTRO_UNSUPPORTED_EDIT; no registrar texto ni identificadores.",
+  "limitations": "Banco reducido de muestra Desktop; CI y prueba del archivo íntegro en navegador pendientes. Solo arábiga nativa certificable."
+}

@@ -253,3 +253,10 @@ test('TT05 mixed selective folding uses dedicated number cells, not provenance',
  assert.equal(cells.find(c=>c.numberingOrigin==='original').enumerated,true);
  assert.equal(cells.find(c=>c.labelHtml==='Observación común').enumerated,false);
 });
+
+test('TT05: marked native counters share sequence and preserve raw title while reading the original number',()=>{
+ const cells=buildTreeTableRows('<ul><li>Rama [numbering=none]<ul><li>Primero [numberingOrigin=original; numbering=arabic]</li><li>Segundo [numbering=arabic]</li><li>Tercero [numberingOrigin=original; numbering=arabic]</li><li>Observación [numbering=none]</li></ul></li></ul>',{profile:'study',numbering:'path',collapsible:true});
+ assert.deepEqual(cells.flat().filter(c=>c.numberLabel).map(c=>[c.numberLabel,c.numberingOrigin,c.labelHtml]),[['1.','original','Primero'],['2.','editorial','Segundo'],['3.','original','Tercero']]);
+ assert.equal(cells.flat()[0].hiddenCount,3);
+ assert.deepEqual(treeReadingSegments(cells).map(s=>s.text),['Rama','1. Primero','Segundo','3. Tercero','Observación']);
+});

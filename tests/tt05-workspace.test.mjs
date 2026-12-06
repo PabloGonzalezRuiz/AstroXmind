@@ -115,3 +115,36 @@ test('TT05: reimport edited archive, preserve all untouched native topics and re
  for(const entry of before.entries.filter(e=>e.name!=='content.json'))assert.equal(after.entries.find(e=>e.name===entry.name).sha256,entry.sha256);
  const next=core.exportNativeTreeTablePmd(out,sheet.id,root.id);assert.deepEqual(next.nodes,p.nodes);assert.deepEqual(core.restoreNativeTreeTablePmd(out,next.pmd),out);assert.throws(()=>core.restoreNativeTreeTablePmd(out,p.pmd),/TT05_SOURCE/);
 });
+
+/* Reduced bank derived from the Desktop-saved 06-12-2026 archive: original
+ * hierarchy, titles, native extensions and exact PNG; IDs anonymized,
+ * unrelated sheets, resources, styles and metadata not published. */
+const nativeBank=Buffer.from('UEsDBBQAAAAIAHF7hl1owt7DfgIAAEkMAAAMAAAAY29udGVudC5qc29u1VZLbtswEL2KoHXqmvrZyk7+IDDQOGjrdhNkQVFjh6hEChRlGCgC9ALd9QI9Qxbd1zfpSUpRSiu2sGwjgOvuTHPmzXvDNwPdfrRpYl9admFfWLbgXC54Ton65+mCoepGUplCdVwIgAWOU7C+f7PmZQYCE7p9ZBbDkq5xFVtIURJZChinuCiqJC5WvU1GWdIraU8qBFkh9CTPa1yVRO5pmghgujKWEpN7qOrf/uLhGDyiqv6NoCvKcNoqvh/HNXBu3syuZvPolfXj0xcrEtuvMV1pINhIYAXlrKizc8HXNAHxlx5WZjEIyla6PGcqTerquSoPgumiulHpCyxwrLr78HCnYjMsPoBo4OvDLKnha1m2DtuvyNut6G0ZM7qG9HwUPVz8tpZvEJ8oW6TKWAVVbtLwoopvJwQdSmFVsoRbkEKm+PLzVDwwBcQFiHUzQEvt5A7xQyN3VA3ANKFSVTpyAkIDaDqZLVQn/8kI7OeK+h1kT+ju9kMgdKxvkdOl4vTONbi5z/AkMnfPuDLlNd1IfJQhkb97rjXaeQ4zCjpe9VS8DUKD/7OPw+c40Nxmk8qBUZ5SgkWTUgPhZrE1xrSi1++2nw/88jB30DxazN5HuqnTZmSt6ECkHZujjLlIlFK1BTqkOs5eHqMTO85x91Ian4LSH40yt9K08sRYYQnetpL2xYHvZi6ohZLDrQQs0oBGtlE+6I4e6YfVlG1SFpJn13pIrgQv86JdWHfBGCdqDpK6ZjirVbbd3g4QUPBSEB20wfnl07l46Sb+krh9D7x+sATiBwMPXKePYhcNSTh00SAJfez5HvLV734YIvDcZIj8wAnDeBn0cvVOuvt3PwFQSwMEFAAAAAgAcXuGXbs0+IRrAAAAfAAAAA0AAABtYW5pZmVzdC5qc29uHYxBDsIgEAC/0nDWynZ3KetvLCymxoCB9tTwd6u3mTnMYdL61qvmra7azH04TCh5O318tZJ/oV8GU7WVvQZtN4ycAlpSsi5pYDeT4mRhQfBBPMIchR/EBHyyFQEljB7YTSJLcuMnP//X3r9QSwMEFAAAAAgAcXuGXXjSpy4BAQAAFAEAAE4AAAByZXNvdXJjZXMvM2Q1ZmMzMDRlNDA2ZmVjNTY3NGUzMjAxYjMxOGM5ODMxN2Q5NWE0NTQxNTMxNzA5OTFlNDNkODE1NjI5OWJmNi5wbmfrDPBz5+WS4mJgYOD19HAJAtIpIMzBBiQLHk0NAVK3PV0cQyrmvL11kK/JQMD14sX/aUfbX586MiGjadqHtnmbp7q+fbshYwUTAwroKLOuZvwfMe3px5fbS2Oj/22f1v1PLGl19IzfN7lvZPv3xM+zj5592Tgp2drHezfnzl1ijm57y6z27HvU3HPvyBeNj45pwrJPVlyeY6N60TFNxUPC8RCHkNsEg6aWTr6iK3eDP80NK5kgeZRdsnbW5OWLVzlOWFU4e4bc4lWeE2YemT9jbfy7hVY+x4AG39y9c25SiOmcCeXhf16xoDrxRhVT+AkTrZitfqUgrqern8s6p4QmAFBLAQIUAxQAAAAIAHF7hl1owt7DfgIAAEkMAAAMAAAAAAAAAAAAAACAAQAAAABjb250ZW50Lmpzb25QSwECFAMUAAAACABxe4ZduzT4hGsAAAB8AAAADQAAAAAAAAAAAAAAgAGoAgAAbWFuaWZlc3QuanNvblBLAQIUAxQAAAAIAHF7hl140qcuAQEAABQBAABOAAAAAAAAAAAAAACAAT4DAAByZXNvdXJjZXMvM2Q1ZmMzMDRlNDA2ZmVjNTY3NGUzMjAxYjMxOGM5ODMxN2Q5NWE0NTQxNTMxNzA5OTFlNDNkODE1NjI5OWJmNi5wbmdQSwUGAAAAAAMAAwDxAAAAqwQAAAAA','base64');
+
+test('TT05: Desktop-derived native bank imports 5 originals and 6 editorials; mixed counters, edit, marker toggle and roundtrip',async()=>{
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ const {projectTreeTableForAstro,restoreTreeTableFromAstro}=await import('../scripts/tt05-bridge.mjs');
+ const {buildTreeTableRows,treeReadingSegments}=await import('../examples/astro-component-lab/src/components/tree-table-model.ts');
+ const {splitEditorMdx,treeProperties}=await import('../src/lib/wiki-editor-mdx.mjs');
+ const {renderEditorMarkdown}=await import('../src/lib/wiki-editor.mjs');
+ const before=core.readNativeXMind(nativeBank),p=projectTreeTableForAstro(core,nativeBank,'s','n1');
+ assert.deepEqual(p.diagnostics,[]);
+ const part=splitEditorMdx(p.mdx,'src/examples/tree-table/tt05-private.mdx').parts.find(p=>p.tree);
+ const rows=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening)),cells=rows.flat();
+ assert.equal(cells.filter(c=>c.numberLabel&&c.numberingOrigin==='original').length,5);
+ assert.equal(cells.filter(c=>c.numberLabel&&c.numberingOrigin==='editorial').length,6);
+ assert.deepEqual(cells.filter(c=>c.labelHtml.includes('Mixta')&&c.numberLabel).map(c=>[c.numberLabel,c.numberingOrigin]),[['1.','original'],['2.','editorial'],['3.','original']]);
+ assert.equal(cells.find(c=>c.labelHtml.includes('Elemento A')).numberLabel,undefined);
+ assert.ok(treeReadingSegments(rows).some(s=>s.text==='3. ORIGINAL — Mixta'));
+ assert.ok(treeReadingSegments(rows).some(s=>s.text==='EDITORIAL — Mixta'));
+ assert.deepEqual(Buffer.from(restoreTreeTableFromAstro(core,nativeBank,'s','n1',p.mdx).bytes),nativeBank);
+ const edited=p.mdx.replace('ORIGINAL — Arábiga [','ORIGINAL — Editada [').replace('EDITORIAL — Mixta [numbering=arabic','EDITORIAL — Mixta [numberingOrigin=original; numbering=arabic');
+ const restored=restoreTreeTableFromAstro(core,nativeBank,'s','n1',edited);
+ assert.equal(restored.edits.length,2);
+ const after=core.readNativeXMind(restored.bytes);
+ assert.equal(after.sheets[0].topics.find(t=>t.title==='ORIGINAL — Editada').title,'ORIGINAL — Editada');
+ assert.deepEqual(after.sheets[0].topics.map(t=>[t.id,t.path,t.raw.extensions]),before.sheets[0].topics.map(t=>[t.id,t.path,t.raw.extensions]));
+ for(const e of before.entries.filter(e=>e.name!=='content.json'))assert.equal(after.entries.find(x=>x.name===e.name).sha256,e.sha256);
+ const next=projectTreeTableForAstro(core,restored.bytes,'s','n1');assert.deepEqual(next.nodes,p.nodes);assert.deepEqual(next.diagnostics,[]);
+ assert.throws(()=>restoreTreeTableFromAstro(core,nativeBank,'s','n1',p.mdx.replace('EDITORIAL — Mixta [numbering=arabic','EDITORIAL — Mixta [numbering=none')),/UNSUPPORTED_EDIT|requieren numeración activa/);
+});

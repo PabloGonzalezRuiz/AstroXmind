@@ -10,9 +10,28 @@ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 
 export function projectTreeTableForAstro(core,bytes,sheetId,rootId){
   const native=core.exportNativeTreeTablePmd(bytes,sheetId,rootId);
-  const mdx=`${importLine}\n\n${opening}\n\n${native.markdown}\n\n</TreeTable>\n`;
+  const mdx=`${importLine}\n\n${opening}\n\n${nativeCounterMarkdown(core,bytes,sheetId,native)}\n\n</TreeTable>\n`;
   inspect(mdx);
   return {...native,mdx};
+}
+
+// The core cdd25c0 represents marked native counters as a literal projection.
+// Convert only a verified native extension, not legacy literal originals.
+function nativeCounterMarkdown(core,bytes,sheetId,native){
+  if(typeof core.readNativeXMind!=='function')return native.markdown;
+  const sheet=core.readNativeXMind(bytes).sheets.find(s=>s.id===sheetId);
+  const topics=new Map(sheet.topics.map(t=>[t.id,t]));
+  return native.markdown.split('\n').map((line,i)=>{
+    const topic=topics.get(native.nodes[i]?.id);
+    const ext=topic?.raw.extensions?.find?.(e=>e.provider==='org.xmind.ui.numbering')?.content;
+    if(!ext||ext.pattern!=='numeral-arabic'||Object.keys(ext).some(k=>k!=='pattern'&&k!=='tiered')||(ext.tiered!==undefined&&typeof ext.tiered!=='boolean')||!line.includes('[numberingOrigin=original; numbering=none'))return line;
+    const match=/^(\s*- )(\d+(?:\.\d+)*)\\\.\s+/.exec(line);
+    if(!match)throw Error('TT05_ASTRO_UNSUPPORTED_EDIT');
+    const ordinal=Number(match[2].split('.').at(-1));
+    if(!Number.isSafeInteger(ordinal)||ordinal<1)throw Error('TT05_ASTRO_UNSUPPORTED_EDIT');
+    const attrs='[numberingOrigin=original; numbering=arabic'+(ordinal===1?'':'; start='+ordinal)+(ext.tiered===true?'; tiered=true':'');
+    return (match[1]+line.slice(match[0].length)).replace('[numberingOrigin=original; numbering=none',attrs);
+  }).join('\n');
 }
 
 function inspect(mdx){
@@ -39,7 +58,9 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
     if(cell.parent!==base.parent||cell.level!==base.level)throw Error(`TT05_ASTRO_IDENTITY: cambió la jerarquía del nodo ${binding.referenceId}.`);
     const declared=model=>Object.fromEntries(Object.entries(model.properties).filter(([k,p])=>p.explicit&&k!=='numberingOrigin').map(([k,p])=>[k,p.value]));
     if(!same(declared(before.inspection.get(base.key)),declared(after.inspection.get(cell.key))))throw Error('TT05_ASTRO_UNSUPPORTED_EDIT');
-    const oldHtml=base.originalLabelHtml??base.labelHtml,newHtml=cell.originalLabelHtml??cell.labelHtml;
+    const counter=before.inspection.get(base.key).properties.numbering;
+    const nativeCounter=counter.explicit&&counter.value!=='none';
+    const oldHtml=nativeCounter?base.labelHtml:(base.originalLabelHtml??base.labelHtml),newHtml=nativeCounter?cell.labelHtml:(cell.originalLabelHtml??cell.labelHtml);
     const change={id:binding.id};
     if(oldHtml!==newHtml){
       if(/<[^>]+>/.test(newHtml)||/<[^>]+>/.test(oldHtml))throw Error('TT05_ASTRO_RICH_TITLE');

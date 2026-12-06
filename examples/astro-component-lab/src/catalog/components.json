@@ -214,7 +214,7 @@
           },
           "numberingOrigin": {
             "label": "Procedencia de enumeración",
-            "description": "Original separa un prefijo literal confirmado del título sin renumerarlo; editorial conserva el contador automático. No se hereda. Si el prefijo es ambiguo se conserva el título completo.",
+            "description": "Original conserva un prefijo literal confirmado o hace legible un contador explícito sin prefijo literal; editorial conserva el contador automático no legible. No se hereda. Si el prefijo literal es ambiguo se conserva el título completo.",
             "type": "enum",
             "default": "editorial",
             "values": [
