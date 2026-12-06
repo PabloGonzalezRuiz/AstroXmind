@@ -1,5 +1,16 @@
 # Hoja de ruta
 
+## Actualización operativa · TT-06.5 R4.1 y R5 · 2026-12-06
+
+Base funcional vigente: `2bb2660860442521265a21ac76ae01f71176c39a`, PR #96 fusionado, head `558fa44db92fbb46994aedfbebbcb69b1b9ed822`. CI #760 y Build #793 concluyeron success, ambos OBS-GATE success y laboratorio independiente success. Tras fusión, CI #761 (47704361110) y Build #794 (47704361033) en cola, Pages #590 (47704360995) en ejecución en la primera comprobación. Confirmar despliegue de esta revisión o sucesora antes de aceptación física.
+
+- R4.1: el menú Eco excluye controles de lectura, dock, botones, selectores y menús mediante composedPath/closest; cancela apertura diferida cuando se interactúa con controles. Regresión de selección residual y selección legítima incorporada.
+- R5: ritmo base de DaveFX al 90% nominal mediante length_scale original/(0.9*rate); multiplicadores 0.75/1/1.25/1.5 relativos a la nueva base. WebAudio playbackRate unitario. Cambio de velocidad aplicable desde el siguiente segmento sintetizado, no modifica audio en curso; invalida presíntesis antigua, sin prometer abortar inferencia pendiente. La naturalidad, tono y velocidad efectivos requieren valoración auditiva.
+- Evidencia: docs/observability/evidence/tt065-r41-r5.json; pruebas tests/component-catalog.test.mjs. Incidencia #93 abierta. R1 no aceptada: validación accidental anulada expresamente por Pablo; R2–R5 pendientes de comprobación física completa.
+- Próximo paso: confirmar Pages #590 o revisión sucesora; abrir https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/ en Windows Chrome, Ctrl+F5, seleccionar texto legible, iniciar lectura desde selección, pulsar Siguiente y Anterior durante lectura, comprobar avance y ausencia de menú sobre controles aun con selección residual. Registrar resultado R4.1, SHA, dispositivo y navegador; después R5 a 1× y resto R1–R4 individualmente. No confundir CI con aceptación física. Continuar banco docs/46-tt065-aceptacion-fisica.md; OBS-GATE transversal obligatorio.
+- No cerrar TT-06.5 ni #93 hasta resolver regresiones físicas y completar evidencias aplicables. Agrupación lingüística padre-hijos sigue como investigación independiente. TT-07, Matrix/Tree, TEST01 y piloto pregunta-temario conservan puertas respectivas.
+
+
 ## Actualización operativa · TT-06.5 R1–R4 · 2026-12-06
 
 Base funcional vigente: `b83bd5061b99376f429039f86fce79206bc13b66` (PR #95 fusionado; head `fb7d915928d2d322a1865010e272950cc55337c4`). CI #757 y Wiki Build #790 concluyeron success, incluidos ambos OBS-GATE. CI #758, Build #791 y Pages #588 posteriores a la fusión estaban en ejecución en la última comprobación. No afirmar despliegue confirmado hasta comprobar conclusión de Pages y revisión correspondiente.
