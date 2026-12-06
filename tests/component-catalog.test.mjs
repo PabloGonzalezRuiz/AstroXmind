@@ -505,3 +505,28 @@ test('TT-06.5.15 every Eco selection opening focuses first action before Enter',
   }finally{dom.window.close();}
  }
 });
+
+import {normalizeEcoSpeech} from '../examples/astro-component-lab/src/components/piper-player.mjs';
+test('NORM-01 Spanish legal references and hours are speech-only',()=>{
+ for(const [a,b] of [['Art. 28.2','artículo 28, apartado 2'],['art. 55','artículo 55'],['ARTS. 17 y 18','artículos 17 y 18'],['72 H','72 horas'],['24h','24 horas'],['1 h','una hora'],['1,5 h','1,5 horas'],['smart. 55','smart. 55'],['x72h','x72h'],['72 hp','72 hp']])assert.equal(normalizeEcoSpeech(a),b);
+});
+test('KEY-01/02 and R6-MD preserve reading session when old selection remains',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><article><ol><li>Uno</li><li>Dos</li><li>Tres</li></ol></article><input></main>');
+ try{
+ const {window}=dom,d=window.document,root=d.querySelector('article'),frame=d.querySelector('#frame'),items=root.querySelectorAll('li'),calls=[];
+ const clean=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end)=>calls.push({text,end})});
+ const select=d.createRange();select.selectNodeContents(items[0]);window.getSelection().addRange(select);
+ frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();
+ const click=target=>{target.dispatchEvent(new window.MouseEvent('pointerdown',{bubbles:true,button:0}));target.dispatchEvent(new window.MouseEvent('click',{bubbles:true,button:0}));};
+ click(items[1]);assert.equal(calls.at(-1).text,'Dos');calls[0].end();assert.equal(calls.length,2);
+ window.getSelection().removeAllRanges();
+ const key=(name,target=d.body)=>{const event=new window.KeyboardEvent('keydown',{key:name,bubbles:true,cancelable:true});target.dispatchEvent(event);return event.defaultPrevented;};
+ assert.equal(key(' ',d.querySelector('input')),false);assert.equal(key(' '),true);assert.equal(frame.querySelector('.tree-eco-dock').dataset.ecoState,'paused');
+ click(items[2]);assert.equal(calls.length,2);assert.equal(key(' '),true);await Promise.resolve();assert.equal(calls.at(-1).text,'Tres');assert.equal(key('Escape'),true);assert.equal(frame.querySelector('.tree-eco-dock').hidden,true);assert.equal(root.querySelector('[data-eco-markdown-active]'),null);clean();
+ }finally{dom.window.close();}
+});
+test('UI-01 Eco distinguishes hover from actual focus',()=>{
+ const css=read('examples/astro-component-lab/src/components/tree-table.css');
+ assert.match(css,/button:hover:not\(:focus\)\{[^}]*outline:none/);
+ assert.match(css,/button:focus\{[^}]*outline:2px solid/);
+});
