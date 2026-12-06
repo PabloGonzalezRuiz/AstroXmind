@@ -139,6 +139,60 @@ En Markdown, escapar `1\.` o `1\)` cuando comiencen un título evita que el pars
 
 Comprobar IV., IV.a., IV.b., V., ix., x., Z., AA., a., b. El IV. literal y el año 2024 se conservan; los contadores editoriales no son contenido legible. Plegar Romano mayúscula y verificar que Observación común permanece. Repetir en pantalla completa y en iPhone. En FrameEjemplo, seleccionar estudio-enumeraciones para editar los valores start y numbering. No implica compatibilidad nativa XMind de patrones no confirmados.
 
+<span id="tt05-banco-plegado" style={{scrollMarginTop: '8rem'}}></span>
+
+## TT-05 · Banco de plegado por celda
+
+Plegar cada grupo oculta todos sus hijos con celda de numeración, sean originales o editoriales. Las observaciones sin numeración permanecen. La procedencia solo afecta al estilo y la lectura.
+
+<TreeTable profile="study" numbering="siblings" collapsible="true">
+
+- Banco de plegado por celda [role=heading; foldMode=branch]
+  - Solo originales [role=descriptor; foldMode=numbered]
+    - 1\. ORIGINAL — Elemento 1 [numberingOrigin=original]
+    - 2\. ORIGINAL — Elemento 2 [numberingOrigin=original]
+    - 3\. ORIGINAL — Elemento 3 [numberingOrigin=original]
+    - Observación final Solo originales [numbering=none]
+  - Solo editoriales [role=descriptor; foldMode=numbered]
+    - EDITORIAL — Elemento 1 [numbering=arabic]
+    - EDITORIAL — Elemento 2 [numbering=arabic]
+    - EDITORIAL — Elemento 3 [numbering=arabic]
+    - EDITORIAL — Elemento 4 [numbering=arabic]
+    - Observación final Solo editoriales [numbering=none]
+  - Mixto [role=descriptor; foldMode=numbered]
+    - 1\. ORIGINAL — Elemento 1 [numberingOrigin=original]
+    - EDITORIAL — Elemento 2 [numbering=arabic]
+    - 3\. ORIGINAL — Elemento 3 [numberingOrigin=original]
+    - EDITORIAL — Elemento 4 [numbering=arabic]
+    - Observación final Mixto [numbering=none]
+  - Enumeración larga [role=descriptor; foldMode=numbered]
+    - EDITORIAL — Elemento 1 [numbering=arabic]
+    - EDITORIAL — Elemento 2 [numbering=arabic]
+    - EDITORIAL — Elemento 3 [numbering=arabic]
+    - EDITORIAL — Elemento 4 [numbering=arabic]
+    - EDITORIAL — Elemento 5 [numbering=arabic]
+    - EDITORIAL — Elemento 6 [numbering=arabic]
+    - EDITORIAL — Elemento 7 [numbering=arabic]
+    - EDITORIAL — Elemento 8 [numbering=arabic]
+    - EDITORIAL — Elemento 9 [numbering=arabic]
+    - EDITORIAL — Elemento 10 [numbering=arabic]
+    - EDITORIAL — Elemento 11 [numbering=arabic]
+    - EDITORIAL — Elemento 12 [numbering=arabic]
+    - EDITORIAL — Elemento 13 [numbering=arabic]
+    - EDITORIAL — Elemento 14 [numbering=arabic]
+    - EDITORIAL — Elemento 15 [numbering=arabic]
+    - EDITORIAL — Elemento 16 [numbering=arabic]
+    - EDITORIAL — Elemento 17 [numbering=arabic]
+    - EDITORIAL — Elemento 18 [numbering=arabic]
+    - EDITORIAL — Elemento 19 [numbering=arabic]
+    - EDITORIAL — Elemento 20 [numbering=arabic]
+    - Observación final Enumeración larga [numbering=none]
+  - Sin numeración [role=descriptor; foldMode=numbered]
+    - Observación final Sin numeración [numbering=none]
+    - Segundo texto sin número [numbering=none]
+
+</TreeTable>
+
 ## Artículo 159 · laboratorio de estudio
 
 En el [Banco de pruebas FrameEjemplo](/AstroXmind/frame-ejemplo/), selecciona **articulo-159** para editar una proyección experimental del [texto legal conservado](doc:Constitucion1978.TituloIX.Articulo159). Las cinco etiquetas originales se separan de los números editoriales; el encabezado documental no forma parte del texto que se lee. La prueba automática coteja la secuencia legible con el literal completo del artículo, normalizando únicamente espacios y saltos de línea. No sustituye a la elaboración de estudio oficial ni importa el mapa privado. Selecciona **estudio-enumeraciones** para un ejemplo sintético breve.

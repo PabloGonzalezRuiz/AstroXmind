@@ -61,3 +61,7 @@ CI, Wiki Build y Pages del commit 3f312c8f correctos. Preparada aceptación visu
 ## Corrección de plegado selectivo TT-05
 
 Prueba física: los grupos heredaban foldMode=branch y ocultaban contenido común. Se explicita foldMode=numbered en cada grupo; los prefijos originales conservan su representación y lectura, pero no son objetivos de plegado editorial. Regresión del modelo y del cliente compilado para los cuatro grupos, subárboles mixtos y reapertura. Pendiente CI y nueva aceptación física.
+
+
+## TT-05 · Cambio de contrato 06-12-2026
+Pablo acepta los cinco casos del simulador V2. Plegado selectivo por presencia de celda de número, original o editorial; texto no numerado permanece. Lectura independiente. Se mantiene el plegado explícito de rama y el perfil clásico. Nueva especificación XMind pendiente: aceptar contadores nativos de entrada y materializarlos en salida; ambas procedencias como celdas físicas, editorial blanco sobre negro y original negro negrita transparente. No usar metadatos de procedencia adicionales. No certificar exportación ni Desktop por esta entrega de plegado.

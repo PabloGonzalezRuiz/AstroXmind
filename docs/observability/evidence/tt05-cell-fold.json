@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "src/content/docs/componentes/tree-table.mdx"
+  ],
+  "phases": [
+    "editor.preview",
+    "treetable.geometry"
+  ],
+  "codes": [
+    "TREE_NUMBER_FORMAT_INVALID"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/wiki-editor.test.mjs"
+  ],
+  "inducedFailure": "Regression fixture includes hidden counters, original labels and mixed numbered groups; invalid format remains rejected.",
+  "sanitizedResult": "Model and compiled DOM assertions cover dedicated cell membership and preservation of common text.",
+  "limitations": "Physical browser acceptance and XMind output normalization remain pending; existing preview diagnostics are reused."
+}

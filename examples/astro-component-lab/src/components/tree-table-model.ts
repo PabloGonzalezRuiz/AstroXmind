@@ -274,7 +274,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       const original = properties.numberingOrigin.value === 'original';
       if (original && ((node.numbering?.format !== undefined && node.numbering.format !== 'none') || node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: enumeración original incompatible con contador automático explícito.');
       const enabled = !original && properties.numbering.value !== 'none';
-      node.enumerated = enabled;
+      node.enumerated = false;
       if (original) {
         // Only explicit provenance enables splitting; never guess from an unmarked title.
         // Keep the entire original HTML for lossless reading, including inline content.
@@ -283,7 +283,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
           node.originalLabelHtml = node.labelHtml;
           node.numberLabel = prefix[1];
           node.labelHtml = node.labelHtml.slice(prefix[0].length);
-          // Literal prefixes are readable content, not editorial fold targets.
+          // Original numbers remain readable and participate in numbered folding.
         } else node.enumerationDiagnostic = 'original-prefix-ambiguous';
       }
       node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;
@@ -296,6 +296,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         nextPath = [...parentPath, formatted];
         node.numberLabel = numbering === 'path' && properties.tiered.value ? `${nextPath.join('.')}.` : `${formatted}.`;
       }
+      node.enumerated = numberingLayout === 'separate' && Boolean(node.numberLabel) && (original || numbering !== 'none');
       node.collapsible = Boolean(properties.collapsible.value);
       node.folded = Boolean(properties.folded.value);
       node.resolvedClass = properties.class.value === null ? undefined : String(properties.class.value);

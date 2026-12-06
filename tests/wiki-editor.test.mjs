@@ -475,7 +475,7 @@ test('TreeTable page preview shows all compiled examples and live prose without 
     const target = root.querySelector('[data-editor-result]');
     const render = createMdxPreview(root, source, renderEditorMarkdown);
     render(source, target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 14);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 15);
     assert.ok(dom.window.document.getElementById('tt05-numeracion-romana'));
     assert.match(target.textContent, /IV\.b\./);
     const original=target.querySelector('[data-tree-number-origin="original"][data-tree-number-for]');
@@ -492,10 +492,10 @@ test('TreeTable page preview shows all compiled examples and live prose without 
     assert.match(target.textContent, /Texto actualizado/);
     assert.equal(target.querySelector('[data-example-file] astro-xmind-tree-table'), first);
     render(source.replace('<Demo1 />', '<Demo2 />'), target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 13);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 14);
     assert.match(target.querySelector('.editor-mdx-warning').textContent, /nueva compilación/);
     render(source.replace('gradual.mdx";', 'otro.mdx";'), target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 4);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 5);
   } finally { dom.window.close(); }
 });
 
@@ -878,14 +878,25 @@ test('TT mobile: real FrameEjemplo follows its nested scrollport without window 
 });
 
 
-test('TT05 actual compiled table preserves common and literal content during mixed folding',()=>{
+test('TT05 actual compiled table preserves unnumbered content during mixed folding',()=>{
  const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
  try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
  const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
  const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
  const table=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(t=>t.textContent.includes('Numeración editorial ampliada'));assert.ok(table);
  const cell=text=>[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.textContent.toLowerCase().includes(text.toLowerCase()));
- for(const [group,hidden,kept] of [['Romano mayúscula',['Primer caso','Hijo alfabético','Segundo hijo','Segundo caso'],['Observación común']],['Romano minúscula',['Caso nueve','Caso diez'],[]],['Letras mayúsculas',['Caso veintiséis','Caso veintisiete'],[]],['Letras minúsculas',['Caso uno','Caso dos'],['Epígrafe literal','El año 2024 es contenido']]]){
+ for(const [group,hidden,kept] of [['Romano mayúscula',['Primer caso','Hijo alfabético','Segundo hijo','Segundo caso'],['Observación común']],['Romano minúscula',['Caso nueve','Caso diez'],[]],['Letras mayúsculas',['Caso veintiséis','Caso veintisiete'],[]],['Letras minúsculas',['Caso uno','Caso dos','Epígrafe literal'],['El año 2024 es contenido']]]){
  const parent=cell(group);assert.equal(parent.dataset.treeFoldMode,'numbered');const button=parent.querySelector('.tree-toggle');assert.ok(button);hidden.forEach(t=>assert.ok(cell(t)));button.click();hidden.forEach(t=>assert.equal(cell(t),undefined));kept.forEach(t=>assert.ok(cell(t)));cell(group).querySelector('.tree-toggle').click();hidden.forEach(t=>assert.ok(cell(t)));}
+ }finally{dom.window.close();}
+});
+
+
+test('TT05 approved five-group bank folds every numbered cell',()=>{
+ const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+ try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
+ const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const table=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(t=>t.textContent.includes('Banco de plegado por celda'));assert.ok(table);assert.ok(window.document.getElementById('tt05-banco-plegado'));
+ for(const [name,count] of [['Solo originales',3],['Solo editoriales',4],['Mixto',4],['Enumeración larga',20],['Sin numeración',0]]){const parent=[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.querySelector('.tree-label')?.textContent.trim()===name);assert.ok(parent);const key=parent.dataset.treeKey;const numbered=()=>[...table.querySelectorAll('td[data-tree-parent="'+key+'"][data-tree-enumerated="true"]')];assert.equal(numbered().length,count);const button=parent.querySelector('.tree-toggle');if(count){assert.ok(button);button.click();assert.equal(numbered().length,0);assert.ok(table.textContent.includes('Observación final '+name));parent.querySelector('.tree-toggle').click();assert.equal(numbered().length,count);}else assert.equal(button,null);}
  }finally{dom.window.close();}
 });

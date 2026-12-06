@@ -211,16 +211,16 @@ test('TT-03.3: study presentation is opt-in and does not change readable text', 
   assert.throws(()=>buildTreeTableRows(html,{profile:'bad'}),/profile/);
 });
 
-test('TT-03.4: selective folding is structural even when numbers are invisible', () => {
+test('TT-03.4: selective folding requires a visible dedicated number cell', () => {
   const html='<ul><li>Rama<ul><li>A [numbering=arabic]<ul><li>B</li></ul></li><li>Cola [numbering=none]</li></ul></li></ul>';
   const study=buildTreeTableRows(html,{profile:'study',collapsible:true,numbering:'none'});
   const cells=study.flat();
   assert.equal(cells[0].foldMode,'numbered');
-  assert.equal(cells[0].hiddenCount,1);
-  assert.equal(cells.find(c=>c.labelHtml==='A').enumerated,true);
+  assert.equal(cells[0].hiddenCount,0);
+  assert.equal(cells.find(c=>c.labelHtml==='A').enumerated,false);
   assert.equal(cells.find(c=>c.labelHtml==='Cola').enumerated,false);
   const doc=new JSDOM(renderTreeTableHtml(study)).window.document;
-  assert.equal(doc.querySelector('[data-tree-key="0"]').dataset.treeFoldMode,'numbered');
+  assert.equal(doc.querySelector('[data-tree-key="0"]').querySelector('.tree-toggle'),null);
   assert.deepEqual(treeReadingSegments(study).map(s=>s.text),['Rama','A','B','Cola']);
   assert.equal(buildTreeTableRows(html,{collapsible:true}).flat()[0].foldMode,'branch');
   assert.equal(buildTreeTableRows(html,{profile:'study',collapsible:true,foldMode:'branch'}).flat()[0].hiddenCount,2);
@@ -246,10 +246,10 @@ test('TT05 acceptance fixture: expected numbering and literal reading',()=>{
 });
 
 
-test('TT05 mixed selective folding uses editorial provenance, not glyphs',()=>{
+test('TT05 mixed selective folding uses dedicated number cells, not provenance',()=>{
  const part=splitEditorMdx(read('src/examples/tree-table/estudio-enumeraciones.mdx'),'src/examples/tree-table/estudio-enumeraciones.mdx').parts.find(p=>p.tree);
  const cells=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening)).flat();
- for(const name of ['Romano mayúscula','Romano minúscula','Letras mayúsculas','Letras minúsculas']){const c=cells.find(c=>c.labelHtml===name);assert.equal(c.foldMode,'numbered');assert.equal(c.hiddenCount,2);}
- assert.equal(cells.find(c=>c.numberingOrigin==='original').enumerated,false);
+ for(const name of ['Romano mayúscula','Romano minúscula','Letras mayúsculas','Letras minúsculas']){const c=cells.find(c=>c.labelHtml===name);assert.equal(c.foldMode,'numbered');assert.equal(c.hiddenCount,name==='Letras minúsculas'?3:2);}
+ assert.equal(cells.find(c=>c.numberingOrigin==='original').enumerated,true);
  assert.equal(cells.find(c=>c.labelHtml==='Observación común').enumerated,false);
 });
