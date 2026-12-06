@@ -52,13 +52,17 @@ Decisión de Pablo: la prioridad es detectar, reproducir y corregir errores prop
 
 OBS-01.3 (resto de subfases) y OBS-01.5 (beta pública, almacén privado y panel remoto) quedan aplazadas, opcionales y no bloqueantes hasta decisión expresa de retomarlas. Mantener el prototipo desactivado, sin crear almacenes ni recoger datos reales. La restricción GitHub exclusivamente permanece vigente.
 
+## Protocolo de continuidad de desarrollo
+
+Cada entrega debe indicar evidencias, resultado de CI comprobado o pendiente, limitaciones y siguiente actuación concreta, ofreciendo al usuario un botón en ChatGPT para autorizarla. No confundir autorización con ejecución ni cierre documental con validación funcional. El orden vigente está en [la hoja de ruta](03-roadmap.md). No exigir telemetría remota para avanzar.
+
 ## Puerta de calidad permanente (OBS-GATE)
 
 Toda modificación funcional debe identificar fase y código estable, registrar sus fallos gestionados y distinguir rechazo esperado, error inesperado, advertencia y éxito cuando proceda. El PR especifica (1) fase, (2) error inducido, (3) resultado de informe saneado, (4) regresión, (5) qué no puede detectar. Usar `diagnosticsFor` y `reportFailure` en fronteras de UI; ampliar catálogo cerrado y tests si se precisa otra fase. No usar texto de usuario como código. `npm run check` incluye pruebas de contrato y privacidad. El informe CI es metadato de pasos, no logs. No declarar OBS-01 cerrado por mera instrumentación parcial.
 
 ## OBS-01.2 — Consolidación incremental
 
-El esquema 1 admite campos opcionales compatibles con informes anteriores: `viewport` (compact/medium/wide/unknown), `durationMs` redondeado por fase correlacionada, `kind` (expected/unexpected) en errores y resultado `cancelled` para cancelaciones explícitas. TT-05 registra cancelaciones y límites editoriales con códigos fijos. El catálogo incluye fases Matrix, Tree, navegación, persistencia y PMD para futura instrumentación: su registro no certifica cobertura. Sin persistencia, red ni identificador de usuario. Los informes anteriores siguen siendo aceptados. La clasificación de errores aún requiere instrumentación de todas las fronteras. Pendiente CI, prueba física y OBS-GATE automatizado.
+El esquema 1 admite campos opcionales compatibles con informes anteriores: `viewport` (compact/medium/wide/unknown), `durationMs` redondeado por fase correlacionada, `kind` (expected/unexpected) en errores y resultado `cancelled` para cancelaciones explícitas. TT-05 registra cancelaciones y límites editoriales con códigos fijos. El catálogo incluye fases Matrix, Tree, navegación, persistencia y PMD para futura instrumentación: su registro no certifica cobertura. Sin persistencia, red ni identificador de usuario. Los informes anteriores siguen siendo aceptados. La clasificación de errores aún requiere instrumentación de todas las fronteras. CI validada según entregas posteriores; prueba física pendiente. OBS-GATE automatizado en sección siguiente.
 
 ## OBS-GATE automatizado
 
