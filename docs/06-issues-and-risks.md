@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## TT05-UI-IDENTITY · 06-12-2026
+
+Incidencia reproducida a partir del MDX privado aportado: el espacio antes de `[numbering=…; id=ref-xm-…]` se eliminó al editar. La referencia literal seguía presente pero el parser no la reconocía. Se admite solo para anotación final vinculada con referencia explícita, no se asigna por posición. En modo vinculado seleccionar contenido sin identidad ni prefijo original. Pendiente aceptación de la corrección en navegador.
+
 ## TT-05 UI · 06-12-2026
 
 Original queda en memoria (32 MiB comprimidos, límites internos de descompresión), no se envía al servidor. PMD vinculado exige original, edición fuera de alcance rechazada. Bundle se genera desde SHA fijo con lockfile y licencias; compilaciones de wiki necesitan Node 24 y acceso al repositorio público del núcleo para reproducirlo. Pendiente aceptación de descarga Safari/Desktop y formatos nativos no arábigos.

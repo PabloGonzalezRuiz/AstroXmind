@@ -11,6 +11,16 @@ const levelClassPattern = new RegExp(componentProperties.levelClasses.constraint
 const referencePattern = new RegExp(nodeProperties.id.constraints.pattern);
 const startPattern = new RegExp(nodeProperties.start.constraints.pattern);
 
+/** Ordinary authoring requires a separator. A bound XMind ID is an explicit,
+ * unambiguous transport marker, so accept its final annotation even when the
+ * author accidentally removes the preceding space. Never infer an ID. */
+export function matchTreeTableAnnotation(label: string): RegExpMatchArray | null {
+  const normal=label.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
+  if(normal)return normal;
+  const attached=label.match(/\[([^<>\[\]\r\n]+)\](\s*)$/);
+  return attached&&/(?:^|[;,])\s*id\s*=\s*ref-xm-[a-z0-9-]+(?:\s*[,;]|\s*$)/.test(attached[1])?attached:null;
+}
+
 type HtmlNode = {
   tagName?: string;
   childNodes?: unknown[];
@@ -122,7 +132,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
 
   function extractAttributes(labelHtml: string): { foldMode?: FoldMode; role?: NodeRole; readable?: ReadableMode; referenceId?: string; labelHtml: string; numbering?: Numbering; numberingOrigin?: NumberingOrigin; collapsible?: boolean; folded?: boolean; nodeClass?: string } {
     // Only a trailing, plain-text annotation is metadata; inline code stays literal.
-    const match = labelHtml.match(/(?:^|\s)\[([^<>\[\]]+)\](\s*)$/);
+    const match = matchTreeTableAnnotation(labelHtml);
     if (!match) {
       const unclosed = labelHtml.match(/(?:^|\s)\[([^<>\[\]]*)$/);
       if (unclosed && reservedAssignment.test(unclosed[1])) {

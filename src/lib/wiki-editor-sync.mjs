@@ -1,4 +1,5 @@
 import { fromMarkdown } from 'mdast-util-from-markdown';
+import { matchTreeTableAnnotation } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { gfmFromMarkdown } from 'mdast-util-gfm';
 import { gfm } from 'micromark-extension-gfm';
 
@@ -88,6 +89,24 @@ export function installEditorSync(root, input, preview) {
   const ranges = () => [...preview.querySelectorAll(rangeSelector)];
   const start = el => Number(el.dataset.sourceStart);
   const end = el => Number(el.dataset.sourceEnd);
+  // A bound XMind node is identified by its trailing annotation, never by
+  // its source position. Selecting the complete list item would make ordinary
+  // text replacement erase the identity and the list marker.
+  const boundTitleRange = element => {
+    const from=start(element),to=end(element),source=input.value.slice(from,to);
+    if(!root.closest('[data-tt05-root]')||!element.matches('td[data-tree-key]'))return [from,to];
+    const list=source.match(/^\s*[-+*]\s+/);
+    const annotation=matchTreeTableAnnotation(source);
+    if(!list||!annotation||!/(?:^|[;,])\s*id\s*=\s*ref-xm-[a-z0-9-]+(?:\s*[,;]|\s*$)/.test(annotation[1]))return [from,to];
+    let labelStart=list[0].length;
+    if(/(?:^|[;,])\s*numberingOrigin\s*=\s*original(?:\s*[,;]|\s*$)/.test(annotation[1])){
+      // An original label is literal source text. Preserve its prefix during
+      // normal content editing, including Markdown-escaped list delimiters.
+      const literal=source.slice(labelStart,annotation.index).match(/^(?:\d+(?:\\?\.\d+)*\\?[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]\\?[.)]|[IVXLCDMivxlcdm]+\\?[.)]|[•◦▪‣–—])\s+/u);
+      if(literal)labelStart+=literal[0].length;
+    }
+    return [from+labelStart,from+annotation.index];
+  };
   function highlight(element) {
     active?.classList.remove('editor-source-highlight');
     activeNumber?.classList.remove('editor-source-highlight');
@@ -160,7 +179,8 @@ export function installEditorSync(root, input, preview) {
     const element = paired || event.target.closest(rangeSelector);
     if (!element || !preview.contains(element)) return;
     input.focus({ preventScroll: true });
-    input.setSelectionRange(start(element), end(element));
+    const [selectionStart,selectionEnd]=boundTitleRange(element);
+    input.setSelectionRange(selectionStart,selectionEnd);
     const geometry = sourceGeometry(input);
     try { scroll(input, geometry.at(start(element)) - 16); } finally { geometry.dispose(); }
     highlight(element);

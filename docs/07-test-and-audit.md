@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT05-UI-IDENTITY · 06-12-2026
+
+MDX privado del usuario: 50 nodos/50 referencias reconocidas tras corregir lectura de anotación adyacente; título PATATA intacto. Prueba UI del bundle validó selección/reemplazo de texto sin perder ID, preservación de prefijo original, ausencia de espacio tolerada, y rechazo explícito de ID realmente ausente. Publicación/aceptación pendientes.
+
 ## TT-05 UI · 06-12-2026
 
 239 páginas, 328 pruebas renderizadas; nueva prueba de página `/xmind/` y bundle real con fixture de dos tablas, edición y marcador, rechazo de cambios no soportados y cero llamadas de red. Check sin errores/advertencias. Ensayo privado V2: 50 celdas, exportación intacta por bytes y edición única conserva las ocho entradas no modificadas y resto de JSON. No se publica el archivo privado. Pendiente CI remoto/aceptación manual.

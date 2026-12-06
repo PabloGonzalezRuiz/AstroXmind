@@ -35,7 +35,8 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
   const edits=[];
   for(const [i,cell] of after.cells.entries()){
     const base=before.cells[i],binding=original.nodes[i];
-    if(cell.referenceId!==binding.referenceId||base.referenceId!==binding.referenceId||cell.parent!==base.parent||cell.level!==base.level)throw Error('TT05_ASTRO_IDENTITY');
+    if(cell.referenceId!==binding.referenceId||base.referenceId!==binding.referenceId)throw Error(`TT05_ASTRO_IDENTITY: nodo ${i+1}; se esperaba id=${binding.referenceId}${cell.referenceId?`, encontrado ${cell.referenceId}`:' (referencia ausente)'}. Conserva la anotación del nodo.`);
+    if(cell.parent!==base.parent||cell.level!==base.level)throw Error(`TT05_ASTRO_IDENTITY: cambió la jerarquía del nodo ${binding.referenceId}.`);
     const declared=model=>Object.fromEntries(Object.entries(model.properties).filter(([k,p])=>p.explicit&&k!=='numberingOrigin').map(([k,p])=>[k,p.value]));
     if(!same(declared(before.inspection.get(base.key)),declared(after.inspection.get(cell.key))))throw Error('TT05_ASTRO_UNSUPPORTED_EDIT');
     const oldHtml=base.originalLabelHtml??base.labelHtml,newHtml=cell.originalLabelHtml??cell.labelHtml;

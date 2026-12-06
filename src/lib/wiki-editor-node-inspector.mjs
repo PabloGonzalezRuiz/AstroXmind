@@ -1,5 +1,5 @@
 import catalog from '../../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
-import { buildTreeTableRows } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { buildTreeTableRows, matchTreeTableAnnotation } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { splitEditorMdx, treeProperties, treeNodeRanges } from './wiki-editor-mdx.mjs';
 import { catalogComponentAliases } from './wiki-editor-transform.mjs';
 
@@ -25,7 +25,7 @@ export function nodeAt(source, path, start, end, renderMarkdown) {
     if (nodes.size !== ranges.length || !nodes.has(range.key)) throw Error('No se puede identificar el nodo inequívocamente.');
     const node = nodes.get(range.key);
     const label = source.slice(range.start, range.end);
-    const annotation = label.match(/(?:^|\s)\[([^<>\[\]\r\n]+)\]$/);
+    const annotation = matchTreeTableAnnotation(label);
     const explicit = Object.entries(node.properties).filter(([, p]) => p.explicit);
     // The renderer is authoritative. Only replace a literal source annotation that matches its declarations exactly.
     let annotationStart = range.end;

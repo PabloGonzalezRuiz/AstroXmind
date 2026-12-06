@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-05 UI · corrección de anotación adyacente · 06-12-2026
+
+Pablo reporta TT05_ASTRO_IDENTITY al exportar. MDX recibido conserva los 50 IDs, pero la primera cabecera contiene `PATATA[numbering=…]` sin espacio separador. El modelo no reconocía la anotación. Corrección: admitir anotación final adyacente únicamente con `id=ref-xm-…` explícito, sin inferir identidades; selección de título en editor vinculado excluye lista, prefijo original y anotación. Nueva regresión con bundle real; MDX privado recibido reproyecta 50/50 referencias. Si falta realmente ID, indicar referencia esperada; no restaurar por posición. Repetir prueba de usuario y no cerrar TT-05 general hasta aceptación.
+
 ## TT-05 UI · entrega para aceptación · 06-12-2026
 
 Abrir [XMind · Importar y exportar](https://pablogonzalezruiz.github.io/AstroXmind/xmind/), seleccionar V2 guardada, editar PRUEBA TT-05, descargar XMind y abrir/guardar Desktop; comprobar también exportación intacta, PMD y selección de tabla. El núcleo browser está fijado a `4cef7f1`, pruebas locales y prueba privada correctas. No publicar los mapas. Pendiente aceptación manual y otros patrones automáticos nativos; TT-06 posterior previa autorización. [Contrato](44-tree-table-roundtrip.md).

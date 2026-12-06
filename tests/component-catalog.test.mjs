@@ -15,6 +15,13 @@ const read = path => readFileSync(new URL(path, root), 'utf8');
 const rows = (html, props) => buildTreeTableRows(html, props).flat();
 const single = label => `<ul><li>${label}</li></ul>`;
 
+test('TT05: the explicit bound reference survives a missing annotation separator',()=>{
+  const bound=rows(single('PATATA[numbering=none; id=ref-xm-abc]'))[0];
+  assert.equal(bound.referenceId,'ref-xm-abc');assert.equal(bound.labelHtml,'PATATA');
+  const ordinary=rows(single('PATATA[numbering=none; id=ref-normal]'))[0];
+  assert.equal(ordinary.referenceId,undefined);assert.match(ordinary.labelHtml,/id=ref-normal/);
+});
+
 test('TT-04: editable article 159 projection reads the exact legal text, without editorial labels', () => {
   const path='src/examples/tree-table/articulo-159.mdx';
   const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);
