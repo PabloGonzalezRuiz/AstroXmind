@@ -488,3 +488,20 @@ test('R6-MD click seeks during synthesis and across mixed representations',async
   calls.at(-1).stage('audio-start');frame.querySelector('[data-eco-pause]').click();const count=calls.length;click(root.querySelector('p'));assert.equal(calls.length,count);assert.ok(root.querySelector('p').hasAttribute('data-eco-markdown-active'));frame.querySelector('[data-eco-pause]').click();await Promise.resolve();assert.equal(calls.at(-1).text,'Uno');clean();
  }finally{dom.window.close();}
 });
+
+test('TT-06.5.15 every Eco selection opening focuses first action before Enter',()=>{
+ for(const tag of ['article','astro-xmind-tree-table']) for(const method of ['pointerup','contextmenu','F10']){
+  const dom=new JSDOM('<main><button>Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
+  try{
+   const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
+   const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
+   const target=root.querySelector('p');
+   target.dispatchEvent(method==='F10'?new window.KeyboardEvent('keydown',{key:'F10',shiftKey:true,bubbles:true,cancelable:true}):new window.MouseEvent(method,{bubbles:true,cancelable:true,button:method==='contextmenu'?2:0}));
+   const menu=frame.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);assert.equal(d.activeElement,menu.querySelector('[data-eco-choice="selected"]'));
+   window.getSelection().removeAllRanges();d.dispatchEvent(new window.Event('selectionchange'));
+   d.activeElement.dispatchEvent(new window.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));
+   assert.deepEqual(calls,[['selected',[{text:'dos'}],false]]);assert.equal(menu.hidden,true);assert.equal(d.activeElement,root);clean();
+  }finally{dom.window.close();}
+ }
+});
