@@ -15,6 +15,6 @@
     "tests/wiki-editor.test.mjs"
   ],
   "inducedFailure": "Regression fixture includes hidden counters, original labels and mixed numbered groups; invalid format remains rejected.",
-  "sanitizedResult": "Model and compiled DOM assertions cover dedicated cell membership and preservation of common text.",
-  "limitations": "Physical browser acceptance and XMind output normalization remain pending; existing preview diagnostics are reused."
+  "sanitizedResult": "333/333 rendered tests passed on a323e79; user accepted all five published folding groups and anchor on 2026-12-06.",
+  "limitations": "XMind physical-cell output normalization and Desktop save/reimport remain pending; existing preview diagnostics reused."
 }
