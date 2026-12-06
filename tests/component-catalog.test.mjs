@@ -401,3 +401,10 @@ test('TT-06.5-R4.1 residual selection cannot open contextual menu on Eco control
  for(const el of frame.querySelectorAll('.tree-eco-dock button,.tree-eco-dock select,.tree-eco-dock input,.tree-reading-controls button,.tree-reading-controls input')){pointer(el,'pointerdown');pointer(el);await new Promise(r=>setTimeout(r,0));assert.equal(menu.hidden,true);assert.equal(window.getSelection().toString(),'dos');}
  pointer(root.querySelector('p'));assert.equal(menu.hidden,false);menu.querySelector('[data-eco-choice="selected"]').click();await Promise.resolve();assert.deepEqual(spoken,['dos']);clean();}finally{dom.window.close();}
 });
+
+test('TT-06.5-R5 sends relative synthesis rate and invalidates prefetch without changing playback pitch',async()=>{
+ const dom=new JSDOM('');try{const {window}=dom;let worker;const messages=[],sources=[];window.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const source={playbackRate:{value:1},connect(){},disconnect(){},start(){},stop(){}};sources.push(source);return source;}};const player=piperPlayer(window,'/local-worker.js');await player.unlock();const reply=m=>worker.onmessage({data:{id:m.id,buffer:new window.ArrayBuffer(44)}});const fail=code=>assert.fail(code);
+ const first=player.play('Uno',()=>{},fail,undefined,'Dos');assert.equal(messages[0].rate,1);reply(messages[0]);await first;assert.equal(messages[1].rate,1);player.setRate(.75);assert.equal(sources[0].playbackRate.value,1);reply(messages[1]);const second=player.play('Dos',()=>{},fail,undefined,'Tres');assert.equal(messages[2].rate,.75);reply(messages[2]);await second;assert.equal(sources[1].playbackRate.value,1);assert.equal(messages[3].rate,.75);player.stop();reply(messages[3]);assert.equal(sources.length,2);
+ assert.match(read('scripts/piper-worker.js'),/config\.inference\.length_scale\/\(\.9\*rate\)/);
+ }finally{dom.window.close();}
+});
