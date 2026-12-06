@@ -20,12 +20,14 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
   };
   const show=(event)=>{
     if(isControl(event)||!ownedSelection())return false;const plans=capture();if(!plans){hide();return false;}
+    const previous=keyboard?returnFocus:doc.activeElement;
     doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:menu}}));snapshot=plans;placeMenu();menu.hidden=false;
     const selection=win.getSelection(),range=selection?.rangeCount?selection.getRangeAt(0):null;
     const rect=range?.getBoundingClientRect?.();
     const x=event?.clientX||rect?.left||8,y=event?.clientY||rect?.bottom||8;
     menu.style.left=Math.max(8,Math.min(x,win.innerWidth-menu.offsetWidth-8))+'px';
     menu.style.top=Math.max(8,Math.min(y+8,win.innerHeight-menu.offsetHeight-8))+'px';
+    keyboard=true;returnFocus=previous;menu.querySelector('button').focus({preventScroll:true});
     return true;
   };
   const context=event=>{if(show(event)){event.preventDefault();event.stopPropagation();}};
@@ -39,7 +41,7 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     }
     if(isControl(event)&&event.key!=='Escape')return;
     if(event.key==='Escape'){hide();return;}
-    if(event.key==='ContextMenu'||(event.shiftKey&&event.key==='F10')){const previous=doc.activeElement;if(show(event)){event.preventDefault();event.stopImmediatePropagation();keyboard=true;returnFocus=previous;menu.querySelector('button').focus({preventScroll:true});}}
+    if(event.key==='ContextMenu'||(event.shiftKey&&event.key==='F10')){if(show(event)){event.preventDefault();event.stopImmediatePropagation();}}
   };
   const outside=event=>{if(!menu.contains(event.target))hide();};
   const other=event=>{if(event.detail?.owner!==menu)hide();};
