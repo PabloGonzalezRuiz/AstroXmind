@@ -79,6 +79,8 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   });
+  const request=event=>{const mode=event.detail?.mode;if(mode==='all')start('all',undefined,Boolean(event.detail?.repeat));else if(mode==='section'&&adapter.sectionPlan){let plan;try{plan=adapter.sectionPlan(event.detail.target);}catch{plan=[];}start('selected',plan,Boolean(event.detail?.repeat));}};
+  adapter.selectionRoot?.addEventListener('astroxmind:eco-read',request);
   const cleanMenu=adapter.selectionRoot?installEcoSelectionMenu(adapter.selectionRoot,frame,adapter,start):()=>{};
-  return ()=>{cleanMenu();stop();controls.remove();dock.remove();};
+  return ()=>{adapter.selectionRoot?.removeEventListener('astroxmind:eco-read',request);cleanMenu();stop();controls.remove();dock.remove();};
 }

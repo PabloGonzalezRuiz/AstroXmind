@@ -351,3 +351,12 @@ test('TT-06.2 Eco contextual menu retains range after focus loss and starts loop
  const menu=frame.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);window.getSelection().removeAllRanges();menu.querySelector('[data-eco-choice="loop"]').click();await Promise.resolve();assert.equal(spoken[0].text,'dos');spoken[0].end();assert.equal(spoken[1].text,'dos');cleanup();assert.equal(frame.querySelector('.eco-selection-menu'),null);
  }finally{dom.window.close();}
 });
+
+import {treeSelectionPlan} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
+import {installEcoSidebar} from '../src/lib/eco-sidebar.mjs';
+test('TT-06.2 exact TreeTable range excludes editorial numbers and preserves continuation',()=>{
+ const dom=new JSDOM('<astro-xmind-tree-table><table><tr><td data-tree-number-for="0" data-tree-number-origin="original"><span class="tree-number">1.</span></td><td data-tree-key="0"><span class="tree-label">Uno <em>dos</em> tres</span></td></tr><tr><td data-tree-number-for="1" data-tree-number-origin="editorial">2.</td><td data-tree-key="1"><span class="tree-label">Cuatro</span></td></tr></table></astro-xmind-tree-table>');try{const d=dom.window.document,t=d.querySelector('astro-xmind-tree-table'),p=[{key:'0',text:'1. Uno dos tres'},{key:'1',text:'Cuatro'}],r=d.createRange();r.setStart(t.querySelector('em').firstChild,1);r.setEnd(t.querySelector('em').firstChild,3);assert.deepEqual(treeSelectionPlan(t,p,r).map(s=>s.text),['os']);assert.deepEqual(treeSelectionPlan(t,p,r,true).map(s=>s.text),['os tres','Cuatro']);}finally{dom.window.close();}
+});
+test('TT-06.3 sidebar reading actions target current document and tables without navigation',()=>{
+ const dom=new JSDOM('<nav data-sync-sidebar><a aria-current="page">Actual</a></nav><eco-markdown-reader><article class="sl-markdown-content"><h2>Parte</h2><astro-xmind-tree-table></astro-xmind-tree-table></article></eco-markdown-reader>');try{const d=dom.window.document;let requested;d.querySelector('astro-xmind-tree-table').addEventListener('astroxmind:eco-read',e=>requested=e.detail);installEcoSidebar(d);const list=d.querySelector('[data-eco-local-tree]');assert.equal(list.children.length,3);const li=list.lastElementChild;li.querySelector('button').click();li.querySelector('div button:last-child').click();assert.equal(requested.mode,'all');assert.equal(requested.repeat,true);installEcoSidebar(d);assert.equal(d.querySelectorAll('[data-eco-local-tree]').length,1);}finally{dom.window.close();}
+});

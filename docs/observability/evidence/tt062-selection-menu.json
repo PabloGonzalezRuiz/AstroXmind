@@ -3,7 +3,12 @@
     "examples/astro-component-lab/src/components/eco-reading.mjs",
     "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
     "examples/astro-component-lab/src/components/markdown-reading.mjs",
-    "examples/astro-component-lab/src/components/tree-table-reading.mjs"
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css",
+    "package.json",
+    "package-lock.json",
+    "src/components/navigation/Sidebar.astro",
+    "src/lib/eco-sidebar.mjs"
   ],
   "phases": [
     "lectura.audio"
@@ -14,9 +19,11 @@
     "USER_CANCELLED"
   ],
   "tests": [
-    "tests/component-catalog.test.mjs"
+    "tests/component-catalog.test.mjs",
+    "tests/wiki-editor.test.mjs",
+    "tests/reference-client.test.mjs"
   ],
-  "inducedFailure": "Pérdida de selección al pulsar acción contextual; plan capturado antes de foco.",
-  "sanitizedResult": "Sin telemetría ni almacenamiento persistente del rango.",
-  "limitations": "TreeTable conserva selección por nodo completo; recorte intranodo pendiente. Menú táctil y teclado pendientes de prueba física."
+  "inducedFailure": "Regresiones ESM renderizadas, pérdida de selección, rango parcial y selección de tabla desde árbol.",
+  "sanitizedResult": "335/335 pruebas renderizadas en revisión anterior; nueva selección y árbol pendientes de CI.",
+  "limitations": "Árbol de página abierta solamente; lectura entre páginas y pruebas físicas pendientes."
 }

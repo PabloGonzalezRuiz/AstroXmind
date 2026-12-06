@@ -12,6 +12,9 @@ const context = Astro.locals.documentNavigation;
   <div class="md:sl-hidden"><MobileMenuFooter /></div>
 </> : <DefaultSidebar />}
 <script>
+  import {installEcoSidebar} from '../../lib/eco-sidebar.mjs';
+  const initEcoSidebar = () => installEcoSidebar(document);
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEcoSidebar,{once:true});else initEcoSidebar();
   const revealCurrentDocument = () => {
     const current = document.querySelector<HTMLElement>('[data-sync-sidebar] a[aria-current="page"]');
     if (!current || !current.getClientRects().length) return;

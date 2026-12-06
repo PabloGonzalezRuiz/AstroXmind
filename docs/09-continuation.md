@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.2/3 · candidato de selección y árbol · 06-12-2026
+
+Build #772: 335/335 pruebas renderizadas correctas; OBS-GATE rechaza tres archivos sin evidencia, corregida cobertura documental en candidato. Selección intranodo TreeTable por rangos de texto legible, continuación y exclusión editorial; índice contextual de página abierta en árbol lateral, acciones documento/apartado/tabla y bucle. No afirma navegación entre documentos ni aceptación física. Pendiente CI del nuevo SHA, no fusionar antes. Aurora intacta.
+
 ## TT-06.2 · Menú contextual compartido · candidato 06-12-2026
 
 Eco ofrece menú contextual al seleccionar texto y mediante botón derecho o Shift+F10, lectura de selección, bucle y continuación. Captura plan antes de cambio de foco; conserva semántica de cada adaptador y libera menú al desmontar. Markdown admite recorte exacto; TreeTable mantiene nodos completos hasta implementar mapeo seguro de rangos intranodo con numeración original/editorial. Pendiente CI, prueba física móvil/teclado y TT-06.3 árbol lateral. Aurora intacta. No certificar alcance completo.

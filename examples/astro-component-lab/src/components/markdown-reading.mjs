@@ -37,6 +37,13 @@ export function installMarkdownReading(root,frame,workerUrl,playerOverride){
       if(mode==='from')range.setEnd(root,root.childNodes.length);
       return markdownReadingPlan(root,range);
     },
+    sectionPlan(target){
+      if(!root.contains(target))return [];
+      const level=Number(target.tagName.slice(1));if(!/^H[1-6]$/.test(target.tagName))return [];
+      const range=root.ownerDocument.createRange();range.setStartBefore(target);range.setEnd(root,root.childNodes.length);
+      const next=[...root.querySelectorAll('h1,h2,h3,h4,h5,h6')].find(h=>!h.closest(excluded)&&Number(h.tagName.slice(1))<=level&&(target.compareDocumentPosition(h)&4));
+      if(next)range.setEndBefore(next);return markdownReadingPlan(root,range);
+    },
     capture:()=>null,
     restore:clear,
     reveal(segment,follow){
