@@ -1,5 +1,15 @@
 # Estado real de AstroXmind
 
+## Corte canónico · TT-06.5 / incidencia #93 · 06-12-2026
+
+Base funcional integrada: [2768ab2](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/2768ab202b649ad55913fc44285f5d5ec9da97dc), PR #94 fusionado tras CI #752 y Build #785 correctos, OBS-GATE correcto en ambos. Postfusión: AstroXmind · CI #753: in_progress; Wiki · Build #786: in_progress; Wiki · Deploy GitHub Pages #586: in_progress. Verificar Pages de esta revisión antes de repetir aceptación física. Este corte prevalece sobre los anteriores.
+
+- Incidencia #93: navegación por clic izquierdo, menú contextual por clic derecho y botón accesible, exclusión de tablas ocultas, exclusividad global de menús, contraste y compensación de barras superiores. Eco muestra preparación inmediatamente y permite cancelar; error visible; nueva lectura recupera reproducción. Pruebas automatizadas correctas, aceptación física pendiente.
+- Observabilidad: sesiones correlacionadas localmente, tiempos de panel, desbloqueo, carga/reutilización del modelo, síntesis, decodificación, inicio de WebAudio, segmentos y sesión; no equivale a medida acústica. Sin texto privado ni telemetría remota. OBS-GATE obligatorio.
+- Repetir [banco TT-06.5](46-tt065-aceptacion-fisica.md) de 42 casos; añadir comprobaciones de #93: clic izquierdo/derecho, menú único y cierre, móvil, carga cancelable, recuperación de error y diagnóstico saneado con sesión. Registrar dispositivo, navegador, revisión y evidencia real; no cerrar #93 ni TT-06.5 sin aceptación. Fixture mixto/nativo si falta, sin modificar legislación. Enlaces: [TreeTable](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/) y [Art. 159](https://pablogonzalezruiz.github.io/AstroXmind/fuentes/legislacion/000_constitucion-1978/1830-articulo-159/).
+- Se conservan TT-06.1–4, identidades nativas con raíz única y fallback local, Aurora intacta, TT-05 arábiga aceptada en piloto, otros formatos pendientes; TT-03.8/04 aceptadas. Cola: confirmar Pages, aceptación física y correcciones; selección mixta parcial/identidad sin raíz, TT-07, TEST-01, EXAM/LINK, piloto pregunta-temario, COVER-01, DIST al final.
+
+
 ## Corte canónico · TT-06.5 / Eco · 06-12-2026
 
 Este corte prevalece sobre todos los cortes históricos posteriores. Base funcional integrada: [9dc82be](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/9dc82be8ac3fd483d25d4a9a5535a4330ace4848), PR #92 fusionado tras CI #747 y Build #780 correctos, OBS-GATE correcto en ambos. PR #91 (sincronización y lectura mixta) publicado con Pages #583 correcto. Postfusión #92: AstroXmind · CI #748: in_progress; Wiki · Build #781: in_progress; Wiki · Deploy GitHub Pages #584: in_progress. Verificar Pages de revisión vigente antes de probar.
