@@ -444,3 +444,30 @@ test('TT-06.5.11 classic and study selection spans partial cells, excludes edito
   }finally{dom.window.close();}
  }
 });
+
+test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates correct choice',()=>{
+ for(const tag of ['article','astro-xmind-tree-table']){
+  const dom=new JSDOM('<main><button id="outside">Outside</button><'+tag+' tabindex="0"><p>Uno dos tres</p></'+tag+'><div id="frame"></div></main>');
+  try{
+   const {window}=dom,d=window.document,root=d.querySelector(tag),frame=d.querySelector('#frame'),calls=[];
+   root.focus();const range=d.createRange();range.setStart(root.querySelector('p').firstChild,4);range.setEnd(root.querySelector('p').firstChild,7);window.getSelection().addRange(range);
+   const clean=installEcoSelectionMenu(root,frame,{plan:mode=>[{text:mode==='from'?'dos tres':'dos'}]},(...args)=>calls.push(args));
+   const key=(name,shiftKey=false)=>{const e=new window.KeyboardEvent('keydown',{key:name,shiftKey,bubbles:true,cancelable:true});d.activeElement.dispatchEvent(e);return e.defaultPrevented;};
+   const choice=()=>d.activeElement.dataset.ecoChoice;
+   assert.equal(key('F10',true),true);assert.equal(choice(),'selected');
+   window.getSelection().removeAllRanges();d.dispatchEvent(new window.Event('selectionchange'));
+   assert.equal(key('Tab'),true);assert.equal(choice(),'loop');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'from');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'close');
+   assert.equal(key('Tab'),true);assert.equal(choice(),'selected');
+   assert.equal(key('Tab',true),true);assert.equal(choice(),'close');
+   assert.equal(key('Tab',true),true);assert.equal(choice(),'from');
+   assert.equal(key('Enter'),true);assert.deepEqual(calls,[['from',[{text:'dos tres'}],false]]);assert.equal(d.activeElement,root);
+   window.getSelection().addRange(range);key('F10',true);key('Tab');key('Enter');assert.deepEqual(calls[1],['selected',[{text:'dos'}],true]);
+   window.getSelection().addRange(range);key('F10',true);assert.equal(key('Escape'),true);assert.equal(d.activeElement,root);assert.equal(calls.length,2);assert.equal(frame.querySelector('.eco-selection-menu').hidden,true);
+   clean();
+  }finally{dom.window.close();}
+ }
+});
+
+import {installEcoSelectionMenu} from '../examples/astro-component-lab/src/components/eco-selection-menu.mjs';
