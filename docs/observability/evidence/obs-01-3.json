@@ -1,0 +1,24 @@
+{
+  "files": [
+    "src/lib/diagnostics.mjs",
+    "package.json",
+    "src/lib/diagnostics-transport.mjs",
+    "scripts/diagnostics-receiver.mjs"
+  ],
+  "phases": [
+    "diagnostics.transport"
+  ],
+  "codes": [
+    "OBS_TRANSPORT_DISABLED",
+    "OBS_CONSENT_REQUIRED",
+    "OBS_REPORT_INVALID",
+    "OBS_SEND_FAILED",
+    "OBS_RECEIPT_INVALID"
+  ],
+  "tests": [
+    "tests/obs-transport.test.mjs"
+  ],
+  "inducedFailure": "Sin consentimiento, destino inseguro, informe alterado y red caída.",
+  "sanitizedResult": "Sin peticiones previas al consentimiento; códigos fijos sin contenido privado.",
+  "limitations": "Prototipo local sin servidor público, destino real ni autenticación remota."
+}
