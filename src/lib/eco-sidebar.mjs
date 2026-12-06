@@ -10,7 +10,22 @@ export function installEcoSidebar(doc){
  const targets=[...root.querySelectorAll('h2,h3,h4,h5,h6,astro-xmind-tree-table')].filter(el=>visible(el)&&!el.closest('details,[hidden],[data-reading-ignore]')&&(!el.closest('astro-xmind-tree-table')||el.matches('astro-xmind-tree-table')));
  if(!targets.length&&!markdown)return;
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
- const entries=[];let closeMenu=()=>{};
+ const entries=[],generatedTitles=[];let closeMenu=()=>{};
+ const tableLabel=(table,index)=>{
+  const explicit=table.querySelector('[data-eco-table-title],caption');
+  if(explicit?.textContent.trim()&&visible(explicit))return explicit.textContent.trim();
+  const native=table.getAttribute('data-eco-native-root');
+  const cells=[...table.querySelectorAll('td[data-tree-key]')];
+  const rootCell=native?cells.find(c=>c.id===native||c.id.endsWith(native)):null;
+  const roots=cells.filter(c=>c.getAttribute('data-tree-parent')==='');
+  const cell=rootCell??(roots.length===1?roots[0]:null)??cells.find(c=>c.hasAttribute('data-tree-header'));
+  const semantic=cell?.querySelector('.tree-label')??cell;
+  const copy=semantic?.cloneNode(true);
+  copy?.querySelectorAll('button,.tree-number,.tree-fold-summary,[aria-hidden="true"],[data-reading-ignore]').forEach(n=>n.remove());
+  const label=copy?.textContent.replace(/\s+/g,' ').trim()||'Tabla '+index;
+  if(semantic&&visible(semantic)&&label!=='Tabla '+index)return label;
+  const title=doc.createElement('div');title.dataset.ecoTableTitle='';title.setAttribute('data-reading-ignore','');title.className='eco-representation-title';title.textContent=label;table.prepend(title);generatedTitles.push(title);return label;
+ };
  const outside=e=>{if(!e.target.closest?.('[data-eco-sidebar-menu]'))closeMenu();};
  const escape=e=>{if(e.key==='Escape')closeMenu();};
  const other=e=>{if(e.detail?.owner!==list)closeMenu();};
@@ -34,7 +49,7 @@ export function installEcoSidebar(doc){
   if(!isTable)while(stack.length&&stack.at(-1).level>=level)stack.pop();
   let parent=list;
   if(stack.length){const li=stack.at(-1).li;parent=li.querySelector(':scope > ul');if(!parent){parent=doc.createElement('ul');li.append(parent);}}
-  const label=isTable?'Tabla '+(++count):target.textContent.trim();
+  const label=isTable?tableLabel(target,++count):target.textContent.trim();
   const li=add(label,target,isTable?'all':'section',isTable?target:root,parent);
   if(!isTable)stack.push({level,li});
  }
@@ -68,5 +83,5 @@ export function installEcoSidebar(doc){
   }
  };
  doc.addEventListener('astroxmind:eco-state',listener);
- return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();list.remove();};
+ return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();list.remove();for(const title of generatedTitles)title.remove();};
 }
