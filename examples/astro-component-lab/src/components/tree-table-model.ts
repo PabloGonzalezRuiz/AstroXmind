@@ -30,7 +30,7 @@ type HtmlNode = {
 };
 type NodeRole = 'content' | 'descriptor' | 'heading';
 type ReadableMode = 'auto' | 'true' | 'false';
-type Numbering = { enabled?: boolean; tiered?: boolean; start?: number };
+type Numbering = { format?: string; tiered?: boolean; start?: number };
 type NumberingOrigin = 'original' | 'editorial';
 type FoldMode = 'auto' | 'branch' | 'numbered';
 type TreeNode = { foldMode?: FoldMode; enumerated?: boolean; role?: NodeRole; readable?: ReadableMode; effectiveReadable?: boolean; referenceId?: string; labelHtml: string; originalLabelHtml?: string; enumerationDiagnostic?: string; numberingOrigin?: NumberingOrigin; children: TreeNode[]; numbering?: Numbering; numberLabel?: string; collapsible?: boolean; folded?: boolean; key?: string; parent?: string; nodeClass?: string; resolvedClass?: string };
@@ -40,6 +40,21 @@ export interface Props { foldMode?: FoldMode; profile?: 'classic' | 'study'; des
 export type PropertyOrigin = { kind: 'node' | 'component' | 'level' | 'default' | 'counter'; key?: string; level?: number };
 export type NodeProperty = { value: string | boolean | number | null; origin: PropertyOrigin; explicit: boolean; effective: boolean; fallback?: { value: NodeProperty['value']; origin: PropertyOrigin } };
 export type NodeInspection = { key: string; parent: string; level: number; label: string; hasChildren: boolean; properties: Record<string, NodeProperty> };
+
+function formatCounter(value: number, format: string): string {
+  if (!Number.isSafeInteger(value) || value < 1) throw Error('TREE_NUMBER_RANGE: contador fuera de rango.');
+  if (format === 'arabic') return String(value);
+  if (format === 'alpha-upper' || format === 'alpha-lower') {
+    let label = ''; for (let n = value; n > 0; n = Math.floor((n - 1) / 26)) label = String.fromCharCode(65 + (n - 1) % 26) + label;
+    return format === 'alpha-lower' ? label.toLowerCase() : label;
+  }
+  if (format === 'roman-upper' || format === 'roman-lower') {
+    if (value > 3999) throw Error('TREE_NUMBER_RANGE: numeración romana limitada a 3999.');
+    let n = value, label = ''; for (const [amount, glyph] of [[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']] as const) while(n >= amount){label += glyph;n -= amount;}
+    return format === 'roman-lower' ? label.toLowerCase() : label;
+  }
+  throw Error('TREE_NUMBER_FORMAT_INVALID: formato de numeración no admitido.');
+}
 
 export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspection?: Map<string, NodeInspection>): TableCell[][] {
   const foldMode = props.foldMode ?? 'auto';
@@ -157,7 +172,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         throw new Error(`TreeTable: ${name} debe ser true o false.`);
       }
     }
-    if (options.numbering !== undefined && !nodeProperties.numbering.values.includes(options.numbering)) throw new Error('TreeTable: numbering de nodo debe ser arabic o none.');
+    if (options.numbering !== undefined && !nodeProperties.numbering.values.includes(options.numbering)) throw new Error('TREE_NUMBER_FORMAT_INVALID: formato de numeración no admitido.');
     if (options.role !== undefined && !nodeProperties.role.values.includes(options.role)) throw new Error('TreeTable: role debe ser content, descriptor o heading.');
     if (options.readable !== undefined && !nodeProperties.readable.values.includes(options.readable)) throw new Error('TreeTable: readable debe ser auto, true o false.');
     if (options.numberingOrigin !== undefined && !nodeProperties.numberingOrigin.values.includes(options.numberingOrigin)) throw new Error('TreeTable: numberingOrigin debe ser original o editorial.');
@@ -177,7 +192,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       referenceId: options.id,
       labelHtml: labelHtml.slice(0, match.index).trimEnd(),
       numbering: options.numbering !== undefined || options.tiered !== undefined || start !== undefined
-        ? { enabled: options.numbering === undefined ? undefined : options.numbering === 'arabic', tiered: options.tiered === undefined ? undefined : options.tiered === 'true', start }
+        ? { format: options.numbering, tiered: options.tiered === undefined ? undefined : options.tiered === 'true', start }
         : undefined,
       collapsible: options.collapsible === undefined ? undefined : options.collapsible === 'true',
       folded: options.folded === undefined ? undefined : options.folded === 'true',
@@ -230,7 +245,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
     collapsible: defaultValue(defaultCollapsible, Object.hasOwn(props, 'collapsible') ? 'component' : 'default'),
     folded: defaultValue(defaultFolded, Object.hasOwn(props, 'folded') ? 'component' : 'default'), class: defaultValue(null),
   };
-  function resolveNodes(nodes: TreeNode[], inherited: Record<string, NodeProperty>, parent = '', level = 0, parentPath: number[] = []): void {
+  function resolveNodes(nodes: TreeNode[], inherited: Record<string, NodeProperty>, parent = '', level = 0, parentPath: string[] = []): void {
     let current = 0;
     for (const node of nodes) {
       if (node.referenceId) {
@@ -244,7 +259,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
         explicit: value !== undefined, effective: true, fallback: { value: prior.value, origin: prior.origin },
       });
       const properties: Record<string, NodeProperty> = {
-        numbering: resolve(node.numbering?.enabled === undefined ? undefined : node.numbering.enabled ? 'arabic' : 'none', inherited.numbering),
+        numbering: resolve(node.numbering?.format, inherited.numbering),
         tiered: resolve(node.numbering?.tiered, inherited.tiered),
         collapsible: resolve(node.collapsible, inherited.collapsible), folded: resolve(node.folded, inherited.folded),
         class: resolve(node.nodeClass, configuredClasses.has(level) ? { ...defaultValue(configuredClasses.get(level)!, 'level'), origin: { kind: 'level', level } } : inherited.class),
@@ -257,8 +272,8 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       node.role = properties.role.value as NodeRole;
       node.effectiveReadable = properties.readable.value === 'auto' ? node.role !== 'descriptor' : properties.readable.value === 'true';
       const original = properties.numberingOrigin.value === 'original';
-      if (original && (node.numbering?.enabled === true || node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: enumeración original incompatible con contador automático explícito.');
-      const enabled = !original && properties.numbering.value === 'arabic';
+      if (original && ((node.numbering?.format !== undefined && node.numbering.format !== 'none') || node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: enumeración original incompatible con contador automático explícito.');
+      const enabled = !original && properties.numbering.value !== 'none';
       node.enumerated = enabled;
       if (original) {
         // Only explicit provenance enables splitting; never guess from an unmarked title.
@@ -273,12 +288,13 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       }
       node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;
       if (!enabled && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: start y tiered requieren numeración activa, propia o heredada.');
-      let nextPath: number[] = [];
+      let nextPath: string[] = [];
       properties.start = resolve(node.numbering?.start, defaultValue(enabled ? current + 1 : null, 'counter'));
       if (enabled) {
         current = Number(properties.start.value);
-        nextPath = [...parentPath, current];
-        node.numberLabel = numbering === 'path' && properties.tiered.value ? `${nextPath.join('.')}.` : `${current}.`;
+        const formatted = formatCounter(current, String(properties.numbering.value));
+        nextPath = [...parentPath, formatted];
+        node.numberLabel = numbering === 'path' && properties.tiered.value ? `${nextPath.join('.')}.` : `${formatted}.`;
       }
       node.collapsible = Boolean(properties.collapsible.value);
       node.folded = Boolean(properties.folded.value);

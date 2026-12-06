@@ -184,16 +184,24 @@
         "node": {
           "numbering": {
             "label": "Numeración",
-            "description": "Activa la numeración arábiga o la corta para este nodo y su rama; puede reactivarse más abajo sin recuperar el prefijo de un abuelo.",
+            "description": "Formato editorial heredable; none corta la numeración de la rama. Romana 1–3999; letras A–Z, AA–AZ, etc.",
             "type": "enum",
             "default": "none",
             "values": [
               "arabic",
-              "none"
+              "none",
+              "roman-upper",
+              "roman-lower",
+              "alpha-upper",
+              "alpha-lower"
             ],
             "valueLabels": {
               "arabic": "Arábiga",
-              "none": "Sin numeración"
+              "none": "Sin numeración",
+              "roman-upper": "Romana mayúscula",
+              "roman-lower": "Romana minúscula",
+              "alpha-upper": "Alfabética mayúscula",
+              "alpha-lower": "Alfabética minúscula"
             },
             "inheritance": "parent"
           },
@@ -209,8 +217,14 @@
             "description": "Original separa un prefijo literal confirmado del título sin renumerarlo; editorial conserva el contador automático. No se hereda. Si el prefijo es ambiguo se conserva el título completo.",
             "type": "enum",
             "default": "editorial",
-            "values": ["original", "editorial"],
-            "valueLabels": {"original": "Original de la fuente", "editorial": "Editorial (estudio)"},
+            "values": [
+              "original",
+              "editorial"
+            ],
+            "valueLabels": {
+              "original": "Original de la fuente",
+              "editorial": "Editorial (estudio)"
+            },
             "inheritance": "none"
           },
           "start": {

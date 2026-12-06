@@ -226,3 +226,16 @@ test('TT-03.4: selective folding is structural even when numbers are invisible',
   assert.equal(buildTreeTableRows(html,{profile:'study',collapsible:true,foldMode:'branch'}).flat()[0].hiddenCount,2);
   assert.throws(()=>buildTreeTableRows(html,{foldMode:'bad'}),/foldMode/);
 });
+
+
+test('TT05 editorial counters: roman, alphabetic, mixed paths and reading isolation',()=>{
+ const html='<ul><li>Raíz [numbering=roman-upper; tiered=true; start=4]<ul><li>Primero [numbering=alpha-lower; start=26]</li><li>Segundo [numbering=alpha-lower]</li><li>Tercero [numbering=roman-lower]</li><li>Corte [numbering=none]<ul><li>Reinicio [numbering=alpha-upper]</li></ul></li></ul></li></ul>';
+ const model=buildTreeTableRows(html,{numbering:'path',profile:'study'});
+ assert.deepEqual(model.flat().map(c=>c.numberLabel),['IV.','IV.z.','IV.aa.','IV.xxviii.',undefined,'A.']);
+ assert.deepEqual(treeReadingSegments(model).map(s=>s.text),['Raíz','Primero','Segundo','Tercero','Corte','Reinicio']);
+ const dom=new JSDOM(renderTreeTableHtml(model));assert.equal(dom.window.document.querySelectorAll('td.tree-number-cell[aria-hidden="true"]').length,5);dom.window.close();
+ assert.equal(rows(single('X [numbering=roman-upper; start=3999]'),{numbering:'siblings'})[0].numberLabel,'MMMCMXCIX.');
+ assert.throws(()=>rows(single('X [numbering=roman-upper; start=4000]')),/TREE_NUMBER_RANGE/);
+ assert.throws(()=>rows(single('X [numbering=invalid]')),/TREE_NUMBER_FORMAT_INVALID/);
+ assert.throws(()=>rows(single('I. Original [numberingOrigin=original; numbering=roman-upper]')),/incompatible/);
+});

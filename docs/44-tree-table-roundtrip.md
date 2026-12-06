@@ -51,3 +51,7 @@ La primera operación produce `salida.pmd.md` y `salida.mdx`. Editar la lista MD
 ## Ampliación de validación TT-05 · 06-12-2026
 
 Añadida regresión con bundle real para reimportación de copia editada, comparación completa de content.json, identidades/rutas, recursos y rechazo de PMD vinculado a revisión anterior. Pendiente resultado CI. El pin actual solo proyecta numeral-arabic con tiered opcional; otros patrones se conservan opacamente con ENUM_NATIVE_UNMAPPED, no se declara fidelidad visual. No se repite aceptación Desktop anterior ni se certifica una nueva copia privada no recibida.
+
+## Motor editorial ampliado
+
+TreeTable admite roman-upper, roman-lower, alpha-upper y alpha-lower, con contador compartido entre hermanos, inicio explícito, herencia y ruta mixta por segmentos. Romano clásico hasta 3999; alfabético biyectivo A–Z, AA…; numeración editorial excluida de TTS. No son identificadores XMind: el pin TS permanece intacto y solo se proyecta numeral-arabic confirmado. Los demás patrones nativos siguen opacos y diagnosticados. La exportación vinculada no permite editar la numeración automática. Pendiente CI y validación física.

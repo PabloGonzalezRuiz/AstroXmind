@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "examples/astro-component-lab/src/catalog/components.json",
+    "src/lib/diagnostics.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "TREE_NUMBER_RANGE",
+    "TREE_NUMBER_FORMAT_INVALID"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Formato desconocido y contador romano fuera de rango.",
+  "sanitizedResult": "Códigos fijos registrados en el catálogo, sin títulos en el informe.",
+  "limitations": "No confirma equivalencias nativas XMind ni edición de contadores en el escritor vinculado."
+}
