@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.1 · Extracción Eco · candidato 06-12-2026
+
+Controlador Eco separado del adaptador TreeTable: plan, captura, revelado y restauración son el contrato de representación; sesión, dock, temporizador, bucle y audio compartidos. Regresión nueva con adaptador sintético no TreeTable y sustitución de sesión; conservar pruebas existentes. Pendiente CI antes de integrar, adaptador Markdown real, menús contextuales y pruebas físicas. Aurora intacta. Esta nota registra candidato, no aceptación.
+
 ## Corte canónico · TT-06 / Eco · 06-12-2026, 20:38 CET
 
 Este corte prevalece sobre todos los estados, prioridades y propuestas históricas posteriores en este documento. Conservar el historial sin ejecutarlo como instrucciones vigentes.
