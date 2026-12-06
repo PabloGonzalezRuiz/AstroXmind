@@ -182,3 +182,7 @@ Validación CTX-03: guardado real `34b56b9` de Pablo conservado. Se corrige el a
 El prototipo `d87deba` es histórico. El editor vigente guarda directamente mediante GitHub Contents API; no requiere backend propio. [Contrato vigente](27-editor-github-pages-pat.md). Inspectores de apertura y nodos implementados con procedencia del modelo; la numeración de nodo activa automáticamente su presentación si estaba oculta. Las demostraciones TreeTable cuentan con referencia de solo lectura y copia de práctica restablecible sin guardar en GitHub; Acciones permanece flotante. Pendiente integración y extensibilidad.
 
 **Separación de expedientes (23-11-2026):** la oposición tiene un listado de tarjetas por año/modalidad y un alta independiente. Tras crear el YAML F00 se abre el expediente; sus pasos comienzan con el PDF oficial (Paso 1), luego criterios CPS (Paso 2). No se ofrecen duplicados, tampoco F00 sin PDF. Consultar `docs/32-oposiciones.md`. Compilación local y 65 pruebas correctas; pendiente comprobación en Pages.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+TT-05 arábiga: núcleo cdd25c0, integración 8b5fc53; según sesión, CI, Wiki Build y Pages superados. Comparación del banco original y editado reportó 27 nodos, 5 originales, 6 editoriales, dos cambios PATATA, sin duplicación ni alteración jerárquica. Aceptación visual Desktop y otros formatos aún pendientes.
