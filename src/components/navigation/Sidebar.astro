@@ -1,6 +1,7 @@
 ---
 import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
 import MobileMenuFooter from '@astrojs/starlight/components/MobileMenuFooter.astro';
+import '../../../examples/astro-component-lab/src/components/tree-table.css';
 import TreeBranch from './TreeBranch.astro';
 const context = Astro.locals.documentNavigation;
 ---
@@ -40,4 +41,8 @@ const context = Astro.locals.documentNavigation;
 [data-eco-local-tree] button[data-eco-active] { outline:2px solid var(--sl-color-text-accent); outline-offset:1px; font-weight:700; }
 [data-eco-local-tree] button[data-eco-active="paused"] { outline-style:dashed; }
 [data-eco-local-tree] ul { padding-inline-start:.85rem; border-inline-start:1px solid var(--sl-color-hairline); }
+</style>
+
+<style is:global>
+.sl-markdown-content :is(h2,h3,h4,h5,h6,astro-xmind-tree-table){scroll-margin-top:calc(var(--sl-nav-height,4rem) + var(--sl-mobile-toc-height,3rem) + 1rem)}
 </style>

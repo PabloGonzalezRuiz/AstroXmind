@@ -43,7 +43,7 @@ self.onmessage=({data})=>{
   const {id,text}=data??{};if(!Number.isSafeInteger(id))return;
   if(typeof text!=='string'||!text.trim()||text.length>10000){self.postMessage({id,code:'TTS_PIPER_SYNTH_FAILED'});return;}
   queue=queue.then(async()=>{
-    let runtime;try{runtime=await(ready??=initialize());}catch{ready=undefined;self.postMessage({id,code:'TTS_PIPER_LOAD_FAILED'});return;}
+    let runtime;const cold=!ready;const started=performance.now();try{runtime=await(ready??=initialize());self.postMessage({id,stage:cold?'model-load':'model-reuse',durationMs:Math.round(performance.now()-started)});}catch{ready=undefined;self.postMessage({id,code:'TTS_PIPER_LOAD_FAILED'});return;}
     try{
       const {config,session}=runtime,pcm=[];
       for(const chunk of chunks(text))for(const ids of await phonemes(chunk,runtime)){

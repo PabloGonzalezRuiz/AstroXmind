@@ -9,14 +9,14 @@ export function piperPlayer(win,workerUrl){
     for(const entry of pending.values()){win.clearTimeout(entry.timer);entry.reject(Error('TTS_PIPER_LOAD_FAILED'));}pending.clear();
     worker?.terminate();worker=undefined;
   }
-  function synthesize(text){
+  function synthesize(text,onStage){
     if(!worker){
       try{worker=new win.Worker(workerUrl);}catch{throw Error('TTS_PIPER_LOAD_FAILED');}
-      worker.onmessage=({data})=>{const entry=pending.get(data?.id);if(!entry)return;pending.delete(data.id);win.clearTimeout(entry.timer);if(data.buffer instanceof win.ArrayBuffer)entry.resolve(data.buffer);else entry.reject(Error(data.code==='TTS_PIPER_SYNTH_FAILED'?'TTS_PIPER_SYNTH_FAILED':'TTS_PIPER_LOAD_FAILED'));};
+      worker.onmessage=({data})=>{const entry=pending.get(data?.id);if(!entry)return;if(['model-load','model-reuse'].includes(data.stage)){entry.onStage?.(data.stage,data.durationMs);return;}pending.delete(data.id);win.clearTimeout(entry.timer);if(data.buffer instanceof win.ArrayBuffer)entry.resolve(data.buffer);else entry.reject(Error(data.code==='TTS_PIPER_SYNTH_FAILED'?'TTS_PIPER_SYNTH_FAILED':'TTS_PIPER_LOAD_FAILED'));};
       worker.onerror=event=>{event.preventDefault?.();failWorker();};
     }
     return new Promise((resolve,reject)=>{
-      const id=++sequence,timer=win.setTimeout(()=>{failWorker();},120000);pending.set(id,{resolve,reject,timer});
+      const id=++sequence,timer=win.setTimeout(()=>{failWorker();},120000);pending.set(id,{resolve,reject,timer,onStage});
       try{worker.postMessage({id,text});}catch{failWorker();}
     });
   }
@@ -30,14 +30,15 @@ export function piperPlayer(win,workerUrl){
     },
     stop,
     setRate(value){if([.75,1,1.25,1.5].includes(value)){rate=value;if(source?.playbackRate)source.playbackRate.value=rate;}},
-    async play(text,onEnd,onError){
+    reportsPlayback:true,
+    async play(text,onEnd,onError,onStage){
       stop();const token=generation;
       try{
-        const wav=await synthesize(text);if(token!==generation)return;
-        const decoded=await context.decodeAudioData(wav);if(token!==generation)return;
+        onStage?.('synthesis-start');const wav=await synthesize(text,(stage,ms)=>{if(token===generation)onStage?.(stage,ms);});if(token!==generation)return;onStage?.('synthesis-end');
+        onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);if(token!==generation)return;onStage?.('decode-end');
         if(context.state!=='running')throw Error('TTS_PLAY_FAILED');
         const current=context.createBufferSource();source=current;current.buffer=decoded;if(current.playbackRate)current.playbackRate.value=rate;current.connect(context.destination);
-        current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;onEnd();};current.start();
+        current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;onEnd();};current.start();onStage?.('audio-start');
       }catch(error){if(token===generation)onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
     },
   };
