@@ -1,0 +1,21 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "examples/astro-component-lab/src/components/eco-target-identity.mjs",
+    "src/components/navigation/EcoMarkdownReader.astro",
+    "src/components/navigation/MarkdownContent.astro"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_TARGET_MISSING"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Duplicación de una tabla con raíz XMind y pérdida de celdas visibles por plegado.",
+  "sanitizedResult": "Prueba exige degradar copias ambiguas a identidad local y preservar raíz original sin contenido en diagnóstico.",
+  "limitations": "Proyección de referencia ref-xm existente, no genera IDs nativos nuevos; tablas sin raíz única y documentos sin identidad conservan fallback local."
+}

@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06.4 · Identidad nativa XMind/PMD · candidato
+
+PR #91 fusionado en bcd29d2 tras CI #745, Build #778 y OBS-GATE correctos. Candidato siguiente: propagar documentId canónico y raíz única ref-xm desde el modelo al contenedor TreeTable; conservar identidad aunque el DOM se pliegue o use prefijos de vista previa. Copias ambiguas y objetivos sin ancla nativa quedan locales. No modificar IDs nativos ni formato PMD. Pendiente CI, Pages y prueba física; no afirmar persistencia para tablas sin raíz única.
+
 ## TT-06.4 · Candidato mixto e identidad
 
 Plan mixto Markdown–TreeTable de página abierta por orden DOM, plan canónico de cada tabla sin duplicación, una sesión y restauración de tablas al terminar o fallar. Identidad de ancla explícita y fallback posicional marcado no persistente; no certificar IDs de tablas sin ancla ni selección parcial mixta. Prueba y evidencia OBS-GATE añadidas. Pendiente CI del nuevo SHA y validación física. Aurora intacta.

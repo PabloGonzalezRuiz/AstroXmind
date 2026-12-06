@@ -1,7 +1,8 @@
 ---
 import '../../../examples/astro-component-lab/src/components/tree-table.css';
+const {documentId}=Astro.props as {documentId?:string};
 ---
-<eco-markdown-reader>
+<eco-markdown-reader data-eco-document-id={documentId}>
   <div data-eco-markdown-controls data-reading-ignore></div>
   <slot />
 </eco-markdown-reader>
