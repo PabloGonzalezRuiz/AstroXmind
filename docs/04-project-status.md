@@ -1,5 +1,28 @@
 # Estado real de AstroXmind
 
+## Corte canónico · TT-06 / Eco · 06-12-2026, 20:38 CET
+
+Este corte prevalece sobre todos los estados, prioridades y propuestas históricas posteriores en este documento. Conservar el historial sin ejecutarlo como instrucciones vigentes.
+
+Base funcional auditada: [ce3fd75](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ce3fd75acf5b88b5e7cb0c639c14058729036952). GitHub Actions comprobadas para ese SHA: [CI #733](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47690439896), [Build #766](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47690439930) y [Pages #578](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47690439929), las tres finalizadas con éxito. No equivale a aceptación física ni a prueba de audio en segundo plano.
+
+- TT-03.8/04 y flotación iPhone: aceptadas. TT-05: plegado, nombre de exportación editable y round-trip arábigo aceptados en el alcance piloto; 28 identidades y 11 extensiones de numeración conservadas en la última prueba documentada. Formatos nativos alternativos y guardado posterior del último archivo Desktop pendientes de evidencia. No bloquear TT-06 por estas ampliaciones.
+- Contrato definitivo de numeración: contador automático nativo XMind para ambos tipos; marcador gris v0.5 distingue original legible de editorial no legible. Wiki con celdas independientes, descriptores excluidos de TTS. La propuesta histórica de celdas físicas XMind queda sustituida.
+- TT-06: Piper DaveFX local mediante worker ONNX/WASM y WebAudio, no voz del navegador; plan semántico TreeTable, selección por nodos completos, continuación, bucle, resaltado y restauración del plegado. Dock Eco: pausa (reanuda desde inicio de nodo), parada, anterior/siguiente, velocidad, seguimiento, bucle y temporizador. Revisado código de tree-table-reading.mjs y piper-player.mjs; controles todavía ligados a TreeTable. Primera carga de activos estimada en 90 MiB según continuidad; no afirmar medición independiente.
+- Reutilización Aurora autorizada: extraer capacidades comunes, preservar página Aurora, MP3 histórico, marcas y referencias; no trasladar datos privados ni historial de estudio. TEST-01 reutilizar mecanismos de test y tarjetas con identidades propias, baremos/versiones y enlaces a evidencia; no adelantar importación real sin sus dependencias.
+- OBS-GATE transversal obligatorio: fase y código estable, prueba inducida, diagnóstico saneado sin contenido ni identificadores privados, límites explícitos. Informe local voluntario; no activar transporte remoto. Evidencia Eco: docs/observability/evidence/tt06-eco.json; fallo Piper y callback tardío tras pausa/parada, restauración del plegado.
+- Autorización vigente para ejecutar y publicar trabajo automatizable dentro del alcance tras pruebas; no simular aceptación física, no alterar datos privados.
+
+### Cola inmediata (desglose operativo propuesto, sin sustituir IDs históricos)
+1. TT-06.1: extraer controlador Eco y contrato común independiente de representación; adaptadores TreeTable y Markdown, extensibles a Matrix/Tree; exclusión semántica y restauración de estado, sesión única y cancelación segura.
+2. TT-06.2: menú contextual de selección (leer selección exacta incluso intranodo, leer en bucle y desde selección); conservar rango antes de abrir el menú, acceso por teclado y alternativa táctil; evitar leer numeración editorial/descriptores.
+3. TT-06.3: menú contextual del árbol lateral para leer apartado, tabla o rama con descendientes y repetir; identificar objetivos por IDs y registrar tablas en árbol sin duplicar contenido.
+4. TT-06.4 / TT-07: sincronizar árbol, resaltado y desplazamiento, navegación continua y adaptadores; mantener preferencias y restauración de estado.
+5. TT-06.5: pruebas físicas Chrome Windows, Safari iPhone y Android, selección, plegado, dock, interrupciones, bloqueo de pantalla; no garantizar segundo plano ni pausa exacta hasta comprobar. Validar en [laboratorio](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/).
+6. TEST-01: inventario y reutilización de tests/tarjetas Aurora, respetando dependencias EXAM/LINK y separación de datos. Retomar circuito pregunta-temario, COVER-01 y demás backlog conforme a sus puertas; DIST al final.
+
+Auditoría documental y de código focalizada, sin ejecución local ni cambios funcionales. Verificar nuevo HEAD y sus workflows al reanudar; mantener formatos no arábigos, observabilidad avanzada y resto de backlog abiertos.
+
 ## Corte Work · TT-05 · 06-12-2026
 
 Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.
