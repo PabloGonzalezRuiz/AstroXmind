@@ -103,3 +103,8 @@ astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-st
 /* Eco: status width is independent of the current segment and the generated title is editorial. */
 .tree-eco-dock [data-eco-status]{min-inline-size:12rem;max-inline-size:100%;min-block-size:1.5em;font-variant-numeric:tabular-nums}
 .eco-representation-title{font-weight:700;font-size:1.05rem;padding:.5rem .75rem;border-inline-start:3px solid var(--sl-color-text-accent,#1756b5);margin-block:.5rem;color:var(--sl-color-text,#0f172a)}
+
+/* Eco: one active focus indicator, hover is deliberately neutral. */
+.eco-selection-menu button[data-eco-choice]{background:transparent;color:inherit}
+.eco-selection-menu button:hover:not(:focus){background:var(--sl-color-gray-6,#e2e8f0);outline:none}
+.eco-selection-menu button:focus{background:#164e63;color:#fff;outline:2px solid #eab308;outline-offset:-3px}
