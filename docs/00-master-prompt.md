@@ -162,3 +162,7 @@ Verifica el cambio:
 - Tras una publicación autorizada, sigue Actions del mismo SHA y comprueba las URLs públicas. Distingue pruebas DOM, HTTP y comprobación visual del usuario.
 - Actualiza estado, registro, guía y pruebas relevantes. Conserva resultados de auditorías históricas con su fecha y SHA.
 ```
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Regla vigente: conservar numeración nativa XMind, distinguir original mediante marcador compatible antiguo/v0.5 y editorial sin marcador; contador mixto compartido, sin duplicar prefijos en títulos. Toda tarea futura debe incluir detección de errores, regresión, evidencia OBS-GATE y verificación por SHA. No confundir CI con aceptación física; no recoger contenido privado ni credenciales en telemetría.
