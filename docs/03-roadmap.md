@@ -4,7 +4,7 @@
 
 Esta sección prevalece sobre las instrucciones históricas de reanudación. La observabilidad de desarrollo (OBS-01.1/01.2/01.4 y OBS-GATE) es transversal, con núcleo y CI operativos según validaciones anteriores; no equivale a cobertura exhaustiva. La telemetría remota y beta pública quedan aplazadas y no bloquean ninguna fase. Infraestructura exclusivamente GitHub.
 
-1. **TT-05 — Validación final del circuito local:** cotejar exportaciones editadas y reimportación, identidad, numeración nativa (incluidos patrones alternativos), conservación de texto, marcadores y estilos; registrar diagnósticos y regresiones. Aceptación física cuando proceda. No repetir pruebas ya acreditadas.
+1. **TT-05 — Validación final del circuito local (en ampliación de pruebas):** cotejar exportaciones editadas y reimportación, identidad, numeración nativa (incluidos patrones alternativos), conservación de texto, marcadores y estilos; registrar diagnósticos y regresiones. Aceptación física cuando proceda. No repetir pruebas ya acreditadas.
 2. **TT-06 — Lectura real:** orden semántico/visual y TTS, exclusión de numeración estructural y celdas descriptivas, plegado, selección, bucle y comprobación móvil.
 3. **TT-07 — Navegación contextual continua:** árbol, recorrido, posición, anterior/siguiente y continuidad de lectura.
 4. **Piloto pregunta → temario XMind:** pregunta real, fragmento depurado, inserción incremental y vínculos recíprocos, comprobación Desktop.

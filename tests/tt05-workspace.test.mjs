@@ -98,3 +98,20 @@ test('OBS-01.4: TT05 size, core load and file read failures retain diagnostic co
  assert.equal(downloads,0);assert.doesNotMatch(JSON.stringify(r),/SECRET/);
  }finally{dom.window.close();}
 });
+
+
+test('TT05: reimport edited archive, preserve all untouched native topics and resources, reject stale PMD',async()=>{
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ const before=core.readNativeXMind(fixture),sheet=before.sheets.find(s=>s.topics.some(t=>t.id==='a1')),root=sheet.topics.find(t=>t.structureClass==='org.xmind.ui.treetable.toptitle'||t.structureClass==='org.xmind.ui.treetable');const p=core.exportNativeTreeTablePmd(fixture,sheet.id,root.id);
+ const target=p.nodes.find(n=>n.id==='a1');assert.ok(target);
+ const edited=core.editNativeTreeTablePmd(p.pmd,[{id:target.id,title:'1. Texto reimportado'}]);
+ const out=core.restoreNativeTreeTablePmd(fixture,edited),after=core.readNativeXMind(out);
+ assert.equal(after.sheets.length,before.sheets.length);
+ for(const [i,sheet] of before.sheets.entries()){
+  const actual=after.sheets[i];assert.deepEqual(actual.topics.map(t=>[t.id,t.path]),sheet.topics.map(t=>[t.id,t.path]));
+ }
+ const expected=structuredClone(before.content);function walk(node){if(node.id==='a1'){node.title='1. Texto reimportado';if(node.titleUnedited!==undefined)node.titleUnedited=false;}for(const children of Object.values(node.children??{}))if(Array.isArray(children))children.forEach(walk);}
+ expected.forEach(s=>walk(s.rootTopic));assert.deepEqual(after.content,expected);
+ for(const entry of before.entries.filter(e=>e.name!=='content.json'))assert.equal(after.entries.find(e=>e.name===entry.name).sha256,entry.sha256);
+ const next=core.exportNativeTreeTablePmd(out,sheet.id,root.id);assert.deepEqual(next.nodes,p.nodes);assert.deepEqual(core.restoreNativeTreeTablePmd(out,next.pmd),out);assert.throws(()=>core.restoreNativeTreeTablePmd(out,p.pmd),/TT05_SOURCE/);
+});

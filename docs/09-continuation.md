@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-05 · ampliación de regresiones · 06-12-2026
+
+Prioridad vigente: TT-05. Regresión de reimportación y conservación completa con bundle real incorporada; comprobar CI antes de cierre. Pendiente catálogo nativo no arábigo y cotejo de última copia física. OBS-GATE transversal; OBS-01.3/01.5 aplazadas, no bloqueantes, exclusivamente GitHub. Presentar botón para siguiente paso; TT-06 solo tras aceptación.
+
 ## OBS-01 · primera entrega · 06-12-2026
 
 Pablo confirma la exportación funcional TT-05 y autoriza implementar diagnóstico integral. [Contrato y procedimiento](45-observabilidad.md): al pie de cualquier página, abrir «Diagnóstico de esta página», copiar/descargar el informe y verificar TT05_ASTRO_IDENTITY con fixture sintético. Primera entrega transversal, con agregador offline y formulario beta voluntario, sin transporte automático. Verificar CI, Build, Pages y aceptación manual; luego ampliar fronteras/códigos de TS/Python y layout, decidir destino privado con Pablo. Mantener pendiente la cobertura de formatos nativos no arábigos de TT-05. No iniciar TT-06 hasta acordar cierre OBS-01.

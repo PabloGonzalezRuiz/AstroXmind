@@ -47,3 +47,7 @@ La primera operación produce `salida.pmd.md` y `salida.mdx`. Editar la lista MD
 - Ida/vuelta sin cambios: archivo idéntico byte a byte.
 - Edición desde MDX: único nodo de ensayo `PRUEBA`→`PRUEBA TT-05`; igualdad del JSON restante completo, incluidos IDs, padres, estilos, marcadores, extensiones y otras propiedades; ocho entradas restantes idénticas por hash. Dos restauraciones editadas tienen las nueve entradas lógicamente idénticas; pueden variar fechas ZIP. CRC correcto.
 - Entregables privados `TT-05-Piloto-159-Editado.xmind`, `.pmd.md` y `.mdx`. La prueba no cambia el literal del artículo ni publica el mapa. Pendiente abrir/guardar con XMind Desktop 26.05 y cotejar el archivo devuelto; implementar formatos alternativos y UI integrada antes de certificar el alcance general. TT-06 lectura real permanece pendiente.
+
+## Ampliación de validación TT-05 · 06-12-2026
+
+Añadida regresión con bundle real para reimportación de copia editada, comparación completa de content.json, identidades/rutas, recursos y rechazo de PMD vinculado a revisión anterior. Pendiente resultado CI. El pin actual solo proyecta numeral-arabic con tiered opcional; otros patrones se conservan opacamente con ENUM_NATIVE_UNMAPPED, no se declara fidelidad visual. No se repite aceptación Desktop anterior ni se certifica una nueva copia privada no recibida.
