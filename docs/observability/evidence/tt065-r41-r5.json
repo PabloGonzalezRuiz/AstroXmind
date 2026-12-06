@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "scripts/piper-worker.js"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_PIPER_SYNTH_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Selección residual al interactuar con controles Eco y cambio de velocidad con presíntesis antigua pendiente.",
+  "sanitizedResult": "Pruebas verifican exclusión de controles, selección legítima, velocidad enviada al worker, descarte de audio anticipado y playbackRate unitario. No se exportan textos ni audio.",
+  "limitations": "DOM y WebAudio simulados; la naturalidad vocal, tono percibido y ritmo efectivo requieren aceptación auditiva real. Cambio de velocidad aplicable al siguiente fragmento; la inferencia anterior puede terminar sin reproducirse."
+}
