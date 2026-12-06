@@ -637,3 +637,7 @@ Las pruebas manuales de nuevas funciones se realizan en la wiki con enlaces dire
 **Prioridad anterior (aplazada).** Catálogo declarativo, transformación e inspector contextual, luego reordenación y arrastre. No implementar cambios funcionales al reanudar sin autorización concreta.
 
 **Separación de expedientes (23-11-2026):** la oposición tiene un listado de tarjetas por año/modalidad y un alta independiente. Tras crear el YAML F00 se abre el expediente; sus pasos comienzan con el PDF oficial (Paso 1), luego criterios CPS (Paso 2). No se ofrecen duplicados, tampoco F00 sin PDF. Consultar `docs/32-oposiciones.md`. Compilación local y 65 pruebas correctas; pendiente comprobación en Pages.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Reanudar en Work desde cdd25c0 (núcleo) y 8b5fc53 (integración), verificar HEAD y documentación. No repetir prueba técnica arábiga salvo regresión. Priorizar aceptación Desktop, nombre editable, romanos/letras e IDs de tema; después cierre TT-05 y TT-06. Implementar, probar, publicar y verificar por SHA; actualizar documentación y prompts, entregar enlaces y separar pruebas manuales de automáticas. Observabilidad obligatoria y privacidad por diseño.
