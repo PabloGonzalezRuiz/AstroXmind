@@ -1,0 +1,28 @@
+{
+  "files": [
+    "src/lib/eco-sidebar.mjs",
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css",
+    "src/components/navigation/Sidebar.astro",
+    "scripts/piper-worker.js",
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "src/lib/diagnostics.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_PLAY_FAILED",
+    "TTS_TREE_UNAVAILABLE",
+    "TTS_TREE_TARGET_MISSING",
+    "TTS_PIPER_SYNTH_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Tabla oculta, apertura consecutiva de menús, fallo de síntesis y cancelación durante carga con callback tardío.",
+  "sanitizedResult": "Pruebas verifican duración numérica y correlación de sesión, sin texto privado en el informe exportado.",
+  "limitations": "Medición de inicio WebAudio, no salida acústica física. Registro local acotado y sin transporte remoto. Aceptación física pendiente."
+}
