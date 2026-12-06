@@ -316,3 +316,18 @@ test('TT05: marked native counters share sequence and preserve raw title while r
  assert.equal(cells.flat()[0].hiddenCount,3);
  assert.deepEqual(treeReadingSegments(cells).map(s=>s.text),['Rama','1. Primero','Segundo','3. Tercero','Observación']);
 });
+
+import {installEcoReading} from '../examples/astro-component-lab/src/components/eco-reading.mjs';
+
+test('TT-06.1 Eco accepts a non-TreeTable adapter and cancels previous sessions',async()=>{
+  const dom=new JSDOM('<main><section id="a"></section><section id="b"></section></main>');
+  try{const {window}=dom,spoken=[],restored=[],events=[];let stops=0;
+    window.addEventListener('astroxmind:component-diagnostic',event=>events.push(event.detail));
+    const player={unlock:()=>Promise.resolve(),stop:()=>stops++,play:(text,end,error)=>spoken.push({text,end,error})};
+    const setup=id=>{const frame=window.document.getElementById(id);const adapter={label:'Documento',allLabel:'Leer documento',plan:()=>[{key:id,text:'PRIVATE '+id}],capture:()=>id,restore:s=>restored.push(s),reveal:()=>true};return installEcoReading(adapter,frame,undefined,player);};
+    const cleanA=setup('a'),cleanB=setup('b');const click=id=>window.document.querySelector('#'+id+' [data-tree-read="all"]').click();
+    click('a');await Promise.resolve();assert.equal(spoken[0].text,'PRIVATE a');
+    click('b');await Promise.resolve();assert.deepEqual(restored,['a']);assert.equal(spoken[1].text,'PRIVATE b');spoken[0].end();assert.equal(spoken.length,2);
+    spoken[1].error('TTS_PIPER_SYNTH_FAILED');assert.deepEqual(restored,['a','b']);assert.ok(stops>=2);assert.ok(events.some(e=>e.code==='TTS_PIPER_SYNTH_FAILED'));assert.doesNotMatch(JSON.stringify(events),/PRIVATE/);cleanA();cleanB();
+  }finally{dom.window.close();}
+});
