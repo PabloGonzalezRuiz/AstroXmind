@@ -283,7 +283,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
           node.originalLabelHtml = node.labelHtml;
           node.numberLabel = prefix[1];
           node.labelHtml = node.labelHtml.slice(prefix[0].length);
-          node.enumerated = true;
+          // Literal prefixes are readable content, not editorial fold targets.
         } else node.enumerationDiagnostic = 'original-prefix-ambiguous';
       }
       node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;

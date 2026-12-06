@@ -876,3 +876,16 @@ test('TT mobile: real FrameEjemplo follows its nested scrollport without window 
     y=-220;preview.dispatchEvent(new window.Event('scroll'));await flush();assert.deepEqual(tops(),[124,124]);
   } finally {componentPage.window.close();dom.window.close();}
 });
+
+
+test('TT05 actual compiled table preserves common and literal content during mixed folding',()=>{
+ const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+ try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
+ const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const table=[...window.document.querySelectorAll('astro-xmind-tree-table')].find(t=>t.textContent.includes('Numeración editorial ampliada'));assert.ok(table);
+ const cell=text=>[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.textContent.toLowerCase().includes(text.toLowerCase()));
+ for(const [group,hidden,kept] of [['Romano mayúscula',['Primer caso','Hijo alfabético','Segundo hijo','Segundo caso'],['Observación común']],['Romano minúscula',['Caso nueve','Caso diez'],[]],['Letras mayúsculas',['Caso veintiséis','Caso veintisiete'],[]],['Letras minúsculas',['Caso uno','Caso dos'],['Epígrafe literal','El año 2024 es contenido']]]){
+ const parent=cell(group);assert.equal(parent.dataset.treeFoldMode,'numbered');const button=parent.querySelector('.tree-toggle');assert.ok(button);hidden.forEach(t=>assert.ok(cell(t)));button.click();hidden.forEach(t=>assert.equal(cell(t),undefined));kept.forEach(t=>assert.ok(cell(t)));cell(group).querySelector('.tree-toggle').click();hidden.forEach(t=>assert.ok(cell(t)));}
+ }finally{dom.window.close();}
+});

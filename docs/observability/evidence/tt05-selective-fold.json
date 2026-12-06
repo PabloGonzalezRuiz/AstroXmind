@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "src/examples/tree-table/estudio-enumeraciones.mdx",
+    "src/content/docs/componentes/tree-table.mdx"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "TREE_NUMBER_FORMAT_INVALID"
+  ],
+  "tests": [
+    "tests/wiki-editor.test.mjs",
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "La muestra anterior heredaba branch y ocultaba los textos comunes y literales; la regresión verifica la ausencia de esa pérdida visual.",
+  "sanitizedResult": "Pruebas de modelo y cliente con datos sintéticos, sin información privada.",
+  "limitations": "No acredita geometría física ni equivalencia de patrones nativos XMind; fallo visual comprobado mediante regresión, no telemetría remota."
+}

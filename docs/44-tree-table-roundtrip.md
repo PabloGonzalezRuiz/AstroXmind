@@ -57,3 +57,7 @@ Añadida regresión con bundle real para reimportación de copia editada, compar
 TreeTable admite roman-upper, roman-lower, alpha-upper y alpha-lower, con contador compartido entre hermanos, inicio explícito, herencia y ruta mixta por segmentos. Romano clásico hasta 3999; alfabético biyectivo A–Z, AA…; numeración editorial excluida de TTS. No son identificadores XMind: el pin TS permanece intacto y solo se proyecta numeral-arabic confirmado. Los demás patrones nativos siguen opacos y diagnosticados. La exportación vinculada no permite editar la numeración automática. Pendiente CI y validación física.
 
 CI, Wiki Build y Pages del commit 3f312c8f correctos. Preparada aceptación visual en TreeTable (sección Aceptación TT-05) y FrameEjemplo estudio-enumeraciones; pendiente despliegue de esta nueva muestra y aceptación física.
+
+## Corrección de plegado selectivo TT-05
+
+Prueba física: los grupos heredaban foldMode=branch y ocultaban contenido común. Se explicita foldMode=numbered en cada grupo; los prefijos originales conservan su representación y lectura, pero no son objetivos de plegado editorial. Regresión del modelo y del cliente compilado para los cuatro grupos, subárboles mixtos y reapertura. Pendiente CI y nueva aceptación física.

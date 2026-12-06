@@ -244,3 +244,12 @@ test('TT05 editorial counters: roman, alphabetic, mixed paths and reading isolat
 test('TT05 acceptance fixture: expected numbering and literal reading',()=>{
  const path='src/examples/tree-table/estudio-enumeraciones.mdx';const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);assert.ok(part);const table=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening));const cells=table.flat();assert.deepEqual(cells.filter(c=>c.numberLabel).map(c=>c.numberLabel),['IV.','IV.a.','IV.b.','V.','ix.','x.','Z.','AA.','a.','b.','IV.']);assert.ok(treeReadingSegments(table).some(s=>s.text==='IV. Epígrafe literal'));assert.ok(treeReadingSegments(table).some(s=>s.text==='Caso veintisiete'));assert.ok(!treeReadingSegments(table).some(s=>s.text.startsWith('AA.')));assert.ok(cells.some(c=>c.labelHtml==='Observación común'&&!c.enumerated));
 });
+
+
+test('TT05 mixed selective folding uses editorial provenance, not glyphs',()=>{
+ const part=splitEditorMdx(read('src/examples/tree-table/estudio-enumeraciones.mdx'),'src/examples/tree-table/estudio-enumeraciones.mdx').parts.find(p=>p.tree);
+ const cells=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening)).flat();
+ for(const name of ['Romano mayúscula','Romano minúscula','Letras mayúsculas','Letras minúsculas']){const c=cells.find(c=>c.labelHtml===name);assert.equal(c.foldMode,'numbered');assert.equal(c.hiddenCount,2);}
+ assert.equal(cells.find(c=>c.numberingOrigin==='original').enumerated,false);
+ assert.equal(cells.find(c=>c.labelHtml==='Observación común').enumerated,false);
+});
