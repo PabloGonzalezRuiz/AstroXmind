@@ -9,7 +9,8 @@ export const diagnosticPhases = Object.freeze([
   'indice.load','lectura.audio','quiz.import','tarjetas.import','github.settings','private.access','navigation.reference',
   'treetable.geometry','quality.gate','diagnostics.transport','matrix.render','tree.render','navigation.scroll','editor.persist','pmd.parse','pmd.validate',
 ]);
-const phases = new Set(diagnosticPhases);
+const ecoStages=['session','panel','unlock','segment','synthesis','decode','first-audio','pause','resume','restore','model-load','model-reuse'];
+const phases = new Set([...diagnosticPhases,...ecoStages.map(stage=>'lectura.audio.'+stage)]);
 const outcomes = new Set(['start','ok','error','warning','cancelled']);
 const failureKinds = new Set(['expected','unexpected']);
 const viewports = new Set(['compact','medium','wide','unknown']);
@@ -41,11 +42,12 @@ export function createDiagnostics({release='local', surface='wiki', browser='oth
   const started = now();
   let dropped = 0;
   let sequence = 0;
-  function record(phase,outcome,error,operation,kind,durationMs) {
+  function record(phase,outcome,error,operation,kind,durationMs,session) {
       if (!phases.has(phase) || !outcomes.has(outcome)) return;
       const event = {phase,outcome,elapsedMs:Math.max(0,Math.round((now()-started)/100)*100)};
       if(Number.isSafeInteger(operation)&&operation>0&&operation<=sequence)event.operation=operation;
       if(Number.isSafeInteger(durationMs)&&durationMs>=0)event.durationMs=durationMs;
+      if(Number.isSafeInteger(session)&&session>0)event.session=session;
       if(outcome==='error'&&failureKinds.has(kind))event.kind=kind;
       if (outcome === 'error' || outcome === 'warning' || outcome === 'cancelled') {
         event.code = diagnosticCode(error);
@@ -107,6 +109,7 @@ export function installDiagnostics(win,options={}) {
       else if(outcome==='error'&&['TTS_TREE_PLAN_INVALID','TTS_TREE_SELECTION_EMPTY','TTS_TREE_UNAVAILABLE','TTS_TREE_VOICE_UNAVAILABLE','TTS_TREE_TARGET_MISSING','TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED','TTS_PLAY_FAILED'].includes(code))diagnostics.record('lectura.audio',outcome,code,undefined,kind==='expected'?'expected':'unexpected');
     }
   });
+  win.addEventListener('astroxmind:eco-trace',event=>{const d=event.detail;if(!ecoStages.includes(d?.stage)||!Number.isSafeInteger(d.session)||d.session<1)return;diagnostics.record('lectura.audio.'+d.stage,d.outcome,d.code,undefined,d.kind,d.durationMs,d.session);});
   return diagnostics;
 }
 
@@ -123,6 +126,7 @@ export function sanitizeDiagnosticReport(input) {
     const clean={phase:event.phase,outcome:event.outcome,elapsedMs:event.elapsedMs};
     if(Number.isSafeInteger(event.operation)&&event.operation>0)clean.operation=event.operation;
     if(Number.isSafeInteger(event.durationMs)&&event.durationMs>=0)clean.durationMs=event.durationMs;
+    if(event.phase.startsWith('lectura.audio.')&&Number.isSafeInteger(event.session)&&event.session>0)clean.session=event.session;
     if(event.outcome==='error'&&failureKinds.has(event.kind))clean.kind=event.kind;
     if(event.outcome==='error'||event.outcome==='warning'||event.outcome==='cancelled'){
       if(!codes.has(event.code)||!types.has(event.type))return null;
