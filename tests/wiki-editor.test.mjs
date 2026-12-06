@@ -475,7 +475,9 @@ test('TreeTable page preview shows all compiled examples and live prose without 
     const target = root.querySelector('[data-editor-result]');
     const render = createMdxPreview(root, source, renderEditorMarkdown);
     render(source, target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 13);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 14);
+    assert.ok(dom.window.document.getElementById('tt05-numeracion-romana'));
+    assert.match(target.textContent, /IV\.b\./);
     const original=target.querySelector('[data-tree-number-origin="original"][data-tree-number-for]');
     assert.ok(original);assert.equal(original.textContent,'1.');
     assert.equal(target.querySelectorAll('[role="tablist"]').length, 10);
@@ -490,10 +492,10 @@ test('TreeTable page preview shows all compiled examples and live prose without 
     assert.match(target.textContent, /Texto actualizado/);
     assert.equal(target.querySelector('[data-example-file] astro-xmind-tree-table'), first);
     render(source.replace('<Demo1 />', '<Demo2 />'), target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 12);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 13);
     assert.match(target.querySelector('.editor-mdx-warning').textContent, /nueva compilación/);
     render(source.replace('gradual.mdx";', 'otro.mdx";'), target);
-    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 3);
+    assert.equal(target.querySelectorAll('astro-xmind-tree-table').length, 4);
   } finally { dom.window.close(); }
 });
 

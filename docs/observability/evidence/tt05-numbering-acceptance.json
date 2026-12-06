@@ -1,6 +1,5 @@
 {
   "files": [
-    "src/examples/tree-table/estudio-enumeraciones.mdx",
     "src/content/docs/componentes/tree-table.mdx"
   ],
   "phases": [
@@ -10,9 +9,9 @@
     "TREE_NUMBER_FORMAT_INVALID"
   ],
   "tests": [
-    "tests/component-catalog.test.mjs"
+    "tests/wiki-editor.test.mjs"
   ],
-  "inducedFailure": "La prueba anterior induce formato inválido; la nueva verifica el ejemplo real.",
-  "sanitizedResult": "Contadores editoriales excluidos de la secuencia legible; diagnóstico fijo para formato inválido.",
+  "inducedFailure": "La incorporación de una tabla adicional detectó una expectativa obsoleta de 13 tablas en la vista previa.",
+  "sanitizedResult": "La prueba exige 14 tablas, anclaje estable y contador mixto correcto sin contenido privado.",
   "limitations": "No sustituye aceptación física ni confirma identificadores nativos XMind."
 }
