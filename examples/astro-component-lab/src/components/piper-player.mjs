@@ -1,5 +1,13 @@
 const players=new WeakMap();
 
+/** Spanish speech-only expansions. Source text and semantic plans stay unchanged. */
+export function normalizeEcoSpeech(text){
+  return text.replace(/(?<![\p{L}\p{N}_])art\.\s*(\d+)(?:\.(\d+))?(?![\p{L}\p{N}_.])/giu,(_,article,section)=>'artículo '+article+(section?', apartado '+section:''))
+    .replace(/(?<![\p{L}\p{N}_])arts\.(?=\s|$)/giu,'artículos')
+    .replace(/(?<![\p{L}\p{N}_])art\.(?=\s|$)/giu,'artículo')
+    .replace(/(?<![\p{L}\p{N}_.])([0-9]+(?:[,.][0-9]+)?)\s*h\b(?![\p{L}\p{N}_])/giu,(_,amount)=>Number(amount.replace(',','.'))===1?'una hora':amount+' horas');
+}
+
 /** A single local worker and audio context per page. No network request contains text. */
 export function piperPlayer(win,workerUrl){
   if(players.has(win))return players.get(win);
@@ -25,7 +33,7 @@ export function piperPlayer(win,workerUrl){
   function haltSource(){generation++;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
   function stop(){prefetched=null;haltSource();}
   async function prepare(text,onStage,requestedRate=rate){
-    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(text,onStage,requestedRate);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
+    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(normalizeEcoSpeech(text),onStage,requestedRate);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
   }
   const player={
     unlock(){
