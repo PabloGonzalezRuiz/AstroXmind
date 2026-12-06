@@ -1,5 +1,9 @@
 # Reanudar AstroXmind
 
+## TT-06 · Corrección voz DaveFX local · 06-12-2026
+
+Pablo informa que Chrome carece de voz española local y confirma reutilizar Piper DaveFX, como Aurora. El reproductor TreeTable emplea un worker de inferencia ONNX/WASM y WebAudio, sin depender de `speechSynthesis`. Activos generados desde modelo DaveFX fijado por versión y SHA-256; primera carga aproximada de 90 MiB (modelo, fonemizador y runtime), luego caché HTTP y sesión en memoria. Todo texto permanece en el navegador; no se introduce telemetría ni un endpoint de síntesis. La preparación descarga solo los activos públicos del modelo en el build. Diagnósticos separados `TTS_PIPER_LOAD_FAILED`, `TTS_PIPER_SYNTH_FAILED`, `TTS_PLAY_FAILED`. Pendiente validación física en Chrome/iPhone, pantalla bloqueada y selección intranodo. Aurora conserva su MP3 y marcas históricos intactos.
+
 ## TT-06 · Primera lectura audible · 06-12-2026
 
 TT-05 arábiga aceptada: exportación real de Pablo con nombre editable, ZIP íntegro, 28 identidades y 11 extensiones de numeración conservadas; solo cambió el título editado. Captura Desktop confirma apertura y marcador gris. No certifica otros formatos nativos ni guardado posterior de Desktop. Pablo autoriza TT-06.

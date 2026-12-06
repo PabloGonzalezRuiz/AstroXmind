@@ -354,7 +354,7 @@ class AstroXmindTreeTable extends HTMLElement {
       this.floatingReconnect();
     }
     if (collapsed.size) redraw();
-    this.readingCleanup = installTreeTableReading(this,frame);
+    this.readingCleanup = installTreeTableReading(this,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
   }
 }
 if (!customElements.get('astro-xmind-tree-table')) customElements.define('astro-xmind-tree-table', AstroXmindTreeTable);

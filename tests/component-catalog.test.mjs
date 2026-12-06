@@ -11,6 +11,7 @@ import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 import {readTreeReadingPlan,treeReadingRange} from '../src/lib/tree-reading-plan.mjs';
 import {diagnosticsFor,installDiagnostics} from '../src/lib/diagnostics.mjs';
 import {installTreeTableReading} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
+import {piperPlayer} from '../examples/astro-component-lab/src/components/piper-player.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
@@ -18,19 +19,29 @@ const read = path => readFileSync(new URL(path, root), 'utf8');
 const rows = (html, props) => buildTreeTableRows(html, props).flat();
 const single = label => `<ul><li>${label}</li></ul>`;
 
-test('TT-06 reading controller uses semantic text, loop, cancellation, local voice and sanitized failures',()=>{
+test('TT-06 Piper player sanitizes worker failures and does not play a cancelled inference',async()=>{
+  const dom=new JSDOM('');try{const {window}=dom;let current,started=0;
+    window.Worker=class{constructor(){current=this;}postMessage(message){this.message=message;}terminate(){}};
+    window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){return {connect(){},disconnect(){},start(){started++;},stop(){}};}};
+    const player=piperPlayer(window,'/local-worker.js');await player.unlock();const errors=[];
+    const first=player.play('PRIVATE',()=>{},code=>errors.push(code));current.onmessage({data:{id:current.message.id,code:'PRIVATE ERROR'}});await first;assert.deepEqual(errors,['TTS_PIPER_LOAD_FAILED']);
+    const cancelled=player.play('PRIVATE',()=>{},code=>errors.push(code));player.stop();current.onmessage({data:{id:current.message.id,buffer:new window.ArrayBuffer(44)}});await cancelled;assert.equal(started,0);assert.equal(errors.length,1);
+  }finally{dom.window.close();}
+});
+
+test('TT-06 reading controller uses semantic text, loop, cancellation, Piper and sanitized failures',async()=>{
   const model=buildTreeTableRows('<ul><li>Rama<ul><li>1. Original [numberingOrigin=original; numbering=none]</li><li>Editorial [numbering=arabic]</li><li>Secreto descriptor [role=descriptor]</li></ul></li></ul>',{profile:'study',numbering:'path'});
   const dom=new JSDOM(renderTreeTableHtml(model));
   try{
     const {window}=dom,table=window.document.querySelector('astro-xmind-tree-table');installDiagnostics(window);
-    const spoken=[],local={lang:'es-ES',localService:true};let restored=0,cancels=0;
+    const spoken=[];let restored=0,cancels=0;
     const snapshot={folded:['0'],x:12,y:5};table.captureReadingState=()=>snapshot;table.restoreReadingState=s=>{assert.equal(s,snapshot);restored++;};table.setReadingTarget=()=>{};table.revealNode=key=>table.querySelector(`td[data-tree-key="${key}"]`);
-    window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};window.speechSynthesis={getVoices:()=>[{lang:'es-ES',localService:false},local],speak:u=>spoken.push(u),cancel:()=>cancels++};
-    installTreeTableReading(table,table.querySelector('.tree-table-frame'));
+    const player={unlock:()=>Promise.resolve(),play:(text,onend,onerror)=>spoken.push({text,onend,onerror}),stop:()=>cancels++};
+    installTreeTableReading(table,table.querySelector('.tree-table-frame'),undefined,player);
     const click=mode=>table.querySelector(`[data-tree-read="${mode}"]`).click(), loop=table.querySelector('[data-tree-read-loop]');
-    click('all');assert.equal(spoken[0].text,'Rama');assert.equal(spoken[0].voice,local);spoken[0].onend();assert.equal(spoken[1].text,'1. Original');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,2);spoken[1].onend();assert.equal(spoken[2].text,'Editorial');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,1);loop.checked=true;spoken[2].onend();assert.equal(spoken[3].text,'Rama');click('stop');assert.equal(restored,1);assert.equal(cancels,1);spoken[3].onend();assert.equal(spoken.length,4);assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,0);
-    loop.checked=false;const range=window.document.createRange();range.selectNodeContents(table.querySelector('td[data-tree-key="2"] .tree-label'));window.getSelection().addRange(range);click('selected');assert.equal(spoken.at(-1).text,'Editorial');spoken.at(-1).onerror({error:'PRIVATE SECRET'});assert.equal(restored,2);assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PLAY_FAILED'));assert.doesNotMatch(JSON.stringify(diagnosticsFor(window).report()),/PRIVATE SECRET|Secreto descriptor|Editorial/);
-    window.speechSynthesis.getVoices=()=>[{lang:'es-ES',localService:false}];click('all');assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_TREE_VOICE_UNAVAILABLE'));
+    click('all');await Promise.resolve();assert.equal(spoken[0].text,'Rama');spoken[0].onend();assert.equal(spoken[1].text,'1. Original');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,2);spoken[1].onend();assert.equal(spoken[2].text,'Editorial');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,1);loop.checked=true;spoken[2].onend();assert.equal(spoken[3].text,'Rama');click('stop');assert.equal(restored,1);assert.equal(cancels,1);spoken[3].onend();assert.equal(spoken.length,4);assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,0);
+    loop.checked=false;const range=window.document.createRange();range.selectNodeContents(table.querySelector('td[data-tree-key="2"] .tree-label'));window.getSelection().addRange(range);click('selected');await Promise.resolve();assert.equal(spoken.at(-1).text,'Editorial');spoken.at(-1).onerror('TTS_PIPER_SYNTH_FAILED');assert.equal(restored,2);assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PIPER_SYNTH_FAILED'));assert.doesNotMatch(JSON.stringify(diagnosticsFor(window).report()),/Secreto descriptor|Editorial/);
+    click('all');await Promise.resolve();spoken.at(-1).onerror('TTS_PIPER_LOAD_FAILED');assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PIPER_LOAD_FAILED'));
   }finally{dom.window.close();}
 });
 

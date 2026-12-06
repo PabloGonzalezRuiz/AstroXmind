@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "prepare:tt05": "node scripts/prepare-tt05-core.mjs",
-    "predev": "npm run prepare:tt05",
-    "prebuild": "npm run prepare:tt05",
+    "prepare:piper": "node scripts/prepare-piper.mjs",
+    "predev": "npm run prepare:tt05 && npm run prepare:piper",
+    "prebuild": "npm run prepare:tt05 && npm run prepare:piper",
     "dev": "astro dev",
     "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs tests/tt05-workspace.test.mjs",
     "preview": "astro preview",
@@ -31,6 +32,7 @@
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",
     "@astrojs/starlight": "^0.36.0",
+    "@diffusionstudio/piper-wasm": "1.0.0",
     "astro": "^5.16.0",
     "mdast-util-from-markdown": "2.1.0",
     "mdast-util-gfm": "3.1.0",
@@ -39,6 +41,7 @@
     "micromark-extension-gfm": "3.0.0",
     "micromark-extension-mdxjs": "3.0.0",
     "node-html-parser": "^9.0.7",
+    "onnxruntime-web": "1.22.0",
     "pdfjs-dist": "4.10.38",
     "remark-directive": "^4.0.0",
     "yaml": "^2.8.3"
