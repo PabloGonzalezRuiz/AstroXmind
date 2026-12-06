@@ -409,3 +409,7 @@ Requisito del usuario (05-12-2026): abordar después de estabilizar TreeTable (i
 Estado: propuesta registrada; no iniciada. Criterio de aceptación: validación visual y semántica, lectura coherente en ambos perfiles, ida/vuelta sin pérdidas para casos representables y tratamiento explícito de los demás.
 
 **Hipótesis de diseño adicional (05-12-2026):** investigar si el cambio de estructura nativo de XMind entre tabla árbol y Matrix deja fuera las cabeceras porque no están asociadas a nodos semánticos. Es una hipótesis del usuario, no una constatación del formato nativo. En AstroXmind, priorizar la reutilización de `role=descriptor` como función semántica independiente de la vista: el mismo nodo puede proyectarse como celda descriptiva jerárquica en TreeTable o cabecera/eje en Matrix, conservando identidad, texto, descendientes y política de lectura. Añadir propiedad de colocación solo si la conversión requiere desambiguar ejes o ámbitos; evitar duplicar descriptores y no inferir cabeceras sin evidencia. Verificar el comportamiento con cambios de estructura en XMind Desktop y round-trip antes de fijar el contrato.
+
+## Continuidad TT-05 · 2026-12-06 (16:55 CET)
+
+Orden propuesto: 1. Aceptación visual Desktop del banco mixto. 2. Nombre editable antes de exportar XMind/PMD (extensión segura y cancelación). 3. Certificar romanos y letras, mayúsculas/minúsculas y secuencias mixtas. 4. Investigar regeneración de IDs de tema visual. 5. Cerrar TT-05 con evidencia y avanzar a TT-06 (TTS, selección, bucle y plegado). Mantener observabilidad transversal.
