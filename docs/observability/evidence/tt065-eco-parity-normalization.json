@@ -1,0 +1,21 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED",
+    "TTS_TREE_TARGET_MISSING"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Unchanged selection after pointer down, stale completion after seek, keyboard events in editable controls and ambiguous speech tokens.",
+  "sanitizedResult": "Regression asserts safe seeking, pause/resume/cancel, source-independent normalization and CSS focus distinction; no private text exported.",
+  "limitations": "DOM simulations and CSS checks only; Chrome physical acceptance and Piper pronunciation pending. Residual selection hypothesis not proven in real browser."
+}
