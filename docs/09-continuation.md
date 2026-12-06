@@ -1,5 +1,24 @@
 # Reanudar AstroXmind
 
+## Corte canónico · TT-06.1–3 / Eco · 06-12-2026
+
+Este corte es el vigente y prevalece sobre todos los cortes y candidatos históricos posteriores de este documento. Conservar su historial; no repetir fases integradas por confundirlo con la cola actual.
+
+Base funcional integrada: [d05c7b6](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/d05c7b62aca8a6391b31c664bbb6d29535327b93), [PR #90](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/90) fusionado tras [CI #740](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47694786305) y [Build #773](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47694786301) correctos para el candidato 5307578; OBS-GATE correcto en ambos. Validación postfusión al registrar este corte: Wiki · Build #774: in_progress ([ejecución](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47695615452)); Wiki · Deploy GitHub Pages #581: in_progress ([ejecución](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47695615490)); AstroXmind · CI #741: in_progress ([ejecución](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47695615472)); AST-003.5 · Dependency and license audit #39: success ([ejecución](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47695615488)). No declarar publicación efectiva hasta éxito de Pages; comprobar SHA y despliegue más reciente al reanudar.
+
+- TT-06.1 integrado: controlador Eco compartido, Piper DaveFX local ONNX/WASM y WebAudio, adaptadores TreeTable y Markdown (inicialmente Fuentes). Sesión única, restauración de plegado, pausa desde inicio del segmento, parada, bucle, velocidad, seguimiento, temporizador.
+- TT-06.2 integrado en alcance inicial: menú de selección, botón derecho, Mayús+F10, lectura exacta intranodo, desde selección y bucle; conserva plan antes del cambio de foco, distingue números originales legibles de editoriales no legibles y excluye descriptores. Las pruebas automatizadas no equivalen a aceptación física ni cubren todas las combinaciones de rangos, saltos, plegado o eventos táctiles.
+- TT-06.3 integrado en alcance inicial: acciones documento actual, apartados y tablas de la página abierta, lectura y bucle desde árbol lateral. Quedan pendientes jerarquía completa de apartados, identidad persistente de objetivos, sincronización y lectura mixta de representaciones, ramas entre documentos y navegación continua; no declarar TT-06.3 cerrada globalmente.
+- Regresión ESM (17 pruebas) corregida con resolución de dependencias del bundle compilado real mediante esbuild; no se eliminaron aserciones. OBS-GATE rechazó evidencia incompleta para CSS y manifiestos npm, cobertura corregida y validada. Mantener puerta obligatoria, pruebas inducidas, códigos saneados; no activar transporte remoto ni recopilar contenido privado.
+- Aurora intacta, MP3 histórico y referencias preservados; no trasladar datos privados ni historial. TT-05 arábiga aceptada en alcance piloto, formatos alternativos y guardado Desktop pendientes; TT-03.8/04 aceptadas. Mantener contrato de numeración nativa XMind y marcador gris v0.5.
+- Autorización vigente para implementar y publicar cambios automatizables tras pruebas, sin simular aceptación física.
+
+### Cola vigente
+1. Confirmar despliegue Pages de la revisión integrada o sucesora y probar menú, selección parcial, numeración, bucle y árbol lateral en Chrome Windows, Safari iPhone y Android (TT-06.5, aceptación física pendiente). Laboratorio: https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/
+2. TT-06.3 ampliación / TT-06.4: consolidar jerarquía de apartados y tablas, IDs estables, ramas con descendientes, sincronización de resaltado y desplazamiento y lectura mixta sin duplicar texto.
+3. TT-07: navegación continua entre documentos, adaptadores Matrix y Tree y preferencias comunes; comprobar cancelación/restauración y no garantizar reproducción en segundo plano.
+4. TEST-01: reutilización de mecanismos de test y tarjetas Aurora con identidades propias, dependencias EXAM/LINK y separación de datos. Retomar circuito pregunta-temario, COVER-01 y resto de backlog conforme a sus puertas; DIST al final.
+
 ## TT-06.2/3 · candidato de selección y árbol · 06-12-2026
 
 Build #772: 335/335 pruebas renderizadas correctas; OBS-GATE rechaza tres archivos sin evidencia, corregida cobertura documental en candidato. Selección intranodo TreeTable por rangos de texto legible, continuación y exclusión editorial; índice contextual de página abierta en árbol lateral, acciones documento/apartado/tabla y bucle. No afirma navegación entre documentos ni aceptación física. Pendiente CI del nuevo SHA, no fusionar antes. Aurora intacta.
