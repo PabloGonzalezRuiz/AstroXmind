@@ -9,7 +9,7 @@ export const diagnosticPhases = Object.freeze([
   'indice.load','lectura.audio','quiz.import','tarjetas.import','github.settings','private.access','navigation.reference',
   'treetable.geometry','quality.gate','diagnostics.transport','matrix.render','tree.render','navigation.scroll','editor.persist','pmd.parse','pmd.validate',
 ]);
-const ecoStages=['session','panel','unlock','segment','synthesis','decode','first-audio','pause','resume','restore','model-load','model-reuse'];
+const ecoStages=['session','panel','unlock','segment','synthesis','decode','first-audio','pause','resume','restore','model-load','model-reuse','gap','prefetch','prefetch-hit'];
 const phases = new Set([...diagnosticPhases,...ecoStages.map(stage=>'lectura.audio.'+stage)]);
 const outcomes = new Set(['start','ok','error','warning','cancelled']);
 const failureKinds = new Set(['expected','unexpected']);
