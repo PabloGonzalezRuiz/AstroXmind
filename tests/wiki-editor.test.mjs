@@ -918,7 +918,8 @@ test('TT-06 compiled table reads folded nodes and restores the original fold sta
  const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);evalCompiledModule(window,script);
  const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table'),parent=table.querySelector('#ref-tt-estudio-extensa'),button=parent.querySelector('.tree-toggle');button.click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);
  const plan=JSON.parse(table.dataset.treeReadingPlan);table.querySelector('[data-tree-read="all"]').click();await flush();
- const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++){sources[i].onended();await flush();}assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+1).map(s=>s.text));
+ const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++){sources[i].onended();await flush();}assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.equal(sources.length,index+1);assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+2).map(s=>s.text)); // one additional synthesis, not audible playback
+
  table.querySelector('[data-tree-read="stop"]').click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);assert.equal(table.querySelector('[data-tree-reading-active]'),null);
  }finally{dom.window.close();}
 });
