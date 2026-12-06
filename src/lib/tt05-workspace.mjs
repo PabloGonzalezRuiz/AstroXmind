@@ -9,31 +9,49 @@ export function installTT05Workspace(root,{loadCore,download}={}){
   const fileInput=root.querySelector('[data-tt05-file]'),select=root.querySelector('[data-tt05-table]');
   const status=root.querySelector('[data-tt05-status]'),diagnostics=root.querySelector('[data-tt05-diagnostics]');
   const downloadPanel=root.querySelector('[data-tt05-download]'),downloadLink=downloadPanel.querySelector('a');
+  const filename=downloadPanel.querySelector('[data-tt05-filename]'),extensionLabel=downloadPanel.querySelector('[data-tt05-extension]'),nameHint=downloadPanel.querySelector('[data-tt05-name-hint]');
   const editor=root.querySelector('[data-tt05-editor]'),input=editor.querySelector('textarea');
   const reset=editor.querySelector('[data-practice-reset]');
   const buttons=[...root.querySelectorAll('[data-tt05-export]')],close=root.querySelector('[data-tt05-close]');
-  let core,session=null,active=null,generation=0,busy=false,objectUrl=null;
+  let core,session=null,active=null,generation=0,busy=false,objectUrl=null,downloadOperation=null,extension='';
   const dirty=()=>!!active&&input.value!==input.defaultValue;
   const allowed=()=>!dirty()||win.confirm('Hay cambios en la tabla. ¿Descartarlos?');
   const message=(text,error=false)=>{status.textContent=text;status.dataset.state=error?'error':'ready';};
   const lock=()=>{select.disabled=busy||!session?.tables.length;buttons.forEach(b=>b.disabled=busy||!active);close.disabled=busy||!session;};
   const log=(stage,details={})=>win.console.info(`[TT05] ${stage}`,details);
   const logError=(stage,error,phase,operation=trace)=>{operation.record(phase,'error',error,/^(TT05_ASTRO_|XMIND_|EDITOR_SIZE_LIMIT$)/.test(diagnosticCode(error))&&['xmind.read','xmind.project','xmind.export'].includes(phase)?'expected':'unexpected');win.console.error(`[TT05] ${stage}`,error?.message??String(error));};
-  const clearDownload=()=>{if(objectUrl)win.URL.revokeObjectURL(objectUrl);objectUrl=null;downloadPanel.hidden=true;downloadLink.removeAttribute('href');downloadLink.removeAttribute('download');};
+  const clearDownload=()=>{if(objectUrl)win.URL.revokeObjectURL(objectUrl);objectUrl=null;downloadOperation=null;downloadPanel.hidden=true;downloadLink.removeAttribute('href');downloadLink.removeAttribute('download');filename.value='';};
+  const updateDownloadName=()=>{
+    const base=filename.value.trim();
+    const valid=!!base&&base.length<=180&&base!=='.'&&base!=='..'&&!/[<>:"/\\|?*\u0000-\u001f]|[. ]$/.test(base)&&!/^(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\.|$)/i.test(base);
+    filename.setCustomValidity(valid?'':'Introduce un nombre de archivo válido.');
+    nameHint.textContent=valid?'':'Introduce un nombre de archivo válido.';
+    downloadLink.setAttribute('aria-disabled',String(!valid));
+    if(valid&&objectUrl){downloadLink.href=objectUrl;downloadLink.download=base+extension;}
+    else{downloadLink.removeAttribute('href');downloadLink.removeAttribute('download');}
+    return valid;
+  };
   const clearEditor=()=>{clearDownload();active=null;input.defaultValue='';input.value='';reset.click();editor.hidden=true;diagnostics.textContent='';};
   const save=download??((name,value,type,operation)=>{
     operation.record('xmind.download','start');
     clearDownload();
     const blob=new win.Blob([value],{type});
     objectUrl=win.URL.createObjectURL(blob);
-    downloadLink.href=objectUrl;downloadLink.download=name;downloadLink.textContent=`Guardar ${name}`;
+    extension=name.endsWith('.pmd.md')?'.pmd.md':'.xmind';
+    filename.value=name.slice(0,-extension.length).slice(0,180);extensionLabel.textContent=extension;
+    downloadOperation=operation;updateDownloadName();
     downloadPanel.hidden=false;
     log('Archivo preparado en memoria',{bytes:blob.size,type});
-    // Keep an actual visible link alive. A browser may suppress a scripted
-    // click or take longer than a timer to consume the Blob URL.
-    try{downloadLink.click();log('Solicitud de descarga enviada al navegador');operation.record('xmind.download','ok');}
-    catch(error){operation.record('xmind.download','warning','DOWNLOAD_FALLBACK');win.console.error('[TT05] Descarga automática no disponible; usar enlace');}
+    filename.focus();filename.select();
   });
+  filename.addEventListener('input',updateDownloadName);
+  filename.addEventListener('change',()=>{if(!updateDownloadName())downloadOperation?.record('xmind.download','error','DOWNLOAD_NAME_INVALID','expected');});
+  downloadLink.addEventListener('click',event=>{
+    if(!updateDownloadName()||!objectUrl){event.preventDefault();downloadOperation?.record('xmind.download','error','DOWNLOAD_NAME_INVALID','expected');filename.reportValidity();return;}
+    downloadOperation?.record('xmind.download','ok');
+    log('Solicitud de descarga enviada al navegador');
+  });
+  downloadPanel.querySelector('[data-tt05-cancel]').addEventListener('click',()=>{downloadOperation?.record('xmind.download','cancelled','USER_CANCELLED');clearDownload();message('Descarga cancelada. Tu edición se conserva.');});
 
   function choose(index,{confirmed=false,operation=trace.begin()}={}){
     if(busy||!session)return;
@@ -99,11 +117,11 @@ export function installTT05Workspace(root,{loadCore,download}={}){
       const result=restoreTreeTableFromAstro(core,session.bytes,active.sheetId,active.rootId,input.value);
       log('Reconstrucción verificada',{kind,edits:result.edits.length,bytes:result.bytes.length});
       operation.record(phase,'ok');phase='xmind.download';
-      const base=session.name.replace(/\.xmind$/i,'').replace(/[\\/\u0000-\u001f]/g,'_')+'-AstroXmind';
+      const base=session.name.replace(/\.xmind$/i,'').replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_')+'-AstroXmind';
       if(kind==='pmd')save(base+'.pmd.md',result.pmd,'text/markdown;charset=utf-8',operation);
       else if(kind==='xmind')save(base+'.xmind',result.bytes,'application/zip',operation);
       else throw Error('EXPORT_FORMAT_INVALID: Formato desconocido.');
-      message(`Copia ${kind.toUpperCase()} preparada: ${result.edits.length} cambios de nodo; original intacto.${download?'':' Si no se inicia la descarga, pulsa el enlace inferior.'}`);
+      message(`Copia ${kind.toUpperCase()} preparada: ${result.edits.length} cambios de nodo; original intacto.${download?'':' Elige el nombre y pulsa Guardar archivo.'}`);
     }catch(error){logError('Exportación rechazada',error,phase,operation);message(`Exportación rechazada: ${error.message}. Tu edición se conserva.`,true);}
   }
   fileInput.addEventListener('change',()=>void openFile(fileInput.files?.[0]));

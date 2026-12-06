@@ -1,5 +1,11 @@
 # Registro de tareas
 
+## Corte Work · TT-05 · 06-12-2026
+
+Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.
+
+Guardar como: implementado para XMind y PMD, nombre editable, extensión fija, descarga explícita, validación de nombres y cancelación que conserva edición. Check local y 5/5 pruebas TT-05 sobre bundle/página compilados correctos. OBS-GATE: `DOWNLOAD_NAME_INVALID` y `USER_CANCELLED`, sin guardar nombres. Pendiente comprobar CI/Pages y aceptación Desktop/navegador; no confundir solicitud de descarga con guardado físico. Formatos nativos no arábigos requieren muestra auténtica antes de afirmar mapeos. TT-06 se prepara en lo independiente de la aceptación de TT-05; no declarar cierre anticipado.
+
 ## Corte vigente TT-05 · 06-12-2026
 
 **TT-05 · Plegado por celda — ACEPTADO (06-12-2026).** Pablo confirma en la wiki publicada el anclaje y los cinco grupos: originales (3), editoriales (4), mixto (4), largo (20), sin numeración (0); quedan visibles las observaciones sin número y no hay botón en el grupo sin números. Replegado estable. Base funcional `a323e79c8ffcff824cb229ad1f72979b4853a836`: [CI #700](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182695), [Build #733](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182693), [Pages #550](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182717) correctos; 333/333, cero fallos. [Banco publicado](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#tt05-banco-plegado). La prueba móvil espera la alerta real de solapamiento con límite de 2 s, sin eliminar la aserción.

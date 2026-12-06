@@ -1,5 +1,9 @@
 # TT-05 — Ida y vuelta XMind / PMD / AstroXmind
 
+## Guardar como · Work 06-12-2026
+
+La descarga preparada ofrece el nombre base editable, extensión fija `.xmind` o `.pmd.md`, enlace explícito y cancelación. Los nombres vacíos, separadores, caracteres incompatibles y nombres reservados de Windows se rechazan localmente; no se comunica el nombre al registro. El Blob permanece disponible hasta editar, cancelar, cerrar o generar otra copia. `ok` acredita solicitud al navegador, nunca escritura física. Check local sin errores, 239 páginas compiladas con telemetría de compilación desactivada y 334/334 pruebas de build, incluidas 5/5 TT-05. Pendientes CI/Pages y aceptación Desktop/navegador de la entrega.
+
 ## TT-05 · Numeración nativa y marcador gris · 06-12-2026
 
 Contrato vigente, sustituye la propuesta de celdas físicas en XMind: numeración automática nativa para ambas procedencias; punto gris v0.5 distingue original legible de editorial no legible. Wiki mantiene celdas independientes y plegado aceptado. Núcleo cdd25c0 con CI verde; puente actualizado para contador compartido y edición sin duplicar número. Banco Desktop original inspeccionado: 5 originales, 6 editoriales, CRC correcto, marcador SHA-256 verificado. Banco reducido reproducible añadido a CI, sin publicar archivo íntegro ni identificadores privados. Pruebas de esta integración y apertura Desktop del resultado pendientes; formatos nativos no arábigos pendientes. TT-05 no cerrado.

@@ -56,7 +56,7 @@ test('TT05 UI: actual browser bundle imports multiple tables, edits and exports 
   }finally{dom.window.close();}
 });
 
-test('TT05 UI: keep a real download link when the automatic browser click is suppressed',async()=>{
+test('TT05 UI: editable save name, explicit download, validation and cancellation',async()=>{
   const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
   const dom=new JSDOM(readFileSync(new URL('../dist/xmind/index.html',import.meta.url),'utf8'),{url:'https://example.test/AstroXmind/xmind/'});
   try{
@@ -66,15 +66,22 @@ test('TT05 UI: keep a real download link when the automatic browser click is sup
     dom.window.URL.createObjectURL=blob=>{blobs.push(blob);return `blob:https://example.test/${blobs.length}`;};
     dom.window.URL.revokeObjectURL=url=>revoked.push(url);
     const panel=root.querySelector('[data-tt05-download]'),link=panel.querySelector('a');
-    link.click=()=>{throw Error('Simulated browser suppression');};
+    const name=panel.querySelector('[data-tt05-filename]');
     const lab=installTT05Workspace(root,{loadCore:async()=>core});
     await lab.openFile({name:'fixture.xmind',size:fixture.length,arrayBuffer:async()=>Uint8Array.from(fixture).buffer});lab.choose(0);lab.exportFile('xmind');
     assert.equal(panel.hidden,false);assert.equal(link.getAttribute('href'),'blob:https://example.test/1');assert.equal(link.download,'fixture-AstroXmind.xmind');
     assert.equal(blobs[0].size,fixture.length);assert.equal(revoked.length,0);
-    assert.ok(logs.some(args=>args[0]==='[TT05] Reconstrucción verificada'));assert.ok(logs.some(args=>args[0]==='[TT05] Descarga automática no disponible; usar enlace'));
-    assert.match(root.querySelector('[data-tt05-status]').textContent,/pulsa el enlace inferior/);
-    assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.code==='DOWNLOAD_FALLBACK'));
+    assert.ok(logs.some(args=>args[0]==='[TT05] Reconstrucción verificada'));
+    assert.match(root.querySelector('[data-tt05-status]').textContent,/Elige el nombre/);
+    assert.equal(name.value,'fixture-AstroXmind');
+    name.value='PRIVADO/invalid';name.dispatchEvent(new dom.window.Event('input'));assert.equal(link.hasAttribute('href'),false);link.click();
+    assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.code==='DOWNLOAD_NAME_INVALID'));
+    assert.doesNotMatch(JSON.stringify(diagnosticsFor(dom.window).report()),/PRIVADO/);
+    name.value='Mi copia';name.dispatchEvent(new dom.window.Event('input'));assert.equal(link.download,'Mi copia.xmind');
+    link.addEventListener('click',event=>event.preventDefault());link.click();assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.outcome==='ok'));
     editor.querySelector('textarea').dispatchEvent(new dom.window.Event('input'));assert.equal(panel.hidden,true);assert.deepEqual(revoked,['blob:https://example.test/1']);
+    lab.exportFile('pmd');assert.equal(link.download,'fixture-AstroXmind.pmd.md');panel.querySelector('[data-tt05-cancel]').click();assert.equal(panel.hidden,true);assert.equal(revoked.length,2);
+    assert.ok(diagnosticsFor(dom.window).report().events.some(e=>e.phase==='xmind.download'&&e.outcome==='cancelled'));
   }finally{dom.window.close();}
 });
 

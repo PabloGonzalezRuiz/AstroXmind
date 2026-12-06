@@ -14,7 +14,7 @@ const placeholder='import TreeTable from "../../../examples/astro-component-lab/
       <div class="tt05-actions"><button type="button" data-tt05-export="pmd" disabled>Descargar PMD</button><button type="button" data-tt05-export="xmind" disabled>Descargar XMind</button><button type="button" data-tt05-close disabled>Cerrar archivo</button></div>
     </div>
     <p data-tt05-status role="status" aria-live="polite">Esperando archivo (máximo 32 MiB).</p>
-    <p data-tt05-download hidden><strong>Descarga preparada:</strong> <a download>Guardar archivo</a></p>
+    <div data-tt05-download hidden><strong>Guardar como</strong><label for="tt05-filename">Nombre del archivo</label><input id="tt05-filename" data-tt05-filename type="text" maxlength="180" autocomplete="off" aria-describedby="tt05-name-hint" /><span data-tt05-extension></span> <a download>Guardar archivo</a><button type="button" data-tt05-cancel>Cancelar</button><p id="tt05-name-hint" data-tt05-name-hint role="status"></p></div>
     <p data-tt05-diagnostics></p>
     <p>Para editar un título, pulsa su celda en el resultado: se selecciona solo el texto, sin el prefijo original ni la anotación de identidad <code>id=ref-xm-…</code>. Se admiten títulos planos y cambios del marcador de enumeración original; las modificaciones estructurales, de formato o de propiedades no soportadas se rechazan al exportar. El PMD sigue vinculado al archivo original.</p>
     <p><a href={`${coreUrl}.LICENSE.txt`}>Licencias del conversor local</a></p>
@@ -37,5 +37,8 @@ const placeholder='import TreeTable from "../../../examples/astro-component-lab/
   .tt05-controls button:disabled { opacity:.5; }
   [data-tt05-editor][hidden] { display:none; }
   [data-tt05-download]:not([hidden]) { padding:.75rem;border:1px solid var(--sl-color-accent);border-radius:.5rem;overflow-wrap:anywhere; }
+  [data-tt05-download] label { display:block;margin-block:.5rem; }
+  [data-tt05-download] input { font:inherit;max-width:100%;margin-inline-end:.25rem; }
+  [data-tt05-download] a[aria-disabled="true"] { opacity:.5;pointer-events:none; }
   [data-tt05-status][data-state="error"] { color:var(--sl-color-red-high,#fca5a5); }
 </style>
