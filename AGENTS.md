@@ -1,5 +1,9 @@
 # Instrucciones de continuidad
 
+## Corte vigente · TT-06 · 06-12-2026
+
+TT-05 arábiga aceptada por Pablo tras round-trip real y apertura Desktop. Patrones nativos alternativos aún pendientes; no bloquear la TT-06 autorizada. Mantener el contrato de original legible/editorial no legible y diagnósticos sin datos privados. La primera lectura audible de TreeTable usa voz local del navegador, selección de nodos, bucle y restauración del plegado; no certificar selección intranodo ni aceptación física hasta probar. Ver `docs/09-continuation.md` para el corte actual.
+
 ## Corte Work · TT-05 · 06-12-2026
 
 Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.

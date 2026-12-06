@@ -1,4 +1,11 @@
 astro-xmind-tree-table { display: block; }
+.tree-reading-controls { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem .65rem; margin-block-end:.5rem; font-size:.85rem; }
+.tree-reading-controls button { border:1px solid var(--sl-color-gray-4,#64748b); border-radius:.35rem; padding:.35rem .6rem; color:var(--sl-color-text,#0f172a); background:var(--sl-color-bg,#fff); cursor:pointer; }
+.tree-reading-controls button:disabled { opacity:.55; cursor:default; }
+.tree-reading-controls [role="status"] { min-height:1em; }
+.xmind-tree-table td[data-tree-reading-active="true"] { outline:3px solid #f59e0b; outline-offset:-3px; }
+.tree-table-frame:fullscreen:has(>.tree-reading-controls), .tree-table-frame.is-fullscreen:has(>.tree-reading-controls) { display:flex;flex-direction:column; }
+.tree-table-frame:fullscreen:has(>.tree-reading-controls)>.tree-table-scroll, .tree-table-frame.is-fullscreen:has(>.tree-reading-controls)>.tree-table-scroll { flex:1;min-height:0; }
 .tree-table-frame { position: relative; margin-block: 1.5rem; }
 /* Occupy the table bounds without blocking scrolling or changing tab order. */
 .tree-actions-layer { position: absolute; inset: .4rem; z-index: 2; pointer-events: none; }

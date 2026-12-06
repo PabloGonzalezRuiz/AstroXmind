@@ -1,0 +1,9 @@
+{
+  "files": ["examples/astro-component-lab/src/components/tree-reading-core.mjs", "examples/astro-component-lab/src/components/tree-table-reading.mjs", "examples/astro-component-lab/src/components/tree-table-client.ts", "examples/astro-component-lab/src/components/tree-table.css", "src/lib/tree-reading-plan.mjs", "src/lib/diagnostics.mjs"],
+  "phases": ["lectura.audio"],
+  "codes": ["TTS_TREE_PLAN_INVALID", "TTS_TREE_SELECTION_EMPTY", "TTS_TREE_UNAVAILABLE", "TTS_TREE_VOICE_UNAVAILABLE", "TTS_TREE_TARGET_MISSING", "TTS_PLAY_FAILED", "USER_CANCELLED"],
+  "tests": ["tests/component-catalog.test.mjs", "tests/wiki-editor.test.mjs"],
+  "inducedFailure": "Error de síntesis con mensaje privado y selección de voz exclusivamente remota.",
+  "sanitizedResult": "Códigos fijos sin texto ni identificador; la lectura restaura el estado anterior.",
+  "limitations": "Simulación de síntesis, no acredita voz audible ni comportamiento móvil físico; selección por nodos completos, sin cortes intranodo."
+}

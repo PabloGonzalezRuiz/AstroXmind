@@ -1,5 +1,11 @@
 # Reanudar AstroXmind
 
+## TT-06 · Primera lectura audible · 06-12-2026
+
+TT-05 arábiga aceptada: exportación real de Pablo con nombre editable, ZIP íntegro, 28 identidades y 11 extensiones de numeración conservadas; solo cambió el título editado. Captura Desktop confirma apertura y marcador gris. No certifica otros formatos nativos ni guardado posterior de Desktop. Pablo autoriza TT-06.
+
+Implementación: controles Leer tabla / Leer selección / Desde selección / Repetir / Detener en la instancia TreeTable (wiki y editor), plan semántico compartido, resaltado de celda y número original, revelado de nodos plegados y restauración del plegado y scroll interno al finalizar, detener o fallar. La selección abarca nodos completos y el rango semántico intermedio; no ofrece cortes intranodo. Voz española local anunciada por el navegador, preferencia `es-ES`; no se usa un servicio remoto ni se promete timbre masculino. Diagnósticos locales fijos y sin texto. Pendiente aceptación física de voz, resaltado y selección en Windows/iOS/Android; mantener Aurora sin cambios. No considerar TT-06 cerrada hasta esas pruebas.
+
 ## Preparación independiente TT-06 · Work
 
 La proyección semántica de TreeTable se conserva en `data-tree-reading-plan` por instancia, derivada del modelo compartido SSR/editor. `readTreeReadingPlan` valida formato, orden y claves locales; no depende del DOM visible ni pierde nodos retirados temporalmente al plegar. `treeReadingRange` permite rango inclusivo de nodos y continuación. Prueba de catálogo 19/19: original con número, editorial sin número, descriptor omitido, vista plegada/detach y rechazo saneado `TTS_TREE_PLAN_INVALID`. Esta preparación no activa voz, selección parcial, resaltado ni reproducción móvil; no declara TT-06 cerrada. La integración real deberá aprovechar `captureReadingState`, `setReadingTarget`, `revealNode`, `restoreReadingState` del cliente y probar cancelación, bucle y restauración. Mantener el comportamiento de Aurora y sus marcas de Piper.
