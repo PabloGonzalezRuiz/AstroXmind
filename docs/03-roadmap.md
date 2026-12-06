@@ -1,5 +1,10 @@
 # Hoja de ruta
 
+## Cierre TT-03.8 / TT-04 · 06-12-2026
+
+Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.
+
+
 ## TT-03.8 / TT-04 · aceptación móvil reabierta · 05-12-2026
 
 Pablo informa de corte al flotar en FrameEjemplo (artículo 159) tras `4279462` pese a la aceptación anterior de la página directa. Corregido desplazamiento vertical anidado de FrameEjemplo en móvil y geometría/listeners de flotación; 327 pruebas renderizadas y check correctos. Pendiente nueva aceptación física antes de TT-05.

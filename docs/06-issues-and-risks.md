@@ -1,5 +1,10 @@
 # Incidencias y riesgos vigentes
 
+## Cierre TT-03.8 / TT-04 · 06-12-2026
+
+Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.
+
+
 ## TT-MOBILE-02 · FrameEjemplo · 05-12-2026
 
 Regresión comunicada por Pablo con captura del artículo 159 en iPhone: texto y número flotantes cortados bajo «En esta página». FrameEjemplo introduce un scrollport vertical de 70vh; el ensayo Chrome confirma ese contenedor, no reproduce iOS físicamente. En móvil se elimina el límite y se usa desplazamiento vertical de la página, conservando el horizontal propio de TreeTable. Los paneles acotados mantienen listeners directos y observación de geometría, sin depender de un rectángulo transformado potencialmente atrasado. Nueva regresión con HTML real de FrameEjemplo, scrollport y rectángulo simulado. Falta aceptación iPhone; TT-05 en espera.

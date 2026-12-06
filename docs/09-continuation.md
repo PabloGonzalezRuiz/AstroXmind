@@ -1,5 +1,10 @@
 # Reanudar AstroXmind
 
+## Cierre TT-03.8 / TT-04 · 06-12-2026
+
+Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.
+
+
 ## TT-MOBILE-02 · 05-12-2026
 
 TT-03.8/04 en aceptación reabierta por corte de flotación en [FrameEjemplo](https://pablogonzalezruiz.github.io/AstroXmind/frame-ejemplo/), elegir `articulo-159`. En pantalla estrecha, el resultado usa desplazamiento de página y conserva el horizontal de la tabla; en panel acotado se escucha cada scrollport y se mide posición natural no transformada. Check y 327 pruebas correctos. Comprobar publicación y pedir a Pablo reproducir la captura de artículo 159; no iniciar TT-05 hasta su aceptación.

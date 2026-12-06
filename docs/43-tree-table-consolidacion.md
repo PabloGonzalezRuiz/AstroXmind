@@ -1,5 +1,10 @@
 # H-TREETABLE / TT-02 — Contrato semántico y consolidación
 
+## Cierre TT-03.8 / TT-04 · 06-12-2026
+
+Pablo confirma el 06-12-2026 que funciona la flotación del artículo 159 en FrameEjemplo (iPhone). TT-MOBILE-02 y TT-03.8/TT-04 cerradas por aceptación funcional: base `b6f8a75`, CI #669, Build #702 y Pages #519 correctos; 327 pruebas renderizadas. Siguiente tarea **TT-05 — round-trip oficial XMind ↔ PMD ↔ AstroXmind**, previa autorización. Mantener validación de guardado Desktop y formatos nativos pendientes; no adelantar TT-06. Las prioridades inferiores son históricas cuando discrepan.
+
+
 ## TT-03.8 / TT-04 · estabilización y entrega · 05-12-2026
 
 Documentación de perfiles y semántica en wiki, V14 inline conservada, dos nuevas prácticas en FrameEjemplo. `articulo-159` se genera manualmente desde literal oficial conservado y se comprueba por secuencia legible exacta; el mapa privado no se usa como fuente pública. En edición, número y contenido seleccionan el mismo nodo y ambos se resaltan. TS empaquetado corregido sin ampliar lista de archivos más allá del documento público ya declarado. Validaciones locales correctas; falta aceptación visual de entrega y puertas TT-05/06. No sustituir pruebas Desktop por el laboratorio.
