@@ -1,3 +1,4 @@
+import {installTreeTableReading} from './tree-table-reading.mjs';
 interface TreeReadingState { folded: string[]; x: number; y: number }
 class AstroXmindTreeTable extends HTMLElement {
   captureReadingState?: () => TreeReadingState;
@@ -10,7 +11,8 @@ class AstroXmindTreeTable extends HTMLElement {
   revealTarget(id: string): HTMLElement | null { return this.findAndReveal?.(id) ?? null; }
   private floatingCleanup?: () => void;
   private floatingReconnect?: () => void;
-  disconnectedCallback() { this.floatingCleanup?.(); }
+  private readingCleanup?: () => void;
+  disconnectedCallback() { this.readingCleanup?.(); this.floatingCleanup?.(); }
   connectedCallback() {
     if (this.dataset.ready) { this.floatingReconnect?.(); return; }
     this.dataset.ready = 'true';
@@ -352,6 +354,7 @@ class AstroXmindTreeTable extends HTMLElement {
       this.floatingReconnect();
     }
     if (collapsed.size) redraw();
+    this.readingCleanup = installTreeTableReading(this,frame);
   }
 }
 if (!customElements.get('astro-xmind-tree-table')) customElements.define('astro-xmind-tree-table', AstroXmindTreeTable);

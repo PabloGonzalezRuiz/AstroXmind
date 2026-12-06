@@ -907,3 +907,16 @@ test('TT05 approved five-group bank folds every numbered cell',()=>{
  for(const [name,count] of [['Solo originales',3],['Solo editoriales',4],['Mixto',4],['Enumeración larga',20],['Sin numeración',0]]){const parent=[...table.querySelectorAll('td[data-tree-key]')].find(c=>c.querySelector('.tree-label')?.textContent.replace(/\s+/g,' ').trim().toLowerCase()===name.toLowerCase());assert.ok(parent);const key=parent.dataset.treeKey;const numbered=()=>[...table.querySelectorAll('td[data-tree-parent="'+key+'"][data-tree-enumerated="true"]')];assert.equal(numbered().length,count);const button=parent.querySelector('.tree-toggle');if(count){assert.ok(button);button.click();assert.equal(numbered().length,0);assert.ok(table.textContent.replace(/\s+/g,' ').includes('Observación final '+name));parent.querySelector('.tree-toggle').click();assert.equal(numbered().length,count);}else assert.equal(button,null);}
  }finally{dom.window.close();}
 });
+
+test('TT-06 compiled table reads folded nodes and restores the original fold state',()=>{
+ const dom=new JSDOM(renderPage('componentes/tree-table'),{url:'https://example.test/AstroXmind/componentes/tree-table/',runScripts:'outside-only',pretendToBeVisual:true});
+ try{const {window}=dom;window.scrollBy=()=>{};window.scrollTo=()=>{};
+ const spoken=[];window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};window.speechSynthesis={getVoices:()=>[{lang:'es-ES',localService:true}],speak:u=>spoken.push(u),cancel:()=>{}};
+ const scripts=[...window.document.querySelectorAll('script[type="module"]')].map(script=>{const src=script.getAttribute('src');return src?.startsWith('/AstroXmind/_astro/')?readFileSync(new URL('../dist/'+src.slice('/AstroXmind/'.length),import.meta.url),'utf8'):script.textContent;});
+ const script=scripts.find(s=>s.includes('customElements.define("astro-xmind-tree-table"'));assert.ok(script);window.eval(script);
+ const table=window.document.getElementById('ref-tt-estudio-cabecera').closest('astro-xmind-tree-table'),parent=table.querySelector('#ref-tt-estudio-extensa'),button=parent.querySelector('.tree-toggle');button.click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);
+ const plan=JSON.parse(table.dataset.treeReadingPlan);table.querySelector('[data-tree-read="all"]').click();
+ const index=plan.findIndex(s=>s.referenceId==='ref-tt-estudio-primero'||s.referenceId==='tt-estudio-primero');assert.ok(index>=0);for(let i=0;i<index;i++)spoken[i].onend();assert.ok(table.querySelector('#ref-tt-estudio-primero[data-tree-reading-active]'));assert.deepEqual(spoken.map(u=>u.text),plan.slice(0,index+1).map(s=>s.text));
+ table.querySelector('[data-tree-read="stop"]').click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);assert.equal(table.querySelector('[data-tree-reading-active]'),null);
+ }finally{dom.window.close();}
+});

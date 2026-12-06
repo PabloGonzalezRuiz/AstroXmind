@@ -1,5 +1,9 @@
 # Hoja de ruta
 
+## TT-06 · Lectura audible en validación · 06-12-2026
+
+TT-05 arábiga aceptada por Pablo en Desktop tras editar y guardar con nombre elegido; comprobación binaria conserva 28 identidades y 11 numeraciones. Otros patrones nativos siguen pendientes. TT-06 autorizada: lectura de tabla y rango de nodos, continuación, bucle, resaltado y restauración de plegado, con voz española local y diagnóstico saneado. Pendiente aceptación física y selección intranodo; no declarar cierre. Ver [continuidad](09-continuation.md).
+
 ## Corte Work · TT-05 · 06-12-2026
 
 Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.

@@ -9,13 +9,30 @@ import { buildTreeTableRows, treeReadingSegments, renderTreeTableHtml } from '..
 import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
 import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 import {readTreeReadingPlan,treeReadingRange} from '../src/lib/tree-reading-plan.mjs';
-import {diagnosticsFor} from '../src/lib/diagnostics.mjs';
+import {diagnosticsFor,installDiagnostics} from '../src/lib/diagnostics.mjs';
+import {installTreeTableReading} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
 const read = path => readFileSync(new URL(path, root), 'utf8');
 const rows = (html, props) => buildTreeTableRows(html, props).flat();
 const single = label => `<ul><li>${label}</li></ul>`;
+
+test('TT-06 reading controller uses semantic text, loop, cancellation, local voice and sanitized failures',()=>{
+  const model=buildTreeTableRows('<ul><li>Rama<ul><li>1. Original [numberingOrigin=original; numbering=none]</li><li>Editorial [numbering=arabic]</li><li>Secreto descriptor [role=descriptor]</li></ul></li></ul>',{profile:'study',numbering:'path'});
+  const dom=new JSDOM(renderTreeTableHtml(model));
+  try{
+    const {window}=dom,table=window.document.querySelector('astro-xmind-tree-table');installDiagnostics(window);
+    const spoken=[],local={lang:'es-ES',localService:true};let restored=0,cancels=0;
+    const snapshot={folded:['0'],x:12,y:5};table.captureReadingState=()=>snapshot;table.restoreReadingState=s=>{assert.equal(s,snapshot);restored++;};table.setReadingTarget=()=>{};table.revealNode=key=>table.querySelector(`td[data-tree-key="${key}"]`);
+    window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};window.speechSynthesis={getVoices:()=>[{lang:'es-ES',localService:false},local],speak:u=>spoken.push(u),cancel:()=>cancels++};
+    installTreeTableReading(table,table.querySelector('.tree-table-frame'));
+    const click=mode=>table.querySelector(`[data-tree-read="${mode}"]`).click(), loop=table.querySelector('[data-tree-read-loop]');
+    click('all');assert.equal(spoken[0].text,'Rama');assert.equal(spoken[0].voice,local);spoken[0].onend();assert.equal(spoken[1].text,'1. Original');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,2);spoken[1].onend();assert.equal(spoken[2].text,'Editorial');assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,1);loop.checked=true;spoken[2].onend();assert.equal(spoken[3].text,'Rama');click('stop');assert.equal(restored,1);assert.equal(cancels,1);spoken[3].onend();assert.equal(spoken.length,4);assert.equal(table.querySelectorAll('[data-tree-reading-active]').length,0);
+    loop.checked=false;const range=window.document.createRange();range.selectNodeContents(table.querySelector('td[data-tree-key="2"] .tree-label'));window.getSelection().addRange(range);click('selected');assert.equal(spoken.at(-1).text,'Editorial');spoken.at(-1).onerror({error:'PRIVATE SECRET'});assert.equal(restored,2);assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_PLAY_FAILED'));assert.doesNotMatch(JSON.stringify(diagnosticsFor(window).report()),/PRIVATE SECRET|Secreto descriptor|Editorial/);
+    window.speechSynthesis.getVoices=()=>[{lang:'es-ES',localService:false}];click('all');assert.ok(diagnosticsFor(window).report().events.some(e=>e.code==='TTS_TREE_VOICE_UNAVAILABLE'));
+  }finally{dom.window.close();}
+});
 
 test('TT-06 preparation: semantic plan survives detached cells, scopes keys and diagnoses invalid input',()=>{
   const model=buildTreeTableRows('<ul><li>Rama<ul><li>1. Original &amp; texto [numberingOrigin=original; numbering=none]</li><li>Editorial [numbering=arabic]</li><li>Descripción [role=descriptor]</li><li>Observación</li></ul></li></ul>',{profile:'study',numbering:'path'});
