@@ -1,5 +1,9 @@
 # Decisiones vigentes
 
+## TT-05 UI · 06-12-2026
+
+Interfaz separada en `/xmind/` utiliza el editor de prácticas, sin token ni persistencia en GitHub. Bundle local compilado desde SHA fijo del núcleo y lockfile, con licencias de componentes; sin código Node en el navegador. Archivos y cambios solo en memoria; exportar descarga una copia.
+
 ## TT-05 · 06-12-2026
 
 Usar parser PMD 1.0 existente y extensión explícita vinculada a SHA de XMind; el mapa original conserva recursos y propiedades no mapeadas. Identidad de nodo no derivada de una fila. No ejecutar edición genérica sin verificar alcance, ni publicar mapa privado. La primera entrega acepta títulos planos y marcador original; otras modificaciones se rechazan explícitamente.

@@ -1,5 +1,9 @@
 # Verificación y auditoría vigentes
 
+## TT-05 UI · 06-12-2026
+
+239 páginas, 328 pruebas renderizadas; nueva prueba de página `/xmind/` y bundle real con fixture de dos tablas, edición y marcador, rechazo de cambios no soportados y cero llamadas de red. Check sin errores/advertencias. Ensayo privado V2: 50 celdas, exportación intacta por bytes y edición única conserva las ocho entradas no modificadas y resto de JSON. No se publica el archivo privado. Pendiente CI remoto/aceptación manual.
+
 ## TT-05 · validación Desktop V2 · 06-12-2026
 
 V2 guardada en Desktop recibida y cotejada el 06-12-2026: 51/51 IDs, rutas, padres/orden, títulos, 11 asignaciones de marcadores y extensiones intactos; 50 nodos TreeTable. Propiedades de estilo y tema idénticas; regenerados 15 IDs de estilos de nodos, IDs del tema/hoja, revisionId y miniatura; manifiesto solo reordenado. Nueve entradas ZIP, recursos PNG idénticos, CRC y diagnósticos correctos. Reimportación V2 y vuelta sin cambio idéntica por bytes; segundo ensayo de edición en memoria PRUEBA TT-05→PRUEBA TT-05 V2 preserva todo el resto del JSON y ocho entradas. TS CI #652 y Astro CI #671, Build #704, Pages #521 y auditoría #32 correctos. Cierre de la validación Desktop del alcance vinculado, sin certificar todavía UI ni formatos automáticos no arábigos. Siguiente: integración de importación/exportación en interfaz TT-05, previa autorización.

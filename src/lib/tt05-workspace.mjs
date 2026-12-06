@@ -1,0 +1,78 @@
+import { projectTreeTableForAstro,restoreTreeTableFromAstro } from '../../scripts/tt05-bridge.mjs';
+
+const structures=new Set(['org.xmind.ui.treetable.toptitle','org.xmind.ui.treetable']);
+const maxBytes=32*1024*1024;
+export function installTT05Workspace(root,{loadCore,download}={}){
+  const win=root.ownerDocument.defaultView,doc=root.ownerDocument;
+  const fileInput=root.querySelector('[data-tt05-file]'),select=root.querySelector('[data-tt05-table]');
+  const status=root.querySelector('[data-tt05-status]'),diagnostics=root.querySelector('[data-tt05-diagnostics]');
+  const editor=root.querySelector('[data-tt05-editor]'),input=editor.querySelector('textarea');
+  const reset=editor.querySelector('[data-practice-reset]');
+  const buttons=[...root.querySelectorAll('[data-tt05-export]')],close=root.querySelector('[data-tt05-close]');
+  let core,session=null,active=null,generation=0,busy=false;
+  const dirty=()=>!!active&&input.value!==input.defaultValue;
+  const allowed=()=>!dirty()||win.confirm('Hay cambios en la tabla. ¿Descartarlos?');
+  const message=(text,error=false)=>{status.textContent=text;status.dataset.state=error?'error':'ready';};
+  const lock=()=>{select.disabled=busy||!session?.tables.length;buttons.forEach(b=>b.disabled=busy||!active);close.disabled=busy||!session;};
+  const clearEditor=()=>{active=null;input.defaultValue='';input.value='';reset.click();editor.hidden=true;diagnostics.textContent='';};
+  const save=download??((name,value,type)=>{const url=win.URL.createObjectURL(new win.Blob([value],{type}));const a=doc.createElement('a');a.href=url;a.download=name;a.click();win.setTimeout(()=>win.URL.revokeObjectURL(url),2000);});
+
+  function choose(index,{confirmed=false}={}){
+    if(busy||!session)return;
+    const target=session.tables[index];
+    if(!target){select.value=active?String(active.index):'';return;}
+    if(!confirmed&&!allowed()){select.value=active?String(active.index):'';return;}
+    try{
+      const projection=projectTreeTableForAstro(core,session.bytes,target.sheetId,target.rootId);
+      if(projection.mdx.length>input.maxLength)throw Error('La tabla supera el límite del editor (120 000 caracteres).');
+      active={...target,index};select.value=String(index);
+      editor.hidden=false;input.defaultValue=projection.mdx;input.value=projection.mdx;reset.click();
+      const warnings=[...session.nativeDiagnostics.map(d=>d.code),...projection.diagnostics.map(d=>`${d.code} (${d.id})`)];
+      diagnostics.textContent=warnings.length?warnings.join(' · '):'Sin diagnósticos de proyección.';
+      message(`${session.name} · ${target.title} · ${projection.nodes.length} nodos vinculados.`);
+    }catch(error){select.value=active?String(active.index):'';message(`No se puede proyectar esta tabla: ${error.message}`,true);}
+    lock();
+  }
+
+  async function openFile(file){
+    if(!file)return;
+    if(!allowed()){fileInput.value='';return;}
+    if(file.size>maxBytes||file.size<22){message('Tamaño fuera del límite de 32 MiB para archivos XMind.',true);fileInput.value='';return;}
+    const run=++generation;busy=true;lock();message('Leyendo XMind local…');
+    try{
+      const api=core??await loadCore();
+      const bytes=new Uint8Array(await file.arrayBuffer());
+      const native=api.readNativeXMind(bytes);
+      if(run!==generation)return;
+      if(native.diagnostics.some(d=>['XMIND_TOPIC_ID','XMIND_SHEET_ID'].includes(d.code)))throw Error('Identidades nativas ambiguas o ausentes.');
+      const tables=native.sheets.flatMap(s=>s.id?s.topics.filter(t=>t.id&&structures.has(t.structureClass)).map(t=>({sheetId:s.id,rootId:t.id,title:t.title??'(sin título)',sheetTitle:s.title??s.id})):[]);
+      core=api;clearEditor();session={bytes,name:file.name,tables,nativeDiagnostics:native.diagnostics};select.replaceChildren();
+      const prompt=doc.createElement('option');prompt.value='';prompt.textContent=tables.length?'Elige una tabla árbol…':'No hay tablas árbol nativas.';select.append(prompt);
+      for(const [i,t] of tables.entries()){const opt=doc.createElement('option');opt.value=String(i);opt.textContent=`${t.sheetTitle} — ${t.title}`;select.append(opt);}
+      busy=false;lock();
+      if(tables.length===1)choose(0,{confirmed:true});else message(`${file.name}: ${tables.length} tablas árbol encontradas.`);
+    }catch(error){if(run===generation)message(`No se pudo abrir el archivo: ${error.message}`,true);}
+    finally{if(run===generation){busy=false;fileInput.value='';lock();}}
+  }
+
+  function exportFile(kind){
+    if(!active||!session||busy)return;
+    try{
+      // Validate and reconstruct before offering any download. The bound
+      // original is held in memory; no network or GitHub token is involved.
+      const result=restoreTreeTableFromAstro(core,session.bytes,active.sheetId,active.rootId,input.value);
+      const base=session.name.replace(/\.xmind$/i,'').replace(/[\\/\u0000-\u001f]/g,'_')+'-AstroXmind';
+      if(kind==='pmd')save(base+'.pmd.md',result.pmd,'text/markdown;charset=utf-8');
+      else if(kind==='xmind')save(base+'.xmind',result.bytes,'application/zip');
+      else throw Error('Formato desconocido.');
+      message(`Copia ${kind.toUpperCase()} preparada: ${result.edits.length} cambios de nodo; original intacto.`);
+    }catch(error){message(`Exportación rechazada: ${error.message}. Tu edición se conserva.`,true);}
+  }
+  fileInput.addEventListener('change',()=>void openFile(fileInput.files?.[0]));
+  select.addEventListener('change',()=>{if(select.value!=='')choose(Number(select.value));else select.value=active?String(active.index):'';});
+  buttons.forEach(b=>b.addEventListener('click',()=>exportFile(b.dataset.tt05Export)));
+  close.addEventListener('click',()=>{if(!allowed())return;generation++;session=null;clearEditor();select.replaceChildren();fileInput.value='';message('Archivo cerrado.');lock();});
+  win.addEventListener('beforeunload',event=>{if(dirty()){event.preventDefault();event.returnValue='';}});
+  lock();
+  return {openFile,choose,exportFile};
+}

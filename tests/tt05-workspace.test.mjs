@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {readFileSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+import {installWikiEditor} from '../src/lib/wiki-editor.mjs';
+import {installTT05Workspace} from '../src/lib/tt05-workspace.mjs';
+import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
+
+// Synthetic XMind JSON ZIP: two TreeTables, one opaque resource, no private data.
+const fixture=Buffer.from('UEsDBBQAAAAIAOdZhl3ceVKI9wAAADcCAAAMAAAAY29udGVudC5qc29unZAxa8MwEIX/itCcGNIxayl0KS00W8hwsg77iq0Tp1MJFP/3SjYpFV1Ckaan9+4+vfOXJW+PxqYRUe3OWCWdsCrP/AFVEGY9caS+iDd31RrzC8TV3I80ecGwekEV+hFr4nxLKrgJ99CE34RmFDD1bX1JKrnXLPg4QUrVwjJ015mC7zJ1KoW1zumU4zblntVwaLYeOnPCq7LxaKJkdGCX3c8P4aExP3lSFoKpqiWFIRGHtI2Pwp/kUf6Ahjw7FArDysehxHTFi4UPpaLa4il/n/Yg4ErHy3Ip5xfIVphraN5xyMH/o7C7enJtT68qbLQ2ZStZucvlG1BLAwQUAAAACADnWYZd7KrZzCQAAAAmAAAADQAAAG1hbmlmZXN0Lmpzb26rVkrLzEnVTc0rKcpMLVayUqhWSs7PKwHy9bKK8/NAArW1tQBQSwMEFAAAAAgA51mGXe5A5QUJAAAABwAAABUAAAByZXNvdXJjZXMvZXhhbXBsZS5iaW5Ly6woKS1KBQBQSwECFAMUAAAACADnWYZd3HlSiPcAAAA3AgAADAAAAAAAAAAAAAAAgAEAAAAAY29udGVudC5qc29uUEsBAhQDFAAAAAgA51mGXeyq2cwkAAAAJgAAAA0AAAAAAAAAAAAAAIABIQEAAG1hbmlmZXN0Lmpzb25QSwECFAMUAAAACADnWYZd7kDlBQkAAAAHAAAAFQAAAAAAAAAAAAAAgAFwAQAAcmVzb3VyY2VzL2V4YW1wbGUuYmluUEsFBgAAAAADAAMAuAAAAKwBAAAAAA==','base64');
+
+test('TT05 UI: actual browser bundle imports multiple tables, edits and exports bound PMD/XMind locally',async()=>{
+  const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+  assert.match(readFileSync(new URL('../dist/'+tt05CoreAsset+'.LICENSE.txt',import.meta.url),'utf8'),/fflate/);
+  const dom=new JSDOM(readFileSync(new URL('../dist/xmind/index.html',import.meta.url),'utf8'),{url:'https://example.test/AstroXmind/xmind/'});
+  try{
+    const root=dom.window.document.querySelector('[data-tt05-root]'),editor=root.querySelector('[data-practice-editor]');
+    assert.ok(root.dataset.coreUrl.endsWith(tt05CoreAsset));assert.equal(editor.querySelector('[data-pat-save]'),null);
+    installWikiEditor(editor);const downloads=[];let loads=0,network=0;
+    dom.window.fetch=()=>{network++;throw Error('Network forbidden');};
+    const lab=installTT05Workspace(root,{loadCore:async()=>{loads++;return core;},download:(name,value,type)=>downloads.push({name,value,type})});
+    const file={name:'fixture.xmind',size:fixture.length,arrayBuffer:async()=>Uint8Array.from(fixture).buffer};
+    await lab.openFile(file);
+    const select=root.querySelector('[data-tt05-table]'),input=editor.querySelector('textarea');
+    assert.equal(select.options.length,3);assert.equal(root.querySelector('[data-tt05-editor]').hidden,true);
+    lab.choose(0);assert.match(input.value,/Primera tabla/);assert.ok(editor.querySelector('[data-editor-result] astro-xmind-tree-table'));
+    assert.match(input.value,/ref-xm-/);lab.exportFile('xmind');assert.deepEqual(Buffer.from(downloads[0].value),fixture);
+    input.value=input.value.replace('Texto de prueba [numbering=none','Texto editado [numberingOrigin=original; numbering=none');
+    lab.exportFile('pmd');lab.exportFile('xmind');assert.equal(downloads.length,3);assert.match(downloads[1].value,/Texto editado/);
+    const after=core.readNativeXMind(downloads[2].value),before=core.readNativeXMind(fixture);
+    assert.equal(after.sheets[0].topics.find(t=>t.id==='a1').title,'1. Texto editado');
+    assert.equal(after.sheets[0].topics.find(t=>t.id==='b1').title,'Otro texto');
+    assert.equal(after.entries.find(e=>e.name==='resources/example.bin').sha256,before.entries.find(e=>e.name==='resources/example.bin').sha256);
+    input.value=input.value.replace('Editorial [numbering=arabic','Editorial [numbering=none');lab.exportFile('xmind');assert.equal(downloads.length,3);assert.equal(root.querySelector('[data-tt05-status]').dataset.state,'error');
+    dom.window.confirm=()=>false;lab.choose(1);assert.equal(select.value,'0');assert.match(input.value,/Texto editado/);
+    dom.window.confirm=()=>true;lab.choose(1);assert.match(input.value,/Segunda tabla/);lab.exportFile('xmind');assert.deepEqual(Buffer.from(downloads.at(-1).value),fixture);
+    root.querySelector('[data-tt05-close]').click();assert.equal(root.querySelector('[data-tt05-editor]').hidden,true);
+    assert.equal(loads,1);assert.equal(network,0);
+  }finally{dom.window.close();}
+});

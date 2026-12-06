@@ -10,3 +10,4 @@ navigation-ids.json.tmp
 
 # Paquetes regenerables de la wiki
 /packages/
+/public/generated/

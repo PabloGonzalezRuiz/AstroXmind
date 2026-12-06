@@ -1,0 +1,39 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import WikiEditor from '../components/WikiEditor.astro';
+import { tt05CoreAsset } from '../lib/tt05-core-pin.mjs';
+const coreUrl=`${import.meta.env.BASE_URL.replace(/\/$/,'')}/${tt05CoreAsset}`;
+const placeholder='import TreeTable from "../../../examples/astro-component-lab/src/components/TreeTable.astro";\n\n<TreeTable>\n\n- Abre un archivo local\n\n</TreeTable>\n';
+---
+<StarlightPage frontmatter={{title:'XMind · Importar y exportar',description:'Intercambio reversible de tablas árbol locales.',template:'splash',pagefind:false,editUrl:false}}>
+  <section class="tt05-workspace" data-tt05-root data-core-url={coreUrl} data-pagefind-ignore>
+    <p>Abre un mapa XMind moderno, elige una tabla árbol y edita su contenido. Todo el proceso es local en tu navegador; el original no se sube a GitHub ni se sobrescribe.</p>
+    <div class="tt05-controls">
+      <label for="tt05-file">Archivo XMind local</label><input id="tt05-file" type="file" accept=".xmind" data-tt05-file />
+      <label for="tt05-table">Tabla árbol</label><select id="tt05-table" data-tt05-table disabled><option>Abre un archivo primero.</option></select>
+      <div class="tt05-actions"><button type="button" data-tt05-export="pmd" disabled>Descargar PMD</button><button type="button" data-tt05-export="xmind" disabled>Descargar XMind</button><button type="button" data-tt05-close disabled>Cerrar archivo</button></div>
+    </div>
+    <p data-tt05-status role="status" aria-live="polite">Esperando archivo (máximo 32 MiB).</p>
+    <p data-tt05-diagnostics></p>
+    <p>Conserva las referencias <code>id=ref-xm-…</code>. Se admiten títulos planos y cambios del marcador de enumeración original; las modificaciones estructurales, de formato o de propiedades no soportadas se rechazan al exportar. El PMD sigue vinculado al archivo original.</p>
+    <p><a href={`${coreUrl}.LICENSE.txt`}>Licencias del conversor local</a></p>
+    <div data-tt05-editor hidden><WikiEditor practice documentId="tt05-local" path="src/examples/tree-table/tt05-private.mdx" source={placeholder} title="Editar tabla árbol XMind" /></div>
+    <noscript>Activa JavaScript para abrir y reconstruir mapas.</noscript>
+  </section>
+</StarlightPage>
+<script>
+  import {installTT05Workspace} from '../lib/tt05-workspace.mjs';
+  for(const root of document.querySelectorAll<HTMLElement>('[data-tt05-root]')){
+    const url=root.dataset.coreUrl!;
+    installTT05Workspace(root,{loadCore:()=>import(/* @vite-ignore */ url)});
+  }
+</script>
+<style>
+  .tt05-controls { display:grid;gap:.5rem;max-width:48rem; }
+  .tt05-actions { display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.6rem; }
+  .tt05-controls button,.tt05-controls select { font:inherit;padding:.6rem;border:1px solid var(--sl-color-gray-4);border-radius:.5rem;background:var(--sl-color-bg);color:var(--sl-color-white); }
+  .tt05-controls button:not(:disabled) { cursor:pointer; }
+  .tt05-controls button:disabled { opacity:.5; }
+  [data-tt05-editor][hidden] { display:none; }
+  [data-tt05-status][data-state="error"] { color:var(--sl-color-red-high,#fca5a5); }
+</style>

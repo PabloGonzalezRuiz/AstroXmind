@@ -1,5 +1,9 @@
 # Incidencias y riesgos vigentes
 
+## TT-05 UI · 06-12-2026
+
+Original queda en memoria (32 MiB comprimidos, límites internos de descompresión), no se envía al servidor. PMD vinculado exige original, edición fuera de alcance rechazada. Bundle se genera desde SHA fijo con lockfile y licencias; compilaciones de wiki necesitan Node 24 y acceso al repositorio público del núcleo para reproducirlo. Pendiente aceptación de descarga Safari/Desktop y formatos nativos no arábigos.
+
 ## TT-05 · 06-12-2026
 
 PMD vinculado requiere original de SHA coincidente; cambios no soportados (topología, títulos enriquecidos, estilo, extensiones) rechazados. El puente no es todavía interfaz de importación/exportación. Verificar Desktop y mapeos nativos alternativos; no publicar piloto privado.
