@@ -1,0 +1,9 @@
+{
+  "files": ["src/content/docs/fuentes/banco-eco.mdx"],
+  "phases": ["lectura.audio"],
+  "codes": ["TTS_TREE_PLAN_INVALID"],
+  "tests": ["tests/navigation-rendered.test.mjs"],
+  "inducedFailure": "Inyectar una clave duplicada en el plan de una tabla compilada y solicitar la lectura del documento.",
+  "sanitizedResult": "La prueba exige rechazo TTS_TREE_PLAN_INVALID, ningún audio y ausencia del texto sintético privado en diagnóstico.",
+  "limitations": "HTML realmente compilado y DOM simulado; no acredita voz, gestos, geometría ni aceptación física. Duplicado de identidad solo en copia local."
+}

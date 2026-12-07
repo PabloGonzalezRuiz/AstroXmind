@@ -5,11 +5,37 @@ import { parse } from 'node-html-parser';
 import { getNavigationContext } from '../src/lib/navigation/context.mjs';
 import { matrixView, matrixTopicStyle } from '../src/lib/matrix-view.mjs';
 import { rulesMatrix, catalogMatrix, diagnosticMatrix } from '../src/examples/matrix-format-rules.mjs';
+import { JSDOM } from 'jsdom';
+import { mixedReadingPlan, installMarkdownReading } from '../examples/astro-component-lab/src/components/markdown-reading.mjs';
+import { ecoTargetIdentity } from '../examples/astro-component-lab/src/components/eco-target-identity.mjs';
+import { installDiagnostics } from '../src/lib/diagnostics.mjs';
 
 const index=JSON.parse(readFileSync(new URL('../dist/navigation.json',import.meta.url),'utf8'));
 const base='/AstroXmind/';
 const readPage=url=>parse(readFileSync(new URL(`../dist/${decodeURIComponent(url.slice(base.length))}index.html`,import.meta.url),'utf8'));
 const links=element=>element?.querySelectorAll('a').map(a=>a.getAttribute('href')) ?? [];
+
+test('ECO-FIXTURE-01: compiled mixed bank has exact reading order, identity and safe failure', async()=>{
+ const page=readPage(index.nodes['Fuentes.BancoEco'].url);
+ const dom=new JSDOM(page.querySelector('eco-markdown-reader').outerHTML);
+ try{
+  const {window}=dom,d=window.document,root=d.querySelector('.sl-markdown-content'),frame=d.querySelector('[data-eco-markdown-controls]');
+  const [first,second]=root.querySelectorAll('astro-xmind-tree-table');
+  const expected=['Material ficticio de pruebas, no es legislación ni temario oficial.','Apartado de ensayo','Antes de la tabla: art. 55, arts. 17 y 18; Art. 28.2.','Primera tabla','1. Plazo de 72 h.','Plazo de 72 H.','Plazo de 24h.','Después de la primera tabla: 1 h.','Subapartado de ensayo','Segunda tabla','Texto editorial de prueba.','2. Fin de la tabla.','Después de la segunda tabla.','Apartado hermano','Este texto queda fuera al leer únicamente el apartado de ensayo.'];
+  assert.deepEqual(mixedReadingPlan(root).map(s=>s.text),expected);
+  const rng=d.createRange();rng.setStartBefore(root.querySelector('h2'));rng.setEndBefore(root.querySelectorAll('h2')[1]);
+  assert.deepEqual(mixedReadingPlan(root,rng).map(s=>s.text),expected.slice(1,-2));
+  assert.deepEqual(ecoTargetIdentity(root,first),{id:'Fuentes.BancoEco#ref-xm-eco-banco-a',persistent:true});
+  assert.equal(ecoTargetIdentity(root,second).persistent,false);
+  const copy=first.cloneNode(true);root.append(copy);
+  assert.equal(ecoTargetIdentity(root,first).persistent,false);assert.notEqual(ecoTargetIdentity(root,first).id,ecoTargetIdentity(root,copy).id);copy.remove();
+  const diag=installDiagnostics(window),spoken=[];
+  first.setAttribute('data-tree-reading-plan','[{"key":"0","text":"PRIVATE SYNTHETIC"},{"key":"0","text":"PRIVATE SYNTHETIC"}]');
+  const clean=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:text=>spoken.push(text)});
+  frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();
+  assert.deepEqual(spoken,[]);assert.ok(diag.report().events.some(e=>e.code==='TTS_TREE_PLAN_INVALID'));assert.doesNotMatch(JSON.stringify(diag.report()),/PRIVATE SYNTHETIC/);clean();
+ }finally{dom.window.close();}
+});
 
 for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()=>{
  const context=getNavigationContext(index,id);
