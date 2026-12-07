@@ -1,5 +1,10 @@
 # Lectura completa sincronizada con Piper
 
+## ECO-CACHE-01 · Diseño de audio persistente (2026-12-07)
+
+Especificación canónica: [ECO-CACHE-01](47-eco-cache-audio.md). Diseño documentado, no implementado, posterior a la estabilización TT-06.5. Tres modalidades: generación automática al revisar y al modificar contenido previamente inscrito; manual autorizada desde árbol (página/apartado/descendientes); bajo demanda durante escucha, IndexedDB y publicación compartida opcional por lotes autorizados. Estados independientes de desarrollo, revisión humana, inscripción y audio; iconos accesibles y cobertura real. Claves por texto normalizado y perfil/receta, identidad persistente para manifiesto, deduplicación y regeneración incremental, fallback dinámico sin audio obsoleto. No ampliar permisos PAT ni publicar material privado; evaluar almacenamiento y costes con piloto medido, no decidir proveedor aún. Mantener Aurora intacta. OBS-GATE transversal. Prioridad actual: NORM-01, UI-01 / TT-06.5.15 y criterios restantes de R6-MD/KEY-01/02 y mixto/síntesis; KEY-03 aceptada, no repetir.
+
+
 ## TreeTable · DaveFX dinámico local
 
 Modelo `es_ES-davefx-medium` de Piper (misma voz que Aurora), versión de origen `375a0fe641dea077c2a47b4e9a056d6da521eed3`; `scripts/prepare-piper.mjs` verifica SHA-256 y prepara activos del propio sitio. Dependencias fijadas: `@diffusionstudio/piper-wasm@1.0.0` (fuente y receta: https://github.com/diffusion-studio/piper-wasm), `onnxruntime-web@1.22.0` (fuente: https://github.com/microsoft/onnxruntime), fonemización eSpeak NG (fuente/licencia: https://github.com/espeak-ng/espeak-ng). El modelo tiene ficha pública: https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/es/es_ES/davefx/medium/MODEL_CARD. La inferencia se ejecuta en worker local con un hilo, WebAudio se desbloquea en el clic y se conserva la semántica TreeTable. Los activos se cargan bajo demanda; el modelo no se guarda en Git. No se envían textos ni se usa voz del sistema. El usuario debe aceptar voz y comportamiento físico; no cambiar el reproductor MP3 de Aurora.
