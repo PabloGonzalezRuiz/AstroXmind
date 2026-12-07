@@ -1,0 +1,18 @@
+{
+  "files": [
+    "scripts/obs-gate.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/obs-gate.test.mjs",
+    "tests/wiki-editor.test.mjs"
+  ],
+  "inducedFailure": "Ordinary MDX revision was rejected by the former path-only gate; executable edits and conflicting saves are exercised separately.",
+  "sanitizedResult": "Regression assertions require acceptance of editorial revisions and rejection of executable changes; CI execution pending.",
+  "limitations": "Simulated GitHub responses are not a physical save or actual Pages deployment; full build required before the rendered editor tests."
+}
