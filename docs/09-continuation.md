@@ -941,3 +941,7 @@ Las pruebas manuales de nuevas funciones se realizan en la wiki con enlaces dire
 ## Continuidad TT-05 · 2026-12-06 (16:55 CET)
 
 Reanudar en Work desde cdd25c0 (núcleo) y 8b5fc53 (integración), verificar HEAD y documentación. No repetir prueba técnica arábiga salvo regresión. Priorizar aceptación Desktop, nombre editable, romanos/letras e IDs de tema; después cierre TT-05 y TT-06. Implementar, probar, publicar y verificar por SHA; actualizar documentación y prompts, entregar enlaces y separar pruebas manuales de automáticas. Observabilidad obligatoria y privacidad por diseño.
+
+## VIS-03.2 / VIS-03.3 · 2026-12-07
+
+Pages #620, main d73843b: Pablo acepta visualmente título real de tabla, anidamiento y opciones en la captura del artículo 56. No constituye prueba exhaustiva de TTS ni otros dispositivos. VIS-03.3 añade catálogo semántico de iconos propios inspirados en XMind: Tabla árbol, Tabla matriz, Árbol y Markdown. Validar CI, OBS-GATE, Pages y geometría física. Siguientes OBS-EDITOR-02, PAGE-MODE-01 y piloto TT-HEADER-02. No repetir KEY-03 ni cerrar TT-06.5.
