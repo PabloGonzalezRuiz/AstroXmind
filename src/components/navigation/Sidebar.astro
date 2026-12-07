@@ -67,3 +67,12 @@ const context = Astro.locals.documentNavigation;
  [data-sync-sidebar] [data-eco-local-tree] ul { padding-inline-start:0; }
 }
 </style>
+
+<style is:global>
+[data-sync-sidebar] :is(a,button)[data-eco-active] { outline:2px solid var(--sl-color-text-accent); outline-offset:1px; }
+[data-sync-sidebar] :is(a,button)[data-eco-active="paused"] { outline-style:dashed; }
+[data-sync-sidebar] [data-eco-document-actions] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; min-inline-size:0; margin-block:.1rem; }
+[data-sync-sidebar] [data-eco-document-actions] > .eco-sidebar-more { grid-column:2; grid-row:1; min-inline-size:1.75rem; min-block-size:1.75rem; background:transparent; color:inherit; border:0; cursor:pointer; }
+[data-sync-sidebar] [data-eco-document-actions] > [data-eco-sidebar-menu] { grid-column:1 / -1; grid-row:2; min-inline-size:0; }
+[data-sync-sidebar] [data-eco-document-actions] > .eco-sidebar-more:focus-visible { outline:2px solid var(--sl-color-text-accent); }
+</style>
