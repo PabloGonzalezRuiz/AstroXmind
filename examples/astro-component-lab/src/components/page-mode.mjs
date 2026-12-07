@@ -20,7 +20,7 @@ export function applyPageModeTemplates(doc){
  for(const wrapper of doc.querySelectorAll('[data-page-mode-table]')){
   const template=wrapper.querySelector('template[data-page-mode-variant="'+mode+'"]');
   const current=wrapper.querySelector(':scope > astro-xmind-tree-table');
-  if(template&&current&&!current.dataset.ready){
+  if(template&&current&&!current.dataset.ready&&wrapper.dataset.pageModeApplied!==mode){
    const variant=doc.createElement('template');
    variant.innerHTML=template.content.textContent;
    const replacement=variant.content.firstElementChild;
@@ -37,6 +37,7 @@ export function applyPageModeTemplates(doc){
     }
    }
    current.replaceWith(replacement);
+   wrapper.dataset.pageModeApplied=mode;
   }
  }
 }
