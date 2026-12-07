@@ -1,0 +1,19 @@
+{
+  "files": [
+    "src/lib/eco-representation-catalog.mjs",
+    "src/lib/eco-sidebar.mjs",
+    "src/components/navigation/Sidebar.astro"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/wiki-editor.test.mjs"
+  ],
+  "inducedFailure": "Representaciones con títulos iguales sin identificación visual del tipo; iconos no excluidos de lectura.",
+  "sanitizedResult": "Regresión verifica catálogo de cuatro tipos, SVG diferenciados, título intacto, aria-label, exclusión de lectura y limpieza; ejecución pendiente.",
+  "limitations": "Geometría física pendiente; Tree es contrato futuro, Matrix no certifica lectura propia. SVG propios inspirados en captura XMind, no activos originales."
+}
