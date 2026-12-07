@@ -20,7 +20,24 @@ export function applyPageModeTemplates(doc){
  for(const wrapper of doc.querySelectorAll('[data-page-mode-table]')){
   const template=wrapper.querySelector('template[data-page-mode-variant="'+mode+'"]');
   const current=wrapper.querySelector(':scope > astro-xmind-tree-table');
-  if(template&&current&&!current.dataset.ready)current.replaceWith(template.content.cloneNode(true));
+  if(template&&current&&!current.dataset.ready){
+   const variant=doc.createElement('template');
+   variant.innerHTML=template.content.textContent;
+   const replacement=variant.content.firstElementChild;
+   if(!replacement?.matches('astro-xmind-tree-table'))continue;
+   // Build-time citation annotation belongs to the active representation.
+   // Preserve it by matching stable cell keys and anchor order within each cell.
+   const oldCells=new Map([...current.querySelectorAll('td[data-tree-key]')].map(cell=>[cell.dataset.treeKey,cell]));
+   for(const cell of replacement.querySelectorAll('td[data-tree-key]')){
+    const original=oldCells.get(cell.dataset.treeKey);
+    const oldLinks=[...original?.querySelectorAll('a[href]')??[]];
+    const newLinks=[...cell.querySelectorAll('a[href]')];
+    if(oldLinks.length===newLinks.length&&oldLinks.every((link,i)=>link.getAttribute('href')===newLinks[i].getAttribute('href'))){
+     oldLinks.forEach((link,i)=>{if(link.id)newLinks[i].id=link.id;});
+    }
+   }
+   current.replaceWith(replacement);
+  }
  }
 }
 export function installPageModeSelector(doc){
