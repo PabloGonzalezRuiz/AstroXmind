@@ -1,3 +1,4 @@
+import {resolvePageMode,pageProfileProps} from '../../examples/astro-component-lab/src/components/page-mode.mjs';
 import {reportFailure} from './diagnostics.mjs';
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
 import { annotateMarkdown, markSourceRange } from './wiki-editor-sync.mjs';
@@ -101,7 +102,7 @@ export function treeNodeRanges(part) {
 
 function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
   if (part.unclosed) throw Error('TreeTable: falta la etiqueta de cierre </TreeTable>.');
-  const props = treeProperties(part.opening);
+  const props = pageProfileProps(treeProperties(part.opening),resolvePageMode(doc.defaultView,doc.documentElement.dataset.pageMode));
   const rows = buildTreeTableRows(renderMarkdown(part.markdown), props);
   const template = doc.createElement('template');
   template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`);

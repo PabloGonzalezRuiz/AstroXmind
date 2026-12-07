@@ -7,6 +7,7 @@ const {documentId}=Astro.props as {documentId?:string};
   <slot />
 </eco-markdown-reader>
 <script>
+  import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
   import {installMarkdownReading,mixedReadingPlan} from '../../../examples/astro-component-lab/src/components/markdown-reading.mjs';
   class EcoMarkdownReader extends HTMLElement {
     cleanup?: () => void;
@@ -19,6 +20,7 @@ const {documentId}=Astro.props as {documentId?:string};
     }
     disconnectedCallback(){this.cleanup?.();this.cleanup=undefined;}
   }
+  applyPageModeTemplates(document);
   if(!customElements.get('eco-markdown-reader'))customElements.define('eco-markdown-reader',EcoMarkdownReader);
 </script>
 <style is:global>

@@ -1104,3 +1104,91 @@ test('OBS-EDITOR-02 late digest cannot replace newer error or observation',async
  assert.equal(JSON.parse(w.localStorage.getItem('astroxmind:publication:test')).commit,'c'.repeat(40));
  }finally{dom.window.close();}
 });
+
+test('PAGE-MODE-01 selects real rendered TreeTable profile before initialization without changing source or identities',async()=>{
+ const {resolvePageMode,pageModeKey,pageModeUrl,applyPageModeTemplates,pageProfileProps}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const route='fuentes/legislacion/000_constitucion-1978/0670-articulo-056';
+ const dom=new JSDOM(renderPage(route),{url:'https://example.test/AstroXmind/'+route+'/?mode=study#test'});
+ try{
+ const w=dom.window,d=w.document;
+ const root=d.querySelector('.sl-markdown-content');
+ const table=()=>root.querySelector('[data-page-mode-table] > astro-xmind-tree-table');
+ const source=d.querySelector('[data-wiki-editor] textarea').value;
+ const ids=()=>[...table().querySelectorAll('td[data-tree-key]')].map(e=>[e.dataset.treeKey,e.dataset.treeParent,e.id]).sort((a,b)=>a[0].localeCompare(b[0]));
+ const originalIds=ids(),originalPlan=JSON.parse(table().dataset.treeReadingPlan);
+ w.localStorage.setItem(pageModeKey,'normal');
+ assert.equal(resolvePageMode(w),'study');
+ applyPageModeTemplates(d);
+ assert.equal(table().dataset.treeProfile,'study');
+ const active=table();applyPageModeTemplates(d);assert.equal(table(),active);
+ assert.deepEqual(ids(),originalIds);
+ assert.deepEqual(JSON.parse(table().dataset.treeReadingPlan),originalPlan);
+ assert.equal(d.querySelector('[data-wiki-editor] textarea').value,source);
+ assert.equal(new URL(pageModeUrl(w,'normal')).hash,'#test');
+ dom.reconfigure({url:'https://example.test/AstroXmind/other/'});
+ assert.equal(resolvePageMode(w),'normal');
+ applyPageModeTemplates(d);
+ assert.equal(table().hasAttribute('data-tree-profile'),false);
+ assert.deepEqual(ids(),originalIds);
+ table().dataset.ready='true';
+ w.localStorage.setItem(pageModeKey,'study');
+ applyPageModeTemplates(d);
+ assert.equal(table().hasAttribute('data-tree-profile'),false);
+ w.localStorage.removeItem(pageModeKey);
+ assert.equal(resolvePageMode(w,'study'),'study');
+ assert.equal(resolvePageMode(w),null);
+ assert.deepEqual(pageProfileProps({numbering:'none',profile:'classic'},'study'),{numbering:'none',profile:'study'});
+ assert.ok(d.querySelector('[data-page-mode-select] option[value="study"]'));
+ }finally{dom.window.close();}
+});
+
+test('PAGE-MODE-01 inert variants preserve citation anchors without duplicate active IDs',async()=>{
+ const {applyPageModeTemplates}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const dom=new JSDOM('<div data-page-mode-table><astro-xmind-tree-table><table><tbody><tr><td data-tree-key="0" id="ref-node"><a id="ref-cita-test" href="/target">Enlace</a></td></tr></tbody></table></astro-xmind-tree-table><template data-page-mode-variant="study"></template></div>',{url:'https://example.test/?mode=study'});
+ try{
+ const d=dom.window.document;
+ d.querySelector('template').content.append(d.createTextNode('<astro-xmind-tree-table data-tree-profile="study"><table><tbody><tr><td data-tree-key="0" id="ref-node"><a href="/target">Enlace</a></td></tr></tbody></table></astro-xmind-tree-table>'));
+ assert.equal(d.querySelectorAll('#ref-node').length,1);
+ applyPageModeTemplates(d);
+ assert.equal(d.querySelectorAll('#ref-node').length,1);
+ assert.equal(d.querySelector('#ref-cita-test').getAttribute('href'),'/target');
+ assert.equal(d.querySelector('astro-xmind-tree-table').dataset.treeProfile,'study');
+ }finally{dom.window.close();}
+});
+
+test('PAGE-MODE-01 measures actual variant HTML overhead and Eco targets selected instance',async()=>{
+ const {gzipSync}=await import('node:zlib');
+ const {applyPageModeTemplates}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const {installEcoSidebar}=await import('../src/lib/eco-sidebar.mjs');
+ const html=renderPage('fuentes/legislacion/000_constitucion-1978/0670-articulo-056');
+ const dom=new JSDOM(html,{url:'https://example.test/?mode=study'});
+ try{
+ const d=dom.window.document;
+ const variants=[...d.querySelectorAll('template[data-page-mode-variant]')];
+ assert.ok(variants.length>=2);
+ const variantBytes=variants.reduce((sum,t)=>sum+Buffer.byteLength(t.outerHTML),0);
+ // Measure raw serialized variant markup; gzip comparison uses the same DOM serialization.
+ const full=dom.serialize();
+ variants.forEach(t=>t.remove());
+ const base=dom.serialize();
+ assert.ok(Buffer.byteLength(full)>Buffer.byteLength(base));
+ console.log('[PAGE-MODE-SIZE] article56 raw='+Buffer.byteLength(full)+' base='+Buffer.byteLength(base)+' variants='+variantBytes+' gzip='+gzipSync(full).length+' gzipBase='+gzipSync(base).length);
+ assert.ok(variantBytes<Buffer.byteLength(full));
+ }finally{dom.window.close();}
+ const eco=new JSDOM(html,{url:'https://example.test/?mode=study'});
+ try{
+ const d=eco.window.document;
+ applyPageModeTemplates(d);
+ const table=d.querySelector('[data-page-mode-table] > astro-xmind-tree-table');
+ const cleanup=installEcoSidebar(d);
+ const button=d.querySelector('[data-eco-local-tree] [data-eco-target-id]');
+ assert.ok(button);
+ let scrolled=false;table.scrollIntoView=()=>{scrolled=true;};
+ const tableButton=[...d.querySelectorAll('[data-eco-local-tree] [data-eco-target-id]')].find(b=>b.querySelector('[data-eco-representation-icon="treetable"]'));
+ assert.ok(tableButton);
+ applyPageModeTemplates(d);
+ tableButton.click();
+ assert.equal(scrolled,true);
+ cleanup();
+ }finally{eco.window.close();}
+});

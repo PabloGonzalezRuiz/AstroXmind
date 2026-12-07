@@ -13,8 +13,9 @@ const context = Astro.locals.documentNavigation;
   <div class="md:sl-hidden"><MobileMenuFooter /></div>
 </> : <DefaultSidebar />}
 <script>
+  import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
   import {installEcoSidebar} from '../../lib/eco-sidebar.mjs';
-  const initEcoSidebar = () => installEcoSidebar(document);
+  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEcoSidebar,{once:true});else initEcoSidebar();
   const revealCurrentDocument = () => {
     const current = document.querySelector<HTMLElement>('[data-sync-sidebar] a[aria-current="page"]');
