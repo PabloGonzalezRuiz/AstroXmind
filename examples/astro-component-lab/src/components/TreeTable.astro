@@ -9,8 +9,8 @@ const study = renderTreeTableHtml(buildTreeTableRows(source, {...props,profile:'
 ---
 <div data-page-mode-table style="display:contents">
   <Fragment set:html={renderTreeTableHtml(rows)} />
-  <template data-page-mode-variant="normal" set:html={normal}></template>
-  <template data-page-mode-variant="study" set:html={study}></template>
+  <template data-page-mode-variant="normal">{normal}</template>
+  <template data-page-mode-variant="study">{study}</template>
 </div>
 <script>
   import './tree-table-client';
