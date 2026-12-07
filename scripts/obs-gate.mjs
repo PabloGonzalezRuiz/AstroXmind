@@ -20,20 +20,23 @@ export function editorialChange(path, before, after) {
     const metadata=fm[1].split('\\n').filter(line=>!/^# astroxmind-revision: [a-f0-9-]{36} \\| previous-blob: [a-f0-9]{40} \\| saved-at: [0-9T:.Z-]+$/.test(line)).join('\\n');
     const ast=fromMarkdown(normalized.slice(fm[0].length),{extensions:[mdxjs()],mdastExtensions:[mdxFromMarkdown()]});
     const executable=[];
-    function visit(node) {
+    const clean=value=>Array.isArray(value)?value.map(clean):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).filter(([k])=>!['position','data'].includes(k)).map(([k,v])=>[k,clean(v)])):value;
+    const safeUrl=value=>typeof value==='string' && !/^[\\s\\u0000-\\u0020]*[a-z][a-z0-9+.-]*:/i.test(value.replace(/[\\u0000-\\u0020]/g,'')) || /^(https?:|mailto:)/i.test(value??'');
+    function visit(node, context = []) {
+      if (['link','image','definition'].includes(node.type) && !safeUrl(node.url)) throw Error('Unsupported URL');
+      if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push(['context',context]);
       if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push([node.type,node.value]);
       else if (['mdxJsxFlowElement','mdxJsxTextElement'].includes(node.type)) {
         // Only plain literal TreeTable calls can contain freely edited study text.
         // Other components (including their slots) are compared in full.
-        const clean=value=>Array.isArray(value)?value.map(clean):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).filter(([k])=>!['position','data'].includes(k)).map(([k,v])=>[k,clean(v)])):value;
         const attrs=node.attributes??[];
-        if(node.name!=='TreeTable'||attrs.some(a=>a.type!=='mdxJsxAttribute'||typeof a.value!=='string')) {executable.push(clean(node));return;}
-        executable.push(['open',node.type,node.name,clean(attrs)]);
-        for(const child of node.children??[])visit(child);
+        if(node.name!=='TreeTable'||attrs.some(a=>a.type!=='mdxJsxAttribute'||typeof a.value!=='string')) {executable.push(['component',context,clean(node)]);return;}
+        executable.push(['open',context,node.type,node.name,clean(attrs)]);
+        for(const child of node.children??[])visit(child,[...context,node.type,node.name]);
         executable.push(['close',node.name]);
         return;
       }
-      for(const child of node.children??[])visit(child);
+      for(const child of node.children??[])visit(child,[...context,node.type]);
     }
     visit(ast);
     return JSON.stringify([metadata,executable]);
