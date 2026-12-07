@@ -1,13 +1,18 @@
 // Timing applies to automatic transitions only. Legacy plans preserve immediate playback.
 export function ecoTransitionMs(previous,next){
  if(!previous||!next)return 0;
- if(previous.table!==next.table)return 450;
+ if(previous.table!==next.table)return 400;
  if(previous.treeParent===undefined||next.treeParent===undefined)return 0;
  const a=previous.treeKey??previous.key,b=next.treeKey??next.key;
- if(a===b||Number(b)<=Number(a))return 450;
- if(next.treeParent===a)return 60;
- if(next.treeParent===previous.treeParent)return next.treeParent===''?450:100;
- return next.treeParent===''?450:250;
+ if(a===b||Number(b)<=Number(a))return 400;
+ if(next.originalEnumeration)return next.treeParent===''?400:150;
+ const prior=previous.text.trim(),following=next.text.trim();
+ const terminal=/[.!?…][»”"')\]]*$/u.test(prior)&&!/\b(?:art|arts|núm|etc)\.$/iu.test(prior);
+ if(terminal)return next.treeParent===''?400:200;
+ const lower=/^[«“"'¿¡(\s]*\p{Ll}/u.test(following);
+ if(next.treeParent===a||lower||/[,;:][»”"')\]]*$/u.test(prior))return 0;
+ if(next.treeParent===previous.treeParent)return next.treeParent===''?400:60;
+ return 60;
 }
 // Measure only very quiet contiguous edges, preserving a safety margin for quiet consonants.
 // Never alter internal sentence silence or trim a completely silent buffer.
