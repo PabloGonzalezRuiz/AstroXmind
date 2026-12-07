@@ -1,5 +1,12 @@
 # Prompt maestro de continuidad
 
+## CHAIN-01 — Protocolo de trabajo encadenado (2026-12-07)
+
+En cada intervención: recuperar contexto vigente y dependencias; ejecutar autónomamente operaciones rutinarias autorizadas; validar con pruebas, CI y OBS-GATE cuando corresponda; fusionar únicamente con controles satisfactorios; verificar Pages y registrar resultados, errores, limitaciones, decisiones y enlaces. No declarar aceptación física sin evidencia. Si hay bloqueo, continuar tareas independientes en ramas seguras. Terminar con resumen verificable y botón interactivo de continuación cuyo prompt completo incluya repositorio, objetivo, dependencias, restricciones, validaciones y siguiente acción prioritaria. Si falla una tarea, ofrecer botón de investigación/corrección. No repetir tareas aceptadas sin motivo (KEY-03 incluido). No prometer ejecución en segundo plano.
+
+Estado: CI #809 (37ff175) en cola; CI #810 y Wiki Build #842 (96f12c0) startup_failure; reintentos de jobs fallidos rechazados HTTP 403 «This workflow run cannot be retried». Pages sin confirmar. VIS-02 sigue abierto: captura muestra «Documento actual» fragmentado, versión servida no identificada. TT-HEADER-01 (identificador provisional): cabecera descriptiva Artículo 55 — Suspensión de los derechos y libertades, modelo Artículo 159, no legible por TTS, reversible y título en Eco; preservar literal constitucional. No cerrar TT-06.5.
+
+
 ## Actualización operativa · VIS-02 legibilidad · 2026-12-07
 
 VIS-02 FAIL físico comunicado por Pablo en artículo 55: títulos contextuales partidos en fragmentos de pocas letras (incidencia #93 comentario 7490282339). PR #108 fusionada en `37ff1758de184f907bc1084a2de96b7bf52f4a46`; head validado `159a4cd173f88ee89a47b58079c7ab7f72766da1`. CI #808, Wiki Build #841, ambos OBS-GATE y laboratorio independiente success. Logs confirman PASS de VIS-02/03/04 y de VIS-02 contextual hierarchy preserves complete labels and adapts options to available width. Pages pendiente de confirmar.
