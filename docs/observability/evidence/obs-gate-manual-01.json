@@ -1,0 +1,20 @@
+{
+  "files": [
+    "scripts/obs-gate.mjs",
+    ".github/workflows/ci.yml",
+    ".github/workflows/wiki-ci.yml",
+    ".github/workflows/wiki-pages.yml"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/obs-gate.test.mjs"
+  ],
+  "inducedFailure": "Manual CI #817 used HEAD^ and rejected a multi-commit change with evidence in an earlier commit.",
+  "sanitizedResult": "Regression assertions select the branch ancestor and reject ambiguous explicit bases; remote execution pending.",
+  "limitations": "Mocked git calls verify selection contract; manual dispatch and remote runner validation remain required."
+}
