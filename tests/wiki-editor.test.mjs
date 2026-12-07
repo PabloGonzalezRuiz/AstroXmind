@@ -1026,9 +1026,31 @@ test('VIS-03.2 actual built article 56 exposes title and nested navigation', asy
  assert.equal(list.closest('li'),row.closest('li'));
  assert.ok([...list.querySelectorAll('[data-eco-target-id]')].some(b=>b.textContent===expected));
  assert.equal(table.querySelector('[data-eco-table-title]'),null);
+ const icon=list.querySelector('[data-eco-representation-icon="treetable"]');
+ assert.ok(icon);
+ assert.equal(icon.getAttribute('aria-hidden'),'true');
+ assert.ok(icon.hasAttribute('data-reading-ignore'));
+ assert.equal(icon.parentElement.textContent,expected);
+ assert.equal(icon.parentElement.getAttribute('aria-label'),'Tabla árbol: '+expected);
  assert.equal(link.getAttribute('href'),href);
  assert.equal(link.getAttribute('aria-current'),'page');
  clean();
  assert.equal(link.closest('[data-eco-document-actions]'),null);
+ }finally{dom.window.close();}
+});
+
+test('VIS-03.3 distingue tipos semánticos sin texto adicional', async()=>{
+ const {ecoRepresentationCatalog,ecoRepresentationKind,attachEcoRepresentationIcon}=await import('../src/lib/eco-representation-catalog.mjs');
+ const dom=new JSDOM('<button>Ejemplo</button><astro-xmind-tree-table></astro-xmind-tree-table><section class="matrix" data-matrix-id="m"></section><div data-eco-representation="tree"></div><eco-markdown-reader></eco-markdown-reader>');
+ try{
+ const d=dom.window.document,b=d.querySelector('button');
+ assert.equal(new Set(Object.values(ecoRepresentationCatalog).map(x=>x.path)).size,4);
+ for(const el of [...d.body.children].slice(1)){
+ const kind=ecoRepresentationKind(el);assert.ok(kind);
+ const clean=attachEcoRepresentationIcon(d,b,kind);
+ assert.equal(b.textContent,'Ejemplo');assert.equal(b.querySelector('svg').getAttribute('data-eco-representation-icon'),kind);
+ assert.equal(b.getAttribute('aria-label'),ecoRepresentationCatalog[kind].label+': Ejemplo');
+ clean();assert.equal(b.querySelector('svg'),null);assert.equal(b.hasAttribute('aria-label'),false);
+ }
  }finally{dom.window.close();}
 });
