@@ -1,0 +1,19 @@
+{
+  "files": [
+    "src/components/navigation/SiteTitle.astro",
+    "examples/astro-component-lab/src/components/tree-table.css",
+    "src/content/docs/fuentes/piloto-articulo-056.mdx"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Conjunción inicial, capitalización de todas las palabras, pérdida de clase tipográfica y falta de ancho mínimo en índice derecho.",
+  "sanitizedResult": "Comparación literal independiente idéntica; regresiones incorporadas, ejecución CI pendiente.",
+  "limitations": "Pruebas estáticas y jsdom no certifican geometría ni tipografía real; aceptación Chrome y móvil pendiente. XMind se regenera en prebuild; aceptación Desktop pendiente."
+}
