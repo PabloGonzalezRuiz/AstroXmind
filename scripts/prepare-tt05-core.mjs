@@ -23,7 +23,7 @@ try{
   mkdirSync(dirname(target),{recursive:true});
   // Bundle only the browser-safe native bridge, not the CLI or Node adapters.
   const {build}=await import(pathToFileURL(join(repo,'node_modules/esbuild/lib/main.js')).href);
-  const bundle=await build({absWorkingDir:repo,stdin:{contents:'export {readNativeXMind} from "./src/adapters/xmind/native-reader.ts";export {exportNativeTreeTablePmd,editNativeTreeTablePmd,restoreNativeTreeTablePmd} from "./src/adapters/xmind/native-treetable-pmd.ts";',resolveDir:repo},outfile:target,bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'linked',metafile:true});
+  const bundle=await build({absWorkingDir:repo,stdin:{contents:'export {zipSync,strToU8} from "fflate";export {originalEnumerationMarkerPng,ORIGINAL_ENUMERATION_MARKER_SHA256,projectNativeEnumerationTreeTable} from "./src/adapters/xmind/native-enumeration.ts";export {descriptiveMarkerPng,DESCRIPTIVE_MARKER_SHA256} from "./src/adapters/xmind/native-descriptive.ts";export {readNativeXMind} from "./src/adapters/xmind/native-reader.ts";export {exportNativeTreeTablePmd,editNativeTreeTablePmd,restoreNativeTreeTablePmd} from "./src/adapters/xmind/native-treetable-pmd.ts";',resolveDir:repo},outfile:target,bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'linked',metafile:true});
   // Preserve the license of every dependency actually included in the bundle.
   const packages=new Set(Object.keys(bundle.metafile.inputs).map(p=>p.replaceAll('\\','/').match(/(?:^|\/)node_modules\/((?:@[^/]+\/)?[^/]+)\//)?.[1]).filter(Boolean));
   const notices=[`xmind-md-ts · ${tt05CoreCommit}\n${readFileSync(join(repo,'LICENSE'),'utf8')}`];
