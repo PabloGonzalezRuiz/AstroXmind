@@ -1003,3 +1003,32 @@ test('OBS-EDITOR-01: actual MDX editor save remains eligible for publication', a
     assert.equal(save.disabled,true);
   } finally { dom.window.close(); settings.window.close(); }
 });
+
+test('VIS-03.2 actual built article 56 exposes title and nested navigation', async ()=>{
+ const {installEcoSidebar}=await import('../src/lib/eco-sidebar.mjs');
+ const route='fuentes/legislacion/000_constitucion-1978/0670-articulo-056';
+ const dom=new JSDOM(renderPage(route),{url:'https://example.test/AstroXmind/'+route+'/'});
+ try{
+ const d=dom.window.document;
+ const root=d.querySelector('eco-markdown-reader .sl-markdown-content')??d.querySelector('.sl-markdown-content');
+ const table=root.querySelector('astro-xmind-tree-table');
+ const expected='Art. 56: FIGURA DEL REY Y FUNCIONES';
+ assert.equal(table.getAttribute('data-eco-representation-title'),expected);
+ const link=d.querySelector('[data-sync-sidebar] a[aria-current="page"]');
+ const href=link.getAttribute('href');
+ const clean=installEcoSidebar(d);
+ const row=link.closest('[data-eco-document-actions]');
+ assert.ok(row);
+ assert.equal(row.querySelector(':scope > a'),link);
+ assert.ok(row.querySelector(':scope > .eco-sidebar-more'));
+ const list=row.nextElementSibling;
+ assert.ok(list.matches('[data-eco-local-tree]'));
+ assert.equal(list.closest('li'),row.closest('li'));
+ assert.ok([...list.querySelectorAll('[data-eco-target-id]')].some(b=>b.textContent===expected));
+ assert.equal(table.querySelector('[data-eco-table-title]'),null);
+ assert.equal(link.getAttribute('href'),href);
+ assert.equal(link.getAttribute('aria-current'),'page');
+ clean();
+ assert.equal(link.closest('[data-eco-document-actions]'),null);
+ }finally{dom.window.close();}
+});
