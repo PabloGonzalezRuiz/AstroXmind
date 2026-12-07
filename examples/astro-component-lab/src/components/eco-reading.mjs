@@ -85,14 +85,15 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   const root=adapter.selectionRoot;
   let press=null;
   const blocked=event=>event.composedPath?.().some(n=>n.matches?.('button,a,input,select,textarea,label,[role="button"],[contenteditable="true"],[data-reading-ignore],[aria-hidden="true"],.eco-selection-menu,.tree-eco-dock,.tree-reading-controls'));
-  const pointerDown=event=>{press=null;if(!run?.unlocked||event.button!==0||blocked(event))return;press={x:event.clientX,y:event.clientY,target:event.target,pointer:event.pointerId,session:run};};
+  const selectionStamp=()=>{const s=win.getSelection();return s&&!s.isCollapsed?{a:s.anchorNode,ao:s.anchorOffset,f:s.focusNode,fo:s.focusOffset}:null;};
+  const pointerDown=event=>{press=null;if(!run?.unlocked||event.button!==0||blocked(event))return;press={x:event.clientX,y:event.clientY,target:event.target,pointer:event.pointerId,session:run,selection:selectionStamp()};};
   const pointerCancel=()=>{press=null;};
-  const jump=event=>{const p=press;press=null;if(!p||p.session!==run||!run?.unlocked||event.button!==0||blocked(event)||!root.contains(event.target)||Math.hypot(event.clientX-p.x,event.clientY-p.y)>6)return;const selection=win.getSelection();if(selection&&!selection.isCollapsed)return;const key=adapter.keyAt?.(event.target,run.plan),original=adapter.keyAt?.(p.target,run.plan);if(key==null||key!==original)return;const index=run.plan.findIndex(segment=>segment.key===key);if(index>=0&&index!==run.index)seekTo(index);};
+  const jump=event=>{const p=press;press=null;if(!p||p.session!==run||!run?.unlocked||event.button!==0||blocked(event)||!root.contains(event.target)||Math.hypot(event.clientX-p.x,event.clientY-p.y)>6)return;const selection=selectionStamp();if(selection&&(!adapter.allowResidualSelection||!p.selection||selection.a!==p.selection.a||selection.ao!==p.selection.ao||selection.f!==p.selection.f||selection.fo!==p.selection.fo))return;const key=adapter.keyAt?.(event.target,run.plan),original=adapter.keyAt?.(p.target,run.plan);if(key==null||key!==original)return;const index=run.plan.findIndex(segment=>segment.key===key);if(index>=0&&index!==run.index)seekTo(index);};
   root?.addEventListener('pointerdown',pointerDown);root?.addEventListener('pointercancel',pointerCancel);root?.addEventListener('click',jump);
   dock.querySelector('[data-eco-prev]').addEventListener('click',()=>seek(-1));
   dock.querySelector('[data-eco-next]').addEventListener('click',()=>seek(1));
   dock.querySelector('[data-eco-stop]').addEventListener('click',stop);
-  pauseButton.addEventListener('click',()=>{
+  const togglePause=()=>{
     if(!run)return;
     const current=run;
     if(!current.paused){
@@ -102,10 +103,13 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     // Reanudar desde el comienzo del nodo actual, incluso si se pausó durante la síntesis.
     try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
-  });
+  };
+  pauseButton.addEventListener('click',togglePause);
+  const readingKey=event=>{if(!run||activeByWindow.get(win)!==stop||event.defaultPrevented||event.repeat||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey||doc.querySelector('.eco-selection-menu:not([hidden])')||blocked(event)||event.target?.closest?.('[contenteditable], [role="textbox"]'))return;if(event.key==='Escape'){event.preventDefault();stop();}else if(event.key===' '&&run.unlocked){event.preventDefault();togglePause();}};
+  doc.addEventListener('keydown',readingKey);
   dock.querySelector('[data-eco-follow]').addEventListener('change',()=>{if(run)sync(run.paused?'paused':'reading',run.segment);});
   const request=event=>{const mode=event.detail?.mode;if(mode==='all')start('all',undefined,Boolean(event.detail?.repeat));else if(mode==='section'&&adapter.sectionPlan){let plan;try{plan=adapter.sectionPlan(event.detail.target);}catch{plan=[];}start('selected',plan,Boolean(event.detail?.repeat));}};
   adapter.selectionRoot?.addEventListener('astroxmind:eco-read',request);
   const cleanMenu=adapter.selectionRoot?installEcoSelectionMenu(adapter.selectionRoot,frame,adapter,start):()=>{};
-  return ()=>{adapter.selectionRoot?.removeEventListener('astroxmind:eco-read',request);root?.removeEventListener('pointerdown',pointerDown);root?.removeEventListener('pointercancel',pointerCancel);root?.removeEventListener('click',jump);cleanMenu();stop();doc.removeEventListener('fullscreenchange',placeDock);controls.remove();dock.remove();};
+  return ()=>{doc.removeEventListener('keydown',readingKey);adapter.selectionRoot?.removeEventListener('astroxmind:eco-read',request);root?.removeEventListener('pointerdown',pointerDown);root?.removeEventListener('pointercancel',pointerCancel);root?.removeEventListener('click',jump);cleanMenu();stop();doc.removeEventListener('fullscreenchange',placeDock);controls.remove();dock.remove();};
 }
