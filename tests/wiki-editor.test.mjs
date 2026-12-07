@@ -16,6 +16,7 @@ import { installGitHubSettings } from '../src/lib/github-settings.mjs';
 import { tokenKey } from '../src/lib/github-connection.mjs';
 import { saveToken, forgetToken } from '../src/lib/github-connection.mjs';
 import { installPrivateAccess } from '../src/lib/private-access.mjs';
+import {validateGate} from '../scripts/obs-gate.mjs';
 import { validatePageSource } from '../src/lib/wiki-editor-pat.mjs';
 
 const fakeToken = 'github_pat_' + 'test_only';
@@ -922,4 +923,83 @@ test('TT-06 compiled table reads folded nodes and restores the original fold sta
 
  table.querySelector('[data-tree-read="stop"]').click();assert.equal(table.querySelector('#ref-tt-estudio-primero'),null);assert.equal(table.querySelector('[data-tree-reading-active]'),null);
  }finally{dom.window.close();}
+});
+
+test('OBS-EDITOR-01: actual MDX editor save remains eligible for publication', async () => {
+  const route = 'fuentes/legislacion/000_constitucion-1978/0670-articulo-056';
+  const dom = new JSDOM(renderPage(route), { url: `https://example.test/AstroXmind/${route}/` });
+  const settings = new JSDOM(renderPage('configuracion'), { url: 'https://example.test/AstroXmind/configuracion/' });
+  const { window } = dom;
+  try {
+    const root = window.document.querySelector('[data-wiki-editor]');
+    const input = root.querySelector('textarea');
+    const save = root.querySelector('[data-pat-save]');
+    const workspace = root.querySelector('[data-editor-workspace]');
+    const status = root.querySelector('[data-pat-status]');
+    const original = input.value;
+    let remote = original;
+    let conflict = false;
+    const requests = [];
+    window.confirm = () => true;
+    window.fetch = async (url, options) => {
+      if (new URL(url).origin === window.location.origin) return { ok: true, text: async () => renderPage(route) };
+      requests.push({ url, options });
+      const json = (status, data) => ({ status, ok: status >= 200 && status < 300, json: async () => data });
+      if (url.endsWith('/git/ref/heads/main')) return json(200, {});
+      if (url.includes('/commits?')) {
+        const revision = remote.match(/^---\n# astroxmind-revision: ([a-f0-9-]{36}) /)?.[1];
+        return json(200, [{ sha: commit, commit: { message: revision ? 'Editar [' + revision + ']' : 'Creación' } }]);
+      }
+      assert.match(url, /\/contents\/src\/content\/docs\/fuentes\/legislacion\/000_constitucion-1978\/0670-articulo-056\.mdx/);
+      if (options.method === 'PUT') {
+        if (conflict) return json(409, {});
+        remote = Buffer.from(JSON.parse(options.body).content, 'base64').toString('utf8');
+        return json(200, { content: { sha }, commit: { sha: commit } });
+      }
+      assert.match(url, new RegExp('\\?ref=(main|' + commit + ')$'));
+      return json(200, { type: 'file', encoding: 'base64', sha, content: Buffer.from(remote).toString('base64') });
+    };
+    settings.window.fetch = window.fetch;
+    const config = settings.window.document.querySelector('[data-github-settings]');
+    installGitHubSettings(config);
+    config.querySelector('[data-connection-token]').value = fakeToken;
+    config.querySelector('[data-connection-store]').click();
+    await settle();
+    window.localStorage.setItem(tokenKey, settings.window.localStorage.getItem(tokenKey));
+    installWikiEditor(root);
+    assert.equal(save.disabled, true);
+    root.querySelector('[data-editor-open]').click();
+    await settle();
+    assert.equal(workspace.hasAttribute('open'), true);
+    assert.equal(save.disabled, false);
+    assert.equal(input.value, original);
+    assert.equal(root.querySelector('[data-pat-load]').hidden, true);
+    assert.equal(root.querySelector('[data-editor-result]').textContent.includes('navigation:'), false);
+    input.value += '\n\n## Cambio de prueba ñ\n';
+    input.dispatchEvent(new window.Event('input'));
+    save.click();
+    await settle();
+    const sent = requests.findLast(request => request.options.method === 'PUT');
+    const body = JSON.parse(sent.options.body);
+    assert.equal(body.branch, 'main');
+    assert.equal(body.sha, sha);
+    assert.equal(sent.options.headers.Authorization, `Bearer ${fakeToken}`);
+    assert.equal(remote, input.value);
+    assert.match(remote, /^---\n# astroxmind-revision: [a-f0-9-]{36} \| previous-blob: [a-f0-9]{40} \| saved-at: /);
+    assert.equal(requests.at(-1).url.endsWith('?ref=' + commit), true);
+    assert.match(root.querySelector('.reader-caption').textContent, /Guardado en GitHub/);
+    assert.equal(workspace.hasAttribute('open'), false);
+    assert.match(root.querySelector('[data-page-save-status]').textContent, new RegExp(commit));
+    const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0670-articulo-056.mdx';
+    assert.deepEqual(validateGate([path],()=>remote,()=>true,()=>original),{errors:[],tests:[]});
+    root.querySelector('[data-editor-open]').click();
+    await settle();
+    input.value=remote+'\nOtro cambio editorial';
+    conflict=true;
+    save.click();
+    await settle();
+    assert.match(status.textContent,/Recupera la revisión/);
+    assert.equal(input.value,remote+'\nOtro cambio editorial');
+    assert.equal(save.disabled,true);
+  } finally { dom.window.close(); settings.window.close(); }
 });
