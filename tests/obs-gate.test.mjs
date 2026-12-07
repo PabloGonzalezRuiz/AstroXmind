@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {validateGate,functional,editorialChange} from '../scripts/obs-gate.mjs';
+import {validateGate,functional,editorialChange,resolveGateBase} from '../scripts/obs-gate.mjs';
 const source='src/lib/example.mjs', evidence='docs/observability/evidence/example.json', regression='tests/example.test.mjs';
 const valid={files:[source],phases:['quality.gate'],codes:['OBS_GATE_REJECTED'],tests:[regression],inducedFailure:'Cambio sin evidencia obligatoria',sanitizedResult:'Código fijo sin datos privados',limitations:'No demuestra cobertura semántica'};
 const run=(changed,entry=valid)=>validateGate(changed,()=>JSON.stringify(entry),()=>true);
@@ -44,4 +44,22 @@ test('OBS-EDITOR-01 rejects moving an expression into another structural context
  const before=original+'\n{1+1}\n';
  const after=original+'\n- {1+1}\n';
  assert.equal(editorialChange(article,before,after),false);
+});
+
+test('OBS-GATE-MANUAL-01 uses complete branch diff, not last commit',()=>{
+ const ancestor='a'.repeat(40),head='b'.repeat(40),calls=[];
+ const run=args=>{calls.push(args);return args[0]==='merge-base'?ancestor:head;};
+ assert.equal(resolveGateBase({event:'workflow_dispatch',ref:'refs/heads/fix/example'},run),ancestor);
+ assert.deepEqual(calls,[['merge-base','HEAD','refs/remotes/origin/main'],['rev-parse','HEAD']]);
+});
+test('OBS-GATE-MANUAL-01 rejects missing or invalid manual bases',()=>{
+ const head='b'.repeat(40),base='a'.repeat(40);
+ const run=args=>args[0]==='rev-parse'?head:'';
+ assert.throws(()=>resolveGateBase({event:'workflow_dispatch',ref:'refs/heads/main'},run),/OBS_BASE/);
+ assert.throws(()=>resolveGateBase({event:'workflow_dispatch',base:'HEAD^'},run),/SHA/);
+ assert.throws(()=>resolveGateBase({event:'workflow_dispatch',base:head},run),/coincide/);
+ assert.throws(()=>resolveGateBase({event:'workflow_dispatch',base},()=>{throw Error('not ancestor');}),/not ancestor/);
+ assert.equal(resolveGateBase({event:'workflow_dispatch',base},run),base);
+ assert.equal(resolveGateBase({event:'pull_request',base},run),base);
+ assert.equal(resolveGateBase({event:'push',base},run),base);
 });

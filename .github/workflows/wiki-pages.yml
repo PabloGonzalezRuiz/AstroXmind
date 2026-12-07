@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      obs_base:
+        description: 'Optional ancestor SHA; required for manual validation on main'
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -34,7 +39,7 @@ jobs:
         run: npm run build
       - name: OBS-GATE — Verify diagnostic evidence
         env:
-          OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
+          OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || inputs.obs_base || '' }}
         run: npm run obs:gate
       - name: Verify component-only wiki output
         id: verify
