@@ -1,5 +1,12 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## Actualización operativa · Aceptación KEY-03 · 2026-12-07
+
+KEY-03 OK físico Windows Chrome, 11/11 criterios, sin observaciones, comunicado por Pablo tras PR #101, registrado en #93 comentario 7475914564. Base funcional `282a2c1317748e03c6505c17d055a55f7091ddee`, Pages #601 success, CI #787 y Build #820 success; SHA servido y versión exacta no facilitados. Aceptadas las cuatro flechas, estado reproducción/pausa, resaltado, continuidad y reanudación, velocidad/repetición/temporizador/seguimiento, ambos formatos y recuperación de navegación habitual al detener. No extrapolar a móvil.
+
+No repetir KEY-03. Continuar NORM-01 (pronunciación jurídica y unidades de tiempo), UI-01 / TT-06.5.15, criterios aún pendientes R6-MD/KEY-01/02 y mixto/síntesis según banco, sin volver a comprobar criterios ya aceptados explícitamente. KEY-03 es mejora adicional y no incrementa por sí sola el contador formal 11/40. Mantener #93 abierto. OBS-GATE obligatorio.
+
+
 ## Actualización operativa · KEY-03 / PR #101 · 2026-12-07
 
 PR #101 fusionada en `282a2c1317748e03c6505c17d055a55f7091ddee`. Head validado `7e95fde0b97ec2dbf11dddc5ca22c054967f9d3c`: CI #785, Wiki Build #818, ambos OBS-GATE y laboratorio independiente success. Pages del merge o sucesor documental pendiente de confirmación.
