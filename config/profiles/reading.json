@@ -1,0 +1,50 @@
+{
+  "$schema": "../schemas/reading.schema.json",
+  "schemaVersion": 1,
+  "defaultProfile": "table-natural",
+  "profiles": {
+    "table-natural": {
+      "label": "Tabla · lectura natural",
+      "voice": {
+        "model": "es_ES-davefx-medium",
+        "baseSpeed": 0.8
+      },
+      "rhythm": {
+        "continuationMs": 0,
+        "independentSiblingsMs": 60,
+        "originalEnumerationMs": 150,
+        "sentenceEndMs": 200,
+        "sectionChangeMs": 400
+      },
+      "silence": {
+        "threshold": 0.0005,
+        "safetyMarginMs": 25,
+        "maxTrimMs": 350,
+        "internalSentencePauseMs": 120
+      }
+    },
+    "table-memorization": {
+      "label": "Tabla · memorización",
+      "extends": "table-natural",
+      "rhythm": {
+        "independentSiblingsMs": 100,
+        "originalEnumerationMs": 250,
+        "sentenceEndMs": 300,
+        "sectionChangeMs": 600
+      }
+    },
+    "table-fast": {
+      "label": "Tabla · repaso rápido",
+      "extends": "table-natural",
+      "voice": {
+        "baseSpeed": 1
+      },
+      "rhythm": {
+        "independentSiblingsMs": 30,
+        "originalEnumerationMs": 80,
+        "sentenceEndMs": 100,
+        "sectionChangeMs": 200
+      }
+    }
+  }
+}
