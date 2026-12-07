@@ -1140,3 +1140,17 @@ test('PAGE-MODE-01 selects real rendered TreeTable profile before initialization
  assert.ok(d.querySelector('[data-page-mode-select] option[value="study"]'));
  }finally{dom.window.close();}
 });
+
+test('PAGE-MODE-01 inert variants preserve citation anchors without duplicate active IDs',async()=>{
+ const {applyPageModeTemplates}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const dom=new JSDOM('<div data-page-mode-table><astro-xmind-tree-table><table><tbody><tr><td data-tree-key="0" id="ref-node"><a id="ref-cita-test" href="/target">Enlace</a></td></tr></tbody></table></astro-xmind-tree-table><template data-page-mode-variant="study"></template></div>',{url:'https://example.test/?mode=study'});
+ try{
+ const d=dom.window.document;
+ d.querySelector('template').content.append(d.createTextNode('<astro-xmind-tree-table data-tree-profile="study"><table><tbody><tr><td data-tree-key="0" id="ref-node"><a href="/target">Enlace</a></td></tr></tbody></table></astro-xmind-tree-table>'));
+ assert.equal(d.querySelectorAll('#ref-node').length,1);
+ applyPageModeTemplates(d);
+ assert.equal(d.querySelectorAll('#ref-node').length,1);
+ assert.equal(d.querySelector('#ref-cita-test').getAttribute('href'),'/target');
+ assert.equal(d.querySelector('astro-xmind-tree-table').dataset.treeProfile,'study');
+ }finally{dom.window.close();}
+});
