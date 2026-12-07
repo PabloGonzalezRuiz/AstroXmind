@@ -1,0 +1,17 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Simulated native Space activation on focused fold and reader buttons, including autorepeat.",
+  "sanitizedResult": "Active reader consumes Space without native fold or restart; held key does not toggle pause repeatedly; ordinary input and inactive folding retain native behavior.",
+  "limitations": "DOM regression simulates default button activation; physical keyboard and actual folded geometry must be verified in Chrome. Root cause of reported loop not yet physically confirmed."
+}

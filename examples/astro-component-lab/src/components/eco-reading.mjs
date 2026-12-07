@@ -105,7 +105,20 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   };
   pauseButton.addEventListener('click',togglePause);
-  const readingKey=event=>{if(!run||activeByWindow.get(win)!==stop||event.defaultPrevented||event.repeat||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey||doc.querySelector('.eco-selection-menu:not([hidden])')||blocked(event)||event.target?.closest?.('[contenteditable], [role="textbox"]'))return;if(event.key==='Escape'){event.preventDefault();stop();}else if(event.key===' '&&run.unlocked){event.preventDefault();togglePause();}else if(run.unlocked&&['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();seek(event.key==='ArrowUp'||event.key==='ArrowLeft'?-1:1);}};
+  const readingKey=event=>{
+    if(!run||activeByWindow.get(win)!==stop||event.defaultPrevented||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey||doc.querySelector('.eco-selection-menu:not([hidden])')||event.target?.closest?.('[contenteditable], [role="textbox"]'))return;
+    // Space belongs to the active reader on its own playback and folding buttons.
+    // Suppress native activation even for autorepeat; other controls keep native keys.
+    const target=event.target?.closest?.('button');
+    const owned=target&&(controls.contains(target)||dock.contains(target)||root?.contains(target));
+    const spaceOwner=owned&&target.matches('.tree-toggle,.tree-toggle-all,[data-tree-read="all"],[data-tree-read="selected"],[data-tree-read="from"],[data-eco-pause]');
+    if(event.key===' '&&run.unlocked&&(!blocked(event)||spaceOwner)){
+      event.preventDefault();if(!event.repeat)togglePause();return;
+    }
+    if(event.repeat||blocked(event))return;
+    if(event.key==='Escape'){event.preventDefault();stop();}
+    else if(run.unlocked&&['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();seek(event.key==='ArrowUp'||event.key==='ArrowLeft'?-1:1);}
+  };
   doc.addEventListener('keydown',readingKey);
   dock.querySelector('[data-eco-follow]').addEventListener('change',()=>{if(run)sync(run.paused?'paused':'reading',run.segment);});
   const request=event=>{const mode=event.detail?.mode;if(mode==='all')start('all',undefined,Boolean(event.detail?.repeat));else if(mode==='section'&&adapter.sectionPlan){let plan;try{plan=adapter.sectionPlan(event.detail.target);}catch{plan=[];}start('selected',plan,Boolean(event.detail?.repeat));}};

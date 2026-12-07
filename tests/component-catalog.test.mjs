@@ -621,3 +621,22 @@ test('VIS-02/03/04 preserve compact sidebar rows and single table scrollport in 
 test('VIS-01 resolves sidebar pane even when its ID differs from Starlight fallback',()=>{
  const dom=new JSDOM('<button data-desktop-tree-toggle></button><aside class="sidebar-pane" id="actual-pane"><nav data-sync-sidebar><a aria-current="page">Current</a></nav></aside><main class="main-frame"></main>');try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});dom.window.requestAnimationFrame=fn=>fn();const clean=installDesktopTreeToggle(d),button=d.querySelector('button');assert.equal(button.getAttribute('aria-controls'),'actual-pane');assert.ok(d.querySelector('aside').hasAttribute('data-desktop-tree-panel'));button.click();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.ok(!d.documentElement.hasAttribute('data-desktop-tree-hidden'));assert.equal(d.querySelector('[aria-current="page"]').textContent,'Current');clean();}finally{dom.window.close();}
 });
+
+test('KEY-01 Space on focused fold controls pauses without native activation or autorepeat',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><astro-xmind-tree-table><button class="tree-toggle-all">All</button><table><tr><td data-tree-key="0"><button class="tree-toggle">Fold</button>Uno</td></tr><tr><td data-tree-key="1">Dos</td></tr></table></astro-xmind-tree-table><input></main>');
+ try{
+ const {window}=dom,d=window.document,root=d.querySelector('astro-xmind-tree-table'),frame=d.querySelector('#frame'),calls=[];let folded=true,restored=0,foldClicks=0;
+ root.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'0',text:'Uno'},{key:'1',text:'Dos'}]));root.captureReadingState=()=>({folded});root.restoreReadingState=s=>{folded=s.folded;restored++;};root.setReadingTarget=()=>{};root.revealNode=k=>{folded=false;return root.querySelector('td[data-tree-key="'+k+'"]');};
+ for(const btn of root.querySelectorAll('button'))btn.addEventListener('click',()=>{foldClicks++;folded=!folded;});
+ const clean=installTreeTableReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end)=>calls.push({text,end})});
+ const dock=frame.querySelector('.tree-eco-dock'),space=(target,repeat=false)=>{target.focus();const e=new window.KeyboardEvent('keydown',{key:' ',bubbles:true,cancelable:true,repeat});target.dispatchEvent(e);if(!e.defaultPrevented&&target.matches('button'))target.click();return e.defaultPrevented;};
+ frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();assert.equal(folded,false);
+ for(const btn of [root.querySelector('.tree-toggle'),root.querySelector('.tree-toggle-all'),frame.querySelector('[data-tree-read="all"]'),dock.querySelector('[data-eco-pause]')]){
+ assert.equal(space(btn),true);assert.equal(dock.dataset.ecoState,'paused');assert.equal(folded,false);
+ assert.equal(space(btn,true),true);assert.equal(dock.dataset.ecoState,'paused');assert.equal(foldClicks,0);
+ assert.equal(space(btn),true);await Promise.resolve();assert.equal(dock.dataset.ecoState,'reading');assert.equal(folded,false);
+ }
+ assert.equal(space(d.querySelector('input')),false);
+ dock.querySelector('[data-eco-stop]').click();assert.equal(folded,true);assert.equal(restored,1);assert.equal(space(root.querySelector('.tree-toggle')),false);assert.equal(foldClicks,1);clean();
+ }finally{dom.window.close();}
+});
