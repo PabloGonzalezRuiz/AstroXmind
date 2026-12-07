@@ -34,3 +34,14 @@ test('OBS-EDITOR-01 conserva el rechazo de cambios funcionales o ambiguos',()=>{
  assert.ok(gate(saved,original,'examples/otro.mdx').errors.length);
  assert.ok(validateGate([article],()=>saved,()=>false,()=>original).errors.length);
 });
+
+test('OBS-EDITOR-01 permits ordinary links but rejects unsupported URL schemes',()=>{
+ assert.deepEqual(gate(saved+'\n[Referencia](https://www.boe.es/)\n'),{errors:[],tests:[]});
+ assert.ok(gate(saved+'\n[Referencia](javascript:alert%281%29)\n').errors.length);
+ assert.ok(gate(saved+'\n[Referencia](data:text/html,example)\n').errors.length);
+});
+test('OBS-EDITOR-01 rejects moving an expression into another structural context',()=>{
+ const before=original+'\n{1+1}\n';
+ const after=original+'\n- {1+1}\n';
+ assert.equal(editorialChange(article,before,after),false);
+});
