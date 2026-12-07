@@ -1,0 +1,21 @@
+{
+  "files": [
+    "src/components/navigation/Sidebar.astro",
+    "src/components/navigation/SiteTitle.astro",
+    "src/lib/desktop-tree-toggle.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "navigation.scroll",
+    "treetable.geometry"
+  ],
+  "codes": [
+    "FLOAT_INVALID_GEOMETRY"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Missing sidebar target and viewport transitions while desktop sidebar is hidden.",
+  "sanitizedResult": "Missing target disables control; mobile state stays unchanged; desktop state is restored without modifying the document tree; folded model retains its descendants.",
+  "limitations": "DOM and CSS contract tests are not browser geometry tests. Desktop layout, sticky geometry, expanded tables and fullscreen require physical acceptance."
+}
