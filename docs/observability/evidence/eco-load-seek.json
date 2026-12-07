@@ -1,0 +1,19 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED",
+    "TTS_PLAY_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Superseded audio-start callbacks, cancellation and playback error while manually seeking.",
+  "sanitizedResult": "Regression checks preparation state, aria-busy, stable indicator identity, cancellation and absence of loading state during ordinary automatic transitions.",
+  "limitations": "Simulated DOM and player; visual size, animation and timing need physical browser acceptance. Fast cached audio may clear indicator before repaint."
+}

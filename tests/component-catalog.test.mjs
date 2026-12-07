@@ -574,3 +574,22 @@ test('NORM-01 expands legal references before terminal punctuation without consu
  ['Plazo de 72 h.','Plazo de 72 horas.'],['Plazo de 24h.','Plazo de 24 horas.'],['1 h.','una hora.']
  ])assert.equal(normalizeEcoSpeech(input),expected);
 });
+
+test('ECO-LOAD-SEEK manual navigation exposes preparation without flashing on automatic transitions',async()=>{
+ const dom=new JSDOM('<main><div id="frame"></div><article><p>Uno</p><p>Dos</p><p>Tres</p></article></main>');
+ try{
+ const {window}=dom,d=window.document,root=d.querySelector('article'),frame=d.querySelector('#frame'),calls=[];
+ const clean=installMarkdownReading(root,frame,undefined,{reportsPlayback:true,unlock:()=>Promise.resolve(),stop(){},play:(text,end,error,stage)=>calls.push({text,end,error,stage})});
+ const dock=frame.querySelector('.tree-eco-dock'),status=dock.querySelector('[data-eco-status]'),spinner=dock.querySelector('.eco-dock-brand .eco-load-spinner');
+ const state=(expected,busy)=>{assert.equal(dock.dataset.ecoState,expected);assert.equal(dock.getAttribute('aria-busy'),String(busy));assert.equal(dock.querySelector('.eco-load-spinner'),spinner);};
+ assert.ok(spinner);frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();state('loading',true);
+ calls[0].stage('audio-start');state('reading',false);calls[0].end();state('reading',false);calls[1].stage('audio-start');
+ dock.querySelector('[data-eco-next]').click();state('seeking',true);assert.equal(status.textContent,'Preparando audio…');assert.equal(dock.hidden,false);assert.equal(dock.querySelector('[data-eco-prev]').disabled,false);
+ calls[1].stage('audio-start');state('seeking',true);calls[1].end();assert.equal(calls.length,3);
+ dock.querySelector('[data-eco-prev]').click();state('seeking',true);calls[2].stage('audio-start');state('seeking',true);calls[3].stage('audio-start');state('reading',false);
+ dock.querySelector('[data-eco-pause]').click();state('paused',false);dock.querySelector('[data-eco-next]').click();state('paused',false);assert.equal(calls.length,4);
+ dock.querySelector('[data-eco-pause]').click();await Promise.resolve();state('seeking',true);dock.querySelector('[data-eco-stop]').click();state('idle',false);assert.equal(dock.hidden,true);calls[4].stage('audio-start');state('idle',false);
+ frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();calls[5].stage('audio-start');dock.querySelector('[data-eco-next]').click();calls[6].error('TTS_PLAY_FAILED');state('error',false);clean();
+ }finally{dom.window.close();}
+ const css=read('examples/astro-component-lab/src/components/tree-table.css');assert.match(css,/eco-load-spinner[^}]*visibility:hidden/);assert.match(css,/@keyframes eco-load-spin/);assert.match(css,/prefers-reduced-motion:reduce/);
+});
