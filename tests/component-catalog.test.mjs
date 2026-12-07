@@ -669,3 +669,41 @@ test('VIS-03 independent semantic table titles suppress duplicate fallback label
  try{const d=dom.window.document;const cleanup=installEcoSidebar(d);assert.equal(d.querySelector('[data-eco-local-tree] [data-eco-target-id]').textContent,'Título real');assert.equal(d.querySelector('[data-eco-table-title]'),null);cleanup();}finally{dom.window.close();}
  }
 });
+
+test('ECO-RHYTHM-01 linguistic boundaries and original enumeration take precedence',async()=>{
+ const {ecoTransitionMs,pcmEdges,residualPauseMs}=await import('../examples/astro-component-lab/src/components/eco-rhythm.mjs');
+ const a={key:'1',treeParent:'0',text:'El Rey es el'};
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'1',text:'Jefe del Estado'}),0);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'0',text:'símbolo de su unidad'}),0);
+ assert.equal(ecoTransitionMs({...a,text:'Comprende:'},{key:'2',treeParent:'0',text:'Unidad',originalEnumeration:false}),0);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'1',text:'1. Primero',originalEnumeration:true}),150);
+ assert.equal(ecoTransitionMs({...a,text:'Termina.'},{key:'2',treeParent:'1',text:'Otra frase'}),200);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'0',text:'Otro elemento'}),60);
+ assert.equal(ecoTransitionMs({key:'0',text:'Anterior'},{key:'1',text:'Siguiente'}),0);
+ const samples=new Float32Array(1000);samples.fill(.1,100,900);
+ const edges=pcmEdges({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples});
+ assert.deepEqual(edges,{start:75,end:925,leadingMs:100,trailingMs:100});
+ assert.equal(residualPauseMs(150,30,25,25),70);
+ assert.equal(residualPauseMs(0,30,25,25),0);
+ samples.fill(0);assert.equal(pcmEdges({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples}).end,1000);
+ const {parseTreeReadingPlan}=await import('../examples/astro-component-lab/src/components/tree-reading-core.mjs');
+ assert.equal(parseTreeReadingPlan(JSON.stringify([a]))[0].treeParent,'0');
+ assert.equal(parseTreeReadingPlan(JSON.stringify([{key:'0',text:'Legado'}]))[0].treeParent,undefined);
+ assert.throws(()=>parseTreeReadingPlan(JSON.stringify([{...a,originalEnumeration:'true'}])));
+});
+test('ECO-RHYTHM-01 cancellation during residual pause preserves prefetch and prevents stale audio',async()=>{
+ const dom=new JSDOM('');try{
+ const {window}=dom;let worker,started=0,ended=0;const messages=[],sources=[],stages=[];
+ window.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};
+ window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){const samples=new Float32Array(1000).fill(.1);return Promise.resolve({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples});}createBufferSource(){const s={connect(){},disconnect(){},start(){started++;},stop(){}};sources.push(s);return s;}};
+ const player=piperPlayer(window,'/local-worker.js');await player.unlock();
+ const reply=m=>worker.onmessage({data:{id:m.id,buffer:new window.ArrayBuffer(44)}});
+ const fail=code=>assert.fail(code);
+ const first=player.play('Uno',()=>ended++,fail,()=>{},'Dos',0);reply(messages[0]);await first;
+ reply(messages[1]);await Promise.resolve();await Promise.resolve();await Promise.resolve();
+ sources[0].onended();assert.equal(ended,1);
+ await player.play('Dos',()=>ended++,fail,s=>stages.push(s),undefined,400);
+ assert.equal(messages.length,2);assert.ok(stages.includes('prefetch-hit'));assert.equal(started,1);
+ player.stop();await new Promise(r=>window.setTimeout(r,430));assert.equal(started,1);assert.equal(ended,1);
+ }finally{dom.window.close();}
+});
