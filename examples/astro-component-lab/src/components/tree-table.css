@@ -98,7 +98,7 @@ astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-st
 
 .eco-selection-menu[hidden]{display:none!important}.eco-selection-menu{position:fixed;z-index:10001;display:flex;flex-direction:column;gap:.2rem;max-width:calc(100vw - 16px);padding:.35rem;background:var(--sl-color-bg,#fff);color:var(--sl-color-text,#0f172a);border:1px solid var(--sl-color-gray-4,#64748b);border-radius:.5rem;box-shadow:0 3px 12px #0004}.eco-selection-menu button{min-height:44px;padding:.35rem .65rem;text-align:left;background:transparent;color:inherit;border:0;cursor:pointer}.eco-selection-menu button:focus-visible,.eco-selection-menu button:hover{outline:2px solid var(--sl-color-text-accent,#1756b5);outline-offset:-2px}
 
-.eco-selection-menu{background:var(--sl-color-bg,#fff);border:2px solid #64748b;box-shadow:0 6px 20px #0006;padding:.4rem;gap:.3rem}.eco-selection-menu button[data-eco-choice="selected"]{background:#164e63;color:#fff}.eco-selection-menu button[data-eco-choice="loop"]{background:#5b347b;color:#fff}.eco-selection-menu button[data-eco-choice="selected"]::before{content:'▶ ';}.eco-selection-menu button[data-eco-choice="loop"]::before{content:'↻ ';}.eco-selection-menu button:hover,.eco-selection-menu button:focus-visible{outline:2px solid #eab308;outline-offset:-3px}.eco-selection-menu.eco-sidebar-menu{position:static;max-width:100%;margin:.25rem 0}.tree-eco-dock[data-eco-state="loading"] [data-eco-status]::before{content:'⏳ ';}.tree-eco-dock[data-eco-state="loading"] :disabled{opacity:.5;cursor:wait}.tree-eco-dock[data-eco-state="error"] [data-eco-status]{font-weight:bold}
+.eco-selection-menu{background:var(--sl-color-bg,#fff);border:2px solid #64748b;box-shadow:0 6px 20px #0006;padding:.4rem;gap:.3rem}.eco-selection-menu button[data-eco-choice="selected"]{background:#164e63;color:#fff}.eco-selection-menu button[data-eco-choice="loop"]{background:#5b347b;color:#fff}.eco-selection-menu button[data-eco-choice="selected"]::before{content:'▶ ';}.eco-selection-menu button[data-eco-choice="loop"]::before{content:'↻ ';}.eco-selection-menu button:hover,.eco-selection-menu button:focus-visible{outline:2px solid #eab308;outline-offset:-3px}.eco-selection-menu.eco-sidebar-menu{position:static;max-width:100%;margin:.25rem 0}.tree-eco-dock[data-eco-state="loading"] :disabled{opacity:.5;cursor:wait}.tree-eco-dock[data-eco-state="error"] [data-eco-status]{font-weight:bold}
 
 /* Eco: status width is independent of the current segment and the generated title is editorial. */
 .tree-eco-dock [data-eco-status]{min-inline-size:12rem;max-inline-size:100%;min-block-size:1.5em;font-variant-numeric:tabular-nums}
@@ -108,3 +108,12 @@ astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-st
 .eco-selection-menu button[data-eco-choice]{background:transparent;color:inherit}
 .eco-selection-menu button:hover:not(:focus){background:var(--sl-color-gray-6,#e2e8f0);outline:none}
 .eco-selection-menu button:focus{background:#164e63;color:#fff;outline:2px solid #eab308;outline-offset:-3px}
+
+/* Eco: fixed-size brand indicator, visible only while audio is being prepared. */
+.tree-eco-dock .eco-dock-brand{display:inline-flex;align-items:center;gap:.45rem;white-space:nowrap;flex-shrink:0}
+.tree-eco-dock .eco-load-spinner{display:inline-block;box-sizing:border-box;inline-size:1.35rem;block-size:1.35rem;flex:none;border:3px solid transparent;border-radius:50%;visibility:hidden}
+.tree-eco-dock:is([data-eco-state="loading"],[data-eco-state="seeking"]) .eco-load-spinner{visibility:visible;border-color:#d97706;border-inline-end-color:transparent;animation:eco-load-spin .8s linear infinite}
+.tree-eco-dock:is([data-eco-state="loading"],[data-eco-state="seeking"]) [data-eco-status]{font-weight:600}
+.tree-eco-dock [data-eco-status]{box-sizing:border-box;inline-size: min(15rem,100%);min-inline-size:0;min-block-size:2.5em;display:inline-flex;align-items:center;flex:none;overflow-wrap:anywhere}
+@keyframes eco-load-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.tree-eco-dock .eco-load-spinner{animation:none!important}}
