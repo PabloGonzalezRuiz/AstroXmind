@@ -1,0 +1,19 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "src/lib/eco-sidebar.mjs",
+    "src/components/navigation/Sidebar.astro"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/wiki-editor.test.mjs"
+  ],
+  "inducedFailure": "Article 56 has a visible independent title but Eco emits Tabla 1; document options occupy a separate row.",
+  "sanitizedResult": "Regression checks generated dist HTML for title contract, nested list, same-row link and menu, preserved link and no duplicate title. Execution pending.",
+  "limitations": "DOM assertions do not prove physical geometry; actual browser acceptance remains required."
+}
