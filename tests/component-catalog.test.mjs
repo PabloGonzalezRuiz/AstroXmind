@@ -707,3 +707,39 @@ test('ECO-RHYTHM-01 cancellation during residual pause preserves prefetch and pr
  player.stop();await new Promise(r=>window.setTimeout(r,430));assert.equal(started,1);assert.equal(ended,1);
  }finally{dom.window.close();}
 });
+
+test('CONFIG-01 validates registry, resolved profiles, assignments and local precedence',async()=>{
+ const {readingProfiles,readingFor,assignReading}=await import('../config/reading-runtime.mjs');
+ const {resolveProfile,resolveAssignment}=await import('../config/profile-resolver.mjs');
+ const schema=JSON.parse(read('config/schemas/reading.schema.json'));
+ const validate=new Ajv({allErrors:true}).compile(schema);
+ assert.ok(validate(readingProfiles),JSON.stringify(validate.errors));
+ const required=structuredClone(schema.properties.profiles.additionalProperties);
+ required.required=['label','voice','rhythm','silence'];
+ for(const key of ['voice','rhythm','silence'])required.properties[key].required=Object.keys(required.properties[key].properties);
+ const full=new Ajv().compile(required);
+ for(const id of Object.keys(readingProfiles.profiles))assert.ok(full(resolveProfile(readingProfiles,id)),JSON.stringify(full.errors));
+ assert.equal(resolveProfile(readingProfiles,'table-fast').voice.baseSpeed,1);
+ assert.equal(resolveProfile(readingProfiles,'table-fast').rhythm.continuationMs,0);
+ assert.throws(()=>resolveProfile({profiles:{a:{extends:'b'},b:{extends:'a'}}},'a'),/CYCLE/);
+ assert.throws(()=>resolveProfile(readingProfiles,'missing'),/UNKNOWN/);
+ const broken=structuredClone(readingProfiles);broken.profiles['table-natural'].voice.baseSpeed=-1;assert.equal(validate(broken),false);
+ const published=JSON.parse(read('config/assignments.json'));assert.equal(published.schemaVersion,1);
+ for(const [scope,map] of Object.entries(published.reading)){
+ assert.ok(['elements','documents','representations','global'].includes(scope));
+ for(const [key,id] of Object.entries(map)){assert.ok(key);assert.ok(Object.hasOwn(readingProfiles.profiles,id));}
+ }
+ const dom=new JSDOM('',{url:'https://example.test/'});try{
+ const w=dom.window,ctx={elementId:'doc#ref-xm-a',documentId:'doc',representation:'treetable'};
+ assignReading(w,'documents','doc','table-fast');assert.equal(readingFor(w,ctx).id,'table-fast');
+ assignReading(w,'elements',ctx.elementId,'table-memorization');assert.equal(readingFor(w,ctx).id,'table-memorization');
+ assert.equal(readingFor(w,{...ctx,sessionProfile:'table-natural'}).id,'table-natural');
+ assignReading(w,'elements',ctx.elementId,null);assert.equal(readingFor(w,ctx).id,'table-fast');
+ assert.equal(readingFor(w,{...ctx,documentId:'other'}).id,'table-natural');
+ assignReading(w,'global','default','table-fast');assert.equal(readingFor(w,{representation:'tree'}).id,'table-fast');
+ assert.throws(()=>assignReading(w,'elements','__proto__','table-fast'));
+ assert.throws(()=>assignReading(w,'documents','doc','missing'));
+ w.localStorage.setItem('astroxmind:reading-assignments:v1','{"documents":{"doc":"deleted"}}');
+ assert.equal(readingFor(w,ctx).id,'table-natural');
+ }finally{dom.window.close();}
+});
