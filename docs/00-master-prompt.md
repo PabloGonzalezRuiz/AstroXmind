@@ -1,5 +1,14 @@
 # Prompt maestro de continuidad
 
+## Actualización operativa · VIS-01 a VIS-04 · 2026-12-07
+
+PR #105 fusionada en `9f85f0079aaabc3db129bee28dcb141261f81648`; head validado `9e91886c21c64cb846ea12f05e3a1a18ece10348`. CI #799, Wiki Build #832, ambos OBS-GATE y laboratorio independiente success. Empaquetado Windows omitido por workflow. Pages pendiente de confirmar. Evidencia: docs/observability/evidence/eco-visual-navigation.json.
+
+VIS-01: botón de escritorio independiente del menú de cabecera y del menú móvil de Starlight, accesible con aria-expanded, estado por página, breakpoint 50rem; reapertura revela documento actual. VIS-02: cuadrícula de dos columnas para título y opciones en el árbol Eco, subárbol y menú a ancho completo. VIS-03: contención del marco, un scrollport por tabla, tabla real en ambos perfiles y ancho mínimo reducido para tbody con una sola fila. VIS-04: se conservan perfiles y plegado; pruebas de contrato no equivalen a geometría real ni a aceptación fullscreen. La captura del usuario mostró tablas plegadas según configuración del banco; no se ha demostrado una regresión de PR #104 en geometría.
+
+Orden obligatorio tras confirmar Pages: aceptación física VIS-01 (ocultar/recuperar árbol, espacio recuperado, menú móvil independiente), VIS-02 (títulos y opciones alineados, navegación y menú contextual), VIS-03 (tablas contenidas, desplazamiento horizontal cuando necesario), VIS-04 (desplegar y plegar ambas, pantalla completa y retorno sin pérdida de estado). Banco https://pablogonzalezruiz.github.io/AstroXmind/fuentes/banco-eco/. Registrar entorno y versión servida si disponible; no extrapolar. Después ECO-LOAD-SEEK y R6-MD-C, ambos aún pendientes de aceptación física. Continuar demás pruebas pendientes sin repetir casos aceptados ni KEY-03. OBS-GATE obligatorio. No cerrar TT-06.5.
+
+
 ## Actualización operativa · ECO-LOAD-SEEK / R6-MD · 2026-12-07
 
 PR #104 fusionada en `e2ce94e63e78d305f4d70bacda141ff5bd2caf25`; head validado `6b8157037b2cb5a6a8889ee37443a796f376cf59`. CI #796, Wiki Build #829, ambos OBS-GATE y laboratorio independiente success. Pages pendiente de confirmar. Estado explícito de preparación manual (seeking) y spinner junto a Eco · DaveFX, espacio reservado, animación desactivada con reduced motion, limpieza por audio-start vigente, pausa, cancelación o error. Transiciones automáticas mantienen estado reading; no garantizar ausencia de desplazamiento visual hasta prueba física. Audio instantáneo puede finalizar antes de pintar el indicador. Evidencia docs/observability/evidence/eco-load-seek.json.
