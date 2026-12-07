@@ -244,3 +244,8 @@ test('the local graph groups direct hierarchy and citations into one link per ne
  assert.equal(graph.querySelector('svg').getAttribute('aria-hidden'), 'true');
  assert.equal(graph.querySelectorAll('svg line').length, Math.min(8, targets.length));
 });
+
+import {installDesktopTreeToggle} from '../src/lib/desktop-tree-toggle.mjs';
+test('VIS-01 compiled Eco page resolves the real sidebar and preserves current document',()=>{
+ const html=readFileSync(new URL('../dist/fuentes/banco-eco/index.html',import.meta.url),'utf8');const dom=new JSDOM(html);try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});dom.window.requestAnimationFrame=fn=>fn();const button=d.querySelector('[data-desktop-tree-toggle]'),nav=d.querySelector('[data-sync-sidebar]');assert.ok(button&&nav);const current=nav.querySelector('[aria-current="page"]');const clean=installDesktopTreeToggle(d);assert.ok(clean,'compiled sidebar must resolve');const panel=d.getElementById(button.getAttribute('aria-controls'));assert.ok(panel?.contains(nav));assert.ok(!panel.contains(button));button.click();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.ok(!d.documentElement.hasAttribute('data-desktop-tree-hidden'));assert.equal(nav.querySelector('[aria-current="page"]'),current);clean();}finally{dom.window.close();}
+});
