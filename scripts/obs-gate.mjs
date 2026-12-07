@@ -1,13 +1,47 @@
 import {execFileSync} from 'node:child_process';
 import {readFileSync,statSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
+import {fromMarkdown} from 'mdast-util-from-markdown';
+import {mdxFromMarkdown} from 'mdast-util-mdx';
+import {mdxjs} from 'micromark-extension-mdxjs';
 import {diagnosticPhases,diagnosticCode} from '../src/lib/diagnostics.mjs';
 
 export const functional = p => /^(src\/|scripts\/|examples\/|\.github\/workflows\/)/.test(p) && /\.(?:[cm]?[jt]sx?|astro|mdx|css|scss|json|ya?ml|py|sh|ps1)$/.test(p) && !/(?:^|\/)tests?\//.test(p) || /^(?:package(?:-lock)?\.json|astro\.config\..+|tsconfig.*\.json)$/.test(p);
 const evidencePath = p => /^docs\/observability\/evidence\/[a-z0-9-]+\.json$/.test(p);
 const testPath = p => /^tests\/[a-zA-Z0-9_.-]+\.test\.mjs$/.test(p);
-export function validateGate(changed, read, exists) {
-  const required=changed.filter(functional), errors=[], covered=new Set(), tests=new Set();
+// Only existing editorial documents are eligible. Compare parsed executable
+// structure, not commit messages, author names or the file extension alone.
+export function editorialChange(path, before, after) {
+  if (!/^src\\/content\\/docs\\/.+\\.mdx$/.test(path) || typeof before !== 'string' || typeof after !== 'string') return false;
+  function signature(source) {
+    const normalized=source.replace(/\\r\\n/g,'\\n');
+    const fm=normalized.match(/^---\\n([\\s\\S]*?)\\n---(?:\\n|$)/);
+    if (!fm) throw Error('Missing frontmatter');
+    const metadata=fm[1].split('\\n').filter(line=>!/^# astroxmind-revision: [a-f0-9-]{36} \\| previous-blob: [a-f0-9]{40} \\| saved-at: [0-9T:.Z-]+$/.test(line)).join('\\n');
+    const ast=fromMarkdown(normalized.slice(fm[0].length),{extensions:[mdxjs()],mdastExtensions:[mdxFromMarkdown()]});
+    const executable=[];
+    function visit(node) {
+      if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push([node.type,node.value]);
+      else if (['mdxJsxFlowElement','mdxJsxTextElement'].includes(node.type)) {
+        // Only plain literal TreeTable calls can contain freely edited study text.
+        // Other components (including their slots) are compared in full.
+        const clean=value=>Array.isArray(value)?value.map(clean):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).filter(([k])=>!['position','data'].includes(k)).map(([k,v])=>[k,clean(v)])):value;
+        const attrs=node.attributes??[];
+        if(node.name!=='TreeTable'||attrs.some(a=>a.type!=='mdxJsxAttribute'||typeof a.value!=='string')) {executable.push(clean(node));return;}
+        executable.push(['open',node.type,node.name,clean(attrs)]);
+        for(const child of node.children??[])visit(child);
+        executable.push(['close',node.name]);
+        return;
+      }
+      for(const child of node.children??[])visit(child);
+    }
+    visit(ast);
+    return JSON.stringify([metadata,executable]);
+  }
+  try{return signature(before)===signature(after);}catch{return false;}
+}
+export function validateGate(changed, read, exists, readBefore = ()=>undefined) {
+  const required=changed.filter(p=>functional(p)&&!(exists(p)&&p.endsWith('.mdx')&&editorialChange(p,readBefore(p),read(p)))), errors=[], covered=new Set(), tests=new Set();
   if(!required.length)return {errors,tests:[]};
   for(const path of changed.filter(evidencePath)){
     if(!exists(path))continue;
@@ -29,7 +63,9 @@ function main(){
     if(base!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(base))throw Error('Base Git inválida');
     const changed=execFileSync('git',['diff','--name-only','--no-renames','-z',base,'HEAD','--'],{encoding:'utf8'}).split('\0').filter(Boolean);
     const exists=p=>{try{return statSync(p).isFile();}catch{return false;}};
-    const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists);
+    const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists,p=>{
+      try{return execFileSync('git',['show',base+':'+p],{encoding:'utf8',stdio:['ignore','pipe','ignore']});}catch{return undefined;}
+    });
     if(result.errors.length)throw Error(result.errors.join('\n'));
     if(result.tests.length)execFileSync(process.execPath,['--test',...result.tests],{stdio:'inherit'});
     console.log('[OBS-GATE] OK');
