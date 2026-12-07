@@ -1054,3 +1054,32 @@ test('VIS-03.3 distingue tipos semánticos sin texto adicional', async()=>{
  }
  }finally{dom.window.close();}
 });
+
+test('OBS-EDITOR-02 publication indicator persists only revision metadata and detects outdated source',async()=>{
+ const {webcrypto}=await import('node:crypto');
+ const {installPublicationIndicator,publicationDigest,publicationState}=await import('../src/lib/wiki-editor-publication.mjs');
+ const dom=new JSDOM('<div data-source-path="src/content/docs/test.mdx"><p data-publication-state></p><p data-publication-state></p></div>',{url:'https://example.test/'});
+ try{
+ const w=dom.window;Object.defineProperty(w.crypto,'subtle',{value:webcrypto.subtle});
+ const root=w.document.body.firstElementChild;
+ const old='---\ntitle: Old\n---\nOriginal';
+ const next=old+'\nChanged';
+ const commit='a'.repeat(40);
+ const indicator=installPublicationIndicator(root,old);
+ await indicator.observe(next,commit,'publishing');
+ assert.equal(indicator.state,'publishing');
+ const stored=JSON.parse(w.localStorage.getItem('astroxmind:publication:'+root.dataset.sourcePath));
+ assert.deepEqual(Object.keys(stored).sort(),['commit','digest','revision']);
+ assert.equal(stored.digest,await publicationDigest(w,next));
+ assert.equal(publicationState(await publicationDigest(w,old),stored),'outdated');
+ assert.equal(publicationState(await publicationDigest(w,next),stored),'published');
+ assert.equal(publicationState(null,stored),'unknown');
+ const reload=installPublicationIndicator(root,old);
+ await reload.observe(next,commit);
+ assert.equal(reload.state,'outdated');
+ assert.ok([...root.querySelectorAll('[data-publication-state]')].every(x=>x.dataset.publicationState==='outdated'));
+ const published=installPublicationIndicator(root,next);
+ await published.observe(next,commit);
+ assert.equal(published.state,'published');
+ }finally{dom.window.close();}
+});
