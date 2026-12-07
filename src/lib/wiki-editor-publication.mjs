@@ -48,10 +48,11 @@ export function installPublicationIndicator(root, source) {
   const key='astroxmind:publication:'+path;
   const displays=[...root.querySelectorAll('[data-publication-state]')];
   const revision=publicationRevision(source);
-  let currentDigest, saved, generation=0;
+  let currentDigest, saved, generation=0, displayGeneration=0;
   let state='unknown';
   const labels={unknown:'Estado remoto desconocido',published:'Publicación confirmada',outdated:'Página desactualizada respecto a la revisión conocida',saved:'Guardado en GitHub',publishing:'Comprobando publicación…',pending:'Publicación pendiente de confirmar',error:'Operación no confirmada'};
   function show(next){
+    displayGeneration++;
     state=next;
     for(const node of displays){
       node.dataset.publicationState=next;
@@ -65,19 +66,20 @@ export function installPublicationIndicator(root, source) {
     }catch{/* Storage optional. */}
   }
   restore();show('unknown');
-  const ready=publicationDigest(window,source).then(digest=>{currentDigest=digest;if(generation===0)show(publicationState(digest,saved));}).catch(()=>{});
+  const ready=publicationDigest(window,source).then(digest=>{currentDigest=digest;if(generation===0&&displayGeneration===1)show(publicationState(digest,saved));}).catch(()=>{});
   async function observe(remote,commit=null,next=null){
     const sequence=++generation;
     if(next)show(next);
+    const displaySequence=displayGeneration;
     try{
       const digest=await publicationDigest(window,remote);
       if(sequence!==generation)return;
       saved={digest,commit:/^[a-f0-9]{40}$/.test(commit??'')?commit:null,revision:publicationRevision(remote)};
       try{window.localStorage.setItem(key,JSON.stringify(saved));}catch{/* Storage optional. */}
       await ready;
-      if(sequence===generation)show(next??publicationState(currentDigest,saved));
-    }catch{if(sequence===generation)show('unknown');}
+      if(sequence===generation&&displaySequence===displayGeneration)show(next??publicationState(currentDigest,saved));
+    }catch{if(sequence===generation&&displaySequence===displayGeneration)show('unknown');}
   }
-  window.addEventListener('storage',event=>{if(event.key===key){generation++;saved=undefined;restore();show(publicationState(currentDigest,saved));}});
+  window.addEventListener('storage',event=>{if(event.key===key){const sequence=++generation;saved=undefined;restore();const displaySequence=displayGeneration;void ready.then(()=>{if(sequence===generation&&displaySequence===displayGeneration)show(publicationState(currentDigest,saved));});}});
   return {observe,show,get state(){return state;}};
 }
