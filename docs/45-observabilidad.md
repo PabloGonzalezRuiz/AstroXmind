@@ -83,3 +83,7 @@ Cliente sin endpoint predeterminado, consentimiento por envío y revisión exact
 ## OBS-EDITOR-01 — Separación editorial y funcional
 
 Pages #617 (78279aa) compiló correctamente pero rechazó el guardado del artículo 56 por falta de evidencia OBS. La clasificación compara el MDX existente en la base Git y HEAD mediante AST: conserva frontmatter (salvo comentario de revisión del editor), imports, expresiones y estructura de componentes; solo permite editar contenido ordinario y texto de TreeTable con atributos literales sin cambiar su firma. Nuevos archivos, eliminaciones, parseo fallido y cambios funcionales conservan la exigencia de evidencia. No desactiva build ni pruebas. Regresiones del gate y guardado MDX con GitHub simulado, incluida conservación del borrador ante conflicto. Validación CI y Pages pendiente. OBS-EDITOR-02: mostrar estado de publicación y revisión servida tanto en editor como en página; pendiente de implementación.
+
+## OBS-GATE-MANUAL-01 — Base de ejecuciones manuales
+
+CI #817 sobre d3cd5b2 superó las pruebas pero rechazó scripts/obs-gate.mjs al comparar HEAD^; CI #816 y Wiki Build #847 superaron OBS-GATE con la base íntegra de la PR. En workflow_dispatch sobre rama de desarrollo se selecciona merge-base con origin/main; en main se exige SHA explícito de un ancestro distinto de HEAD (entrada obs_base). Push y PR conservan su base. No se desactiva el gate. Validación remota pendiente. OBS-EDITOR-01 fusionado en b69678a; despliegue #618 pendiente de confirmar.
