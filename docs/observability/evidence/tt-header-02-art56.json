@@ -1,6 +1,10 @@
 {
   "files": [
-    "src/content/docs/fuentes/piloto-articulo-056.mdx"
+    "src/content/docs/fuentes/piloto-articulo-056.mdx",
+    "scripts/prepare-tt05-core.mjs",
+    "scripts/tt-native-create.mjs",
+    "scripts/prepare-art56-native.mjs",
+    "package.json"
   ],
   "phases": [
     "lectura.audio"
@@ -10,9 +14,10 @@
     "TTS_TREE_TARGET_MISSING"
   ],
   "tests": [
-    "tests/component-catalog.test.mjs"
+    "tests/component-catalog.test.mjs",
+    "tests/tt05-workspace.test.mjs"
   ],
-  "inducedFailure": "Comparación exacta de plan legible con fuente legal, exclusión de cabecera y descriptor, numeración original y plegado. Reserva de identidad documental según contrato de navigation:id.",
-  "sanitizedResult": "Regresión incorporada; pendiente CI.",
-  "limitations": "Reversibilidad XMind nativa y aceptación física pendientes; no sustituye artículo original."
+  "inducedFailure": "Comparación exacta de plan legible con fuente legal, exclusión de cabecera y descriptor, numeración original y plegado. Reserva de identidad documental según contrato de navigation:id. Identidad ausente; proyección nativa, comparación literal y reconstrucción PMD.",
+  "sanitizedResult": "Pruebas incorporadas, ejecución CI pendiente.",
+  "limitations": "Generación piloto acotada a numeración arábiga; contenedor sintético nativo; apertura y guardado Desktop pendientes. Sin generalización al corpus."
 }
