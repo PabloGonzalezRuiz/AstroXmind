@@ -1104,3 +1104,39 @@ test('OBS-EDITOR-02 late digest cannot replace newer error or observation',async
  assert.equal(JSON.parse(w.localStorage.getItem('astroxmind:publication:test')).commit,'c'.repeat(40));
  }finally{dom.window.close();}
 });
+
+test('PAGE-MODE-01 selects real rendered TreeTable profile before initialization without changing source or identities',async()=>{
+ const {resolvePageMode,pageModeKey,pageModeUrl,applyPageModeTemplates,pageProfileProps}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const route='fuentes/legislacion/000_constitucion-1978/0670-articulo-056';
+ const dom=new JSDOM(renderPage(route),{url:'https://example.test/AstroXmind/'+route+'/?mode=study#test'});
+ try{
+ const w=dom.window,d=w.document;
+ const root=d.querySelector('.sl-markdown-content');
+ const table=()=>root.querySelector('[data-page-mode-table] > astro-xmind-tree-table');
+ const source=d.querySelector('[data-wiki-editor] textarea').value;
+ const ids=()=>[...table().querySelectorAll('td[data-tree-key]')].map(e=>[e.dataset.treeKey,e.dataset.treeParent,e.id]).sort((a,b)=>a[0].localeCompare(b[0]));
+ const originalIds=ids(),originalPlan=JSON.parse(table().dataset.treeReadingPlan);
+ w.localStorage.setItem(pageModeKey,'normal');
+ assert.equal(resolvePageMode(w),'study');
+ applyPageModeTemplates(d);
+ assert.equal(table().dataset.treeProfile,'study');
+ assert.deepEqual(ids(),originalIds);
+ assert.deepEqual(JSON.parse(table().dataset.treeReadingPlan),originalPlan);
+ assert.equal(d.querySelector('[data-wiki-editor] textarea').value,source);
+ assert.equal(new URL(pageModeUrl(w,'normal')).hash,'#test');
+ dom.reconfigure({url:'https://example.test/AstroXmind/other/'});
+ assert.equal(resolvePageMode(w),'normal');
+ applyPageModeTemplates(d);
+ assert.equal(table().hasAttribute('data-tree-profile'),false);
+ assert.deepEqual(ids(),originalIds);
+ table().dataset.ready='true';
+ w.localStorage.setItem(pageModeKey,'study');
+ applyPageModeTemplates(d);
+ assert.equal(table().hasAttribute('data-tree-profile'),false);
+ w.localStorage.removeItem(pageModeKey);
+ assert.equal(resolvePageMode(w,'study'),'study');
+ assert.equal(resolvePageMode(w),null);
+ assert.deepEqual(pageProfileProps({numbering:'none',profile:'classic'},'study'),{numbering:'none',profile:'study'});
+ assert.ok(d.querySelector('[data-page-mode-select] option[value="study"]'));
+ }finally{dom.window.close();}
+});
