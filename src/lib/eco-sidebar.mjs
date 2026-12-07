@@ -12,6 +12,8 @@ export function installEcoSidebar(doc){
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
  const entries=[],generatedTitles=[];let closeMenu=()=>{};
  const tableLabel=(table,index)=>{
+  const modelTitle=table.getAttribute('data-eco-representation-title')?.trim();
+  if(modelTitle)return modelTitle;
   const explicit=table.querySelector('[data-eco-table-title],caption');
   if(explicit?.textContent.trim()&&visible(explicit))return explicit.textContent.trim();
   const native=table.getAttribute('data-eco-native-root');
@@ -39,7 +41,7 @@ export function installEcoSidebar(doc){
   }
   const open=()=>{closeMenu();doc.dispatchEvent(new doc.defaultView.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:list}}));actions.hidden=false;more.setAttribute('aria-expanded','true');if(!documentLink)button.setAttribute('aria-expanded','true');closeMenu=()=>{actions.hidden=true;more.setAttribute('aria-expanded','false');if(!documentLink)button.setAttribute('aria-expanded','false');};};
   const navigate=()=>{closeMenu();doc.dispatchEvent(new doc.defaultView.CustomEvent('astroxmind:eco-menu-open',{detail:{owner:list}}));if(!visible(target))return;target.scrollIntoView?.({block:'start',inline:'nearest',behavior:'instant'});};
-  if(!documentLink)button.setAttribute('aria-expanded','false');if(!documentLink)button.title='Ir al contenido; botón derecho para leer';if(!documentLink)button.addEventListener('click',navigate);if(!documentLink)button.addEventListener('contextmenu',event=>{event.preventDefault();open();});if(!documentLink)button.addEventListener('keydown',event=>{if(event.key==='ContextMenu'||event.shiftKey&&event.key==='F10'){event.preventDefault();event.stopPropagation();open();actions.querySelector('button').focus();}});const more=doc.createElement('button');more.type='button';more.className='eco-sidebar-more';more.textContent='⋯';more.setAttribute('aria-label','Opciones de lectura: '+label);more.setAttribute('aria-expanded','false');more.addEventListener('click',open);li.append(actions,more);if(documentLink){documentLink.after(li);}else parent.append(li);entries.push({target,receiver,button,li,mode});return li;
+  if(!documentLink)button.setAttribute('aria-expanded','false');if(!documentLink)button.title='Ir al contenido; botón derecho para leer';if(!documentLink)button.addEventListener('click',navigate);if(!documentLink)button.addEventListener('contextmenu',event=>{event.preventDefault();open();});if(!documentLink)button.addEventListener('keydown',event=>{if(event.key==='ContextMenu'||event.shiftKey&&event.key==='F10'){event.preventDefault();event.stopPropagation();open();actions.querySelector('button').focus();}});const more=doc.createElement('button');more.type='button';more.className='eco-sidebar-more';more.textContent='⋯';more.setAttribute('aria-label','Opciones de lectura: '+label);more.setAttribute('aria-expanded','false');more.addEventListener('click',open);li.append(actions,more);if(documentLink){documentLink.before(li);li.prepend(documentLink);}else parent.append(li);entries.push({target,receiver,button,li,mode});return li;
  };
  const stack=[];let count=0;
  // La jerarquía se deduce de los niveles de encabezado, no de textos repetidos.
@@ -85,5 +87,5 @@ export function installEcoSidebar(doc){
   }
  };
  doc.addEventListener('astroxmind:eco-state',listener);
- return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();list.remove();documentEntry?.remove();if(documentEntry){current.removeAttribute('data-eco-target-id');current.removeAttribute('data-eco-identity');current.removeAttribute('aria-expanded');}for(const title of generatedTitles)title.remove();};
+ return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();list.remove();if(documentEntry){documentEntry.before(current);documentEntry.remove();current.removeAttribute('data-eco-target-id');current.removeAttribute('data-eco-identity');current.removeAttribute('aria-expanded');}for(const title of generatedTitles)title.remove();};
 }
