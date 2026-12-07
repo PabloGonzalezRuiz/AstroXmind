@@ -804,3 +804,28 @@ test('TT-HEADER-02 independent article 56 preserves literal text in both profile
  if(profile==='study'){const first=cells.find(c=>c.numberingOrigin==='original'&&c.numberLabel==='1.');assert.equal(first.foldMode,'numbered');assert.ok(first.hiddenCount>0);assert.ok(first.collapsible);}
  }
 });
+
+test('VIS-LAYOUT-01 releases both sidebar variables and protects right sidebar at desktop widths',()=>{
+ const css=read('src/components/navigation/SiteTitle.astro');
+ assert.match(css,/--sl-sidebar-width:0rem !important; --sl-content-inline-start:0rem !important/);
+ assert.match(css,/\.right-sidebar-container \{ flex:0 0 clamp\(14rem,20vw,20rem\)/);
+ assert.match(css,/\.right-sidebar \{ width:100%; max-width:100%; min-width:0; overflow-wrap:normal; word-break:normal/);
+ assert.match(css,/min-width:50rem.*max-width:71\.999rem/);
+});
+test('TT-HEADER-02 pilot respects trailing conjunctions and uniform visual typography without changing reading',()=>{
+ const path='src/content/docs/fuentes/piloto-articulo-056.mdx';
+ const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);
+ for(const profile of ['classic','study']){
+ const rows=buildTreeTableRows(renderEditorMarkdown(part.markdown),{...treeProperties(part.opening),profile});
+ const cells=rows.flat(),plan=treeReadingSegments(rows);
+ assert.ok(plan.every(s=>!/^(?:y|o|e|u)\s/iu.test(s.text)));
+ assert.ok(plan.some(s=>s.text==='arbitra y'));
+ assert.ok(plan.some(s=>s.text==='unidad y'));
+ assert.ok(cells.filter(c=>c.readable).every(c=>c.resolvedClass==='PilotUniform'));
+ const doc=new JSDOM(renderTreeTableHtml(rows)).window.document;
+ assert.ok([...doc.querySelectorAll('.tree-capitalize')].some(el=>el.textContent==='arbitra y'));
+ }
+ const css=read('examples/astro-component-lab/src/components/tree-table.css');
+ assert.match(css,/\.tree-capitalize::first-letter \{ text-transform:uppercase/);
+ assert.doesNotMatch(css,/\.tree-capitalize \{[^}]*text-transform: capitalize/);
+});
