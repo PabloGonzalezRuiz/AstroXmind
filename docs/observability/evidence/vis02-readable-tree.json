@@ -1,0 +1,19 @@
+{
+  "files": [
+    "src/components/navigation/Sidebar.astro",
+    "src/components/navigation/TreeBranch.astro",
+    "src/lib/eco-sidebar.mjs"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Deep document and contextual hierarchy with long legal titles and multiple contextual menus.",
+  "sanitizedResult": "Complete labels and exclusive contextual menus remain intact; CSS contracts reduce ancestor indentation and stack options below text in narrow containers.",
+  "limitations": "DOM and CSS contract tests cannot establish actual rendered width or word wrapping. Browser acceptance required at multiple widths and depths."
+}
