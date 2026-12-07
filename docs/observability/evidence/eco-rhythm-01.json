@@ -1,0 +1,28 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-rhythm.mjs",
+    "examples/astro-component-lab/src/components/tree-table-model.ts",
+    "examples/astro-component-lab/src/components/tree-reading-core.mjs",
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/piper-player.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_SELECTION_EMPTY",
+    "TTS_TREE_UNAVAILABLE",
+    "TTS_TREE_TARGET_MISSING",
+    "TTS_PLAY_FAILED",
+    "TTS_PIPER_LOAD_FAILED",
+    "TTS_PIPER_SYNTH_FAILED",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Metadato original inválido, cancelación de transición con audio presintetizado, buffer silencioso.",
+  "sanitizedResult": "Pruebas de cadencia, PCM y cancelación incorporadas; pendiente ejecución CI. Reutiliza trazas gap y diagnósticos existentes sin texto.",
+  "limitations": "PCM sintético; no certifica fonemas DaveFX reales. Síntesis por celda aún independiente. Aceptación física pendiente."
+}
