@@ -46,3 +46,13 @@ const context = Astro.locals.documentNavigation;
 <style is:global>
 .sl-markdown-content :is(h2,h3,h4,h5,h6,astro-xmind-tree-table){scroll-margin-top:calc(var(--sl-nav-height,4rem) + var(--sl-mobile-toc-height,3rem) + 1rem)}
 </style>
+
+<style is:global>
+[data-eco-local-tree], [data-eco-local-tree] ul { list-style:none; margin-block:.2rem; }
+[data-eco-local-tree] li { display:grid; grid-template-columns:minmax(0,1fr) 2rem; align-items:start; gap:.1rem .25rem; margin-block:.15rem; }
+[data-eco-local-tree] li > button { min-width:0; width:100%; margin:0; padding:.3rem; text-align:start; white-space:normal; overflow-wrap:anywhere; color:inherit; background:transparent; border:0; border-radius:.25rem; cursor:pointer; }
+[data-eco-local-tree] li > button[data-eco-target-id] { grid-column:1; grid-row:1; }
+[data-eco-local-tree] li > button[aria-label^="Opciones de lectura:"] { grid-column:2; grid-row:1; text-align:center; }
+[data-eco-local-tree] li > :is(ul,[data-eco-sidebar-menu]) { grid-column:1 / -1; min-width:0; }
+[data-eco-local-tree] li > button:hover { background:var(--sl-color-gray-6); }
+</style>
