@@ -117,3 +117,8 @@ astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-st
 .tree-eco-dock [data-eco-status]{box-sizing:border-box;inline-size: min(15rem,100%);min-inline-size:0;min-block-size:2.5em;display:inline-flex;align-items:center;flex:none;overflow-wrap:anywhere}
 @keyframes eco-load-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.tree-eco-dock .eco-load-spinner{animation:none!important}}
+
+/* Preserve a single scrollport in either profile; a compact folded root need not force a wide table. */
+astro-xmind-tree-table .tree-table-frame { min-inline-size:0; max-inline-size:100%; }
+astro-xmind-tree-table .tree-table-scroll > table.xmind-tree-table { display:table; overflow:visible; }
+astro-xmind-tree-table .tree-table-scroll > table.xmind-tree-table:has(tbody > tr:only-child) { min-width:0; }
