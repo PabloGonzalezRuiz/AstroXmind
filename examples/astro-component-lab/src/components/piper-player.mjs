@@ -2,7 +2,7 @@ const players=new WeakMap();
 
 /** Spanish speech-only expansions. Source text and semantic plans stay unchanged. */
 export function normalizeEcoSpeech(text){
-  return text.replace(/(?<![\p{L}\p{N}_])art\.\s*(\d+)(?:\.(\d+))?(?![\p{L}\p{N}_.])/giu,(_,article,section)=>'artículo '+article+(section?', apartado '+section:''))
+  return text.replace(/(?<![\p{L}\p{N}_])art\.\s*(\d+)(?:\.(\d+))?(?![\p{L}\p{N}_]|\.(?=[\p{L}\p{N}_]))/giu,(_,article,section)=>'artículo '+article+(section?', apartado '+section:''))
     .replace(/(?<![\p{L}\p{N}_])arts\.(?=\s|$)/giu,'artículos')
     .replace(/(?<![\p{L}\p{N}_])art\.(?=\s|$)/giu,'artículo')
     .replace(/(?<![\p{L}\p{N}_.])([0-9]+(?:[,.][0-9]+)?)\s*h\b(?![\p{L}\p{N}_])/giu,(_,amount)=>Number(amount.replace(',','.'))===1?'una hora':amount+' horas');

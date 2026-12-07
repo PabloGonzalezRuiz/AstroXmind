@@ -562,3 +562,15 @@ test('KEY-03 four arrows preserve playing and paused state in Markdown and TreeT
   }finally{dom.window.close();}
  }
 });
+
+
+test('NORM-01 expands legal references before terminal punctuation without consuming it',()=>{
+ for(const [input,expected] of [
+ ['Art. 28.2.','artículo 28, apartado 2.'],['art. 55.','artículo 55.'],
+ ['Art. 28.2,','artículo 28, apartado 2,'],['Art. 28.2;','artículo 28, apartado 2;'],
+ ['(Art. 28.2)','(artículo 28, apartado 2)'],['Art. 28.2.3','artículo 28.2.3'],
+ ['art. 55abc','artículo 55abc'],['smart. 55.','smart. 55.'],
+ ['Antes: art. 55, arts. 17 y 18; Art. 28.2.','Antes: artículo 55, artículos 17 y 18; artículo 28, apartado 2.'],
+ ['Plazo de 72 h.','Plazo de 72 horas.'],['Plazo de 24h.','Plazo de 24 horas.'],['1 h.','una hora.']
+ ])assert.equal(normalizeEcoSpeech(input),expected);
+});
