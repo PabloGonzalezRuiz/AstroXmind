@@ -1,5 +1,22 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## Actualización operativa · Eco PR #100 · 2026-12-07
+
+PR #100 fusionada en `be5cc850abcc1b5847fa9592ddac1e8ff61f1186`, head validado `712883217374c311a6d850648a93feb2370aae66`. CI #782, Wiki Build #815, ambos OBS-GATE y laboratorio independiente: success. Pages pendiente de confirmar antes de abrir pruebas físicas.
+
+Revalidación anterior PR #99 (Pages #598): seis criterios de TT-06.5.15 marcados OK; criterio de ambos formatos marcado FAIL por persistencia del salto de párrafo Markdown (#93 comentario 7467322620). Separar navegación del menú de salto R6-MD; no declarar aceptación completa sin evidencia física. La selección residual es hipótesis, no causa confirmada en Chrome. R6-MD permite selección anterior sin cambios entre pointerdown y click sólo para Markdown y elige primer segmento activo de bloque repetido; mantiene alcance del plan, no amplía selección. KEY-01 Espacio pausa/reanuda tras desbloqueo; KEY-02 Escape cancela sesión activa; menú abierto, controles, edición, modificadores y repetición tienen prioridad/exclusión. NORM-01 normaliza art., arts., referencias como Art. 28.2 y horas (72 H, 24h, 1 h) en capa de síntesis Piper, no fuente ni plan; no garantiza pronunciación numérica hasta prueba física. UI-01 foco único con borde amarillo, hover neutro. Evidencia docs/observability/evidence/tt065-eco-parity-normalization.json. No extrapolar a dispositivos ni a lectura entre documentos.
+
+### Banco de revalidación PR #100 (Windows Chrome, pendiente de Pages)
+
+- R6-MD-A: abrir Markdown Artículo 159 (fuentes/legislacion/000_constitucion-1978/1830-articulo-159/), recarga Ctrl+F5, Leer documento, esperar audio, clic en párrafo posterior y anterior. Comprobar audio y resaltado correctos, sin solapamiento, continuidad posterior. Repetir con selección residual y arrastre nuevo (no debe saltar al seleccionar); comprobar durante síntesis y pausa. En selección/bucle no ampliar plan. Probar también en Art. 143 original del defecto si está localizado; no inventar URL. Mixto: comprobar salto prosa-celda-prosa en fixture publicado, o BLOQUEADO si no existe fixture verificable.
+- KEY-01: en Markdown y TreeTable iniciar lectura de documento/tabla, pulsar Espacio fuera de controles, comprobar pausa sin desplazamiento de página, reanudar desde inicio del segmento, sin doble audio. Repetir tras salto en pausa. Verificar no interceptar edición, controles o menú.
+- KEY-02: en ambos formatos pulsar Escape durante lectura y pausa, comprobar detención de audio, limpieza de resaltado/dock y restauración de plegado; Escape con menú abierto cierra sólo menú, después Escape cancela lectura si sigue activa y foco no está en control excluido.
+- NORM-01: en Markdown Artículo 55 comprobar art. y referencias (Art. 28.2 si está presente), en fixture publicado comprobar 72 h/H, 24h, 1 h, arts. 17 y 18; texto visible intacto. Si no existen muestras, preparar fixture sintético sin alterar legislación. Verificar pronunciación real DaveFX, no sólo cadenas de prueba.
+- UI-01 / TT-06.5.15: seleccionar texto en T y M, primer elemento enfocado, Enter directo; mover ratón sobre otra opción sin confundir foco y hover; Tab/Mayús+Tab y Enter, Escape, conservar selección. Regresión R4.1 sobre controles. No repetir casos 04–14 ya aceptados salvo regresión observada.
+
+Banco W 11/40 OK, 5 parciales, 24 restantes incluido 15 FAIL pendiente de revalidación. Registrar cada resultado con dispositivo, navegador, SHA servido si disponible, observación y evidencia sanitizada en #93. Mantener TT-06.5 y #93 abiertos; después de aceptación seguir 17 (16 táctil). OBS-GATE obligatorio.
+
+
 ## Actualización operativa · TT-06.5.15 / R6-MD · 2026-12-07
 
 PR #99 fusionada: `74a354e0775525938e72075d44b33b48506698fd`. Head validado `5e9829095ae2b2eccd88d44ad720571cbb87187c`. CI #779 y Wiki Build #812 success, ambos OBS-GATE success y laboratorio independiente success. Publicación de main pendiente de confirmar.
