@@ -432,3 +432,6 @@ El prototipo `d87deba` es histórico. El editor vigente guarda directamente medi
 ## Continuidad TT-05 · 2026-12-06 (16:55 CET)
 
 TT-05 arábiga: núcleo cdd25c0, integración 8b5fc53; según sesión, CI, Wiki Build y Pages superados. Comparación del banco original y editado reportó 27 nodos, 5 originales, 6 editoriales, dos cambios PATATA, sin duplicación ni alteración jerárquica. Aceptación visual Desktop y otros formatos aún pendientes.
+
+## TT-HEADER-02 / TT-NATIVE-CREATE-01 · 2026-12-08
+PR #119 integrada en main `54c7ea64a0dc3a7cc8b93cabd7eee2b72620e6ad`; CI #850 y Build #880 satisfactorios, Pages #627 build+deploy y OBS-GATE satisfactorios; auditoría AST-003.5 #40 completada (no certifica ausencia de vulnerabilidades ni cumplimiento legal). Producción: 348/348 pruebas de build, 67/67 en OBS-GATE, cero fallos; generación ZIP con 31 topics (30 celdas y contenedor), reimportación con núcleo cdd25c0, fidelidad literal y reconstrucción binaria sin cambios verificadas. Rutas: `/fuentes/piloto-articulo-056/?mode=normal`, `?mode=study`, `/generated/pilotos/articulo-056.xmind`. Pendiente verificación HTTP independiente y aceptación física wiki/Desktop, guardado y reimportación del archivo guardado; no certificar conservación visual ni marcadores tras Desktop hasta cotejo. Artículo original intacto. No generalizar corpus, no repetir KEY-03 ni cerrar TT-06.5.
