@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/lib/eco-sidebar.mjs",
+    "src/components/navigation/Sidebar.astro"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Independent table heading was replaced by Tabla 1, and whole-document reading duplicated the current navigation entry.",
+  "sanitizedResult": "DOM regression assertions cover independent heading, legacy class, explicit header, whole document reading and navigation identity; remote execution pending.",
+  "limitations": "DOM tests do not establish browser geometry, physical audio or actual Pages publication."
+}
