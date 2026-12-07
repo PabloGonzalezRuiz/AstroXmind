@@ -12,16 +12,16 @@ const testPath = p => /^tests\/[a-zA-Z0-9_.-]+\.test\.mjs$/.test(p);
 // Only existing editorial documents are eligible. Compare parsed executable
 // structure, not commit messages, author names or the file extension alone.
 export function editorialChange(path, before, after) {
-  if (!/^src\\/content\\/docs\\/.+\\.mdx$/.test(path) || typeof before !== 'string' || typeof after !== 'string') return false;
+  if (!/^src\/content\/docs\/.+\.mdx$/.test(path) || typeof before !== 'string' || typeof after !== 'string') return false;
   function signature(source) {
-    const normalized=source.replace(/\\r\\n/g,'\\n');
-    const fm=normalized.match(/^---\\n([\\s\\S]*?)\\n---(?:\\n|$)/);
+    const normalized=source.replace(/\r\n/g,'\n');
+    const fm=normalized.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
     if (!fm) throw Error('Missing frontmatter');
-    const metadata=fm[1].split('\\n').filter(line=>!/^# astroxmind-revision: [a-f0-9-]{36} \\| previous-blob: [a-f0-9]{40} \\| saved-at: [0-9T:.Z-]+$/.test(line)).join('\\n');
+    const metadata=fm[1].split('\n').filter(line=>!/^# astroxmind-revision: [a-f0-9-]{36} \| previous-blob: [a-f0-9]{40} \| saved-at: [0-9T:.Z-]+$/.test(line)).join('\n');
     const ast=fromMarkdown(normalized.slice(fm[0].length),{extensions:[mdxjs()],mdastExtensions:[mdxFromMarkdown()]});
     const executable=[];
     const clean=value=>Array.isArray(value)?value.map(clean):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).filter(([k])=>!['position','data'].includes(k)).map(([k,v])=>[k,clean(v)])):value;
-    const safeUrl=value=>typeof value==='string' && !/^[\\s\\u0000-\\u0020]*[a-z][a-z0-9+.-]*:/i.test(value.replace(/[\\u0000-\\u0020]/g,'')) || /^(https?:|mailto:)/i.test(value??'');
+    const safeUrl=value=>typeof value==='string' && !/^[\s\u0000-\u0020]*[a-z][a-z0-9+.-]*:/i.test(value.replace(/[\u0000-\u0020]/g,'')) || /^(https?:|mailto:)/i.test(value??'');
     function visit(node, context = []) {
       if (['link','image','definition'].includes(node.type) && !safeUrl(node.url)) throw Error('Unsupported URL');
       if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push(['context',context]);
