@@ -8,7 +8,7 @@ import { installEditorKeys } from './wiki-editor-keys.mjs';
 import { installEditorContext } from './wiki-editor-context.mjs';
 import { createComponentTransactionHistory } from './wiki-editor-transform.mjs';
 import { installOpeningInspector } from './wiki-editor-inspector.mjs';
-import { waitForPublication } from './wiki-editor-publication.mjs';
+import { waitForPublication, installPublicationIndicator } from './wiki-editor-publication.mjs';
 
 export function renderEditorMarkdown(markdown) {
   return micromark(markdown, { extensions: [gfm()], htmlExtensions: [gfmHtml()] });
@@ -75,8 +75,10 @@ export function installWikiEditor(root) {
     if (dialog === workspace) { window.clearTimeout(timer); preview.replaceChildren(); }
     menu.querySelector('summary').focus();
   }
+  const indicator = practice ? null : installPublicationIndicator(root, input.defaultValue);
   let publication;
-  const session = practice ? { isDirty: () => input.value !== input.defaultValue, isBusy: () => false } : installGitHubPageEditor(root, { input, render, onSaved(confirmation, url, source, commit) {
+  const session = practice ? { isDirty: () => input.value !== input.defaultValue, isBusy: () => false } : installGitHubPageEditor(root, { input, render, onRemote: (source,commit)=>indicator?.observe(source,commit), onFailure: ()=>indicator?.show('error'), onSaved(confirmation, url, source, commit) {
+    void indicator.observe(source,commit,'publishing');
     const notice = root.querySelector('[data-page-save-status]');
     const link = root.ownerDocument.createElement('a');
     link.href = url;
@@ -97,6 +99,7 @@ export function installWikiEditor(root) {
     publication = controller;
     void waitForPublication(window, { path: root.dataset.sourcePath, source, commit, signal: controller.signal }).then(published => {
       if (controller.signal.aborted) return;
+      indicator.show(published?'outdated':'pending');
       if (published && !workspace.hasAttribute('open') && !session.isDirty()) {
         state.textContent = 'Cambios publicados. Actualizando página…';
         window.location.replace(revisionUrl.href);
@@ -116,6 +119,7 @@ export function installWikiEditor(root) {
   root.querySelector('[data-editor-open]')?.addEventListener('click', () => {
     if (publication && !publication.signal.aborted) {
       publication.abort();
+      indicator?.show('pending');
       const notice = root.querySelector('[data-page-save-status] span');
       if (notice) notice.textContent = 'Comprobación de publicación pausada al volver a editar. Puedes actualizar manualmente.';
     }

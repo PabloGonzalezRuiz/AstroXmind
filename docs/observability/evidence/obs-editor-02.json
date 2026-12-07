@@ -1,0 +1,20 @@
+{
+  "files": [
+    "src/lib/wiki-editor-publication.mjs",
+    "src/lib/wiki-editor.mjs",
+    "src/lib/wiki-editor-pat.mjs",
+    "src/components/WikiEditor.astro"
+  ],
+  "phases": [
+    "editor.github"
+  ],
+  "codes": [
+    "GITHUB_CONFLICT"
+  ],
+  "tests": [
+    "tests/wiki-editor.test.mjs"
+  ],
+  "inducedFailure": "Documento guardado distinto del HTML servido; recarga pierde aviso de publicación.",
+  "sanitizedResult": "Prueba compara digest, persistencia de metadatos y estados duplicados de interfaz. Ejecución CI pendiente.",
+  "limitations": "Sin comprobación remota automática para visitantes sin conexión GitHub; última revisión conocida no equivale a HEAD actual. Geometría y ciclo real pendientes."
+}
