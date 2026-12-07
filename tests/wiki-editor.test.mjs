@@ -1083,3 +1083,24 @@ test('OBS-EDITOR-02 publication indicator persists only revision metadata and de
  assert.equal(published.state,'published');
  }finally{dom.window.close();}
 });
+
+test('OBS-EDITOR-02 late digest cannot replace newer error or observation',async()=>{
+ const {installPublicationIndicator}=await import('../src/lib/wiki-editor-publication.mjs');
+ const dom=new JSDOM('<div data-source-path="test"><p data-publication-state></p></div>',{url:'https://example.test/'});
+ try{
+ const w=dom.window,queue=[];
+ Object.defineProperty(w.crypto,'subtle',{value:{digest:()=>new Promise(resolve=>queue.push(resolve))}});
+ const indicator=installPublicationIndicator(w.document.body.firstElementChild,'served');
+ const finish=(i,n)=>queue[i](new Uint8Array(32).fill(n).buffer);
+ const first=indicator.observe('first','a'.repeat(40),'publishing');
+ indicator.show('error');
+ finish(0,0);finish(1,1);await first;
+ assert.equal(indicator.state,'error');
+ const second=indicator.observe('second','b'.repeat(40),'publishing');
+ const third=indicator.observe('third','c'.repeat(40),'publishing');
+ finish(3,3);await third;indicator.show('pending');
+ finish(2,2);await second;
+ assert.equal(indicator.state,'pending');
+ assert.equal(JSON.parse(w.localStorage.getItem('astroxmind:publication:test')).commit,'c'.repeat(40));
+ }finally{dom.window.close();}
+});
