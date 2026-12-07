@@ -1,4 +1,5 @@
 import {ecoTargetIdentity} from '../../examples/astro-component-lab/src/components/eco-target-identity.mjs';
+import {ecoRepresentationCatalog,ecoRepresentationKind,attachEcoRepresentationIcon} from './eco-representation-catalog.mjs';
 /** Índice contextual de lectura de la página abierta, sin navegación ni audio automático. */
 export function installEcoSidebar(doc){
  const sidebar=doc.querySelector('[data-sync-sidebar]'),current=sidebar?.querySelector('a[aria-current="page"]');
@@ -7,10 +8,11 @@ export function installEcoSidebar(doc){
  if(!root||root.closest('[data-reading-scope]'))return;
  const markdown=root.closest('eco-markdown-reader');
  const visible=el=>{for(let n=el;n;n=n.parentElement){const s=doc.defaultView.getComputedStyle(n);if(n.hidden||n.getAttribute('aria-hidden')==='true'||s.display==='none'||s.visibility==='hidden')return false;}return el.isConnected;};
- const targets=[...root.querySelectorAll('h2,h3,h4,h5,h6,astro-xmind-tree-table')].filter(el=>visible(el)&&!el.closest('details,[hidden],[data-reading-ignore]')&&(!el.closest('astro-xmind-tree-table')||el.matches('astro-xmind-tree-table')));
+ const representationSelector=Object.entries(ecoRepresentationCatalog).filter(([kind])=>kind!=='markdown').map(([,entry])=>entry.selector).join(',');
+ const targets=[...root.querySelectorAll('h2,h3,h4,h5,h6,'+representationSelector)].filter(el=>visible(el)&&!el.closest('details,[hidden],[data-reading-ignore]')&&(!el.closest(representationSelector)||el.matches(representationSelector)));
  if(!targets.length&&!markdown)return;
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
- const entries=[],generatedTitles=[];let closeMenu=()=>{};
+ const entries=[],generatedTitles=[],iconCleanups=[];let closeMenu=()=>{};
  const tableLabel=(table,index)=>{
   const modelTitle=table.getAttribute('data-eco-representation-title')?.trim();
   if(modelTitle)return modelTitle;
@@ -33,8 +35,8 @@ export function installEcoSidebar(doc){
  const outside=e=>{if(!e.target.closest?.('[data-eco-sidebar-menu]'))closeMenu();};
  const escape=e=>{if(e.key==='Escape')closeMenu();};
  const other=e=>{if(e.detail?.owner!==list)closeMenu();};
- const add=(label,target,mode,receiver,parent=list,documentLink=null)=>{
-  const li=documentLink?doc.createElement('div'):doc.createElement('li'),button=documentLink??doc.createElement('button');if(!documentLink){button.type='button';button.textContent=label;button.title='Opciones de lectura';}const identity=ecoTargetIdentity(root,target);button.dataset.ecoTargetId=identity.id;button.dataset.ecoIdentity=identity.persistent?'anchor':'local';if(!documentLink)li.append(button);else li.dataset.ecoDocumentActions='';
+ const add=(label,target,mode,receiver,parent=list,documentLink=null,kind=null)=>{
+  const li=documentLink?doc.createElement('div'):doc.createElement('li'),button=documentLink??doc.createElement('button');if(!documentLink){button.type='button';button.textContent=label;button.title='Opciones de lectura';}if(kind)iconCleanups.push(attachEcoRepresentationIcon(doc,button,kind));const identity=ecoTargetIdentity(root,target);button.dataset.ecoTargetId=identity.id;button.dataset.ecoIdentity=identity.persistent?'anchor':'local';if(!documentLink)li.append(button);else li.dataset.ecoDocumentActions='';
   const actions=doc.createElement('div');actions.hidden=true;actions.dataset.ecoSidebarMenu='';actions.className='eco-selection-menu eco-sidebar-menu';
   for(const [text,repeat] of [['Leer',false],['Leer en bucle',true]]){
    const action=doc.createElement('button');action.type='button';action.textContent=text;action.dataset.ecoChoice=repeat?'loop':'selected';action.addEventListener('click',()=>{closeMenu();if(!visible(target))return;receiver.dispatchEvent(new doc.defaultView.CustomEvent('astroxmind:eco-read',{detail:{mode,target,repeat}}));});actions.append(action);
@@ -45,17 +47,19 @@ export function installEcoSidebar(doc){
  };
  const stack=[];let count=0;
  // La jerarquía se deduce de los niveles de encabezado, no de textos repetidos.
- const documentEntry=markdown?add(current.textContent.trim(),root,'all',root,list,current):null;
+ const documentEntry=markdown?add(current.textContent.trim(),root,'all',root,list,current,'markdown'):null;
  for(const target of targets){
-  const isTable=target.matches('astro-xmind-tree-table');
-  if(!isTable&&!markdown)continue;
-  const level=isTable?7:Number(target.tagName.slice(1));
-  if(!isTable)while(stack.length&&stack.at(-1).level>=level)stack.pop();
+  const kind=ecoRepresentationKind(target);
+  const isTable=kind==='treetable';
+  const isRepresentation=Boolean(kind);
+  if(!isRepresentation&&!markdown)continue;
+  const level=isRepresentation?7:Number(target.tagName.slice(1));
+  if(!isRepresentation)while(stack.length&&stack.at(-1).level>=level)stack.pop();
   let parent=list;
   if(stack.length){const li=stack.at(-1).li;parent=li.querySelector(':scope > ul');if(!parent){parent=doc.createElement('ul');li.append(parent);}}
-  const label=isTable?tableLabel(target,++count):target.textContent.trim();
-  const li=add(label,target,isTable?'all':'section',isTable?target:root,parent);
-  if(!isTable)stack.push({level,li});
+  const label=isTable?tableLabel(target,++count):isRepresentation?(target.getAttribute('data-eco-representation-title')?.trim()||target.getAttribute('aria-label')?.trim()||ecoRepresentationCatalog[kind].label):target.textContent.trim();
+  const li=add(label,target,isTable?'all':'section',isTable?target:root,parent,null,kind);
+  if(!isRepresentation)stack.push({level,li});
  }
  if(!list.children.length&&!documentEntry)return;
  (documentEntry??current).after(list);
@@ -87,5 +91,5 @@ export function installEcoSidebar(doc){
   }
  };
  doc.addEventListener('astroxmind:eco-state',listener);
- return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();list.remove();if(documentEntry){documentEntry.before(current);documentEntry.remove();current.removeAttribute('data-eco-target-id');current.removeAttribute('data-eco-identity');current.removeAttribute('aria-expanded');}for(const title of generatedTitles)title.remove();};
+ return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();for(const cleanup of iconCleanups)cleanup?.();list.remove();if(documentEntry){documentEntry.before(current);documentEntry.remove();current.removeAttribute('data-eco-target-id');current.removeAttribute('data-eco-identity');current.removeAttribute('aria-expanded');}for(const title of generatedTitles)title.remove();};
 }
