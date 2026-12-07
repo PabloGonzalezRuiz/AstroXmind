@@ -1,5 +1,24 @@
 # Prompt maestro de continuidad
 
+## Regla obligatoria de generación de artículos TreeTable · TT-HEADER-02
+
+La primera fila es exclusivamente el título identificativo del artículo, como nodo independiente de primer nivel, sin hijos. Los apartados principales y el contenido de primer nivel son nodos hermanos del título, nunca descendientes suyos. Mantener intacta la jerarquía relativa de los descendientes de cada apartado. No introducir una raíz artificial que englobe título y contenido. Marcar el título explícitamente como cabecera no legible por TTS: [role=heading; readable=false; numbering=none]. Conservar el texto legal literal separado de la elaboración de estudio.
+
+Ejemplo PMD:
+
+```markdown
+- **Art. 56: FIGURA DEL REY Y FUNCIONES** [role=heading; readable=false; numbering=none]
+- **1. Naturaleza y Funciones Esenciales**
+  - El Rey es el
+    - Jefe del Estado.
+  - El Rey simboliza la:
+    - **Unidad**
+    - **Permanencia**
+```
+
+Antes de entregar cualquier artículo, comprobar que el título no tiene descendientes, que los apartados principales comparten su nivel, que no se ha perdido contenido y que la primera fila se representa como cabecera de ancho completo. Aplicar también a la normalización de artículos ya generados, conservando identidades, propiedades y reversibilidad. El soporte del motor para esta estructura y su validación quedan pendientes en PR #110; no confundir regla de generación con implementación verificada.
+
+
 ## Actualización operativa · VIS-02 legibilidad · 2026-12-07
 
 VIS-02 FAIL físico comunicado por Pablo en artículo 55: títulos contextuales partidos en fragmentos de pocas letras (incidencia #93 comentario 7490282339). PR #108 fusionada en `37ff1758de184f907bc1084a2de96b7bf52f4a46`; head validado `159a4cd173f88ee89a47b58079c7ab7f72766da1`. CI #808, Wiki Build #841, ambos OBS-GATE y laboratorio independiente success. Logs confirman PASS de VIS-02/03/04 y de VIS-02 contextual hierarchy preserves complete labels and adapts options to available width. Pages pendiente de confirmar.
