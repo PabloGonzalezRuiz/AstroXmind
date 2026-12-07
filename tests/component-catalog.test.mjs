@@ -609,7 +609,7 @@ test('VIS-01 desktop tree can be hidden and recovered without affecting mobile m
 });
 test('VIS-02/03/04 preserve compact sidebar rows and single table scrollport in both profiles',()=>{
  const css=read('examples/astro-component-lab/src/components/tree-table.css'),sidebar=read('src/components/navigation/Sidebar.astro'),title=read('src/components/navigation/SiteTitle.astro');
- assert.match(sidebar,/grid-template-columns:minmax\(0,1fr\) 2rem/);assert.match(sidebar,/grid-column:2; grid-row:1/);assert.match(title,/@media \(min-width:50rem\)/);
+ assert.match(sidebar,/grid-template-columns:minmax\(0,1fr\) auto/);assert.match(sidebar,/grid-column:2; grid-row:1/);assert.match(title,/@media \(min-width:50rem\)/);
  assert.match(css,/\.tree-table-scroll > table\.xmind-tree-table \{ display:table; overflow:visible/);
  assert.match(css,/tbody > tr:only-child\) \{ min-width:0/);
  for(const profile of ['study','classic']){
@@ -639,4 +639,10 @@ test('KEY-01 Space on focused fold controls pauses without native activation or 
  assert.equal(space(d.querySelector('input')),false);
  dock.querySelector('[data-eco-stop]').click();assert.equal(folded,true);assert.equal(restored,1);assert.equal(space(root.querySelector('.tree-toggle')),false);assert.equal(foldClicks,1);clean();
  }finally{dom.window.close();}
+});
+
+test('VIS-02 contextual hierarchy preserves complete labels and adapts options to available width',()=>{
+ const dom=new JSDOM('<nav data-sync-sidebar><ul><li><ul><li><ul><li><a aria-current="page">Artículo 55</a></li></ul></li></ul></li></ul></nav><eco-markdown-reader><article class="sl-markdown-content"><h2>Documento de ensayo</h2><h3>Subapartado</h3><h4>Art. 55: SUSPENSIÓN DE LOS DERECHOS</h4><h5>Nivel cuatro</h5><h6>Nivel cinco</h6></article></eco-markdown-reader>');
+ try{const d=dom.window.document;const clean=installEcoSidebar(d);const list=d.querySelector('[data-eco-local-tree]'),buttons=[...list.querySelectorAll('[data-eco-target-id]')];assert.equal(buttons.length,6);assert.ok(buttons.some(b=>b.textContent==='Art. 55: SUSPENSIÓN DE LOS DERECHOS'));assert.equal(list.querySelectorAll('.eco-sidebar-more').length,6);for(const button of buttons){const more=button.parentElement.querySelector(':scope > .eco-sidebar-more');assert.ok(more);more.click();assert.equal(list.querySelectorAll('[data-eco-sidebar-menu]:not([hidden])').length,1);}clean();}finally{dom.window.close();}
+ const css=read('src/components/navigation/Sidebar.astro');assert.match(css,/ul:has\(\[data-eco-local-tree\]\).*padding-inline-start:\.25rem/);assert.match(css,/word-break:normal; overflow-wrap:normal/);assert.match(css,/@container \(max-width:14rem\)/);assert.match(css,/grid-column:1; grid-row:2; justify-self:end/);assert.match(read('src/components/navigation/TreeBranch.astro'),/padding-inline-start: \.5rem/);
 });
