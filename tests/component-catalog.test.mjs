@@ -657,10 +657,10 @@ test('TT-HEADER-01 article heading spans the table, is excluded from reading and
  const label='Artículo 55 — Suspensión de los derechos y libertades';
  assert.ok(source.includes(label+'** [role=heading; readable=false; numbering=none]'));
  assert.ok(source.includes('numberingLayout="separate"'));
- const model=buildTreeTableRows('<ul><li>'+label+' [role=heading; readable=false; numbering=none]<ul><li>Texto de ensayo<ul><li>Detalle de ensayo</li></ul></li></ul></li></ul>',{numbering:'none',numberingLayout:'separate',collapsible:'true'});
+ const model=buildTreeTableRows('<ul><li>'+label+' [role=heading; readable=false; numbering=none]</li><li>Texto de ensayo<ul><li>Detalle de ensayo</li></ul></li></ul>',{numbering:'none',numberingLayout:'separate',collapsible:'true'});
  const dom=new JSDOM('<nav data-sync-sidebar><ul><li><a aria-current="page">Artículo 55</a></li></ul></nav><eco-markdown-reader><article class="sl-markdown-content">'+renderTreeTableHtml(model)+'</article></eco-markdown-reader>');
  try{const d=dom.window.document;const header=d.querySelector('tbody > tr:first-child > td[data-tree-header="true"]');
- assert.ok(header);assert.equal(header.getAttribute('data-tree-readable'),'false');assert.equal(header.colSpan,2);
+ assert.ok(header);assert.equal(header.getAttribute('data-tree-readable'),'false');assert.equal(header.colSpan,2);assert.equal(header.getAttribute('data-tree-parent'),'');assert.equal(header.querySelector('.tree-toggle'),null);assert.equal(d.querySelector('tbody > tr:nth-child(2) > td').getAttribute('data-tree-parent'),'');
  assert.ok(!JSON.stringify(treeReadingSegments(model)).includes(label));
  const clean=installEcoSidebar(d);assert.ok([...d.querySelectorAll('[data-eco-target-id]')].some(b=>b.textContent===label));clean();
  }finally{dom.window.close();}
