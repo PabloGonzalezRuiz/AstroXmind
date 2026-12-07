@@ -4,7 +4,14 @@
     "examples/astro-component-lab/src/components/tree-table-model.ts",
     "examples/astro-component-lab/src/components/tree-reading-core.mjs",
     "examples/astro-component-lab/src/components/eco-reading.mjs",
-    "examples/astro-component-lab/src/components/piper-player.mjs"
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "config/profiles/reading.json",
+    "config/schemas/reading.schema.json",
+    "config/assignments.json",
+    "config/profile-resolver.mjs",
+    "config/reading-runtime.mjs",
+    "scripts/piper-worker.js",
+    "scripts/obs-gate.mjs"
   ],
   "phases": [
     "lectura.audio"
@@ -22,7 +29,7 @@
   "tests": [
     "tests/component-catalog.test.mjs"
   ],
-  "inducedFailure": "Metadato original inválido, cancelación de transición con audio presintetizado, buffer silencioso.",
-  "sanitizedResult": "Pruebas de cadencia, PCM y cancelación incorporadas; pendiente ejecución CI. Reutiliza trazas gap y diagnósticos existentes sin texto.",
-  "limitations": "PCM sintético; no certifica fonemas DaveFX reales. Síntesis por celda aún independiente. Aceptación física pendiente."
+  "inducedFailure": "Metadato original inválido, cancelación de transición con audio presintetizado, buffer silencioso. Perfiles incompletos, herencia circular, velocidad inválida y asignación local obsoleta.",
+  "sanitizedResult": "Pruebas de cadencia, PCM y cancelación incorporadas; pendiente ejecución CI. Reutiliza trazas gap y diagnósticos existentes sin texto. Validación Ajv y persistencia local en pruebas de catálogo; pendientes CI.",
+  "limitations": "PCM sintético; no certifica fonemas DaveFX reales. Síntesis por celda aún independiente. Aceptación física pendiente. Edición visual de parámetros y publicación desde wiki pendientes; sólo modelo DaveFX."
 }
