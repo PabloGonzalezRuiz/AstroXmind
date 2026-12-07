@@ -1,5 +1,14 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## Actualización operativa · VIS-02 legibilidad · 2026-12-07
+
+VIS-02 FAIL físico comunicado por Pablo en artículo 55: títulos contextuales partidos en fragmentos de pocas letras (incidencia #93 comentario 7490282339). PR #108 fusionada en `37ff1758de184f907bc1084a2de96b7bf52f4a46`; head validado `159a4cd173f88ee89a47b58079c7ab7f72766da1`. CI #808, Wiki Build #841, ambos OBS-GATE y laboratorio independiente success. Logs confirman PASS de VIS-02/03/04 y de VIS-02 contextual hierarchy preserves complete labels and adapts options to available width. Pages pendiente de confirmar.
+
+Se reduce sangría de ancestros y del árbol general, preservan palabras completas en Eco (overflow-wrap:normal), opciones con selector propio y ancho reducido, adaptación por container query a panel de hasta 14rem (opciones debajo del título); jerarquía, identidad y acciones se conservan. Evidencia docs/observability/evidence/vis02-readable-tree.json. Pruebas DOM y contratos CSS no acreditan geometría visual ni desbordamiento de palabras largas. Repetir VIS-02 tras Pages en artículo 55 https://pablogonzalezruiz.github.io/AstroXmind/fuentes/legislacion/000_constitucion-1978/0650-articulo-055/ y banco Eco https://pablogonzalezruiz.github.io/AstroXmind/fuentes/banco-eco/, distintos anchos de panel y profundidades: títulos legibles sin cortes arbitrarios, sin desbordamiento, sangría contenida, opciones accesibles, navegación y menú exclusivos, resaltado correcto. No cerrar hasta aceptación física. VIS-01 sigue pendiente de repetir tras PR #106, VIS-03/04, ECO-LOAD-SEEK y R6-MD-C pendientes.
+
+KEY-01 TreeTable Windows Chrome OK físico tras PR #107 y Pages #615, ocho criterios superados, sin observaciones (#93 comentario 7490251421). Pages #615/#616, Build #839/#840 y CI #807 confirmados success; CI #806 cancelado. KEY-01 Markdown pendiente; no extrapolar ni repetir KEY-03. Continuar KEY-02, NORM-01, UI-01 conforme banco. OBS-GATE obligatorio. No cerrar TT-06.5.
+
+
 ## Actualización operativa · KEY-01 plegado y Espacio · 2026-12-07
 
 KEY-01 FAIL físico comunicado por Pablo: al pulsar Espacio durante lectura de TreeTable inicialmente plegada, la tabla se pliega y vuelve a abrir repetidamente; captura Eco en pausa y nodo resaltado. Incidencia #93 comentario 7489920042. Versión servida no confirmada. PR #107 fusionada en `f26d3049c038977d83f6bcd1fea3b7d650ab43fc`; head validado `66a87444fe38960efd3490750c7d3b08e27c4fc0`. CI #805, Wiki Build #838, ambos OBS-GATE y laboratorio independiente success. Log confirma PASS de KEY-01 Space on focused fold controls pauses without native activation or autorepeat. Pages pendiente de confirmar.
