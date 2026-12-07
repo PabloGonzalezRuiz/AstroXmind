@@ -669,3 +669,22 @@ test('VIS-03 independent semantic table titles suppress duplicate fallback label
  try{const d=dom.window.document;const cleanup=installEcoSidebar(d);assert.equal(d.querySelector('[data-eco-local-tree] [data-eco-target-id]').textContent,'Título real');assert.equal(d.querySelector('[data-eco-table-title]'),null);cleanup();}finally{dom.window.close();}
  }
 });
+
+test('TT-HEADER-02 independent article 56 preserves literal text in both profiles and numbered folding',()=>{
+ const path='src/content/docs/fuentes/piloto-articulo-056.mdx';
+ const source=read(path);
+ const original=read('src/content/docs/fuentes/legislacion/000_constitucion-1978/0670-articulo-056.mdx');
+ const legal=s=>s.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0].trim().replace(/\s+/g,' ');
+ assert.equal(legal(source),legal(original));
+ const part=splitEditorMdx(source,path).parts.find(p=>p.tree);assert.ok(part);
+ for(const profile of ['classic','study']){
+ const rows=buildTreeTableRows(renderEditorMarkdown(part.markdown),{...treeProperties(part.opening),profile});
+ const cells=rows.flat(),plan=treeReadingSegments(rows);
+ assert.equal(plan.map(s=>s.text).join(' ').replace(/\s+/g,' '),legal(original));
+ const header=cells.find(c=>c.role==='heading');assert.ok(header);assert.equal(header.parent,'');assert.equal(header.readable,false);assert.ok(!cells.some(c=>c.parent===header.key));
+ assert.deepEqual(cells.filter(c=>c.numberingOrigin==='original'&&c.numberLabel).map(c=>c.numberLabel),['1.','2.','3.']);
+ assert.ok(cells.some(c=>c.role==='descriptor'&&!c.readable));
+ assert.ok(cells.some(c=>c.numberingOrigin==='editorial'&&c.numberLabel));
+ if(profile==='study'){const first=cells.find(c=>c.numberingOrigin==='original'&&c.numberLabel==='1.');assert.equal(first.foldMode,'numbered');assert.ok(first.hiddenCount>0);assert.ok(first.collapsible);}
+ }
+});
