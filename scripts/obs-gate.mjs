@@ -6,7 +6,7 @@ import {mdxFromMarkdown} from 'mdast-util-mdx';
 import {mdxjs} from 'micromark-extension-mdxjs';
 import {diagnosticPhases,diagnosticCode} from '../src/lib/diagnostics.mjs';
 
-export const functional = p => /^(src\/|scripts\/|examples\/|\.github\/workflows\/)/.test(p) && /\.(?:[cm]?[jt]sx?|astro|mdx|css|scss|json|ya?ml|py|sh|ps1)$/.test(p) && !/(?:^|\/)tests?\//.test(p) || /^(?:package(?:-lock)?\.json|astro\.config\..+|tsconfig.*\.json)$/.test(p);
+export const functional = p => /^(src\/|scripts\/|examples\/|config\/|\.github\/workflows\/)/.test(p) && /\.(?:[cm]?[jt]sx?|astro|mdx|css|scss|json|ya?ml|py|sh|ps1)$/.test(p) && !/(?:^|\/)tests?\//.test(p) || /^(?:package(?:-lock)?\.json|astro\.config\..+|tsconfig.*\.json)$/.test(p);
 const evidencePath = p => /^docs\/observability\/evidence\/[a-z0-9-]+\.json$/.test(p);
 const testPath = p => /^tests\/[a-zA-Z0-9_.-]+\.test\.mjs$/.test(p);
 // Only existing editorial documents are eligible. Compare parsed executable
