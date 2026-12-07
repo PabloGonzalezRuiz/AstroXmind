@@ -66,9 +66,14 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
 @media (min-width:50rem) {
   .desktop-tree-toggle:not([hidden]) { display:inline-grid !important; place-items:center; flex:none; width:2.5rem; height:2.5rem; border:1px solid var(--sl-color-gray-5); border-radius:.35rem; background:transparent; color:var(--sl-color-text); cursor:pointer; }
   .desktop-tree-toggle:hover,.desktop-tree-toggle:focus-visible { background:var(--sl-color-accent-low); }
-  html[data-desktop-tree-hidden] { --sl-sidebar-width:0rem !important; }
-  html[data-desktop-tree-hidden] .main-frame { padding-inline-start:0 !important; }
+  html[data-desktop-tree-hidden] { --sl-sidebar-width:0rem !important; --sl-content-inline-start:0rem !important; }
+  html[data-desktop-tree-hidden] .main-frame { padding-inline-start:0 !important; margin-inline-start:0 !important; width:100%; min-width:0; }
+  html[data-desktop-tree-hidden] .main-pane { min-width:0; }
+  html[data-desktop-tree-hidden] .right-sidebar-container { flex:0 0 clamp(14rem,20vw,20rem); width:clamp(14rem,20vw,20rem); min-width:14rem; }
+  html[data-desktop-tree-hidden] .right-sidebar { width:100%; max-width:100%; min-width:0; overflow-wrap:normal; word-break:normal; }
+  html[data-desktop-tree-hidden] .right-sidebar :is(a,h2,h3) { overflow-wrap:normal; word-break:normal; }
   html[data-desktop-tree-hidden] [data-desktop-tree-panel] { display:none !important; }
 }
+@media (min-width:50rem) and (max-width:71.999rem) { html[data-desktop-tree-hidden] .right-sidebar-container { display:none !important; } }
 @media print { .desktop-tree-toggle { display:none !important; } }
 </style>
