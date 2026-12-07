@@ -945,3 +945,6 @@ Reanudar en Work desde cdd25c0 (núcleo) y 8b5fc53 (integración), verificar HEA
 ## VIS-03.2 / VIS-03.3 · 2026-12-07
 
 Pages #620, main d73843b: Pablo acepta visualmente título real de tabla, anidamiento y opciones en la captura del artículo 56. No constituye prueba exhaustiva de TTS ni otros dispositivos. VIS-03.3 añade catálogo semántico de iconos propios inspirados en XMind: Tabla árbol, Tabla matriz, Árbol y Markdown. Validar CI, OBS-GATE, Pages y geometría física. Siguientes OBS-EDITOR-02, PAGE-MODE-01 y piloto TT-HEADER-02. No repetir KEY-03 ni cerrar TT-06.5.
+
+## PAGE-MODE-01 · 2026-12-07
+OBS-EDITOR-02 main 29da1d8, CI #830, Build #860, Pages #622 correctos; pendiente aceptación física. PAGE-MODE-01 introduce selector Automático/Normal/Estudio, URL mode > preferencia local > perfil de documento declarativo > perfil componente > clásico. TreeTable genera variantes inertes con el mismo motor y selecciona antes de inicialización; editor reutiliza resolución. Cambio mediante recarga, no escribe PMD ni GitHub; TTS activo se interrumpe. Verificar identidad, plan de lectura, navegación, tamaño de HTML, pruebas físicas y OBS-GATE. Matrix/Tree quedan para adaptación futura. No repetir KEY-03 ni cerrar TT-06.5. Después piloto TT-HEADER-02.
