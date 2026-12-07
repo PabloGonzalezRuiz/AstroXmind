@@ -28,6 +28,7 @@ const context = Astro.locals.documentNavigation;
     }
   };
   requestAnimationFrame(revealCurrentDocument);
+  document.addEventListener('astroxmind:desktop-tree-revealed',()=>requestAnimationFrame(revealCurrentDocument));
   document.addEventListener('click', event => {
     if ((event.target as Element | null)?.closest('starlight-menu-button, [aria-controls="starlight__sidebar"]')) requestAnimationFrame(revealCurrentDocument);
   });
