@@ -617,3 +617,7 @@ test('VIS-02/03/04 preserve compact sidebar rows and single table scrollport in 
  const cells=buildTreeTableRows(html,{profile,collapsible:true}).flat();assert.equal(cells[0].folded,true);assert.equal(cells[0].hiddenCount,2);
  }
 });
+
+test('VIS-01 resolves sidebar pane even when its ID differs from Starlight fallback',()=>{
+ const dom=new JSDOM('<button data-desktop-tree-toggle></button><aside class="sidebar-pane" id="actual-pane"><nav data-sync-sidebar><a aria-current="page">Current</a></nav></aside><main class="main-frame"></main>');try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});dom.window.requestAnimationFrame=fn=>fn();const clean=installDesktopTreeToggle(d),button=d.querySelector('button');assert.equal(button.getAttribute('aria-controls'),'actual-pane');assert.ok(d.querySelector('aside').hasAttribute('data-desktop-tree-panel'));button.click();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.ok(!d.documentElement.hasAttribute('data-desktop-tree-hidden'));assert.equal(d.querySelector('[aria-current="page"]').textContent,'Current');clean();}finally{dom.window.close();}
+});
