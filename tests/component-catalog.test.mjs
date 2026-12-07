@@ -765,3 +765,23 @@ test('CONFIG-01 dynamic profile changes reuse cadence-only prefetch and invalida
  p.stop();
  }finally{dom.window.close();}
 });
+
+test('CONFIG-01 mixed reading resolves stable table identity without leaking profile to prose',async()=>{
+ const {installMarkdownReading}=await import('../examples/astro-component-lab/src/components/markdown-reading.mjs');
+ const {ecoTargetIdentity}=await import('../examples/astro-component-lab/src/components/eco-target-identity.mjs');
+ const {assignReading}=await import('../config/reading-runtime.mjs');
+ const dom=new JSDOM('<main data-eco-document-id="Doc"><div class="sl-markdown-content"><p>Antes</p><astro-xmind-tree-table data-eco-native-root="ref-xm-a"></astro-xmind-tree-table><p>Después</p></div><div id="frame"></div></main>',{url:'https://example.test/'});try{
+ const w=dom.window,d=w.document,root=d.querySelector('.sl-markdown-content'),table=root.querySelector('astro-xmind-tree-table'),frame=d.querySelector('#frame'),calls=[];let profile;
+ table.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'0',text:'Tabla',treeParent:'',originalEnumeration:false}]));
+ const cell=d.createElement('span');table.append(cell);table.captureReadingState=()=>null;table.restoreReadingState=()=>{};table.setReadingTarget=()=>{};table.revealNode=()=>cell;
+ const identity=ecoTargetIdentity(root,table);assert.deepEqual(identity,{id:'Doc#ref-xm-a',persistent:true});
+ root.prepend(d.createElement('h2'));assert.deepEqual(ecoTargetIdentity(root,table),identity);
+ const clone=table.cloneNode(true);root.append(clone);assert.equal(ecoTargetIdentity(root,table).persistent,false);clone.remove();
+ assignReading(w,'elements',identity.id,'table-fast');
+ const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},setProfile(p){profile=p;},play(text,end){calls.push({text,end,speed:profile.voice.baseSpeed});}});
+ frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();
+ assert.equal(calls[0].text,'Antes');assert.equal(calls[0].speed,.8);
+ calls[0].end();assert.equal(calls[1].text,'Tabla');assert.equal(calls[1].speed,1);
+ calls[1].end();assert.equal(calls[2].text,'Después');assert.equal(calls[2].speed,.8);cleanup();
+ }finally{dom.window.close();}
+});
