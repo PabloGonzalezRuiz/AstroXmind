@@ -32,7 +32,7 @@ export function stampPageRevision(source, previousBlob, revision, date) {
   return header.replace(/^---\r?\n/, opening => opening + `# astroxmind-revision: ${revision} | previous-blob: ${previousBlob} | saved-at: ${date}\n`) + source.slice(match[0].length);
 }
 
-export function installGitHubPageEditor(root, { input, render, onSaved }) {
+export function installGitHubPageEditor(root, { input, render, onSaved, onRemote, onFailure }) {
   const window = root.ownerDocument.defaultView;
   const path = root.dataset.sourcePath;
   if (!path?.startsWith('src/content/docs/') || !/\.mdx?$/.test(path) || /[\\\u0000-\u001f]/.test(path) || path.split('/').some(part => !part || part === '.' || part === '..')) throw Error('Ruta de documento no válida.');
@@ -97,7 +97,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
     busy = true;
     controls();
     try { await action(); }
-    catch (error) { reportFailure(window,"editor.github",error); message(error.message || 'No se pudo completar la operación.', 'error'); badge('⚠ Operación no confirmada', 'error'); }
+    catch (error) { onFailure?.(); reportFailure(window,"editor.github",error); message(error.message || 'No se pudo completar la operación.', 'error'); badge('⚠ Operación no confirmada', 'error'); }
     finally { busy = false; controls(); }
   }
   async function open() {
@@ -130,6 +130,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
         if (snapshot.ok) {
           const file = await snapshot.json();
           if (file.sha === sha && file.encoding === 'base64' && decode(window, file.content).replace(/\r\n/g, '\n') === markdown) {
+            void onRemote?.(markdown,latest.sha);
             markerValid = true;
             result.href = `https://github.com/${repository}/commit/${latest.sha}`;
             result.hidden = false;
@@ -139,6 +140,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
           }
         }
       }
+      void onRemote?.(markdown,latest?.sha);
       markerValid = history.ok ? false : undefined;
       message('Contenido actualizado desde GitHub. ' + (sourceMarker ? 'La marca no corresponde al último commit; se actualizará al guardar cambios.' : 'Documento sin marca de revisión; se añadirá al guardar cambios.') + ' Archivo: ' + sha.slice(0, 7), 'success');
       badge(markdown !== publishedSource ? 'GitHub tiene una revisión distinta de la publicación' : markerValid === false ? 'Contenido actualizado · marca pendiente' : 'Contenido actualizado · commit no comprobado', 'idle');
@@ -156,6 +158,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
         sha = undefined;
         throw Error('El documento ya no está sincronizado. Recupera la revisión de GitHub.');
       }
+      void onRemote?.(baseline);
       message('✓ Sincronizado con el repositorio. No hay cambios nuevos.', 'success');
       badge(baseline === publishedSource ? '✓ Sincronizado con el repositorio' : 'GitHub actualizado; publicación pendiente', baseline === publishedSource ? 'success' : 'idle');
       return;
@@ -187,6 +190,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved }) {
     result.hidden = false;
     const confirmation = `✓ Guardado confirmado en GitHub a las ${new Date().toLocaleTimeString('es-ES')}. Commit: ${data.commit.sha}. La publicación se actualizará cuando termine GitHub Actions.`;
     message(confirmation, 'success');
+    if (input.value !== markdown) void onRemote?.(markdown,data.commit.sha);
     if (input.value === markdown) onSaved(confirmation, result.href, markdown, data.commit.sha);
   }));
   watchToken(window, next => {
