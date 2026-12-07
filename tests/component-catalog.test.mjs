@@ -593,3 +593,27 @@ test('ECO-LOAD-SEEK manual navigation exposes preparation without flashing on au
  }finally{dom.window.close();}
  const css=read('examples/astro-component-lab/src/components/tree-table.css');assert.match(css,/eco-load-spinner[^}]*visibility:hidden/);assert.match(css,/@keyframes eco-load-spin/);assert.match(css,/prefers-reduced-motion:reduce/);
 });
+
+import {installDesktopTreeToggle} from '../src/lib/desktop-tree-toggle.mjs';
+test('VIS-01 desktop tree can be hidden and recovered without affecting mobile menu',()=>{
+ const dom=new JSDOM('<button data-desktop-tree-toggle></button><aside id="starlight__sidebar"></aside><button id="mobile" aria-expanded="false"></button>');
+ try{
+ const w=dom.window,d=w.document;let listener;const media={matches:true,addEventListener(_,fn){listener=fn;},removeEventListener(){listener=null;}};
+ w.matchMedia=()=>media;w.requestAnimationFrame=fn=>{fn();return 1;};
+ const clean=installDesktopTreeToggle(d),button=d.querySelector('[data-desktop-tree-toggle]');let reveals=0;d.addEventListener('astroxmind:desktop-tree-revealed',()=>reveals++);
+ button.click();assert.equal(button.getAttribute('aria-expanded'),'false');assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));
+ media.matches=false;listener();assert.equal(button.getAttribute('aria-expanded'),'true');assert.ok(!d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.equal(d.querySelector('#mobile').getAttribute('aria-expanded'),'false');
+ media.matches=true;listener();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.equal(reveals,1);assert.equal(button.title,'Ocultar árbol lateral');clean();
+ d.querySelector('aside').remove();installDesktopTreeToggle(d);assert.equal(button.hidden,true);
+ }finally{dom.window.close();}
+});
+test('VIS-02/03/04 preserve compact sidebar rows and single table scrollport in both profiles',()=>{
+ const css=read('examples/astro-component-lab/src/components/tree-table.css'),sidebar=read('src/components/navigation/Sidebar.astro'),title=read('src/components/navigation/SiteTitle.astro');
+ assert.match(sidebar,/grid-template-columns:minmax\(0,1fr\) 2rem/);assert.match(sidebar,/grid-column:2; grid-row:1/);assert.match(title,/@media \(min-width:50rem\)/);
+ assert.match(css,/\.tree-table-scroll > table\.xmind-tree-table \{ display:table; overflow:visible/);
+ assert.match(css,/tbody > tr:only-child\) \{ min-width:0/);
+ for(const profile of ['study','classic']){
+ const html='<ul><li>Raíz [folded=true; foldMode=branch]<ul><li>Uno</li><li>Dos</li></ul></li></ul>';
+ const cells=buildTreeTableRows(html,{profile,collapsible:true}).flat();assert.equal(cells[0].folded,true);assert.equal(cells[0].hiddenCount,2);
+ }
+});
