@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/content/docs/fuentes/piloto-articulo-056.mdx"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID",
+    "TTS_TREE_TARGET_MISSING"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Comparación exacta de plan legible con fuente legal, exclusión de cabecera y descriptor, numeración original y plegado.",
+  "sanitizedResult": "Regresión incorporada; pendiente CI.",
+  "limitations": "Reversibilidad XMind nativa y aceptación física pendientes; no sustituye artículo original."
+}
