@@ -65,7 +65,8 @@ astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.tree-numb
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td.tree-number-cell[data-tree-number-origin="editorial"] { background: #202020; color: #fff; }
 astro-xmind-tree-table[data-tree-profile="study"] .tree-number { font-weight: 600; }
 .tree-uppercase { text-transform: uppercase; }
-.tree-capitalize { text-transform: capitalize; }
+.tree-capitalize { display:inline-block; text-transform:none; }
+.tree-capitalize::first-letter { text-transform:uppercase; }
 astro-xmind-tree-table[data-tree-profile="study"] [data-tree-role="descriptor"] .tree-label { font-weight: 650; }
 .tree-cell-content { position: relative; }
 .tree-cell-content:has(> .tree-toggle:not([hidden])) { padding-top: 1.25rem; }
@@ -122,3 +123,16 @@ astro-xmind-tree-table[data-tree-floating="true"] .tree-sticky { margin-block-st
 astro-xmind-tree-table .tree-table-frame { min-inline-size:0; max-inline-size:100%; }
 astro-xmind-tree-table .tree-table-scroll > table.xmind-tree-table { display:table; overflow:visible; }
 astro-xmind-tree-table .tree-table-scroll > table.xmind-tree-table:has(tbody > tr:only-child) { min-width:0; }
+
+/* Pilot uniform typography: retain semantic emphasis and descriptive exceptions. */
+.xmind-tree-table td[data-tree-class="PilotUniform"] { font-family:inherit; font-size:1rem; font-weight:400; font-style:normal; }
+.xmind-tree-table td[data-tree-class="PilotUniform"][data-tree-readable="true"] { line-height:1.5; }
+.xmind-tree-table td[data-tree-class="PilotUniform"][data-tree-readable="false"] .tree-label { font-weight:650; }
+.xmind-tree-table td[data-tree-class="PilotUniform"].nivel-0 { background:#1e293b;color:#fff; }
+.xmind-tree-table td[data-tree-class="PilotUniform"].nivel-1 { background:#e2e8f0;color:#0f172a; }
+.xmind-tree-table td[data-tree-class="PilotUniform"].nivel-2 { background:#f8fafc;color:#0f172a; }
+.xmind-tree-table td[data-tree-class="PilotUniform"].nivel-3 { background:#fff;color:#0f172a; }
+astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"] { background:#303e50;color:#f0f3f7; }
+astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-0 { background:#536274; }
+astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-1 { background:#46566a; }
+astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-2 { background:#39495c; }
