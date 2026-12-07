@@ -16,8 +16,8 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
 </li>
 <style>
   li { list-style: none; margin-block: .25rem; }
-  ul { padding-inline-start: .85rem; margin-inline-start: .4rem; border-inline-start: 1px solid var(--sl-color-hairline); }
-  a { display: block; padding: .3rem .5rem; border-radius: .25rem; text-decoration: none; color: var(--sl-color-gray-2); overflow-wrap: anywhere; }
+  ul { padding-inline-start: .5rem; margin-inline-start: .1rem; border-inline-start: 1px solid var(--sl-color-hairline); }
+  a { display: block; padding: .3rem .5rem; border-radius: .25rem; text-decoration: none; color: var(--sl-color-gray-2); word-break: normal; overflow-wrap: break-word; hyphens: none; }
   a:hover { background: var(--sl-color-gray-6); color: var(--sl-color-white); }
   a[aria-current] { background: var(--sl-color-text-accent); color: var(--sl-color-text-invert); font-weight: 600; }
   a:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 2px; }
