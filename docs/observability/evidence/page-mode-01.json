@@ -4,7 +4,9 @@
     "examples/astro-component-lab/src/components/TreeTable.astro",
     "examples/astro-component-lab/src/components/tree-table-client.ts",
     "src/components/WikiEditor.astro",
-    "src/lib/wiki-editor-mdx.mjs"
+    "src/lib/wiki-editor-mdx.mjs",
+    "src/components/navigation/Sidebar.astro",
+    "src/components/navigation/EcoMarkdownReader.astro"
   ],
   "phases": [
     "navigation.scroll"
@@ -15,7 +17,7 @@
   "tests": [
     "tests/wiki-editor.test.mjs"
   ],
-  "inducedFailure": "Perfil URL en conflicto con preferencia persistida; reconstrucción después de inicializar controles; cambio de identidad o plan TTS.",
-  "sanitizedResult": "Regresión HTML real verifica precedencia, variantes, identidades, plan TTS, fuente y protección de instancia inicializada; CI pendiente.",
+  "inducedFailure": "Perfil URL en conflicto con preferencia persistida; reconstrucción después de inicializar controles; cambio de identidad o plan TTS.; el orden independiente de módulos puede dejar referencias Eco a una tabla sustituida.",
+  "sanitizedResult": "Regresión HTML real verifica precedencia, variantes, identidades, plan TTS, fuente y protección de instancia inicializada; CI pendiente. Se añade inicialización idempotente y conservación de anclas anotadas.",
   "limitations": "Recarga completa al cambiar perfil; no conserva sesión TTS activa. Variantes HTML inertes aumentan tamaño de página. Perfil de documento requiere atributo declarativo; Matrix y Tree sin adaptación visual aún. Prueba física pendiente."
 }
