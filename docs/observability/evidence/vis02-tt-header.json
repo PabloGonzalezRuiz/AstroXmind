@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/components/navigation/Sidebar.astro",
+    "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Deep contextual tree with narrow effective container; a single unnumbered article heading excluded from reading.",
+  "sanitizedResult": "Regression assertions added; execution pending. Legal text prefix unchanged in source comparison.",
+  "limitations": "No actual browser geometry, runtime TTS, roundtrip or CI result established. Pages unconfirmed."
+}
