@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
+import {createNativeTreeTable} from './tt-native-create.mjs';
+const path='src/content/docs/fuentes/piloto-articulo-056.mdx';
+const source=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+const core=await import(new URL('../public/'+tt05CoreAsset,import.meta.url));
+const result=createNativeTreeTable(core,source,path,'doc-000230');
+const legal=source.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0].trim().replace(/\s+/g,' ');
+if(result.reading!==legal)throw Error('TT_NATIVE_CREATE_LITERAL');
+const folder=new URL('../public/generated/pilotos/',import.meta.url);
+mkdirSync(folder,{recursive:true});
+writeFileSync(new URL('articulo-056.xmind',folder),result.bytes);
+console.info('[TT-NATIVE-CREATE] validated native archive; topics='+result.projection.topics.length);
