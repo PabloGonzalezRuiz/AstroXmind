@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/lib/desktop-tree-toggle.mjs",
+    "src/components/navigation/SiteTitle.astro"
+  ],
+  "phases": [
+    "navigation.scroll"
+  ],
+  "codes": [
+    "BOOTSTRAP_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Alternative sidebar ID and missing target are covered in DOM regressions.",
+  "sanitizedResult": "The actual navigation ancestor is marked as controlled panel; missing target leaves control hidden; no document content is logged.",
+  "limitations": "Compiled HTML integration is additionally exercised by Wiki Build in navigation-rendered.test.mjs; OBS-GATE executes source-level regression before compilation. Browser layout and physical acceptance remain pending."
+}

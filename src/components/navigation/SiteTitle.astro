@@ -62,12 +62,13 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
 </style>
 
 <style is:global>
-.desktop-tree-toggle { display:none; }
+.desktop-tree-toggle, .desktop-tree-toggle[hidden] { display:none !important; }
 @media (min-width:50rem) {
-  .desktop-tree-toggle { display:inline-grid; place-items:center; flex:none; width:2.5rem; height:2.5rem; border:1px solid var(--sl-color-gray-5); border-radius:.35rem; background:transparent; color:var(--sl-color-text); cursor:pointer; }
+  .desktop-tree-toggle:not([hidden]) { display:inline-grid !important; place-items:center; flex:none; width:2.5rem; height:2.5rem; border:1px solid var(--sl-color-gray-5); border-radius:.35rem; background:transparent; color:var(--sl-color-text); cursor:pointer; }
   .desktop-tree-toggle:hover,.desktop-tree-toggle:focus-visible { background:var(--sl-color-accent-low); }
-  html[data-desktop-tree-hidden] { --sl-sidebar-width:0rem; }
-  html[data-desktop-tree-hidden] #starlight__sidebar { display:none !important; }
+  html[data-desktop-tree-hidden] { --sl-sidebar-width:0rem !important; }
+  html[data-desktop-tree-hidden] .main-frame { padding-inline-start:0 !important; }
+  html[data-desktop-tree-hidden] [data-desktop-tree-panel] { display:none !important; }
 }
 @media print { .desktop-tree-toggle { display:none !important; } }
 </style>
