@@ -18,7 +18,8 @@ export function resolveProfile(registry,id=registry.defaultProfile,visited=new S
 }
 // Runtime choices use stable element/document identities, never DOM row numbers.
 export function resolveAssignment(registry,{elementId,documentId,representation,sessionProfile,globalProfile,localAssignments={},assignments={}}={}){
- const candidates=[sessionProfile,localAssignments.elements?.[elementId],assignments.elements?.[elementId],localAssignments.documents?.[documentId],assignments.documents?.[documentId],localAssignments.representations?.[representation],assignments.representations?.[representation],globalProfile,registry.defaultProfile];
+ const own=(map,key)=>typeof key==='string'&&map&&Object.hasOwn(map,key)?map[key]:undefined;
+ const candidates=[sessionProfile,own(localAssignments.elements,elementId),own(assignments.elements,elementId),own(localAssignments.documents,documentId),own(assignments.documents,documentId),own(localAssignments.representations,representation),own(assignments.representations,representation),globalProfile,assignments.global?.default,registry.defaultProfile];
  const id=candidates.find(value=>typeof value==='string'&&value.length);
  return {id,settings:resolveProfile(registry,id)};
 }
