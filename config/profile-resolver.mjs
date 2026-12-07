@@ -1,0 +1,24 @@
+const object=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
+function merge(base,override){
+ const result={...base};
+ for(const [key,value] of Object.entries(override)){
+  if(['__proto__','constructor','prototype'].includes(key))throw Error('CONFIG_INVALID_KEY');
+  if(key==='extends')continue;
+  result[key]=object(value)?merge(object(base[key])?base[key]:{},value):value;
+ }
+ return result;
+}
+export function resolveProfile(registry,id=registry.defaultProfile,visited=new Set()){
+ if(!Object.hasOwn(registry.profiles,id))throw Error('CONFIG_UNKNOWN_PROFILE: '+id);
+ if(visited.has(id))throw Error('CONFIG_PROFILE_CYCLE: '+id);
+ const entry=registry.profiles[id];
+ if(!object(entry))throw Error('CONFIG_INVALID_PROFILE');
+ const ancestors=new Set(visited).add(id);
+ return merge(entry.extends?resolveProfile(registry,entry.extends,ancestors):{},entry);
+}
+// Runtime choices use stable element/document identities, never DOM row numbers.
+export function resolveAssignment(registry,{elementId,documentId,representation,sessionProfile,localAssignments={},assignments={}}={}){
+ const candidates=[sessionProfile,localAssignments.elements?.[elementId],assignments.elements?.[elementId],localAssignments.documents?.[documentId],assignments.documents?.[documentId],localAssignments.representations?.[representation],assignments.representations?.[representation],registry.defaultProfile];
+ const id=candidates.find(value=>typeof value==='string'&&value.length);
+ return {id,settings:resolveProfile(registry,id)};
+}
