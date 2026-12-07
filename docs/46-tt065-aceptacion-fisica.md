@@ -1,5 +1,12 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## Actualización operativa · VIS-01 corrección · 2026-12-07
+
+VIS-01 FAIL físico Windows Chrome tras PR #105 (incidencia #93 comentario 7489724541): botón visible, otros cinco criterios no superados; captura muestra árbol izquierdo oculto, espacio no recuperado y TOC derecho colapsado horizontalmente. No atribuir una causa única confirmada. PR #106 fusionada en `4ee97738524b9b7da30ac7f6d187e8abf4d54b56`; head validado `b6d2f0b3784387b42752d2488329734ce8b983dd`. CI #802 y Wiki Build #835 success; ambos OBS-GATE y laboratorio independiente success. Log Build confirma literalmente PASS de regresión sobre HTML compilado del banco Eco y resolución de ID alternativo. Pages pendiente de confirmar.
+
+Se resuelve panel real mediante ancestro de [data-sync-sidebar], se marca panel controlado y actualiza aria-controls; si falta panel, botón oculto. CSS intenta liberar ancho y padding del marco principal; conservar aislamiento móvil. La geometría real del TOC derecho y la distribución de columnas no quedan demostradas por JSDOM; comprobar explícitamente en navegador. Evidencia docs/observability/evidence/vis01-real-sidebar.json. Después de Pages repetir VIS-01 seis criterios más TOC derecho legible y sin columna estrecha; no cerrar si falla. Luego VIS-02/03/04, ECO-LOAD-SEEK, R6-MD-C. Banco https://pablogonzalezruiz.github.io/AstroXmind/fuentes/banco-eco/. OBS-GATE obligatorio. No repetir KEY-03 ni pruebas aceptadas sin motivo.
+
+
 ## Actualización operativa · VIS-01 a VIS-04 · 2026-12-07
 
 PR #105 fusionada en `9f85f0079aaabc3db129bee28dcb141261f81648`; head validado `9e91886c21c64cb846ea12f05e3a1a18ece10348`. CI #799, Wiki Build #832, ambos OBS-GATE y laboratorio independiente success. Empaquetado Windows omitido por workflow. Pages pendiente de confirmar. Evidencia: docs/observability/evidence/eco-visual-navigation.json.
