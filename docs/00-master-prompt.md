@@ -2,6 +2,11 @@
 
 ## Regla obligatoria de generación de artículos TreeTable · TT-HEADER-02
 
+### Ampliación de alcance — perfil integral de estudio
+
+Decisión del usuario (2026-12-07): aprovechar la normalización de todos los artículos constitucionales elaborados para aplicar conjuntamente las reglas vigentes de estilo TreeTable, no solo desanidar el título. Usar profile="study", numberingLayout="separate", numeración estructural nativa con procedencia explícita cuando corresponda, sin leer numeración editorial por TTS y conservando la literal; distinguir descriptores no legibles (role=descriptor) y cabecera hermana no legible. Aplicar patrones de segmentación lingüística, enumeraciones coordinadas y/o, sujeto/predicado y complementos según documentación de estilo y ejemplos aprobados; no inventar separaciones ni numeraciones del original. Preservar el texto BOE literal y distinguir síntesis editorial. Aplicar reglas vigentes de flotabilidad, plegado de enumeraciones, mayúsculas visuales, alto contraste y orden de lectura; comprobar identidad, reversibilidad XMind-PMD-Wiki, Eco y OBS-GATE. Auditar los 68 MDX elaborados y los restantes artículos sin elaboración; no generar contenido faltante sin cotejar fuentes. Los 37 ya desanidados requieren también revisión integral, no basta su migración estructural. Mantener edición manual del artículo 56. Antes de transformación masiva, recuperar documentación específica del estilo y validar un piloto de artículo completo contra el patrón aprobado del 159; registrar diferencias y pruebas. No cerrar TT-06.5 ni repetir KEY-03.
+
+
 La primera fila es exclusivamente el título identificativo del artículo, como nodo independiente de primer nivel, sin hijos. Los apartados principales y el contenido de primer nivel son nodos hermanos del título, nunca descendientes suyos. Mantener intacta la jerarquía relativa de los descendientes de cada apartado. No introducir una raíz artificial que englobe título y contenido. Marcar el título explícitamente como cabecera no legible por TTS: [role=heading; readable=false; numbering=none]. Conservar el texto legal literal separado de la elaboración de estudio.
 
 Ejemplo PMD:
