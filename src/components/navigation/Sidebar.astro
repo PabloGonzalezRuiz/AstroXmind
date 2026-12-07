@@ -71,7 +71,9 @@ const context = Astro.locals.documentNavigation;
 <style is:global>
 [data-sync-sidebar] :is(a,button)[data-eco-active] { outline:2px solid var(--sl-color-text-accent); outline-offset:1px; }
 [data-sync-sidebar] :is(a,button)[data-eco-active="paused"] { outline-style:dashed; }
-[data-sync-sidebar] [data-eco-document-actions] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; min-inline-size:0; margin-block:.1rem; }
+[data-sync-sidebar] [data-eco-document-actions] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; min-inline-size:0; margin-block:.1rem; gap:.15rem; }
+[data-sync-sidebar] [data-eco-document-actions] > a { grid-column:1; grid-row:1; min-inline-size:0; overflow-wrap:normal; }
+[data-sync-sidebar] li > [data-eco-local-tree] { padding-inline-start:.35rem; border-inline-start:1px solid var(--sl-color-hairline); }
 [data-sync-sidebar] [data-eco-document-actions] > .eco-sidebar-more { grid-column:2; grid-row:1; min-inline-size:1.75rem; min-block-size:1.75rem; background:transparent; color:inherit; border:0; cursor:pointer; }
 [data-sync-sidebar] [data-eco-document-actions] > [data-eco-sidebar-menu] { grid-column:1 / -1; grid-row:2; min-inline-size:0; }
 [data-sync-sidebar] [data-eco-document-actions] > .eco-sidebar-more:focus-visible { outline:2px solid var(--sl-color-text-accent); }
