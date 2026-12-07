@@ -1,3 +1,5 @@
+import {readingProfiles,readingFor,assignReading} from '../../../../config/reading-runtime.mjs';
+import {ecoTargetIdentity} from './eco-target-identity.mjs';
 import {ecoTransitionMs} from './eco-rhythm.mjs';
 import {piperPlayer} from './piper-player.mjs';
 import {installEcoSelectionMenu} from './eco-selection-menu.mjs';
@@ -16,6 +18,28 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   const dock=doc.createElement('div');dock.className='tree-eco-dock';dock.hidden=true;dock.setAttribute('role','group');dock.setAttribute('aria-label','Controles flotantes de Eco');
   dock.innerHTML='<strong class="eco-dock-brand"><span class="eco-load-spinner" aria-hidden="true"></span>Eco · DaveFX</strong><button type="button" data-eco-pause>Pausar</button><button type="button" data-eco-stop>Detener lectura</button><button type="button" data-eco-prev>Anterior</button><button type="button" data-eco-next>Siguiente</button><label>Velocidad <select data-eco-rate><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label><label><input type="checkbox" data-eco-loop> Repetir</label><label><input type="checkbox" data-eco-follow checked> Seguir texto</label><label>Temporizador <select data-eco-sleep><option value="0">Desactivado</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label><output data-eco-countdown></output><span data-eco-status aria-live="polite"></span>';
   frame.append(dock);
+  const profileLabel=doc.createElement('label');profileLabel.textContent='Perfil de lectura ';
+  const profileSelect=doc.createElement('select');profileSelect.setAttribute('aria-label','Perfil de lectura');
+  for(const [id,label] of [['','Automático'],...Object.entries(readingProfiles.profiles).map(([id,p])=>[id,p.label])]){const option=doc.createElement('option');option.value=id;option.textContent=label;profileSelect.append(option);}
+  profileLabel.append(profileSelect);dock.append(profileLabel);
+  const scopeSelect=doc.createElement('select');scopeSelect.setAttribute('aria-label','Ámbito del perfil');
+  for(const [id,label] of [['session','Esta lectura'],['elements','Elemento'],['documents','Documento'],['representations','Tipo de representación'],['global','General']]){const option=doc.createElement('option');option.value=id;option.textContent=label;scopeSelect.append(option);}
+  profileLabel.append(scopeSelect);
+  const profileContext=segment=>{
+   const target=segment?.table??adapter.selectionRoot;
+   const page=target?.closest('[data-eco-document-id]');
+   const root=page?.querySelector('.sl-markdown-content')??adapter.selectionRoot;
+   const identity=root&&target?ecoTargetIdentity(root,target):null;
+   return {elementId:identity?.persistent?identity.id:undefined,documentId:page?.dataset.ecoDocumentId,representation:target?.matches('astro-xmind-tree-table')?'treetable':'markdown'};
+  };
+  profileSelect.addEventListener('change',()=>{
+   if(!run)return;
+   const scope=scopeSelect.value,id=profileSelect.value||null,context=profileContext(run.segment);
+   if(scope==='session'){run.sessionProfile=id;return;}
+   const key=scope==='elements'?context.elementId:scope==='documents'?context.documentId:scope==='representations'?context.representation:'default';
+   if(!key){announce('Este elemento no tiene identidad persistente. Usa Esta lectura.');return;}
+   try{assignReading(win,scope,key,id);run.sessionProfile=null;}catch{announce('No se pudo guardar el perfil local.');}
+  });
   dock.setAttribute('data-reading-ignore','');
   // El dock no debe depender del scroll ni del recorte de una representación.
   const placeDock=()=>{if(!frame.getClientRects().length)return;const host=doc.fullscreenElement?.contains(frame)?doc.fullscreenElement:frame.closest('.is-fullscreen')??doc.body??frame;if(dock.parentElement!==host)host.append(dock);};
@@ -56,7 +80,8 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     if(repeat!==undefined){loop.checked=repeat;dockLoop.checked=repeat;}
     const token=++generation;
     let saved;try{saved=adapter.capture();}catch{return reject('TTS_PLAY_FAILED','No se pudo preparar la lectura.');}
-    run={state:saved,paused:false,index:0,playback:0,length:plan.length,plan,segment:null};activeByWindow.set(win,stop);stopButton.disabled=false;placeDock();dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);paint('loading');announce('Preparando audio…');trace('panel');diagnostic('start');
+    profileSelect.value='';scopeSelect.value='session';
+    run={state:saved,sessionProfile:null,paused:false,index:0,playback:0,length:plan.length,plan,segment:null};activeByWindow.set(win,stop);stopButton.disabled=false;placeDock();dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);paint('loading');announce('Preparando audio…');trace('panel');diagnostic('start');
     let unlocked;try{trace('unlock','start');unlocked=player.unlock();}catch{return finish('error','No se pudo activar el audio.','TTS_TREE_UNAVAILABLE','unexpected');}
     function advance(index,manual=false){
       if(!run||token!==generation)return;
@@ -71,7 +96,9 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
         announce(manual||!run.firstAudio?'Preparando audio…':`Leyendo ${index+1} de ${plan.length}`);
         const started=()=>{if(token!==generation||run?.playback!==playback)return;paint('reading');sync('reading',segment);announce('Leyendo '+(index+1)+' de '+plan.length);if(!run.firstAudio){run.firstAudio=true;trace('first-audio');}else if(run.endedAt!==undefined){trace('gap','ok',undefined,undefined,Math.max(0,Math.round(clock()-run.endedAt)));run.endedAt=undefined;}};
         if(!player.reportsPlayback)started();
-        player.play(segment.text,()=>{if(run?.playback===playback&&token===generation&&!run.paused){trace('segment');run.endedAt=clock();advance(index+1);}},code=>{if(token===generation&&run?.playback===playback&&!run.paused)finish('error',code==='TTS_PIPER_LOAD_FAILED'?'No se pudo cargar el modelo DaveFX.':'No se pudo reproducir la lectura DaveFX.',code,'unexpected');},(stage,ms)=>{if(token!==generation||run?.playback!==playback)return;if(stage==='audio-start')started();else if(stage==='synthesis-start')trace('synthesis','start');else if(stage==='synthesis-end')trace('synthesis');else if(stage==='decode-start')trace('decode','start');else if(stage==='decode-end')trace('decode');else if(['model-load','model-reuse','prefetch','prefetch-hit'].includes(stage))trace(stage,'ok',undefined,undefined,ms);},plan[index+1]?.text??(loop.checked?plan[0]?.text:undefined),player.reportsPlayback&&segment.treeParent!==undefined?(manual||!run.firstAudio?0:ecoTransitionMs(plan[index-1]??plan.at(-1),segment)):undefined);
+        const resolved=readingFor(win,{...profileContext(segment),sessionProfile:run.sessionProfile});
+        player.setProfile?.(resolved.settings);
+        player.play(segment.text,()=>{if(run?.playback===playback&&token===generation&&!run.paused){trace('segment');run.endedAt=clock();advance(index+1);}},code=>{if(token===generation&&run?.playback===playback&&!run.paused)finish('error',code==='TTS_PIPER_LOAD_FAILED'?'No se pudo cargar el modelo DaveFX.':'No se pudo reproducir la lectura DaveFX.',code,'unexpected');},(stage,ms)=>{if(token!==generation||run?.playback!==playback)return;if(stage==='audio-start')started();else if(stage==='synthesis-start')trace('synthesis','start');else if(stage==='synthesis-end')trace('synthesis');else if(stage==='decode-start')trace('decode','start');else if(stage==='decode-end')trace('decode');else if(['model-load','model-reuse','prefetch','prefetch-hit'].includes(stage))trace(stage,'ok',undefined,undefined,ms);},plan[index+1]?.text??(loop.checked?plan[0]?.text:undefined),player.reportsPlayback&&segment.treeParent!==undefined?(manual||!run.firstAudio?0:ecoTransitionMs(plan[index-1]??plan.at(-1),segment,resolved.settings.rhythm)):undefined);
       }catch{if(token===generation)finish('error','No se pudo reproducir la lectura.','TTS_PLAY_FAILED','unexpected');}
     }
     player.setRate?.(Number(dock.querySelector('[data-eco-rate]').value));run.advance=advance;announce('Preparando voz Piper DaveFX…');Promise.resolve(unlocked).then(()=>{if(run&&token===generation&&run.playback===0&&!run.paused){run.unlocked=true;trace('unlock');advance(run.index);}},()=>{if(token===generation)finish('error','No se pudo activar el audio.','TTS_PLAY_FAILED','unexpected');});
