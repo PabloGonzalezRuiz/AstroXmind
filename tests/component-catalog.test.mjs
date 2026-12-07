@@ -404,8 +404,8 @@ test('TT-06.5-R4.1 residual selection cannot open contextual menu on Eco control
 
 test('TT-06.5-R5 sends relative synthesis rate and invalidates prefetch without changing playback pitch',async()=>{
  const dom=new JSDOM('');try{const {window}=dom;let worker;const messages=[],sources=[];window.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const source={playbackRate:{value:1},connect(){},disconnect(){},start(){},stop(){}};sources.push(source);return source;}};const player=piperPlayer(window,'/local-worker.js');await player.unlock();const reply=m=>worker.onmessage({data:{id:m.id,buffer:new window.ArrayBuffer(44)}});const fail=code=>assert.fail(code);
- const first=player.play('Uno',()=>{},fail,undefined,'Dos');assert.equal(messages[0].rate,1);reply(messages[0]);await first;assert.equal(messages[1].rate,1);player.setRate(.75);assert.equal(sources[0].playbackRate.value,1);reply(messages[1]);const second=player.play('Dos',()=>{},fail,undefined,'Tres');assert.equal(messages[2].rate,.75);reply(messages[2]);await second;assert.equal(sources[1].playbackRate.value,1);assert.equal(messages[3].rate,.75);player.stop();reply(messages[3]);assert.equal(sources.length,2);
- assert.match(read('scripts/piper-worker.js'),/config\.inference\.length_scale\/\(\.8\*rate\)/);
+ const first=player.play('Uno',()=>{},fail,undefined,'Dos');assert.equal(messages[0].rate,1);assert.equal(messages[0].baseSpeed,0.8);reply(messages[0]);await first;assert.equal(messages[1].rate,1);player.setRate(.75);assert.equal(sources[0].playbackRate.value,1);reply(messages[1]);const second=player.play('Dos',()=>{},fail,undefined,'Tres');assert.equal(messages[2].rate,.75);reply(messages[2]);await second;assert.equal(sources[1].playbackRate.value,1);assert.equal(messages[3].rate,.75);player.stop();reply(messages[3]);assert.equal(sources.length,2);
+ assert.match(read('scripts/piper-worker.js'),/config\.inference\.length_scale\/\(baseSpeed\*rate\)/);
  }finally{dom.window.close();}
 });
 
@@ -741,5 +741,27 @@ test('CONFIG-01 validates registry, resolved profiles, assignments and local pre
  assert.throws(()=>assignReading(w,'documents','doc','missing'));
  w.localStorage.setItem('astroxmind:reading-assignments:v1','{"documents":{"doc":"deleted"}}');
  assert.equal(readingFor(w,ctx).id,'table-natural');
+ }finally{dom.window.close();}
+});
+
+test('CONFIG-01 dynamic profile changes reuse cadence-only prefetch and invalidate synthesis changes',async()=>{
+ const {readingProfiles}=await import('../config/reading-runtime.mjs');
+ const {resolveProfile}=await import('../config/profile-resolver.mjs');
+ const dom=new JSDOM('');try{
+ const w=dom.window,messages=[],sources=[];let worker;
+ w.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};
+ w.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const s={connect(){},disconnect(){},start(){},stop(){}};sources.push(s);return s;}};
+ const p=piperPlayer(w,'/worker');await p.unlock();
+ const reply=m=>worker.onmessage({data:{id:m.id,buffer:new w.ArrayBuffer(44)}});
+ const fail=code=>assert.fail(code);
+ p.setProfile(resolveProfile(readingProfiles,'table-natural'));
+ const first=p.play('Uno',()=>{},fail,undefined,'Dos');reply(messages[0]);await first;
+ reply(messages[1]);p.setProfile(resolveProfile(readingProfiles,'table-memorization'));
+ await p.play('Dos',()=>{},fail,undefined,'Tres');
+ assert.equal(messages.length,3);assert.equal(messages[2].baseSpeed,.8);
+ p.setProfile(resolveProfile(readingProfiles,'table-fast'));reply(messages[2]);
+ const third=p.play('Tres',()=>{},fail);
+ assert.equal(messages.length,4);assert.equal(messages[3].baseSpeed,1);reply(messages[3]);await third;
+ p.stop();
  }finally{dom.window.close();}
 });
