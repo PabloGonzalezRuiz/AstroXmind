@@ -155,3 +155,30 @@ test('TT05: Desktop-derived native bank imports 5 originals and 6 editorials; mi
  const next=projectTreeTableForAstro(core,restored.bytes,'s','n1');assert.deepEqual(next.nodes,p.nodes);assert.deepEqual(next.diagnostics,[]);
  assert.throws(()=>restoreTreeTableFromAstro(core,nativeBank,'s','n1',p.mdx.replace('EDITORIAL — Mixta [numbering=arabic','EDITORIAL — Mixta [numbering=none')),/UNSUPPORTED_EDIT|requieren numeración activa/);
 });
+
+test('TT-NATIVE-CREATE-01 generated article 56 is deterministic and survives real native PMD roundtrip',async()=>{
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ const {createNativeTreeTable}=await import('../scripts/tt-native-create.mjs');
+ const path='src/content/docs/fuentes/piloto-articulo-056.mdx';
+ const source=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+ const result=createNativeTreeTable(core,source,path,'doc-000230');
+ const file=readFileSync(new URL('../dist/generated/pilotos/articulo-056.xmind',import.meta.url));
+ assert.deepEqual(Buffer.from(result.bytes),file);
+ const native=core.readNativeXMind(file);
+ const sheet=native.sheets[0],root=sheet.topics[0];
+ assert.equal(root.structureClass,'org.xmind.ui.treetable');
+ assert.equal(sheet.topics.length,31);
+ const top=sheet.topics.filter(t=>t.parentIndex===0);
+ assert.equal(top.length,4);
+ assert.equal(top[0].title,'Artículo 56 — Figura del Rey y funciones');
+ assert.deepEqual(result.projection.topics.filter(t=>t.original).map(t=>t.title),['El Rey','Su título es el de','La persona del Rey']);
+ const {buildTreeTableRows,treeReadingSegments}=await import('../examples/astro-component-lab/src/components/tree-table-model.ts');
+ const {renderEditorMarkdown}=await import('../src/lib/wiki-editor.mjs');
+ const projected=buildTreeTableRows(renderEditorMarkdown(result.projection.markdown),{numbering:'siblings'});
+ const actual=treeReadingSegments(projected).map(s=>s.text).join(' ');
+ // The synthetic native container is not a legal cell.
+ assert.equal(actual.replace(/^Artículo 56 /,''),result.reading);
+ assert.throws(()=>createNativeTreeTable(core,source.replace('; id=ref-xm-art56-002',''),path,'doc-000230'),/IDENTITY/);
+ const restored=core.restoreNativeTreeTablePmd(file,result.pmd.pmd);
+ assert.deepEqual(Buffer.from(restored),file);
+});
