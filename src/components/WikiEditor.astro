@@ -15,6 +15,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   {examples && <template data-editor-examples={examples}></template>}
   {!practice && <div class="reader-toolbar">
     <span class="reader-caption">Página actual</span>
+    <label class="page-mode-control" data-reading-ignore>Visualización <select data-page-mode-select aria-label="Modo de visualización"><option value="auto">Automático</option><option value="normal">Normal</option><option value="study">Estudio</option></select></label>
     <details class="page-actions" data-page-actions>
       <summary aria-label="Acciones del documento">Acciones ▾</summary>
       <div class="action-menu">
@@ -103,6 +104,8 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
 </div>
 <script>
   import '../../examples/astro-component-lab/src/components/tree-table-client';
+  import {installPageModeSelector} from '../../examples/astro-component-lab/src/components/page-mode.mjs';
+  installPageModeSelector(document);
   import { installWikiEditor } from '../lib/wiki-editor.mjs';
   document.querySelectorAll('[data-wiki-editor]').forEach(installWikiEditor);
   document.querySelectorAll('[data-practice-editor]').forEach(root => {
@@ -118,6 +121,8 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
 <style>
   .editor-toolbar, .editor-views { display: flex; flex-wrap: wrap; gap: .5rem; }
   .reader-toolbar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+  .page-mode-control { display:inline-flex; align-items:center; gap:.3rem; font-size:.8rem; }
+  .page-mode-control select { background:var(--sl-color-bg); color:var(--sl-color-text); max-width:100%; }
   .reader-caption { font-size: .875rem; color: var(--sl-color-gray-2); }
   .page-actions { position: fixed; inset-block-start: calc(var(--sl-nav-height, 3.5rem) + .65rem); inset-inline-end: var(--editor-actions-right, 1rem); z-index: 15; margin: 0; }
   .page-actions summary { cursor: pointer; border: 1px solid var(--sl-color-gray-4); border-radius: .45rem; padding: .45rem .7rem; list-style: none; background: var(--sl-color-bg); box-shadow: 0 3px 12px #0003; }
