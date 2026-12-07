@@ -1155,3 +1155,40 @@ test('PAGE-MODE-01 inert variants preserve citation anchors without duplicate ac
  assert.equal(d.querySelector('astro-xmind-tree-table').dataset.treeProfile,'study');
  }finally{dom.window.close();}
 });
+
+test('PAGE-MODE-01 measures actual variant HTML overhead and Eco targets selected instance',async()=>{
+ const {gzipSync}=await import('node:zlib');
+ const {applyPageModeTemplates}=await import('../examples/astro-component-lab/src/components/page-mode.mjs');
+ const {installEcoSidebar}=await import('../src/lib/eco-sidebar.mjs');
+ const html=renderPage('fuentes/legislacion/000_constitucion-1978/0670-articulo-056');
+ const dom=new JSDOM(html,{url:'https://example.test/?mode=study'});
+ try{
+ const d=dom.window.document;
+ const variants=[...d.querySelectorAll('template[data-page-mode-variant]')];
+ assert.ok(variants.length>=2);
+ const variantBytes=variants.reduce((sum,t)=>sum+Buffer.byteLength(t.outerHTML),0);
+ // Measure raw serialized variant markup; gzip comparison uses the same DOM serialization.
+ const full=dom.serialize();
+ variants.forEach(t=>t.remove());
+ const base=dom.serialize();
+ assert.ok(Buffer.byteLength(full)>Buffer.byteLength(base));
+ console.log('[PAGE-MODE-SIZE] article56 raw='+Buffer.byteLength(full)+' base='+Buffer.byteLength(base)+' variants='+variantBytes+' gzip='+gzipSync(full).length+' gzipBase='+gzipSync(base).length);
+ assert.ok(variantBytes<Buffer.byteLength(full));
+ }finally{dom.window.close();}
+ const eco=new JSDOM(html,{url:'https://example.test/?mode=study'});
+ try{
+ const d=eco.window.document;
+ applyPageModeTemplates(d);
+ const table=d.querySelector('[data-page-mode-table] > astro-xmind-tree-table');
+ const cleanup=installEcoSidebar(d);
+ const button=d.querySelector('[data-eco-local-tree] [data-eco-target-id]');
+ assert.ok(button);
+ let scrolled=false;table.scrollIntoView=()=>{scrolled=true;};
+ const tableButton=[...d.querySelectorAll('[data-eco-local-tree] [data-eco-target-id]')].find(b=>b.querySelector('[data-eco-representation-icon="treetable"]'));
+ assert.ok(tableButton);
+ applyPageModeTemplates(d);
+ tableButton.click();
+ assert.equal(scrolled,true);
+ cleanup();
+ }finally{eco.window.close();}
+});
