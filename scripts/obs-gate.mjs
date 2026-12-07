@@ -59,11 +59,31 @@ export function validateGate(changed, read, exists, readBefore = ()=>undefined) 
   return {errors,tests:[...tests].sort()};
 }
 function git(args){return execFileSync('git',args,{encoding:'utf8'}).trim();}
+/** A manual branch validation covers the complete change since main, not
+ * only the last commit. An explicit base remains mandatory if main itself
+ * is manually validated. Never silently accept an empty diff. */
+export function resolveGateBase({base,event,ref},runGit=git){
+  if(event==='workflow_dispatch' && !base){
+    if(!ref || !ref.startsWith('refs/heads/') || ref==='refs/heads/main') throw Error('OBS_BASE requerido para ejecución manual en main o referencia no admitida');
+    const ancestor=runGit(['merge-base','HEAD','refs/remotes/origin/main']);
+    if(!/^[a-f0-9]{40}$/.test(ancestor)) throw Error('Ancestro Git inválido');
+    if(ancestor===runGit(['rev-parse','HEAD'])) throw Error('Sin diferencia de rama; indicar OBS_BASE explícito');
+    return ancestor;
+  }
+  let selected=base||'HEAD^';
+  if(/^0+$/.test(selected))selected='HEAD^';
+  if(selected!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(selected))throw Error('Base Git inválida');
+  if(event==='workflow_dispatch' && selected==='HEAD^') throw Error('Indicar SHA explícito para ejecución manual');
+  if(event==='workflow_dispatch'){
+    runGit(['merge-base','--is-ancestor',selected,'HEAD']);
+    if(selected===runGit(['rev-parse','HEAD']))throw Error('Base manual coincide con HEAD');
+  }
+  return selected;
+}
+
 function main(){
   try{
-    let base=process.argv[2]||process.env.OBS_BASE||'HEAD^';
-    if(/^0+$/.test(base))base='HEAD^';
-    if(base!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(base))throw Error('Base Git inválida');
+    const base=resolveGateBase({base:process.argv[2]||process.env.OBS_BASE,event:process.env.GITHUB_EVENT_NAME,ref:process.env.GITHUB_REF});
     const changed=execFileSync('git',['diff','--name-only','--no-renames','-z',base,'HEAD','--'],{encoding:'utf8'}).split('\0').filter(Boolean);
     const exists=p=>{try{return statSync(p).isFile();}catch{return false;}};
     const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists,p=>{
