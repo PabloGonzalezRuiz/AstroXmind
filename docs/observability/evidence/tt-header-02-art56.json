@@ -12,7 +12,7 @@
   "tests": [
     "tests/component-catalog.test.mjs"
   ],
-  "inducedFailure": "Comparación exacta de plan legible con fuente legal, exclusión de cabecera y descriptor, numeración original y plegado.",
+  "inducedFailure": "Comparación exacta de plan legible con fuente legal, exclusión de cabecera y descriptor, numeración original y plegado. Reserva de identidad documental según contrato de navigation:id.",
   "sanitizedResult": "Regresión incorporada; pendiente CI.",
   "limitations": "Reversibilidad XMind nativa y aceptación física pendientes; no sustituye artículo original."
 }

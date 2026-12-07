@@ -432,5 +432,5 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
  * El lector no debe recuperar texto del DOM renderizado.
  */
 export function treeReadingSegments(rows: TableCell[][]) {
-  return rows.flat().filter(cell => cell.readable || (cell.numberingOrigin === 'original' && cell.numberLabel)).sort((a,b) => Number(a.key)-Number(b.key)).map(cell => ({ key: cell.key, referenceId: cell.referenceId, text: parse((cell.readable ? cell.originalLabelHtml ?? cell.labelHtml : cell.numberLabel ?? '').replace(/<br\s*\/?\s*>/gi, ' ')).text.replace(/\s+/g,' ').trim() })).filter(segment => segment.text.length > 0);
+  return rows.flat().filter(cell => cell.readable || (cell.numberingOrigin === 'original' && cell.numberLabel)).sort((a,b) => Number(a.key)-Number(b.key)).map(cell => ({ key: cell.key, treeParent: cell.parent, originalEnumeration: cell.numberingOrigin === 'original' && Boolean(cell.numberLabel), referenceId: cell.referenceId, text: parse((cell.readable ? cell.originalLabelHtml ?? cell.labelHtml : cell.numberLabel ?? '').replace(/<br\s*\/?\s*>/gi, ' ')).text.replace(/\s+/g,' ').trim() })).filter(segment => segment.text.length > 0);
 }
