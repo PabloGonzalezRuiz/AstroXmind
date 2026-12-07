@@ -1,5 +1,10 @@
 # TT-06.5 · Banco de aceptación física Eco
 
+## P2 ECO-AUTO-01 · NORM-01 · 2026-12-07
+
+PR #103 fusionada en `a63649437aae97ff2b28be5d9f2fc825612d7cf1` (head 5dcfbe51c17cf277cb34b229bca272f5383b6666). CI #793, Build #826, ambos OBS-GATE y laboratorio independiente success. Corrección de referencia jurídica con punto final en normalizeEcoSpeech, 12 regresiones; evidencia docs/observability/evidence/eco-norm01-terminal-punctuation.json. No modifica fuente ni plan; pronunciación física pendiente. Pages de merge o sucesor documental pendiente de confirmación. P0 cerrado y P1 banco sintético publicado por PR #102, base cf1e64f, CI #792, Build #825, Pages #606 y tres OBS-GATE success. Banco: https://pablogonzalezruiz.github.io/AstroXmind/fuentes/banco-eco/. Siguiente P2 UI-01 / TT-06.5.15, auditar foco/hover, exclusividad de menús y regresiones. No repetir KEY-03 ni alterar contador W 11/40 sin evidencia física. ECO-CACHE-01 sigue diseño.
+
+
 ## Actualización operativa · Aceptación KEY-03 · 2026-12-07
 
 KEY-03 OK físico Windows Chrome, 11/11 criterios, sin observaciones, comunicado por Pablo tras PR #101, registrado en #93 comentario 7475914564. Base funcional `282a2c1317748e03c6505c17d055a55f7091ddee`, Pages #601 success, CI #787 y Build #820 success; SHA servido y versión exacta no facilitados. Aceptadas las cuatro flechas, estado reproducción/pausa, resaltado, continuidad y reanudación, velocidad/repetición/temporizador/seguimiento, ambos formatos y recuperación de navegación habitual al detener. No extrapolar a móvil.
