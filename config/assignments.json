@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "reading": {
+    "elements": {},
+    "documents": {},
+    "representations": {
+      "treetable": "table-natural",
+      "markdown": "table-natural"
+    }
+  }
+}

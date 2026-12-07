@@ -1,0 +1,117 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "defaultProfile": {
+      "type": "string"
+    },
+    "profiles": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "extends": {
+            "type": "string"
+          },
+          "voice": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "model": {
+                "const": "es_ES-davefx-medium"
+              },
+              "baseSpeed": {
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 1.5
+              }
+            },
+            "required": []
+          },
+          "rhythm": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "continuationMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2000
+              },
+              "independentSiblingsMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2000
+              },
+              "originalEnumerationMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2000
+              },
+              "sentenceEndMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2000
+              },
+              "sectionChangeMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2000
+              }
+            },
+            "required": []
+          },
+          "silence": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "threshold": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.002
+              },
+              "safetyMarginMs": {
+                "type": "number",
+                "minimum": 10,
+                "maximum": 100
+              },
+              "maxTrimMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 500
+              },
+              "internalSentencePauseMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000
+              }
+            },
+            "required": []
+          }
+        },
+        "required": [
+          "label"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "defaultProfile",
+    "profiles"
+  ]
+}

@@ -404,8 +404,8 @@ test('TT-06.5-R4.1 residual selection cannot open contextual menu on Eco control
 
 test('TT-06.5-R5 sends relative synthesis rate and invalidates prefetch without changing playback pitch',async()=>{
  const dom=new JSDOM('');try{const {window}=dom;let worker;const messages=[],sources=[];window.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const source={playbackRate:{value:1},connect(){},disconnect(){},start(){},stop(){}};sources.push(source);return source;}};const player=piperPlayer(window,'/local-worker.js');await player.unlock();const reply=m=>worker.onmessage({data:{id:m.id,buffer:new window.ArrayBuffer(44)}});const fail=code=>assert.fail(code);
- const first=player.play('Uno',()=>{},fail,undefined,'Dos');assert.equal(messages[0].rate,1);reply(messages[0]);await first;assert.equal(messages[1].rate,1);player.setRate(.75);assert.equal(sources[0].playbackRate.value,1);reply(messages[1]);const second=player.play('Dos',()=>{},fail,undefined,'Tres');assert.equal(messages[2].rate,.75);reply(messages[2]);await second;assert.equal(sources[1].playbackRate.value,1);assert.equal(messages[3].rate,.75);player.stop();reply(messages[3]);assert.equal(sources.length,2);
- assert.match(read('scripts/piper-worker.js'),/config\.inference\.length_scale\/\(\.8\*rate\)/);
+ const first=player.play('Uno',()=>{},fail,undefined,'Dos');assert.equal(messages[0].rate,1);assert.equal(messages[0].baseSpeed,0.8);reply(messages[0]);await first;assert.equal(messages[1].rate,1);player.setRate(.75);assert.equal(sources[0].playbackRate.value,1);reply(messages[1]);const second=player.play('Dos',()=>{},fail,undefined,'Tres');assert.equal(messages[2].rate,.75);reply(messages[2]);await second;assert.equal(sources[1].playbackRate.value,1);assert.equal(messages[3].rate,.75);player.stop();reply(messages[3]);assert.equal(sources.length,2);
+ assert.match(read('scripts/piper-worker.js'),/config\.inference\.length_scale\/\(baseSpeed\*rate\)/);
  }finally{dom.window.close();}
 });
 
@@ -668,4 +668,120 @@ test('VIS-03 independent semantic table titles suppress duplicate fallback label
  const dom=new JSDOM('<nav data-sync-sidebar><a aria-current="page">Actual</a></nav><eco-markdown-reader><article class="sl-markdown-content"><astro-xmind-tree-table><table><tbody><tr><td data-tree-key="0" data-tree-parent="" '+marker+'><span class="tree-label">Título real</span></td></tr><tr><td data-tree-key="1" data-tree-parent="">Apartado</td><td data-tree-key="2" data-tree-parent="1">Contenido</td></tr></tbody></table></astro-xmind-tree-table></article></eco-markdown-reader>');
  try{const d=dom.window.document;const cleanup=installEcoSidebar(d);assert.equal(d.querySelector('[data-eco-local-tree] [data-eco-target-id]').textContent,'Título real');assert.equal(d.querySelector('[data-eco-table-title]'),null);cleanup();}finally{dom.window.close();}
  }
+});
+
+test('ECO-RHYTHM-01 linguistic boundaries and original enumeration take precedence',async()=>{
+ const {ecoTransitionMs,pcmEdges,residualPauseMs}=await import('../examples/astro-component-lab/src/components/eco-rhythm.mjs');
+ const a={key:'1',treeParent:'0',text:'El Rey es el'};
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'1',text:'Jefe del Estado'}),0);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'0',text:'símbolo de su unidad'}),0);
+ assert.equal(ecoTransitionMs({...a,text:'Comprende:'},{key:'2',treeParent:'0',text:'Unidad',originalEnumeration:false}),0);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'1',text:'1. Primero',originalEnumeration:true}),150);
+ assert.equal(ecoTransitionMs({...a,text:'Termina.'},{key:'2',treeParent:'1',text:'Otra frase'}),200);
+ assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'0',text:'Otro elemento'}),60);
+ assert.equal(ecoTransitionMs({key:'0',text:'Anterior'},{key:'1',text:'Siguiente'}),0);
+ const samples=new Float32Array(1000);samples.fill(.1,100,900);
+ const edges=pcmEdges({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples});
+ assert.deepEqual(edges,{start:75,end:925,leadingMs:100,trailingMs:100});
+ assert.equal(residualPauseMs(150,30,25,25),70);
+ assert.equal(residualPauseMs(0,30,25,25),0);
+ samples.fill(0);assert.equal(pcmEdges({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples}).end,1000);
+ const {parseTreeReadingPlan}=await import('../examples/astro-component-lab/src/components/tree-reading-core.mjs');
+ assert.equal(parseTreeReadingPlan(JSON.stringify([a]))[0].treeParent,'0');
+ assert.equal(parseTreeReadingPlan(JSON.stringify([{key:'0',text:'Legado'}]))[0].treeParent,undefined);
+ assert.throws(()=>parseTreeReadingPlan(JSON.stringify([{...a,originalEnumeration:'true'}])));
+});
+test('ECO-RHYTHM-01 cancellation during residual pause preserves prefetch and prevents stale audio',async()=>{
+ const dom=new JSDOM('');try{
+ const {window}=dom;let worker,started=0,ended=0;const messages=[],sources=[],stages=[];
+ window.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};
+ window.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){const samples=new Float32Array(1000).fill(.1);return Promise.resolve({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples});}createBufferSource(){const s={connect(){},disconnect(){},start(){started++;},stop(){}};sources.push(s);return s;}};
+ const player=piperPlayer(window,'/local-worker.js');await player.unlock();
+ const reply=m=>worker.onmessage({data:{id:m.id,buffer:new window.ArrayBuffer(44)}});
+ const fail=code=>assert.fail(code);
+ const first=player.play('Uno',()=>ended++,fail,()=>{},'Dos',0);reply(messages[0]);await first;
+ reply(messages[1]);await Promise.resolve();await Promise.resolve();await Promise.resolve();
+ sources[0].onended();assert.equal(ended,1);
+ await player.play('Dos',()=>ended++,fail,s=>stages.push(s),undefined,400);
+ assert.equal(messages.length,2);assert.ok(stages.includes('prefetch-hit'));assert.equal(started,1);
+ player.stop();await new Promise(r=>window.setTimeout(r,430));assert.equal(started,1);assert.equal(ended,1);
+ }finally{dom.window.close();}
+});
+
+test('CONFIG-01 validates registry, resolved profiles, assignments and local precedence',async()=>{
+ const {readingProfiles,readingFor,assignReading}=await import('../config/reading-runtime.mjs');
+ const {resolveProfile,resolveAssignment}=await import('../config/profile-resolver.mjs');
+ const schema=JSON.parse(read('config/schemas/reading.schema.json'));
+ const validate=new Ajv({allErrors:true}).compile(schema);
+ assert.ok(validate(readingProfiles),JSON.stringify(validate.errors));
+ const required=structuredClone(schema.properties.profiles.additionalProperties);
+ required.required=['label','voice','rhythm','silence'];
+ for(const key of ['voice','rhythm','silence'])required.properties[key].required=Object.keys(required.properties[key].properties);
+ const full=new Ajv().compile(required);
+ for(const id of Object.keys(readingProfiles.profiles))assert.ok(full(resolveProfile(readingProfiles,id)),JSON.stringify(full.errors));
+ assert.equal(resolveProfile(readingProfiles,'table-fast').voice.baseSpeed,1);
+ assert.equal(resolveProfile(readingProfiles,'table-fast').rhythm.continuationMs,0);
+ assert.throws(()=>resolveProfile({profiles:{a:{extends:'b'},b:{extends:'a'}}},'a'),/CYCLE/);
+ assert.throws(()=>resolveProfile(readingProfiles,'missing'),/UNKNOWN/);
+ const broken=structuredClone(readingProfiles);broken.profiles['table-natural'].voice.baseSpeed=-1;assert.equal(validate(broken),false);
+ const published=JSON.parse(read('config/assignments.json'));assert.equal(published.schemaVersion,1);
+ for(const [scope,map] of Object.entries(published.reading)){
+ assert.ok(['elements','documents','representations','global'].includes(scope));
+ for(const [key,id] of Object.entries(map)){assert.ok(key);assert.ok(Object.hasOwn(readingProfiles.profiles,id));}
+ }
+ const dom=new JSDOM('',{url:'https://example.test/'});try{
+ const w=dom.window,ctx={elementId:'doc#ref-xm-a',documentId:'doc',representation:'treetable'};
+ assignReading(w,'documents','doc','table-fast');assert.equal(readingFor(w,ctx).id,'table-fast');
+ assignReading(w,'elements',ctx.elementId,'table-memorization');assert.equal(readingFor(w,ctx).id,'table-memorization');
+ assert.equal(readingFor(w,{...ctx,sessionProfile:'table-natural'}).id,'table-natural');
+ assignReading(w,'elements',ctx.elementId,null);assert.equal(readingFor(w,ctx).id,'table-fast');
+ assert.equal(readingFor(w,{...ctx,documentId:'other'}).id,'table-natural');
+ assignReading(w,'global','default','table-fast');assert.equal(readingFor(w,{representation:'tree'}).id,'table-fast');
+ assert.throws(()=>assignReading(w,'elements','__proto__','table-fast'));
+ assert.throws(()=>assignReading(w,'documents','doc','missing'));
+ w.localStorage.setItem('astroxmind:reading-assignments:v1','{"documents":{"doc":"deleted"}}');
+ assert.equal(readingFor(w,ctx).id,'table-natural');
+ }finally{dom.window.close();}
+});
+
+test('CONFIG-01 dynamic profile changes reuse cadence-only prefetch and invalidate synthesis changes',async()=>{
+ const {readingProfiles}=await import('../config/reading-runtime.mjs');
+ const {resolveProfile}=await import('../config/profile-resolver.mjs');
+ const dom=new JSDOM('');try{
+ const w=dom.window,messages=[],sources=[];let worker;
+ w.Worker=class{constructor(){worker=this;}postMessage(m){messages.push(m);}terminate(){}};
+ w.AudioContext=class{state='running';resume(){return Promise.resolve();}decodeAudioData(){return Promise.resolve({});}createBufferSource(){const s={connect(){},disconnect(){},start(){},stop(){}};sources.push(s);return s;}};
+ const p=piperPlayer(w,'/worker');await p.unlock();
+ const reply=m=>worker.onmessage({data:{id:m.id,buffer:new w.ArrayBuffer(44)}});
+ const fail=code=>assert.fail(code);
+ p.setProfile(resolveProfile(readingProfiles,'table-natural'));
+ const first=p.play('Uno',()=>{},fail,undefined,'Dos');reply(messages[0]);await first;
+ reply(messages[1]);p.setProfile(resolveProfile(readingProfiles,'table-memorization'));
+ await p.play('Dos',()=>{},fail,undefined,'Tres');
+ assert.equal(messages.length,3);assert.equal(messages[2].baseSpeed,.8);
+ p.setProfile(resolveProfile(readingProfiles,'table-fast'));reply(messages[2]);
+ const third=p.play('Tres',()=>{},fail);
+ assert.equal(messages.length,4);assert.equal(messages[3].baseSpeed,1);reply(messages[3]);await third;
+ p.stop();
+ }finally{dom.window.close();}
+});
+
+test('CONFIG-01 mixed reading resolves stable table identity without leaking profile to prose',async()=>{
+ const {installMarkdownReading}=await import('../examples/astro-component-lab/src/components/markdown-reading.mjs');
+ const {ecoTargetIdentity}=await import('../examples/astro-component-lab/src/components/eco-target-identity.mjs');
+ const {assignReading}=await import('../config/reading-runtime.mjs');
+ const dom=new JSDOM('<main data-eco-document-id="Doc"><div class="sl-markdown-content"><p>Antes</p><astro-xmind-tree-table data-eco-native-root="ref-xm-a"></astro-xmind-tree-table><p>Después</p></div><div id="frame"></div></main>',{url:'https://example.test/'});try{
+ const w=dom.window,d=w.document,root=d.querySelector('.sl-markdown-content'),table=root.querySelector('astro-xmind-tree-table'),frame=d.querySelector('#frame'),calls=[];let profile;
+ table.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'0',text:'Tabla',treeParent:'',originalEnumeration:false}]));
+ const cell=d.createElement('span');table.append(cell);table.captureReadingState=()=>null;table.restoreReadingState=()=>{};table.setReadingTarget=()=>{};table.revealNode=()=>cell;
+ const identity=ecoTargetIdentity(root,table);assert.deepEqual(identity,{id:'Doc#ref-xm-a',persistent:true});
+ root.prepend(d.createElement('h2'));assert.deepEqual(ecoTargetIdentity(root,table),identity);
+ const clone=table.cloneNode(true);root.append(clone);assert.equal(ecoTargetIdentity(root,table).persistent,false);clone.remove();
+ assignReading(w,'elements',identity.id,'table-fast');
+ const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},setProfile(p){profile=p;},play(text,end){calls.push({text,end,speed:profile.voice.baseSpeed});}});
+ frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();
+ assert.equal(calls[0].text,'Antes');assert.equal(calls[0].speed,.8);
+ calls[0].end();assert.equal(calls[1].text,'Tabla');assert.equal(calls[1].speed,1);
+ calls[1].end();assert.equal(calls[2].text,'Después');assert.equal(calls[2].speed,.8);cleanup();
+ }finally{dom.window.close();}
 });

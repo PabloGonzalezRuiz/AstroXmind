@@ -40,15 +40,15 @@ function wav(samples,rate){
 }
 let queue=Promise.resolve();
 self.onmessage=({data})=>{
-  const {id,text,rate=1}=data??{};if(!Number.isSafeInteger(id))return;
-  if(![.75,1,1.25,1.5].includes(rate)||typeof text!=='string'||!text.trim()||text.length>10000){self.postMessage({id,code:'TTS_PIPER_SYNTH_FAILED'});return;}
+  const {id,text,rate=1,baseSpeed=.8,internalSentencePauseMs=120}=data??{};if(!Number.isSafeInteger(id))return;
+  if(!Number.isFinite(baseSpeed)||baseSpeed<.5||baseSpeed>1.5||!Number.isFinite(internalSentencePauseMs)||internalSentencePauseMs<0||internalSentencePauseMs>1000||![.75,1,1.25,1.5].includes(rate)||typeof text!=='string'||!text.trim()||text.length>10000){self.postMessage({id,code:'TTS_PIPER_SYNTH_FAILED'});return;}
   queue=queue.then(async()=>{
     let runtime;const cold=!ready;const started=performance.now();try{runtime=await(ready??=initialize());self.postMessage({id,stage:cold?'model-load':'model-reuse',durationMs:Math.round(performance.now()-started)});}catch{ready=undefined;self.postMessage({id,code:'TTS_PIPER_LOAD_FAILED'});return;}
     try{
       const {config,session}=runtime,pcm=[];
       for(const chunk of chunks(text))for(const ids of await phonemes(chunk,runtime)){
-        const feeds={input:new ort.Tensor('int64',ids.map(BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',[BigInt(ids.length)]),scales:new ort.Tensor('float32',[config.inference.noise_scale,config.inference.length_scale/(.8*rate),config.inference.noise_w])};
-        const result=await session.run(feeds);if(pcm.length)pcm.push(new Float32Array(Math.round(config.audio.sample_rate*.12)));pcm.push(result.output.data);
+        const feeds={input:new ort.Tensor('int64',ids.map(BigInt),[1,ids.length]),input_lengths:new ort.Tensor('int64',[BigInt(ids.length)]),scales:new ort.Tensor('float32',[config.inference.noise_scale,config.inference.length_scale/(baseSpeed*rate),config.inference.noise_w])};
+        const result=await session.run(feeds);if(pcm.length)pcm.push(new Float32Array(Math.round(config.audio.sample_rate*internalSentencePauseMs/1000)));pcm.push(result.output.data);
       }
       const samples=new Float32Array(pcm.reduce((sum,p)=>sum+p.length,0));let offset=0;for(const p of pcm){samples.set(p,offset);offset+=p.length;}
       const buffer=wav(samples,config.audio.sample_rate);

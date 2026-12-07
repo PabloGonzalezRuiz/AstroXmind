@@ -1,3 +1,5 @@
+import {defaultReading} from '../../../../config/reading-runtime.mjs';
+import {pcmEdges,residualPauseMs} from './eco-rhythm.mjs';
 const players=new WeakMap();
 
 /** Spanish speech-only expansions. Source text and semantic plans stay unchanged. */
@@ -11,7 +13,7 @@ export function normalizeEcoSpeech(text){
 /** A single local worker and audio context per page. No network request contains text. */
 export function piperPlayer(win,workerUrl){
   if(players.has(win))return players.get(win);
-  let context,worker,source,sequence=0,generation=0,rate=1;
+  let context,worker,source,sequence=0,generation=0,rate=1,settings=defaultReading,transitionTimer=0,endedAt=0,lastTail=0;
   const pending=new Map();
   let prefetched=null;
   const clock=()=>win.performance?.now?.()??Date.now();
@@ -19,7 +21,7 @@ export function piperPlayer(win,workerUrl){
     for(const entry of pending.values()){win.clearTimeout(entry.timer);entry.reject(Error('TTS_PIPER_LOAD_FAILED'));}pending.clear();
     worker?.terminate();worker=undefined;
   }
-  function synthesize(text,onStage,requestedRate){
+  function synthesize(text,onStage,requestedRate,profile){
     if(!worker){
       try{worker=new win.Worker(workerUrl);}catch{throw Error('TTS_PIPER_LOAD_FAILED');}
       worker.onmessage=({data})=>{const entry=pending.get(data?.id);if(!entry)return;if(['model-load','model-reuse'].includes(data.stage)){entry.onStage?.(data.stage,data.durationMs);return;}pending.delete(data.id);win.clearTimeout(entry.timer);if(data.buffer instanceof win.ArrayBuffer)entry.resolve(data.buffer);else entry.reject(Error(data.code==='TTS_PIPER_SYNTH_FAILED'?'TTS_PIPER_SYNTH_FAILED':'TTS_PIPER_LOAD_FAILED'));};
@@ -27,13 +29,13 @@ export function piperPlayer(win,workerUrl){
     }
     return new Promise((resolve,reject)=>{
       const id=++sequence,timer=win.setTimeout(()=>{failWorker();},120000);pending.set(id,{resolve,reject,timer,onStage});
-      try{worker.postMessage({id,text,rate:requestedRate});}catch{failWorker();}
+      try{worker.postMessage({id,text,rate:requestedRate,baseSpeed:profile.voice.baseSpeed,internalSentencePauseMs:profile.silence.internalSentencePauseMs});}catch{failWorker();}
     });
   }
-  function haltSource(){generation++;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
-  function stop(){prefetched=null;haltSource();}
-  async function prepare(text,onStage,requestedRate=rate){
-    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(normalizeEcoSpeech(text),onStage,requestedRate);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
+  function haltSource(){generation++;win.clearTimeout(transitionTimer);transitionTimer=0;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
+  function stop(){prefetched=null;endedAt=0;lastTail=0;haltSource();}
+  async function prepare(text,onStage,requestedRate=rate,profile=settings){
+    const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(normalizeEcoSpeech(text),onStage,requestedRate,profile);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
   }
   const player={
     unlock(){
@@ -44,15 +46,23 @@ export function piperPlayer(win,workerUrl){
     },
     stop,
     setRate(value){if([.75,1,1.25,1.5].includes(value)&&rate!==value){rate=value;prefetched=null;}},
+    setProfile(profile){if(settings.voice.baseSpeed!==profile.voice.baseSpeed||settings.silence.internalSentencePauseMs!==profile.silence.internalSentencePauseMs)prefetched=null;settings=profile;},
     reportsPlayback:true,
-    async play(text,onEnd,onError,onStage,nextText){
+    async play(text,onEnd,onError,onStage,nextText,transitionMs){
       const cached=prefetched?.text===text&&prefetched.rate===rate?prefetched:null;prefetched=null;haltSource();const token=generation;
       const emit=(stage,ms)=>{if(token===generation)onStage?.(stage,ms);};
       try{
         let ready=cached?await cached.promise:await prepare(text,emit);if(token!==generation)return;if(cached&&ready)emit('prefetch-hit',ready.duration);if(!ready)ready=await prepare(text,emit);if(token!==generation)return;const {decoded}=ready;
         if(context.state!=='running')throw Error('TTS_PLAY_FAILED');
         const current=context.createBufferSource();source=current;current.buffer=decoded;if(current.playbackRate)current.playbackRate.value=1;current.connect(context.destination);
-        current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;onEnd();};current.start();onStage?.('audio-start');
+        const edges=transitionMs===undefined?{start:0,end:decoded.length}:pcmEdges(decoded,settings.silence);
+        const sampleRate=decoded.sampleRate||1;
+        const leading=edges.start===0?(edges.leadingMs??0):Math.max(0,(edges.leadingMs??0)-edges.start*1000/sampleRate);
+        const trailing=Math.max(0,(edges.trailingMs??0)-Math.max(0,(decoded.length??0)-edges.end)*1000/sampleRate);
+        const delay=transitionMs===undefined||!endedAt?0:residualPauseMs(transitionMs,clock()-endedAt,leading,lastTail);
+        current.onended=()=>{if(token!==generation)return;current.disconnect();source=undefined;endedAt=clock();lastTail=trailing;onEnd();};
+        const begin=()=>{if(token!==generation)return;if(transitionMs!==undefined&&edges.end>edges.start&&decoded.sampleRate)current.start(0,edges.start/sampleRate,(edges.end-edges.start)/sampleRate);else current.start();onStage?.('audio-start');};
+        if(delay>0){transitionTimer=win.setTimeout(begin,delay);}else begin();
         if(token===generation&&typeof nextText==='string'&&nextText.trim()&&nextText.length<=10000){const slot={text:nextText,rate,promise:null};prefetched=slot;slot.promise=prepare(nextText,undefined,slot.rate).then(value=>{if(prefetched===slot)emit('prefetch',value.duration);return value;},()=>null);}
       }catch(error){if(token===generation)onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
     },
