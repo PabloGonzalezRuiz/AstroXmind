@@ -49,11 +49,21 @@ const context = Astro.locals.documentNavigation;
 </style>
 
 <style is:global>
-[data-eco-local-tree], [data-eco-local-tree] ul { list-style:none; margin-block:.2rem; }
-[data-eco-local-tree] li { display:grid; grid-template-columns:minmax(0,1fr) 2rem; align-items:start; gap:.1rem .25rem; margin-block:.15rem; }
-[data-eco-local-tree] li > button { min-width:0; width:100%; margin:0; padding:.3rem; text-align:start; white-space:normal; overflow-wrap:anywhere; color:inherit; background:transparent; border:0; border-radius:.25rem; cursor:pointer; }
+/* Give contextual navigation its own full-width reading lane. */
+[data-sync-sidebar] { container-type:inline-size; }
+[data-sync-sidebar] ul:has([data-eco-local-tree]) { padding-inline-start:.25rem; margin-inline-start:0; }
+[data-sync-sidebar] [data-eco-local-tree],
+[data-sync-sidebar] [data-eco-local-tree] ul { list-style:none; margin:0; padding:0; min-inline-size:0; }
+[data-sync-sidebar] [data-eco-local-tree] ul { border-inline-start:1px solid var(--sl-color-hairline); padding-inline-start:.15rem; }
+[data-eco-local-tree] li { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:.1rem .15rem; margin-block:.15rem; min-inline-size:0; }
+[data-eco-local-tree] li > button { min-width:0; width:100%; margin:0; padding:.25rem .2rem; text-align:start; white-space:normal; word-break:normal; overflow-wrap:normal; hyphens:none; line-height:1.35; color:inherit; background:transparent; border:0; border-radius:.25rem; cursor:pointer; }
 [data-eco-local-tree] li > button[data-eco-target-id] { grid-column:1; grid-row:1; }
-[data-eco-local-tree] li > button[aria-label^="Opciones de lectura:"] { grid-column:2; grid-row:1; text-align:center; }
+[data-eco-local-tree] li > button.eco-sidebar-more { grid-column:2; grid-row:1; inline-size:1.5rem; min-inline-size:1.5rem; min-block-size:1.75rem; padding:0; text-align:center; }
 [data-eco-local-tree] li > :is(ul,[data-eco-sidebar-menu]) { grid-column:1 / -1; min-width:0; }
 [data-eco-local-tree] li > button:hover { background:var(--sl-color-gray-6); }
+@container (max-width:14rem) {
+ [data-eco-local-tree] li { grid-template-columns:minmax(0,1fr); }
+ [data-eco-local-tree] li > button.eco-sidebar-more { grid-column:1; grid-row:2; justify-self:end; }
+ [data-sync-sidebar] [data-eco-local-tree] ul { padding-inline-start:0; }
+}
 </style>
