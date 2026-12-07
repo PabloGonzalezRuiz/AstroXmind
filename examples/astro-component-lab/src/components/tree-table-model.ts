@@ -382,9 +382,13 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
   const widthAt = (level: number) => numberedLevels.has(level) ? 2 : 1;
   // A single, unnumbered, explicitly designated root heading becomes a full-width row.
   const roots = rows.flat().filter(cell => cell.parent === '');
-  const header = separate && roots.length === 1 && roots[0].role === 'heading' && !roots[0].numberLabel && rows.flat().some(cell => cell.parent === roots[0].key) ? roots[0] : undefined;
+  const legacyHeader = separate && roots.length === 1 && roots[0].role === 'heading' && !roots[0].numberLabel && rows.flat().some(cell => cell.parent === roots[0].key) ? roots[0] : undefined;
+  const first = roots[0];
+  const siblingHeader = roots.length > 1 && first?.role === 'heading' && !first.readable && !first.numberLabel && !rows.flat().some(cell => cell.parent === first.key) ? first : undefined;
+  const header = siblingHeader ?? legacyHeader;
   const depth = rows.flat().reduce((max,cell)=>Math.max(max,cell.level+1),0);
-  const headerWidth = Array.from({length:Math.max(1,depth-1)},(_,i)=>widthAt(i+1)).reduce((sum,w)=>sum+w,0);
+  const offset = legacyHeader && !siblingHeader ? 1 : 0;
+  const headerWidth = Array.from({length:Math.max(1,depth-offset)},(_,i)=>widthAt(i+offset)).reduce((sum,w)=>sum+w,0);
   const renderCell = (cell: TableCell) => {
     const semantic = cell.resolvedClass && cell.resolvedClass !== 'none' ? cell.resolvedClass : '';
     const hasNumberCell = separate && Boolean(cell.numberLabel);

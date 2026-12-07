@@ -12,13 +12,13 @@ export function installEcoSidebar(doc){
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
  const entries=[],generatedTitles=[];let closeMenu=()=>{};
  const tableLabel=(table,index)=>{
-  const explicit=table.querySelector('[data-eco-table-title],caption');
+  const explicit=table.querySelector('[data-eco-table-title],caption,td[data-tree-header="true"] .tree-label');
   if(explicit?.textContent.trim()&&visible(explicit))return explicit.textContent.trim();
   const native=table.getAttribute('data-eco-native-root');
   const cells=[...table.querySelectorAll('td[data-tree-key]')];
   const rootCell=native?cells.find(c=>c.id===native||c.id.endsWith(native)):null;
   const roots=cells.filter(c=>c.getAttribute('data-tree-parent')==='');
-  const cell=rootCell??(roots.length===1?roots[0]:null)??cells.find(c=>c.hasAttribute('data-tree-header'));
+  const cell=cells.find(c=>c.hasAttribute('data-tree-header'))??rootCell??(roots.length===1?roots[0]:null);
   const semantic=cell?.querySelector('.tree-label')??cell;
   const copy=semantic?.cloneNode(true);
   copy?.querySelectorAll('button,.tree-number,.tree-fold-summary,[aria-hidden="true"],[data-reading-ignore]').forEach(n=>n.remove());

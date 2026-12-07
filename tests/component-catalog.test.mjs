@@ -644,5 +644,24 @@ test('KEY-01 Space on focused fold controls pauses without native activation or 
 test('VIS-02 contextual hierarchy preserves complete labels and adapts options to available width',()=>{
  const dom=new JSDOM('<nav data-sync-sidebar><ul><li><ul><li><ul><li><a aria-current="page">Artículo 55</a></li></ul></li></ul></li></ul></nav><eco-markdown-reader><article class="sl-markdown-content"><h2>Documento de ensayo</h2><h3>Subapartado</h3><h4>Art. 55: SUSPENSIÓN DE LOS DERECHOS</h4><h5>Nivel cuatro</h5><h6>Nivel cinco</h6></article></eco-markdown-reader>');
  try{const d=dom.window.document;const clean=installEcoSidebar(d);const list=d.querySelector('[data-eco-local-tree]'),buttons=[...list.querySelectorAll('[data-eco-target-id]')];assert.equal(buttons.length,6);assert.ok(buttons.some(b=>b.textContent==='Art. 55: SUSPENSIÓN DE LOS DERECHOS'));assert.equal(list.querySelectorAll('.eco-sidebar-more').length,6);for(const button of buttons){const more=button.parentElement.querySelector(':scope > .eco-sidebar-more');assert.ok(more);more.click();assert.equal(list.querySelectorAll('[data-eco-sidebar-menu]:not([hidden])').length,1);}clean();}finally{dom.window.close();}
- const css=read('src/components/navigation/Sidebar.astro');assert.match(css,/ul:has\(\[data-eco-local-tree\]\).*padding-inline-start:\.25rem/);assert.match(css,/word-break:normal; overflow-wrap:normal/);assert.match(css,/@container \(max-width:14rem\)/);assert.match(css,/grid-column:1; grid-row:2; justify-self:end/);assert.match(read('src/components/navigation/TreeBranch.astro'),/padding-inline-start: \.5rem/);
+ const css=read('src/components/navigation/Sidebar.astro');assert.match(css,/ul:has\(\[data-eco-local-tree\]\).*padding-inline-start:0/);assert.match(css,/word-break:normal; overflow-wrap:normal/);assert.match(css,/@container \(max-width:14rem\)/);assert.match(css,/grid-column:1; grid-row:2; justify-self:end/);assert.match(read('src/components/navigation/TreeBranch.astro'),/padding-inline-start: \.5rem/);
+});
+
+test('VIS-02 Eco container query measures the contextual lane itself',()=>{
+ const css=read('src/components/navigation/Sidebar.astro');
+ assert.match(css,/\[data-sync-sidebar\] \[data-eco-local-tree\] \{ container-type:inline-size; inline-size:100%; max-inline-size:100%;/);
+ assert.match(css,/li:has\(\[data-eco-local-tree\]\).*min-inline-size:0/);
+});
+test('TT-HEADER-01 article heading spans the table, is excluded from reading and labels Eco',()=>{
+ const source=read('src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx');
+ const label='Artículo 55 — Suspensión de los derechos y libertades';
+ assert.ok(source.includes(label+'** [role=heading; readable=false; numbering=none]'));
+ assert.ok(source.includes('numberingLayout="separate"'));
+ const model=buildTreeTableRows('<ul><li>'+label+' [role=heading; readable=false; numbering=none]</li><li>Texto de ensayo<ul><li>Detalle de ensayo</li></ul></li></ul>',{numbering:'none',numberingLayout:'separate',collapsible:'true'});
+ const dom=new JSDOM('<nav data-sync-sidebar><ul><li><a aria-current="page">Artículo 55</a></li></ul></nav><eco-markdown-reader><article class="sl-markdown-content">'+renderTreeTableHtml(model)+'</article></eco-markdown-reader>');
+ try{const d=dom.window.document;const header=d.querySelector('tbody > tr:first-child > td[data-tree-header="true"]');
+ assert.ok(header);assert.equal(header.getAttribute('data-tree-readable'),'false');assert.equal(header.colSpan,2);assert.equal(header.getAttribute('data-tree-parent'),'');assert.equal(header.querySelector('.tree-toggle'),null);assert.equal(d.querySelector('tbody > tr:nth-child(2) > td').getAttribute('data-tree-parent'),'');
+ assert.ok(!JSON.stringify(treeReadingSegments(model)).includes(label));
+ const clean=installEcoSidebar(d);assert.ok([...d.querySelectorAll('[data-eco-target-id]')].some(b=>b.textContent===label));clean();
+ }finally{dom.window.close();}
 });
