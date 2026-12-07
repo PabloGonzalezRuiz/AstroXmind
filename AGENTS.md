@@ -1,5 +1,10 @@
 # Instrucciones de continuidad
 
+## Corte operativo Work · 2026-12-07
+
+[Auditoría y cola de ejecución](docs/audits/2026-12-07-work-handoff.md). Base 4f20547, CI #789 / Build #822 success, Pages #604 pendiente en consulta. KEY-03 OK, TT-06.5 abierto, ECO-CACHE-01 diseño solamente. Prioridad: fixtures y automatización Eco, corregir regresiones demostradas, agrupar aceptación física pendiente, continuar trabajo independiente sin falsear puertas. Esta referencia actualiza los cortes históricos TT-05 del registro y riesgos. No alterar prioridad ni datos privados. OBS-GATE obligatorio.
+
+
 ## ECO-CACHE-01 · Diseño de audio persistente (2026-12-07)
 
 Especificación canónica: [ECO-CACHE-01](docs/47-eco-cache-audio.md). Diseño documentado, no implementado, posterior a la estabilización TT-06.5. Tres modalidades: generación automática al revisar y al modificar contenido previamente inscrito; manual autorizada desde árbol (página/apartado/descendientes); bajo demanda durante escucha, IndexedDB y publicación compartida opcional por lotes autorizados. Estados independientes de desarrollo, revisión humana, inscripción y audio; iconos accesibles y cobertura real. Claves por texto normalizado y perfil/receta, identidad persistente para manifiesto, deduplicación y regeneración incremental, fallback dinámico sin audio obsoleto. No ampliar permisos PAT ni publicar material privado; evaluar almacenamiento y costes con piloto medido, no decidir proveedor aún. Mantener Aurora intacta. OBS-GATE transversal. Prioridad actual: NORM-01, UI-01 / TT-06.5.15 y criterios restantes de R6-MD/KEY-01/02 y mixto/síntesis; KEY-03 aceptada, no repetir.

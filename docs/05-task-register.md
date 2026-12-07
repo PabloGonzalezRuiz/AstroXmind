@@ -1,5 +1,10 @@
 # Registro de tareas
 
+## Corte operativo Work · 2026-12-07
+
+[Auditoría y cola de ejecución](audits/2026-12-07-work-handoff.md). Base 4f20547, CI #789 / Build #822 success, Pages #604 pendiente en consulta. KEY-03 OK, TT-06.5 abierto, ECO-CACHE-01 diseño solamente. Prioridad: fixtures y automatización Eco, corregir regresiones demostradas, agrupar aceptación física pendiente, continuar trabajo independiente sin falsear puertas. Esta referencia actualiza los cortes históricos TT-05 del registro y riesgos. No alterar prioridad ni datos privados. OBS-GATE obligatorio.
+
+
 ## Corte Work · TT-05 · 06-12-2026
 
 Pablo autoriza ejecutar de forma consecutiva todo trabajo automatizable sin pedir revisiones intermedias. No simular aceptación física ni publicar datos privados. Contrato vigente: contador nativo en XMind para ambas procedencias; marcador gris v0.5 identifica original legible; sin marcador, editorial no legible. La wiki conserva celdas independientes y plegado aceptado. Las propuestas históricas de celdas físicas en XMind quedan sustituidas.
