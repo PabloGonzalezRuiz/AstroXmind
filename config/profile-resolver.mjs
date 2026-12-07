@@ -17,8 +17,8 @@ export function resolveProfile(registry,id=registry.defaultProfile,visited=new S
  return merge(entry.extends?resolveProfile(registry,entry.extends,ancestors):{},entry);
 }
 // Runtime choices use stable element/document identities, never DOM row numbers.
-export function resolveAssignment(registry,{elementId,documentId,representation,sessionProfile,localAssignments={},assignments={}}={}){
- const candidates=[sessionProfile,localAssignments.elements?.[elementId],assignments.elements?.[elementId],localAssignments.documents?.[documentId],assignments.documents?.[documentId],localAssignments.representations?.[representation],assignments.representations?.[representation],registry.defaultProfile];
+export function resolveAssignment(registry,{elementId,documentId,representation,sessionProfile,globalProfile,localAssignments={},assignments={}}={}){
+ const candidates=[sessionProfile,localAssignments.elements?.[elementId],assignments.elements?.[elementId],localAssignments.documents?.[documentId],assignments.documents?.[documentId],localAssignments.representations?.[representation],assignments.representations?.[representation],globalProfile,registry.defaultProfile];
  const id=candidates.find(value=>typeof value==='string'&&value.length);
  return {id,settings:resolveProfile(registry,id)};
 }
