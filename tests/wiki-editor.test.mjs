@@ -1120,6 +1120,7 @@ test('PAGE-MODE-01 selects real rendered TreeTable profile before initialization
  assert.equal(resolvePageMode(w),'study');
  applyPageModeTemplates(d);
  assert.equal(table().dataset.treeProfile,'study');
+ const active=table();applyPageModeTemplates(d);assert.equal(table(),active);
  assert.deepEqual(ids(),originalIds);
  assert.deepEqual(JSON.parse(table().dataset.treeReadingPlan),originalPlan);
  assert.equal(d.querySelector('[data-wiki-editor] textarea').value,source);
