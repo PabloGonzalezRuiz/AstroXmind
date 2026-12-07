@@ -13,7 +13,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   controls.querySelector('[data-tree-read="all"]').textContent=adapter.allLabel;
   frame.prepend(controls);
   const dock=doc.createElement('div');dock.className='tree-eco-dock';dock.hidden=true;dock.setAttribute('role','group');dock.setAttribute('aria-label','Controles flotantes de Eco');
-  dock.innerHTML='<strong>Eco · DaveFX</strong><button type="button" data-eco-pause>Pausar</button><button type="button" data-eco-stop>Detener lectura</button><button type="button" data-eco-prev>Anterior</button><button type="button" data-eco-next>Siguiente</button><label>Velocidad <select data-eco-rate><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label><label><input type="checkbox" data-eco-loop> Repetir</label><label><input type="checkbox" data-eco-follow checked> Seguir texto</label><label>Temporizador <select data-eco-sleep><option value="0">Desactivado</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label><output data-eco-countdown></output><span data-eco-status aria-live="polite"></span>';
+  dock.innerHTML='<strong class="eco-dock-brand"><span class="eco-load-spinner" aria-hidden="true"></span>Eco · DaveFX</strong><button type="button" data-eco-pause>Pausar</button><button type="button" data-eco-stop>Detener lectura</button><button type="button" data-eco-prev>Anterior</button><button type="button" data-eco-next>Siguiente</button><label>Velocidad <select data-eco-rate><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label><label><input type="checkbox" data-eco-loop> Repetir</label><label><input type="checkbox" data-eco-follow checked> Seguir texto</label><label>Temporizador <select data-eco-sleep><option value="0">Desactivado</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label><output data-eco-countdown></output><span data-eco-status aria-live="polite"></span>';
   frame.append(dock);
   dock.setAttribute('data-reading-ignore','');
   // El dock no debe depender del scroll ni del recorte de una representación.
@@ -36,7 +36,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   const clock=()=>win.performance.now();
   let traceStart=0,traceId=0;const marks=new Map();
   const trace=(stage,outcome='ok',code,kind,measured)=>{const now=clock();const durationMs=Number.isSafeInteger(measured)&&measured>=0?measured:Math.max(0,Math.round(now-(marks.get(stage)??traceStart)));if(outcome==='start')marks.set(stage,now);win.dispatchEvent(new win.CustomEvent('astroxmind:eco-trace',{detail:{stage,outcome,code,kind,session:traceId,durationMs}}));};
-  const paint=state=>{dock.dataset.ecoState=state;dock.setAttribute('aria-busy',String(state==='loading'));for(const el of dock.querySelectorAll('button:not([data-eco-stop]),select,input'))el.disabled=state==='loading'||state==='error';if((state==='reading'||state==='paused')&&run){dock.querySelector('[data-eco-prev]').disabled=run.index===0;dock.querySelector('[data-eco-next]').disabled=run.index===run.length-1;}};
+  const paint=state=>{dock.dataset.ecoState=state;dock.setAttribute('aria-busy',String(state==='loading'||state==='seeking'));for(const el of dock.querySelectorAll('button:not([data-eco-stop]),select,input'))el.disabled=state==='loading'||state==='error';if((state==='reading'||state==='paused'||state==='seeking')&&run){dock.querySelector('[data-eco-prev]').disabled=run.index===0;dock.querySelector('[data-eco-next]').disabled=run.index===run.length-1;}};
   function finish(outcome,message,code,kind){
     if(!run)return;
     const saved=run.state;trace('session',outcome,code,kind);generation++;run=null;
@@ -57,7 +57,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     let saved;try{saved=adapter.capture();}catch{return reject('TTS_PLAY_FAILED','No se pudo preparar la lectura.');}
     run={state:saved,paused:false,index:0,playback:0,length:plan.length,plan,segment:null};activeByWindow.set(win,stop);stopButton.disabled=false;placeDock();dock.hidden=false;dockLoop.checked=loop.checked;paintPause(false);paint('loading');announce('Preparando audio…');trace('panel');diagnostic('start');
     let unlocked;try{trace('unlock','start');unlocked=player.unlock();}catch{return finish('error','No se pudo activar el audio.','TTS_TREE_UNAVAILABLE','unexpected');}
-    function advance(index){
+    function advance(index,manual=false){
       if(!run||token!==generation)return;
       if(index===plan.length){if(controls.querySelector('[data-tree-read-loop]').checked)index=0;else return finish('ok','Lectura terminada.');}
       run.index=index;run.segment=plan[index];run.advance=advance;dock.querySelector('[data-eco-prev]').disabled=index===0;dock.querySelector('[data-eco-next]').disabled=index===plan.length-1;if(run.paused){try{if(!adapter.reveal(run.segment,dock.querySelector('[data-eco-follow]').checked))return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');paint('paused');sync('paused',run.segment);announce('Eco · En pausa · '+(index+1)+' de '+plan.length);}catch{return finish('error','No se pudo preparar el nodo.','TTS_PLAY_FAILED','unexpected');}return;}
@@ -66,8 +66,8 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
       try{
         const target=adapter.reveal(segment,dock.querySelector('[data-eco-follow]').checked);
         if(!target)return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');
-        if(!run.firstAudio)paint('loading');else paint('reading');trace('segment','start');
-        announce(run.firstAudio?`Leyendo ${index+1} de ${plan.length}`:'Preparando audio…');
+        if(manual)paint('seeking');else if(!run.firstAudio)paint('loading');else paint('reading');trace('segment','start');
+        announce(manual||!run.firstAudio?'Preparando audio…':`Leyendo ${index+1} de ${plan.length}`);
         const started=()=>{if(token!==generation||run?.playback!==playback)return;paint('reading');sync('reading',segment);announce('Leyendo '+(index+1)+' de '+plan.length);if(!run.firstAudio){run.firstAudio=true;trace('first-audio');}else if(run.endedAt!==undefined){trace('gap','ok',undefined,undefined,Math.max(0,Math.round(clock()-run.endedAt)));run.endedAt=undefined;}};
         if(!player.reportsPlayback)started();
         player.play(segment.text,()=>{if(run?.playback===playback&&token===generation&&!run.paused){trace('segment');run.endedAt=clock();advance(index+1);}},code=>{if(token===generation&&run?.playback===playback&&!run.paused)finish('error',code==='TTS_PIPER_LOAD_FAILED'?'No se pudo cargar el modelo DaveFX.':'No se pudo reproducir la lectura DaveFX.',code,'unexpected');},(stage,ms)=>{if(token!==generation||run?.playback!==playback)return;if(stage==='audio-start')started();else if(stage==='synthesis-start')trace('synthesis','start');else if(stage==='synthesis-end')trace('synthesis');else if(stage==='decode-start')trace('decode','start');else if(stage==='decode-end')trace('decode');else if(['model-load','model-reuse','prefetch','prefetch-hit'].includes(stage))trace(stage,'ok',undefined,undefined,ms);},plan[index+1]?.text??(loop.checked?plan[0]?.text:undefined));
@@ -80,7 +80,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     button.addEventListener('click',()=>button.dataset.treeRead==='stop'?stop():start(button.dataset.treeRead));
   }
   dock.querySelector('[data-eco-rate]').addEventListener('change',event=>player.setRate?.(Number(event.target.value)));
-  const seekTo=index=>{if(!run||!Number.isInteger(index)||index<0||index>=run.length)return;run.playback++;run.endedAt=undefined;player.stop();run.advance(index);};
+  const seekTo=index=>{if(!run||!Number.isInteger(index)||index<0||index>=run.length)return;run.playback++;run.endedAt=undefined;player.stop();run.advance(index,true);};
   const seek=delta=>{if(run)seekTo(run.index+delta);};
   const root=adapter.selectionRoot;
   let press=null;
@@ -101,7 +101,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     }
     current.paused=false;paintPause(false);trace('resume');
     // Reanudar desde el comienzo del nodo actual, incluso si se pausó durante la síntesis.
-    try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
+    try{Promise.resolve(player.unlock()).then(()=>{if(run===current&&!current.paused)current.advance(current.index,true);},()=>{if(run===current)finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');});}
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   };
   pauseButton.addEventListener('click',togglePause);
