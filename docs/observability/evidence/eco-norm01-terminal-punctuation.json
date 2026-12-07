@@ -1,0 +1,17 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/piper-player.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_PLAN_INVALID"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Referencia jurídica seguida de punto final: la guarda anterior rechaza el apartado y aplica sólo la expansión genérica.",
+  "sanitizedResult": "Regresión exige conservar puntuación y expandir artículo y apartado; referencias ambiguas no se interpretan parcialmente. Sin texto privado.",
+  "limitations": "Pruebas de cadenas de síntesis, no acreditan pronunciación física DaveFX; no modifica texto fuente ni plan de lectura."
+}
