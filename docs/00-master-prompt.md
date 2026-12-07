@@ -1,5 +1,18 @@
 # Prompt maestro de continuidad
 
+## Actualización operativa · KEY-03 / PR #101 · 2026-12-07
+
+PR #101 fusionada en `282a2c1317748e03c6505c17d055a55f7091ddee`. Head validado `7e95fde0b97ec2dbf11dddc5ca22c054967f9d3c`: CI #785, Wiki Build #818, ambos OBS-GATE y laboratorio independiente success. Pages del merge o sucesor documental pendiente de confirmación.
+
+KEY-03: motor Eco común reutiliza seek(-1/+1); arriba/izquierda anterior, abajo/derecha siguiente, sólo en sesión activa con audio desbloqueado. Reproduciendo salta y reproduce; en pausa salta, resalta y permanece pausado. Reanudación desde inicio del segmento elegido. Conserva velocidad, bucle, temporizador, seguimiento y límites del plan (sin wrap manual, sin salto entre documentos). En pausa respeta seguimiento al revelar el segmento. Excluye controles, edición, menú abierto, modificadores y repetición de tecla. Sin sesión activa las flechas mantienen comportamiento habitual. Regresiones DOM de Markdown y TreeTable, evidencia docs/observability/evidence/tt065-key03-arrows.json. No sustituir pruebas físicas por CI.
+
+PR #100 ya publicada mediante Pages #599 success. Pablo confirma salto entre párrafos y parar/reanudar (#93 comentario 7474885149), aceptación parcial R6-MD/KEY-01/02 sin inferir otros criterios. Banco formal W 11/40 OK, 5 parciales, 24 restantes incluido 15 FAIL pendiente de revalidación; NORM-01/UI-01, síntesis, documentos mixtos y resto de criterios de PR #100 pendientes.
+
+### Prueba física KEY-03 (tras confirmación Pages)
+
+Windows Chrome, Ctrl+F5, Markdown Artículo 159 (fuentes/legislacion/000_constitucion-1978/1830-articulo-159/) y TreeTable (componentes/tree-table/). Iniciar lectura completa; comprobar las cuatro flechas durante reproducción, audio anterior cancelado sin solapamiento, resaltado y continuidad desde destino. Pausar con Espacio, mover en ambos sentidos, verificar resaltado y silencio, reanudar con Espacio desde destino. Comprobar límites sin ampliar selección, velocidad/bucle/temporizador conservados, seguimiento activado/desactivado incluso en pausa. Escape detiene; flechas vuelven a comportamiento habitual. Menú y campos de edición no deben perder sus teclas. Registrar OK/FAIL por entorno en #93, SHA servido si disponible, sin extrapolar a móvil. No repetir casos 04–14 aceptados salvo regresión observada. Continuar pendientes PR #100 y TT-06.5.15 antes de caso 17 (16 táctil). OBS-GATE obligatorio.
+
+
 ## Actualización operativa · Eco PR #100 · 2026-12-07
 
 PR #100 fusionada en `be5cc850abcc1b5847fa9592ddac1e8ff61f1186`, head validado `712883217374c311a6d850648a93feb2370aae66`. CI #782, Wiki Build #815, ambos OBS-GATE y laboratorio independiente: success. Pages pendiente de confirmar antes de abrir pruebas físicas.
