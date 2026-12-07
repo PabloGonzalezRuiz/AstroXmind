@@ -530,3 +530,35 @@ test('UI-01 Eco distinguishes hover from actual focus',()=>{
  assert.match(css,/button:hover:not\(:focus\)\{[^}]*outline:none/);
  assert.match(css,/button:focus\{[^}]*outline:2px solid/);
 });
+
+test('KEY-03 four arrows preserve playing and paused state in Markdown and TreeTable',async()=>{
+ for(const kind of ['markdown','tree']){
+  const dom=new JSDOM('<main><input id="edit"><div id="frame"></div>'+(kind==='markdown'?'<article><p>Uno</p><p>Dos</p><p>Tres</p></article>':'<astro-xmind-tree-table><table><tr><td data-tree-key="0">Uno</td><td data-tree-key="1">Dos</td><td data-tree-key="2">Tres</td></tr></table></astro-xmind-tree-table>')+'</main>');
+  try{
+   const {window}=dom,d=window.document,frame=d.querySelector('#frame'),root=d.querySelector(kind==='markdown'?'article':'astro-xmind-tree-table'),calls=[],rates=[],scrolls=[];let stops=0;
+   const targets=[...root.querySelectorAll(kind==='markdown'?'p':'td')];targets.forEach((t,i)=>t.scrollIntoView=()=>scrolls.push(i));
+   if(kind==='tree'){root.setAttribute('data-tree-reading-plan',JSON.stringify(targets.map((t,i)=>({key:String(i),text:t.textContent}))));root.captureReadingState=()=>({});root.restoreReadingState=()=>{};root.setReadingTarget=()=>{};root.revealNode=k=>targets[Number(k)];}
+   const install=kind==='markdown'?installMarkdownReading:installTreeTableReading;
+   const clean=install(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){stops++;},setRate:r=>rates.push(r),play:(text,end,error,stage,next)=>calls.push({text,end,next})});
+   const dock=frame.querySelector('.tree-eco-dock'),key=(name,target=d.body,extra={})=>{const e=new window.KeyboardEvent('keydown',{key:name,bubbles:true,cancelable:true,...extra});target.dispatchEvent(e);return e.defaultPrevented;};
+   const active=i=>assert.equal(targets[i].getAttribute(kind==='markdown'?'data-eco-markdown-active':'data-tree-reading-active'),'true');
+   assert.equal(key('ArrowDown'),false);frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();active(0);
+   const rate=dock.querySelector('[data-eco-rate]'),loop=dock.querySelector('[data-eco-loop]'),sleep=dock.querySelector('[data-eco-sleep]'),follow=dock.querySelector('[data-eco-follow]');
+   rate.value='1.25';rate.dispatchEvent(new window.Event('change'));loop.checked=true;loop.dispatchEvent(new window.Event('change'));sleep.value='5';sleep.dispatchEvent(new window.Event('change'));
+   assert.equal(key('ArrowUp'),true);assert.equal(calls.length,1);
+   assert.equal(key('ArrowDown'),true);active(1);assert.equal(calls.at(-1).text,'Dos');assert.equal(dock.dataset.ecoState,'reading');
+   calls[0].end();assert.equal(calls.length,2);
+   key('ArrowRight');active(2);assert.equal(calls.at(-1).text,'Tres');assert.equal(calls.at(-1).next,'Uno');
+   key('ArrowRight');assert.equal(calls.length,3);
+   key('ArrowLeft');active(1);assert.equal(calls.at(-1).text,'Dos');
+   key('ArrowUp');active(0);assert.equal(calls.at(-1).text,'Uno');
+   assert.equal(key('ArrowDown',d.querySelector('#edit')),false);assert.equal(key('ArrowDown',d.body,{shiftKey:true}),false);assert.equal(calls.length,5);
+   key(' ');assert.equal(dock.dataset.ecoState,'paused');const n=calls.length;
+   key('ArrowRight');active(1);assert.equal(scrolls.at(-1),1);assert.equal(calls.length,n);assert.equal(dock.dataset.ecoState,'paused');
+   follow.checked=false;const scrollCount=scrolls.length;key('ArrowDown');active(2);assert.equal(scrolls.length,scrollCount);key('ArrowLeft');active(1);key('ArrowUp');active(0);assert.equal(calls.length,n);assert.equal(dock.dataset.ecoState,'paused');
+   assert.equal(rate.value,'1.25');assert.equal(rates.at(-1),1.25);assert.equal(loop.checked,true);assert.equal(sleep.value,'5');assert.equal(follow.checked,false);
+   key(' ');await Promise.resolve();assert.equal(calls.at(-1).text,'Uno');assert.equal(calls.length,n+1);assert.equal(dock.dataset.ecoState,'reading');
+   key('Escape');assert.equal(dock.hidden,true);assert.equal(key('ArrowRight'),false);assert.ok(stops>0);clean();
+  }finally{dom.window.close();}
+ }
+});

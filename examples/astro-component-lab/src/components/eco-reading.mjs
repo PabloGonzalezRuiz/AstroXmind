@@ -60,7 +60,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     function advance(index){
       if(!run||token!==generation)return;
       if(index===plan.length){if(controls.querySelector('[data-tree-read-loop]').checked)index=0;else return finish('ok','Lectura terminada.');}
-      run.index=index;run.segment=plan[index];run.advance=advance;dock.querySelector('[data-eco-prev]').disabled=index===0;dock.querySelector('[data-eco-next]').disabled=index===plan.length-1;if(run.paused){try{if(!adapter.reveal(run.segment,false))return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');paint('paused');sync('paused',run.segment);announce('Eco · En pausa · '+(index+1)+' de '+plan.length);}catch{return finish('error','No se pudo preparar el nodo.','TTS_PLAY_FAILED','unexpected');}return;}
+      run.index=index;run.segment=plan[index];run.advance=advance;dock.querySelector('[data-eco-prev]').disabled=index===0;dock.querySelector('[data-eco-next]').disabled=index===plan.length-1;if(run.paused){try{if(!adapter.reveal(run.segment,dock.querySelector('[data-eco-follow]').checked))return finish('error','No se encuentra el nodo de lectura.','TTS_TREE_TARGET_MISSING','unexpected');paint('paused');sync('paused',run.segment);announce('Eco · En pausa · '+(index+1)+' de '+plan.length);}catch{return finish('error','No se pudo preparar el nodo.','TTS_PLAY_FAILED','unexpected');}return;}
       const playback=++run.playback;
       const segment=plan[index];
       try{
@@ -105,7 +105,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
     catch{finish('error','No se pudo reanudar el audio.','TTS_PLAY_FAILED','unexpected');}
   };
   pauseButton.addEventListener('click',togglePause);
-  const readingKey=event=>{if(!run||activeByWindow.get(win)!==stop||event.defaultPrevented||event.repeat||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey||doc.querySelector('.eco-selection-menu:not([hidden])')||blocked(event)||event.target?.closest?.('[contenteditable], [role="textbox"]'))return;if(event.key==='Escape'){event.preventDefault();stop();}else if(event.key===' '&&run.unlocked){event.preventDefault();togglePause();}};
+  const readingKey=event=>{if(!run||activeByWindow.get(win)!==stop||event.defaultPrevented||event.repeat||event.ctrlKey||event.altKey||event.metaKey||event.shiftKey||doc.querySelector('.eco-selection-menu:not([hidden])')||blocked(event)||event.target?.closest?.('[contenteditable], [role="textbox"]'))return;if(event.key==='Escape'){event.preventDefault();stop();}else if(event.key===' '&&run.unlocked){event.preventDefault();togglePause();}else if(run.unlocked&&['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();seek(event.key==='ArrowUp'||event.key==='ArrowLeft'?-1:1);}};
   doc.addEventListener('keydown',readingKey);
   dock.querySelector('[data-eco-follow]').addEventListener('change',()=>{if(run)sync(run.paused?'paused':'reading',run.segment);});
   const request=event=>{const mode=event.detail?.mode;if(mode==='all')start('all',undefined,Boolean(event.detail?.repeat));else if(mode==='section'&&adapter.sectionPlan){let plan;try{plan=adapter.sectionPlan(event.detail.target);}catch{plan=[];}start('selected',plan,Boolean(event.detail?.repeat));}};

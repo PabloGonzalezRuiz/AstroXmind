@@ -1,0 +1,18 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED",
+    "TTS_TREE_TARGET_MISSING"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Stale completion after keyboard seek, boundary presses and arrow input in editable controls.",
+  "sanitizedResult": "Regression checks four directions, unchanged paused state, resumed destination, follow setting and session settings; no reading text exported.",
+  "limitations": "Simulated keyboard and player; physical keyboard and viewport verification in Chrome required."
+}
