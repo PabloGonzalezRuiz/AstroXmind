@@ -1,3 +1,4 @@
+import {applyPageModeTemplates} from './page-mode.mjs';
 import {installTreeTableReading} from './tree-table-reading.mjs';
 interface TreeReadingState { folded: string[]; x: number; y: number }
 class AstroXmindTreeTable extends HTMLElement {
@@ -357,4 +358,5 @@ class AstroXmindTreeTable extends HTMLElement {
     this.readingCleanup = installTreeTableReading(this,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
   }
 }
+applyPageModeTemplates(document);
 if (!customElements.get('astro-xmind-tree-table')) customElements.define('astro-xmind-tree-table', AstroXmindTreeTable);
