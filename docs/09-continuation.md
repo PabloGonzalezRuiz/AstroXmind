@@ -1,3 +1,7 @@
+## SEM-ENGINE-IDENTITY-01 — decisión de arquitectura (2026-12-08)
+
+Pablo aprueba IA generativa como primera etapa para artículos nuevos, verificación determinista de literalidad, numeración y estructura formal, y revisión humana independiente. AI.SEM 0.1.0 local queda experimental; no presentarlo como IA generativa. Selector de planificación debe identificar tipo, versión y disponibilidad; no activar ejecución ni escrituras. Trazabilidad futura: agente real, versión de instrucciones, commit y ruta de origen verificables; no inventar datos históricos. Prueba guiada de Art69: documento, catálogo, rama Capítulo I, filtros borrador/validados y manifiesto plan-only correctos; un candidato, cero conflictos/incidencias. Rama ajena no comprobable porque selector deriva de ancestros de objetos. Usabilidad pendiente (IDs técnicos, explicaciones); aceptación total no concedida, dispositivo no confirmado. Siguiente: propuesta generativa manual y revisión individual, sin guardar ni alterar originales. TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta.
+
 ## SEM-BATCH-UI-VERIFY-01
 
 PR #145 fusionada en 0daa70211e22edb9be797fab561f871606d04785 tras CI #950 y Wiki #979 SUCCESS. PR #146 prueba DOM PASS en CI #951; astro check TS7006 por parámetro id implícito, corregido con tipo string. Revalidar head reconciliado antes de publicar /sem-batch/. Aceptación física PC/TCL pendiente; no cerrar TT-06.5 ni SEM-PERSIST-01, PR #134 suspendida.
