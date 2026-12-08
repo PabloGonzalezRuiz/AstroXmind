@@ -1,0 +1,28 @@
+---
+import {readSemanticInventory} from '../../scripts/semantic-inventory.mjs';
+import {loadNavigation} from '../../scripts/navigation-content.mjs';
+const inventory=await readSemanticInventory(process.cwd());
+const navigation=loadNavigation(process.cwd());
+const snapshot={...inventory,documents:navigation.traversal.map((id: string)=>({id,branchIds:[...navigation.nodes[id].ancestors,id]}))};
+---
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Planificación semántica · AstroXmind</title></head>
+<body><main data-sem-batch data-inventory={JSON.stringify(snapshot)}>
+<a href={import.meta.env.BASE_URL+'/'}>Volver a la wiki</a>
+<h1>Planificación semántica</h1>
+<p>Inventario publicado de solo lectura. No transforma ni guarda documentos. Los objetos validados están protegidos.</p>
+<div class="filters"><label>Ámbito<select data-scope><option value="catalog">Catálogo</option><option value="document">Documento</option><option value="branch">Rama documental</option><option value="law" disabled>Ley (sin asociación explícita)</option><option value="convocation" disabled>Convocatoria (sin asociación explícita)</option></select></label>
+<label>Destino<select data-target></select></label>
+<label>Estado<select data-state><option value="all">Todos los no validados</option><option value="raw">Original</option><option value="draft">Borrador</option><option value="review">Revisión</option><option value="rejected">Rechazado</option><option value="validated">Validados (protegidos)</option></select></label></div>
+<p role="status" data-status></p>
+<div class="results"><section><h2>Candidatos</h2><ul data-candidates></ul></section><section><h2>Excluidos</h2><ul data-excluded></ul></section><section><h2>Conflictos</h2><ul data-conflicts></ul></section></div>
+<details><summary>Manifiesto de planificación e incidencias</summary><pre data-manifest></pre></details>
+</main></body></html>
+<script>
+import {installSemanticBatch} from '../lib/semantic-batch-ui.mjs';
+const root=document.querySelector<HTMLElement>('[data-sem-batch]');
+if(root?.dataset.inventory)installSemanticBatch(root,JSON.parse(root.dataset.inventory));
+</script>
+<style>
+:global(html){font-family:system-ui,sans-serif;color-scheme:light dark}main{max-width:1100px;margin:auto;padding:16px}h1{font-size:clamp(1.4rem,4vw,2rem)}.filters,.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}label{display:grid;gap:6px;min-width:0}select{font:inherit;min-height:44px;width:100%;max-width:100%}section{border:1px solid #888;border-radius:8px;padding:12px;min-width:0}li,pre{overflow-wrap:anywhere}pre{white-space:pre-wrap}summary{padding:12px;cursor:pointer}h2{font-size:1.15rem}
+</style>
