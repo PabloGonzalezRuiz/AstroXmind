@@ -5,11 +5,12 @@ export function normalizeAppearance(value){
  const size=Number(value?.size);
  return {profile,size:Number.isFinite(size)&&size>=14&&size<=28?Math.round(size):18};
 }
-export function installTreeAppearance(doc){
+const stores=new WeakMap();
+function appearanceStore(doc){
+ if(stores.has(doc))return stores.get(doc);
  const win=doc.defaultView,root=doc.documentElement;
  let saved;try{saved=JSON.parse(win.localStorage.getItem(storage));}catch{}
  let state=normalizeAppearance(saved);
- const tables=()=>doc.querySelectorAll('astro-xmind-tree-table');
  const paint=()=>{
   root.dataset.axTreeAppearance=state.profile;
   const type=config.typography;
@@ -23,7 +24,15 @@ export function installTreeAppearance(doc){
   for(const s of doc.querySelectorAll('select[data-ax-tree-appearance]'))s.value=state.profile;
   for(const s of doc.querySelectorAll('[data-ax-tree-size]'))s.value=String(state.size);
  };
- if(!tables().length)return;
+ const store={get state(){return state;},update(value){state=normalizeAppearance(value);try{win.localStorage.setItem(storage,JSON.stringify(state));}catch{}paint();},paint};
+ stores.set(doc,store);paint();return store;
+}
+export function installTreeAppearance(table){
+ const doc=table.ownerDocument,frame=table.querySelector('.tree-table-frame');
+ if(!frame)return;
+ const store=appearanceStore(doc);
+ if(frame.querySelector(':scope > .ax-tree-appearance-controls')){store.paint();return;}
+
  const bar=doc.createElement('div');bar.className='ax-tree-appearance-controls';bar.setAttribute('data-reading-ignore','true');
  const label=doc.createElement('label');label.textContent='Perfil visual ';
  const select=doc.createElement('select');select.dataset.axTreeAppearance='';
@@ -33,9 +42,9 @@ export function installTreeAppearance(doc){
  const size=doc.createElement('input');size.type='number';size.min='14';size.max='28';size.step='1';size.dataset.axTreeSize='';size.setAttribute('aria-label','Tamaño de letra en píxeles');
  const group=doc.createElement('span');group.className='ax-tree-size-stepper';
  const minus=doc.createElement('button'),plus=doc.createElement('button');
- for(const [button,delta,title] of [[minus,-1,'Reducir tamaño de letra'],[plus,1,'Aumentar tamaño de letra']]){button.type='button';button.textContent=delta<0?'−':'+';button.setAttribute('aria-label',title);button.dataset.axTreeSizeStep=String(delta);button.addEventListener('click',()=>{size.value=String(Math.max(14,Math.min(28,state.size+delta)));update();});}
+ for(const [button,delta,title] of [[minus,-1,'Reducir tamaño de letra'],[plus,1,'Aumentar tamaño de letra']]){button.type='button';button.textContent=delta<0?'−':'+';button.setAttribute('aria-label',title);button.dataset.axTreeSizeStep=String(delta);button.addEventListener('click',()=>{size.value=String(Math.max(14,Math.min(28,store.state.size+delta)));update();});}
  group.append(minus,size,plus);sizeLabel.append(group);bar.append(sizeLabel);
- const update=()=>{state=normalizeAppearance({profile:select.value,size:size.value});try{win.localStorage.setItem(storage,JSON.stringify(state));}catch{}paint();};
+ const update=()=>store.update({profile:select.value,size:size.value});
  select.addEventListener('change',update);size.addEventListener('change',update);size.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();update();}});
- tables()[0].before(bar);paint();
+ frame.insertBefore(bar,frame.querySelector(':scope > .tree-table-scroll'));store.paint();
 }

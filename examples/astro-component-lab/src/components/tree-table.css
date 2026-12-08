@@ -159,3 +159,9 @@ html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) 
 .ax-tree-size-stepper button{min-width:44px;min-height:44px;font:inherit;font-weight:700;color:var(--sl-color-text);background:var(--sl-color-bg);border:1px solid currentColor;border-radius:.3rem;cursor:pointer}
 .ax-tree-size-stepper input{width:4.5rem;min-height:44px;text-align:center;appearance:textfield}
 .ax-tree-size-stepper input::-webkit-inner-spin-button,.ax-tree-size-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
+
+/* TCL-FONT-01: controls belong to the same fullscreen frame and never scroll away with cells. */
+.tree-table-frame > .ax-tree-appearance-controls { position:relative; flex:none; margin-block:.5rem; padding-inline-end:4.7rem; }
+.tree-table-frame:is(:fullscreen,.is-fullscreen) { display:flex; flex-direction:column; }
+.tree-table-frame:is(:fullscreen,.is-fullscreen) > .ax-tree-appearance-controls { padding-inline-end:0; }
+.tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-table-scroll { flex:1; min-height:0; height:auto; }

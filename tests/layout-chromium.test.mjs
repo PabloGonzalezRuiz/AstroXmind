@@ -78,9 +78,9 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await rightFresh.click();assert.ok((await geom()).toc.width>0);
  await leftFresh.click();const noLeft=await geom();assert.equal(noLeft.left.width,0);assert.ok(noLeft.right.width>0);
  await leftFresh.click();assert.ok((await geom()).left.width>0);
- const numeric=freshTablet.locator('[data-ax-tree-size]');await numeric.fill('21');await numeric.press('Enter');assert.equal(await numeric.inputValue(),'21');
- await freshTablet.locator('[data-ax-tree-size-step="1"]').click();assert.equal(await numeric.inputValue(),'22');
- await freshTablet.locator('[data-ax-tree-size-step="-1"]').click();assert.equal(await numeric.inputValue(),'21');
+ const numeric=freshTablet.locator('[data-ax-tree-size]').first();await numeric.fill('21');await numeric.press('Enter');assert.equal(await numeric.inputValue(),'21');
+ await freshTablet.locator('[data-ax-tree-size-step="1"]').first().click();assert.equal(await numeric.inputValue(),'22');
+ await freshTablet.locator('[data-ax-tree-size-step="-1"]').first().click();assert.equal(await numeric.inputValue(),'21');
  await freshTablet.reload();assert.equal(await numeric.inputValue(),'21');
  console.log('[TCL-FIX-01/02/03]',JSON.stringify({bothFresh,noRight,noLeft,size:21}));
  await freshTablet.close();
@@ -89,7 +89,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await tabletPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/');
  await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
  await tabletPage.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
- const profile=tabletPage.locator('select[data-ax-tree-appearance]'), size=tabletPage.locator('[data-ax-tree-size]');
+ const profile=tabletPage.locator('select[data-ax-tree-appearance]').first(), size=tabletPage.locator('[data-ax-tree-size]').first();
  await profile.selectOption('contrast');await size.fill('20');await size.dispatchEvent('change');
  assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'contrast');
  await tabletPage.evaluate(()=>{window.axOriginalTable=document.querySelector('astro-xmind-tree-table');window.axOriginalState=window.axOriginalTable.captureReadingState();});
@@ -157,6 +157,29 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
  assert.equal(await dock.getAttribute('data-eco-state'),'paused');
  await dock.locator('[data-eco-stop]').click();
+ // TCL-FONT-01: native fullscreen or fallback, shared component state, active Eco.
+ await tabletPage.setViewportSize({width:1049,height:535});
+ const frame=activeTable.locator('.tree-table-frame');
+ const localProfile=frame.locator('select[data-ax-tree-appearance]'),localSize=frame.locator('[data-ax-tree-size]');
+ assert.equal(await frame.locator(':scope > .ax-tree-appearance-controls').count(),1);
+ await activeTable.locator('[data-tree-read="all"]').click();
+ await tabletPage.waitForSelector('.tree-eco-dock[data-eco-state="reading"]:not([hidden])');
+ await tabletPage.evaluate(()=>{window.axFontNode=document.querySelector('[data-tree-reading-active="true"]');});
+ await frame.locator('.tree-fullscreen').click();
+ await tabletPage.waitForFunction(()=>!!document.fullscreenElement||!!document.querySelector('.tree-table-frame.is-fullscreen'));
+ assert.ok(await localProfile.isVisible()&&await localSize.isVisible());
+ await localProfile.selectOption('contrast');await localSize.fill('23');await localSize.press('Enter');
+ await frame.locator('[data-ax-tree-size-step="1"]').click();
+ assert.equal(await localSize.inputValue(),'24');
+ const synced=await tabletPage.evaluate(()=>[...document.querySelectorAll('input[data-ax-tree-size]')].every(e=>e.value==='24')&&[...document.querySelectorAll('select[data-ax-tree-appearance]')].every(e=>e.value==='contrast'));
+ assert.ok(synced);assert.equal(await tabletPage.evaluate(()=>window.axFontNode===document.querySelector('[data-tree-reading-active="true"]')),true);
+ assert.equal(await dock.getAttribute('data-eco-state'),'reading');
+ await frame.locator('.tree-fullscreen').click();
+ await tabletPage.waitForFunction(()=>!document.fullscreenElement&&!document.querySelector('.tree-table-frame.is-fullscreen'));
+ assert.equal(await localSize.inputValue(),'24');assert.equal(await dock.getAttribute('data-eco-state'),'reading');
+ await dock.locator('[data-eco-stop]').click();await tabletPage.reload();
+ assert.equal(await localSize.inputValue(),'24');assert.equal(await localProfile.inputValue(),'contrast');
+ console.log('[TCL-FONT-01]',JSON.stringify({insideFrame:true,fullscreen:true,shared:synced,persisted:true,eco:true}));
  console.log('[DEVICE-TCL-02C]',JSON.stringify({syntheticPCM:true,orientation:true,activeNode:true,paused:true,leftPreference:true,rightPreference:true}));
  await tabletPage.close();
 

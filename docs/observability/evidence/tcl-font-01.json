@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-appearance.mjs",
+    "examples/astro-component-lab/src/components/tree-table-client.ts",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs",
+    "tests/device-tcl-02.test.mjs"
+  ],
+  "inducedFailure": "El contrato rechaza el montaje antiguo fuera del frame; la regresión exige acceso en fullscreen.",
+  "sanitizedResult": "Pruebas de contrato y Chromium sin datos personales.",
+  "limitations": "Pendiente ejecución; PCM sintético no sustituye prueba física. Fullscreen nativo o fallback según navegador."
+}
