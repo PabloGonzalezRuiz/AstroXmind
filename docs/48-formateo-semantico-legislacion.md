@@ -1,3 +1,7 @@
+## SEM-BATCH-REVIEW-01 — piloto manual Art70
+
+Ruta `/sem-review/`: fuente BOE de Art70 fijada al commit 36e35ab7fc9656ec6d69b1b10c0a51b7aee18474 y ruta original; propuesta inicialmente vacía, prompt canónico copiable, ChatGPT manual (modelo no verificado), vista TreeTable reutilizada, controles locales de literal normalizado, estructura de lista y numeración original explícita. Hashes de fuente y propuesta, sin guardar ni aprobar. No afirmar corrección semántica ni reversibilidad general; piloto individual, no catálogo de originales completo. AI.SEM sigue experimental. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. Pendiente CI, Pages y aceptación física.
+
 ## SEM-BATCH-UI-01 — panel de planificación publicado
 
 Ruta `/sem-batch/`: inventario real derivado en build, filtros catálogo/documento/rama y estado; ley/convocatoria deshabilitadas hasta asociación explícita. Candidatos/excluidos/conflictos y manifiesto consultable. Validadas siempre protegidas; sin PAT, red, escritura ni transformación. Diseño adaptable con controles de 44px. Prueba DOM con inventario real y registro protegido. Pendiente aceptación física TCL y publicación. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. No Aurora.
