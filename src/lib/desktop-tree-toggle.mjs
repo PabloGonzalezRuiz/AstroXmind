@@ -34,8 +34,8 @@ export function installDesktopTreeToggle(doc){
   if(!panel.id)panel.id='ax-desktop-'+key+'-panel';
   button.setAttribute('aria-controls',panel.id);
   if(key==='left')panel.setAttribute('data-desktop-tree-panel','');
-  const paint=()=>{const collapsed=(media.matches||(key==='right'&&landscape()))&&hidden;root.toggleAttribute(attr,collapsed);button.setAttribute('aria-expanded',String(!collapsed));button.title=(collapsed?'Mostrar ':'Ocultar ')+label;button.setAttribute('aria-label',button.title);};
-  const toggle=()=>{if(!media.matches&&!(key==='right'&&landscape()))return;hidden=!hidden;saved[key]=hidden;try{win.localStorage.setItem(storage,JSON.stringify(saved));}catch{}paint();if(key==='left'&&!hidden)win.requestAnimationFrame(()=>doc.dispatchEvent(new win.CustomEvent('astroxmind:desktop-tree-revealed')));};
+  const paint=()=>{const collapsed=(media.matches||landscape())&&hidden;root.toggleAttribute(attr,collapsed);button.setAttribute('aria-expanded',String(!collapsed));button.title=(collapsed?'Mostrar ':'Ocultar ')+label;button.setAttribute('aria-label',button.title);};
+  const toggle=()=>{if(!media.matches&&!landscape())return;hidden=!hidden;saved[key]=hidden;try{win.localStorage.setItem(storage,JSON.stringify(saved));}catch{}paint();if(key==='left'&&!hidden)win.requestAnimationFrame(()=>doc.dispatchEvent(new win.CustomEvent('astroxmind:desktop-tree-revealed')));};
   button.addEventListener('click',toggle);media.addEventListener('change',paint);tablet.addEventListener('change',paint);portrait.addEventListener('change',paint);paint();
   controls.push(()=>{button.removeEventListener('click',toggle);media.removeEventListener('change',paint);tablet.removeEventListener('change',paint);portrait.removeEventListener('change',paint);root.removeAttribute(attr);if(key==='left')panel.removeAttribute('data-desktop-tree-panel');});
  };

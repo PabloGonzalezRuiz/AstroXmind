@@ -154,3 +154,8 @@ html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) 
 html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td :is(strong,b,.tree-number),html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td[data-tree-role="descriptor"] .tree-label{font-weight:var(--ax-tree-bold)}
 html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td:not(.tree-number-cell) a{color:inherit;text-decoration:underline}
 html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td[data-tree-reading-active="true"]{outline:3px solid white;outline-offset:-4px}
+
+.ax-tree-size-stepper{display:inline-flex;align-items:center;gap:.3rem;vertical-align:middle}
+.ax-tree-size-stepper button{min-width:44px;min-height:44px;font:inherit;font-weight:700;color:var(--sl-color-text);background:var(--sl-color-bg);border:1px solid currentColor;border-radius:.3rem;cursor:pointer}
+.ax-tree-size-stepper input{width:4.5rem;min-height:44px;text-align:center;appearance:textfield}
+.ax-tree-size-stepper input::-webkit-inner-spin-button,.ax-tree-size-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
