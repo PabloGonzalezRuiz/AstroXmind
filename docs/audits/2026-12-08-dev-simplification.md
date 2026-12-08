@@ -16,3 +16,16 @@ Terminar SEM-STORAGE-01.6, migración y gate integral antes de refactor mayor de
 
 ## DEV-SEM-01 checkpoint
 PAT session owns external snapshot and transaction; semantic editor submits revised PMD, preserves local draft on failure, legacy PUT retained. External generic MDX save blocked until full validation. Static wiring regression only; do not activate Art69 before gate, publication and browser acceptance. DEV-CI-01 follows storage migration.
+
+## DEV-COST-01 — Minimizar dependencia de Work y Codex
+Requisito de Pablo: optimizar no sólo duración CI sino consumo de sesiones avanzadas. No conocemos contadores exactos de producto; medir indicadores propios, no prometer ahorro de cuota.
+- Nivel 0: GitHub Actions y scripts deterministas para validación, diagnóstico, generación repetitiva, migraciones y comprobación de publicación. Ningún agente necesario.
+- Nivel 1: Chat ordinario para cambios acotados con archivos identificados, árbol Git, commit y actualización con lease; una entrega por turno cuando sea viable.
+- Nivel 2: Work/Codex sólo para cambios transversales, exploración profunda, ejecución local compleja y fallos que no se resuelvan con el informe determinista. No usar para consultar CI, resumir estado ni repetir tests.
+- DEV-CONTEXT-01: checkpoint operativo pequeño, manifiesto de archivos por subsistema y comandos de validación; cargar sólo fragmentos pertinentes. AGENTS y roadmap siguen canónicos. No eliminar historia.
+- DEV-PREFLIGHT-01: comando local/CI único que clasifique diff, identifique contratos afectados, pruebas, evidencia y riesgos antes de publicar; nunca sustituir OBS-GATE ni omitir controles exigidos.
+- DEV-REPORT-01: informe de fallo estructurado por SHA, paso, archivo, línea, código y prueba; sin secretos ni contenido privado. Proponer comando de reproducción. Reutilizar diagnósticos existentes.
+- DEV-BATCH-01: automatizar migraciones, scaffolding y operaciones masivas con dry-run, diff, control de identidad y guardado atómico; no delegar transformaciones deterministas a IA.
+- DEV-METRICS-01: registrar entregas, número de turnos, commits, cancelaciones, minutos CI, ejecuciones avanzadas declaradas y fallos repetidos; no inferir consumo de tokens, créditos o cuotas de ChatGPT.
+- Evitar que automatizaciones ejecuten desarrollo concurrente sobre una rama activa; usar comprobaciones de estado y lease, registrar bloqueo y no generar bucles de reintento. No afirmar exclusión mutua efectiva hasta implementarla.
+Orden: completar SEM-STORAGE-01 con gate integral; implementar checkpoint y preflight; mejorar diagnósticos; optimizar CI; automatizar tareas repetitivas. Mantener Aurora intacta, PR #134 suspendida y SEM-PERSIST-01/TT-06.5 abiertos. No cambiar automatizaciones existentes sin verificar su coordinación. Estas medidas son política y cola de implementación, no herramientas ya entregadas.
