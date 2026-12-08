@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/lib/semantic-git-save.mjs"
+  ],
+  "phases": [
+    "editor.github"
+  ],
+  "codes": [
+    "GITHUB_CONFLICT",
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-git-save.test.mjs"
+  ],
+  "inducedFailure": "Concurrent head change or corrupted verification response",
+  "sanitizedResult": "No ref update on detected race; no success on mismatch",
+  "limitations": "Mock API tests; editor wiring and actual PAT save remain pending"
+}
