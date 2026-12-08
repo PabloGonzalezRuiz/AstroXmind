@@ -71,3 +71,22 @@ test('SEM-BATCH-CATALOG-02 reads published identity and exact explicit source wi
  assert.equal(plan.candidates[0].revision,item.revision);
  assert.equal(plan.candidates[0].source,undefined);
 });
+
+import {JSDOM as BatchDOM} from 'jsdom';
+import {installSemanticBatch} from '../src/lib/semantic-batch-ui.mjs';
+test('SEM-BATCH-UI-01 real inventory renders read-only plan and protects validated objects',async()=>{
+ const inventory=await readSemanticInventory(process.cwd());
+ const item=inventory.objects.find(o=>o.document==='Constitucion1978.TituloIII.CapituloI.Articulo069');
+ assert.ok(item);
+ const dom=new BatchDOM('<main><select data-scope><option value="catalog">Catálogo</option><option value="document">Documento</option></select><select data-target></select><select data-state><option value="all">Todos</option></select><p data-status></p><ul data-candidates></ul><ul data-excluded></ul><ul data-conflicts></ul><pre data-manifest></pre></main>');
+ const root=dom.window.document.querySelector('main');
+ const protectedItem={...item,id:'protected-test',review:'validated'};
+ installSemanticBatch(root,{...inventory,objects:[...inventory.objects,protectedItem],documents:[]});
+ const plan=JSON.parse(root.querySelector('[data-manifest]').textContent);
+ assert.ok(plan.candidates.some(o=>o.id===item.id));assert.ok(plan.excluded.some(o=>o.id==='protected-test'));
+ assert.equal(plan.candidates.some(o=>o.id==='protected-test'),false);
+ root.querySelector('[data-scope]').value='document';root.querySelector('[data-scope]').dispatchEvent(new dom.window.Event('change'));
+ root.querySelector('[data-target]').value=item.document;root.querySelector('[data-target]').dispatchEvent(new dom.window.Event('change'));
+ assert.equal(JSON.parse(root.querySelector('[data-manifest]').textContent).target,item.document);
+ dom.window.close();
+});
