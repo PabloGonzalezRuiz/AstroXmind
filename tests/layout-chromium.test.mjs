@@ -341,6 +341,68 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  assert.equal(await mixed.evaluate(()=>window.axMixed.workerCreations),2);
  await liveDock.locator('[data-eco-stop]').click();await idle();await assertClean();
  console.log('[ECO-IDENTITY-01]',JSON.stringify({stableAcrossView:true,foldStable:true,anchorLocal:true,offlineFlag:true,workerFailure:true,workerRecreated:true,syntheticPCM:true}));
+
+ // ECO-PREVIEW-02: actual editor, no credentials or real GitHub writes.
+ const writes=[];
+ await mixed.route('https://api.github.com/**',async route=>{
+  if(!['GET','HEAD','OPTIONS'].includes(route.request().method()))writes.push(route.request().method());
+  await route.abort();
+ });
+ await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/banco-eco/?mode=study');
+ const ed=mixed.locator('[data-wiki-editor]'),workspace=ed.locator('[data-editor-workspace]'),input=workspace.locator('textarea'),preview=workspace.locator('[data-editor-result]');
+ const published=mixed.locator('eco-markdown-reader .sl-markdown-content astro-xmind-tree-table').first();
+ await mixed.waitForFunction(()=>document.querySelector('eco-markdown-reader astro-xmind-tree-table[data-ready="true"]'));
+ const publishedPlan=await published.getAttribute('data-tree-reading-plan');
+ const publishedFold=await published.evaluate(t=>t.captureReadingState().folded);
+ const openEditor=async()=>{await ed.locator('[data-page-actions] summary').click();await ed.locator('[data-editor-open]').click();await workspace.waitFor({state:'visible'});};
+ const local=preview.locator('astro-xmind-tree-table').first();
+ const localRead=local.locator('[data-tree-read="all"]');
+ const releasePending=()=>mixed.evaluate(()=>{const m=window.axMixed;m.hold=false;for(const send of m.pending.values())send();m.pending.clear();});
+ const verifyPublished=async()=>{assert.equal(await published.getAttribute('data-tree-reading-plan'),publishedPlan);assert.deepEqual(await published.evaluate(t=>t.captureReadingState().folded),publishedFold);assert.equal(await published.locator('[data-tree-reading-active]').count(),0);assert.deepEqual(writes,[]);};
+ const noResidual=async()=>{await idle();assert.equal(await mixed.locator('[data-tree-reading-active],[data-eco-markdown-active],[data-eco-active]').count(),0);await verifyPublished();};
+ await openEditor();await local.waitFor();
+ const originalSource=await input.inputValue();
+ const changed=originalSource.replace('Primera tabla','Primera tabla LOCAL PREVIEW');
+ assert.notEqual(changed,originalSource);
+ await input.fill(changed);
+ await mixed.waitForFunction(()=>document.querySelector('[data-editor-result] astro-xmind-tree-table')?.getAttribute('data-tree-reading-plan')?.includes('LOCAL PREVIEW'));
+ assert.equal(await ed.locator('[data-pat-save]').isDisabled(),true);
+ const beforeFold=await local.evaluate(t=>t.captureReadingState().folded);
+ await local.locator('.tree-toggle').first().click();assert.notDeepEqual(await local.evaluate(t=>t.captureReadingState().folded),beforeFold);await verifyPublished();
+ await local.locator('.tree-toggle').first().click();assert.deepEqual(await local.evaluate(t=>t.captureReadingState().folded),beforeFold);
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ await localRead.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
+ assert.ok(await mixed.evaluate(()=>window.axMixed.requests.some(s=>s.includes('LOCAL PREVIEW'))));
+ assert.equal(await workspace.locator('.tree-eco-dock:not([hidden])').count(),1);
+ // Rebuilding an edited table cancels a held synthesis and permits subsequent reading.
+ await input.fill(changed.replace('LOCAL PREVIEW','LOCAL REBUILT'));
+ await mixed.waitForFunction(()=>document.querySelector('[data-editor-result] astro-xmind-tree-table')?.getAttribute('data-tree-reading-plan')?.includes('LOCAL REBUILT'));
+ await releasePending();await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await noResidual();
+ // Re-rendering a cached (unchanged) table must not remove reading controls.
+ await workspace.locator('[data-editor-view="result"]').click();
+ await workspace.locator('[data-editor-view="split"]').click();
+ assert.equal(await localRead.count(),1);
+ await clearStates();await localRead.click();await reading();
+ assert.ok(await mixed.evaluate(()=>window.axMixed.requests.some(s=>s.includes('LOCAL REBUILT'))));
+ await liveDock.locator('[data-eco-stop]').click();await noResidual();
+ assert.deepEqual(await local.evaluate(t=>t.captureReadingState().folded),beforeFold);
+ // Normal close during held synthesis; late response remains inert.
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ await localRead.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
+ mixed.once('dialog',d=>d.accept());await ed.locator('[data-editor-close]').click();
+ await workspace.waitFor({state:'hidden'});await releasePending();await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await noResidual();
+ // Preserve textarea Escape-to-Tab contract; native dialog Escape from close control.
+ await openEditor();await localRead.waitFor();await clearStates();await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ await localRead.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
+ await input.focus();await input.press('Escape');
+ assert.equal(await workspace.evaluate(el=>el.open),true,'textarea Escape is reserved for keyboard navigation');
+ assert.equal(await liveDock.getAttribute('data-eco-state'),'loading');
+ const closeControl=ed.locator('[data-editor-close]');await closeControl.focus();
+ mixed.once('dialog',d=>d.accept());await closeControl.press('Escape');
+ await workspace.waitFor({state:'hidden'});await releasePending();await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await noResidual();
+ assert.equal(await preview.locator('astro-xmind-tree-table').count(),0);
+ assert.equal(await input.inputValue(),changed.replace('LOCAL PREVIEW','LOCAL REBUILT'));
+ console.log('[ECO-PREVIEW-02]',JSON.stringify({unsaved:true,independentFold:true,rebuild:true,cachedReconnect:true,normalClose:true,escapeClose:true,lateCancel:true,noWrites:true,syntheticPCM:true}));
  await mixed.close();
 
  }finally{await browser?.close();server.kill();}
