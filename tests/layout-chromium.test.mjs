@@ -208,14 +208,16 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
   const NativeWorker=window.Worker;
   window.axMixed={requests:[],pending:new Map(),hold:false,delay:0,states:[],diagnostics:[],starts:0,ends:0};
   const m=window.axMixed;
+  m.workerCreations=0;m.workerTerminations=0;
   const realNow=Date.now.bind(Date);m.clockOffset=0;Date.now=()=>realNow()+m.clockOffset;
   m.failNext=false;
   document.addEventListener('astroxmind:eco-state',e=>{const d=e.detail;if(d.state==='reading')m.states.push({index:d.index,length:d.length,target:d.target?.tagName,table:[...document.querySelectorAll('astro-xmind-tree-table')].indexOf(d.target)});});
   window.addEventListener('astroxmind:component-diagnostic',e=>m.diagnostics.push(e.detail));
   window.Worker=class {
-   constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);}
+   constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);m.workerCreations++;}
    postMessage({id,text}){
     m.requests.push(text);
+    if(!navigator.onLine){queueMicrotask(()=>this.onerror?.({preventDefault(){}}));return;}
     if(m.failNext){m.failNext=false;queueMicrotask(()=>this.onmessage?.({data:{id,code:'TTS_PIPER_SYNTH_FAILED',message:'PRIVATE_SYNTHETIC_LIFECYCLE'}}));return;}
     const send=()=>{const rate=16000,samples=rate/4,buffer=new ArrayBuffer(44+samples*2),v=new DataView(buffer);
      const str=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};
@@ -224,7 +226,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
      this.onmessage?.({data:{id,buffer}});};
     if(m.hold)m.pending.set(id,send);else setTimeout(send,m.delay);
    }
-   terminate(){}
+   terminate(){m.workerTerminations++;}
   };
  });
  await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/banco-eco/?mode=study');
@@ -313,6 +315,32 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await mixed.reload();await mixed.waitForFunction(()=>document.querySelectorAll('astro-xmind-tree-table[data-ready="true"]').length===2);
  await idle();await assertClean();
  console.log('[ECO-LIFECYCLE-01]',JSON.stringify({timerDeadline:true,diagnosticError:true,sanitizedReport:true,retry:true,navigation:true,reload:true,syntheticPCM:true}));
+
+ // ECO-IDENTITY-01: actual compiled UI identities remain stable after folding and a view change.
+ const identityRows=()=>mixed.locator('[data-eco-local-tree] button[data-eco-target-id]').evaluateAll(nodes=>nodes.filter(n=>n.querySelector('[data-eco-representation-icon="treetable"]')).map(n=>({id:n.dataset.ecoTargetId,kind:n.dataset.ecoIdentity})));
+ await mixed.waitForFunction(()=>document.querySelectorAll('[data-eco-local-tree] [data-eco-representation-icon="treetable"]').length===2);
+ assert.deepEqual(await identityRows(),ids);
+ const foldButton=tables.first().locator('.tree-toggle').first();
+ await foldButton.click();assert.deepEqual(await identityRows(),ids);
+ await foldButton.click();await assertClean();
+ await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/banco-eco/?mode=normal');
+ await mixed.waitForFunction(()=>document.querySelectorAll('astro-xmind-tree-table[data-ready="true"]').length===2&&document.querySelectorAll('[data-eco-local-tree] [data-eco-representation-icon="treetable"]').length===2);
+ assert.deepEqual(await identityRows(),ids);
+ // Offline cold worker failure: Chromium offline flag + synthetic worker onerror.
+ // This exercises real player cleanup, not real ONNX download or network infrastructure.
+ await mixed.context().setOffline(true);
+ try{
+  await readDoc.click();
+  await mixed.waitForSelector('.tree-eco-dock[data-eco-state="error"]:not([hidden])');
+  assert.equal(await mixed.locator('[data-tree-reading-active],[data-eco-markdown-active],[data-eco-active]').count(),0);
+  assert.ok(await mixed.evaluate(()=>!navigator.onLine&&window.axMixed.workerCreations===1&&window.axMixed.workerTerminations===1&&window.axMixed.diagnostics.some(d=>d.code==='TTS_PIPER_LOAD_FAILED'&&d.outcome==='error')));
+  assert.equal((await states()).length,0);
+ }finally{await mixed.context().setOffline(false);}
+ await mixed.waitForFunction(()=>navigator.onLine);
+ await readDoc.click();await reading();
+ assert.equal(await mixed.evaluate(()=>window.axMixed.workerCreations),2);
+ await liveDock.locator('[data-eco-stop]').click();await idle();await assertClean();
+ console.log('[ECO-IDENTITY-01]',JSON.stringify({stableAcrossView:true,foldStable:true,anchorLocal:true,offlineFlag:true,workerFailure:true,workerRecreated:true,syntheticPCM:true}));
  await mixed.close();
 
  }finally{await browser?.close();server.kill();}

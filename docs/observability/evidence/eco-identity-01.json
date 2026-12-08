@@ -1,0 +1,19 @@
+{
+  "files": [
+    "tests/layout-chromium.test.mjs",
+    "tests/navigation-rendered.test.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_PIPER_LOAD_FAILED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs",
+    "tests/navigation-rendered.test.mjs"
+  ],
+  "inducedFailure": "Duplicar referencia raíz en fixture DOM; Chromium offline y worker sintético emite onerror en arranque frío.",
+  "sanitizedResult": "Identidad local inequívoca en duplicados, error de carga registrado, worker terminado y recreado en reintento; log de booleanos.",
+  "limitations": "Worker PCM sintético; no prueba descarga ONNX real, caché de modelo, voz ni aceptación física. Pendiente CI."
+}
