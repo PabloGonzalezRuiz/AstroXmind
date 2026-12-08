@@ -1,0 +1,14 @@
+---
+interface Heading { slug:string; text:string; children:Heading[] }
+interface Props { items:Heading[] }
+const {items}=Astro.props;
+---
+<ul class="ax-heading-list">
+ {items.map(item=><li><a href={'#'+item.slug}>{item.text}</a>{item.children.length>0&&<Astro.self items={item.children}/>}</li>)}
+</ul>
+<style>
+ ul {list-style:none;padding:0;margin:0;}
+ li ul {padding-inline-start:1rem;}
+ a {display:block;padding:.55rem .4rem;line-height:1.35;color:var(--sl-color-text);text-decoration:none;overflow-wrap:break-word;}
+ a:hover,a:focus-visible {color:var(--sl-color-text-accent);}
+</style>

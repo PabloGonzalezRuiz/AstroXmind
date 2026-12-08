@@ -109,10 +109,12 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  const compactPath=main.querySelector('.breadcrumbs.compact .compact-path');
  assert.ok(compactPath?.querySelector('details.ancestor-path'));
  assert.equal(compactPath.querySelector('details.ancestor-path').hasAttribute('open'),false);
- const mobileTree=titlePage.querySelector('nav[aria-label="Índice de la norma"]');
+ const mobileTree=titlePage.querySelector('details[data-source-tree]');
  assert.equal(links(mobileTree).length,211);
  assert.equal(mobileTree.querySelector('[aria-current="page"]').getAttribute('href'),index.nodes[id('ti')].url);
- assert.ok(mobileTree.querySelector('details[data-source-tree]'));
+ assert.ok(mobileTree.matches('details[data-source-tree]'));
+ assert.ok(mobileTree.querySelector('summary'));
+ assert.ok(mobileTree.parentNode.querySelector('details[data-ax-mobile-toc]'));
  assert.equal(getNavigationContext(index,id('a13')).next.id,id('csegundo'));
  assert.equal(getNavigationContext(index,id('csegundo')).next.id,id('a14'));
  assert.equal(getNavigationContext(index,id('a80')).next.id,id('csegundo-2'));

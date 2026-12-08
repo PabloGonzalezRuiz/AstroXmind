@@ -6,7 +6,7 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
 <div class="site-title-settings">
   <details class="header-menu" data-header-menu data-pagefind-ignore>
     <summary aria-label="Abrir menú de AstroXmind" title="Menú de AstroXmind">
-      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></svg>
     </summary>
     <nav class="header-menu-panel" aria-label="Menú de AstroXmind">
       <div data-private-menu hidden>
@@ -58,6 +58,7 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
   .settings-link { display: inline-flex; align-items: center; gap: .3rem; flex: none; color: var(--sl-color-text); font-size: .75rem; text-decoration: none; padding: .35rem; border-radius: .3rem; }
   .settings-link:hover, .settings-link:focus-visible { background: var(--sl-color-accent-low); }
   [data-private-menu][hidden], [data-private-menu-status][hidden] { display: none !important; }
+  @media (max-width: 49.999rem) { .header-menu-panel { top: calc(var(--sl-nav-height, 3.5rem) + var(--sl-mobile-toc-height, 2.5rem) + .25rem); max-height: calc(100dvh - var(--sl-nav-height, 3.5rem) - var(--sl-mobile-toc-height, 2.5rem) - 1rem); } }
   @media (max-width: 65rem) { .settings-link span { display: none; } }
   @media print { .settings-link, .header-menu { display: none; } }
 </style>
