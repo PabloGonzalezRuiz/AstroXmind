@@ -1002,3 +1002,7 @@ Añadida prueba Chromium con worker simulado y PCM sintético de 30 s, controlad
 
 ## DEVICE-TCL-02C.3 — Anclaje de posición (2026-12-08)
 CI #883 y Wiki Build #913, laboratorio independiente, ambos OBS-GATE y regresión Eco PCM confirmados OK en 64a1c692. Se añade anclaje semántico de celda Eco o contenido visible antes de rotación, ajuste de scroll tras reflow sin sustituir DOM ni reiniciar audio y prueba de intersección de celda activa con viewport libre de cabecera. Nueva revisión pendiente de CI. No implica igualdad de posición en píxeles ni aceptación física; TT-06.5 abierto.
+
+
+### DEVICE-TCL-02C.4 — Corrección de limpieza
+CI #884 FAIL en pruebas DOM: cancelAnimationFrame ausente en doble de navegador; Build #914 y OBS-GATE wiki OK. Se protege cancelación opcional, callbacks tras desmontaje y rotaciones superpuestas; regresión inducida de limpieza añadida. Pendiente nueva CI/Chromium, no fusionar todavía ni cerrar TT-06.5.
