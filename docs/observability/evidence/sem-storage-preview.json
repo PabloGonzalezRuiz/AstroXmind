@@ -1,0 +1,17 @@
+{
+  "files": [
+    "src/lib/wiki-editor-mdx.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-preview-reference.test.mjs"
+  ],
+  "inducedFailure": "Referencia breve tratada como registro legado codificado",
+  "sanitizedResult": "La referencia queda fuera de las filas y del contenido visible",
+  "limitations": "Prueba DOM; aún no conecta la resolución de objetos al editor ni migra Art69"
+}
