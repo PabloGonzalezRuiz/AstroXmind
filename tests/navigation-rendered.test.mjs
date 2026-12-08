@@ -124,7 +124,8 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  assert.ok(readPage(index.nodes[id('firma')].url).querySelector('.end-of-source'));
  assert.deepEqual(manifest.filter(r=>r.status==='tabla-origen').length,61);
  assert.deepEqual(manifest.filter(r=>r.status==='arbol-origen').length,7);
- assert.deepEqual(manifest.filter(r=>r.status==='sin-elaborar').length,101);
+ assert.deepEqual(manifest.filter(r=>r.status==='sin-elaborar').length,100);
+ assert.deepEqual(manifest.filter(r=>r.status==='tabla-semantic').map(r=>r.source_id),['BOE-A-1978-31229#a69']);
  for(const article of manifest.filter(r=>/^BOE-A-1978-31229#a\d+$/.test(r.source_id))){
   const page=readPage(index.nodes[article.id].url);
   assert.ok(page.querySelector('h1.legislation-title'));

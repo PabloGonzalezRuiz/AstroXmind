@@ -82,14 +82,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
         <button type="button" data-editor-view="result" aria-pressed="false">Resultado</button>
       </div>
     </div>
-    {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <section data-semantic-panel hidden aria-label="Transformación semántica" data-reading-ignore>
-      <label>Agente <select data-semantic-agent><option value="AI.SEM">SEM · reglas locales (piloto)</option></select></label>
-      <p data-semantic-status role="status"></p>
-      <div data-semantic-lab hidden><label>Modo <select data-semantic-mode><option value="from-scratch">Desde cero</option><option value="preserve-structure">Conservar estructura</option></select></label> <button type="button" data-semantic-copy>Copiar petición a ChatGPT</button> <button type="button" data-semantic-save-pmd>Guardar PMD</button><p data-semantic-fidelity role="status"></p><div class="semantic-columns"><label>Markdown original<textarea data-semantic-original readonly></textarea></label><label>PMD editable<textarea data-semantic-pmd spellcheck="false"></textarea></label><div>TreeTable real<div data-semantic-live></div></div></div><p>El agente se ejecuta en ChatGPT; pega su respuesta en PMD. Guardar usa la conexión GitHub existente.</p></div>
-      <label>Revisión <select data-semantic-review><option value="draft">Elaborado</option><option value="review">En revisión</option><option value="validated">Validado</option><option value="rejected">Rechazado</option></select></label>
-      <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button> <button type="button" data-semantic-close>Cerrar</button>
-      <details><summary>Comparar original, anterior y propuesta</summary><pre data-semantic-comparison></pre></details>
-    </section>}
+
     <div class="editor-panels">
       <div class="editor-source">
         <label for={`${prefix}wiki-markdown`}>{language} <small id={`${prefix}editor-keyboard-help`}>Tab: +2 espacios · Mayús+Tab: −2 · Enter: continuar lista · Esc, Tab: navegar · Mayús+F10: crear</small></label>
@@ -100,6 +93,14 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
         <div data-editor-result></div>
       </section>
     </div>
+    {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <section data-semantic-panel hidden aria-label="Transformación semántica" data-reading-ignore>
+      <label>Agente <select data-semantic-agent><option value="AI.SEM">SEM · reglas locales (piloto)</option></select></label>
+      <p data-semantic-status role="status"></p>
+      <div data-semantic-lab hidden><label>Modo <select data-semantic-mode><option value="from-scratch">Desde cero</option><option value="preserve-structure">Conservar estructura</option></select></label> <button type="button" data-semantic-copy>Copiar petición a ChatGPT</button> <button type="button" data-semantic-save-pmd>Guardar PMD</button><p data-semantic-fidelity role="status"></p><div class="semantic-columns"><label>Markdown original<textarea data-semantic-original readonly></textarea></label><label>PMD editable<textarea data-semantic-pmd spellcheck="false"></textarea></label><div>TreeTable real<div data-semantic-live></div></div></div><p>El agente se ejecuta en ChatGPT; pega su respuesta en PMD. Guardar usa la conexión GitHub existente.</p></div>
+      <label>Revisión <select data-semantic-review><option value="draft">Elaborado</option><option value="review">En revisión</option><option value="validated">Validado</option><option value="rejected">Rechazado</option></select></label>
+      <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button> <button type="button" data-semantic-close>Cerrar</button>
+      <details><summary>Comparar original, anterior y propuesta</summary><pre data-semantic-comparison></pre></details>
+    </section>}
     <div class="workspace-footer editor-toolbar">
       <button type="button" data-editor-download disabled>Descargar Markdown</button>
       <p data-editor-status role="status"></p>
