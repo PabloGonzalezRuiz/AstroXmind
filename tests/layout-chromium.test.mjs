@@ -182,6 +182,8 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await tabletPage.evaluate(()=>{const frame=document.querySelector('astro-xmind-tree-table .tree-table-frame');frame.requestFullscreen=()=>Promise.reject(new Error('TCL-FONT-01 forced fallback'));});
  await frame.locator('.tree-fullscreen').click();
  await tabletPage.waitForSelector('.tree-table-frame.is-fullscreen');
+ const headerBlocked=await tabletPage.evaluate(()=>getComputedStyle(document.querySelector('header.header')).visibility==='hidden');
+ assert.ok(headerBlocked,'fallback must suppress page header');
  assert.ok(await localProfile.isVisible()&&await localSize.isVisible());
  await localProfile.selectOption('color');
  await frame.locator('[data-ax-tree-size-step="-1"]').click();
@@ -190,6 +192,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  assert.equal(await tabletPage.evaluate(()=>window.axFontNode===document.querySelector('[data-tree-reading-active="true"]')),true);
  await frame.locator('.tree-fullscreen').click();
  await tabletPage.waitForFunction(()=>!document.querySelector('.tree-table-frame.is-fullscreen'));
+ assert.equal(await tabletPage.evaluate(()=>getComputedStyle(document.querySelector('header.header')).visibility),'visible');
  assert.equal(await localSize.inputValue(),'23');
  await localProfile.selectOption('contrast');await localSize.fill('24');await localSize.press('Enter');
  console.log('[TCL-FONT-01-FALLBACK]',JSON.stringify({insideFrame:true,forcedFallback:true,eco:true}));

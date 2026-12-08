@@ -1034,3 +1034,7 @@ Se fuerza rechazo de requestFullscreen en una segunda entrada y se comprueba cam
 
 ### TCL-FONT-01D — Corrección OBS-GATE
 Wiki Build #924 compilación OK, OBS-GATE FAIL por aserción estática del stepper anterior: state.size ahora store.state.size. Se actualiza la aserción sin relajar límites. CI #894 aún no completada; logs parciales no disponibles (404). Pendiente nueva validación y publicación.
+
+
+### TCL-FONT-01F — Corrección de superposición fallback
+CI #895 llega a salida del fullscreen alternativo y falla por cabecera de página interceptando el botón. Se oculta chrome de página exclusivamente mientras el fallback está activo, sin mover DOM ni modificar sesión Eco, y se verifica restauración después de salida. Pendiente nueva CI/OBS-GATE. DEVICE-TCL-02 aceptado; TT-06.5 abierto.
