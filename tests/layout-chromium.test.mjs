@@ -58,6 +58,14 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await touchPage.locator('.eco-selection-menu[data-eco-touch]:not([hidden]) [data-eco-choice="close"]').tap();
  console.log('[ECO-TOUCH-01]',JSON.stringify({kind,...result}));
  }
+ await touchPage.goto('http://127.0.0.1:4329/AstroXmind/laboratorio-dispositivo/');
+ await touchPage.waitForFunction(()=>document.querySelector('[data-device-report]')?.textContent.includes('schemaVersion'));
+ for(const [width,height] of [[1200,800],[800,1200]]){
+ await touchPage.setViewportSize({width,height});await touchPage.waitForFunction(w=>JSON.parse(document.querySelector('[data-device-report]').textContent).capabilities.viewport.width===w,width);
+ await touchPage.locator('[data-device-input]').tap();
+ const report=JSON.parse(await touchPage.locator('[data-device-report]').textContent());assert.equal(report.capabilities.orientation,width>height?'landscape':'portrait');assert.ok(report.observedInput.includes('touch'));assert.equal(report.piper,null);assert.ok(await touchPage.locator('[data-device-export]').isVisible());
+ console.log('[DEVICE-TCL-01]',JSON.stringify({width,height,orientation:report.capabilities.orientation,touch:true}));
+ }
  await touchPage.close();
  }finally{await browser?.close();server.kill();}
 });

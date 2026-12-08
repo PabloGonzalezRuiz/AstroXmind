@@ -854,3 +854,10 @@ test('ECO-TOUCH-01 preserves native context menu, focus and captured plan on tou
  const button=menu.querySelector('[data-eco-choice="loop"]');button.dispatchEvent(new w.MouseEvent('pointerdown',{bubbles:true,cancelable:true}));w.getSelection().removeAllRanges();d.dispatchEvent(new w.Event('selectionchange'));assert.equal(menu.hidden,false);button.click();assert.equal(calls[0][1][0].text,'dos');assert.equal(calls[0][2],true);assert.equal(menu.hidden,true);clean();
  }finally{dom.window.close();}
 });
+
+import {measureDevice,installDeviceLab} from '../src/lib/device-lab.mjs';
+test('DEVICE-TCL-01 measures actual CSS geometry and excludes sensitive fields; supports voluntary Piper failure and cancellation',async()=>{
+ const dom=new JSDOM('<section><button data-device-input></button><p data-device-selection>PRIVATE SAMPLE</p><button data-device-piper></button><button data-device-stop disabled></button><button data-device-export></button><button data-device-fullscreen></button><p data-device-status></p><pre data-device-report></pre></section>');
+ try{const w=dom.window,d=w.document;w.matchMedia=q=>({matches:q.includes('coarse')||q.includes('landscape')});Object.defineProperty(w,'innerWidth',{value:1200,writable:true});Object.defineProperty(w,'innerHeight',{value:800});const m=measureDevice(w);assert.equal(m.viewport.width,1200);assert.equal(m.orientation,'landscape');assert.equal(m.coarse,true);assert.equal(m.memoryGiB,null);let calls=0,stops=0;const lab=installDeviceLab(d.querySelector('section'),w,{unlock:()=>Promise.resolve(),play:()=>{calls++;},stop:()=>{stops++;}});assert.equal(calls,0);d.querySelector('[data-device-piper]').click();await Promise.resolve();assert.equal(calls,1);d.querySelector('[data-device-stop]').click();assert.equal(stops,1);assert.equal(lab.report.piper.outcome,'cancelled');w.innerWidth=800;w.dispatchEvent(new w.Event('resize'));assert.equal(lab.report.capabilities.viewport.width,800);assert.doesNotMatch(JSON.stringify(lab.report),/PRIVATE SAMPLE|userAgent|token/);
+ }finally{dom.window.close();}
+});

@@ -981,3 +981,9 @@ PR #122 fusionada en 9810b840d99bc68ef26f8efd3930db4a34aa1920; CI #866 y Wiki Bu
 
 ### ECO-TOUCH-01
 Incidencia física iPhone: menú nativo de selección superpuesto a Eco. Barra inferior sin foco automático y captura semántica antes de activar acción; escritorio conserva KEY-01. Pendiente CI, OBS-GATE y aceptación física. TT-06.5 sigue abierto; VIS-LAYOUT-03 conserva aceptación pendiente independiente.
+
+## DEVICE-TCL-01 — plataformas prioritarias (2026-12-08)
+Por decisión del usuario, Windows/Chrome y TCL NXTPAPER 14/Android/Chrome son plataformas prioritarias de aceptación de estudio; iPhone/Safari se mantiene como compatibilidad y regresión, sin invalidar criterios físicos históricos de TT-06.5. Medir viewport CSS, DPR, orientación, capacidades de entrada y geometría real; no identificar el dispositivo por UA ni inferir dimensiones CSS de la resolución física. Priorizar horizontal/vertical, selección Eco, Piper, plegado/flotabilidad, luego contraste monocromático y lápiz; PWA/offline y manuscrita quedan como investigación posterior, no promesas. Laboratorio local voluntario `/laboratorio-dispositivo/`, informe saneado sin UA, textos seleccionados, tokens, URLs privadas ni envío automático. OBS-GATE obligatorio. No cerrar TT-06.5; VIS-LAYOUT-03 pendiente de aceptación propia.
+
+### ECO-TOUCH-01 — aceptación física iPhone
+Usuario confirma explícitamente 8/8 OK (selección Markdown y TreeTable, barra inferior, tiradores, lectura selección, bucle, desde aquí y cierre). PR #123, producción bdc5de8529e3ebb75665c8ff8d776a4a00f461d8; CI #871, Pages #637 y Wiki Build #901 SUCCESS; 349/349 build y 67/67 OBS-GATE, Chromium táctil ambas representaciones PASS. No extrapolar a Android ni cerrar TT-06.5.
