@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/lib/semantic-storage.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "SEM_STALE",
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-storage.test.mjs"
+  ],
+  "inducedFailure": "Alteración del PMD y ruta fuera del catálogo",
+  "sanitizedResult": "Rechazo por hash o ruta inválida sin datos privados",
+  "limitations": "Contrato puro; integración editor y guardado Git pendientes"
+}
