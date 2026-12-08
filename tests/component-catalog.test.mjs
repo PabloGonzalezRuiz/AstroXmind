@@ -805,12 +805,13 @@ test('TT-HEADER-02 independent article 56 preserves literal text in both profile
  }
 });
 
-test('VIS-LAYOUT-01 releases both sidebar variables and protects right sidebar at desktop widths',()=>{
+test('VIS-LAYOUT-02 separates left offset from right inner container width',()=>{
  const css=read('src/components/navigation/SiteTitle.astro');
- assert.match(css,/--sl-sidebar-width:0rem !important; --sl-content-inline-start:0rem !important/);
- assert.match(css,/\.right-sidebar-container \{ flex:0 0 clamp\(14rem,20vw,20rem\)/);
- assert.match(css,/\.right-sidebar \{ width:100%; max-width:100%; min-width:0; overflow-wrap:normal; word-break:normal/);
- assert.match(css,/min-width:50rem.*max-width:71\.999rem/);
+ assert.match(css,/--sl-content-inline-start:0rem/);
+ assert.doesNotMatch(css,/--sl-sidebar-width:0rem/);
+ assert.match(css,/flex:0 0 192px/);
+ assert.match(css,/right-sidebar-panel \.sl-container/);
+ assert.match(css,/data-desktop-toc-hidden/);
 });
 test('TT-HEADER-02 pilot respects trailing conjunctions and uniform visual typography without changing reading',()=>{
  const path='src/content/docs/fuentes/piloto-articulo-056.mdx';
@@ -828,4 +829,13 @@ test('TT-HEADER-02 pilot respects trailing conjunctions and uniform visual typog
  const css=read('examples/astro-component-lab/src/components/tree-table.css');
  assert.match(css,/\.tree-capitalize::first-letter \{ text-transform:uppercase/);
  assert.doesNotMatch(css,/\.tree-capitalize \{[^}]*text-transform: capitalize/);
+});
+
+test('VIS-LAYOUT-02 independent persisted desktop panel state',()=>{
+ const dom=new JSDOM('<button data-desktop-tree-toggle></button><button data-desktop-toc-toggle></button><aside id="starlight__sidebar"></aside><aside class="right-sidebar-container"></aside>',{url:'https://example.test/'});try{
+ const w=dom.window,d=w.document;w.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});w.requestAnimationFrame=fn=>fn();
+ const a=d.querySelector('[data-desktop-tree-toggle]'),b=d.querySelector('[data-desktop-toc-toggle]');
+ let cleanup=installDesktopTreeToggle(d);a.click();b.click();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));assert.ok(d.documentElement.hasAttribute('data-desktop-toc-hidden'));cleanup();
+ cleanup=installDesktopTreeToggle(d);assert.equal(a.getAttribute('aria-expanded'),'false');assert.equal(b.getAttribute('aria-expanded'),'false');a.click();assert.equal(b.getAttribute('aria-expanded'),'false');cleanup();
+ }finally{dom.window.close();}
 });

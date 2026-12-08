@@ -1,0 +1,21 @@
+{
+  "files": [
+    "src/components/navigation/SiteTitle.astro",
+    "src/lib/desktop-tree-toggle.mjs",
+    "src/content/docs/fuentes/piloto-layout-v2.mdx",
+    ".github/workflows/ci.yml"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Separación de anchuras, persistencia independiente y geometría Chromium en cuatro estados.",
+  "sanitizedResult": "Pruebas incorporadas; ejecución pendiente.",
+  "limitations": "Chromium obligatorio en CI; aceptación física y despliegue pendientes."
+}
