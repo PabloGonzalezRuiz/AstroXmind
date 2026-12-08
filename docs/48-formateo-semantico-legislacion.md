@@ -1,3 +1,7 @@
+## SEM-HEADER-01 / SEM-CLIPBOARD-01
+
+Producción anterior: CI #959, Wiki #989, Pages #665 SUCCESS; artefacto 16229315068. Pablo confirma acceso y copia directa correcta; falta cabecera Artículo 70. Copia de respuesta Markdown deformada observada (escapes y entidades). Aceptación parcial, no extrapolar criterios no confirmados. Nuevo prompt con identidad y título independientes, bloque de código copiable, cabecera hermana no legible exacta; validador exige cabecera y conserva literal. Fixture anterior ampliado con cabecera editorial, no nueva ejecución IA. No cambia fuente legal. Pendiente CI y Pages de esta revisión. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.
+
 ## SEM-BATCH-REVIEW-01 — piloto manual Art70
 
 Ruta `/sem-review/`: fuente BOE de Art70 fijada al commit 36e35ab7fc9656ec6d69b1b10c0a51b7aee18474 y ruta original; propuesta inicialmente vacía, prompt canónico copiable, ChatGPT manual (modelo no verificado), vista TreeTable reutilizada, controles locales de literal normalizado, estructura de lista y numeración original explícita. Hashes de fuente y propuesta, sin guardar ni aprobar. No afirmar corrección semántica ni reversibilidad general; piloto individual, no catálogo de originales completo. AI.SEM sigue experimental. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. Pendiente CI, Pages y aceptación física.
