@@ -49,7 +49,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
     </div>}
     <div class="workspace-tools">
       <div class="editor-toolbar" role="group" aria-label="Formato Markdown">
-        {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <button type="button" data-semantic-open>Traductor semántico</button>}
+        {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <button type="button" data-semantic-open>Editar elaboración</button>}
         <button type="button" data-editor-format="bold" title="Negrita" aria-label="Negrita"><strong>B</strong></button>
         <button type="button" data-editor-format="italic" title="Cursiva" aria-label="Cursiva"><em>I</em></button>
         <button type="button" data-editor-format="heading" title="Encabezado" aria-label="Encabezado">H2</button>
@@ -95,10 +95,10 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
     </div>
     {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <section data-semantic-panel hidden aria-label="Transformación semántica" data-reading-ignore>
       <label>Agente <select data-semantic-agent><option value="AI.SEM">SEM · reglas locales (piloto)</option></select></label>
-      <p data-semantic-status role="status"></p>
+      <div class="semantic-heading"><strong>Edición de elaboración</strong><span data-semantic-revision></span><button type="button" data-semantic-close>Volver al editor</button></div><p data-semantic-status role="status"></p>
       <div data-semantic-lab hidden><label>Modo <select data-semantic-mode><option value="from-scratch">Desde cero</option><option value="preserve-structure">Conservar estructura</option></select></label> <button type="button" data-semantic-copy>Copiar petición a ChatGPT</button> <button type="button" data-semantic-save-pmd>Guardar PMD</button><p data-semantic-fidelity role="status"></p><div class="semantic-columns"><label>Markdown original<textarea data-semantic-original readonly></textarea></label><label>PMD editable<textarea data-semantic-pmd spellcheck="false"></textarea></label><div>TreeTable real<div data-semantic-live></div></div></div><p>El agente se ejecuta en ChatGPT; pega su respuesta en PMD. Guardar usa la conexión GitHub existente.</p></div>
       <label>Revisión <select data-semantic-review><option value="draft">Elaborado</option><option value="review">En revisión</option><option value="validated">Validado</option><option value="rejected">Rechazado</option></select></label>
-      <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button> <button type="button" data-semantic-close>Cerrar</button>
+      <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button>
       <details><summary>Comparar original, anterior y propuesta</summary><pre data-semantic-comparison></pre></details>
     </section>}
     <div class="workspace-footer editor-toolbar">
@@ -129,12 +129,24 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   });
 </script>
 <style>
-  [data-semantic-panel]:not([hidden]) {padding:.6rem; border:1px solid var(--sl-color-gray-4); max-height:75dvh; overflow:auto; flex:none;}
-  .semantic-columns{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:.6rem;min-width:850px;}
-  .semantic-columns textarea{height:48vh;box-sizing:border-box;resize:vertical;}
-  [data-semantic-live]{max-height:48vh;overflow:auto;}
+  .editor-workspace[data-semantic-active] > :is(.workspace-tools,.editor-panels,.workspace-footer){display:none;}
+  .editor-workspace[data-semantic-active] > :is(.workspace-head,[data-pat-status],[data-publication-state]){flex:none;}
+  [data-semantic-panel]:not([hidden]){display:flex;flex:1 1 0;flex-direction:column;min-height:0;min-width:0;padding:.6rem;overflow:auto;gap:.4rem;box-sizing:border-box;}
+  .semantic-heading{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;flex:none;}
+  .semantic-heading button{margin-inline-start:auto;}
+  [data-semantic-status]{margin:0;flex:none;overflow-wrap:anywhere;}
+  [data-semantic-lab]:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0;gap:.4rem;overflow:auto;}
+  .semantic-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:.6rem;min-height:0;flex:1 1 0;}
+  .semantic-columns > *{display:flex;flex-direction:column;min-width:0;min-height:0;padding:0;gap:.3rem;overflow:hidden;font-weight:400;}
+  .semantic-columns textarea{flex:1 1 0;min-height:0;min-width:0;box-sizing:border-box;resize:none;font-size:.88rem;font-weight:400;}
+  [data-semantic-live]{flex:1 1 0;min-height:0;min-width:0;overflow:auto;position:relative;}
+  [data-semantic-lab] > p{margin:0;flex:none;}
+  [data-semantic-lab] > label{padding:0;border:0;}
   [data-semantic-panel]:has([data-semantic-lab]:not([hidden])) > :is(label,button,details){display:none;}
-  [data-semantic-panel]:has([data-semantic-lab]:not([hidden])) > [data-semantic-close]{display:inline-block;}
+  [data-semantic-panel] [data-semantic-revision]{font-size:.85rem;color:var(--sl-color-gray-2);}
+  @media(max-width:800px){.semantic-columns{grid-template-columns:repeat(3,minmax(230px,1fr));min-height:24rem;overflow:auto;}.semantic-columns > *{min-height:24rem;}}
+  :global([data-semantic-table-actions]){display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;}
+  :global([data-semantic-table-state]){font-size:.85rem;color:var(--sl-color-gray-2);}
   [data-semantic-panel] button,[data-semantic-panel] select {font:inherit;margin:.15rem;}
   [data-semantic-comparison] {white-space:pre-wrap;overflow-wrap:anywhere;}
   :global([data-semantic-table-button]) {font:inherit;margin:.3rem;}

@@ -116,7 +116,7 @@ export function installWikiEditor(root) {
     window.addEventListener('pagehide', () => controller.abort(), { once: true });
   } });
   function canClose() {
-    return !session.isBusy() && (!session.isDirty() || window.confirm('Hay cambios sin guardar. ¿Cerrar la edición?'));
+    return !session.isBusy() && (root.semanticCanClose?.()??true) && (!session.isDirty() || window.confirm('Hay cambios sin guardar. ¿Cerrar la edición?'));
   }
   const openEditor=async () => {
     if (publication && !publication.signal.aborted) {

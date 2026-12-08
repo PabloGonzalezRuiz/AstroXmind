@@ -16,10 +16,16 @@ export function installSemanticEditor(root,input,preview,history){
  if(!panel)return;
  const q=s=>panel.querySelector('[data-semantic-'+s+']'),status=q('status'),apply=q('apply');
  let target=null,plan=null;
+ const workspace=root.querySelector('[data-editor-workspace]');
+ function setPanel(active){panel.hidden=!active;workspace?.toggleAttribute('data-semantic-active',active);}
+ function dirty(){return !!target?.item?.record&&q('pmd').value!==target.item.body;}
+ function closePanel(force=false){if(!force&&dirty()&&!win.confirm('Hay cambios PMD sin guardar. ¿Descartarlos?'))return false;setPanel(false);target=null;plan=null;return true;}
+ root.semanticCanClose=()=>!dirty()||win.confirm('Hay cambios PMD sin guardar. ¿Descartarlos?');
+ workspace?.addEventListener('close',()=>{if(!workspace.open)closePanel(true);});
  const parts=()=>splitEditorMdx(input.value,root.dataset.sourcePath).parts.filter(p=>p.tree&&!p.unclosed);
  function error(e){reportFailure(win,'editor.preview',e,'expected');status.textContent='Operación no aplicada: '+e.message;apply.disabled=true;plan=null;}
  function open(part=null){
-  plan=null;apply.disabled=true;panel.hidden=false;
+  plan=null;apply.disabled=true;setPanel(true);
   try{
    if(input.readOnly)throw Error('SEM_STALE');
    const start=input.selectionStart,end=input.selectionEnd;
@@ -27,10 +33,11 @@ export function installSemanticEditor(root,input,preview,history){
    const item=part?extractPart(input.value,part):null;
    target={snapshot:input.value,part,start,end,item};
    q('review').value=item?.record?.review==='raw'?'draft':item?.record?.review??'review';
-   status.textContent=item?.record?'Revisión '+item.record.revision+' · '+item.record.review+' · '+updateStatus(item.record,item.record.sourceHash):part?'Tabla existente: requiere fuente literal identificada.':'Selecciona un párrafo completo de Markdown.';
+   q('revision').textContent=item?.record?'Revisión '+item.record.revision+' · '+(labels[item.record.review]??item.record.review):'';
+   status.textContent=item?.record?'Markdown original conservado.':part?'Tabla existente: requiere fuente literal identificada.':'Selecciona un párrafo completo de Markdown.';
    q('comparison').textContent=item?.body??input.value.slice(start,end);
    const lab=q('lab');lab.hidden=!item?.record;
-   if(item?.record){q('original').value=item.record.source;q('pmd').value=item.body;drawLab();}
+   if(item?.record){q('original').value=item.record.source;q('pmd').value=item.body;drawLab();q('pmd').focus();}
   }catch(e){target=null;error(e);}
  }
  function drawLab(){try{const r=renderLab(q('pmd').value,q('original').value);q('live').innerHTML=r.html;q('fidelity').textContent=r.faithful?'Literal coincide':'El PMD no coincide con el original';return r.faithful;}catch(e){q('live').replaceChildren();q('fidelity').textContent='PMD no válido: '+e.message;return false;}}
@@ -52,9 +59,9 @@ export function installSemanticEditor(root,input,preview,history){
   const opening=t.part?.opening??'<'+tag+' numbering="siblings" collapsible="true" enumerationCase="capitalize">';
   return opening+'\n\n'+writeBody(r,b)+'\n\n</'+tag+'>';
  }
- function commit(p){if(!history.apply(p))throw Error('SEM_STALE');panel.hidden=true;target=null;plan=null;}
+ function commit(p){if(!history.apply(p))throw Error('SEM_STALE');closePanel(true);}
  root.querySelector('[data-semantic-open]')?.addEventListener('click',()=>open());
- q('close').addEventListener('click',()=>{panel.hidden=true;target=null;plan=null;});
+ q('close').addEventListener('click',()=>{if(closePanel())input.focus();});
  q('generate').addEventListener('click',async()=>{try{
   const t=fresh(),old=t.item?.record;
   if(old?.review==='validated'&&!win.confirm('¿Preparar sustitución de una elaboración validada? Se conserva la revisión anterior.'))return;
@@ -77,7 +84,11 @@ export function installSemanticEditor(root,input,preview,history){
  function addButton(table,part,source,isPublished){
   if(table.querySelector('[data-semantic-table-button]'))return;
   const btn=doc.createElement('button');btn.type='button';btn.dataset.semanticTableButton='';btn.dataset.readingIgnore='';
-  try{const item=extractPart(source,part);btn.textContent='Semántica · '+(labels[item.record?.review]??'Sin revisar');}catch{btn.textContent='Semántica · metadatos inválidos';}
+  btn.textContent='Editar elaboración';
+  const actions=doc.createElement('div');actions.dataset.semanticTableActions='';actions.dataset.readingIgnore='';
+  const state=doc.createElement('span');state.dataset.semanticTableState='';
+  try{const item=extractPart(source,part);state.textContent=labels[item.record?.review]??'Sin revisar';}catch{state.textContent='Metadatos inválidos';}
+  actions.append(btn,state);
   btn.addEventListener('click',async()=>{
    if(!isPublished){if(input.value!==source)return error(Error('SEM_STALE'));open(part);return;}
    // Opening the editor also loads the remote revision. Never use a stale offset.
@@ -87,7 +98,7 @@ export function installSemanticEditor(root,input,preview,history){
    const current=id?parts().find(p=>extractPart(input.value,p).record?.id===id):input.value===source?parts().find(p=>p.start===part.start):null;
    if(!current)return error(Error('SEM_STALE'));open(current);
   });
-  table.querySelector('.tree-table-frame')?.prepend(btn);
+  table.querySelector('.tree-table-frame')?.prepend(actions);
  }
  // Only bind the published table when exactly one canonical table exists.
  // Multiple / ambiguous instances fail closed; no title guessing.
