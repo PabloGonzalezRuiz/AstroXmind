@@ -52,6 +52,15 @@ jobs:
       - name: Verify generated entrypoint
         id: verify
         run: test -f dist/index.html
+      - name: Upload validated main site
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: validated-site-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 7
       - name: Generate phase diagnostics
         continue-on-error: true
         if: always()

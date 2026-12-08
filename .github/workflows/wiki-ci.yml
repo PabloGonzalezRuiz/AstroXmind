@@ -1,28 +1,63 @@
 name: Wiki · Build
 on:
-  push:
+  workflow_run:
+    workflows: ['AstroXmind · CI']
+    types: [completed]
     branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     steps:
+      - name: Verify source run and current main SHA
+        if: github.event_name == 'workflow_run'
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          EXPECTED: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$EXPECTED"
+          if [ "$EVENT" = workflow_dispatch ]; then
+            RUN_ID=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&event=push&status=success&head_sha=$EXPECTED" --jq '.workflow_runs[0].id // empty')
+          fi
+          test -n "$RUN_ID"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" | jq -e --arg sha "$EXPECTED" --arg repo "$GITHUB_REPOSITORY" '.head_sha == $sha and .head_branch == "main" and .event == "push" and .conclusion == "success" and .head_repository.full_name == $repo and .path == ".github/workflows/ci.yml"'
+          echo "sha=$EXPECTED" >> "$GITHUB_OUTPUT"
+          echo "run=$RUN_ID" >> "$GITHUB_OUTPUT"
+      - name: Download validated site from exact CI run
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: validated-site-${{ steps.source.outputs.sha }}
+          run-id: ${{ steps.source.outputs.run }}
+          github-token: ${{ github.token }}
+          path: dist/
       - uses: actions/checkout@v4
+        if: github.event_name != 'workflow_run'
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v4
+        if: github.event_name != 'workflow_run'
         with:
           node-version: '24'
       - name: Install dependencies
+        if: github.event_name != 'workflow_run'
         id: install
         run: npm ci --no-audit --no-fund
       - name: Build Astro wiki
+        if: github.event_name != 'workflow_run'
         id: build
         run: npm run build
       - name: Semantic integrity — Verify records
+        if: github.event_name != 'workflow_run'
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
         run: npm run semantic:check
@@ -45,7 +80,7 @@ jobs:
           if-no-files-found: error
       - name: Generate phase diagnostics
         continue-on-error: true
-        if: always()
+        if: always() && github.event_name != 'workflow_run'
         env:
           AX_INSTALL: ${{ steps.install.outcome }}
           AX_BUILD: ${{ steps.build.outcome }}
