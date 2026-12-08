@@ -118,7 +118,7 @@ export function installWikiEditor(root) {
   function canClose() {
     return !session.isBusy() && (!session.isDirty() || window.confirm('Hay cambios sin guardar. ¿Cerrar la edición?'));
   }
-  root.querySelector('[data-editor-open]')?.addEventListener('click', () => {
+  const openEditor=async () => {
     if (publication && !publication.signal.aborted) {
       publication.abort();
       indicator?.show('pending');
@@ -128,8 +128,10 @@ export function installWikiEditor(root) {
     openDialog(workspace);
     render();
     input.focus();
-    void session.open();
-  });
+    await session.open();return !session.isBusy();
+  };
+  root.semanticOpenEditor=openEditor;
+  root.querySelector('[data-editor-open]')?.addEventListener('click',()=>void openEditor());
   root.querySelector('[data-editor-close]')?.addEventListener('click', () => { if (canClose()) closeDialog(workspace); });
   workspace.addEventListener('cancel', event => { if (!canClose()) event.preventDefault(); });
   // Native Escape closes a dialog without invoking closeDialog; discard only the rendered preview.

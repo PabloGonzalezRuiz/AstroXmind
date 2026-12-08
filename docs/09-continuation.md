@@ -1087,3 +1087,6 @@ CI #908 Chromium FAIL en línea 398: diálogo seguía abierto tras Escape en tex
 
 
 TT065-AUTO-AUDIT: matriz de 42 casos ampliada con cobertura técnica separada de física; nuevo Chromium cross-representation y sidebar table pendiente CI. PR #131 validada antes de merge, producción pendiente de confirmación. No repetir aceptaciones; TT-06.5 abierto.
+
+
+SEM-OBJ-03: Build #944 y OBS-GATE SUCCESS, CI #914 Chromium en ejecución al inicio. Integrar acceso publicado sin ambigüedad, metadatos invisibles en preview, verificación hashes en guardado/OBS-GATE. Pendiente CI de nueva revisión y Pages. AI-INBOX/TT-06.5 abiertos aplazados; Aurora intacta.

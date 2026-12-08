@@ -1,4 +1,5 @@
 import {resolvePageMode,pageProfileProps} from '../../examples/astro-component-lab/src/components/page-mode.mjs';
+import {semanticBody} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
 import { annotateMarkdown, markSourceRange } from './wiki-editor-sync.mjs';
@@ -103,13 +104,15 @@ export function treeNodeRanges(part) {
 function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
   if (part.unclosed) throw Error('TreeTable: falta la etiqueta de cierre </TreeTable>.');
   const props = pageProfileProps(treeProperties(part.opening),resolvePageMode(doc.defaultView,doc.documentElement.dataset.pageMode));
-  const rows = buildTreeTableRows(renderMarkdown(part.markdown), props);
+  const semantic=semanticBody(part.markdown);
+  const raw=semantic.record?part.markdown.slice(semantic.offset):part.markdown;
+  const rows = buildTreeTableRows(renderMarkdown(raw), props);
   const template = doc.createElement('template');
   template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`);
   const element = template.content.firstElementChild;
   markSourceRange(element, part.start, part.end);
   // Map pre-order keys to exact list-item label ranges (not their descendants).
-  for (const range of treeNodeRanges(part)) {
+  for (const range of treeNodeRanges({...part,markdown:raw,bodyStart:part.bodyStart+(semantic.record?semantic.offset:0)})) {
     const cell = element.querySelector(`[data-tree-key="${range.key}"]`);
     if (cell) markSourceRange(cell, range.start, range.end);
   }

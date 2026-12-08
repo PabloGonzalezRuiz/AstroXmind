@@ -1,3 +1,4 @@
+import {assertSemanticRecords} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import { parseDocument } from 'yaml';
 import { validateNavigation } from './navigation/index.mjs';
@@ -164,6 +165,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
       return;
     }
     validatePageSource(draft, root.dataset.documentId);
+    if(path.startsWith('src/content/docs/fuentes/')&&path.endsWith('.mdx'))await assertSemanticRecords(draft,baseline);
     const previous = sha;
     const revision = window.crypto.randomUUID();
     const markdown = stampPageRevision(draft, previous, revision, new Date().toISOString());
