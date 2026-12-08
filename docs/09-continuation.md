@@ -978,3 +978,6 @@ Acceso explícito En esta página en barra secundaria móvil, coexistente con í
 
 ### VIS-LAYOUT-03 — publicación confirmada
 PR #122 fusionada en 9810b840d99bc68ef26f8efd3930db4a34aa1920; CI #866 y Wiki Build #896 SUCCESS, 349/349, Chromium escritorio 24/24 y móvil 6/6 (320/390/430 px Normal/Estudio), ambos OBS-GATE OK. Pages #635 y Wiki Build #897 SUCCESS con OBS-GATE. Pendiente aceptación física Safari iPhone; VIS-LAYOUT-02 cerrado y TT-06.5 abierto.
+
+### ECO-TOUCH-01
+Incidencia física iPhone: menú nativo de selección superpuesto a Eco. Barra inferior sin foco automático y captura semántica antes de activar acción; escritorio conserva KEY-01. Pendiente CI, OBS-GATE y aceptación física. TT-06.5 sigue abierto; VIS-LAYOUT-03 conserva aceptación pendiente independiente.

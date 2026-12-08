@@ -136,3 +136,8 @@ astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUnifo
 astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-0 { background:#536274; }
 astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-1 { background:#46566a; }
 astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUniform"].nivel-2 { background:#39495c; }
+
+/* ECO-TOUCH-01: remote from native selection callout; never focus on display. */
+.eco-selection-menu[data-eco-touch]{box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc(100vw - 16px);max-height:40dvh;overflow:auto;padding:.45rem max(.45rem,env(safe-area-inset-right)) max(.45rem,env(safe-area-inset-bottom)) max(.45rem,env(safe-area-inset-left));touch-action:manipulation;}
+.eco-selection-menu[data-eco-touch] button{min-width:0;white-space:normal;overflow-wrap:break-word;text-align:center;font-size:.85rem;border:1px solid var(--sl-color-gray-5,#94a3b8);border-radius:.35rem;}
+.eco-selection-menu[data-eco-touch] button:focus-visible{outline:2px solid #eab308;}

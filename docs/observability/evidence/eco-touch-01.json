@@ -1,0 +1,19 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Selección táctil con pérdida de rango y menú nativo simultáneo; comprobar foco, plan y geometría inferior.",
+  "sanitizedResult": "Regresiones añadidas, ejecución pendiente en CI.",
+  "limitations": "Chromium emula interacción táctil pero no reproduce el menú nativo UIKit; aceptación física iPhone pendiente."
+}
