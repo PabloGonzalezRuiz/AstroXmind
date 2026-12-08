@@ -1,0 +1,18 @@
+{
+  "files": [
+    "tests/layout-chromium.test.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED",
+    "TTS_PIPER_SYNTH_FAILED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Avanzar reloj de pared 301 s tras seleccionar temporizador 5 min; inyectar fallo de síntesis con mensaje privado sintético; recargar durante respuesta retenida.",
+  "sanitizedResult": "Comprobar limpieza, código registrado, informe sin mensaje privado ni texto leído, reintento y ausencia de marcas tras navegación y recarga. Log sólo booleanos.",
+  "limitations": "PCM sintético, navegación Chromium headless; no acredita suspensión móvil, interrupciones físicas ni voz DaveFX; pendiente CI."
+}
