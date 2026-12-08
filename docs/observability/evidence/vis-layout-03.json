@@ -2,7 +2,8 @@
   "files": [
     "src/components/navigation/MobileTableOfContents.astro",
     "src/lib/mobile-index-menus.mjs",
-    "src/components/navigation/SiteTitle.astro"
+    "src/components/navigation/SiteTitle.astro",
+    "src/components/navigation/MobileHeadingList.astro"
   ],
   "phases": [
     "quality.gate"

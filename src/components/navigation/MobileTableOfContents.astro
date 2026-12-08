@@ -1,6 +1,6 @@
 ---
 import SourceTreeBranch from './SourceTreeBranch.astro';
-import TableOfContentsList from '@astrojs/starlight/components/TableOfContents/TableOfContentsList.astro';
+import MobileHeadingList from './MobileHeadingList.astro';
 const context = Astro.locals.documentNavigation;
 const source = context?.breadcrumbs.find(node => node.parent === 'Fuentes.Legislacion');
 const {toc}=Astro.locals.starlightRoute;
@@ -12,7 +12,7 @@ const {toc}=Astro.locals.starlightRoute;
   </details>}
   <details data-ax-mobile-toc data-ax-mobile-menu>
     <summary><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg> En esta página</summary>
-    <div class="ax-mobile-dropdown"><TableOfContentsList toc={toc.items} isMobile /></div>
+    <div class="ax-mobile-dropdown"><MobileHeadingList items={toc.items} /></div>
   </details>
 </nav>}
 <script>
