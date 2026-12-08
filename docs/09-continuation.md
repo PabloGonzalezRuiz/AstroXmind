@@ -1050,3 +1050,7 @@ Pablo confirma en formulario CHAIN-01 PR #127 / Pages #645: 01 disponibilidad en
 
 ## TT-06.5 — Matriz consolidada (2026-12-08)
 Consultar [auditoría por dispositivo](audits/2026-12-08-tt065-matriz.md) para casos 01–42, evidencia y cola. No repetir KEY-03, W 04–14, DEVICE-TCL-02 ni TCL-FONT-01. Próximo banco mixto W y regresiones automatizables, después TCL. TT-06.5 permanece ABIERTO.
+
+
+## ECO-MIXED-QA-01 (2026-12-08)
+Regresión Chromium sobre banco compilado, controlador y WebAudio reales, worker PCM sintético: orden 15 segmentos, apartado 12, identidad anchor/local, cancelación con respuesta tardía, indicador seeking, cambio de tabla y restauración. Pendiente ejecución CI; no afirmar éxito ni aceptación física. No modificar Aurora, no repetir KEY-03 ni bancos TCL aceptados. TT-06.5 abierto.
