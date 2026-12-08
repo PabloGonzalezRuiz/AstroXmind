@@ -1,3 +1,11 @@
+## CI-LITE / DEV-COST — entrega PR #142
+
+CI produce un artefacto `validated-site-<SHA>` sólo en push de main tras pruebas críticas. Wiki Build y Pages consumen el run CI exitoso exacto, verifican repositorio, workflow, evento, rama y SHA vigente; Pages vuelve a comprobar main antes de desplegar. PR mantiene ambos checks y compilaciones hasta poder inspeccionar protección (403). Empaquetado Windows manual conserva build propio. Pages manual reutiliza CI exitoso de main. `npm run test:semantic` y `npm run test:security` son críticos (incluyen privacidad/transporte, no evidencia OBS). `npm run dev:cost` es nueva herramienta informativa local porque no se localizó una anterior; no bloquea. Ahorro esperado en main 3→1 builds de wiki, pendiente medición y validación real. No cerrar TT-06.5 ni SEM-PERSIST-01, PR #134 suspendida.
+
+## Política vigente — TEST-LITE-01 / CI-LITE-01 (2026-12-08)
+
+La integridad semántica se verifica con `npm run semantic:check`, independientemente de OBS. OBS es diagnóstico de ejecución no bloqueante; las referencias históricas a OBS-GATE obligatorio quedan derogadas. `npm run test:visual` y `npm run test:diagnostics:full` quedan bajo demanda; Chromium se ejecuta en CI manual. Mantener pruebas críticas de seguridad, identidad, persistencia, reversibilidad y compilación. No modificar Aurora. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. No Work/Codex. Agrupar cambios y no repetir controles verdes. La reutilización entre workflows requiere verificar procedencia, SHA y permisos; no retirar checks requeridos sin verificar protección.
+
 # Hoja de ruta
 
 ## PRIORIDAD VIGENTE — SEM-OBJ-02 / SEM-REVIEW-01 / SEM-BATCH-01 (2026-12-08)
