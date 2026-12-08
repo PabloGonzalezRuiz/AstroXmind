@@ -1,0 +1,22 @@
+{
+  "files": [
+    "src/lib/device-lab.mjs",
+    "src/pages/laboratorio-dispositivo.astro"
+  ],
+  "phases": [
+    "quality.gate",
+    "lectura.audio"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED",
+    "TTS_TREE_UNAVAILABLE",
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Cancelación voluntaria de Piper, medición tras cambio de orientación y ausencia de texto privado en informe.",
+  "sanitizedResult": "Pruebas incorporadas; ejecución CI pendiente.",
+  "limitations": "Chromium simula viewport y toque; medición TCL física, lápiz, contraste y latencia Piper real pendientes."
+}

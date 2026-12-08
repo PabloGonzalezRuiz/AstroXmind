@@ -1,0 +1,40 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+const pilot=import.meta.env.BASE_URL.replace(/\/$/,'')+'/fuentes/piloto-layout-v2/';
+---
+<StarlightPage frontmatter={{title:'DEVICE-TCL-01 · Laboratorio de dispositivo',template:'splash',pagefind:false,editUrl:false}}>
+ <section class="device-lab" data-device-lab>
+ <p>Entorno de diagnóstico local. Referencias: TCL NXTPAPER 14 / Android / Chrome y Windows / Chrome. No identifica automáticamente el modelo ni envía datos. Gira la tableta para medir ambas orientaciones; guarda un informe por orientación.</p>
+ <h2>1. Entrada y selección</h2>
+ <button type="button" data-device-input>Prueba aquí dedo, lápiz, ratón o teclado</button>
+ <p data-device-selection>Selecciona una parte de esta frase y ajusta sus tiradores. El laboratorio registra únicamente si hubo selección, nunca el texto seleccionado.</p>
+ <h2>2. Lectura Piper</h2>
+ <p>Prueba voluntaria con frase fija, motor DaveFX existente. Primera ejecución puede descargar recursos de voz. Repite para comparar carga fría y caliente.</p>
+ <div class="actions"><button type="button" data-device-piper>Probar Piper</button><button type="button" data-device-stop disabled>Detener</button></div>
+ <p data-device-status role="status" aria-live="polite"></p>
+ <h2>3. Contraste y distribución</h2>
+ <p>Usa el modo NXTPAPER monocromático del dispositivo y comprueba que distingues los tres niveles sin color.</p>
+ <div class="samples"><span> Nivel 1 · descriptor </span><span> Nivel 2 · contenido </span><span> Nivel 3 · destacado </span></div>
+ <div class="actions"><button type="button" data-device-fullscreen>Pantalla completa</button><a href={pilot+'?mode=normal'}>Piloto Normal</a><a href={pilot+'?mode=study'}>Piloto Estudio</a></div>
+ <h2>4. Informe local</h2>
+ <p>Las dimensiones de pantalla son CSS, no píxeles físicos. Memoria y procesadores son estimaciones del navegador; null significa no disponible. El informe no contiene UA, texto de selección, identificadores ni credenciales.</p>
+ <button type="button" data-device-export>Descargar informe JSON</button>
+ <pre data-device-report aria-label="Mediciones actuales"></pre>
+ </section>
+</StarlightPage>
+<script>
+ import {installDeviceLab} from '../lib/device-lab.mjs';
+ import {piperPlayer} from '../../examples/astro-component-lab/src/components/piper-player.mjs';
+ const root=document.querySelector('[data-device-lab]');
+ if(root)installDeviceLab(root,window,piperPlayer(window,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`));
+</script>
+<style>
+ .device-lab{max-width:68rem;margin:auto;padding:1rem;min-width:0}
+ .device-lab:fullscreen{overflow:auto;background:var(--sl-color-bg);color:var(--sl-color-text);padding:1rem}
+ .actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-block:.6rem}
+ button{min-height:44px;padding:.6rem .8rem;border:1px solid var(--sl-color-gray-3);border-radius:.4rem;background:var(--sl-color-bg);color:var(--sl-color-text);font:inherit;cursor:pointer}
+ button:disabled{opacity:.5}
+ [data-device-selection]{user-select:text;padding:1rem;border:1px solid var(--sl-color-gray-4)}
+ pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;padding:1rem;background:var(--sl-color-gray-6)}
+ .samples{display:flex;flex-wrap:wrap;gap:.5rem}.samples span{padding:.7rem;border:2px solid #222;background:#fff;color:#111}.samples span:nth-child(2){background:#ddd}.samples span:nth-child(3){background:#222;color:#fff;font-weight:bold}
+</style>
