@@ -1046,3 +1046,7 @@ PR #127 fusionada en 1f342db8a117bc9a938a63f0d43034e7d66dfcbb, head bf4612010a1e
 
 ## TCL-FONT-01 — Aceptación física (2026-12-08)
 Pablo confirma en formulario CHAIN-01 PR #127 / Pages #645: 01 disponibilidad en pantalla completa OK, 02 perfil cromático OK, 03 tamaño numérico y botones −/+ OK, 04 lectura Eco durante cambio OK, 05 salida y restauración OK, 06 persistencia OK. 6/6 OK, cero FAIL, sin observaciones. TCL-FONT-01 CERRADO en el alcance probado. DEVICE-TCL-02 conserva aceptación 6/6; no repetir ambos bancos. TT-06.5 permanece ABIERTO: no extrapolar estas pruebas a todos los casos ni otros entornos. No se requieren correcciones funcionales derivadas de este formulario.
+
+
+## TT-06.5 — Matriz consolidada (2026-12-08)
+Consultar [auditoría por dispositivo](audits/2026-12-08-tt065-matriz.md) para casos 01–42, evidencia y cola. No repetir KEY-03, W 04–14, DEVICE-TCL-02 ni TCL-FONT-01. Próximo banco mixto W y regresiones automatizables, después TCL. TT-06.5 permanece ABIERTO.
