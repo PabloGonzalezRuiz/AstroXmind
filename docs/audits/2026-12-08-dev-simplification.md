@@ -13,3 +13,6 @@ DEV-SEM-01: una frontera de persistencia del editor: snapshot remoto inmutable, 
 DEV-DOC-01: checkpoint operativo breve, historia en archivos de auditoría, no borrar registros. Actualizar con evidencia real.
 ## Orden
 Terminar SEM-STORAGE-01.6, migración y gate integral antes de refactor mayor de CI. No modificar Aurora, PR #134 suspendida, TT-06.5 y SEM-PERSIST-01 abiertos. Este documento es diagnóstico y protocolo, no evidencia de implementación de mejoras técnicas.
+
+## DEV-SEM-01 checkpoint
+PAT session owns external snapshot and transaction; semantic editor submits revised PMD, preserves local draft on failure, legacy PUT retained. External generic MDX save blocked until full validation. Static wiring regression only; do not activate Art69 before gate, publication and browser acceptance. DEV-CI-01 follows storage migration.

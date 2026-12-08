@@ -1,3 +1,7 @@
+import {saveSemanticTransaction} from './semantic-git-save.mjs';
+import {resolveReference,resolvePrompt,objectFiles,referenceMarker} from './semantic-storage.mjs';
+import {renderLab} from './semantic-lab.mjs';
+import {splitEditorMdx} from './wiki-editor-mdx.mjs';
 import {assertSemanticRecords} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import { parseDocument } from 'yaml';
@@ -45,6 +49,13 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
   let token = '';
   let sha;
   let markerValid;
+  let semanticHead;
+  let semanticAssets;
+  const external = value => /ax-semantic:ref:/.test(value);
+  async function json(relative,method='GET',body){const r=await request(api+relative,method,body);if(!r.ok)throw Error('GITHUB_CONFLICT');return r.json();}
+  async function readAt(path,head){const file=await json('/contents/'+path.split('/').map(encodeURIComponent).join('/')+'?ref='+head);if(file.type!=='file'||file.encoding!=='base64')throw Error('SEM_SOURCE_UNVERIFIED');return decode(window,file.content);}
+  root.semanticReadExternal=()=>semanticAssets;
+
   let baseline = input.value;
   let busy = false;
   const caption = root.querySelector('.reader-caption');
@@ -106,6 +117,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
     await run(async () => {
       sha = undefined;
       markerValid = undefined;
+      semanticHead=undefined;semanticAssets=undefined;
       result.hidden = true;
       token = readToken(window);
       controls();
@@ -118,6 +130,14 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
       const markdown = decode(window, data.content).replace(/\r\n/g, '\n');
       if (input.value !== baseline && input.value !== markdown && !window.confirm('Hay cambios sin guardar. ¿Recuperar la versión de GitHub y descartar esos cambios?')) {
         message('Conserva o descarga tus cambios antes de recuperar la revisión.'); return;
+      }
+      if(external(markdown)){
+        semanticHead=(await json('/git/ref/heads/'+branch)).object?.sha;
+        if(!/^[a-f0-9]{40}$/.test(semanticHead??'')||await readAt(path,semanticHead)!==markdown)throw Error('GITHUB_CONFLICT');
+        const assets=Object.create(null);
+        const read=async p=>{if(!Object.hasOwn(assets,p))assets[p]=await readAt(p,semanticHead);return assets[p];};
+        for(const part of splitEditorMdx(markdown,path).parts.filter(p=>p.tree)){const item=await resolveReference(part.markdown,read);if(item)await resolvePrompt(item.record,read);}
+        semanticAssets=assets;
       }
       input.value = baseline = markdown;
       sha = data.sha;
@@ -151,6 +171,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
   save.addEventListener('click', () => void run(async () => {
     if (!token || !sha) return;
     const draft = input.value;
+    if(external(draft)||external(baseline))throw Error('SEM_UNSUPPORTED: Utiliza Guardar PMD en la edición de elaboración.');
     if (draft === baseline && markerValid !== false) {
       const current = await request(`${contents}?ref=${encodeURIComponent(branch)}`);
       if (!current.ok) throw Error('No se pudo comprobar la revisión actual de GitHub.');
@@ -195,9 +216,40 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
     if (input.value !== markdown) void onRemote?.(markdown,data.commit.sha);
     if (input.value === markdown) onSaved(confirmation, result.href, markdown, data.commit.sha);
   }));
+  root.semanticSaveExternal=async({key,previous,record,draft,snapshot})=>{
+    if(busy||!token||!sha||!semanticHead||!semanticAssets||snapshot!==input.value||snapshot!==baseline)throw Error('SEM_STALE');
+    let completed=false;
+    await run(async()=>{
+      const read=async p=>{if(!Object.hasOwn(semanticAssets,p))throw Error('SEM_SOURCE_UNVERIFIED');return semanticAssets[p];};
+      const oldParts=splitEditorMdx(snapshot,path).parts.filter(p=>p.tree&&p.markdown.includes(referenceMarker(key)));
+      const newParts=splitEditorMdx(draft,path).parts.filter(p=>p.tree&&p.markdown.includes(referenceMarker(key)));
+      if(oldParts.length!==1||newParts.length!==1)throw Error('SEM_INVALID');
+      const old=await resolveReference(oldParts[0].markdown,read);
+      if(JSON.stringify(old.record)!==JSON.stringify(previous)||record.id!==previous.id||record.source!==previous.source||record.sourceHash!==previous.sourceHash||record.prompt!==previous.prompt||record.promptVersion!==previous.promptVersion||!renderLab(record.body,record.source).faithful)throw Error('SEM_STALE');
+      if(snapshot.slice(0,oldParts[0].start)!==draft.slice(0,newParts[0].start)||snapshot.slice(oldParts[0].end)!==draft.slice(newParts[0].end)||oldParts[0].opening!==newParts[0].opening)throw Error('SEM_INVALID');
+      validatePageSource(draft,root.dataset.documentId);
+      const files=await objectFiles(key,record);
+      await resolveReference(newParts[0].markdown,async p=>files[p]??read(p));
+      const revision=window.crypto.randomUUID();
+      const markdown=stampPageRevision(draft,sha,revision,new Date().toISOString());
+      if(markdown.length>120000)throw Error('SEM_INVALID');
+      message('Guardando objeto semántico y documento en un único commit…');
+      const tx=await saveSemanticTransaction({request:json,branch,expectedHead:semanticHead,files:{...files,[path]:markdown},message:'Editar '+path.split('/').at(-1)+' desde AstroXmind ['+revision+']'});
+      semanticHead=tx.sha;semanticAssets={...semanticAssets,...files};
+      const file=await json('/contents/'+path.split('/').map(encodeURIComponent).join('/')+'?ref='+tx.sha);
+      if(!/^[a-f0-9]{40}$/.test(file.sha??''))throw Error('GITHUB_CONFLICT');
+      sha=file.sha;baseline=markdown;input.value=markdown;markerValid=true;render();
+      result.href='https://github.com/'+repository+'/commit/'+tx.sha;result.hidden=false;
+      const confirmation='✓ Guardado atómico confirmado en GitHub. Commit: '+tx.sha+'. Publicación pendiente.';
+      message(confirmation,'success');badge('✓ Guardado en GitHub · '+tx.sha.slice(0,7),'success');
+      completed=true;onSaved(confirmation,result.href,markdown,tx.sha);
+    });
+    if(!completed){sha=undefined;semanticHead=undefined;controls();throw Error('SEM_STALE: Guardado no confirmado. Conserva tu PMD y recupera la revisión.');}
+    return true;
+  };
   watchToken(window, next => {
     token = next;
-    sha = undefined;
+    sha = undefined;semanticHead=undefined;semanticAssets=undefined;
     result.hidden = true;
     controls();
     message(token ? 'La conexión cambió. Recupera la revisión.' : 'Configura un token para editar.');
