@@ -44,9 +44,9 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await touchPage.waitForFunction(()=>document.querySelectorAll('.eco-selection-menu').length>0);
  for(const kind of ['markdown','table']){
  const result=await touchPage.evaluate(kind=>{
- const root=kind==='table'?document.querySelector('astro-xmind-tree-table'):document.querySelector('.sl-markdown-content');
+ const root=kind==='table'?document.querySelector('#ref-xm-layout-v2-010'):document.querySelector('.sl-markdown-content ol li');
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;
- while(node=walker.nextNode()){const el=node.parentElement;if(node.textContent.trim().length>12&&el.getBoundingClientRect().width>0&&!el.closest('button,a,[data-reading-ignore],[aria-hidden="true"],.tree-reading-controls,.tree-eco-dock,.eco-selection-menu')&&(kind==='table'?!!el.closest('td[data-tree-key]'):!el.closest('astro-xmind-tree-table,header,nav')) )break;}
+ while(node=walker.nextNode()){const el=node.parentElement;if(node.textContent.trim().length>12&&el.getBoundingClientRect().width>0&&!el.closest('button,a,[data-reading-ignore],[aria-hidden="true"],.tree-reading-controls,.tree-eco-dock,.eco-selection-menu,[data-tree-readable="false"]')&&(kind==='table'?!!el.closest('td[data-tree-key]'):!el.closest('astro-xmind-tree-table,header,nav')) )break;}
  if(!node)throw Error('Missing readable text for '+kind);
  const selection=getSelection(),range=document.createRange();range.setStart(node,0);range.setEnd(node,Math.min(12,node.length));selection.removeAllRanges();selection.addRange(range);
  const focus=document.activeElement;document.dispatchEvent(new Event('selectionchange'));

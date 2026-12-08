@@ -7,12 +7,12 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
   frame.append(menu);
   const placeMenu=()=>{if(!frame.getClientRects().length)return;const host=doc.fullscreenElement?.contains(frame)?doc.fullscreenElement:frame.closest('.is-fullscreen')??doc.body??frame;if(menu.parentElement!==host)host.append(menu);};
   doc.addEventListener('fullscreenchange',placeMenu);
-  let snapshot=null,timer=0,keyboard=false,returnFocus=null,touch=false,armed=false;
+  let snapshot=null,timer=0,keyboard=false,returnFocus=null,touch=null,armed=false;
   const coarse=()=>Boolean(win.matchMedia?.('(any-pointer: coarse)').matches);
   const touchEvent=event=>event?.pointerType==='touch'||event?.sourceCapabilities?.firesTouchEvents===true;
   const touchPosition=()=>{if(menu.hidden||!menu.hasAttribute('data-eco-touch'))return;const v=win.visualViewport;const left=v?.offsetLeft??0,top=v?.offsetTop??0,width=v?.width??win.innerWidth,height=v?.height??win.innerHeight;menu.style.left=(left+8)+'px';menu.style.width=Math.max(0,width-16)+'px';menu.style.top='auto';menu.style.bottom=Math.max(8,win.innerHeight-top-height+8)+'px';};
   const ownedSelection=()=>{const sel=win.getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return false;const range=sel.getRangeAt(0);const node=range.commonAncestorContainer;return root.contains(node)&&!(root.matches('astro-xmind-tree-table')===false&&(node.nodeType===1?node:node.parentElement)?.closest('astro-xmind-tree-table'));};
-  const hide=(restore=false)=>{win.clearTimeout(timer);timer=0;const previous=returnFocus;keyboard=false;returnFocus=null;menu.hidden=true;menu.removeAttribute('data-eco-touch');snapshot=null;if(restore&&previous?.isConnected&&previous!==doc.body)previous.focus?.({preventScroll:true});};
+  const hide=(restore=false)=>{win.clearTimeout(timer);timer=0;const previous=returnFocus;keyboard=false;returnFocus=null;menu.hidden=true;armed=false;menu.removeAttribute('data-eco-touch');snapshot=null;if(restore&&previous?.isConnected&&previous!==doc.body)previous.focus?.({preventScroll:true});};
   const controlSelector='.tree-eco-dock,.tree-reading-controls,.eco-selection-menu,[data-eco-sidebar-menu],button,input,select,textarea,[role="button"]';
   const isControl=event=>event?.composedPath?.().some(node=>node.matches?.(controlSelector))||Boolean(event?.target?.closest?.(controlSelector));
   const capture=()=>{
@@ -35,8 +35,8 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
     keyboard=true;returnFocus=previous;const savedRange=range?.cloneRange();menu.querySelector('button').focus({preventScroll:true});if(savedRange&&selection?.isCollapsed){selection.removeAllRanges();selection.addRange(savedRange);}
     return true;
   };
-  const context=event=>{if(touchEvent(event)||(touch||coarse())&&event.pointerType!=='mouse'){touch=true;show(event,true);return;}if(show(event)){event.preventDefault();event.stopPropagation();}};
-  const pointer=event=>{if(isControl(event)){if(!menu.contains(event.target))hide();return;}if(touchEvent(event)||touch){touch=true;if(ownedSelection())show(event,true);return;}if(event.button!==0||menu.contains(event.target)||!ownedSelection())return;if(show(event))event.stopPropagation();win.clearTimeout(timer);timer=win.setTimeout(()=>{if(ownedSelection()&&menu.hidden)show(event);},0);};
+  const context=event=>{if(touchEvent(event)||(touch??coarse())&&event.pointerType!=='mouse'){touch=true;show(event,true);return;}if(show(event)){event.preventDefault();event.stopPropagation();}};
+  const pointer=event=>{if(isControl(event)){if(!menu.contains(event.target))hide();return;}if(touchEvent(event)||(touch??coarse())&&event.pointerType!=='mouse'){touch=true;if(ownedSelection())show(event,true);return;}if(event.button!==0||menu.contains(event.target)||!ownedSelection())return;if(show(event))event.stopPropagation();win.clearTimeout(timer);timer=win.setTimeout(()=>{if(ownedSelection()&&menu.hidden)show(event);},0);};
   const key=event=>{
     if(!menu.hidden&&keyboard){
       const buttons=[...menu.querySelectorAll('button:not([disabled])')];
@@ -51,7 +51,7 @@ export function installEcoSelectionMenu(root,frame,adapter,start){
   const outside=event=>{if(menu.contains(event.target)){armed=true;return;}armed=false;touch=touchEvent(event)||(!event.pointerType&&coarse());if(touch&&ownedSelection()&&!isControl(event))return;hide();};
   const other=event=>{if(event.detail?.owner!==menu)hide();};
   doc.addEventListener('astroxmind:eco-menu-open',other);
-  const selectionChange=()=>{if(keyboard||armed||menu.contains(doc.activeElement))return;if(touch||coarse()){if(ownedSelection()){touch=true;show(undefined,true);}else if(!menu.hidden)hide();return;}const s=win.getSelection();if(!s||s.isCollapsed)hide();};
+  const selectionChange=()=>{if(keyboard||armed||menu.contains(doc.activeElement))return;if(touch??coarse()){if(ownedSelection()){touch=true;show(undefined,true);}else if(!menu.hidden)hide();return;}const s=win.getSelection();if(!s||s.isCollapsed)hide();};
   menu.addEventListener('pointerdown',event=>{armed=true;event.preventDefault();});
   const disarm=()=>{armed=false;};menu.addEventListener('pointercancel',disarm);
   win.visualViewport?.addEventListener('resize',touchPosition);win.visualViewport?.addEventListener('scroll',touchPosition);win.addEventListener('resize',touchPosition);
