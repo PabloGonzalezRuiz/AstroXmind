@@ -1,0 +1,18 @@
+import {micromark} from 'micromark';
+import {gfm,gfmHtml} from 'micromark-extension-gfm';
+import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {reportFailure} from './diagnostics.mjs';
+export function renderLab(pmd,source){
+ const rows=buildTreeTableRows(micromark(pmd,{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
+ const literal=treeReadingSegments(rows).map(s=>s.text).join(' ');
+ const normalize=s=>s.replace(/\s+/g,' ').trim();
+ return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:normalize(literal)===normalize(source)};
+}
+export function installSemanticLab(root){
+ const q=s=>root.querySelector('[data-lab-'+s+']');
+ const source=q('source'),pmd=q('pmd'),preview=q('preview'),status=q('status'),win=root.ownerDocument.defaultView;
+ function render(){try{const r=renderLab(pmd.value,source.value);preview.innerHTML=r.html;status.textContent=r.faithful?'Literal coincide (espacios normalizados).':'El PMD no coincide con el literal actual.';}catch(e){reportFailure(win,'editor.preview',e,'expected');preview.replaceChildren();status.textContent='PMD no válido: '+e.message;}}
+ source.addEventListener('input',render);pmd.addEventListener('input',render);
+ q('copy').addEventListener('click',async()=>{try{await win.navigator.clipboard.writeText(q('prompt').value+'\n\nDevuelve exclusivamente el PMD nativo de TreeTable, sin bloque de código. Fuente literal:\n'+source.value);q('copy-status').textContent='Petición copiada. Pégala en ChatGPT.';}catch(e){q('copy-status').textContent='No se pudo copiar. Selecciona manualmente el prompt y el texto.';}});
+ render();
+}
