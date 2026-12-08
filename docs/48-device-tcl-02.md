@@ -12,3 +12,6 @@ Estado: banco independiente inicial; integración en wiki, controles y publicaci
 
 ## Revisión aprobada en conversación (08-12-2026)
 Escala de cinco niveles #080808, #202020, #383838, #505050 y #686868, con blanco; profundidades adicionales conservan último color. El objetivo 7:1 no se alcanza en todos los niveles; mínimo 4.5:1. Roboto en Android y Segoe UI en Windows mediante lista de fuentes locales con fallback del sistema, 1.125rem (18px con raíz 16px), peso normal 400, negrita 700, interlineado 1.5. Tamaño configurable en integración futura. XMind Color se autoriza como segundo perfil; colores del banco son propuesta provisional, no extraídos de mapa original. Configuración de fondo y borde por nivel, texto global inicial; falta personalización completa de texto por nivel, esquema y consumo en TreeTable. No afirmar equivalencia visual con mapas originales. 
+
+## DEVICE-TCL-02A — Integración inicial
+Selector global opt-in en documentos TreeTable, persistencia local del perfil y tamaño 14–28 px nominales; CSS por profundidad con límite en nivel 4. No reconstruye tablas. Validación CI y Chromium pendiente; orientación y fuentes específicas por plataforma pendientes. TT-06.5 abierto.

@@ -1,7 +1,10 @@
 {
   "files": [
     "config/profiles/device-tcl.json",
-    "src/pages/laboratorio-contraste.astro"
+    "src/pages/laboratorio-contraste.astro",
+    "examples/astro-component-lab/src/components/tree-appearance.mjs",
+    "examples/astro-component-lab/src/components/tree-table-client.ts",
+    "examples/astro-component-lab/src/components/tree-table.css"
   ],
   "phases": [
     "quality.gate"
@@ -14,5 +17,5 @@
   ],
   "inducedFailure": "Paleta de prueba con fondo demasiado claro que debe ser rechazada por el contrato de contraste.",
   "sanitizedResult": "La prueba verifica luminancia, progresión neutra y configuración declarativa; no incluye datos del usuario.",
-  "limitations": "Banco aislado y pruebas de contrato; falta integración TreeTable, orientación dinámica y aceptación física en color y tinta."
+  "limitations": "Banco aislado y pruebas de contrato; falta integración TreeTable, orientación dinámica y aceptación física en color y tinta. Selector y CSS integrados; geometría, sesión Eco y orientación aún sin validar."
 }

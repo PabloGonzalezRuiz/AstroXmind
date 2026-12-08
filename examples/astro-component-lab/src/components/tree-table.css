@@ -141,3 +141,16 @@ astro-xmind-tree-table[data-tree-profile="study"] td[data-tree-class="PilotUnifo
 .eco-selection-menu[data-eco-touch]{box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc(100vw - 16px);max-height:40dvh;overflow:auto;padding:.45rem max(.45rem,env(safe-area-inset-right)) max(.45rem,env(safe-area-inset-bottom)) max(.45rem,env(safe-area-inset-left));touch-action:manipulation;}
 .eco-selection-menu[data-eco-touch] button{min-width:0;white-space:normal;overflow-wrap:break-word;text-align:center;font-size:.85rem;border:1px solid var(--sl-color-gray-5,#94a3b8);border-radius:.35rem;}
 .eco-selection-menu[data-eco-touch] button:focus-visible{outline:2px solid #eab308;}
+
+/* DEVICE-TCL-02A: independent, opt-in appearance; no DOM reconstruction. */
+.ax-tree-appearance-controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-block:.5rem}
+.ax-tree-appearance-controls input{width:5rem}
+.ax-tree-appearance-controls :is(select,input){color:var(--sl-color-text);background:var(--sl-color-bg);border:1px solid currentColor;border-radius:.25rem;padding:.3rem}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td:not(.tree-number-cell){background:var(--ax-tree-bg-4);color:var(--ax-tree-fg);border-color:var(--ax-tree-border-4);font-family:var(--ax-tree-family);font-size:var(--ax-tree-size);font-weight:var(--ax-tree-normal);line-height:var(--ax-tree-line-height);font-style:normal}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td.nivel-0:not(.tree-number-cell){background:var(--ax-tree-bg-0);border-color:var(--ax-tree-border-0)}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td.nivel-1:not(.tree-number-cell){background:var(--ax-tree-bg-1);border-color:var(--ax-tree-border-1)}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td.nivel-2:not(.tree-number-cell){background:var(--ax-tree-bg-2);border-color:var(--ax-tree-border-2)}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td.nivel-3:not(.tree-number-cell){background:var(--ax-tree-bg-3);border-color:var(--ax-tree-border-3)}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td :is(strong,b,.tree-number),html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td[data-tree-role="descriptor"] .tree-label{font-weight:var(--ax-tree-bold)}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td:not(.tree-number-cell) a{color:inherit;text-decoration:underline}
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table .xmind-tree-table td[data-tree-reading-active="true"]{outline:3px solid white;outline-offset:-4px}
