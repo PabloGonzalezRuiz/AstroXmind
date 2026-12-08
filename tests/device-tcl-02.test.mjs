@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const config=JSON.parse(readFileSync(new URL('../config/profiles/device-tcl.json',import.meta.url),'utf8'));
+function luminance(hex){const c=hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2];}
+function validate(p){assert.equal(p.foreground,'#ffffff');assert.equal(p.levels.length,7);let prev=-1;for(const c of p.levels){assert.match(c,/^#[0-9a-f]{6}$/);assert.equal(c.slice(1,3),c.slice(3,5));assert.equal(c.slice(3,5),c.slice(5,7));const l=luminance(c);assert.ok(l>prev);assert.ok(1.05/(l+.05)>=p.minimumContrast);prev=l;}}
+test('DEVICE-TCL-02: paleta neutra creciente y contraste mínimo',()=>validate(config.profiles.contrast));
+test('DEVICE-TCL-02: rechaza fondo insuficiente',()=>assert.throws(()=>validate({...config.profiles.contrast,levels:[...config.profiles.contrast.levels.slice(0,-1),'#aaaaaa']})));
+test('DEVICE-TCL-02: contrato vertical y horizontal independiente',()=>{assert.deepEqual(config.profiles.tablet.portrait,{mode:'study',left:false,right:false});assert.equal(config.profiles.tablet.landscape.left,true);});
