@@ -1,3 +1,7 @@
+## SEM-BATCH-UI-VERIFY-01
+
+PR #145 fusionada en 0daa70211e22edb9be797fab561f871606d04785 tras CI #950 y Wiki #979 SUCCESS. PR #146 prueba DOM PASS en CI #951; astro check TS7006 por parámetro id implícito, corregido con tipo string. Revalidar head reconciliado antes de publicar /sem-batch/. Aceptación física PC/TCL pendiente; no cerrar TT-06.5 ni SEM-PERSIST-01, PR #134 suspendida.
+
 ## SEM-BATCH-UI-01 — panel de planificación publicado
 
 Ruta `/sem-batch/`: inventario real derivado en build, filtros catálogo/documento/rama y estado; ley/convocatoria deshabilitadas hasta asociación explícita. Candidatos/excluidos/conflictos y manifiesto consultable. Validadas siempre protegidas; sin PAT, red, escritura ni transformación. Diseño adaptable con controles de 44px. Prueba DOM con inventario real y registro protegido. Pendiente aceptación física TCL y publicación. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. No Aurora.

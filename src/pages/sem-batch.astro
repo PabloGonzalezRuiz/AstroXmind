@@ -3,7 +3,7 @@ import {readSemanticInventory} from '../../scripts/semantic-inventory.mjs';
 import {loadNavigation} from '../../scripts/navigation-content.mjs';
 const inventory=await readSemanticInventory(process.cwd());
 const navigation=loadNavigation(process.cwd());
-const snapshot={...inventory,documents:navigation.traversal.map(id=>({id,branchIds:[...navigation.nodes[id].ancestors,id]}))};
+const snapshot={...inventory,documents:navigation.traversal.map((id: string)=>({id,branchIds:[...navigation.nodes[id].ancestors,id]}))};
 ---
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Planificación semántica · AstroXmind</title></head>
