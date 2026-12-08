@@ -5,15 +5,21 @@
       "label": "Alto contraste",
       "foreground": "#ffffff",
       "levels": [
-        "#181818",
-        "#242424",
-        "#303030",
-        "#3c3c3c",
-        "#484848",
-        "#545454",
-        "#606060"
+        "#080808",
+        "#202020",
+        "#383838",
+        "#505050",
+        "#686868"
       ],
-      "minimumContrast": 7
+      "minimumContrast": 4.5,
+      "targetContrast": 7,
+      "borders": [
+        "#888888",
+        "#888888",
+        "#888888",
+        "#aaaaaa",
+        "#bbbbbb"
+      ]
     },
     "tablet": {
       "portrait": {
@@ -26,6 +32,38 @@
         "left": true,
         "right": true
       }
+    },
+    "color": {
+      "label": "XMind Color (provisional)",
+      "foreground": "#ffffff",
+      "levels": [
+        "#263b65",
+        "#215b75",
+        "#285f43",
+        "#775023",
+        "#783e65"
+      ],
+      "borders": [
+        "#8aaceb",
+        "#82cde9",
+        "#91d7a7",
+        "#e7bd80",
+        "#e6a6d0"
+      ],
+      "minimumContrast": 4.5
     }
-  }
+  },
+  "typography": {
+    "family": [
+      "Segoe UI",
+      "Roboto",
+      "system-ui",
+      "sans-serif"
+    ],
+    "sizeRem": 1.125,
+    "normalWeight": 400,
+    "boldWeight": 700,
+    "lineHeight": 1.5
+  },
+  "overflowDepth": "clamp"
 }
