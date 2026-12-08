@@ -1,0 +1,17 @@
+{
+  "source": "1. La ley electoral determinará las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores, que comprenderán, en todo caso:\n\na) A los componentes del Tribunal Constitucional.\n\nb) A los altos cargos de la Administración del Estado que determine la ley, con la excepción de los miembros del Gobierno.\n\nc) Al Defensor del Pueblo.\n\nd) A los Magistrados, Jueces y Fiscales en activo.\n\ne) A los militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo.\n\nf) A los miembros de las Juntas Electorales.\n\n2. La validez de las actas y credenciales de los miembros de ambas Cámaras estará sometida al control judicial, en los términos que establezca la ley electoral.",
+  "proposal": "- 1\\. La ley electoral determinará [numbering=none; numberingOrigin=original]\n  - las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores, que comprenderán, en todo caso: [numbering=none]\n    - a\\) A los componentes del Tribunal Constitucional. [numbering=none; numberingOrigin=original]\n    - b\\) A los altos cargos de la Administración del Estado que determine la ley, [numbering=none; numberingOrigin=original]\n      - con la excepción de los miembros del Gobierno. [numbering=none]\n    - c\\) Al Defensor del Pueblo. [numbering=none; numberingOrigin=original]\n    - d\\) A los Magistrados, Jueces y Fiscales en activo. [numbering=none; numberingOrigin=original]\n    - e\\) A los militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo. [numbering=none; numberingOrigin=original]\n    - f\\) A los miembros de las Juntas Electorales. [numbering=none; numberingOrigin=original]\n- 2\\. La validez de [numbering=none; numberingOrigin=original]\n  - las actas y credenciales de los miembros de ambas Cámaras [numbering=none]\n  - estará sometida al control judicial, [numbering=none]\n    - en los términos que establezca la ley electoral. [numbering=none]",
+  "provenance": {
+    "commit": "36e35ab7fc9656ec6d69b1b10c0a51b7aee18474",
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0830-articulo-070.md",
+    "document": "Constitucion1978.TituloIII.CapituloI.Articulo070",
+    "instructionsVersion": "SEM-BATCH-REVIEW-01"
+  },
+  "generator": {
+    "name": "ChatGPT",
+    "version": null,
+    "type": "IA generativa",
+    "execution": "manual",
+    "review": "draft"
+  }
+}

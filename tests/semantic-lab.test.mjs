@@ -20,3 +20,14 @@ test('SEM-BATCH-REVIEW-01 distinguishes checks and rejects altered or executable
  assert.equal((await inspectProposal(source,pmd.replace('numberingOrigin=original; ',''),provenance)).numbering,false);
  assert.equal((await inspectProposal(source,'- <script>',provenance)).structure,false);
 });
+
+import {readFileSync} from 'node:fs';
+test('SEM-BATCH-REVIEW-02 complete generative Art70 proposal',async()=>{
+ const f=JSON.parse(readFileSync(new URL('./fixtures/semantic-art70-proposal.json',import.meta.url),'utf8'));
+ const sourceFile=readFileSync(new URL('../'+f.provenance.path,import.meta.url),'utf8');
+ assert.ok(sourceFile.includes(f.source));
+ const r=await inspectProposal(f.source,f.proposal,f.provenance);
+ assert.equal(r.structure,true);assert.equal(r.faithful,true);assert.equal(r.numbering,true);
+ assert.equal(r.sourceHash.length,64);assert.equal(r.bodyHash.length,64);
+ assert.equal((await inspectProposal(f.source,f.proposal.replace('b\\)','z\\)'),f.provenance)).numbering,false);
+});
