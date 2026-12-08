@@ -17,7 +17,7 @@ export function installTreeAppearance(doc){
   root.style.setProperty('--ax-tree-line-height',String(type.lineHeight));
   root.style.setProperty('--ax-tree-normal',String(type.normalWeight));
   root.style.setProperty('--ax-tree-bold',String(type.boldWeight));
-  root.style.setProperty('--ax-tree-family',type.family.map(f=>f.includes(' ')?'"'+f+'"':f).join(','));
+  root.style.setProperty('--ax-tree-family',(/Android/i.test(win.navigator.userAgent)?['Roboto',...type.family.filter(f=>f!=='Roboto')]:type.family).map(f=>f.includes(' ')?'"'+f+'"':f).join(','));
   const p=config.profiles[state.profile];
   if(p?.levels){root.style.setProperty('--ax-tree-fg',p.foreground);p.levels.forEach((c,i)=>{root.style.setProperty('--ax-tree-bg-'+i,c);root.style.setProperty('--ax-tree-border-'+i,p.borders[i]);});}
   for(const s of doc.querySelectorAll('[data-ax-tree-appearance]'))s.value=state.profile;

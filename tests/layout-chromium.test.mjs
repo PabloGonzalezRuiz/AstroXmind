@@ -67,5 +67,32 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  console.log('[DEVICE-TCL-01]',JSON.stringify({width,height,orientation:report.capabilities.orientation,touch:true}));
  }
  await touchPage.close();
+ // DEVICE-TCL-02B: same instance across measured tablet rotation and persistent appearance.
+ const tabletPage=await browser.newPage({viewport:{width:699,height:981},hasTouch:true});
+ await tabletPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/');
+ await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
+ await tabletPage.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
+ const profile=tabletPage.locator('[data-ax-tree-appearance]'), size=tabletPage.locator('[data-ax-tree-size]');
+ await profile.selectOption('contrast');await size.fill('20');await size.dispatchEvent('change');
+ assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'contrast');
+ await tabletPage.evaluate(()=>{window.axOriginalTable=document.querySelector('astro-xmind-tree-table');window.axOriginalState=window.axOriginalTable.captureReadingState();});
+ await tabletPage.setViewportSize({width:1049,height:535});
+ await tabletPage.waitForSelector('html[data-ax-tablet-landscape]');
+ assert.equal(await tabletPage.evaluate(()=>window.axOriginalTable===document.querySelector('astro-xmind-tree-table')),true);
+ assert.deepEqual(await tabletPage.evaluate(()=>window.axOriginalTable.captureReadingState().folded),await tabletPage.evaluate(()=>window.axOriginalState.folded));
+ const rightToggle=tabletPage.locator('[data-desktop-toc-toggle]');
+ await rightToggle.click();assert.equal(await rightToggle.getAttribute('aria-expanded'),'false');
+ await tabletPage.setViewportSize({width:699,height:981});await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
+ assert.equal(await tabletPage.locator('[data-ax-mobile-toc]').getAttribute('open'),null);
+ await tabletPage.setViewportSize({width:1049,height:535});await tabletPage.waitForSelector('html[data-ax-tablet-landscape]');
+ assert.equal(await rightToggle.getAttribute('aria-expanded'),'false');
+ assert.equal(await tabletPage.evaluate(()=>window.axOriginalTable===document.querySelector('astro-xmind-tree-table')),true);
+ await tabletPage.reload();await tabletPage.waitForSelector('html[data-ax-tree-appearance="contrast"]');
+ assert.equal(await size.inputValue(),'20');await profile.selectOption('color');
+ assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'color');
+ await tabletPage.setViewportSize({width:1536,height:900});
+ await tabletPage.waitForFunction(()=>!document.documentElement.hasAttribute('data-ax-tablet-landscape'));
+ await tabletPage.close();
+
  }finally{await browser?.close();server.kill();}
 });

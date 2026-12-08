@@ -5,6 +5,7 @@ export function resolvePageMode(win,documentMode=null){
  const url=new URL(win.location.href).searchParams.get('mode');
  if(valid(url))return url;
  try{const saved=win.localStorage.getItem(pageModeKey);if(valid(saved))return saved;}catch{}
+ if(win.matchMedia?.('(min-width:600px) and (max-width:1100px)').matches)return 'study';
  return valid(documentMode)?documentMode:null;
 }
 export function pageProfileProps(props,mode){

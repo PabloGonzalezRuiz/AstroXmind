@@ -424,3 +424,7 @@ Conjunciones coordinantes y/o/e/u al final del fragmento precedente cuando separ
 
 ## DEVICE-TCL-01 — plataformas prioritarias (2026-12-08)
 Por decisión del usuario, Windows/Chrome y TCL NXTPAPER 14/Android/Chrome son plataformas prioritarias de aceptación de estudio; iPhone/Safari se mantiene como compatibilidad y regresión, sin invalidar criterios físicos históricos de TT-06.5. Medir viewport CSS, DPR, orientación, capacidades de entrada y geometría real; no identificar el dispositivo por UA ni inferir dimensiones CSS de la resolución física. Priorizar horizontal/vertical, selección Eco, Piper, plegado/flotabilidad, luego contraste monocromático y lápiz; PWA/offline y manuscrita quedan como investigación posterior, no promesas. Laboratorio local voluntario `/laboratorio-dispositivo/`, informe saneado sin UA, textos seleccionados, tokens, URLs privadas ni envío automático. OBS-GATE obligatorio. No cerrar TT-06.5; VIS-LAYOUT-03 pendiente de aceptación propia.
+
+
+## DEVICE-TCL-02B — Integración en curso (2026-12-08)
+PR #125: perfil Estudio inicial automático en viewport 600–1100 px salvo selección explícita; orientación sin recarga, panel derecho en horizontal y preferencias persistentes, vertical usa menús móviles cerrados al entrar. Roboto preferente en Android. Regresión Chromium 699×981, 1049×535 y escritorio añadida; CI/OBS-GATE pendientes. No afirmar continuidad de audio físico ni posición exacta hasta pruebas específicas. TT-06.5 abierto.

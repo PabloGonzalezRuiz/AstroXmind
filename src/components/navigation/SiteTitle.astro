@@ -89,3 +89,16 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
 }
 @media print { .desktop-tree-toggle { display:none !important; } }
 </style>
+
+<style is:global>
+/* Tablet landscape: real right index, independently collapsible. Portrait uses native mobile drawers. */
+html[data-ax-tablet-landscape] .desktop-toc-toggle:not([hidden]){display:inline-grid!important}
+html[data-ax-tablet-landscape] .main-frame > .lg\\:sl-flex{display:flex;align-items:stretch}
+html[data-ax-tablet-landscape] .main-pane{flex:1 1 0;width:auto!important;min-width:0;--sl-content-width:100%;--sl-content-margin-inline:0}
+html[data-ax-tablet-landscape] .right-sidebar-container{display:block!important;flex:0 0 192px;width:192px!important;min-width:192px}
+html[data-ax-tablet-landscape] .right-sidebar{display:block!important;position:sticky;top:var(--sl-nav-height);width:192px!important;max-width:192px}
+html[data-ax-tablet-landscape] .right-sidebar-panel{padding-inline:12px}
+html[data-ax-tablet-landscape] .right-sidebar-panel .sl-container{width:auto!important;min-width:0;max-width:none!important}
+html[data-ax-tablet-landscape][data-desktop-toc-hidden] .right-sidebar-container{display:none!important}
+html[data-ax-tablet-landscape] [data-ax-mobile-toc]{display:none}
+</style>

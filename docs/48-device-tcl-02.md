@@ -15,3 +15,7 @@ Escala de cinco niveles #080808, #202020, #383838, #505050 y #686868, con blanco
 
 ## DEVICE-TCL-02A — Integración inicial
 Selector global opt-in en documentos TreeTable, persistencia local del perfil y tamaño 14–28 px nominales; CSS por profundidad con límite en nivel 4. No reconstruye tablas. Validación CI y Chromium pendiente; orientación y fuentes específicas por plataforma pendientes. TT-06.5 abierto.
+
+
+## DEVICE-TCL-02B — Integración en curso (2026-12-08)
+PR #125: perfil Estudio inicial automático en viewport 600–1100 px salvo selección explícita; orientación sin recarga, panel derecho en horizontal y preferencias persistentes, vertical usa menús móviles cerrados al entrar. Roboto preferente en Android. Regresión Chromium 699×981, 1049×535 y escritorio añadida; CI/OBS-GATE pendientes. No afirmar continuidad de audio físico ni posición exacta hasta pruebas específicas. TT-06.5 abierto.
