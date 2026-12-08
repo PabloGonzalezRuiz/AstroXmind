@@ -4,6 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {fromMarkdown} from 'mdast-util-from-markdown';
 import {mdxFromMarkdown} from 'mdast-util-mdx';
 import {mdxjs} from 'micromark-extension-mdxjs';
+import {decodeRecord,assertSemanticRecords} from '../src/lib/semantic-core.mjs';
 import {diagnosticPhases,diagnosticCode} from '../src/lib/diagnostics.mjs';
 
 export const functional = p => /^(src\/|scripts\/|examples\/|config\/|\.github\/workflows\/)/.test(p) && /\.(?:[cm]?[jt]sx?|astro|mdx|css|scss|json|ya?ml|py|sh|ps1)$/.test(p) && !/(?:^|\/)tests?\//.test(p) || /^(?:package(?:-lock)?\.json|astro\.config\..+|tsconfig.*\.json)$/.test(p);
@@ -23,6 +24,7 @@ export function editorialChange(path, before, after) {
     const clean=value=>Array.isArray(value)?value.map(clean):value&&typeof value==='object'?Object.fromEntries(Object.entries(value).filter(([k])=>!['position','data'].includes(k)).map(([k,v])=>[k,clean(v)])):value;
     const safeUrl=value=>typeof value==='string' && !/^[\s\u0000-\u0020]*[a-z][a-z0-9+.-]*:/i.test(value.replace(/[\u0000-\u0020]/g,'')) || /^(https?:|mailto:)/i.test(value??'');
     function visit(node, context = []) {
+      if(context.at(-1)==='TreeTable'&&node.type==='mdxFlowExpression'&&/^\/\* ax-semantic:([^\s]+) \*\/$/.test(node.value)){decodeRecord(node.value.match(/^\/\* ax-semantic:([^\s]+) \*\/$/)[1]);return;}
       if (['link','image','definition'].includes(node.type) && !safeUrl(node.url)) throw Error('Unsupported URL');
       if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push(['context',context]);
       if (['mdxjsEsm','mdxFlowExpression','mdxTextExpression','html'].includes(node.type)) executable.push([node.type,node.value]);
@@ -59,13 +61,17 @@ export function validateGate(changed, read, exists, readBefore = ()=>undefined) 
   return {errors,tests:[...tests].sort()};
 }
 function git(args){return execFileSync('git',args,{encoding:'utf8'}).trim();}
-function main(){
+async function main(){
   try{
     let base=process.argv[2]||process.env.OBS_BASE||'HEAD^';
     if(/^0+$/.test(base))base='HEAD^';
     if(base!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(base))throw Error('Base Git inválida');
     const changed=execFileSync('git',['diff','--name-only','--no-renames','-z',base,'HEAD','--'],{encoding:'utf8'}).split('\0').filter(Boolean);
     const exists=p=>{try{return statSync(p).isFile();}catch{return false;}};
+    for(const p of changed.filter(p=>/^src\/content\/docs\/fuentes\/.+\.mdx$/.test(p)&&exists(p))){
+      const current=readFileSync(p,'utf8');let previous='';try{previous=execFileSync('git',['show',base+':'+p],{encoding:'utf8',stdio:['ignore','pipe','ignore']});}catch{}
+      if(current.includes('ax-semantic:')||previous.includes('ax-semantic:'))await assertSemanticRecords(current,previous);
+    }
     const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists,p=>{
       try{return execFileSync('git',['show',base+':'+p],{encoding:'utf8',stdio:['ignore','pipe','ignore']});}catch{return undefined;}
     });
