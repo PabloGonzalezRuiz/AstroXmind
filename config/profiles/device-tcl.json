@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "profiles": {
+    "contrast": {
+      "label": "Alto contraste",
+      "foreground": "#ffffff",
+      "levels": [
+        "#181818",
+        "#242424",
+        "#303030",
+        "#3c3c3c",
+        "#484848",
+        "#545454",
+        "#606060"
+      ],
+      "minimumContrast": 7
+    },
+    "tablet": {
+      "portrait": {
+        "mode": "study",
+        "left": false,
+        "right": false
+      },
+      "landscape": {
+        "mode": "study",
+        "left": true,
+        "right": true
+      }
+    }
+  }
+}
