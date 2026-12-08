@@ -1090,3 +1090,6 @@ TT065-AUTO-AUDIT: matriz de 42 casos ampliada con cobertura técnica separada de
 
 
 SEM-OBJ-03: Build #944 y OBS-GATE SUCCESS, CI #914 Chromium en ejecución al inicio. Integrar acceso publicado sin ambigüedad, metadatos invisibles en preview, verificación hashes en guardado/OBS-GATE. Pendiente CI de nueva revisión y Pages. AI-INBOX/TT-06.5 abiertos aplazados; Aurora intacta.
+
+
+SEM-LAB-01 — prioridad actual: aislar entrenamiento del agente antes de integración. PR #134 permanece borrador sin fusionar. Laboratorio PC /sem-lab/ con texto literal, PMD editable y TreeTable real en tres columnas, comprobación literal y prompt copiable. Ejemplo manual etiquetado. Sin ejecución LLM integrada todavía, sin guardar, sin PAT; copiar petición a ChatGPT y pegar PMD. No modificar Aurora ni TT05. AI-INBOX y TT-06.5 abiertos aplazados.

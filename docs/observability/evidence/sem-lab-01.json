@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/pages/sem-lab.astro",
+    "src/lib/semantic-lab.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-lab.test.mjs"
+  ],
+  "inducedFailure": "Literal modificado respecto al PMD activa discrepancia.",
+  "sanitizedResult": "Comparación local sin transmisión; resultado booleano.",
+  "limitations": "No ejecución IA, ni prueba física ni adaptación móvil."
+}

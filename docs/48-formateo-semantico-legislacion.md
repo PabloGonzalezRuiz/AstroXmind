@@ -9,3 +9,6 @@ Catálogo de objetos por ID y destino de navegación, fuente/hash, agente/versio
 
 
 SEM-OBJ-03: acceso publicado limitado a documento de una tabla sin ambigüedad, apertura editor con comprobación literal de revisión; estado visible. Preview retira comentario antes de render y conserva offsets. Guardado verifica hash fuente/cuerpo y protección de aprobaciones. Gate ignora sólo comentario MDX semántico exacto dentro de TreeTable, verifica registros y no exime cambios de importación/estructura. Restauración de validada bloqueada hasta reapertura explícita. Creación de nueva etiqueta desde prosa requiere vía de publicación con evidencia; pendiente. No afirmar prueba física.
+
+
+SEM-LAB-01 — prioridad actual: aislar entrenamiento del agente antes de integración. PR #134 permanece borrador sin fusionar. Laboratorio PC /sem-lab/ con texto literal, PMD editable y TreeTable real en tres columnas, comprobación literal y prompt copiable. Ejemplo manual etiquetado. Sin ejecución LLM integrada todavía, sin guardar, sin PAT; copiar petición a ChatGPT y pegar PMD. No modificar Aurora ni TT05. AI-INBOX y TT-06.5 abiertos aplazados.
