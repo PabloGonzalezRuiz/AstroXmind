@@ -49,6 +49,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
     </div>}
     <div class="workspace-tools">
       <div class="editor-toolbar" role="group" aria-label="Formato Markdown">
+        {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <button type="button" data-semantic-open>Traductor semántico</button>}
         <button type="button" data-editor-format="bold" title="Negrita" aria-label="Negrita"><strong>B</strong></button>
         <button type="button" data-editor-format="italic" title="Cursiva" aria-label="Cursiva"><em>I</em></button>
         <button type="button" data-editor-format="heading" title="Encabezado" aria-label="Encabezado">H2</button>
@@ -81,6 +82,13 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
         <button type="button" data-editor-view="result" aria-pressed="false">Resultado</button>
       </div>
     </div>
+    {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <section data-semantic-panel hidden aria-label="Transformación semántica" data-reading-ignore>
+      <label>Agente <select data-semantic-agent><option value="AI.SEM">SEM · reglas locales (piloto)</option></select></label>
+      <p data-semantic-status role="status"></p>
+      <label>Revisión <select data-semantic-review><option value="draft">Elaborado</option><option value="review">En revisión</option><option value="validated">Validado</option><option value="rejected">Rechazado</option></select></label>
+      <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button> <button type="button" data-semantic-close>Cerrar</button>
+      <details><summary>Comparar original, anterior y propuesta</summary><pre data-semantic-comparison></pre></details>
+    </section>}
     <div class="editor-panels">
       <div class="editor-source">
         <label for={`${prefix}wiki-markdown`}>{language} <small id={`${prefix}editor-keyboard-help`}>Tab: +2 espacios · Mayús+Tab: −2 · Enter: continuar lista · Esc, Tab: navegar · Mayús+F10: crear</small></label>
@@ -119,6 +127,11 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   });
 </script>
 <style>
+  [data-semantic-panel]:not([hidden]) {padding:.6rem; border:1px solid var(--sl-color-gray-4); max-height:35dvh; overflow:auto; flex:none;}
+  [data-semantic-panel] button,[data-semantic-panel] select {font:inherit;margin:.15rem;}
+  [data-semantic-comparison] {white-space:pre-wrap;overflow-wrap:anywhere;}
+  :global([data-semantic-table-button]) {font:inherit;margin:.3rem;}
+
   .editor-toolbar, .editor-views { display: flex; flex-wrap: wrap; gap: .5rem; }
   .reader-toolbar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
   .page-mode-control { display:inline-flex; align-items:center; gap:.3rem; font-size:.8rem; }

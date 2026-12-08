@@ -1,0 +1,25 @@
+{
+  "files": [
+    "src/content/docs/fuentes/circuito-tcl.mdx",
+    "src/lib/wiki-editor.mjs",
+    "src/components/WikiEditor.astro",
+    "src/lib/diagnostics.mjs",
+    "src/lib/semantic-core.mjs",
+    "src/lib/semantic-editor.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_PROTECTED",
+    "SEM_UNSUPPORTED",
+    "SEM_STALE",
+    "SEM_SOURCE_UNVERIFIED"
+  ],
+  "tests": [
+    "tests/semantic-objects.test.mjs"
+  ],
+  "inducedFailure": "Intento de retransformar revisión validada sin autorización o entrada no compatible.",
+  "sanitizedResult": "Códigos fijos registrados sin fuente ni credenciales; propuesta rechazada.",
+  "limitations": "Contrato puro local, sin aceptación física ni agente remoto; UI y compilación requieren CI."
+}

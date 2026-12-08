@@ -1,3 +1,4 @@
+import { installSemanticEditor } from './semantic-editor.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import { micromark } from 'micromark';
 import { installGitHubPageEditor } from './wiki-editor-pat.mjs';
@@ -50,6 +51,7 @@ export function installWikiEditor(root) {
   const componentHistory = createComponentTransactionHistory(input);
   installEditorContext(root, input, componentHistory);
   installOpeningInspector(root, input, componentHistory, renderEditorMarkdown);
+  if(root.dataset.sourcePath.startsWith('src/content/docs/fuentes/') && root.dataset.sourcePath.endsWith('.mdx') && !practice) installSemanticEditor(root,input,preview,componentHistory);
   let timer;
   const render = () => {
     try {
