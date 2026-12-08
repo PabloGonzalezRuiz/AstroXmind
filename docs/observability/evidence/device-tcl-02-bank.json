@@ -1,0 +1,18 @@
+{
+  "files": [
+    "config/profiles/device-tcl.json",
+    "src/pages/laboratorio-contraste.astro"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/device-tcl-02.test.mjs"
+  ],
+  "inducedFailure": "Paleta de prueba con fondo demasiado claro que debe ser rechazada por el contrato de contraste.",
+  "sanitizedResult": "La prueba verifica luminancia, progresión neutra y configuración declarativa; no incluye datos del usuario.",
+  "limitations": "Banco aislado y pruebas de contrato; falta integración TreeTable, orientación dinámica y aceptación física en color y tinta."
+}
