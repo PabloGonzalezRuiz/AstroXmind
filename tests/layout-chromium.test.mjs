@@ -375,7 +375,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
   await route.abort();
  });
  await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/banco-eco/?mode=study');
- const ed=mixed.locator('[data-wiki-editor]'),workspace=ed.locator('[data-editor-workspace]'),input=workspace.locator('textarea'),preview=workspace.locator('[data-editor-result]');
+ const ed=mixed.locator('[data-wiki-editor]'),workspace=ed.locator('[data-editor-workspace]'),input=workspace.locator('.editor-source textarea'),preview=workspace.locator('[data-editor-result]');
  const published=mixed.locator('eco-markdown-reader .sl-markdown-content astro-xmind-tree-table').first();
  await mixed.waitForFunction(()=>document.querySelector('eco-markdown-reader astro-xmind-tree-table[data-ready="true"]'));
  const publishedPlan=await published.getAttribute('data-tree-reading-plan');
