@@ -31,3 +31,13 @@ test('SEM-BATCH-REVIEW-02 complete generative Art70 proposal',async()=>{
  assert.equal(r.sourceHash.length,64);assert.equal(r.bodyHash.length,64);
  assert.equal((await inspectProposal(f.source,f.proposal.replace('b\\)','z\\)'),f.provenance)).numbering,false);
 });
+
+test('SEM-HEADER-01 requires a unique unreadable sibling header without changing literal',async()=>{
+ const f=JSON.parse(readFileSync(new URL('./fixtures/semantic-art70-proposal.json',import.meta.url),'utf8'));
+ const r=await inspectProposal(f.source,f.proposal,f.provenance);
+ assert.equal(r.header,true);assert.equal(r.faithful,true);
+ assert.equal((await inspectProposal(f.source,f.proposal.split('\n').slice(1).join('\n'),f.provenance)).header,false);
+ assert.equal((await inspectProposal(f.source,f.proposal.replace('Artículo 70','Artículo 71'),f.provenance)).header,false);
+ assert.equal((await inspectProposal(f.source,f.proposal.replace('readable=false','readable=true'),f.provenance)).header,false);
+ assert.equal((await inspectProposal(f.source,f.proposal.split('\n').map((l,i)=>i?'  '+l:l).join('\n'),f.provenance)).header,false);
+});

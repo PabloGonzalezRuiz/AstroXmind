@@ -1,3 +1,7 @@
+## SEM-HEADER-01 / SEM-CLIPBOARD-01
+
+Producción anterior: CI #959, Wiki #989, Pages #665 SUCCESS; artefacto 16229315068. Pablo confirma acceso y copia directa correcta; falta cabecera Artículo 70. Copia de respuesta Markdown deformada observada (escapes y entidades). Aceptación parcial, no extrapolar criterios no confirmados. Nuevo prompt con identidad y título independientes, bloque de código copiable, cabecera hermana no legible exacta; validador exige cabecera y conserva literal. Fixture anterior ampliado con cabecera editorial, no nueva ejecución IA. No cambia fuente legal. Pendiente CI y Pages de esta revisión. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.
+
 ## SEM-BATCH-REVIEW-02 — propuesta generativa Art70
 
 PR #147 producción CI #956, Wiki #986 y Pages #664 SUCCESS. PR #148 head 8183de0 CI #957 y Wiki #987 SUCCESS. Propuesta completa generada por ChatGPT manual, modelo no certificado, guardada exclusivamente como fixture de prueba, sin alterar artículo ni aprobar. Cotejo textual normalizado independiente correcto; regresión con renderLab real pendiente CI del nuevo head. Mantener TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida y Aurora intacta. No publicar antes de controles verdes.

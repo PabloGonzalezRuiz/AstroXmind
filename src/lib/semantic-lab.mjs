@@ -13,6 +13,6 @@ export function installSemanticLab(root){
  const source=q('source'),pmd=q('pmd'),preview=q('preview'),status=q('status'),win=root.ownerDocument.defaultView;
  function render(){try{const r=renderLab(pmd.value,source.value);preview.innerHTML=r.html;status.textContent=r.faithful?'Literal coincide (espacios normalizados).':'El PMD no coincide con el literal actual.';}catch(e){reportFailure(win,'editor.preview',e,'expected');preview.replaceChildren();status.textContent='PMD no válido: '+e.message;}}
  source.addEventListener('input',render);pmd.addEventListener('input',render);
- q('copy').addEventListener('click',async()=>{try{await win.navigator.clipboard.writeText(q('prompt').value+'\n\nDevuelve exclusivamente el PMD nativo de TreeTable, sin bloque de código. Fuente literal:\n'+source.value);q('copy-status').textContent='Petición copiada. Pégala en ChatGPT.';}catch(e){q('copy-status').textContent='No se pudo copiar. Selecciona manualmente el prompt y el texto.';}});
+ q('copy').addEventListener('click',async()=>{try{await win.navigator.clipboard.writeText(q('prompt').value+(root.dataset.copyFormat==='fenced'?'\n\nDevuelve exclusivamente un bloque de código Markdown con el PMD nativo de TreeTable. Usa el botón Copiar código. Fuente literal:\n':'\n\nDevuelve exclusivamente el PMD nativo de TreeTable, sin bloque de código. Fuente literal:\n')+source.value);q('copy-status').textContent='Petición copiada. Pégala en ChatGPT.';}catch(e){q('copy-status').textContent='No se pudo copiar. Selecciona manualmente el prompt y el texto.';}});
  render();
 }
