@@ -12,7 +12,7 @@
     "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs tests/tt05-workspace.test.mjs",
     "preview": "astro preview",
     "package:wiki": "npm run build && node scripts/package-local-wiki.mjs",
-    "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && npm run test:diagnostics && astro check",
+    "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && astro check",
     "test:diagnostics": "node --test tests/diagnostics.test.mjs tests/obs-transport.test.mjs",
     "obs:gate": "node scripts/obs-gate.mjs",
     "diagnostics:analyze": "node scripts/analyze-diagnostics.mjs",
@@ -25,12 +25,14 @@
     "test:references:rebuild": "node --test tests/reference-rebuild.test.mjs",
     "test:navigation:ordering": "node --test tests/navigation-order-rebuild.test.mjs",
     "test:programa": "node --test tests/programa-oficial.test.mjs tests/programa-generacion.test.mjs",
-    "test:editor-programa": "node --test tests/editor-programa.test.mjs tests/editor-estructura.test.mjs tests/editor-v2.test.mjs tests/editor-identidad.test.mjs tests/editor-persistencia.test.mjs tests/arbol-convocatoria.test.mjs tests/editor-apertura.test.mjs tests/indice-conocimiento.test.mjs tests/cache-conocimiento.test.mjs tests/guias-sangria.test.mjs",
+    "test:editor-programa": "node --test tests/editor-programa.test.mjs tests/editor-estructura.test.mjs tests/editor-v2.test.mjs tests/editor-identidad.test.mjs tests/editor-persistencia.test.mjs tests/arbol-convocatoria.test.mjs tests/editor-apertura.test.mjs tests/indice-conocimiento.test.mjs tests/cache-conocimiento.test.mjs",
     "benchmark:indice": "node scripts/benchmark-indice.mjs",
     "test:estudio": "node --test tests/control-estudio.test.mjs",
     "prepare:art56": "node scripts/prepare-art56-native.mjs",
     "test:diagnostics:full": "node --test tests/diagnostics.test.mjs tests/obs-gate.test.mjs tests/obs-boundaries.test.mjs tests/obs-transport.test.mjs",
-    "obs:gate:strict": "AX_OBS_STRICT=1 node scripts/obs-gate.mjs"
+    "obs:gate:strict": "AX_OBS_STRICT=1 node scripts/obs-gate.mjs",
+    "test:visual": "node --test tests/guias-sangria.test.mjs tests/layout-chromium.test.mjs",
+    "semantic:check": "node scripts/semantic-check.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",

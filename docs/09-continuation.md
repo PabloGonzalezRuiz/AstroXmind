@@ -1,3 +1,7 @@
+## Política vigente — TEST-LITE-01 / CI-LITE-01 (2026-12-08)
+
+La integridad semántica se verifica con `npm run semantic:check`, independientemente de OBS. OBS es diagnóstico de ejecución no bloqueante; las referencias históricas a OBS-GATE obligatorio quedan derogadas. `npm run test:visual` y `npm run test:diagnostics:full` quedan bajo demanda; Chromium se ejecuta en CI manual. Mantener pruebas críticas de seguridad, identidad, persistencia, reversibilidad y compilación. No modificar Aurora. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. No Work/Codex. Agrupar cambios y no repetir controles verdes. La reutilización entre workflows requiere verificar procedencia, SHA y permisos; no retirar checks requeridos sin verificar protección.
+
 # Reanudar AstroXmind
 
 ## PRIORIDAD VIGENTE — SEM-OBJ-02 / SEM-REVIEW-01 / SEM-BATCH-01 (2026-12-08)

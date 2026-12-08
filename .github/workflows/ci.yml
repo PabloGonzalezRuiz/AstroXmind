@@ -40,18 +40,20 @@ jobs:
         id: build
         run: npm run build
       - name: Chromium responsive geometry
+        if: github.event_name == 'workflow_dispatch'
         run: |
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
           AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/layout-chromium.test.mjs
-      - name: OBS-GATE — Verify diagnostic evidence
+      - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
-        run: npm run obs:gate
+        run: npm run semantic:check
       - name: Verify generated entrypoint
         id: verify
         run: test -f dist/index.html
       - name: Generate phase diagnostics
+        continue-on-error: true
         if: always()
         env:
           AX_LOCKFILE: ${{ steps.lockfile.outcome }}
@@ -61,6 +63,7 @@ jobs:
           AX_VERIFY: ${{ steps.verify.outcome }}
         run: node scripts/diagnostics-ci.mjs
       - name: Upload phase diagnostics
+        continue-on-error: true
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -90,6 +93,7 @@ jobs:
         id: verify
         run: test -f dist/index.html
       - name: Generate phase diagnostics
+        continue-on-error: true
         if: always()
         working-directory: .
         env:
@@ -98,6 +102,7 @@ jobs:
           AX_VERIFY: ${{ steps.verify.outcome }}
         run: node scripts/diagnostics-ci.mjs
       - name: Upload phase diagnostics
+        continue-on-error: true
         if: always()
         uses: actions/upload-artifact@v4
         with:
