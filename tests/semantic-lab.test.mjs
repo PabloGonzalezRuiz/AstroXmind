@@ -8,3 +8,15 @@ test('SEM-LAB-01 actual TreeTable distinguishes original/editorial numbering and
  assert.ok(r.faithful);assert.match(r.html,/data-tree-number-origin="original"/);assert.match(r.html,/data-tree-number-origin="editorial"/);
  assert.equal(renderLab(pmd,source+' Otro texto.').faithful,false);
 });
+
+import {inspectProposal} from '../src/lib/semantic-batch-review.mjs';
+test('SEM-BATCH-REVIEW-01 distinguishes checks and rejects altered or executable proposals',async()=>{
+ const source='1. El Rey es el Jefe del Estado.';
+ const pmd='- 1\\. El Rey es el Jefe del Estado. [numberingOrigin=original; numbering=none]';
+ const provenance={commit:'a'.repeat(40),path:'fixture.md'};
+ const result=await inspectProposal(source,pmd,provenance);
+ assert.equal(result.structure,true);assert.equal(result.faithful,true);assert.equal(result.numbering,true);assert.equal(result.review,'draft');assert.equal(result.engines.generator.version,null);assert.equal(result.sourceHash.length,64);
+ assert.equal((await inspectProposal(source,pmd.replace('Rey','Reina'),provenance)).faithful,false);
+ assert.equal((await inspectProposal(source,pmd.replace('numberingOrigin=original; ',''),provenance)).numbering,false);
+ assert.equal((await inspectProposal(source,'- <script>',provenance)).structure,false);
+});

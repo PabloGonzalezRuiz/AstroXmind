@@ -10,7 +10,7 @@ const snapshot={...inventory,documents:navigation.traversal.map((id: string)=>({
 <html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Planificación semántica · AstroXmind</title></head>
 <body><main data-sem-batch data-inventory={JSON.stringify(snapshot)}>
 <a href={import.meta.env.BASE_URL+'/'}>Volver a la wiki</a>
-<h1>Planificación semántica</h1>
+<h1>Planificación semántica</h1><p><a href={import.meta.env.BASE_URL+'/sem-review/'}>Revisar propuesta generativa manual · piloto artículo 70</a></p>
 <p>Inventario publicado de solo lectura. No transforma ni guarda documentos. Los objetos validados están protegidos.</p>
 <div class="filters"><label>Ámbito<select data-scope><option value="catalog">Catálogo</option><option value="document">Documento</option><option value="branch">Rama documental</option><option value="law" disabled>Ley (sin asociación explícita)</option><option value="convocation" disabled>Convocatoria (sin asociación explícita)</option></select></label>
 <label>Procesamiento previsto<select aria-describedby="engine-help"><option value="generative" disabled>IA generativa · pendiente de integración</option><option value="local" selected>AI.SEM · algoritmo determinista {agents["AI.SEM"].version} (experimental)</option></select></label>
