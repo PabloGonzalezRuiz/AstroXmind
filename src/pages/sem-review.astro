@@ -1,16 +1,22 @@
 ---
 import '../../examples/astro-component-lab/src/components/tree-table.css';
 import {reviewEngines} from '../lib/semantic-batch-review.mjs';
-const prompt="Recibe texto literal de legislación y procedencia verificable. No inventes, resumas, omitas, sustituyas términos ni alteres puntuación. Divide por dependencias semánticas: sujeto, predicado, complementos compartidos, coordinaciones copulativas/disyuntivas, condiciones y excepciones. Conserva conjunción al final de rama cuando el patrón de Pablo lo avale; no cortes expresiones indivisibles. Anida complementos comunes, identifica números originales frente a editoriales, usa mayúsculas de presentación sin cambiar literal, descriptores no legibles, cabecera hermana. Reconstruye y compara original exacto antes de proponer. Si hay duda, señala revisión; no inventes estructura ni apruebes. Conserva la identidad documental indicada.\nDocumento: Constitucion1978.TituloIII.CapituloI.Articulo070. Título editorial: Artículo 70 (no forma parte del literal legal). Primera fila exacta: - **Artículo 70** [role=heading; readable=false; numbering=none]. Debe ser hermana de los apartados, sin hijos. Devuelve únicamente la lista PMD dentro de un bloque de código Markdown copiable, sin explicaciones. Usa dos espacios por nivel; números originales explícitos con numberingOrigin=original; no inventes texto. No incluyas código MDX ni HTML.";
-const provenance={"commit":"36e35ab7fc9656ec6d69b1b10c0a51b7aee18474","path":"src/content/docs/fuentes/legislacion/000_constitucion-1978/0830-articulo-070.md","document":"Constitucion1978.TituloIII.CapituloI.Articulo070","instructionsVersion":"SEM-HEADER-01","title":"Artículo 70"};
-const source="1. La ley electoral determinará las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores, que comprenderán, en todo caso:\n\na) A los componentes del Tribunal Constitucional.\n\nb) A los altos cargos de la Administración del Estado que determine la ley, con la excepción de los miembros del Gobierno.\n\nc) Al Defensor del Pueblo.\n\nd) A los Magistrados, Jueces y Fiscales en activo.\n\ne) A los militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo.\n\nf) A los miembros de las Juntas Electorales.\n\n2. La validez de las actas y credenciales de los miembros de ambas Cámaras estará sometida al control judicial, en los términos que establezca la ley electoral.";
+import {reviewSources} from '../../scripts/semantic-review-sources.mjs';
+const sources=await reviewSources(process.cwd());
+const initial=sources.find((x: {provenance:{document:string}})=>x.provenance.document==='Constitucion1978.TituloIII.CapituloI.Articulo070')??sources[0];
+if(!initial)throw new Error('No hay fuentes elegibles');
+const promptTemplate="Recibe texto literal de legislación y procedencia verificable. No inventes, resumas, omitas, sustituyas términos ni alteres puntuación. Divide por dependencias semánticas: sujeto, predicado, complementos compartidos, coordinaciones copulativas/disyuntivas, condiciones y excepciones. Conserva conjunción al final de rama cuando el patrón de Pablo lo avale; no cortes expresiones indivisibles. Anida complementos comunes, identifica números originales frente a editoriales, usa mayúsculas de presentación sin cambiar literal, descriptores no legibles, cabecera hermana. Reconstruye y compara original exacto antes de proponer. Si hay duda, señala revisión; no inventes estructura ni apruebes. Conserva la identidad documental indicada.\nDocumento: Constitucion1978.TituloIII.CapituloI.Articulo070. Título editorial: Artículo 70 (no forma parte del literal legal). Primera fila exacta: - **Artículo 70** [role=heading; readable=false; numbering=none]. Debe ser hermana de los apartados, sin hijos. Devuelve únicamente la lista PMD dentro de un bloque de código Markdown copiable, sin explicaciones. Usa dos espacios por nivel; números originales explícitos con numberingOrigin=original; no inventes texto. No incluyas código MDX ni HTML.";
+const provenance=initial.provenance;
+const source=initial.source;
+const prompt=promptTemplate.replaceAll('Constitucion1978.TituloIII.CapituloI.Articulo070',provenance.document).replaceAll('Artículo 70',provenance.title);
 const pmd='';
 ---
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><title>Revisión de propuesta · AstroXmind</title></head>
 <body>
-  <header><h1>Revisión de propuesta · Artículo 70</h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
-  <main data-sem-lab data-copy-format="fenced" data-provenance={JSON.stringify(provenance)}>
+  <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
+  <main data-sem-lab data-copy-format="fenced" data-provenance={JSON.stringify(provenance)} data-sources={JSON.stringify(sources)} data-prompt-template={promptTemplate}>
+    <label>Artículo sin elaboración <select data-review-source>{sources.map((item: {provenance:{document:string,title:string}})=><option value={item.provenance.document} selected={item.provenance.document===provenance.document}>{item.provenance.title}</option>)}</select></label>
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source readonly aria-label="Texto original" spellcheck="false">{source}</textarea></section>
       <section><h2>2. PMD editable</h2><textarea data-lab-pmd aria-label="PMD" spellcheck="false">{pmd}</textarea></section>
@@ -33,7 +39,20 @@ const pmd='';
   const source=root.querySelector<HTMLTextAreaElement>('[data-lab-source]')!,pmd=root.querySelector<HTMLTextAreaElement>('[data-lab-pmd]')!,status=root.querySelector<HTMLElement>('[data-review-status]')!,out=root.querySelector<HTMLElement>('[data-review-manifest]')!;
   let revision=0;
   async function check(){const current=++revision;status.textContent='Comprobando…';out.textContent='';try{const result=await inspectProposal(source.value,pmd.value,JSON.parse((root as HTMLElement).dataset.provenance!));if(current!==revision)return;out.textContent=JSON.stringify(result,null,2);status.textContent=result.structure&&result.faithful&&result.numbering&&result.header?'Controles técnicos correctos. Revisión humana pendiente.':'Propuesta pendiente o rechazada: comprueba literal, numeración, estructura y cabecera.';}catch{if(current===revision)status.textContent='Propuesta no válida.';}}
-  pmd.addEventListener('input',check);void check();
+  pmd.addEventListener('input',check);
+  const select=root.querySelector<HTMLSelectElement>('[data-review-source]')!;
+  const items=JSON.parse(root.dataset.sources!);
+  select.addEventListener('change',()=>{
+   const previous=JSON.parse((root as HTMLElement).dataset.provenance!);
+   const item=items.find((x: {provenance:{document:string}})=>x.provenance.document===select.value);
+   if(!item||pmd.value.trim()&&!window.confirm('¿Descartar la propuesta sin guardar y cambiar de artículo?')){select.value=previous.document;return;}
+   (root as HTMLElement).dataset.provenance=JSON.stringify(item.provenance);
+   document.querySelector<HTMLElement>('[data-review-title]')!.textContent=item.provenance.title;
+   root.querySelector<HTMLTextAreaElement>('[data-lab-prompt]')!.value=(root as HTMLElement).dataset.promptTemplate!.replaceAll('Constitucion1978.TituloIII.CapituloI.Articulo070',item.provenance.document).replaceAll('Artículo 70',item.provenance.title);
+   source.value=item.source;pmd.value='';root.querySelector<HTMLElement>('[data-lab-copy-status]')!.textContent='';
+   source.dispatchEvent(new Event('input'));pmd.dispatchEvent(new Event('input'));
+  });
+  void check();
  }
 </script>
 <style>

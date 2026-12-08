@@ -1,0 +1,24 @@
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {loadNavigationEntries,loadNavigation} from './navigation-content.mjs';
+import {hashText} from '../src/lib/semantic-core.mjs';
+export async function reviewSources(root){
+ const index=loadNavigation(root),entries=loadNavigationEntries(root),out=[];
+ let commit=null;
+ try{commit=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();}catch{}
+ for(const e of entries){
+  if(e.draft||!index.nodes[e.navigation?.id]||!/^fuentes\/legislacion\/000_constitucion-1978\/\d+-articulo-\d+\.md$/.test(e.source))continue;
+  const path='src/content/docs/'+e.source,text=readFileSync(resolve(root,path),'utf8');
+  if(text.includes('ax-semantic:')||!text.includes('**Sin elaboración detectada.**'))continue;
+  const sections=[...text.matchAll(/^## Texto legal consolidado \(BOE\)\r?\n([\s\S]*?)(?=^## |(?![\s\S]))/gm)];
+  if(sections.length!==1||!sections[0][1].trim())continue;
+  const title=e.title.replace(/^⚪\s*/u,'');
+  if(!/^Artículo \d+$/.test(title))continue;
+  const source=sections[0][1].trim();
+  let verifiedCommit=null;
+  try{if(commit&&execFileSync('git',['show',commit+':'+path],{cwd:root,encoding:'utf8'})===text)verifiedCommit=commit;}catch{}
+  out.push({source,provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
+ }
+ return out;
+}

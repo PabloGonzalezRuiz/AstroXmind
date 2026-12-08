@@ -1,3 +1,7 @@
+## SEM-HEADER-01 / SEM-CLIPBOARD-01 — aceptación física OK
+
+Pablo confirma ambos criterios OK, sin observaciones, PR #149 / Pages #666. Captura muestra cabecera hermana y numeraciones; copia de bloque de código confirmada expresamente. Cerrar ambos en alcance piloto Art70, no extrapolar otros dispositivos ni calidad semántica general. Siguiente SEM-REVIEW-CATALOG-01: selector de artículos constitucionales publicados sin elaboración detectada, fuente BOE única, título documental, hash y commit verificado si coincide con Git; sin guardar, descartar propuesta sólo con confirmación. Excluir registros existentes y documentos elaborados. Pendiente CI y Pages. TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta.
+
 ## SEM-HEADER-PROD-03 — publicación confirmada
 
 PR #149 fusionada en a3ab6fb8bf6c703cee130f92591b5d51c9ab5bb7. CI #961, Wiki #991 y Pages #666 (48187148641) SUCCESS; artefacto 16228848856 SHA-256 65481d5c4a3157706fc7c8990c1da7c6f408732a42bc12a649eebbaee8e076bb. Pages verificó SHA y run, reutilizó artefacto y rechazó despliegues obsoletos. Pendiente aceptación física focalizada de cabecera Artículo 70 y copia literal desde bloque de código ChatGPT en /sem-review/. No repetir pruebas anteriores. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta. HTTP independiente no comprobado.
