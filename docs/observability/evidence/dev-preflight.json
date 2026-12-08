@@ -1,0 +1,17 @@
+{
+  "files": [
+    "scripts/dev-preflight.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/dev-preflight.test.mjs"
+  ],
+  "inducedFailure": "Missing and invalid evidence and dirty worktree",
+  "sanitizedResult": "Canonical gate errors surfaced without executing or bypassing tests",
+  "limitations": "Committed diff advisory only; semantic checks and test execution remain in OBS-GATE"
+}
