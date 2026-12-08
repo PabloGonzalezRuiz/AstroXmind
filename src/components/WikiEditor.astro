@@ -85,6 +85,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
     {!practice && path.startsWith("src/content/docs/fuentes/") && path.endsWith(".mdx") && <section data-semantic-panel hidden aria-label="Transformación semántica" data-reading-ignore>
       <label>Agente <select data-semantic-agent><option value="AI.SEM">SEM · reglas locales (piloto)</option></select></label>
       <p data-semantic-status role="status"></p>
+      <div data-semantic-lab hidden><label>Modo <select data-semantic-mode><option value="from-scratch">Desde cero</option><option value="preserve-structure">Conservar estructura</option></select></label> <button type="button" data-semantic-copy>Copiar petición a ChatGPT</button> <button type="button" data-semantic-save-pmd>Guardar PMD</button><p data-semantic-fidelity role="status"></p><div class="semantic-columns"><label>Markdown original<textarea data-semantic-original readonly></textarea></label><label>PMD editable<textarea data-semantic-pmd spellcheck="false"></textarea></label><div>TreeTable real<div data-semantic-live></div></div></div><p>El agente se ejecuta en ChatGPT; pega su respuesta en PMD. Guardar usa la conexión GitHub existente.</p></div>
       <label>Revisión <select data-semantic-review><option value="draft">Elaborado</option><option value="review">En revisión</option><option value="validated">Validado</option><option value="rejected">Rechazado</option></select></label>
       <button type="button" data-semantic-generate>Preparar propuesta</button> <button type="button" data-semantic-apply disabled>Aplicar propuesta</button> <button type="button" data-semantic-mark>Registrar revisión</button> <button type="button" data-semantic-restore>Restaurar original</button> <button type="button" data-semantic-close>Cerrar</button>
       <details><summary>Comparar original, anterior y propuesta</summary><pre data-semantic-comparison></pre></details>
@@ -127,7 +128,12 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   });
 </script>
 <style>
-  [data-semantic-panel]:not([hidden]) {padding:.6rem; border:1px solid var(--sl-color-gray-4); max-height:35dvh; overflow:auto; flex:none;}
+  [data-semantic-panel]:not([hidden]) {padding:.6rem; border:1px solid var(--sl-color-gray-4); max-height:75dvh; overflow:auto; flex:none;}
+  .semantic-columns{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:.6rem;min-width:850px;}
+  .semantic-columns textarea{height:48vh;box-sizing:border-box;resize:vertical;}
+  [data-semantic-live]{max-height:48vh;overflow:auto;}
+  [data-semantic-panel]:has([data-semantic-lab]:not([hidden])) > :is(label,button,details){display:none;}
+  [data-semantic-panel]:has([data-semantic-lab]:not([hidden])) > [data-semantic-close]{display:inline-block;}
   [data-semantic-panel] button,[data-semantic-panel] select {font:inherit;margin:.15rem;}
   [data-semantic-comparison] {white-space:pre-wrap;overflow-wrap:anywhere;}
   :global([data-semantic-table-button]) {font:inherit;margin:.3rem;}

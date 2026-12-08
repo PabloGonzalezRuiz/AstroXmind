@@ -1,0 +1,21 @@
+{
+  "files": [
+    "src/content/docs/fuentes/legislacion/000_constitucion-1978/0820-articulo-069.mdx",
+    "src/lib/semantic-core.mjs",
+    "src/lib/semantic-editor.mjs",
+    "src/components/WikiEditor.astro"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_INVALID",
+    "SEM_PROTECTED"
+  ],
+  "tests": [
+    "tests/semantic-persist.test.mjs"
+  ],
+  "inducedFailure": "Discrepancia literal impide guardar PMD.",
+  "sanitizedResult": "Prueba compara fuente, cuerpo y hash; sin credenciales.",
+  "limitations": "Agente externo manual, piloto Art69; guardado físico pendiente."
+}

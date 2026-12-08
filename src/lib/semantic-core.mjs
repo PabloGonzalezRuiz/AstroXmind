@@ -72,3 +72,10 @@ export async function assertSemanticRecords(source,previous=''){
   if(r.bodyHash!==old.bodyHash&&!r.history.some(h=>h.revision===old.revision&&h.approval?.bodyHash===old.bodyHash&&h.body===old.body))fail('SEM_PROTECTED');
  }
 }
+
+export async function reviseSemanticPmd(record,body,inputMode='from-scratch',authorized=false){
+ if(record.review==='validated'&&!authorized)fail('SEM_PROTECTED');
+ if(!['from-scratch','preserve-structure'].includes(inputMode))fail('SEM_INVALID');
+ const next=await review(record,body,'draft');
+ return {...next,sourceFormat:record.sourceFormat??'markdown',agentVersion:'chatgpt-pilot-1',execution:'manual-pmd',inputMode};
+}
