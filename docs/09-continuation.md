@@ -1090,3 +1090,6 @@ TT065-AUTO-AUDIT: matriz de 42 casos ampliada con cobertura técnica separada de
 
 
 SEM-OBJ-03: Build #944 y OBS-GATE SUCCESS, CI #914 Chromium en ejecución al inicio. Integrar acceso publicado sin ambigüedad, metadatos invisibles en preview, verificación hashes en guardado/OBS-GATE. Pendiente CI de nueva revisión y Pages. AI-INBOX/TT-06.5 abiertos aplazados; Aurora intacta.
+
+
+SEM-VIS-01 (2026-12-08): aceptación física inicial FAIL de claridad/visualización TCL y PC. El usuario solicita cambio directo de Markdown (anidamientos, numeración, efectos), no flujo preparar/aplicar ni comparar código como interfaz principal. Reutilizar plantilla jerárquica literal VIS-LAYOUT-02 de Art56 (sin copiar IDs ajenos), validar lectura y numeración. Transformar muestra resultado real inmediatamente en editor sin guardar; deshacer y revisión explícita. Agente local 0.2.0 sigue limitado; para otras fuentes no afirmar estructuración semántica general. No tocar Aurora, AI-INBOX/TT-06.5 abiertos aplazados.

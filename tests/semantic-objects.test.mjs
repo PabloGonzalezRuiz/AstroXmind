@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {propose,review,translate,encodeRecord,decodeRecord,batchCandidates,updateStatus,semanticBody,assertSemanticRecords} from '../src/lib/semantic-core.mjs';
+import {propose,review,translate,encodeRecord,decodeRecord,batchCandidates,updateStatus,semanticBody,assertSemanticRecords,article56Literal,article56Tree} from '../src/lib/semantic-core.mjs';
 import {diagnosticCode} from '../src/lib/diagnostics.mjs';
 import {readFileSync} from 'node:fs';
 test('SEM-OBJ-02 preserves literal, revision, approved state and excludes validated bulk',async()=>{
@@ -38,4 +38,17 @@ test('SEM-OBJ-03 metadata is inert, guarded and absent from the reading plan',as
  const approved=await review(r.record,r.body,'validated');const validated=prefix+'{/* ax-semantic:'+encodeRecord(approved)+' */}\n\n'+r.body+suffix;
  await assert.rejects(assertSemanticRecords(before,validated),/SEM_PROTECTED/);
  assert.equal(editorialChange('src/content/docs/fuentes/a.mdx',before,after.replace(comment,'{1+1}')),false);
+});
+
+test('SEM-VIS-01 Art56 uses the existing faithful hierarchical pilot, with editorial numbering',async()=>{
+ const result=await propose({source:article56Literal,id:'CE56:visual'});
+ assert.equal(result.body,article56Tree);
+ const rows=buildTreeTableRows(renderEditorMarkdown(result.body),{numbering:'siblings',profile:'study'});
+ assert.ok(rows.flat().some(c=>c.level>=3));
+ assert.ok(rows.flat().some(c=>c.numberingOrigin==='editorial'&&c.numberLabel));
+ assert.equal(treeReadingSegments(rows).map(s=>s.text).join(' ').replace(/\\s+/g,' '),article56Literal.replace(/\\s+/g,' '));
+ const before='---\ntitle: A\n---\n\n<TreeTable numbering="none">\n\n- anterior\n\n</TreeTable>\n';
+ const after=before.replace('numbering="none"','numbering="siblings"').replace('- anterior','{/* ax-semantic:'+encodeRecord(result.record)+' */}\n\n'+result.body);
+ assert.equal(editorialChange('src/content/docs/fuentes/a.mdx',before,after),true);
+ await assertSemanticRecords(after);
 });
