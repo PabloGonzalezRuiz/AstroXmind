@@ -391,10 +391,14 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await localRead.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
  mixed.once('dialog',d=>d.accept());await ed.locator('[data-editor-close]').click();
  await workspace.waitFor({state:'hidden'});await releasePending();await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await noResidual();
- // Native Escape with textarea focus (not the Eco keyboard shortcut).
+ // Preserve textarea Escape-to-Tab contract; native dialog Escape from close control.
  await openEditor();await localRead.waitFor();await clearStates();await mixed.evaluate(()=>{window.axMixed.hold=true;});
  await localRead.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
- await input.focus();mixed.once('dialog',d=>d.accept());await input.press('Escape');
+ await input.focus();await input.press('Escape');
+ assert.equal(await workspace.evaluate(el=>el.open),true,'textarea Escape is reserved for keyboard navigation');
+ assert.equal(await liveDock.getAttribute('data-eco-state'),'loading');
+ const closeControl=ed.locator('[data-editor-close]');await closeControl.focus();
+ mixed.once('dialog',d=>d.accept());await closeControl.press('Escape');
  await workspace.waitFor({state:'hidden'});await releasePending();await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await noResidual();
  assert.equal(await preview.locator('astro-xmind-tree-table').count(),0);
  assert.equal(await input.inputValue(),changed.replace('LOCAL PREVIEW','LOCAL REBUILT'));
