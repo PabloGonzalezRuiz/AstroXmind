@@ -38,7 +38,7 @@ export function documentUrl(path, slug, base = '/', trailingSlash = 'ignore', fo
   return url;
 }
 /** Current root locale only. The scope is explicit, excluding maintenance docs and examples. */
-export function loadNavigation(root, { base = '/', trailingSlash = 'ignore', format = 'directory' } = {}) {
+export function loadNavigationEntries(root, { base = '/', trailingSlash = 'ignore', format = 'directory' } = {}) {
   const content = resolve(root, 'src/content/docs');
   const issued = new Set(readIssuedIds(resolve(root, 'navigation-ids.json')));
   const entries = filesIn(content).map(file => {
@@ -47,5 +47,8 @@ export function loadNavigation(root, { base = '/', trailingSlash = 'ignore', for
     if (typeof data.navigation?.id === 'string' && !issued.has(data.navigation.id)) throw new Error(`Navegación: ${source}: ID no reservado; ejecutar npm run navigation:id.`);
     return { source, title: data.title, navigation: data.navigation, draft: data.draft, url: documentUrl(source, data.slug, base, trailingSlash, format) };
   });
-  return buildNavigationIndex(entries);
+  return entries;
+}
+export function loadNavigation(root, options = {}) {
+  return buildNavigationIndex(loadNavigationEntries(root, options));
 }
