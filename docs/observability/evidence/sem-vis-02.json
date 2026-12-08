@@ -1,0 +1,21 @@
+{
+  "files": [
+    "src/components/WikiEditor.astro",
+    "src/lib/semantic-editor.mjs",
+    "src/lib/wiki-editor.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_STALE",
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-persist.test.mjs",
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Edición PMD no guardada y cancelación de descarte; captura de solapamiento y geometría Chromium.",
+  "sanitizedResult": "Pruebas de estado modal, geometría real Art69, fidelidad y restauración; sin token ni escrituras.",
+  "limitations": "Chromium escritorio y DOM automatizado; aceptación física y guardado remoto siguen pendientes."
+}

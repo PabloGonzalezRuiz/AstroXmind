@@ -1096,3 +1096,6 @@ SEM-LAB-01 — prioridad actual: aislar entrenamiento del agente antes de integr
 
 
 SEM-PERSIST-01 — piloto Art69 desde Markdown estándar original, fuente literal separada de notas BOE y PMD independiente con identidad/hash/revisión. AI.NORM normaliza bruto a Markdown estándar sin cambiar contenido; fuente bruta/referencia preservada si existe. AI.SEM modos desde cero (predeterminado) / conservar estructura; ejecución ChatGPT manual copiable, no API. Tres paneles desde componente; guardado mediante PAT existente y seguimiento publicación. PR #134 suspendida. AI-INBOX y TT-06.5 abiertos aplazados. No Aurora.
+
+
+SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defecto visual (captura: solapamiento cabeceras, recorte de preview). Producción PR #136 merge a694e4cd, CI #923 / Wiki Build #953 / Pages #656 SUCCESS. Corrección exclusiva de vista modal semántica, tres columnas con scroll independiente, estado separado de botón Editar elaboración, confirmación de descarte PMD y restauración del editor normal. Pendiente CI/Pages y aceptación física; no alterar Art69 ni Aurora.

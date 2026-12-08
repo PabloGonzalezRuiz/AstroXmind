@@ -430,6 +430,19 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  assert.equal(await input.inputValue(),changed.replace('LOCAL PREVIEW','LOCAL REBUILT'));
  console.log('[ECO-PREVIEW-02]',JSON.stringify({unsaved:true,independentFold:true,rebuild:true,cachedReconnect:true,normalClose:true,escapeClose:true,lateCancel:true,noWrites:true,syntheticPCM:true}));
  await mixed.close();
+ // SEM-VIS-02: actual published Art69 contextual editor, no GitHub credentials.
+ const sem=await browser.newPage();
+ for(const width of [1280,1618,1920]){
+  await sem.setViewportSize({width,height:900});await sem.goto('http://127.0.0.1:4329/AstroXmind/fuentes/legislacion/000_constitucion-1978/0820-articulo-069/?mode=study');
+  const editor=sem.locator('[data-wiki-editor]'),ws=editor.locator('[data-editor-workspace]'),panel=ws.locator('[data-semantic-panel]');
+  await sem.locator('eco-markdown-reader [data-semantic-table-button]').click();await panel.waitFor({state:'visible'});
+  assert.equal(await ws.locator('.editor-panels').isVisible(),false);assert.equal(await ws.locator('.workspace-tools').isVisible(),false);
+  assert.equal(await panel.locator('[data-semantic-fidelity]').textContent(),'Literal coincide');
+  const boxes=await panel.evaluate(p=>{const b=e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height};};return {panel:b(p),head:b(p.querySelector('.semantic-heading')),columns:[...p.querySelector('.semantic-columns').children].map(b),preview:b(p.querySelector('[data-semantic-live]'))};});
+  assert.ok(boxes.columns.every(c=>c.y>=boxes.head.bottom-1&&c.height>200&&c.right<=width+1&&c.bottom<=900+1),JSON.stringify(boxes));assert.ok(boxes.preview.height>200);assert.equal(await panel.locator('[data-semantic-original]').getAttribute('readonly'),'');
+  await panel.locator('[data-semantic-close]').click();assert.equal(await panel.isVisible(),false);assert.equal(await ws.locator('.editor-panels').isVisible(),true);await ws.locator('[data-editor-close]').click();await ws.waitFor({state:'hidden'});
+ }
+ console.log('[SEM-VIS-02] exclusive workspace, literal, geometry and restored editor OK');await sem.close();
 
  }finally{await browser?.close();server.kill();}
 });
