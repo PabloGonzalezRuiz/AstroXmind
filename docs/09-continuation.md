@@ -963,3 +963,6 @@ Conjunciones coordinantes y/o/e/u al final del fragmento precedente cuando separ
 
 ## VIS-LAYOUT-02
 VIS-LAYOUT-01 FAIL físico tras Pages #630. Starlight 0.36.3 PageSidebar usa --sl-sidebar-width para el contenedor interior del índice; no poner a cero esa variable. Dos botones independientes con persistencia local; índice 192 px; prueba Chromium obligatoria en CI, piloto doc doc-000231 /fuentes/piloto-layout-v2/. No cerrar TT-06.5.
+
+### VIS-LAYOUT-02 — evidencia de integración (2026-12-08)
+PR #121 fusionada en 38ac210aeb6b2d598f200c736991d688c45115ca. CI #857 (47951409691) y Wiki Build #887 (47951409795) SUCCESS; OBS-GATE OK. Chromium 145: 24/24 estados escritorio, Normal/Estudio, mismas medidas en ambos. Anchuras centrales en px (ambos, solo derecho, solo izquierdo, ninguno): 1280: 788/1088/980/1280; 1536: 1044/1344/1236/1536; 1920: 1428/1728/1620/1920. Izquierda 300, derecha 192, interior TOC 167. Persistencia y botones ocultos a 390px PASS. Piloto doc-000231: https://pablogonzalezruiz.github.io/AstroXmind/fuentes/piloto-layout-v2/. Producción Pages #631 (47952045502), CI #858 (47952045590), Wiki Build #888 (47952045554): en ejecución en la comprobación inicial. Pendiente aceptación física; TT-06.5 abierto.
