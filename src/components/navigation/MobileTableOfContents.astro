@@ -5,8 +5,8 @@ const context = Astro.locals.documentNavigation;
 const source = context?.breadcrumbs.find(node => node.parent === 'Fuentes.Legislacion');
 const {toc}=Astro.locals.starlightRoute;
 ---
-{toc && <nav class="ax-mobile-index" aria-label="Índices del documento" data-ax-mobile-index data-pagefind-ignore>
-  {context && source && <details data-source-tree data-ax-mobile-menu>
+{toc && <div data-ax-mobile-index-host><nav class="ax-mobile-index" aria-label="Índices del documento" data-ax-mobile-index data-pagefind-ignore>
+  {context && source && <details aria-label="Índice de la norma" data-source-tree data-ax-mobile-menu>
     <summary><span aria-hidden="true">☷</span> Índice de la norma</summary>
     <div class="ax-mobile-dropdown"><ul><SourceTreeBranch index={context.index} id={source.id} currentId={context.current.id} /></ul></div>
   </details>}
@@ -14,7 +14,7 @@ const {toc}=Astro.locals.starlightRoute;
     <summary><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg> En esta página</summary>
     <div class="ax-mobile-dropdown"><MobileHeadingList items={toc.items} /></div>
   </details>
-</nav>}
+</nav></div>}
 <script>
   import {installMobileIndexMenus} from '../../lib/mobile-index-menus.mjs';
   installMobileIndexMenus(document);

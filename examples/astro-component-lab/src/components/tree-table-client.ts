@@ -146,7 +146,7 @@ class AstroXmindTreeTable extends HTMLElement {
         // flow, so the host can have zero height even when the bar is visible.
         // Measure the rendered nav itself, including our source-tree variant.
         // Visibility, not a hardcoded viewport breakpoint, decides coverage.
-        const bars = document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, nav.source-mobile-tree');
+        const bars = document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, [data-ax-mobile-index-host] > nav, nav.source-mobile-tree');
         for (const bar of bars) {
           const box = bar.getBoundingClientRect();
           const style = getComputedStyle(bar);
@@ -344,7 +344,7 @@ class AstroXmindTreeTable extends HTMLElement {
             observer?.observe(port);
           }
         }
-        for (const bar of document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, nav.source-mobile-tree')) observer?.observe(bar);
+        for (const bar of document.querySelectorAll<HTMLElement>('header.header, mobile-starlight-toc > nav, [data-ax-mobile-index-host] > nav, nav.source-mobile-tree')) observer?.observe(bar);
         window.addEventListener('scroll',scheduleFloating,{passive:true,capture:true});
         window.addEventListener('resize',scheduleFloating,{passive:true});
         viewport?.addEventListener('scroll',scheduleFloating,{passive:true});

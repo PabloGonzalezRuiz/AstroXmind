@@ -3,7 +3,8 @@
     "src/components/navigation/MobileTableOfContents.astro",
     "src/lib/mobile-index-menus.mjs",
     "src/components/navigation/SiteTitle.astro",
-    "src/components/navigation/MobileHeadingList.astro"
+    "src/components/navigation/MobileHeadingList.astro",
+    "examples/astro-component-lab/src/components/tree-table-client.ts"
   ],
   "phases": [
     "quality.gate"
@@ -13,7 +14,9 @@
   ],
   "tests": [
     "tests/component-catalog.test.mjs",
-    "tests/layout-chromium.test.mjs"
+    "tests/layout-chromium.test.mjs",
+    "tests/navigation-rendered.test.mjs",
+    "tests/wiki-editor.test.mjs"
   ],
   "inducedFailure": "Índice móvil ausente, coexistencia de menús y desbordamiento de panel superpuesto.",
   "sanitizedResult": "Pruebas unitarias y Chromium incorporadas; ejecución pendiente.",

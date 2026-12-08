@@ -789,7 +789,7 @@ test('TT mobile: floating labels clear the actual Starlight mobile TOC bar', asy
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const table=cell.closest('astro-xmind-tree-table');const scroll=table.querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
-    const host=window.document.querySelector('mobile-starlight-toc');assert.ok(host);
+    const host=window.document.querySelector('[data-ax-mobile-index-host]');assert.ok(host);
     const bar=host.querySelector('nav');assert.ok(bar);
     const header=window.document.querySelector('header.header');assert.ok(header);
     // The host contains a fixed-position nav and has no layout height.
@@ -835,7 +835,7 @@ test('TT mobile: changing visual viewport updates floating labels without a docu
     const cell=window.document.getElementById('ref-tt-estudio-extensa');const item=cell.querySelector('.tree-sticky');assert.ok(item);
     const scroll=cell.closest('astro-xmind-tree-table').querySelector('.tree-table-scroll');
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
-    const host=window.document.querySelector('mobile-starlight-toc');assert.ok(host);
+    const host=window.document.querySelector('[data-ax-mobile-index-host]');assert.ok(host);
     const bar=host.querySelector('nav');assert.ok(bar);
     host.getBoundingClientRect=()=>rect(0,0);
     let bottom=106;
@@ -870,7 +870,7 @@ test('TT mobile: real FrameEjemplo follows its nested scrollport without window 
     const cell=table.querySelector(`td[data-tree-key="${number.dataset.treeNumberFor}"]`);
     const rect=(top,bottom)=>({top,bottom,height:bottom-top,left:0,right:100,width:100,x:0,y:top});
     let y=-120,end=400,barBottom=106;
-    const bar=window.document.querySelector('mobile-starlight-toc > nav');assert.ok(bar);
+    const bar=window.document.querySelector('[data-ax-mobile-index-host] > nav');assert.ok(bar);
     bar.style.display='block';bar.style.visibility='visible';bar.getBoundingClientRect=()=>rect(58,barBottom);
     preview.style.overflowY='auto';preview.getBoundingClientRect=()=>rect(40,700);
     table.querySelector('.tree-table-scroll').getBoundingClientRect=()=>rect(-200,1000);
