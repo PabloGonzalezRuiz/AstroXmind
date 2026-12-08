@@ -16,5 +16,8 @@
   "execution": "chatgpt-manual",
   "inputMode": "from-scratch",
   "sourceFile": "original.md",
-  "bodyFile": "elaboracion.pmd"
+  "bodyFile": "elaboracion.pmd",
+  "prompt": "legislacion-treetable",
+  "promptVersion": "1.0.0",
+  "promptProvenance": "catalog-reference-added-after-manual-pilot"
 }

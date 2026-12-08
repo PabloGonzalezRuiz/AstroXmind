@@ -28,3 +28,30 @@ export async function objectFiles(key,record){
  if(await hashText(source)!==metadata.sourceHash||await hashText(body)!==metadata.bodyHash)throw Error('SEM_STALE');
  return {[p.source]:source,[p.body]:body,[p.metadata]:JSON.stringify({...metadata,sourceFile:'original.md',bodyFile:'elaboracion.pmd'},null,2)+'\n'};
 }
+
+export function referenceMarker(key){
+ objectPaths(key);
+ return '{/* ax-semantic:ref:'+key+' */}';
+}
+export function parseReference(value){
+ if(!value.startsWith('ref:'))return null;
+ const key=value.slice(4);
+ objectPaths(key);
+ return key;
+}
+export async function resolveReference(markdown,read){
+ const marker=markdown.match(/^\s*\{\/\* ax-semantic:(ref:[^\s]+) \*\/\}[ \t]*\n/);
+ if(!marker)return null;
+ const key=parseReference(marker[1]);
+ const record=await resolveObject(key,read);
+ const body=markdown.slice(marker[0].length).trim();
+ if(body!==record.body)throw Error('SEM_STALE');
+ return {key,record,body,offset:marker[0].length};
+}
+export async function resolvePrompt(record,read){
+ if(typeof record.prompt!=='string'||typeof record.promptVersion!=='string')throw Error('SEM_INVALID');
+ const path=promptPath(record.prompt,record.promptVersion);
+ const content=await read(path);
+ if(typeof content!=='string'||!content.trim())throw Error('SEM_INVALID');
+ return {path,content};
+}

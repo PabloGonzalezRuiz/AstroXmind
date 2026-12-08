@@ -1099,3 +1099,6 @@ SEM-PERSIST-01 — piloto Art69 desde Markdown estándar original, fuente litera
 
 
 SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defecto visual (captura: solapamiento cabeceras, recorte de preview). Producción PR #136 merge a694e4cd, CI #923 / Wiki Build #953 / Pages #656 SUCCESS. Corrección exclusiva de vista modal semántica, tres columnas con scroll independiente, estado separado de botón Editar elaboración, confirmación de descarte PMD y restauración del editor normal. Pendiente CI/Pages y aceptación física; no alterar Art69 ni Aurora.
+
+
+SEM-STORAGE-01.2: contrato de referencia breve `ax-semantic:ref:<clave>` y resolución de archivos externos con comprobación de proyección PMD; catálogo de prompt enlazado por nombre y versión. Asociación retrospectiva del piloto Art69, no certifica el prompt histórico. MDX legado se conserva hasta conectar editor, guardado atómico y gate integral. PR #138 borrador; SEM-PERSIST-01 y TT-06.5 abiertos, Aurora intacta. Pendiente CI.
