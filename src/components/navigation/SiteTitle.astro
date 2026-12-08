@@ -102,3 +102,20 @@ html[data-ax-tablet-landscape] .right-sidebar-panel .sl-container{width:auto!imp
 html[data-ax-tablet-landscape][data-desktop-toc-hidden] .right-sidebar-container{display:none!important}
 html[data-ax-tablet-landscape] [data-ax-mobile-toc]{display:none}
 </style>
+
+<style is:global>
+/* TCL-FIX-02/03: Starlight's mobile/desktop breakpoint must not hide the actual index contents. */
+html[data-ax-tablet-landscape]{--sl-mobile-toc-height:0px}
+html[data-ax-tablet-landscape] .desktop-tree-toggle:not([hidden]){display:inline-grid!important;place-items:center;flex:none;width:2.5rem;height:2.5rem;border:1px solid var(--sl-color-gray-5);border-radius:.35rem;background:transparent;color:var(--sl-color-text);cursor:pointer}
+html[data-ax-tablet-landscape] .main-frame{padding-inline-start:var(--sl-content-inline-start,0)!important}
+html[data-ax-tablet-landscape] .main-frame > div:has(> .right-sidebar-container){display:flex!important;align-items:stretch}
+html[data-ax-tablet-landscape] .right-sidebar-container{order:2;display:block!important;position:relative!important;flex:0 0 192px;width:192px!important;min-width:192px;max-width:192px}
+html[data-ax-tablet-landscape] .right-sidebar{display:block!important;visibility:visible!important;position:sticky!important;inset:auto!important;top:var(--sl-nav-height)!important;width:192px!important;max-width:192px;height:calc(100dvh - var(--sl-nav-height));overflow:auto}
+html[data-ax-tablet-landscape] .right-sidebar-panel{display:block!important;visibility:visible!important;position:static!important;padding-inline:12px}
+html[data-ax-tablet-landscape] .right-sidebar-panel .sl-container{display:block!important;visibility:visible!important;width:auto!important;min-width:0;max-width:none!important}
+html[data-ax-tablet-landscape] .main-pane{order:1;flex:1 1 0;min-width:0}
+html[data-ax-tablet-landscape][data-desktop-toc-hidden] .right-sidebar-container{display:none!important}
+html[data-ax-tablet-landscape][data-desktop-tree-hidden]{--sl-content-inline-start:0rem!important}
+html[data-ax-tablet-landscape][data-desktop-tree-hidden] [data-desktop-tree-panel]{display:none!important}
+html[data-ax-tablet-landscape] [data-ax-mobile-index-host]{display:none!important}
+</style>

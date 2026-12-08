@@ -15,3 +15,5 @@ test('DEVICE-TCL-02B: orientation uses media changes, not navigation',()=>{const
 
 import {installRotationAnchor} from '../src/lib/desktop-tree-toggle.mjs';
 test('DEVICE-TCL-02C.4: cleanup tolerates absent cancelAnimationFrame and pending callbacks',()=>{let callback;const listeners=new Map();const media={matches:true,addEventListener(){},removeEventListener(){}};const win={matchMedia:()=>media,requestAnimationFrame:fn=>{callback=fn;return 1;},addEventListener(){},removeEventListener(){}};const doc={defaultView:win,addEventListener:(name,fn)=>listeners.set(name,fn),removeEventListener:name=>listeners.delete(name),querySelectorAll:()=>{throw Error('disposed callback accessed DOM');}};const cleanup=installRotationAnchor(doc);cleanup();assert.equal(listeners.size,0);assert.doesNotThrow(()=>callback());});
+
+test('TCL-FIX-01: numeric stepper has explicit touch controls',()=>{const source=readFileSync(new URL('../examples/astro-component-lab/src/components/tree-appearance.mjs',import.meta.url),'utf8');assert.match(source,/size.type='number'/);assert.match(source,/axTreeSizeStep/);assert.match(source,/Math.max\(14,Math.min\(28,state.size\+delta\)\)/);});

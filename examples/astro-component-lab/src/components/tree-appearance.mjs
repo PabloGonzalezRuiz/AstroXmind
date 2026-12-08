@@ -3,7 +3,7 @@ const storage='astroxmind:tree-appearance:v1';
 export function normalizeAppearance(value){
  const profile=['contrast','color'].includes(value?.profile)?value.profile:'default';
  const size=Number(value?.size);
- return {profile,size:Number.isFinite(size)&&size>=14&&size<=28?size:18};
+ return {profile,size:Number.isFinite(size)&&size>=14&&size<=28?Math.round(size):18};
 }
 export function installTreeAppearance(doc){
  const win=doc.defaultView,root=doc.documentElement;
@@ -20,7 +20,7 @@ export function installTreeAppearance(doc){
   root.style.setProperty('--ax-tree-family',(/Android/i.test(win.navigator.userAgent)?['Roboto',...type.family.filter(f=>f!=='Roboto')]:type.family).map(f=>f.includes(' ')?'"'+f+'"':f).join(','));
   const p=config.profiles[state.profile];
   if(p?.levels){root.style.setProperty('--ax-tree-fg',p.foreground);p.levels.forEach((c,i)=>{root.style.setProperty('--ax-tree-bg-'+i,c);root.style.setProperty('--ax-tree-border-'+i,p.borders[i]);});}
-  for(const s of doc.querySelectorAll('[data-ax-tree-appearance]'))s.value=state.profile;
+  for(const s of doc.querySelectorAll('select[data-ax-tree-appearance]'))s.value=state.profile;
   for(const s of doc.querySelectorAll('[data-ax-tree-size]'))s.value=String(state.size);
  };
  if(!tables().length)return;
@@ -30,8 +30,12 @@ export function installTreeAppearance(doc){
  for(const [id,title] of [['default','Original'],['contrast',config.profiles.contrast.label],['color',config.profiles.color.label]]){const o=doc.createElement('option');o.value=id;o.textContent=title;select.append(o);}
  label.append(select);bar.append(label);
  const sizeLabel=doc.createElement('label');sizeLabel.textContent=' Tamaño (px) ';
- const size=doc.createElement('input');size.type='number';size.min='14';size.max='28';size.step='1';size.dataset.axTreeSize='';sizeLabel.append(size);bar.append(sizeLabel);
+ const size=doc.createElement('input');size.type='number';size.min='14';size.max='28';size.step='1';size.dataset.axTreeSize='';size.setAttribute('aria-label','Tamaño de letra en píxeles');
+ const group=doc.createElement('span');group.className='ax-tree-size-stepper';
+ const minus=doc.createElement('button'),plus=doc.createElement('button');
+ for(const [button,delta,title] of [[minus,-1,'Reducir tamaño de letra'],[plus,1,'Aumentar tamaño de letra']]){button.type='button';button.textContent=delta<0?'−':'+';button.setAttribute('aria-label',title);button.dataset.axTreeSizeStep=String(delta);button.addEventListener('click',()=>{size.value=String(Math.max(14,Math.min(28,state.size+delta)));update();});}
+ group.append(minus,size,plus);sizeLabel.append(group);bar.append(sizeLabel);
  const update=()=>{state=normalizeAppearance({profile:select.value,size:size.value});try{win.localStorage.setItem(storage,JSON.stringify(state));}catch{}paint();};
- select.addEventListener('change',update);size.addEventListener('change',update);
+ select.addEventListener('change',update);size.addEventListener('change',update);size.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();update();}});
  tables()[0].before(bar);paint();
 }

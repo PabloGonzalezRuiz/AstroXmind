@@ -67,6 +67,23 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  console.log('[DEVICE-TCL-01]',JSON.stringify({width,height,orientation:report.capabilities.orientation,touch:true}));
  }
  await touchPage.close();
+ // TCL-FIX: fresh landscape, no saved preferences, actual panel/content geometry.
+ const freshTablet=await browser.newPage({viewport:{width:1049,height:535},hasTouch:true});
+ await freshTablet.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/?mode=study');
+ await freshTablet.waitForSelector('html[data-ax-tablet-landscape]');
+ const leftFresh=freshTablet.locator('[data-desktop-tree-toggle]'),rightFresh=freshTablet.locator('[data-desktop-toc-toggle]');
+ const geom=()=>freshTablet.evaluate(()=>{const r=s=>{const e=document.querySelector(s);if(!e)return null;const b=e.getBoundingClientRect();const c=getComputedStyle(e);return {x:b.x,right:b.right,width:b.width,height:b.height,display:c.display,visibility:c.visibility};};return {left:r('[data-desktop-tree-panel]'),main:r('.main-pane'),right:r('.right-sidebar-container'),toc:r('.right-sidebar-panel .sl-container'),link:r('.right-sidebar-panel a')};});
+ const bothFresh=await geom();assert.ok(bothFresh.left.width>0&&bothFresh.right.width>=190&&bothFresh.toc.width>0&&bothFresh.link?.width>0&&bothFresh.link?.height>0,JSON.stringify(bothFresh));assert.ok(bothFresh.right.x>=bothFresh.main.right-2&&bothFresh.right.right<=1050,JSON.stringify(bothFresh));
+ await rightFresh.click();const noRight=await geom();assert.equal(noRight.right.width,0);assert.ok(noRight.main.width>bothFresh.main.width);assert.ok(noRight.left.width>0);
+ await rightFresh.click();assert.ok((await geom()).toc.width>0);
+ await leftFresh.click();const noLeft=await geom();assert.equal(noLeft.left.width,0);assert.ok(noLeft.right.width>0);
+ await leftFresh.click();assert.ok((await geom()).left.width>0);
+ const numeric=freshTablet.locator('[data-ax-tree-size]');await numeric.fill('21');await numeric.press('Enter');assert.equal(await numeric.inputValue(),'21');
+ await freshTablet.locator('[data-ax-tree-size-step="1"]').click();assert.equal(await numeric.inputValue(),'22');
+ await freshTablet.locator('[data-ax-tree-size-step="-1"]').click();assert.equal(await numeric.inputValue(),'21');
+ await freshTablet.reload();assert.equal(await numeric.inputValue(),'21');
+ console.log('[TCL-FIX-01/02/03]',JSON.stringify({bothFresh,noRight,noLeft,size:21}));
+ await freshTablet.close();
  // DEVICE-TCL-02B: same instance across measured tablet rotation and persistent appearance.
  const tabletPage=await browser.newPage({viewport:{width:699,height:981},hasTouch:true});
  await tabletPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/');
