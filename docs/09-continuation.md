@@ -1030,3 +1030,7 @@ Por petición del usuario, cada TreeTable monta controles propios dentro del fra
 
 ### TCL-FONT-01B — Cobertura explícita de fullscreen
 Se fuerza rechazo de requestFullscreen en una segunda entrada y se comprueba cambio de perfil, tamaño, nodo Eco y continuidad. Se registra modalidad de la primera entrada para no confundir fullscreen nativo con fallback. Pendiente nueva CI. DEVICE-TCL-02 aceptado, TT-06.5 abierto.
+
+
+### TCL-FONT-01D — Corrección OBS-GATE
+Wiki Build #924 compilación OK, OBS-GATE FAIL por aserción estática del stepper anterior: state.size ahora store.state.size. Se actualiza la aserción sin relajar límites. CI #894 aún no completada; logs parciales no disponibles (404). Pendiente nueva validación y publicación.
