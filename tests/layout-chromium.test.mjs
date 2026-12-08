@@ -67,5 +67,81 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  console.log('[DEVICE-TCL-01]',JSON.stringify({width,height,orientation:report.capabilities.orientation,touch:true}));
  }
  await touchPage.close();
+ // DEVICE-TCL-02B: same instance across measured tablet rotation and persistent appearance.
+ const tabletPage=await browser.newPage({viewport:{width:699,height:981},hasTouch:true});
+ await tabletPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/');
+ await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
+ await tabletPage.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
+ const profile=tabletPage.locator('select[data-ax-tree-appearance]'), size=tabletPage.locator('[data-ax-tree-size]');
+ await profile.selectOption('contrast');await size.fill('20');await size.dispatchEvent('change');
+ assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'contrast');
+ await tabletPage.evaluate(()=>{window.axOriginalTable=document.querySelector('astro-xmind-tree-table');window.axOriginalState=window.axOriginalTable.captureReadingState();});
+ await tabletPage.setViewportSize({width:1049,height:535});
+ await tabletPage.waitForSelector('html[data-ax-tablet-landscape]');
+ assert.equal(await tabletPage.evaluate(()=>window.axOriginalTable===document.querySelector('astro-xmind-tree-table')),true);
+ assert.deepEqual(await tabletPage.evaluate(()=>window.axOriginalTable.captureReadingState().folded),await tabletPage.evaluate(()=>window.axOriginalState.folded));
+ const rightToggle=tabletPage.locator('[data-desktop-toc-toggle]');
+ await rightToggle.click();assert.equal(await rightToggle.getAttribute('aria-expanded'),'false');
+ await tabletPage.setViewportSize({width:699,height:981});await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
+ assert.equal(await tabletPage.locator('[data-ax-mobile-toc]').getAttribute('open'),null);
+ await tabletPage.setViewportSize({width:1049,height:535});await tabletPage.waitForSelector('html[data-ax-tablet-landscape]');
+ assert.equal(await rightToggle.getAttribute('aria-expanded'),'false');
+ assert.equal(await tabletPage.evaluate(()=>window.axOriginalTable===document.querySelector('astro-xmind-tree-table')),true);
+ await tabletPage.reload();await tabletPage.waitForSelector('html[data-ax-tree-appearance="contrast"]');
+ assert.equal(await size.inputValue(),'20');await profile.selectOption('color');
+ assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'color');
+ await tabletPage.setViewportSize({width:1536,height:900});
+ await tabletPage.waitForFunction(()=>!document.documentElement.hasAttribute('data-ax-tablet-landscape'));
+
+ // Exercise the real Eco controller and WebAudio with synthetic PCM instead of the Piper model.
+ await tabletPage.addInitScript(()=>{
+  const NativeWorker=window.Worker;
+  window.Worker=class {
+   constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);}
+   postMessage({id}) {
+    const rate=16000,samples=rate*30,buffer=new ArrayBuffer(44+samples*2),v=new DataView(buffer);
+    const str=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};
+    str(0,'RIFF');v.setUint32(4,buffer.byteLength-8,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,samples*2,true);
+    for(let i=0;i<samples;i++)v.setInt16(44+i*2,Math.round(1000*Math.sin(i*2*Math.PI*220/rate)),true);
+    queueMicrotask(()=>this.onmessage?.({data:{id,buffer}}));
+   }
+   terminate(){}
+  };
+ });
+ await tabletPage.setViewportSize({width:1049,height:535});
+ await tabletPage.reload();
+ await tabletPage.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
+ const leftToggle=tabletPage.locator('[data-desktop-tree-toggle]');
+ if(await leftToggle.getAttribute('aria-expanded')==='true')await leftToggle.click();
+ const activeTable=tabletPage.locator('astro-xmind-tree-table').first();
+ await activeTable.locator('[data-tree-read="all"]').click();
+ const dock=tabletPage.locator('.tree-eco-dock:not([hidden])');
+ await tabletPage.waitForSelector('.tree-eco-dock[data-eco-state="reading"]:not([hidden])');
+ await dock.locator('[data-eco-rate]').selectOption('1.25');
+ await dock.locator('[data-eco-follow]').uncheck();
+ await tabletPage.evaluate(()=>{window.axEcoTable=document.querySelector('astro-xmind-tree-table');window.axEcoDock=document.querySelector('.tree-eco-dock:not([hidden])');window.axEcoCell=document.querySelector('[data-tree-reading-active="true"]');});
+ await tabletPage.evaluate(()=>{window.axEcoCell.scrollIntoView({block:'center',behavior:'instant'});});
+ await tabletPage.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+ for(const [width,height] of [[699,981],[1049,535]]){
+  await tabletPage.setViewportSize({width,height});
+  await tabletPage.waitForSelector(width===699?'html[data-ax-tablet-portrait]':'html[data-ax-tablet-landscape]');
+  assert.equal(await tabletPage.evaluate(()=>window.axEcoTable===document.querySelector('astro-xmind-tree-table')&&window.axEcoDock===document.querySelector('.tree-eco-dock:not([hidden])')&&window.axEcoCell===document.querySelector('[data-tree-reading-active="true"]')),true);
+  await tabletPage.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r)))));
+  const geometry=await tabletPage.evaluate(()=>{const r=window.axEcoCell.getBoundingClientRect();const top=Math.max(0,...[...document.querySelectorAll('header.header,[data-ax-mobile-index-host] > nav')].map(e=>{const b=e.getBoundingClientRect();return b.height&&b.bottom>0?b.bottom:0;}));return {top:r.top,bottom:r.bottom,header:top,height:innerHeight};});
+  assert.ok(geometry.bottom>geometry.header&&geometry.top<geometry.height,'active semantic cell remains in viewport '+JSON.stringify(geometry));
+  console.log('[DEVICE-TCL-02C.3]',JSON.stringify({width,height,...geometry}));
+  assert.equal(await dock.getAttribute('data-eco-state'),'reading');
+  assert.equal(await dock.locator('[data-eco-rate]').inputValue(),'1.25');
+ }
+ assert.equal(await leftToggle.getAttribute('aria-expanded'),'false');
+ assert.equal(await rightToggle.getAttribute('aria-expanded'),'false');
+ await dock.locator('[data-eco-pause]').click();
+ await tabletPage.setViewportSize({width:699,height:981});
+ await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
+ assert.equal(await dock.getAttribute('data-eco-state'),'paused');
+ await dock.locator('[data-eco-stop]').click();
+ console.log('[DEVICE-TCL-02C]',JSON.stringify({syntheticPCM:true,orientation:true,activeNode:true,paused:true,leftPreference:true,rightPreference:true}));
+ await tabletPage.close();
+
  }finally{await browser?.close();server.kill();}
 });

@@ -1,0 +1,24 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import config from '../../config/profiles/device-tcl.json';
+const {contrast,color}=config.profiles;
+const type=config.typography;
+const family=type.family.map(f=>f.includes(' ')?'"'+f+'"':f).join(', ');
+---
+<StarlightPage frontmatter={{title:'DEVICE-TCL-02 · Banco de perfiles de estudio',template:'splash',pagefind:false,editUrl:false}}>
+<section class="contrast-bank" aria-label="Comparación de perfiles de estudio" style={{fontFamily:family,fontSize:type.sizeRem+'rem',lineHeight:String(type.lineHeight),fontWeight:String(type.normalWeight)}}>
+<p>Compara ambos perfiles con el mismo texto. El perfil Color es provisional, no extraído de un mapa XMind. Este banco no modifica aún las tablas de producción.</p>
+{[contrast,color].map(profile=><section aria-label={profile.label}>
+<h2>{profile.label}</h2>
+{profile.levels.map((background,index)=><div class="sample" style={{background,color:profile.foreground,borderColor:profile.borders[index],marginInlineStart:`${index*0.25}rem`}}><strong>Nivel {index}</strong> · Los ciudadanos y los <strong>poderes públicos</strong> están sujetos a la Constitución. <span class="number">{index+1}</span></div>)}
+<div class="sample active" style={{background:profile.levels[3],color:profile.foreground}}>▶ Fragmento en lectura · contorno visible</div>
+</section>)}
+<p>Comprueba la distinción entre niveles, texto normal y negrita en ambas orientaciones. Las fuentes son locales, con alternativa del sistema.</p>
+</section>
+</StarlightPage>
+<style>
+.contrast-bank{max-width:50rem;margin:auto;min-width:0}
+.sample{padding:.8rem;border:1px solid;overflow-wrap:normal}
+.number{display:inline-block;border:1px solid currentColor;padding-inline:.35rem;font-weight:bold}
+.active{outline:3px solid #fff;outline-offset:-4px;margin-block:.75rem}
+</style>
