@@ -39,5 +39,25 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await summary.click();await toc.locator('a').first().click();assert.equal(await toc.getAttribute('open'),null);
  console.log('[VIS-LAYOUT-03]',JSON.stringify({width,mode,overlayWidth:bounds.width,exclusive:true}));
  }
+ const touchPage=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ await touchPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/?mode=normal');
+ await touchPage.waitForFunction(()=>document.querySelectorAll('.eco-selection-menu').length>0);
+ for(const kind of ['markdown','table']){
+ const result=await touchPage.evaluate(kind=>{
+ const root=kind==='table'?document.querySelector('#ref-xm-layout-v2-010'):document.querySelector('.sl-markdown-content ol li');
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;
+ while(node=walker.nextNode()){const el=node.parentElement;if(node.textContent.trim().length>12&&el.getBoundingClientRect().width>0&&!el.closest('button,a,[data-reading-ignore],[aria-hidden="true"],.tree-reading-controls,.tree-eco-dock,.eco-selection-menu,[data-tree-readable="false"]')&&(kind==='table'?!!el.closest('td[data-tree-key]'):!el.closest('astro-xmind-tree-table,header,nav')) )break;}
+ if(!node)throw Error('Missing readable text for '+kind);
+ const selection=getSelection(),range=document.createRange();range.setStart(node,0);range.setEnd(node,Math.min(12,node.length));selection.removeAllRanges();selection.addRange(range);
+ const focus=document.activeElement;document.dispatchEvent(new Event('selectionchange'));
+ const menu=document.querySelector('.eco-selection-menu[data-eco-touch]:not([hidden])');if(!menu)throw Error('Missing touch menu '+kind);
+ const rect=menu.getBoundingClientRect();const e=new MouseEvent('contextmenu',{bubbles:true,cancelable:true});node.parentElement.dispatchEvent(e);
+ return {focusKept:focus===document.activeElement,native:!e.defaultPrevented,x:rect.x,y:rect.y,right:rect.right,bottom:rect.bottom,height:innerHeight};
+ },kind);
+ assert.ok(result.focusKept&&result.native);assert.ok(result.x>=0&&result.right<=390&&result.y>result.height/2&&result.bottom<=result.height);
+ await touchPage.locator('.eco-selection-menu[data-eco-touch]:not([hidden]) [data-eco-choice="close"]').tap();
+ console.log('[ECO-TOUCH-01]',JSON.stringify({kind,...result}));
+ }
+ await touchPage.close();
  }finally{await browser?.close();server.kill();}
 });

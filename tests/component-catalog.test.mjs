@@ -845,3 +845,12 @@ test('VIS-LAYOUT-03 mobile index menus are independent and mutually exclusive',(
  const dom=new JSDOM('<details data-header-menu open><summary>Menu</summary></details><nav data-ax-mobile-index><details data-ax-mobile-menu data-source-tree open><summary>Norma</summary></details><details data-ax-mobile-menu data-ax-mobile-toc><summary>En esta página</summary><a href="#x">X</a></details></nav>');
  try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});const clean=installMobileIndexMenus(d);const toc=d.querySelector('[data-ax-mobile-toc]');toc.querySelector('summary').click();assert.equal(d.querySelector('[data-source-tree]').open,false);assert.equal(d.querySelector('[data-header-menu]').open,false);toc.open=true;d.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape'}));assert.equal(toc.open,false);clean();}finally{dom.window.close();}
 });
+
+test('ECO-TOUCH-01 preserves native context menu, focus and captured plan on touch',()=>{
+ const dom=new JSDOM('<main><article tabindex="0">Uno dos tres</article><div id="frame"></div></main>');
+ try{const w=dom.window,d=w.document,root=d.querySelector('article'),frame=d.querySelector('#frame'),calls=[];w.matchMedia=()=>({matches:true});root.focus();const clean=installEcoSelectionMenu(root,frame,{plan:()=>[{text:w.getSelection().toString()}]},(...args)=>calls.push(args));
+ const range=d.createRange();range.setStart(root.firstChild,4);range.setEnd(root.firstChild,7);w.getSelection().removeAllRanges();w.getSelection().addRange(range);assert.equal(w.getSelection().toString(),'dos');d.dispatchEvent(new w.Event('selectionchange'));const menu=d.querySelector('.eco-selection-menu');assert.equal(menu.hidden,false);assert.equal(menu.hasAttribute('data-eco-touch'),true);assert.equal(d.activeElement,root);
+ const native=new w.MouseEvent('contextmenu',{bubbles:true,cancelable:true});root.dispatchEvent(native);assert.equal(native.defaultPrevented,false);
+ const button=menu.querySelector('[data-eco-choice="loop"]');button.dispatchEvent(new w.MouseEvent('pointerdown',{bubbles:true,cancelable:true}));w.getSelection().removeAllRanges();d.dispatchEvent(new w.Event('selectionchange'));assert.equal(menu.hidden,false);button.click();assert.equal(calls[0][1][0].text,'dos');assert.equal(calls[0][2],true);assert.equal(menu.hidden,true);clean();
+ }finally{dom.window.close();}
+});
