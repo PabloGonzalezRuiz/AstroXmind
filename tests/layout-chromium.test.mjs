@@ -33,6 +33,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  const bounds=await toc.locator('.ax-mobile-dropdown').boundingBox();assert.ok(bounds.width<=width&&bounds.x>=0);
  await tree.locator('button').click();assert.equal(await toc.getAttribute('open'),null);assert.equal(await tree.getAttribute('aria-expanded'),'true');
  await tree.locator('button').click();await header.locator('summary').click();assert.equal(await header.getAttribute('open'),'');
+ const headerBounds=await header.locator('nav').boundingBox(), indexBounds=await summary.boundingBox();assert.ok(headerBounds.y>=indexBounds.y+indexBounds.height-1,'Header menu must not cover the index trigger');
  await summary.click();assert.equal(await header.getAttribute('open'),null);assert.equal(await toc.getAttribute('open'),'');
  await page.keyboard.press('Escape');assert.equal(await toc.getAttribute('open'),null);
  await summary.click();await toc.locator('a').first().click();assert.equal(await toc.getAttribute('open'),null);

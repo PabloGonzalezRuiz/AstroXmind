@@ -58,6 +58,7 @@ const privateUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/privado/`;
   .settings-link { display: inline-flex; align-items: center; gap: .3rem; flex: none; color: var(--sl-color-text); font-size: .75rem; text-decoration: none; padding: .35rem; border-radius: .3rem; }
   .settings-link:hover, .settings-link:focus-visible { background: var(--sl-color-accent-low); }
   [data-private-menu][hidden], [data-private-menu-status][hidden] { display: none !important; }
+  @media (max-width: 49.999rem) { .header-menu-panel { top: calc(var(--sl-nav-height, 3.5rem) + var(--sl-mobile-toc-height, 2.5rem) + .25rem); max-height: calc(100dvh - var(--sl-nav-height, 3.5rem) - var(--sl-mobile-toc-height, 2.5rem) - 1rem); } }
   @media (max-width: 65rem) { .settings-link span { display: none; } }
   @media print { .settings-link, .header-menu { display: none; } }
 </style>
