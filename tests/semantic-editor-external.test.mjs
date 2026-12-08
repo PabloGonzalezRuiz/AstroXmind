@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {resolveReference,resolvePrompt,referenceMarker} from '../src/lib/semantic-storage.mjs';
+test('SEM-STORAGE-01.4 external editor wiring and fail-closed persistence',async()=>{
+ const editor=readFileSync('src/lib/semantic-editor.mjs','utf8');
+ const component=readFileSync('src/components/WikiEditor.astro','utf8');
+ const page=readFileSync('src/components/navigation/PageTitle.astro','utf8');
+ assert.ok(editor.includes('await resolveReference(part.markdown,read)'));
+ assert.ok(editor.includes('await resolvePrompt(item.record,read)'));
+ assert.ok(editor.includes("if(t.item?.key)throw Error('SEM_UNSUPPORTED')"));
+ assert.ok(component.includes('data-semantic-assets={JSON.stringify(semanticAssets)}'));
+ assert.ok(page.includes('semanticAssets={semanticAssets}'));
+ const key='constitucion-1978/articulo-069-estudio',read=async p=>readFileSync(p,'utf8');
+ const body=await read('semantic/objects/'+key+'/elaboracion.pmd');
+ const item=await resolveReference(referenceMarker(key)+'\n\n'+body,read);
+ assert.equal(item.record.revision,1);
+ assert.ok((await resolvePrompt(item.record,read)).content.length>100);
+ await assert.rejects(resolveReference(referenceMarker(key)+'\n\n'+body,async()=>{throw Error('SEM_SOURCE_UNVERIFIED');}),/SEM_SOURCE_UNVERIFIED/);
+});

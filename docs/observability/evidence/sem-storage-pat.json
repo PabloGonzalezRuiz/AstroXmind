@@ -1,0 +1,22 @@
+{
+  "files": [
+    "src/lib/wiki-editor-pat.mjs",
+    "src/lib/semantic-editor.mjs"
+  ],
+  "phases": [
+    "editor.github",
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_STALE",
+    "SEM_INVALID",
+    "SEM_UNSUPPORTED",
+    "GITHUB_CONFLICT"
+  ],
+  "tests": [
+    "tests/semantic-pat-integration.test.mjs"
+  ],
+  "inducedFailure": "External document direct save or stale snapshot",
+  "sanitizedResult": "External persistence routed through one PAT transaction; direct save rejected",
+  "limitations": "Static wiring assertions; full browser PAT transaction, publication bundle and OBS-GATE migration remain pending"
+}

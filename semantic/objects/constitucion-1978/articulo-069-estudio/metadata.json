@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "Constitucion1978.Articulo069:estudio",
+  "sourceKind": "legal",
+  "sourceFormat": "markdown",
+  "sourceHash": "ff66a14220776f040b03443047bb3b5450a9a2323dc5531ae5b3d0bbb233d24d",
+  "agent": "AI.SEM",
+  "agentVersion": "chatgpt-pilot-1",
+  "representation": "TreeTable",
+  "review": "draft",
+  "revision": 1,
+  "bodyHash": "73bf0ad9e2284463cd3d9e09be725dafdf089143a00233b779072442f22742dc",
+  "approval": null,
+  "history": [],
+  "policy": "manual",
+  "execution": "chatgpt-manual",
+  "inputMode": "from-scratch",
+  "sourceFile": "original.md",
+  "bodyFile": "elaboracion.pmd",
+  "prompt": "legislacion-treetable",
+  "promptVersion": "1.0.0",
+  "promptProvenance": "catalog-reference-added-after-manual-pilot"
+}

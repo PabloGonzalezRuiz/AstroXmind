@@ -1,0 +1,18 @@
+{
+  "files": [
+    "src/lib/semantic-storage.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "SEM_STALE",
+    "SEM_INVALID"
+  ],
+  "tests": [
+    "tests/semantic-storage.test.mjs"
+  ],
+  "inducedFailure": "Proyección PMD alterada o referencia con ruta inválida",
+  "sanitizedResult": "Rechazo de proyección divergente y ruta fuera del catálogo",
+  "limitations": "Contrato de resolución; MDX legado y editor aún no migrados. Prompt asociado retrospectivamente, no acredita ejecución histórica."
+}

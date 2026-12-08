@@ -7,10 +7,21 @@ import { historyTitleAnnotations } from '../../lib/history-study-annotations.mjs
 const context = Astro.locals.documentNavigation;
 const path = Astro.locals.starlightRoute.entry.filePath;
 const sources = import.meta.glob<string>('/src/content/docs/fuentes/**/*.{md,mdx}', { query: '?raw', import: 'default', eager: true });
+const semanticFiles = import.meta.glob<string>('/semantic/**/*.{md,pmd,json}', { query: '?raw', import: 'default', eager: true });
+const semanticKeys = (sourceText: string) => [...sourceText.matchAll(/ax-semantic:ref:([a-z0-9/-]+) \*\//g)].map(m=>m[1]);
 const source = path ? sources[`/${path.replace(/^\/+/, '')}`] : undefined;
+const semanticAssets: Record<string,string> = {};
+for (const key of semanticKeys(source ?? '')) {
+  for (const file of ['original.md','elaboracion.pmd','metadata.json']) {
+    const name='semantic/objects/'+key+'/'+file;
+    if (semanticFiles['/'+name] !== undefined) semanticAssets[name]=semanticFiles['/'+name];
+  }
+  const meta=semanticAssets['semantic/objects/'+key+'/metadata.json'];
+  if(meta){const m=JSON.parse(meta);if(/^[a-z0-9-]+$/.test(m.prompt??'')&&/^\d+\.\d+\.\d+$/.test(m.promptVersion??'')){const name='semantic/prompts/'+m.prompt+'/v'+m.promptVersion+'.md';if(semanticFiles['/'+name]!==undefined)semanticAssets[name]=semanticFiles['/'+name];}}
+}
 ---
 <Breadcrumbs />
-{context && path && source !== undefined && <WikiEditor path={path} source={source} title={context.current.title} documentId={context.current.id} />}
+{context && path && source !== undefined && <WikiEditor path={path} source={source} title={context.current.title} documentId={context.current.id} semanticAssets={semanticAssets} />}
 {Astro.locals.documentNavigation?.current.id === 'doc-000013' ? <h1 id="_top" set:html={annotateText(Astro.locals.starlightRoute.entry.data.title, historyTitleAnnotations)} /> : Astro.url.pathname.includes('/fuentes/legislacion/') ? <h1 id="_top" class="legislation-title">{Astro.locals.starlightRoute.entry.data.title}</h1> : <DefaultPageTitle />}
 <style>
   h1 { margin-top: 1rem; font-size: var(--sl-text-h1); line-height: var(--sl-line-height-headings); font-weight: 600; color: var(--sl-color-white); }
