@@ -208,12 +208,15 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
   const NativeWorker=window.Worker;
   window.axMixed={requests:[],pending:new Map(),hold:false,delay:0,states:[],diagnostics:[],starts:0,ends:0};
   const m=window.axMixed;
+  const realNow=Date.now.bind(Date);m.clockOffset=0;Date.now=()=>realNow()+m.clockOffset;
+  m.failNext=false;
   document.addEventListener('astroxmind:eco-state',e=>{const d=e.detail;if(d.state==='reading')m.states.push({index:d.index,length:d.length,target:d.target?.tagName,table:[...document.querySelectorAll('astro-xmind-tree-table')].indexOf(d.target)});});
   window.addEventListener('astroxmind:component-diagnostic',e=>m.diagnostics.push(e.detail));
   window.Worker=class {
    constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);}
    postMessage({id,text}){
     m.requests.push(text);
+    if(m.failNext){m.failNext=false;queueMicrotask(()=>this.onmessage?.({data:{id,code:'TTS_PIPER_SYNTH_FAILED',message:'PRIVATE_SYNTHETIC_LIFECYCLE'}}));return;}
     const send=()=>{const rate=16000,samples=rate/4,buffer=new ArrayBuffer(44+samples*2),v=new DataView(buffer);
      const str=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};
      str(0,'RIFF');v.setUint32(4,buffer.byteLength-8,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,samples*2,true);
@@ -275,6 +278,41 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  assert.equal(await liveDock.count(),1);
  await idle();await assertClean();
  console.log('[ECO-MIXED-QA-01]',JSON.stringify({order:full.length,section:section.length,identity:true,cancel:true,seeking:true,switch:true,restored:true,syntheticPCM:true}));
+
+ // ECO-LIFECYCLE-01: actual Eco deadline with wall-clock advance, no shortened production timer.
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.delay=0;});
+ await readDoc.click();await reading();
+ await liveDock.locator('[data-eco-sleep]').selectOption('5');
+ assert.equal(await liveDock.locator('[data-eco-countdown]').textContent(),'5:00');
+ await mixed.evaluate(()=>{window.axMixed.clockOffset+=301000;});
+ await idle();await assertClean();
+ assert.ok(await mixed.evaluate(()=>window.axMixed.diagnostics.some(d=>d.code==='USER_CANCELLED'&&d.outcome==='cancelled')));
+ await mixed.evaluate(()=>{window.axMixed.clockOffset=0;window.axMixed.diagnostics=[];window.axMixed.failNext=true;});
+ // Induced Piper synthesis error must clean UI and report only registered codes.
+ await readDoc.click();await mixed.waitForSelector('.tree-eco-dock[data-eco-state="error"]:not([hidden])');
+ await assertClean();
+ assert.ok(await mixed.evaluate(()=>window.axMixed.diagnostics.some(d=>d.code==='TTS_PIPER_SYNTH_FAILED'&&d.outcome==='error')));
+ await mixed.evaluate(()=>document.dispatchEvent(new CustomEvent('astroxmind:open-diagnostics')));
+ const report=JSON.parse(await mixed.locator('[data-ax-diagnostics] dialog textarea').inputValue());
+ assert.ok(report.events.some(e=>e.phase==='lectura.audio'&&e.code==='TTS_PIPER_SYNTH_FAILED'&&e.outcome==='error'));
+ assert.doesNotMatch(JSON.stringify(report),/PRIVATE_SYNTHETIC_LIFECYCLE|Antes de la tabla|http:\/\/127\.0\.0\.1|Bearer/);
+ const allowed=new Set(['phase','outcome','elapsedMs','operation','durationMs','session','kind','code','type']);
+ assert.ok(report.events.every(e=>Object.keys(e).every(k=>allowed.has(k))));
+ await mixed.locator('[data-diagnostics-close]').click();
+ // Recovery on retry; stop and restart, then navigate and return with no stale session.
+ await clearStates();await readDoc.click();await reading();
+ await liveDock.locator('[data-eco-stop]').click();await idle();await assertClean();
+ await clearStates();await readDoc.click();await reading();
+ await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/?mode=study');
+ await mixed.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
+ assert.equal(await mixed.locator('.tree-eco-dock:not([hidden]),[data-tree-reading-active],[data-eco-markdown-active]').count(),0);
+ await mixed.goBack();await mixed.waitForFunction(()=>document.querySelectorAll('astro-xmind-tree-table[data-ready="true"]').length===2);
+ await idle();await assertClean();
+ await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ await readDoc.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
+ await mixed.reload();await mixed.waitForFunction(()=>document.querySelectorAll('astro-xmind-tree-table[data-ready="true"]').length===2);
+ await idle();await assertClean();
+ console.log('[ECO-LIFECYCLE-01]',JSON.stringify({timerDeadline:true,diagnosticError:true,sanitizedReport:true,retry:true,navigation:true,reload:true,syntheticPCM:true}));
  await mixed.close();
 
  }finally{await browser?.close();server.kill();}
