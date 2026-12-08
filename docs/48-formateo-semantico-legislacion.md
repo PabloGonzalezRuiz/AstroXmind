@@ -12,3 +12,6 @@ SEM-OBJ-03: acceso publicado limitado a documento de una tabla sin ambigüedad, 
 
 
 SEM-LAB-01 — prioridad actual: aislar entrenamiento del agente antes de integración. PR #134 permanece borrador sin fusionar. Laboratorio PC /sem-lab/ con texto literal, PMD editable y TreeTable real en tres columnas, comprobación literal y prompt copiable. Ejemplo manual etiquetado. Sin ejecución LLM integrada todavía, sin guardar, sin PAT; copiar petición a ChatGPT y pegar PMD. No modificar Aurora ni TT05. AI-INBOX y TT-06.5 abiertos aplazados.
+
+
+SEM-PERSIST-01 — piloto Art69 desde Markdown estándar original, fuente literal separada de notas BOE y PMD independiente con identidad/hash/revisión. AI.NORM normaliza bruto a Markdown estándar sin cambiar contenido; fuente bruta/referencia preservada si existe. AI.SEM modos desde cero (predeterminado) / conservar estructura; ejecución ChatGPT manual copiable, no API. Tres paneles desde componente; guardado mediante PAT existente y seguimiento publicación. PR #134 suspendida. AI-INBOX y TT-06.5 abiertos aplazados. No Aurora.

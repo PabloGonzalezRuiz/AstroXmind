@@ -1,13 +1,15 @@
 import {splitEditorMdx} from './wiki-editor-mdx.mjs';
 import {relativeComponentImport,catalogComponentAliases} from './wiki-editor-transform.mjs';
 import {propose,review,decodeRecord,encodeRecord,hashText,updateStatus,semanticBody} from './semantic-core.mjs';
+import {renderLab} from './semantic-lab.mjs';
+import {reviseSemanticPmd} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 function extractPart(source,part){return semanticBody(part.markdown);}
 function writeBody(record,body){return '{/* ax-semantic:'+encodeRecord(record)+' */}\n\n'+body;}
 function literal(source){
  const a=source.match(/^## Texto legal consolidado \(BOE\)\s*$/m),b=source.match(/^## Elaboración de estudio\s*$/m);
  if(!a||!b||b.index<=a.index)throw Error('SEM_SOURCE_UNVERIFIED');
- return source.slice(a.index+a[0].length,b.index).trim();
+ return source.slice(a.index+a[0].length,b.index).split(/^## Notas de consolidación BOE\s*$/m)[0].trim();
 }
 export function installSemanticEditor(root,input,preview,history){
  const doc=root.ownerDocument,win=doc.defaultView,panel=root.querySelector('[data-semantic-panel]');
@@ -27,8 +29,14 @@ export function installSemanticEditor(root,input,preview,history){
    q('review').value=item?.record?.review==='raw'?'draft':item?.record?.review??'review';
    status.textContent=item?.record?'Revisión '+item.record.revision+' · '+item.record.review+' · '+updateStatus(item.record,item.record.sourceHash):part?'Tabla existente: requiere fuente literal identificada.':'Selecciona un párrafo completo de Markdown.';
    q('comparison').textContent=item?.body??input.value.slice(start,end);
+   const lab=q('lab');lab.hidden=!item?.record;
+   if(item?.record){q('original').value=item.record.source;q('pmd').value=item.body;drawLab();}
   }catch(e){target=null;error(e);}
  }
+ function drawLab(){try{const r=renderLab(q('pmd').value,q('original').value);q('live').innerHTML=r.html;q('fidelity').textContent=r.faithful?'Literal coincide':'El PMD no coincide con el original';return r.faithful;}catch(e){q('live').replaceChildren();q('fidelity').textContent='PMD no válido: '+e.message;return false;}}
+ q('pmd').addEventListener('input',drawLab);
+ q('copy').addEventListener('click',async()=>{try{const t=fresh();if(!t.item?.record)throw Error('SEM_SOURCE_UNVERIFIED');const mode=q('mode').value;await win.navigator.clipboard.writeText('Genera exclusivamente PMD nativo TreeTable. Conserva palabras, puntuación, orden y numeración original. Anida sujeto, predicado, complementos y coordinaciones; conjunción al final de rama; numeración editorial arábiga, cabecera hermana no legible. '+(mode==='from-scratch'?'Interpreta desde cero, ignora cualquier elaboración previa.':'Aprovecha la estructura del Markdown estándar.')+'\n\n'+t.item.record.source);status.textContent='Petición copiada. Pégala en ChatGPT y pega el PMD resultante aquí.';}catch(e){error(e);}});
+ q('save-pmd').addEventListener('click',async()=>{try{const t=fresh(),old=t.item?.record;if(!old||!drawLab())throw Error('SEM_INVALID');if(old.review==='validated'&&!win.confirm('¿Sustituir la revisión validada conservando su historial?'))return;const save=root.querySelector('[data-pat-save]');if(!save||save.disabled){status.textContent='Configura o recupera la conexión GitHub antes de guardar. Tu PMD sigue aquí.';return;}const body=q('pmd').value.trim();const r=await reviseSemanticPmd(old,body,q('mode').value,old.review==='validated');fresh();commit(transaction(t,wrap(t,r,body)));save.click();}catch(e){error(e);}});
  function fresh(){if(!target||target.snapshot!==input.value||input.readOnly)throw Error('SEM_STALE');return target;}
  function transaction(t,replacement){
   const from=t.part?.start??t.start,to=t.part?.end??t.end;
@@ -74,8 +82,10 @@ export function installSemanticEditor(root,input,preview,history){
    if(!isPublished){if(input.value!==source)return error(Error('SEM_STALE'));open(part);return;}
    // Opening the editor also loads the remote revision. Never use a stale offset.
    const ok=await root.semanticOpenEditor?.();
-   if(!ok||input.value!==source)return error(Error('SEM_STALE'));
-   open(parts().find(p=>p.start===part.start));
+   if(!ok)return error(Error('SEM_STALE'));
+   const id=extractPart(source,part).record?.id;
+   const current=id?parts().find(p=>extractPart(input.value,p).record?.id===id):input.value===source?parts().find(p=>p.start===part.start):null;
+   if(!current)return error(Error('SEM_STALE'));open(current);
   });
   table.querySelector('.tree-table-frame')?.prepend(btn);
  }
