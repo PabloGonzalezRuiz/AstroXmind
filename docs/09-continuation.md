@@ -1,3 +1,7 @@
+## SEM-HEADER-PROD-03 — publicación confirmada
+
+PR #149 fusionada en a3ab6fb8bf6c703cee130f92591b5d51c9ab5bb7. CI #961, Wiki #991 y Pages #666 (48187148641) SUCCESS; artefacto 16228848856 SHA-256 65481d5c4a3157706fc7c8990c1da7c6f408732a42bc12a649eebbaee8e076bb. Pages verificó SHA y run, reutilizó artefacto y rechazó despliegues obsoletos. Pendiente aceptación física focalizada de cabecera Artículo 70 y copia literal desde bloque de código ChatGPT en /sem-review/. No repetir pruebas anteriores. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta. HTTP independiente no comprobado.
+
 ## SEM-HEADER-01 / SEM-CLIPBOARD-01
 
 Producción anterior: CI #959, Wiki #989, Pages #665 SUCCESS; artefacto 16229315068. Pablo confirma acceso y copia directa correcta; falta cabecera Artículo 70. Copia de respuesta Markdown deformada observada (escapes y entidades). Aceptación parcial, no extrapolar criterios no confirmados. Nuevo prompt con identidad y título independientes, bloque de código copiable, cabecera hermana no legible exacta; validador exige cabecera y conserva literal. Fixture anterior ampliado con cabecera editorial, no nueva ejecución IA. No cambia fuente legal. Pendiente CI y Pages de esta revisión. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.
