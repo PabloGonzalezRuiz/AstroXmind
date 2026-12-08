@@ -14,9 +14,14 @@ class AstroXmindTreeTable extends HTMLElement {
   private floatingCleanup?: () => void;
   private floatingReconnect?: () => void;
   private readingCleanup?: () => void;
-  disconnectedCallback() { this.readingCleanup?.(); this.floatingCleanup?.(); }
+  disconnectedCallback() { this.readingCleanup?.(); this.readingCleanup = undefined; this.floatingCleanup?.(); }
   connectedCallback() {
-    if (this.dataset.ready) { installTreeAppearance(this); this.floatingReconnect?.(); return; }
+    if (this.dataset.ready) {
+      installTreeAppearance(this); this.floatingReconnect?.();
+      const frame = this.querySelector<HTMLElement>('.tree-table-frame');
+      if (frame && !this.readingCleanup) this.readingCleanup = installTreeTableReading(this,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
+      return;
+    }
     this.dataset.ready = 'true';
     const frame = this.querySelector<HTMLElement>('.tree-table-frame')!;
     installTreeAppearance(this);

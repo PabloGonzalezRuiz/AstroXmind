@@ -130,6 +130,8 @@ export function installWikiEditor(root) {
   });
   root.querySelector('[data-editor-close]')?.addEventListener('click', () => { if (canClose()) closeDialog(workspace); });
   workspace.addEventListener('cancel', event => { if (!canClose()) event.preventDefault(); });
+  // Native Escape closes a dialog without invoking closeDialog; discard only the rendered preview.
+  workspace.addEventListener('close', () => { if (!workspace.hasAttribute('open')) { window.clearTimeout(timer); preview.replaceChildren(); } });
   root.querySelector('[data-editor-source-open]')?.addEventListener('click', () => {
     sourceDialog.querySelector('[data-editor-source-content]').textContent = input.defaultValue;
     openDialog(sourceDialog);

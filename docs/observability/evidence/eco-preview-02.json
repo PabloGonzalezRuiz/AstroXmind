@@ -1,0 +1,21 @@
+{
+  "files": [
+    "tests/layout-chromium.test.mjs",
+    "src/lib/wiki-editor.mjs",
+    "examples/astro-component-lab/src/components/tree-table-client.ts",
+    "examples/astro-component-lab/src/components/eco-reading.mjs"
+  ],
+  "phases": [
+    "lectura.audio",
+    "editor.preview"
+  ],
+  "codes": [
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Reconstruir o cerrar vista previa durante respuesta PCM retenida; entregar respuesta tardía, comprobar cancelación, controles al reconectar y ningún acceso de escritura GitHub.",
+  "sanitizedResult": "Logs contienen booleanos, sin texto ni credenciales; fixture sintético local y bloqueo de red GitHub.",
+  "limitations": "Chromium con PCM sintético y editor sin token; no acredita voz real ni guardado autenticado, pendiente CI."
+}

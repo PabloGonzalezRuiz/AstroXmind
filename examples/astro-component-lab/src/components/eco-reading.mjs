@@ -42,7 +42,7 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   });
   dock.setAttribute('data-reading-ignore','');
   // El dock no debe depender del scroll ni del recorte de una representación.
-  const placeDock=()=>{if(!frame.getClientRects().length)return;const host=doc.fullscreenElement?.contains(frame)?doc.fullscreenElement:frame.closest('.is-fullscreen')??doc.body??frame;if(dock.parentElement!==host)host.append(dock);};
+  const placeDock=()=>{if(!frame.getClientRects().length)return;const host=doc.fullscreenElement?.contains(frame)?doc.fullscreenElement:frame.closest('.is-fullscreen')??frame.closest('dialog[open]')??doc.body??frame;if(dock.parentElement!==host)host.append(dock);};
   doc.addEventListener('fullscreenchange',placeDock);
   const pauseButton=dock.querySelector('[data-eco-pause]'),dockStatus=dock.querySelector('[data-eco-status]');
   const announce=message=>{status.textContent=message;dockStatus.textContent=message;};
