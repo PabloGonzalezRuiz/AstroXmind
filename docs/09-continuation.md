@@ -1074,3 +1074,6 @@ Wiki Build #937 compilación OK, OBS-GATE rechazó evidencia porque tests/layout
 
 ## ECO-PREVIEW-08
 CI #908 Chromium FAIL en línea 398: diálogo seguía abierto tras Escape en textarea. El contrato preexistente installEditorKeys consume Escape para permitir Tab de navegación; no es defecto de cierre nativo. Se conserva ese contrato y se añade aserción explícita de que Escape en textarea no cierra ni cancela síntesis; se comprueba cierre nativo real desde botón Cerrar enfocado, con confirmación de edición sucia, respuesta tardía y limpieza íntegra. No se amplía timeout ni se elimina criterio. Pendiente revalidación.
+
+
+TT065-AUTO-AUDIT: matriz de 42 casos ampliada con cobertura técnica separada de física; nuevo Chromium cross-representation y sidebar table pendiente CI. PR #131 validada antes de merge, producción pendiente de confirmación. No repetir aceptaciones; TT-06.5 abierto.

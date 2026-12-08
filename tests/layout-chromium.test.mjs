@@ -281,6 +281,32 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await idle();await assertClean();
  console.log('[ECO-MIXED-QA-01]',JSON.stringify({order:full.length,section:section.length,identity:true,cancel:true,seeking:true,switch:true,restored:true,syntheticPCM:true}));
 
+ // TT065-AUTO-AUDIT: genuine cross-representation clicks while paused.
+ await clearStates();await readDoc.click();await reading();
+ await liveDock.locator('[data-eco-pause]').click();
+ await mixed.waitForFunction(()=>document.querySelector('.tree-eco-dock:not([hidden])')?.dataset.ecoState==='paused');
+ const beforeTable=mixed.locator('.sl-markdown-content p').filter({hasText:'Antes de la tabla:'});
+ await beforeTable.click();
+ await mixed.waitForFunction(()=>[...document.querySelectorAll('[data-eco-markdown-active]')].some(n=>n.textContent.includes('Antes de la tabla:')));
+ const rootCell=tables.first().locator('td[data-tree-key]').filter({hasText:'Primera tabla'}).first();
+ await rootCell.click();
+ await mixed.waitForFunction(()=>[...document.querySelectorAll('[data-tree-reading-active]')].some(n=>n.textContent.includes('Primera tabla')));
+ await afterSecond.click();
+ await mixed.waitForFunction(()=>[...document.querySelectorAll('[data-eco-markdown-active]')].some(n=>n.textContent.includes('Después de la segunda tabla.')));
+ assert.equal(await liveDock.getAttribute('data-eco-state'),'paused');
+ await liveDock.locator('[data-eco-pause]').click();
+ await mixed.waitForFunction(()=>window.axMixed.states.some(s=>s.index===12&&s.length===15));
+ await liveDock.locator('[data-eco-stop]').click();await idle();await assertClean();
+ // Independent table from the real sidebar contextual menu.
+ await clearStates();
+ const tableEntry=mixed.locator('[data-eco-local-tree] button[data-eco-target-id]').filter({hasText:'Primera tabla'}).first();
+ await tableEntry.click({button:'right'});
+ await mixed.locator('[data-eco-sidebar-menu]:not([hidden]) [data-eco-choice="selected"]').click();
+ await reading();await idle();
+ const tableOnly=await states();assert.equal(tableOnly.length,4);assert.ok(tableOnly.every(s=>s.table===0&&s.length===4));
+ await assertClean();
+ console.log('[TT065-AUTO-AUDIT]',JSON.stringify({crossRepresentation:true,paused:true,resume:true,sidebarTable:true,restored:true,syntheticPCM:true}));
+
  // ECO-LIFECYCLE-01: actual Eco deadline with wall-clock advance, no shortened production timer.
  await clearStates();await mixed.evaluate(()=>{window.axMixed.delay=0;});
  await readDoc.click();await reading();
