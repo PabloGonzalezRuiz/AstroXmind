@@ -441,3 +441,6 @@ Usuario confirma en el piloto publicado doc-000231: 7/8 OK, cero FAIL. OK: ocult
 
 ## VIS-LAYOUT-02 — cierre de aceptación física (2026-12-08)
 Usuario confirma explícitamente móvil OK: 8/8 criterios, 0 FAIL, 0 pendientes. VIS-LAYOUT-02 CERRADO. Se conserva la aceptación de escritorio y evidencia Chromium de PR #121. La solicitud adicional de acceso diferenciado al índice derecho móvil corresponde a VIS-LAYOUT-03, pendiente e independiente; no queda anulada por el cierre de VIS-LAYOUT-02. TT-06.5 permanece ABIERTO. No generalizar corpus ni certificar estilo TT-HEADER-02 por esta aceptación.
+
+### VIS-LAYOUT-03 — publicación confirmada
+PR #122 fusionada en 9810b840d99bc68ef26f8efd3930db4a34aa1920; CI #866 y Wiki Build #896 SUCCESS, 349/349, Chromium escritorio 24/24 y móvil 6/6 (320/390/430 px Normal/Estudio), ambos OBS-GATE OK. Pages #635 y Wiki Build #897 SUCCESS con OBS-GATE. Pendiente aceptación física Safari iPhone; VIS-LAYOUT-02 cerrado y TT-06.5 abierto.

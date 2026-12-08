@@ -975,3 +975,6 @@ Usuario confirma explícitamente móvil OK: 8/8 criterios, 0 FAIL, 0 pendientes.
 
 ## VIS-LAYOUT-03
 Acceso explícito En esta página en barra secundaria móvil, coexistente con índice de norma; panel superpuesto, exclusividad con árbol y menú principal. Mantener VIS-LAYOUT-02 cerrado y TT-06.5 abierto. Pruebas Chromium 320/390/430 px Normal/Estudio y OBS-GATE; pendiente aceptación iPhone.
+
+### VIS-LAYOUT-03 — publicación confirmada
+PR #122 fusionada en 9810b840d99bc68ef26f8efd3930db4a34aa1920; CI #866 y Wiki Build #896 SUCCESS, 349/349, Chromium escritorio 24/24 y móvil 6/6 (320/390/430 px Normal/Estudio), ambos OBS-GATE OK. Pages #635 y Wiki Build #897 SUCCESS con OBS-GATE. Pendiente aceptación física Safari iPhone; VIS-LAYOUT-02 cerrado y TT-06.5 abierto.
