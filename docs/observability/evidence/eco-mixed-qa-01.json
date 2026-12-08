@@ -1,0 +1,18 @@
+{
+  "files": [
+    "tests/layout-chromium.test.mjs"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "USER_CANCELLED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs",
+    "tests/navigation-rendered.test.mjs"
+  ],
+  "inducedFailure": "Retener respuesta PCM y entregarla tras cancelar; exigir ausencia de lectura residual y restauración.",
+  "sanitizedResult": "Logs contienen sólo conteos y booleanos de fixture sintético.",
+  "limitations": "Chromium con worker sintético no acredita pronunciación física DaveFX ni Safari; pendiente CI."
+}

@@ -202,5 +202,80 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  console.log('[DEVICE-TCL-02C]',JSON.stringify({syntheticPCM:true,orientation:true,activeNode:true,paused:true,leftPreference:true,rightPreference:true}));
  await tabletPage.close();
 
+ // ECO-MIXED-QA-01: compiled synthetic fixture, real adapters/controller/WebAudio.
+ const mixed=await browser.newPage({viewport:{width:1536,height:900}});
+ await mixed.addInitScript(()=>{
+  const NativeWorker=window.Worker;
+  window.axMixed={requests:[],pending:new Map(),hold:false,delay:0,states:[],diagnostics:[],starts:0,ends:0};
+  const m=window.axMixed;
+  document.addEventListener('astroxmind:eco-state',e=>{const d=e.detail;if(d.state==='reading')m.states.push({index:d.index,length:d.length,target:d.target?.tagName,table:[...document.querySelectorAll('astro-xmind-tree-table')].indexOf(d.target)});});
+  window.addEventListener('astroxmind:component-diagnostic',e=>m.diagnostics.push(e.detail));
+  window.Worker=class {
+   constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);}
+   postMessage({id,text}){
+    m.requests.push(text);
+    const send=()=>{const rate=16000,samples=rate/4,buffer=new ArrayBuffer(44+samples*2),v=new DataView(buffer);
+     const str=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};
+     str(0,'RIFF');v.setUint32(4,buffer.byteLength-8,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,samples*2,true);
+     for(let i=0;i<samples;i++)v.setInt16(44+i*2,Math.round(1000*Math.sin(i*2*Math.PI*220/rate)),true);
+     this.onmessage?.({data:{id,buffer}});};
+    if(m.hold)m.pending.set(id,send);else setTimeout(send,m.delay);
+   }
+   terminate(){}
+  };
+ });
+ await mixed.goto('http://127.0.0.1:4329/AstroXmind/fuentes/banco-eco/?mode=study');
+ const tables=mixed.locator('astro-xmind-tree-table');
+ const readDoc=mixed.locator('[data-eco-markdown-controls] [data-tree-read="all"]');
+ const liveDock=mixed.locator('.tree-eco-dock:not([hidden])');
+ await mixed.waitForFunction(()=>document.querySelectorAll('astro-xmind-tree-table[data-ready="true"]').length===2&&!!document.querySelector('[data-eco-local-tree]'));
+ const folds=()=>mixed.evaluate(()=>[...document.querySelectorAll('astro-xmind-tree-table')].map(t=>t.captureReadingState().folded));
+ const initial=await folds();assert.ok(initial.every(f=>f.length>0));
+ const clearStates=()=>mixed.evaluate(()=>{window.axMixed.states=[];window.axMixed.requests=[];});
+ const states=()=>mixed.evaluate(()=>window.axMixed.states);
+ const idle=()=>mixed.waitForFunction(()=>!document.querySelector('.tree-eco-dock:not([hidden])'),null,{timeout:30000});
+ const reading=()=>mixed.waitForSelector('.tree-eco-dock[data-eco-state="reading"]:not([hidden])');
+ const assertClean=async()=>{assert.deepEqual(await folds(),initial);assert.equal(await mixed.locator('[data-tree-reading-active],[data-eco-markdown-active],[data-eco-active]').count(),0);};
+ const expected=[-1,-1,-1,0,0,0,0,-1,-1,1,1,1,-1,-1,-1];
+ await readDoc.click();await reading();await idle();
+ const full=await states();assert.deepEqual(full.map(s=>s.index),expected.map((_,i)=>i));assert.deepEqual(full.map(s=>s.table),expected);assert.ok(full.every(s=>s.length===15));await assertClean();
+ // Invoke the public sidebar menu instead of an internal section-plan shortcut.
+ await clearStates();
+ const heading=mixed.locator('[data-eco-local-tree] button[data-eco-target-id]').filter({hasText:'Apartado de ensayo'}).first();
+ await heading.click({button:'right'});
+ await mixed.locator('[data-eco-sidebar-menu]:not([hidden]) [data-eco-choice="selected"]').click();
+ await reading();await idle();
+ const section=await states();assert.deepEqual(section.map(s=>s.table),expected.slice(1,-2));assert.ok(section.every(s=>s.length===12));await assertClean();
+ // Native anchor and local fallback are distinct; fold/appearance cannot change them.
+ const ids=await mixed.locator('[data-eco-local-tree] button[data-eco-target-id]').evaluateAll(nodes=>nodes.filter(n=>n.querySelector('[data-eco-representation-icon="treetable"]')).map(n=>({id:n.dataset.ecoTargetId,kind:n.dataset.ecoIdentity})));
+ assert.equal(ids.length,2);assert.equal(ids[0].id,'Fuentes.BancoEco#ref-xm-eco-banco-a');assert.equal(ids[0].kind,'anchor');assert.equal(ids[1].kind,'local');assert.notEqual(ids[0].id,ids[1].id);
+ // Hold an outstanding synthesis and cancel: late worker response must not restore audio.
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ await readDoc.click();await mixed.waitForFunction(()=>window.axMixed.pending.size>0);
+ assert.equal(await liveDock.getAttribute('aria-busy'),'true');
+ await liveDock.locator('[data-eco-stop]').click();await idle();
+ await mixed.evaluate(()=>{const m=window.axMixed;m.hold=false;for(const send of m.pending.values())send();m.pending.clear();});
+ await mixed.waitForTimeout(400);assert.equal((await states()).length,0);await assertClean();
+ // Hold a manual seek to a non-prefetched target and verify the loading indicator.
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.delay=60;});
+ await readDoc.click();await reading();
+ await mixed.evaluate(()=>{window.axMixed.hold=true;});
+ const afterSecond=mixed.locator('.sl-markdown-content p').filter({hasText:'Después de la segunda tabla.'});
+ await afterSecond.click();
+ await mixed.waitForFunction(()=>document.querySelector('.tree-eco-dock:not([hidden])')?.dataset.ecoState==='seeking'&&window.axMixed.pending.size>0);
+ assert.equal(await liveDock.getAttribute('aria-busy'),'true');
+ await mixed.evaluate(()=>{const m=window.axMixed;m.hold=false;for(const send of m.pending.values())send();m.pending.clear();});
+ await mixed.waitForFunction(()=>window.axMixed.states.some(s=>s.index===12&&s.length===15));
+ await liveDock.locator('[data-eco-stop]').click();await idle();await assertClean();
+ // Switch from mixed playback inside table one to an independent table-two session.
+ await clearStates();await mixed.evaluate(()=>{window.axMixed.delay=0;});
+ await readDoc.click();await mixed.waitForFunction(()=>window.axMixed.states.some(s=>s.table===0));
+ await tables.nth(1).locator('[data-tree-read="all"]').click();
+ await mixed.waitForFunction(()=>window.axMixed.states.some(s=>s.length===3&&s.index===0));
+ assert.equal(await liveDock.count(),1);
+ await idle();await assertClean();
+ console.log('[ECO-MIXED-QA-01]',JSON.stringify({order:full.length,section:section.length,identity:true,cancel:true,seeking:true,switch:true,restored:true,syntheticPCM:true}));
+ await mixed.close();
+
  }finally{await browser?.close();server.kill();}
 });
