@@ -457,3 +457,7 @@ PR #124 fusionada en b7451ab6cb5e888320b3c032e2fb1acb39a38814. CI #872 y Wiki Bu
 
 ## DEVICE-TCL-02B — Integración en curso (2026-12-08)
 PR #125: perfil Estudio inicial automático en viewport 600–1100 px salvo selección explícita; orientación sin recarga, panel derecho en horizontal y preferencias persistentes, vertical usa menús móviles cerrados al entrar. Roboto preferente en Android. Regresión Chromium 699×981, 1049×535 y escritorio añadida; CI/OBS-GATE pendientes. No afirmar continuidad de audio físico ni posición exacta hasta pruebas específicas. TT-06.5 abierto.
+
+
+## DEVICE-TCL-02C.3 — Anclaje de posición (2026-12-08)
+CI #883 y Wiki Build #913, laboratorio independiente, ambos OBS-GATE y regresión Eco PCM confirmados OK en 64a1c692. Se añade anclaje semántico de celda Eco o contenido visible antes de rotación, ajuste de scroll tras reflow sin sustituir DOM ni reiniciar audio y prueba de intersección de celda activa con viewport libre de cabecera. Nueva revisión pendiente de CI. No implica igualdad de posición en píxeles ni aceptación física; TT-06.5 abierto.

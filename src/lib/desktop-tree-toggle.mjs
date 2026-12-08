@@ -6,6 +6,7 @@ export function measureDesktopLayout(doc){
 }
 export function installDesktopTreeToggle(doc){
  const win=doc.defaultView,root=doc.documentElement;
+ const cleanupAnchor=installRotationAnchor(doc);
  const left=doc.querySelector('[data-desktop-tree-toggle]'),right=doc.querySelector('[data-desktop-toc-toggle]');
  const nav=doc.querySelector('[data-sync-sidebar]');
  const sidebar=nav?.closest('.sidebar-pane')??nav?.closest('#starlight__sidebar')??doc.getElementById('starlight__sidebar');
@@ -41,5 +42,43 @@ export function installDesktopTreeToggle(doc){
  add(left,sidebar,'left','(min-width:50rem)','data-desktop-tree-hidden','árbol lateral');
  add(right,toc,'right','(min-width:72rem)','data-desktop-toc-hidden','índice derecho');
  if(controls.length)root.setAttribute('data-ax-desktop-layout','');
- return ()=>{controls.forEach(fn=>fn());tablet.removeEventListener('change',updateOrientation);portrait.removeEventListener('change',updateOrientation);root.removeAttribute('data-ax-tablet-landscape');root.removeAttribute('data-ax-tablet-portrait');root.removeAttribute('data-ax-desktop-layout');};
+ return ()=>{cleanupAnchor();controls.forEach(fn=>fn());tablet.removeEventListener('change',updateOrientation);portrait.removeEventListener('change',updateOrientation);root.removeAttribute('data-ax-tablet-landscape');root.removeAttribute('data-ax-tablet-portrait');root.removeAttribute('data-ax-desktop-layout');};
+}
+
+// Keep a semantic viewport anchor sampled before responsive reflow.
+export function installRotationAnchor(doc){
+ const win=doc.defaultView;
+ if(!win.requestAnimationFrame||!win.matchMedia)return ()=>{};
+ const media=win.matchMedia('(orientation:portrait)');
+ const selector='[data-tree-reading-active="true"],[data-eco-markdown-active="true"]';
+ let anchor=null,frame=0,settling=false,previous=media.matches;
+ const top=()=>Math.max(0,...Array.from(doc.querySelectorAll('header.header,[data-ax-mobile-index-host] > nav')).map(e=>{const r=e.getBoundingClientRect();return r.height&&r.bottom>0?r.bottom:0;}));
+ const capture=()=>{
+  if(settling||previous!==media.matches)return;
+  const boundary=top(),limit=win.innerHeight;
+  const visible=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&r.bottom>boundary&&r.top<limit;};
+  const candidates=[...doc.querySelectorAll(selector)].filter(visible);
+  const target=candidates[0]??[...doc.querySelectorAll('.sl-markdown-content :is(td[data-tree-key],p,li,h2,h3,h4)')].filter(e=>visible(e)&&!e.closest('[data-reading-ignore],.tree-eco-dock,.eco-selection-menu')&&!e.matches('li:has(li)')).sort((a,b)=>Math.abs(a.getBoundingClientRect().top-boundary)-Math.abs(b.getBoundingClientRect().top-boundary))[0];
+  if(target)anchor={target,offset:Math.max(0,target.getBoundingClientRect().top-boundary)};
+ };
+ const sample=()=>{if(!frame)frame=win.requestAnimationFrame(()=>{frame=0;capture();});};
+ const rotate=()=>{
+  const changed=previous!==media.matches;previous=media.matches;
+  if(!changed||win.innerWidth<600||win.innerWidth>1100){sample();return;}
+  const saved=anchor;
+  if(!saved?.target.isConnected)return;
+  settling=true;
+  win.requestAnimationFrame(()=>win.requestAnimationFrame(()=>{
+   const {target,offset}=saved;
+   if(target.isConnected&&target.getBoundingClientRect().height>0){
+    const desired=top()+Math.min(offset,Math.max(0,win.innerHeight-top()-100));
+    win.scrollBy({top:target.getBoundingClientRect().top-desired,behavior:'instant'});
+   }
+   settling=false;capture();
+  }));
+ };
+ win.addEventListener('scroll',sample,{passive:true});
+ doc.addEventListener('astroxmind:eco-state',sample);
+ media.addEventListener('change',rotate);sample();
+ return ()=>{win.removeEventListener('scroll',sample);doc.removeEventListener('astroxmind:eco-state',sample);media.removeEventListener('change',rotate);if(frame)win.cancelAnimationFrame(frame);};
 }

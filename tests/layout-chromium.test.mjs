@@ -120,10 +120,16 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await dock.locator('[data-eco-rate]').selectOption('1.25');
  await dock.locator('[data-eco-follow]').uncheck();
  await tabletPage.evaluate(()=>{window.axEcoTable=document.querySelector('astro-xmind-tree-table');window.axEcoDock=document.querySelector('.tree-eco-dock:not([hidden])');window.axEcoCell=document.querySelector('[data-tree-reading-active="true"]');});
+ await tabletPage.evaluate(()=>{window.axEcoCell.scrollIntoView({block:'center',behavior:'instant'});});
+ await tabletPage.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
  for(const [width,height] of [[699,981],[1049,535]]){
   await tabletPage.setViewportSize({width,height});
   await tabletPage.waitForSelector(width===699?'html[data-ax-tablet-portrait]':'html[data-ax-tablet-landscape]');
   assert.equal(await tabletPage.evaluate(()=>window.axEcoTable===document.querySelector('astro-xmind-tree-table')&&window.axEcoDock===document.querySelector('.tree-eco-dock:not([hidden])')&&window.axEcoCell===document.querySelector('[data-tree-reading-active="true"]')),true);
+  await tabletPage.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r)))));
+  const geometry=await tabletPage.evaluate(()=>{const r=window.axEcoCell.getBoundingClientRect();const top=Math.max(0,...[...document.querySelectorAll('header.header,[data-ax-mobile-index-host] > nav')].map(e=>{const b=e.getBoundingClientRect();return b.height&&b.bottom>0?b.bottom:0;}));return {top:r.top,bottom:r.bottom,header:top,height:innerHeight};});
+  assert.ok(geometry.bottom>geometry.header&&geometry.top<geometry.height,'active semantic cell remains in viewport '+JSON.stringify(geometry));
+  console.log('[DEVICE-TCL-02C.3]',JSON.stringify({width,height,...geometry}));
   assert.equal(await dock.getAttribute('data-eco-state'),'reading');
   assert.equal(await dock.locator('[data-eco-rate]').inputValue(),'1.25');
  }

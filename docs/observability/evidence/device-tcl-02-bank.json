@@ -21,5 +21,5 @@
   ],
   "inducedFailure": "Paleta de prueba con fondo demasiado claro que debe ser rechazada por el contrato de contraste.",
   "sanitizedResult": "La prueba verifica luminancia, progresión neutra y configuración declarativa; no incluye datos del usuario.",
-  "limitations": "Pruebas de contrato y Chromium sobre orientación, identidad DOM, plegado y persistencia; no acreditan audio físico activo ni posición exacta durante rotación. Pendiente resultado CI y aceptación TCL. Eco Chromium usa PCM sintético y controlador real; verifica identidad de celda activa, sesión, velocidad y preferencias, no posición geométrica exacta ni síntesis física DaveFX."
+  "limitations": "Pruebas de contrato y Chromium sobre orientación, identidad DOM, plegado y persistencia; no acreditan audio físico activo ni posición exacta durante rotación. Pendiente resultado CI y aceptación TCL. Eco Chromium usa PCM sintético y controlador real; verifica identidad de celda activa, sesión, velocidad y preferencias, no posición geométrica exacta ni síntesis física DaveFX. Anclaje semántico muestreado antes de rotación; Chromium comprueba intersección vertical de celda activa con viewport tras reflow, no igualdad píxel a píxel ni scroll horizontal. Aceptación física pendiente."
 }

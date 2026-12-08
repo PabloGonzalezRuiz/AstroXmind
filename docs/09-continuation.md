@@ -998,3 +998,7 @@ PR #125: perfil Estudio inicial automático en viewport 600–1100 px salvo sele
 
 ## DEVICE-TCL-02C — Regresión Eco durante rotación
 Añadida prueba Chromium con worker simulado y PCM sintético de 30 s, controlador Eco y WebAudio reales. Verifica identidad de tabla, dock y celda activa, reproducción/pausa, velocidad y preferencias de ambos paneles. No acredita síntesis DaveFX ni posición geométrica exacta. Pendiente ejecución CI; no cerrar TT-06.5.
+
+
+## DEVICE-TCL-02C.3 — Anclaje de posición (2026-12-08)
+CI #883 y Wiki Build #913, laboratorio independiente, ambos OBS-GATE y regresión Eco PCM confirmados OK en 64a1c692. Se añade anclaje semántico de celda Eco o contenido visible antes de rotación, ajuste de scroll tras reflow sin sustituir DOM ni reiniciar audio y prueba de intersección de celda activa con viewport libre de cabecera. Nueva revisión pendiente de CI. No implica igualdad de posición en píxeles ni aceptación física; TT-06.5 abierto.
