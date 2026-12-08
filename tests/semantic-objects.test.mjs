@@ -39,3 +39,19 @@ test('SEM-OBJ-03 metadata is inert, guarded and absent from the reading plan',as
  await assert.rejects(assertSemanticRecords(before,validated),/SEM_PROTECTED/);
  assert.equal(editorialChange('src/content/docs/fuentes/a.mdx',before,after.replace(comment,'{1+1}')),false);
 });
+
+import {planSemanticBatch} from '../src/lib/semantic-batch-plan.mjs';
+test('SEM-BATCH-PLAN-01 scopes, protects approvals and detects conflicts without mutating input',()=>{
+ const h='a'.repeat(64),base={id:'a',document:'doc-a',branch:'b',law:'CE',convocation:'TAI',review:'draft',revision:1,sourceHash:h,currentSourceHash:h,bodyHash:h,agent:'AI.SEM',representation:'TreeTable'};
+ const objects=[base,{...base,id:'v',review:'validated'},{...base,id:'stale',currentSourceHash:'b'.repeat(64)},{...base,id:'other',law:'other'},{...base,id:'dup'},{...base,id:'dup',law:'other'}];
+ const original=JSON.stringify(objects);
+ const p=planSemanticBatch(objects,{scope:'law',target:'CE'});
+ assert.deepEqual(p.candidates.map(x=>x.id),['a']);
+ assert.deepEqual(p.excluded,[{id:'v',reason:'protected'}]);
+ assert.deepEqual(p.conflicts.map(x=>x.reason),['source-changed','duplicate-id']);
+ assert.throws(()=>planSemanticBatch(objects,{includeValidated:true}),/SEM_PROTECTED/);
+ const authorized=planSemanticBatch(objects,{includeValidated:true,authorized:true,states:['validated']});
+ assert.equal(authorized.candidates[0].requiresExplicitApproval,true);
+ assert.equal(JSON.stringify(objects),original);
+ assert.equal(p.mode,'plan-only');
+});

@@ -1,3 +1,7 @@
+## SEM-BATCH-PLAN-01 — planificación sin escritura
+
+Contrato puro en `src/lib/semantic-batch-plan.mjs`: recibe inventario explícito con identidad, ámbito, estado, revisión, hashes y agente. Filtra documento/rama/ley/convocatoria/catálogo; detecta IDs duplicados incluso fuera del ámbito, fuentes cambiadas, snapshots inválidos y agentes incompatibles. Excluye validadas por defecto; incluirlas requiere autorización explícita y filtro de estado, y conserva requisito de aprobación individual. Devuelve manifiesto sin texto fuente ni credenciales; no transforma, no guarda ni publica. Prueba crítica integrada en suite semántica. Pendiente catálogo real y panel Wiki/TCL; no afirmar aceptación física. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida. No Aurora.
+
 # 48 — Formateo semántico legislativo
 SEM-OBJ / SEM-EDITOR / SEM-REVIEW / SEM-BATCH. Prioridad CIRCUITO-TCL.
 ## Prompt del agente AI.SEM
