@@ -1,4 +1,5 @@
 ---
+import {agents} from '../lib/semantic-core.mjs';
 import {readSemanticInventory} from '../../scripts/semantic-inventory.mjs';
 import {loadNavigation} from '../../scripts/navigation-content.mjs';
 const inventory=await readSemanticInventory(process.cwd());
@@ -12,8 +13,10 @@ const snapshot={...inventory,documents:navigation.traversal.map((id: string)=>({
 <h1>Planificación semántica</h1>
 <p>Inventario publicado de solo lectura. No transforma ni guarda documentos. Los objetos validados están protegidos.</p>
 <div class="filters"><label>Ámbito<select data-scope><option value="catalog">Catálogo</option><option value="document">Documento</option><option value="branch">Rama documental</option><option value="law" disabled>Ley (sin asociación explícita)</option><option value="convocation" disabled>Convocatoria (sin asociación explícita)</option></select></label>
+<label>Procesamiento previsto<select aria-describedby="engine-help"><option value="generative" disabled>IA generativa · pendiente de integración</option><option value="local" selected>AI.SEM · algoritmo determinista {agents["AI.SEM"].version} (experimental)</option></select></label>
 <label>Destino<select data-target></select></label>
 <label>Estado<select data-state><option value="all">Todos los no validados</option><option value="raw">Original</option><option value="draft">Borrador</option><option value="review">Revisión</option><option value="rejected">Rechazado</option><option value="validated">Validados (protegidos)</option></select></label></div>
+<p id="engine-help">El panel solo planifica. La IA generativa propondrá estructuras nuevas; el algoritmo determinista verificará fidelidad y formato. AI.SEM local es experimental y no se ejecuta aquí. La aprobación humana será independiente.</p>
 <p role="status" data-status></p>
 <div class="results"><section><h2>Candidatos</h2><ul data-candidates></ul></section><section><h2>Excluidos</h2><ul data-excluded></ul></section><section><h2>Conflictos</h2><ul data-conflicts></ul></section></div>
 <details><summary>Manifiesto de planificación e incidencias</summary><pre data-manifest></pre></details>
