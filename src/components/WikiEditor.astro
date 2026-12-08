@@ -3,8 +3,8 @@ import '../../examples/astro-component-lab/src/components/tree-table.css';
 import '../../examples/astro-component-lab/src/styles/article-example.css';
 const settingsUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/configuracion/`;
 interface PracticeExample { key: string; path: string; source: string; category: string; label: string; }
-interface Props { path: string; source: string; title: string; documentId: string; examples?: string; practice?: boolean; practiceExamples?: PracticeExample[]; }
-const { path, source, title, documentId, examples = '', practice = false, practiceExamples = [] } = Astro.props;
+interface Props { semanticAssets?: Record<string,string>; path: string; source: string; title: string; documentId: string; examples?: string; practice?: boolean; practiceExamples?: PracticeExample[]; }
+const { semanticAssets = {}, path, source, title, documentId, examples = '', practice = false, practiceExamples = [] } = Astro.props;
 const categories = [...new Set(practiceExamples.map(item => item.category))];
 const prefix = practice ? `practice-${documentId}-` : '';
 const Workspace = practice ? 'section' : 'dialog';
@@ -12,6 +12,7 @@ const language = path.endsWith('.mdx') ? 'MDX' : 'Markdown';
 const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main/${path.split('/').map(encodeURIComponent).join('/')}`;
 ---
 <div class="wiki-editor" data-wiki-editor={!practice ? '' : undefined} data-practice-editor={practice ? '' : undefined} data-editor-id={prefix || documentId} data-source-path={path} data-document-id={documentId} data-pagefind-ignore data-active-view="split">
+  <div hidden data-semantic-assets={JSON.stringify(semanticAssets)} data-reading-ignore></div>
   {examples && <template data-editor-examples={examples}></template>}
   {!practice && <div class="reader-toolbar">
     <span class="reader-caption">Página actual</span>

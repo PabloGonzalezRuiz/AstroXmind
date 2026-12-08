@@ -1,0 +1,20 @@
+{
+  "files": [
+    "src/components/navigation/PageTitle.astro",
+    "src/components/WikiEditor.astro",
+    "src/lib/semantic-editor.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_UNSUPPORTED",
+    "SEM_SOURCE_UNVERIFIED"
+  ],
+  "tests": [
+    "tests/semantic-editor-external.test.mjs"
+  ],
+  "inducedFailure": "Objeto externo ausente o intento de persistencia aún no implementada",
+  "sanitizedResult": "Resolución verificada y operaciones semánticas externas bloqueadas hasta guardado atómico",
+  "limitations": "Prueba de contrato e integridad, no interacción física ni carga remota. MDX legado todavía sin migrar."
+}
