@@ -960,3 +960,6 @@ PR #119 integrada en main `54c7ea64a0dc3a7cc8b93cabd7eee2b72620e6ad`; CI #850 y 
 
 ## VIS-LAYOUT-01 / TT-HEADER-02 · reglas de elaboración
 Conjunciones coordinantes y/o/e/u al final del fragmento precedente cuando separan elementos coordinados: conservar puntuación, orden y capitalización de la fuente y TTS. Mayúscula inicial exclusivamente visual en elementos enumerados; no capitalizar todas las palabras. Tipografía uniforme del contenido legible en ambos perfiles, sin tamaños/grosor/cursivas por mero nivel; permitir énfasis explícito y descriptores no legibles diferenciados. Jerarquía por fondos y bordes. Piloto acotado artículo 56; mantener identificadores y regenerar XMind. Al ocultar árbol desktop liberar desplazamiento y espacio de columna izquierda, preservar ancho funcional TOC; móvil independiente. Pruebas de geometría real pendientes; jsdom no certifica layout. No generalizar ni cerrar TT-06.5.
+
+## VIS-LAYOUT-02
+VIS-LAYOUT-01 FAIL físico tras Pages #630. Starlight 0.36.3 PageSidebar usa --sl-sidebar-width para el contenedor interior del índice; no poner a cero esa variable. Dos botones independientes con persistencia local; índice 192 px; prueba Chromium obligatoria en CI, piloto doc doc-000231 /fuentes/piloto-layout-v2/. No cerrar TT-06.5.

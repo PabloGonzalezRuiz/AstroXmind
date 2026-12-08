@@ -39,6 +39,11 @@ jobs:
       - name: Build site
         id: build
         run: npm run build
+      - name: Chromium responsive geometry
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/layout-chromium.test.mjs
       - name: OBS-GATE — Verify diagnostic evidence
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
