@@ -1026,3 +1026,7 @@ Pablo confirma expresamente desde TCL NXTPAPER 14 los seis criterios del formula
 
 ## TCL-FONT-01 — Apariencia integrada en TreeTable (2026-12-08)
 Por petición del usuario, cada TreeTable monta controles propios dentro del frame (normal, fullscreen nativo y fallback), con único almacén por documento y preferencias locales compartidas; no reconstruir DOM ni detener Eco. Controles no legibles, acceso teclado y tamaño 14–28 con stepper. Chromium comprueba controles dentro de frame, cambios durante lectura PCM sintética, sincronización y persistencia. Pendiente CI, OBS-GATE y aceptación física focalizada; DEVICE-TCL-02 aceptado 6/6 y TT-06.5 abierto.
+
+
+### TCL-FONT-01B — Cobertura explícita de fullscreen
+Se fuerza rechazo de requestFullscreen en una segunda entrada y se comprueba cambio de perfil, tamaño, nodo Eco y continuidad. Se registra modalidad de la primera entrada para no confundir fullscreen nativo con fallback. Pendiente nueva CI. DEVICE-TCL-02 aceptado, TT-06.5 abierto.

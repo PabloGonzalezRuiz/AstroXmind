@@ -167,6 +167,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await tabletPage.evaluate(()=>{window.axFontNode=document.querySelector('[data-tree-reading-active="true"]');});
  await frame.locator('.tree-fullscreen').click();
  await tabletPage.waitForFunction(()=>!!document.fullscreenElement||!!document.querySelector('.tree-table-frame.is-fullscreen'));
+ const fullscreenMode=await tabletPage.evaluate(()=>document.fullscreenElement?'native':'fallback');
  assert.ok(await localProfile.isVisible()&&await localSize.isVisible());
  await localProfile.selectOption('contrast');await localSize.fill('23');await localSize.press('Enter');
  await frame.locator('[data-ax-tree-size-step="1"]').click();
@@ -177,9 +178,24 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await frame.locator('.tree-fullscreen').click();
  await tabletPage.waitForFunction(()=>!document.fullscreenElement&&!document.querySelector('.tree-table-frame.is-fullscreen'));
  assert.equal(await localSize.inputValue(),'24');assert.equal(await dock.getAttribute('data-eco-state'),'reading');
+ // Force fallback separately even when native fullscreen is supported.
+ await tabletPage.evaluate(()=>{const frame=document.querySelector('astro-xmind-tree-table .tree-table-frame');frame.requestFullscreen=()=>Promise.reject(new Error('TCL-FONT-01 forced fallback'));});
+ await frame.locator('.tree-fullscreen').click();
+ await tabletPage.waitForSelector('.tree-table-frame.is-fullscreen');
+ assert.ok(await localProfile.isVisible()&&await localSize.isVisible());
+ await localProfile.selectOption('color');
+ await frame.locator('[data-ax-tree-size-step="-1"]').click();
+ assert.equal(await localSize.inputValue(),'23');
+ assert.equal(await dock.getAttribute('data-eco-state'),'reading');
+ assert.equal(await tabletPage.evaluate(()=>window.axFontNode===document.querySelector('[data-tree-reading-active="true"]')),true);
+ await frame.locator('.tree-fullscreen').click();
+ await tabletPage.waitForFunction(()=>!document.querySelector('.tree-table-frame.is-fullscreen'));
+ assert.equal(await localSize.inputValue(),'23');
+ await localProfile.selectOption('contrast');await localSize.fill('24');await localSize.press('Enter');
+ console.log('[TCL-FONT-01-FALLBACK]',JSON.stringify({insideFrame:true,forcedFallback:true,eco:true}));
  await dock.locator('[data-eco-stop]').click();await tabletPage.reload();
  assert.equal(await localSize.inputValue(),'24');assert.equal(await localProfile.inputValue(),'contrast');
- console.log('[TCL-FONT-01]',JSON.stringify({insideFrame:true,fullscreen:true,shared:synced,persisted:true,eco:true}));
+ console.log('[TCL-FONT-01]',JSON.stringify({insideFrame:true,fullscreenMode,shared:synced,persisted:true,eco:true}));
  console.log('[DEVICE-TCL-02C]',JSON.stringify({syntheticPCM:true,orientation:true,activeNode:true,paused:true,leftPreference:true,rightPreference:true}));
  await tabletPage.close();
 

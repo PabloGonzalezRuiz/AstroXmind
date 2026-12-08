@@ -14,7 +14,7 @@
     "tests/layout-chromium.test.mjs",
     "tests/device-tcl-02.test.mjs"
   ],
-  "inducedFailure": "El contrato rechaza el montaje antiguo fuera del frame; la regresión exige acceso en fullscreen.",
+  "inducedFailure": "El contrato rechaza el montaje antiguo fuera del frame; la regresión exige acceso en fullscreen. Se fuerza rechazo de requestFullscreen para comprobar la alternativa dentro de la ventana.",
   "sanitizedResult": "Pruebas de contrato y Chromium sin datos personales.",
-  "limitations": "Pendiente ejecución; PCM sintético no sustituye prueba física. Fullscreen nativo o fallback según navegador."
+  "limitations": "PCM sintético; Chromium registra modalidad nativa o fallback y fuerza fallback adicional. Aceptación física pendiente."
 }
