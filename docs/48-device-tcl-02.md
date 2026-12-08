@@ -19,3 +19,7 @@ Selector global opt-in en documentos TreeTable, persistencia local del perfil y 
 
 ## DEVICE-TCL-02B — Integración en curso (2026-12-08)
 PR #125: perfil Estudio inicial automático en viewport 600–1100 px salvo selección explícita; orientación sin recarga, panel derecho en horizontal y preferencias persistentes, vertical usa menús móviles cerrados al entrar. Roboto preferente en Android. Regresión Chromium 699×981, 1049×535 y escritorio añadida; CI/OBS-GATE pendientes. No afirmar continuidad de audio físico ni posición exacta hasta pruebas específicas. TT-06.5 abierto.
+
+
+## DEVICE-TCL-02C — Regresión Eco durante rotación
+Añadida prueba Chromium con worker simulado y PCM sintético de 30 s, controlador Eco y WebAudio reales. Verifica identidad de tabla, dock y celda activa, reproducción/pausa, velocidad y preferencias de ambos paneles. No acredita síntesis DaveFX ni posición geométrica exacta. Pendiente ejecución CI; no cerrar TT-06.5.
