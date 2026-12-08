@@ -72,7 +72,7 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  await tabletPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/');
  await tabletPage.waitForSelector('html[data-ax-tablet-portrait]');
  await tabletPage.waitForSelector('astro-xmind-tree-table[data-ready="true"]');
- const profile=tabletPage.locator('[data-ax-tree-appearance]'), size=tabletPage.locator('[data-ax-tree-size]');
+ const profile=tabletPage.locator('select[data-ax-tree-appearance]'), size=tabletPage.locator('[data-ax-tree-size]');
  await profile.selectOption('contrast');await size.fill('20');await size.dispatchEvent('change');
  assert.equal(await tabletPage.locator('html').getAttribute('data-ax-tree-appearance'),'contrast');
  await tabletPage.evaluate(()=>{window.axOriginalTable=document.querySelector('astro-xmind-tree-table');window.axOriginalState=window.axOriginalTable.captureReadingState();});
