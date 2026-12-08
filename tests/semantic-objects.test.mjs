@@ -55,3 +55,19 @@ test('SEM-BATCH-PLAN-01 scopes, protects approvals and detects conflicts without
  assert.equal(JSON.stringify(objects),original);
  assert.equal(p.mode,'plan-only');
 });
+
+import {readSemanticInventory,planPublishedSemanticBatch} from '../scripts/semantic-inventory.mjs';
+test('SEM-BATCH-CATALOG-02 reads published identity and exact explicit source without inventing scope',async()=>{
+ const root=process.cwd(),inventory=await readSemanticInventory(root);
+ const id='Constitucion1978.TituloIII.CapituloI.Articulo069';
+ const item=inventory.objects.find(o=>o.document===id);
+ assert.ok(item);assert.equal(item.id,'Constitucion1978.Articulo069:estudio');
+ assert.equal(item.sourceHash,item.currentSourceHash);
+ assert.equal(item.inventoryConflict,null);
+ assert.ok(item.branchIds.includes('Constitucion1978.TituloIII.CapituloI'));
+ assert.equal(item.law,undefined);assert.equal(item.convocation,undefined);
+ const plan=await planPublishedSemanticBatch(root,{scope:'document',target:id});
+ assert.equal(plan.candidates[0].id,item.id);
+ assert.equal(plan.candidates[0].revision,item.revision);
+ assert.equal(plan.candidates[0].source,undefined);
+});

@@ -10,16 +10,17 @@ export function planSemanticBatch(objects,{scope='catalog',target,states=reviewS
  for(const o of objects)if(nonempty(o?.id))counts.set(o.id,(counts.get(o.id)||0)+1);
  const candidates=[],excluded=[],conflicts=[];
  for(const o of objects){
-  if(scope!=='catalog'&&o?.[scope]!==target)continue;
+  if(scope!=='catalog'&&o?.[scope]!==target&&!o?.[scope+'Ids']?.includes(target))continue;
   const id=nonempty(o?.id)?o.id:null;
   if(!id||counts.get(id)!==1){conflicts.push({id,reason:id?'duplicate-id':'missing-id'});continue;}
+  if(o.inventoryConflict){conflicts.push({id,reason:o.inventoryConflict});continue;}
   if(!reviewStates.includes(o.review)){conflicts.push({id,reason:'invalid-state'});continue;}
   if(o.review==='validated'&&!includeValidated){excluded.push({id,reason:'protected'});continue;}
   if(!states.includes(o.review)){excluded.push({id,reason:'state-filter'});continue;}
   if(!nonempty(o.document)||!Number.isInteger(o.revision)||o.revision<0||!hash(o.sourceHash)||!hash(o.currentSourceHash)||!hash(o.bodyHash)){conflicts.push({id,reason:'invalid-snapshot'});continue;}
   if(o.sourceHash!==o.currentSourceHash){conflicts.push({id,reason:'source-changed'});continue;}
   if(!Object.hasOwn(agents,o.agent)||!Object.hasOwn(representations,o.representation)||!representations[o.representation].agents.includes(o.agent)){conflicts.push({id,reason:'unsupported-agent'});continue;}
-  candidates.push({id,document:o.document,revision:o.revision,sourceHash:o.sourceHash,bodyHash:o.bodyHash,review:o.review,agent:o.agent,agentVersion:agents[o.agent].version,representation:o.representation,requiresExplicitApproval:o.review==='validated'});
+  candidates.push({id,document:o.document,revision:o.revision,sourceHash:o.sourceHash,bodyHash:o.bodyHash,review:o.review,agent:o.agent,agentVersion:agents[o.agent].version,previousAgentVersion:o.agentVersion??null,representation:o.representation,requiresExplicitApproval:o.review==='validated'});
  }
  return {schema:1,mode:'plan-only',scope,target:scope==='catalog'?null:target,candidates,excluded,conflicts};
 }
