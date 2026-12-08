@@ -25,5 +25,18 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  console.log('[VIS-LAYOUT-02]',JSON.stringify({width,mode,both,right,neither,left}));
  }
  await page.setViewportSize({width:390,height:844});await page.reload();assert.equal(await page.locator('[data-desktop-tree-toggle]').isVisible(),false);assert.equal(await page.locator('[data-desktop-toc-toggle]').isVisible(),false);
+ for(const width of [320,390,430])for(const mode of ['normal','study']){
+ await page.setViewportSize({width,height:844});await page.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/?mode='+mode);
+ const toc=page.locator('[data-ax-mobile-toc]'),summary=toc.locator('summary'),tree=page.locator('starlight-menu-button'),header=page.locator('[data-header-menu]');
+ await summary.click();assert.equal(await toc.getAttribute('open'),'');
+ assert.ok(await toc.locator('a').first().isVisible());
+ const bounds=await toc.locator('.ax-mobile-dropdown').boundingBox();assert.ok(bounds.width<=width&&bounds.x>=0);
+ await tree.locator('button').click();assert.equal(await toc.getAttribute('open'),null);assert.equal(await tree.getAttribute('aria-expanded'),'true');
+ await tree.locator('button').click();await header.locator('summary').click();assert.equal(await header.getAttribute('open'),'');
+ await summary.click();assert.equal(await header.getAttribute('open'),null);assert.equal(await toc.getAttribute('open'),'');
+ await page.keyboard.press('Escape');assert.equal(await toc.getAttribute('open'),null);
+ await summary.click();await toc.locator('a').first().click();assert.equal(await toc.getAttribute('open'),null);
+ console.log('[VIS-LAYOUT-03]',JSON.stringify({width,mode,overlayWidth:bounds.width,exclusive:true}));
+ }
  }finally{await browser?.close();server.kill();}
 });

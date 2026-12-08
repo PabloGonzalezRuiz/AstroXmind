@@ -1,0 +1,20 @@
+{
+  "files": [
+    "src/components/navigation/MobileTableOfContents.astro",
+    "src/lib/mobile-index-menus.mjs",
+    "src/components/navigation/SiteTitle.astro"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs",
+    "tests/layout-chromium.test.mjs"
+  ],
+  "inducedFailure": "Índice móvil ausente, coexistencia de menús y desbordamiento de panel superpuesto.",
+  "sanitizedResult": "Pruebas unitarias y Chromium incorporadas; ejecución pendiente.",
+  "limitations": "Chromium no sustituye aceptación física Safari iPhone; escritorio conserva regresión previa."
+}

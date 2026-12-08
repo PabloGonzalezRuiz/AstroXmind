@@ -839,3 +839,9 @@ test('VIS-LAYOUT-02 independent persisted desktop panel state',()=>{
  cleanup=installDesktopTreeToggle(d);assert.equal(a.getAttribute('aria-expanded'),'false');assert.equal(b.getAttribute('aria-expanded'),'false');a.click();assert.equal(b.getAttribute('aria-expanded'),'false');cleanup();
  }finally{dom.window.close();}
 });
+
+import {installMobileIndexMenus} from '../src/lib/mobile-index-menus.mjs';
+test('VIS-LAYOUT-03 mobile index menus are independent and mutually exclusive',()=>{
+ const dom=new JSDOM('<details data-header-menu open><summary>Menu</summary></details><nav data-ax-mobile-index><details data-ax-mobile-menu data-source-tree open><summary>Norma</summary></details><details data-ax-mobile-menu data-ax-mobile-toc><summary>En esta página</summary><a href="#x">X</a></details></nav>');
+ try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});const clean=installMobileIndexMenus(d);const toc=d.querySelector('[data-ax-mobile-toc]');toc.querySelector('summary').click();assert.equal(d.querySelector('[data-source-tree]').open,false);assert.equal(d.querySelector('[data-header-menu]').open,false);toc.open=true;d.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape'}));assert.equal(toc.open,false);clean();}finally{dom.window.close();}
+});
