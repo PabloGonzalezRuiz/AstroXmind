@@ -27,6 +27,7 @@ test('ECO-FIXTURE-01: compiled mixed bank has exact reading order, identity and 
   assert.deepEqual(mixedReadingPlan(root,rng).map(s=>s.text),expected.slice(1,-2));
   assert.deepEqual(ecoTargetIdentity(root,first),{id:'Fuentes.BancoEco#ref-xm-eco-banco-a',persistent:true});
   assert.equal(ecoTargetIdentity(root,second).persistent,false);
+  const stable=ecoTargetIdentity(root,first);first.setAttribute('data-tree-profile','classic');assert.deepEqual(ecoTargetIdentity(root,first),stable);first.setAttribute('data-tree-profile','study');
   const copy=first.cloneNode(true);root.append(copy);
   assert.equal(ecoTargetIdentity(root,first).persistent,false);assert.notEqual(ecoTargetIdentity(root,first).id,ecoTargetIdentity(root,copy).id);copy.remove();
   const diag=installDiagnostics(window),spoken=[];
