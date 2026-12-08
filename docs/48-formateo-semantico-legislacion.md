@@ -9,3 +9,6 @@ Catálogo de objetos por ID y destino de navegación, fuente/hash, agente/versio
 
 
 SEM-OBJ-03: acceso publicado limitado a documento de una tabla sin ambigüedad, apertura editor con comprobación literal de revisión; estado visible. Preview retira comentario antes de render y conserva offsets. Guardado verifica hash fuente/cuerpo y protección de aprobaciones. Gate ignora sólo comentario MDX semántico exacto dentro de TreeTable, verifica registros y no exime cambios de importación/estructura. Restauración de validada bloqueada hasta reapertura explícita. Creación de nueva etiqueta desde prosa requiere vía de publicación con evidencia; pendiente. No afirmar prueba física.
+
+
+SEM-VIS-01 (2026-12-08): aceptación física inicial FAIL de claridad/visualización TCL y PC. El usuario solicita cambio directo de Markdown (anidamientos, numeración, efectos), no flujo preparar/aplicar ni comparar código como interfaz principal. Reutilizar plantilla jerárquica literal VIS-LAYOUT-02 de Art56 (sin copiar IDs ajenos), validar lectura y numeración. Transformar muestra resultado real inmediatamente en editor sin guardar; deshacer y revisión explícita. Agente local 0.2.0 sigue limitado; para otras fuentes no afirmar estructuración semántica general. No tocar Aurora, AI-INBOX/TT-06.5 abiertos aplazados.

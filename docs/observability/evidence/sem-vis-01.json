@@ -1,0 +1,22 @@
+{
+  "files": [
+    "src/lib/semantic-core.mjs",
+    "src/lib/semantic-editor.mjs",
+    "src/components/WikiEditor.astro",
+    "scripts/obs-gate.mjs"
+  ],
+  "phases": [
+    "editor.preview"
+  ],
+  "codes": [
+    "SEM_STALE",
+    "SEM_UNSUPPORTED",
+    "SEM_PROTECTED"
+  ],
+  "tests": [
+    "tests/semantic-objects.test.mjs"
+  ],
+  "inducedFailure": "Intento de retransformación protegida o fuente no admitida.",
+  "sanitizedResult": "Pruebas verifican literal y estructura sin datos personales ni credenciales.",
+  "limitations": "Piloto curado Art56; aceptación visual física TCL y otras fuentes pendientes."
+}

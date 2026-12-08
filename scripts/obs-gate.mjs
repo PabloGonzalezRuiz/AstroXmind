@@ -14,7 +14,7 @@ const testPath = p => /^tests\/[a-zA-Z0-9_.-]+\.test\.mjs$/.test(p);
 // structure, not commit messages, author names or the file extension alone.
 export function editorialChange(path, before, after) {
   if (!/^src\/content\/docs\/.+\.mdx$/.test(path) || typeof before !== 'string' || typeof after !== 'string') return false;
-  function signature(source) {
+  function signature(source, normalizeSemanticNumbering=false) {
     const normalized=source.replace(/\r\n/g,'\n');
     const fm=normalized.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
     if (!fm) throw Error('Missing frontmatter');
@@ -33,7 +33,10 @@ export function editorialChange(path, before, after) {
         // Other components (including their slots) are compared in full.
         const attrs=node.attributes??[];
         if(node.name!=='TreeTable'||attrs.some(a=>a.type!=='mdxJsxAttribute'||typeof a.value!=='string')) {executable.push(['component',context,clean(node)]);return;}
-        executable.push(['open',context,node.type,node.name,clean(attrs)]);
+        const hasSemantic=(node.children??[]).some(c=>c.type==='mdxFlowExpression'&&/^\/\* ax-semantic:([^\s]+) \*\/$/.test(c.value));
+        // Numbering is an inert presentation property. Only allow the pilot
+        // transition none → siblings when the resulting object carries a verified record.
+        executable.push(['open',context,node.type,node.name,clean(attrs.map(a=>normalizeSemanticNumbering&&a.name==='numbering'&&hasSemantic&&a.value==='siblings'?{...a,value:'none'}:a))]);
         for(const child of node.children??[])visit(child,[...context,node.type,node.name]);
         executable.push(['close',node.name]);
         return;
@@ -43,7 +46,7 @@ export function editorialChange(path, before, after) {
     visit(ast);
     return JSON.stringify([metadata,executable]);
   }
-  try{return signature(before)===signature(after);}catch{return false;}
+  try{return signature(before)===signature(after)||signature(before)===signature(after,true);}catch{return false;}
 }
 export function validateGate(changed, read, exists, readBefore = ()=>undefined) {
   const required=changed.filter(p=>functional(p)&&!(exists(p)&&p.endsWith('.mdx')&&editorialChange(p,readBefore(p),read(p)))), errors=[], covered=new Set(), tests=new Set();

@@ -13,7 +13,7 @@ export function installSemanticEditor(root,input,preview,history){
  const doc=root.ownerDocument,win=doc.defaultView,panel=root.querySelector('[data-semantic-panel]');
  if(!panel)return;
  const q=s=>panel.querySelector('[data-semantic-'+s+']'),status=q('status'),apply=q('apply');
- let target=null,plan=null;
+ let target=null,plan=null,lastApplied=false;
  const parts=()=>splitEditorMdx(input.value,root.dataset.sourcePath).parts.filter(p=>p.tree&&!p.unclosed);
  function error(e){reportFailure(win,'editor.preview',e,'expected');status.textContent='Operación no aplicada: '+e.message;apply.disabled=true;plan=null;}
  function open(part=null){
@@ -26,7 +26,8 @@ export function installSemanticEditor(root,input,preview,history){
    target={snapshot:input.value,part,start,end,item};
    q('review').value=item?.record?.review==='raw'?'draft':item?.record?.review??'review';
    status.textContent=item?.record?'Revisión '+item.record.revision+' · '+item.record.review+' · '+updateStatus(item.record,item.record.sourceHash):part?'Tabla existente: requiere fuente literal identificada.':'Selecciona un párrafo completo de Markdown.';
-   q('comparison').textContent=item?.body??input.value.slice(start,end);
+   q('comparison').textContent=item?.record?'ORIGINAL\n'+item.record.source+'\n\nELABORACIÓN ANTERIOR\n'+(item.record.history.at(-1)?.body??''):(item?.body??input.value.slice(start,end));
+   q('mark').disabled=!item?.record;q('restore').disabled=!item?.record;q('undo').disabled=!lastApplied;
   }catch(e){target=null;error(e);}
  }
  function fresh(){if(!target||target.snapshot!==input.value||input.readOnly)throw Error('SEM_STALE');return target;}
@@ -41,11 +42,12 @@ export function installSemanticEditor(root,input,preview,history){
  }
  function wrap(t,r,b){
   const tag=t.part?.opening.match(/^<([A-Z]\w*)/)?.[1]??catalogComponentAliases(input.value,root.dataset.sourcePath)[0]??'TreeTable';
-  const opening=t.part?.opening??'<'+tag+' numbering="siblings" collapsible="true" enumerationCase="capitalize">';
+  const opening=(t.part?.opening?.replace(/\bnumbering="none"/,'numbering="siblings"'))??'<'+tag+' numbering="siblings" collapsible="true" enumerationCase="capitalize">';
   return opening+'\n\n'+writeBody(r,b)+'\n\n</'+tag+'>';
  }
  function commit(p){if(!history.apply(p))throw Error('SEM_STALE');panel.hidden=true;target=null;plan=null;}
  root.querySelector('[data-semantic-open]')?.addEventListener('click',()=>open());
+ q('undo').addEventListener('click',()=>{if(history.undo()){lastApplied=false;panel.hidden=true;target=null;plan=null;}else error(Error('SEM_STALE'));});
  q('close').addEventListener('click',()=>{panel.hidden=true;target=null;plan=null;});
  q('generate').addEventListener('click',async()=>{try{
   const t=fresh(),old=t.item?.record;
@@ -59,10 +61,10 @@ export function installSemanticEditor(root,input,preview,history){
    source=input.value.slice(t.start,t.end);
   }
   const r=await propose({source,record:old,previous:t.item?.body??'',id:root.dataset.documentId+':'+win.crypto.randomUUID(),agent:q('agent').value,authorized:old?.review==='validated'});
-  r.record.sourceKind=old?.sourceKind??(t.part?'legal':'selection');fresh();plan=transaction(t,wrap(t,r.record,r.body));q('comparison').textContent='ORIGINAL\n'+source+'\n\nANTERIOR\n'+(t.item?.body??'')+'\n\nPROPUESTA\n'+r.body;panel.querySelector('details').open=true;apply.disabled=false;status.textContent='Propuesta local preparada. No se ha guardado.';
+  r.record.sourceKind=old?.sourceKind??(t.part?'legal':'selection');fresh();plan=transaction(t,wrap(t,r.record,r.body));if(!history.apply(plan))throw Error('SEM_STALE');lastApplied=true;const next=parts().find(p=>extractPart(input.value,p).record?.id===r.record.id);if(!next)throw Error('SEM_STALE');root.querySelector('[data-editor-view="result"]')?.click();open(next);panel.querySelector('details').open=false;status.textContent='Transformación aplicada a la vista previa. Revisa la tabla. No se ha guardado.';
  }catch(e){error(e);}});
  apply.addEventListener('click',()=>{try{fresh();if(!plan)throw Error('SEM_STALE');commit(plan);}catch(e){error(e);}});
- q('mark').addEventListener('click',async()=>{try{const t=fresh();if(!t.item?.record)throw Error('SEM_SOURCE_UNVERIFIED');if(t.item.record.review==='validated'&&!win.confirm('¿Reabrir o actualizar la revisión aprobada?'))return;const r=await review(t.item.record,t.item.body,q('review').value);fresh();commit(transaction(t,wrap(t,r,t.item.body)));}catch(e){error(e);}});
+ q('mark').addEventListener('click',async()=>{try{const t=fresh();if(!t.item?.record)throw Error('SEM_SOURCE_UNVERIFIED');if(t.item.record.review==='validated'&&!win.confirm('¿Reabrir o actualizar la revisión aprobada?'))return;const r=await review(t.item.record,t.item.body,q('review').value);fresh();const p=transaction(t,wrap(t,r,t.item.body));if(!history.apply(p))throw Error('SEM_STALE');lastApplied=true;open(parts().find(p=>extractPart(input.value,p).record?.id===r.id));status.textContent='Revisión registrada en el borrador. Pulsa Guardar solo si estás conforme.';}catch(e){error(e);}});
  q('restore').addEventListener('click',()=>{try{const t=fresh();if(!t.item?.record)throw Error('SEM_SOURCE_UNVERIFIED');if(t.item.record.review==='validated')throw Error('SEM_PROTECTED');if(!win.confirm('¿Restaurar Markdown original? El historial publicado permanece en Git y puedes deshacer antes de guardar.'))return;commit(transaction(t,t.item.record.source));}catch(e){error(e);}});
  // The preview uses exact source offsets, not title matching. No TT05 edits.
  const labels={raw:'Sin elaborar',draft:'Pendiente de revisión',review:'En revisión',validated:'Validado',rejected:'Rechazado'};
