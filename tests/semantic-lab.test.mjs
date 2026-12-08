@@ -41,3 +41,14 @@ test('SEM-HEADER-01 requires a unique unreadable sibling header without changing
  assert.equal((await inspectProposal(f.source,f.proposal.replace('readable=false','readable=true'),f.provenance)).header,false);
  assert.equal((await inspectProposal(f.source,f.proposal.split('\n').map((l,i)=>i?'  '+l:l).join('\n'),f.provenance)).header,false);
 });
+
+import {reviewSources} from '../scripts/semantic-review-sources.mjs';
+test('SEM-REVIEW-CATALOG-01 lists only published raw constitutional articles',async()=>{
+ const entries=await reviewSources(process.cwd());
+ const a=entries.find(x=>x.provenance.title==='Artículo 70');
+ const b=entries.find(x=>x.provenance.title==='Artículo 71');
+ assert.ok(a&&b);assert.notEqual(a.source,b.source);assert.notEqual(a.provenance.sourceHash,b.provenance.sourceHash);
+ assert.equal(entries.some(x=>x.provenance.title==='Artículo 69'),false);
+ assert.equal(entries.some(x=>x.provenance.title==='Artículo 56'),false);
+ assert.equal(new Set(entries.map(x=>x.provenance.document)).size,entries.length);
+});
