@@ -1,6 +1,5 @@
 {
   "files": [
-    "tests/layout-chromium.test.mjs",
     "src/lib/wiki-editor.mjs",
     "examples/astro-component-lab/src/components/tree-table-client.ts",
     "examples/astro-component-lab/src/components/eco-reading.mjs"
