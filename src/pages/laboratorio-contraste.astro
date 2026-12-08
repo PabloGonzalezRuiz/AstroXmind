@@ -1,0 +1,19 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import config from '../../config/profiles/device-tcl.json';
+const profile=config.profiles.contrast;
+---
+<StarlightPage frontmatter={{title:'DEVICE-TCL-02 · Banco de alto contraste',template:'splash',pagefind:false,editUrl:false}}>
+<section class="contrast-bank" aria-label="Paleta candidata">
+<p>Prueba esta escala en color y tinta, en horizontal y vertical. Este banco no modifica aún las tablas de producción.</p>
+{profile.levels.map((background,index)=><div class="sample" style={{background,color:profile.foreground,marginInlineStart:`${index*0.25}rem`}}><strong>Nivel {index}</strong> · Texto de estudio y jerarquía <span class="number">{index+1}</span></div>)}
+<div class="sample active" style={{background:profile.levels[3],color:profile.foreground}}>▶ Fragmento en lectura · contorno visible</div>
+<p>Comprueba que todos los niveles se distinguen sin color y que el texto sigue siendo legible.</p>
+</section>
+</StarlightPage>
+<style>
+.contrast-bank{max-width:50rem;margin:auto;min-width:0}
+.sample{padding:.8rem;border:1px solid #aaa;overflow-wrap:normal;line-height:1.5}
+.number{display:inline-block;border:1px solid currentColor;padding-inline:.35rem;font-weight:bold}
+.active{outline:3px solid #fff;outline-offset:-4px;margin-block:.75rem}
+</style>
