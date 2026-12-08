@@ -1,0 +1,20 @@
+{
+  "files": [
+    "examples/astro-component-lab/src/components/tree-appearance.mjs",
+    "examples/astro-component-lab/src/components/tree-table-client.ts",
+    "examples/astro-component-lab/src/components/tree-table.css"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/layout-chromium.test.mjs",
+    "tests/device-tcl-02.test.mjs"
+  ],
+  "inducedFailure": "El contrato rechaza el montaje antiguo fuera del frame; la regresión exige acceso en fullscreen. Se fuerza rechazo de requestFullscreen para comprobar la alternativa dentro de la ventana. CI Wiki #924 reproduce una aserción estática obsoleta al migrar state a store.state; se conserva el contrato de límites 14–28. CI #895: page header intercepts actual exit button click during forced fallback. Suppress page chrome while fallback active and verify restoration after exit.",
+  "sanitizedResult": "Pruebas de contrato y Chromium sin datos personales.",
+  "limitations": "PCM sintético; Chromium registra modalidad nativa o fallback y fuerza fallback adicional. Aceptación física pendiente."
+}

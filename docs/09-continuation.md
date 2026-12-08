@@ -1022,3 +1022,19 @@ PR #126 fusionada en `41d3e060fd33d6e7ed2a5474c6683f461beff2c0`, head validado `
 
 ## DEVICE-TCL-02 — Aceptación física agrupada (2026-12-08)
 Pablo confirma expresamente desde TCL NXTPAPER 14 los seis criterios del formulario CHAIN-01: 01 Alto contraste OK; 02 XMind Color OK; 03 Tipografía OK; 04 Vertical OK; 05 Horizontal OK; 06 Lectura Eco OK. 6/6 OK, 0 FAIL, sin observaciones. Se da por aceptado DEVICE-TCL-02 en el alcance del formulario enviado; el resultado horizontal sustituye el FAIL anterior declarado. Última publicación funcional registrada: PR #126, Pages #642; el formulario utilizado no identifica explícitamente el número de despliegue ni certifica individualmente los botones −/+ (03 comprueba tamaño y persistencia), por lo que no atribuir evidencia específica adicional sin confirmación. No repetir los seis criterios aceptados. TT-06.5 permanece ABIERTO. Mantener pendientes independientes (incluida aceptación de exportación nativa XMind y VIS-LAYOUT-03 si aún no consta cierre), sin generalizar resultados a otras plataformas ni a todo el corpus.
+
+
+## TCL-FONT-01 — Apariencia integrada en TreeTable (2026-12-08)
+Por petición del usuario, cada TreeTable monta controles propios dentro del frame (normal, fullscreen nativo y fallback), con único almacén por documento y preferencias locales compartidas; no reconstruir DOM ni detener Eco. Controles no legibles, acceso teclado y tamaño 14–28 con stepper. Chromium comprueba controles dentro de frame, cambios durante lectura PCM sintética, sincronización y persistencia. Pendiente CI, OBS-GATE y aceptación física focalizada; DEVICE-TCL-02 aceptado 6/6 y TT-06.5 abierto.
+
+
+### TCL-FONT-01B — Cobertura explícita de fullscreen
+Se fuerza rechazo de requestFullscreen en una segunda entrada y se comprueba cambio de perfil, tamaño, nodo Eco y continuidad. Se registra modalidad de la primera entrada para no confundir fullscreen nativo con fallback. Pendiente nueva CI. DEVICE-TCL-02 aceptado, TT-06.5 abierto.
+
+
+### TCL-FONT-01D — Corrección OBS-GATE
+Wiki Build #924 compilación OK, OBS-GATE FAIL por aserción estática del stepper anterior: state.size ahora store.state.size. Se actualiza la aserción sin relajar límites. CI #894 aún no completada; logs parciales no disponibles (404). Pendiente nueva validación y publicación.
+
+
+### TCL-FONT-01F — Corrección de superposición fallback
+CI #895 llega a salida del fullscreen alternativo y falla por cabecera de página interceptando el botón. Se oculta chrome de página exclusivamente mientras el fallback está activo, sin mover DOM ni modificar sesión Eco, y se verifica restauración después de salida. Pendiente nueva CI/OBS-GATE. DEVICE-TCL-02 aceptado; TT-06.5 abierto.

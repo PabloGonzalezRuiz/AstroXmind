@@ -16,9 +16,10 @@ class AstroXmindTreeTable extends HTMLElement {
   private readingCleanup?: () => void;
   disconnectedCallback() { this.readingCleanup?.(); this.floatingCleanup?.(); }
   connectedCallback() {
-    if (this.dataset.ready) { this.floatingReconnect?.(); return; }
+    if (this.dataset.ready) { installTreeAppearance(this); this.floatingReconnect?.(); return; }
     this.dataset.ready = 'true';
     const frame = this.querySelector<HTMLElement>('.tree-table-frame')!;
+    installTreeAppearance(this);
     const fullscreenButton = this.querySelector<HTMLButtonElement>('.tree-fullscreen')!;
     let previousOverflow = '';
     let previousFocus: HTMLElement | null = null;
@@ -67,7 +68,7 @@ class AstroXmindTreeTable extends HTMLElement {
       if (!frame.classList.contains('is-fullscreen')) return;
       if (event.key === 'Escape') { event.preventDefault(); exitFallback(); }
       if (event.key === 'Tab') {
-        const focusable = Array.from(frame.querySelectorAll<HTMLElement>('button:not([hidden]), a[href], [tabindex="0"]'))
+        const focusable = Array.from(frame.querySelectorAll<HTMLElement>('button:not([hidden]):not(:disabled), select:not(:disabled), input:not(:disabled), a[href], [tabindex="0"]'))
           .filter(element => !element.closest('[hidden]'));
         const first = focusable[0], last = focusable.at(-1);
         if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
@@ -362,4 +363,4 @@ class AstroXmindTreeTable extends HTMLElement {
 applyPageModeTemplates(document);
 if (!customElements.get('astro-xmind-tree-table')) customElements.define('astro-xmind-tree-table', AstroXmindTreeTable);
 
-installTreeAppearance(document);
+
