@@ -1,4 +1,8 @@
 # 48 — Formateo semántico legislativo
+
+## Checkpoint operativo actual — 2026-12-08
+Leer primero [auditoría integral y cola vigente](audits/2026-12-08-integral-checkpoint.md). PR #138 y #139 siguen abiertas con CI verde; SEM-STORAGE-01.7 es el camino crítico funcional, DEV-CI-01 la mejora de infraestructura pendiente. Los apartados históricos de prioridad que siguen no son órdenes simultáneas; conservar sus contratos y evidencias. No modificar Aurora, no cerrar TT-06.5 ni SEM-PERSIST-01 sin evidencia. OBS-GATE obligatorio.
+
 SEM-OBJ / SEM-EDITOR / SEM-REVIEW / SEM-BATCH. Prioridad CIRCUITO-TCL.
 ## Prompt del agente AI.SEM
 Recibe texto literal de legislación y procedencia verificable. No inventes, resumas, omitas, sustituyas términos ni alteres puntuación. Divide por dependencias semánticas: sujeto, predicado, complementos compartidos, coordinaciones copulativas/disyuntivas, condiciones y excepciones. Conserva conjunción al final de rama cuando el patrón de Pablo lo avale; no cortes expresiones indivisibles. Anida complementos comunes, identifica números originales frente a editoriales, usa mayúsculas de presentación sin cambiar literal, descriptores no legibles, cabecera hermana. Reconstruye y compara original exacto antes de proponer. Si hay duda, señala revisión; no inventes estructura ni apruebes. Devuelve IR y proyección TreeTable. Conserva identidad, hash y versión.

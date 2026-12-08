@@ -1,5 +1,9 @@
 # OBS-01 — Observabilidad transversal
 
+## Checkpoint operativo actual — 2026-12-08
+Leer primero [auditoría integral y cola vigente](audits/2026-12-08-integral-checkpoint.md). PR #138 y #139 siguen abiertas con CI verde; SEM-STORAGE-01.7 es el camino crítico funcional, DEV-CI-01 la mejora de infraestructura pendiente. Los apartados históricos de prioridad que siguen no son órdenes simultáneas; conservar sus contratos y evidencias. No modificar Aurora, no cerrar TT-06.5 ni SEM-PERSIST-01 sin evidencia. OBS-GATE obligatorio.
+
+
 ## Objetivo y contrato
 
 Toda fase presente o futura debe producir información interpretable para localizar incidencias sin pedir F12. El informe local no es una copia de la consola. Tiene versión de esquema 1, revisión de AstroXmind, revisión fijada del núcleo TS, superficie registrada, familia de navegador/sistema y hasta 100 eventos recientes. Cada evento contiene fase de catálogo, resultado (`start`, `ok`, `error`, `warning`), tiempo relativo redondeado a 100 ms y, en fallos, código y clase permitidos. En TT-05 cada operación recibe un contador efímero por página; sus fases comparten ese contador. No es un ID de usuario ni persiste al recargar.
