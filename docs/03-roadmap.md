@@ -1,3 +1,9 @@
+## SEM-PMD-STRUCT-01 — P0, contrato confirmado por Pablo
+
+P0 SEM-PMD-STRUCT-01: Artículo, apartados originales y bloques descriptivos son nodos hermanos de primer nivel. Artículo N es legible y tiene un hijo descriptor temático no legible. Cada apartado original es un nodo exclusivamente numérico con un hijo descriptor temático obligatorio; no mezclar número y descripción. Cada bloque descriptor hermano contiene sus ramas de literal. Todos los textos editoriales descriptivos usan role=descriptor, readable=false, mayúsculas y fondo blanco; no forman parte del literal. Numeración original preservada y legible; editorial no legible en enumeraciones semánticas. Mayúsculas iniciales de presentación sin modificar el literal reconstruido. Admitir nodo exclusivamente numérico solo con hijo descriptor válido; rechazar nodos vacíos sin esa excepción. Separar lectura de comparación literal: Artículo N legible pero cabecera editorial excluida del cotejo. Validar parser, render, TTS, numeración, reconstrucción y reversibilidad antes de publicar. Art76 es fixture prioritario.
+
+Sustituye las reglas incompatibles de SEM-PROMPT-NODE-01 y cabecera sin hijos. No fusionar PR #153 hasta adaptar motor y regresiones. Parser aún pendiente.
+
 ## LEG-HEADER-01 — cierre técnico 2026-12-09
 
 100 artículos normalizados; PR #151 fusionada en 770df3057cc1925daed7ff3aa40bd1ba5d611b8a. CI #967, Wiki #997 y Pages #669 SUCCESS. Artefacto 16259971355, SHA256 750f1739bb4438114877da63d2926f543c157d0134c334d08dbd0eff6a0a79f2 verificado en logs de Wiki y Pages. Aceptación física pendiente; no repetir auditoría. Siguiente: SEM-REVIEW-CATALOG-01 tras aceptación; TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta. OBS diagnóstico no bloqueante.
