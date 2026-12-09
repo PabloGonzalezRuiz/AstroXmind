@@ -65,7 +65,7 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
     const change={id:binding.id};
     if(oldHtml!==newHtml){
       if(/<[^>]+>/.test(newHtml.replace(/<br\s*\/?>/gi,''))||/<[^>]+>/.test(oldHtml.replace(/<br\s*\/?>/gi,'')))throw Error('TT05_ASTRO_RICH_TITLE');
-      change.title=newHtml.split(/<br\s*\/?>/gi).map(fragment=>parse(fragment).text).join('\n');
+      change.title=newHtml.split(/<br\s*\/?>\r?\n?/gi).map(fragment=>parse(fragment).text).join('\n');
     }
     if(cell.numberingOrigin!==base.numberingOrigin)change.original=cell.numberingOrigin==='original';
     if(Object.keys(change).length>1)edits.push(change);
