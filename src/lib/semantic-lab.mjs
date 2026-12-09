@@ -5,7 +5,8 @@ import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../
 import {reportFailure} from './diagnostics.mjs';
 export function renderLab(pmd,source){
  const rows=buildTreeTableRows(micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
- const literal=treeReadingSegments(rows).map(s=>s.text).join(' ');
+ const editorialHeader=rows.flat().find(cell=>cell.parent===''&&cell.role==='heading'&&/^<strong>Artículo \d+<\/strong>$/u.test(cell.labelHtml));
+ const literal=treeReadingSegments(rows).filter(s=>s.key!==editorialHeader?.key).map(s=>s.text).join(' ');
  const normalize=s=>s.replace(/\s+/g,' ').trim();
  return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:normalize(literal)===normalize(source)};
 }
