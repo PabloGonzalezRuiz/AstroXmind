@@ -71,3 +71,9 @@ test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
  }
  });
 import {hashText} from '../src/lib/semantic-core.mjs';
+
+test('TT-WRAP-01 nested explicit breaks preserve literal and visual cell',()=>{
+ const pmd='- El [numbering=none]\n  - Congreso<br />y Senado [numbering=none]\n  - conjuntamente [numbering=none]';
+ const r=renderLab(pmd,'El Congreso y Senado conjuntamente');
+ assert.ok(r.faithful);assert.match(r.html,/Congreso\s*<br\s*\/?\s*>\s*y/);
+});
