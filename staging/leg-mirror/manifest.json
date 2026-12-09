@@ -153,5 +153,50 @@
     "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1160-articulo-100.md",
     "blob": "933a3c7ee33b76e0e477d9e9edf1a26283c879f0",
     "pmd": "- **Artículo 100** [role=heading; readable=true; numbering=none]\n  - **NOMBRAMIENTO Y SEPARACIÓN DEL GOBIERNO** [role=descriptor; readable=false; numbering=none]\n- Los demás miembros del Gobierno serán nombrados y separados por el Rey, [numbering=none]\n- a propuesta de su Presidente. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1170-articulo-101.md",
+    "blob": "6f76d53aff650814a1aff3f449518575798f3bf2",
+    "pmd": "- **Artículo 101** [role=heading; readable=true; numbering=none]\n  - **CESE DEL GOBIERNO** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - El Gobierno cesa [numbering=none]\n    - tras la celebración de elecciones generales, [numbering=arabic; numberingOrigin=editorial]\n    - en los casos de pérdida de la confianza parlamentaria previstos en la Constitución, o [numbering=arabic; numberingOrigin=editorial]\n    - por dimisión o fallecimiento de su Presidente. [numbering=arabic; numberingOrigin=editorial]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - El Gobierno cesante continuará en funciones [numbering=none]\n  - hasta la toma de posesión del nuevo Gobierno. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1180-articulo-102.md",
+    "blob": "9b3df7ffe9c33b25503beee16bf9381b148e157e",
+    "pmd": "- **Artículo 102** [role=heading; readable=true; numbering=none]\n  - **RESPONSABILIDAD CRIMINAL** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, en su caso, [numbering=none]\n  - ante la Sala de lo Penal del Tribunal Supremo. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Si la acusación fuere por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones, [numbering=none]\n  - sólo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso, [numbering=none]\n  - y con la aprobación de la mayoría absoluta del mismo. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - La prerrogativa real de gracia no será aplicable a ninguno de los supuestos del presente artículo. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1190-articulo-103.md",
+    "blob": "a41c3921cfe5a7dab7438353e1fb3f6e9671bd24",
+    "pmd": "- **Artículo 103** [role=heading; readable=true; numbering=none]\n  - **ADMINISTRACIÓN PÚBLICA** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - La Administración Pública sirve con objetividad los intereses generales [numbering=none]\n  - y actúa de acuerdo con los principios de [numbering=none]\n    - eficacia, [numbering=arabic; numberingOrigin=editorial]\n    - jerarquía, [numbering=arabic; numberingOrigin=editorial]\n    - descentralización, [numbering=arabic; numberingOrigin=editorial]\n    - desconcentración y [numbering=arabic; numberingOrigin=editorial]\n    - coordinación, [numbering=arabic; numberingOrigin=editorial]\n  - con sometimiento pleno a la ley y al Derecho. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - La ley regulará [numbering=none]\n    - el estatuto de los funcionarios públicos, [numbering=arabic; numberingOrigin=editorial]\n    - el acceso a la función pública de acuerdo con los principios de mérito y capacidad, [numbering=arabic; numberingOrigin=editorial]\n    - las peculiaridades del ejercicio de su derecho a sindicación, [numbering=arabic; numberingOrigin=editorial]\n    - el sistema de incompatibilidades y [numbering=arabic; numberingOrigin=editorial]\n    - las garantías para la imparcialidad en el ejercicio de sus funciones. [numbering=arabic; numberingOrigin=editorial]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1200-articulo-104.md",
+    "blob": "b022a639fe3574449f645ef24c90119ec1c80645",
+    "pmd": "- **Artículo 104** [role=heading; readable=true; numbering=none]\n  - **FUERZAS Y CUERPOS DE SEGURIDAD** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del Gobierno, tendrán como misión [numbering=none]\n    - proteger el libre ejercicio de los derechos y libertades y [numbering=arabic; numberingOrigin=editorial]\n    - garantizar la seguridad ciudadana. [numbering=arabic; numberingOrigin=editorial]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Una ley orgánica determinará las funciones, principios básicos de actuación y estatutos de las Fuerzas y Cuerpos de seguridad. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1210-articulo-105.md",
+    "blob": "047608929b99e11a42e7d9a84e6b102723666a6e",
+    "pmd": "- **Artículo 105** [role=heading; readable=true; numbering=none]\n  - **PARTICIPACIÓN Y PROCEDIMIENTO ADMINISTRATIVO** [role=descriptor; readable=false; numbering=none]\n- La ley regulará: [numbering=none]\n- a\\) [numberingOrigin=original; numbering=none]\n  - La audiencia de los ciudadanos, [numbering=none]\n  - directamente o a través de las organizaciones y asociaciones reconocidas por la ley, [numbering=none]\n  - en el procedimiento de elaboración de las disposiciones administrativas que les afecten. [numbering=none]\n- b\\) [numberingOrigin=original; numbering=none]\n  - El acceso de los ciudadanos a los archivos y registros administrativos, [numbering=none]\n  - salvo en lo que afecte a [numbering=none]\n    - la seguridad y defensa del Estado, [numbering=arabic; numberingOrigin=editorial]\n    - la averiguación de los delitos y [numbering=arabic; numberingOrigin=editorial]\n    - la intimidad de las personas. [numbering=arabic; numberingOrigin=editorial]\n- c\\) [numberingOrigin=original; numbering=none]\n  - El procedimiento a través del cual deben producirse los actos administrativos, [numbering=none]\n  - garantizando, cuando proceda, la audiencia del interesado. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1220-articulo-106.md",
+    "blob": "10ac729fe44c89711112bb20fee62c4e651e0def",
+    "pmd": "- **Artículo 106** [role=heading; readable=true; numbering=none]\n  - **CONTROL JUDICIAL Y RESPONSABILIDAD** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - Los Tribunales controlan [numbering=none]\n    - la potestad reglamentaria y [numbering=arabic; numberingOrigin=editorial]\n    - la legalidad de la actuación administrativa, así como [numbering=arabic; numberingOrigin=editorial]\n    - el sometimiento de ésta a los fines que la justifican. [numbering=arabic; numberingOrigin=editorial]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Los particulares, en los términos establecidos por la ley, tendrán derecho a ser indemnizados por toda lesión que sufran en cualquiera de sus bienes y derechos, [numbering=none]\n  - salvo en los casos de fuerza mayor, [numbering=none]\n  - siempre que la lesión sea consecuencia del funcionamiento de los servicios públicos. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1230-articulo-107.md",
+    "blob": "79c5d10c268759b7301cd2e3a89e2a9c1c2d2c10",
+    "pmd": "- **Artículo 107** [role=heading; readable=true; numbering=none]\n  - **CONSEJO DE ESTADO** [role=descriptor; readable=false; numbering=none]\n- El Consejo de Estado es el supremo órgano consultivo del Gobierno. [numbering=none]\n- Una ley orgánica regulará su composición y competencia. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1250-articulo-108.md",
+    "blob": "e80f2693caaabe43fb6815e2c1def47811a264b2",
+    "pmd": "- **Artículo 108** [role=heading; readable=true; numbering=none]\n  - **RESPONSABILIDAD POLÍTICA** [role=descriptor; readable=false; numbering=none]\n- El Gobierno responde solidariamente en su gestión política [numbering=none]\n- ante el Congreso de los Diputados. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1260-articulo-109.md",
+    "blob": "d8a5332c94eddd838215d2f32a03185ad987fe75",
+    "pmd": "- **Artículo 109** [role=heading; readable=true; numbering=none]\n  - **INFORMACIÓN Y AYUDA A LAS CÁMARAS** [role=descriptor; readable=false; numbering=none]\n- Las Cámaras y sus Comisiones podrán recabar, a través de los Presidentes de aquéllas, la información y ayuda que precisen [numbering=none]\n  - del Gobierno y de sus Departamentos y [numbering=arabic; numberingOrigin=editorial]\n  - de cualesquiera autoridades del Estado y de las Comunidades Autónomas. [numbering=arabic; numberingOrigin=editorial]"
   }
 ]
