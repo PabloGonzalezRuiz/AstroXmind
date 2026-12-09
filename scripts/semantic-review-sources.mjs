@@ -19,7 +19,7 @@ export async function reviewSources(root){
   if(!source)continue;
   let verifiedCommit=null;
   try{if(commit&&execFileSync('git',['show',commit+':'+path],{cwd:root,encoding:'utf8'})===text)verifiedCommit=commit;}catch{}
-  out.push({source,provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
+  out.push({source,displaySource:sections[0][1].trim(),provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
  }
  return out;
 }
