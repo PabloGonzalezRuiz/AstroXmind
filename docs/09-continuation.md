@@ -1,3 +1,9 @@
+## SEM-PMD-STRUCT-01 — P0, contrato confirmado por Pablo
+
+P0 SEM-PMD-STRUCT-01: Artículo, apartados originales y bloques descriptivos son nodos hermanos de primer nivel. Artículo N es legible y tiene un hijo descriptor temático no legible. Cada apartado original es un nodo exclusivamente numérico con un hijo descriptor temático obligatorio; no mezclar número y descripción. Cada bloque descriptor hermano contiene sus ramas de literal. Todos los textos editoriales descriptivos usan role=descriptor, readable=false, mayúsculas y fondo blanco; no forman parte del literal. Numeración original preservada y legible; editorial no legible en enumeraciones semánticas. Mayúsculas iniciales de presentación sin modificar el literal reconstruido. Admitir nodo exclusivamente numérico solo con hijo descriptor válido; rechazar nodos vacíos sin esa excepción. Separar lectura de comparación literal: Artículo N legible pero cabecera editorial excluida del cotejo. Validar parser, render, TTS, numeración, reconstrucción y reversibilidad antes de publicar. Art76 es fixture prioritario.
+
+Sustituye las reglas incompatibles de SEM-PROMPT-NODE-01 y cabecera sin hijos. No fusionar PR #153 hasta adaptar motor y regresiones. Parser aún pendiente.
+
 ## SEM-REVIEW editorial source — cierre técnico 2026-12-09
 
 PR #152 fusionada en 3c5fbe312154125486040056f64a440edfd8387d. CI #969/#970, Wiki #999/#1000 y Pages #671 SUCCESS. Pages descargó validated-site 16260836915, SHA256 c87957cc1852fa97b9e65a6053915b4dcb8607fc7de2db3cede203ce4700a254 verificado; desplegó github-pages 16260068298, SHA256 8b59c280ce94ba4566715bc85073c1df5fc7eea47fde50c31158c6c89f5ba232, versión exacta del commit. Fuente visible y copia completas, literal/hash separados. Pendiente aceptación física Art10: recuperación inicial, cambio de artículo, copia y comparación literal; HTTP independiente no verificado. No repetir CI/Wiki verdes. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.
