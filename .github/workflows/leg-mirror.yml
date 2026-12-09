@@ -2,7 +2,7 @@ name: LEG Mirror
 on:
   push:
     branches: [feat/leg-mirror-01]
-    paths: ['staging/leg-mirror/manifest.json', 'scripts/leg-mirror.mjs', '.github/workflows/leg-mirror.yml']
+    paths: ['staging/leg-mirror/manifest.json', 'scripts/leg-mirror.mjs', 'scripts/leg-mirror-plan.mjs', '.github/workflows/leg-mirror.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,6 +20,8 @@ jobs:
           node-version: '22'
       - run: npm ci --ignore-scripts
       - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror-plan.mjs | tee staging/leg-mirror/tree-preview.json
       - uses: actions/upload-artifact@v4
         with:
           name: leg-mirror-${{ github.sha }}
