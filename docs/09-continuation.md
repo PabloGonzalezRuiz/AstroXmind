@@ -1187,3 +1187,8 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 - OK confirmado por Pablo mediante capturas de XMind Desktop y reimportación AstroXmind: título editado con tres renglones, sin br literal ni saltos duplicados.
 - PR #156, merge 08ab68273e804bfbbf5c2f5335cac1d26c0b0edd. CI superado tras reintento por fallo transitorio de descarga Piper; Wiki Build superado. Publicación confirmada físicamente por usuario.
 - TT-WRAP-01A y TT-WRAP-01B.1/B.2/B.3 aceptados. Siguiente: retomar SEM-FIX y TT-ALIGN según dependencias; TT-FONT-01 diferido para próximo despliegue funcional.
+
+
+### 2026-12-09 — Aceptación física PR #160 · Artículo 76
+
+**10/10 OK.** Usuario confirma descripción temática, descriptores blancos y mayúsculas, numeración original, editorial con fondo negro, capitalización visual, alineación superior derecha de El y Sus conclusiones, BR y jerarquía, Eco lee cabecera y omite descriptores, cotejo literal satisfactorio. Sin fallos pendientes. TT-ALIGN-01 y elaboración semántica Art76 aceptadas; SEM-WRAP-01 jerarquía y BR aceptados. PR #160 merge 552e5059c72987edd9b5325710e75f327a90cfef; CI 48290605356, Wiki 48290952278, Pages 48290952481 success. Usuario anuncia mejora posterior aún sin especificar; no anticipar cambios. Esta aceptación no cierra SEM-PERSIST-01 ni TT-06.5 global.
