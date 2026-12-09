@@ -17,3 +17,28 @@ test('SEM-VIS-02 exclusive workspace and discard guard',()=>{
  const dom=new JSDOM('<div data-root><dialog data-editor-workspace><textarea></textarea><div data-preview></div><button data-semantic-open></button><section data-semantic-panel hidden><span data-semantic-status></span><span data-semantic-revision></span><select data-semantic-review></select><pre data-semantic-comparison></pre><div data-semantic-lab><textarea data-semantic-original></textarea><textarea data-semantic-pmd></textarea><div data-semantic-live></div><p data-semantic-fidelity></p></div><button data-semantic-close></button><button data-semantic-apply></button><button data-semantic-copy></button><button data-semantic-save-pmd></button><button data-semantic-generate></button><button data-semantic-mark></button><button data-semantic-restore></button></section></dialog></div>');
  try{const w=dom.window,r=w.document.querySelector('[data-root]'),input=r.querySelector('textarea'),workspace=r.querySelector('dialog');r.dataset.sourcePath='src/content/docs/fuentes/legislacion/000_constitucion-1978/0820-articulo-069.mdx';input.value=doc;input.setSelectionRange(doc.indexOf('<TreeTable')+10,doc.indexOf('<TreeTable')+10);installSemanticEditor(r,input,r.querySelector('[data-preview]'),{apply(){throw Error('unexpected write');}});r.querySelector('[data-semantic-open]').click();assert.ok(workspace.hasAttribute('data-semantic-active'));const pmd=r.querySelector('[data-semantic-pmd]');assert.ok(pmd.value.includes('El Senado'));pmd.value+='\n';w.confirm=()=>false;r.querySelector('[data-semantic-close]').click();assert.ok(workspace.hasAttribute('data-semantic-active'));assert.equal(r.semanticCanClose(),false);w.confirm=()=>true;r.querySelector('[data-semantic-close]').click();assert.ok(!workspace.hasAttribute('data-semantic-active'));assert.equal(input.value,doc);}finally{dom.window.close();}
 });
+
+
+import {mirrorArticle,transitionMirror,assertMirrorTransition} from '../src/lib/leg-approval.mjs';
+test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',async()=>{
+ const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
+ const id='Constitucion1978.TituloIII.CapituloI.Articulo076';
+ const source=readFileSync(path,'utf8'),a=mirrorArticle(source,path,id);
+ assert.ok(a);
+ const next=await transitionMirror(source,{path,id,state:'validated',expectedSource:source,date:'2026-12-09T00:00:00Z'});
+ const b=mirrorArticle(next,path,id);
+ assert.equal(b.legal,a.legal);assert.equal(b.item.body,a.item.body);assert.equal(b.color,'🟢');
+ assert.equal(b.item.record.approval.sourceHash,b.item.record.sourceHash);
+ assert.equal(b.item.record.approval.date,'2026-12-09T00:00:00Z');
+ assert.equal(b.item.record.agent,'LEG-MIRROR');
+ await assertMirrorTransition(next,source,path,id);
+ await assert.rejects(transitionMirror(source,{path,id,state:'validated',expectedSource:source+'x'}),/SEM_STALE/);
+ await assert.rejects(assertMirrorTransition(next.replace('El Congreso y el Senado','El Congreso o el Senado'),source,path,id));
+ await assert.rejects(assertMirrorTransition(next.replace('title: "🟢','title: "🟡'),source,path,id));
+ await assert.rejects(transitionMirror(next,{path,id,state:'rejected',expectedSource:next}),/SEM_PROTECTED/);
+ await assert.rejects(assertMirrorTransition(source,next,path,id),/SEM_PROTECTED/);
+ const rejected=await transitionMirror(source,{path,id,state:'rejected',expectedSource:source});
+ assert.equal(mirrorArticle(rejected,path,id).color,'🔴');
+ await assertMirrorTransition(rejected,source,path,id);
+ await assert.rejects(assertMirrorTransition(source.replace('title: "🟡','title: "🟢'),source,path,id));
+});
