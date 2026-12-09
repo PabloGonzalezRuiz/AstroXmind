@@ -150,3 +150,15 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  for(const tag of tags){assert.match(tag,/border-top:2px solid #000/);assert.match(tag,/border-bottom:2px solid #000/);}
  assert.match(tags[0],/border-left:2px solid #000/);assert.match(tags[1],/border-right:2px solid #000/);
  });
+
+ test('TT-GRAY-01 structural palette targets heading descriptor and original counters only',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const css=await readFile('examples/astro-component-lab/src/components/tree-table.css','utf8');
+ const rule=css.slice(css.indexOf('/* TT-GRAY-01:'));
+ assert.match(rule,/--ax-tree-structural-gray: #536274/);
+ assert.match(rule,/td:is\(\[data-tree-role="heading"\],\[data-tree-role="descriptor"\],\.tree-number-cell\[data-tree-number-origin="original"\]\)/);
+ assert.match(rule,/background:var\(--ax-tree-structural-gray\); color:#fff/);
+ assert.doesNotMatch(rule,/number-origin="editorial"/);
+ assert.match(rule,/data-ax-tree-appearance="contrast"/);
+ assert.match(rule,/data-ax-tree-appearance="color"/);
+ });
