@@ -1176,3 +1176,8 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 
 
 - **TT-FONT-01 (mejora menor diferida):** Pablo observa que los controles de tamaño de fuente no producen efecto en el perfil Original del importador XMind, aunque funcionan en otros perfiles. Revisar la precedencia CSS y hacer efectivo el ajuste también en Original, conservando el tamaño inicial nativo; comprobar los tres perfiles. Incorporar en un próximo desarrollo con despliegue previsto, sin bloquear TT-WRAP ni abrir una publicación funcional exclusiva.
+
+
+### TT-WRAP-01B.2 — aceptación física (2026-12-09)
+- Pablo confirma OK en exportación sin edición, apertura XMind Desktop y reimportación AstroXmind con saltos conservados.
+- Siguiente: TT-WRAP-01B.3, editar saltos en PMD mediante `<br />`, añadir y eliminar saltos dentro del mismo nodo, comprobar previsualización, exportación y reimportación; conservar identidad y estructura.
