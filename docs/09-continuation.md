@@ -1,3 +1,7 @@
+## DOC-SYNC-01 — prioridad operativa 2026-12-09
+
+Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
+
 ## SEM-HEADER-01 / SEM-CLIPBOARD-01 — aceptación física OK
 
 Pablo confirma ambos criterios OK, sin observaciones, PR #149 / Pages #666. Captura muestra cabecera hermana y numeraciones; copia de bloque de código confirmada expresamente. Cerrar ambos en alcance piloto Art70, no extrapolar otros dispositivos ni calidad semántica general. Siguiente SEM-REVIEW-CATALOG-01: selector de artículos constitucionales publicados sin elaboración detectada, fuente BOE única, título documental, hash y commit verificado si coincide con Git; sin guardar, descartar propuesta sólo con confirmación. Excluir registros existentes y documentos elaborados. Pendiente CI y Pages. TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta.
