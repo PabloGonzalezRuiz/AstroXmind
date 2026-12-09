@@ -396,7 +396,9 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
     const colspan = cell === header ? headerWidth : separate ? Array.from({length: cell.colspan ?? 1}, (_,i) => widthAt(cell.level+i)).reduce((sum,w)=>sum+w,0) - Number(hasNumberCell) : cell.colspan ?? 1;
     const original = cell.numberingOrigin === 'original';
     const numberCell = hasNumberCell ? `<td class="tree-number-cell nivel-${cell.level}${original && semantic ? ' ' + escapeAttr(semantic) : ''}" data-tree-number-for="${cell.key}" data-tree-number-origin="${cell.numberingOrigin}"${original && semantic ? ` data-tree-class="${escapeAttr(semantic)}"` : ''}${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''}${original ? '' : ' aria-hidden="true"'}><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
+    const contentParent = cell.role === 'content' && !cell.numberLabel && rows.some(row=>row.some(child=>child.parent===cell.key));
     const attrs = [
+      contentParent && 'style="text-align:right;vertical-align:top"',
       cell.referenceId && `id="${escapeAttr(idPrefix + cell.referenceId)}"`,
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,
