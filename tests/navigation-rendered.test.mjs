@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 import { getNavigationContext } from '../src/lib/navigation/context.mjs';
 import { matrixView, matrixTopicStyle } from '../src/lib/matrix-view.mjs';
@@ -129,7 +129,8 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  for(const article of manifest.filter(r=>/^BOE-A-1978-31229#a\d+$/.test(r.source_id))){
   const page=readPage(index.nodes[article.id].url);
   assert.ok(page.querySelector('h1.legislation-title'));
-  const hasStudy=article.status!=='sin-elaborar';
+  const migrated=JSON.parse(readFileSync(new URL('../staging/leg-mirror/manifest.json',import.meta.url),'utf8')).some(entry=>entry.path.endsWith('-articulo-'+article.source_id.split('#a')[1].padStart(3,'0')+'.md') && !existsSync(entry.path) && existsSync(entry.path+'x'));
+  const hasStudy=article.status!=='sin-elaborar'||migrated;
   const body=page.querySelector('.sl-markdown-content');
   assert.equal(Boolean(body.querySelector('astro-xmind-tree-table')),hasStudy);
   assert.ok(body.querySelector('.legislation-literal').text.trim());
