@@ -1,6 +1,7 @@
 import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
 import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 import { buildTreeTableRows } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { treeBreakMarkdown } from '../src/lib/tree-break-markdown.mjs';
 import { parse } from 'node-html-parser';
 
 const path='src/examples/tree-table/tt05-private.mdx';
@@ -41,7 +42,7 @@ function inspect(mdx){
   if(imports.length!==1||imports[0]!==importLine||trees.length!==1||trees[0].unclosed||parts.some(p=>!p.tree&&(p.markdown===undefined||p.markdown.trim())))throw Error('TT05_ASTRO_SCOPE');
   const tree=trees[0],props=treeProperties(tree.opening);
   const inspection=new Map();
-  const cells=buildTreeTableRows(renderEditorMarkdown(tree.markdown),props,inspection).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+  const cells=buildTreeTableRows(renderEditorMarkdown(treeBreakMarkdown(tree.markdown)),props,inspection).flat().sort((a,b)=>Number(a.key)-Number(b.key));
   return {props,cells,inspection};
 }
 
@@ -63,8 +64,8 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
     const oldHtml=nativeCounter?base.labelHtml:(base.originalLabelHtml??base.labelHtml),newHtml=nativeCounter?cell.labelHtml:(cell.originalLabelHtml??cell.labelHtml);
     const change={id:binding.id};
     if(oldHtml!==newHtml){
-      if(/<[^>]+>/.test(newHtml)||/<[^>]+>/.test(oldHtml))throw Error('TT05_ASTRO_RICH_TITLE');
-      change.title=parse(newHtml).text;
+      if(/<[^>]+>/.test(newHtml.replace(/<br\s*\/?>/gi,''))||/<[^>]+>/.test(oldHtml.replace(/<br\s*\/?>/gi,'')))throw Error('TT05_ASTRO_RICH_TITLE');
+      change.title=newHtml.split(/<br\s*\/?>/gi).map(fragment=>parse(fragment).text).join('\n');
     }
     if(cell.numberingOrigin!==base.numberingOrigin)change.original=cell.numberingOrigin==='original';
     if(Object.keys(change).length>1)edits.push(change);
