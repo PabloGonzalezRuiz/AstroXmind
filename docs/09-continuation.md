@@ -1167,3 +1167,9 @@ SEM-PERSIST-01 — piloto Art69 desde Markdown estándar original, fuente litera
 
 
 SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defecto visual (captura: solapamiento cabeceras, recorte de preview). Producción PR #136 merge a694e4cd, CI #923 / Wiki Build #953 / Pages #656 SUCCESS. Corrección exclusiva de vista modal semántica, tres columnas con scroll independiente, estado separado de botón Editar elaboración, confirmación de descarte PMD y restauración del editor normal. Pendiente CI/Pages y aceptación física; no alterar Art69 ni Aurora.
+
+
+### TT-WRAP-01B.1 — aceptación física (2026-12-09)
+- OK confirmado por Pablo en Original, Alto contraste y XMind Color (provisional), tras PR #155 y Pages #48273478371, commit 9fcac5b88560ce672c65fa6197c83b16432a98d0.
+- Los cuatro saltos internos permanecen en una única celda, sin etiquetas HTML visibles.
+- Siguiente: TT-WRAP-01B.2, exportación XMind y reimportación, verificar título nativo, identidad y estructura.
