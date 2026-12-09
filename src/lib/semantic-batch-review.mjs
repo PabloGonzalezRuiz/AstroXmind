@@ -18,8 +18,8 @@ export async function inspectProposal(source,pmd,provenance){
  const header=expected?((lines[0]===headingLine&&levels[1]===0)||(lines[0]===readableHeading&&descriptorChild&&levels[2]===0))&&lines.filter(l=>[headingLine,readableHeading].includes(l.trim())).length===1:true;
  if(!structure)return {...base,structure:false,faithful:false,numbering:false,header:false};
  const result=renderLab(pmd,source);
- const original=source.split(/\r?\n/).flatMap(l=>l.match(/^\s*(\d+\.|[a-z]\))\s+/u)?.[1]??[]);
- const actual=lines.flatMap(l=>l.includes('numberingOrigin=original')?(l.match(/^\s*- (\d+\\?\.|[a-z]\\?\))\s+/u)?.[1]?.replace('\\','')??'INVALID'):[]);
+ const original=source.split(/\r?\n/).flatMap(l=>l.match(/^\s*(\d+\.[ªº]|\d+\.|[a-z]\))\s+/u)?.[1]??[]);
+ const actual=lines.flatMap(l=>l.includes('numberingOrigin=original')?(l.match(/^\s*- (\d+\\?\.[ªº]|\d+\\?\.|[a-z]\\?\))\s+/u)?.[1]?.replace('\\','')??'INVALID'):[]);
  const numbering=JSON.stringify(original)===JSON.stringify(actual);
  return {...base,structure,faithful:result.faithful,numbering,header};
 }

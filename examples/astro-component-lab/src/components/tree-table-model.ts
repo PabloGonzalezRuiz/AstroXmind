@@ -274,20 +274,20 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
       const original = properties.numberingOrigin.value === 'original';
       // A marked native counter is explicit. Legacy original literal prefixes remain independent.
       const nativeOriginal = original && node.numbering?.format !== undefined && node.numbering.format !== 'none';
-      if (nativeOriginal && /^(?:\d+(?:\.\d+)*[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)]|[•◦▪‣–—])(?:\s|&nbsp;)+(?=\S)/u.test(node.labelHtml)) throw new Error('TreeTable: enumeración original incompatible con prefijo literal y contador explícito.');
+      if (nativeOriginal && /^(?:\d+\.[ªº]|\d+(?:\.\d+)*[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)]|[•◦▪‣–—])(?:\s|&nbsp;)+(?=\S)/u.test(node.labelHtml)) throw new Error('TreeTable: enumeración original incompatible con prefijo literal y contador explícito.');
       if (original && !nativeOriginal && (node.numbering?.start !== undefined || node.numbering?.tiered !== undefined)) throw new Error('TreeTable: enumeración original incompatible con contador automático explícito.');
       const enabled = (!original || nativeOriginal) && properties.numbering.value !== 'none';
       node.enumerated = false;
       if (original && !nativeOriginal) {
         // Only explicit provenance enables splitting; never guess from an unmarked title.
         // Keep the entire original HTML for lossless reading, including inline content.
-        const prefix = /^((?:\d+(?:\.\d+)*[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)]|[•◦▪‣–—]))(?:\s|&nbsp;)+(?=\S)/u.exec(node.labelHtml);
+        const prefix = /^((?:\d+\.[ªº]|\d+(?:\.\d+)*[.)]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)]|[•◦▪‣–—]))(?:\s|&nbsp;)+(?=\S)/u.exec(node.labelHtml);
         if (prefix) {
           node.originalLabelHtml = node.labelHtml;
           node.numberLabel = prefix[1];
           node.labelHtml = node.labelHtml.slice(prefix[0].length);
           // Original numbers remain readable and participate in numbered folding.
-        } else if (node.children.length && /^(?:\d+(?:\.\d+)*[.)]|[A-Za-z][.)])$/u.test(node.labelHtml)) {
+        } else if (node.children.length && /^(?:\d+\.[ªº]|\d+(?:\.\d+)*[.)]|[A-Za-z][.)])$/u.test(node.labelHtml)) {
           node.originalLabelHtml = node.labelHtml;
           node.numberLabel = node.labelHtml;
           node.labelHtml = '';

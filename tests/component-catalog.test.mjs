@@ -83,7 +83,10 @@ test('TT-04: editable article 159 projection reads the exact legal text, without
   const part=splitEditorMdx(read(path),path).parts.find(p=>p.tree);
   assert.ok(part);
   const model=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening));
-  const source=read('src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.md');
+  const stem='src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159';
+  const sources=['.md','.mdx'].map(ext=>stem+ext).filter(p=>existsSync(new URL(p,root)));
+  assert.equal(sources.length,1,'Article 159 must have exactly one canonical source');
+  const source=read(sources[0]);
   const literal=literalReviewSource(source.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0],'Artículo 159');
   const normalize=s=>s.replace(/\s+/gu,' ').trim();
   assert.equal(normalize(treeReadingSegments(model).map(s=>s.text).join(' ')),normalize(literal));

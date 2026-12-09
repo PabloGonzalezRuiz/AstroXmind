@@ -1,0 +1,61 @@
+name: LEG Mirror
+on:
+  push:
+    branches: [feat/leg-mirror-01, feat/leg-mirror-03]
+    paths: ['staging/leg-mirror/manifest.json', 'scripts/leg-mirror.mjs', 'scripts/leg-mirror-plan.mjs', 'scripts/leg-mirror-validate.mjs', '.github/workflows/leg-mirror.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: leg-mirror-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/feat/leg-mirror-01'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror-validate.mjs
+      - run: node scripts/leg-mirror-plan.mjs > staging/leg-mirror/tree-preview.json
+      - run: cat staging/leg-mirror/tree-preview.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leg-mirror-${{ github.sha }}
+          path: staging/leg-mirror/
+
+  integrate:
+    if: github.ref == 'refs/heads/feat/leg-mirror-03' && github.event_name == 'push'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror.mjs
+      - run: node scripts/leg-mirror-validate.mjs
+      - run: node scripts/leg-mirror-plan.mjs > staging/leg-mirror/tree-preview.json
+      - name: Commit verified content tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          node --input-type=module -e 'import fs from "node:fs"; import {execFileSync} from "node:child_process"; const p=JSON.parse(fs.readFileSync("staging/leg-mirror/plan.json")); for(const e of p){if(execFileSync("git",["rev-parse","origin/main:"+e.source],{encoding:"utf8"}).trim()!==e.blob)throw Error("Main source changed"); if(execFileSync("git",["ls-tree","origin/main","--",e.target],{encoding:"utf8"}).trim())throw Error("Main destination exists");}'
+          tree=$(node -p 'JSON.parse(require("fs").readFileSync("staging/leg-mirror/tree-preview.json")).tree')
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          commit=$(git commit-tree "$tree" -p "$GITHUB_SHA" -m "LEG-MIRROR-03: integrate 100 verified constitutional TreeTables")
+          git push origin "$commit:refs/heads/feat/leg-mirror-03"
+          echo "LEG-MIRROR-03 content commit $commit"
