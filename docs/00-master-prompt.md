@@ -494,3 +494,8 @@ PMD usa `<br />`; Markdown convencional usa dos espacios finales y LF; XMind nat
 
 
 SEM-FIX: prevalece la cabecera legible con un único hijo descriptor temático; la cabecera es hermana de los apartados. Excluir únicamente la cabecera identificativa del cotejo, no de Eco. Numerar coordinaciones reales con introducción común, por ejemplo El > Congreso y / el Senado, y, / en su caso, ambas Cámaras conjuntamente,. Mantener literal y BR.
+
+
+### SEM-SEGMENT-01 — Segmentación lingüística
+
+SEM-SEGMENT-01: en secuencias lineales separa en nodos hermanos sin numeración los complementos de finalidad, incisos temporales o condicionales y continuaciones sintácticas cuando constituyan unidades de estudio. No cortes mecánicamente por comas ni por palabras como para o cuando: interpreta su función y conserva puntuación y orden. Reserva <br /> para saltos visuales dentro de una unidad; reserva hijos para dependencias jerárquicas reales. Patrón artículo 76: sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal / para el ejercicio, / cuando proceda, / de las acciones oportunas. Son cuatro nodos hermanos sin numeración.

@@ -389,16 +389,42 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
   const header = separate && roots.length === 1 && roots[0].role === 'heading' && !roots[0].numberLabel && rows.flat().some(cell => cell.parent === roots[0].key) ? roots[0] : undefined;
   const depth = rows.flat().reduce((max,cell)=>Math.max(max,cell.level+1),0);
   const headerWidth = Array.from({length:Math.max(1,depth-1)},(_,i)=>widthAt(i+1)).reduce((sum,w)=>sum+w,0);
+  // Numbered block perimeter follows the logical grid, not individual text fragments.
+  const positions = new Map(rows.flatMap((row,index)=>row.map(cell=>[cell.key,{cell,index}] as const)));
+  const perimeter = (cell: TableCell): string => {
+    const pos = positions.get(cell.key)!;
+    const edges = new Set<string>();
+    const end = pos.index + (cell.rowspan ?? 1);
+    let ancestor: TableCell | undefined = cell;
+    while (ancestor) {
+      const group = positions.get(ancestor.key)!;
+      if (ancestor.numberLabel) {
+        const numberOnly = separate && !ancestor.labelHtml && ancestor.numberingOrigin === 'original';
+        if (cell === ancestor && numberOnly) {
+          for (const edge of ['top','right','bottom','left']) edges.add(edge);
+        } else {
+          if (pos.index === group.index) edges.add('top');
+          if (end === group.index + (ancestor.rowspan ?? 1)) edges.add('bottom');
+          if (cell.level === ancestor.level + Number(numberOnly)) edges.add('left');
+          if (cell.level + (cell.colspan ?? 1) >= depth) edges.add('right');
+        }
+      }
+      ancestor = positions.get(ancestor.parent)?.cell;
+    }
+    return [...edges].map(edge=>'border-'+edge+':2px solid #000').join(';');
+  };
   const renderCell = (cell: TableCell) => {
     const semantic = cell.resolvedClass && cell.resolvedClass !== 'none' ? cell.resolvedClass : '';
     const numberOnly = separate && Boolean(cell.numberLabel) && !cell.labelHtml && cell.numberingOrigin === 'original';
     const hasNumberCell = separate && Boolean(cell.numberLabel) && !numberOnly;
     const colspan = cell === header ? headerWidth : separate ? Array.from({length: cell.colspan ?? 1}, (_,i) => widthAt(cell.level+i)).reduce((sum,w)=>sum+w,0) - Number(hasNumberCell) : cell.colspan ?? 1;
     const original = cell.numberingOrigin === 'original';
-    const numberCell = hasNumberCell ? `<td class="tree-number-cell nivel-${cell.level}${original && semantic ? ' ' + escapeAttr(semantic) : ''}" data-tree-number-for="${cell.key}" data-tree-number-origin="${cell.numberingOrigin}"${original && semantic ? ` data-tree-class="${escapeAttr(semantic)}"` : ''}${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''}${original ? '' : ' aria-hidden="true"'}><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
+    const numberCell = hasNumberCell ? `<td style="border:2px solid #000" class="tree-number-cell nivel-${cell.level}${original && semantic ? ' ' + escapeAttr(semantic) : ''}" data-tree-number-for="${cell.key}" data-tree-number-origin="${cell.numberingOrigin}"${original && semantic ? ` data-tree-class="${escapeAttr(semantic)}"` : ''}${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''}${original ? '' : ' aria-hidden="true"'}><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
     const contentParent = cell.role === 'content' && !cell.numberLabel && rows.some(row=>row.some(child=>child.parent===cell.key));
+    const borders = perimeter(cell);
+    const style = [contentParent ? 'text-align:right;vertical-align:top' : '',borders].filter(Boolean).join(';');
     const attrs = [
-      contentParent && 'style="text-align:right;vertical-align:top"',
+      style && `style="${style}"`,
       cell.referenceId && `id="${escapeAttr(idPrefix + cell.referenceId)}"`,
       cell.folded && 'data-tree-folded="true"',
       semantic && `data-tree-class="${escapeAttr(semantic)}"`,

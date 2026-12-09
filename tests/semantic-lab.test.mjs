@@ -106,9 +106,34 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.equal((await inspectProposal(item.source,proposal.replace('Congreso y','Congreso o'),item.provenance)).faithful,false);
  assert.equal((await inspectProposal(item.source,proposal.replace('  - **COMISIONES DE INVESTIGACIÓN**','- **COMISIONES DE INVESTIGACIÓN**'),item.provenance)).header,false);
  const conclusion=plan.find(x=>x.text==='Sus conclusiones');assert.ok(conclusion);
- assert.match(html,new RegExp('<td(?=[^>]*data-tree-key="'+conclusion.key+'")(?=[^>]*style="text-align:right;vertical-align:top")[^>]*>'));
+ assert.match(html,new RegExp('<td(?=[^>]*data-tree-key="'+conclusion.key+'")(?=[^>]*style="text-align:right;vertical-align:top(?:;[^"]*)?")[^>]*>'));
  assert.match(html,/data-tree-role="descriptor" data-tree-readable="false"/);
  assert.match(html,/data-tree-number-origin="editorial"/);assert.match(html,/tree-capitalize/);
  assert.ok(!plan.some(x=>x.text.includes('NOMBRAMIENTO')));
  assert.match(html,/COMUNICACIÓN\s*<br\s*\/?\s*>/);
+ });
+
+ test('SEM-SEGMENT-01 article 76 four sibling reading units preserve literal and BR',async()=>{
+ const item=(await reviewSources(process.cwd())).find(x=>x.provenance.title==='Artículo 76');assert.ok(item);
+ const proposal="- **Artículo 76** [role=heading; readable=true; numbering=none]\n  - **COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - **NOMBRAMIENTO DE<br />COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n  - El [numbering=none]\n    - Congreso y [numbering=arabic; numberingOrigin=editorial]\n    - el Senado, y, [numbering=arabic; numberingOrigin=editorial]\n    - en su caso, ambas Cámaras conjuntamente, [numbering=arabic; numberingOrigin=editorial]\n  - podrán nombrar Comisiones de investigación<br />sobre cualquier asunto de interés público. [numbering=none]\n  - **CONCLUSIONES** [role=descriptor; readable=false; numbering=none]\n  - Sus conclusiones [numbering=none]\n    - no serán vinculantes para los Tribunales, ni [numbering=arabic; numberingOrigin=editorial]\n    - afectarán a las resoluciones judiciales, [numbering=arabic; numberingOrigin=editorial]\n  - **COMUNICACIÓN<br />AL MINISTERIO FISCAL** [role=descriptor; readable=false; numbering=none]\n  - sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal [numbering=none]\n  - para el ejercicio, [numbering=none]\n  - cuando proceda, [numbering=none]\n  - de las acciones oportunas. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - **OBLIGACIÓN DE<br />COMPARECER** [role=descriptor; readable=false; numbering=none]\n  - Será obligatorio comparecer<br />a requerimiento de las Cámaras. [numbering=none]\n  - **SANCIONES POR<br />INCUMPLIMIENTO** [role=descriptor; readable=false; numbering=none]\n  - La ley regulará las sanciones<br />que puedan imponerse por incumplimiento<br />de esta obligación. [numbering=none]";
+ const result=await inspectProposal(item.source,proposal,item.provenance);
+ for(const key of ['structure','faithful','numbering','header']) assert.equal(result[key],true,key);
+ const html=renderLab(proposal,item.source).html;
+ const plan=JSON.parse(html.match(/data-tree-reading-plan="([^"]+)"/)[1].replaceAll('&quot;','"'));
+ const start=plan.findIndex(x=>x.text.startsWith('sin perjuicio'));
+ const units=plan.slice(start,start+4);
+ assert.deepEqual(units.map(x=>x.text),['sin perjuicio de que el resultado de la investigación sea comunicado al Ministerio Fiscal','para el ejercicio,','cuando proceda,','de las acciones oportunas.']);
+ assert.equal(new Set(units.map(x=>x.key)).size,4);
+ assert.ok(units.every(x=>x.treeParent===units[0].treeParent));
+ assert.match(html,/investigación\s*<br\s*\/?\s*>/);
+ assert.equal((await inspectProposal(item.source,proposal.replace('cuando proceda,','cuando proceda'),item.provenance)).faithful,false);
+ });
+
+ test('TT-BORDER-01 separate original and editorial counters have complete perimeter',()=>{
+ const html=renderLab('- 1\\. [numberingOrigin=original; numbering=none]\\n  - El [numbering=none]\\n    - Congreso [numbering=arabic; numberingOrigin=editorial]\\n    - Senado [numbering=arabic; numberingOrigin=editorial]'.replaceAll('\\n','\n'),'1. El Congreso Senado').html;
+ assert.match(html,/style="border:2px solid #000" class="tree-number-cell/);
+ assert.match(html,/border-top:2px solid #000/);
+ assert.match(html,/border-bottom:2px solid #000/);
+ assert.match(html,/border-left:2px solid #000/);
+ assert.match(html,/border-right:2px solid #000/);
  });
