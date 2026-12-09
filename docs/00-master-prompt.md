@@ -1,3 +1,9 @@
+## SEM-PMD-STRUCT-01 — P0, contrato confirmado por Pablo
+
+P0 SEM-PMD-STRUCT-01: Artículo, apartados originales y bloques descriptivos son nodos hermanos de primer nivel. Artículo N es legible y tiene un hijo descriptor temático no legible. Cada apartado original es un nodo exclusivamente numérico con un hijo descriptor temático obligatorio; no mezclar número y descripción. Cada bloque descriptor hermano contiene sus ramas de literal. Todos los textos editoriales descriptivos usan role=descriptor, readable=false, mayúsculas y fondo blanco; no forman parte del literal. Numeración original preservada y legible; editorial no legible en enumeraciones semánticas. Mayúsculas iniciales de presentación sin modificar el literal reconstruido. Admitir nodo exclusivamente numérico solo con hijo descriptor válido; rechazar nodos vacíos sin esa excepción. Separar lectura de comparación literal: Artículo N legible pero cabecera editorial excluida del cotejo. Validar parser, render, TTS, numeración, reconstrucción y reversibilidad antes de publicar. Art76 es fixture prioritario.
+
+Sustituye las reglas incompatibles de SEM-PROMPT-NODE-01 y cabecera sin hijos. No fusionar PR #153 hasta adaptar motor y regresiones. Parser aún pendiente.
+
 ## SEM-PROMPT-NODE-01 — contrato permanente del agente
 
 Cada nodo PMD debe contener texto real no vacío, aparte de su numeración y metadatos. Nunca generes un nodo que contenga solo un número, aunque tenga hijos. Integra el primer fragmento literal del apartado en el mismo nodo numerado; conserva el orden de lectura y la puntuación. Ejemplo de sintaxis válida: - 1\. Texto del apartado [numberingOrigin=original; numbering=none]. Antes de devolver la propuesta, revisa todos los nodos y rechaza cualquier nodo vacío.
