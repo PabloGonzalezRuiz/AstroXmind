@@ -287,6 +287,10 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
           node.numberLabel = prefix[1];
           node.labelHtml = node.labelHtml.slice(prefix[0].length);
           // Original numbers remain readable and participate in numbered folding.
+        } else if (node.children.length && /^(?:\d+(?:\.\d+)*[.)]|[A-Za-z][.)])$/u.test(node.labelHtml)) {
+          node.originalLabelHtml = node.labelHtml;
+          node.numberLabel = node.labelHtml;
+          node.labelHtml = '';
         } else node.enumerationDiagnostic = 'original-prefix-ambiguous';
       }
       node.foldMode = properties.foldMode.value === 'auto' ? (study ? 'numbered' : 'branch') : properties.foldMode.value as FoldMode;
@@ -378,7 +382,7 @@ function studyLabelHtml(html: string): string {
 export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string {
   const appearance = rows[0]?.[0];
   const separate = rows.flat().some(cell => cell.numberingLayout === 'separate');
-  const numberedLevels = new Set(rows.flat().filter(cell => separate && cell.numberLabel).map(cell => cell.level));
+  const numberedLevels = new Set(rows.flat().filter(cell => separate && cell.numberLabel && cell.labelHtml).map(cell => cell.level));
   const widthAt = (level: number) => numberedLevels.has(level) ? 2 : 1;
   // A single, unnumbered, explicitly designated root heading becomes a full-width row.
   const roots = rows.flat().filter(cell => cell.parent === '');
@@ -387,7 +391,8 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
   const headerWidth = Array.from({length:Math.max(1,depth-1)},(_,i)=>widthAt(i+1)).reduce((sum,w)=>sum+w,0);
   const renderCell = (cell: TableCell) => {
     const semantic = cell.resolvedClass && cell.resolvedClass !== 'none' ? cell.resolvedClass : '';
-    const hasNumberCell = separate && Boolean(cell.numberLabel);
+    const numberOnly = separate && Boolean(cell.numberLabel) && !cell.labelHtml && cell.numberingOrigin === 'original';
+    const hasNumberCell = separate && Boolean(cell.numberLabel) && !numberOnly;
     const colspan = cell === header ? headerWidth : separate ? Array.from({length: cell.colspan ?? 1}, (_,i) => widthAt(cell.level+i)).reduce((sum,w)=>sum+w,0) - Number(hasNumberCell) : cell.colspan ?? 1;
     const original = cell.numberingOrigin === 'original';
     const numberCell = hasNumberCell ? `<td class="tree-number-cell nivel-${cell.level}${original && semantic ? ' ' + escapeAttr(semantic) : ''}" data-tree-number-for="${cell.key}" data-tree-number-origin="${cell.numberingOrigin}"${original && semantic ? ` data-tree-class="${escapeAttr(semantic)}"` : ''}${cell.rowspan ? ` rowspan="${cell.rowspan}"` : ''}${original ? '' : ' aria-hidden="true"'}><span class="tree-number${cell.floating ? ' tree-sticky' : ''}">${escapeAttr(cell.numberLabel!)}</span></td>` : '';
@@ -403,7 +408,8 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
       cell.collapsible && `data-tree-hidden-count="${cell.hiddenCount}"`,
       `data-tree-key="${cell.key}"`, `data-tree-parent="${cell.parent}"`, `data-tree-level="${cell.level}"`,
       cell === header && 'data-tree-header="true"', cell !== header && cell.rowspan && `rowspan="${cell.rowspan}"`, colspan > 1 && `colspan="${colspan}"`,
-      `class="nivel-${cell.level}${semantic ? ' ' + escapeAttr(semantic) : ''}"`,
+      numberOnly && `data-tree-number-for="${cell.key}"`,
+      `class="${numberOnly ? 'tree-number-cell ' : ''}nivel-${cell.level}${semantic ? ' ' + escapeAttr(semantic) : ''}"`,
     ].filter(Boolean).join(' ');
     const enhanced = cell.profile === 'study' || cell.floating || cell.descriptorCase === 'uppercase' || cell.enumerationCase === 'capitalize';
     const label = cell.profile === 'study' ? studyLabelHtml(cell.labelHtml) : cell.labelHtml;
