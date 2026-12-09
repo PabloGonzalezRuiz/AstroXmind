@@ -8,7 +8,7 @@ export async function inspectProposal(source,pmd,provenance){
  const sourceHash=await hashText(source),bodyHash=await hashText(pmd);
  const base={sourceHash,bodyHash,provenance,engines:reviewEngines,review:'draft',mode:'review-only'};
  const lines=pmd.split(/\r?\n/).filter(l=>l.trim());
- const shape=lines.length>0&&lines.every(l=>/^(?: {2})*- \S/.test(l)&&!/[<>{}\x60]/.test(l));
+ const shape=lines.length>0&&lines.every(l=>/^(?: {2})*- \S/.test(l)&&!/[<>{}\x60]/.test(l.replace(/<br\s*\/>/gi,'')));
  const levels=lines.map(l=>l.match(/^ */)[0].length/2);
  const structure=shape&&levels[0]===0&&levels.every((v,i)=>!i||v<=levels[i-1]+1);
  const expected=provenance?.title;

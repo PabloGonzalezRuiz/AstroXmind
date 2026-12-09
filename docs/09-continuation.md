@@ -1,3 +1,7 @@
+
+## TT-WRAP-01 — integración en revisión
+
+Pin da322a39c85a583df1020c8d2f07d68e88767965 validado en Ubuntu y Windows. Saltos explícitos dentro de una celda; la lectura normaliza espacios. Pendiente CI AstroXmind y prueba física. Coordinar prompt con PR #153.
 ## SEM-REVIEW editorial source — cierre técnico 2026-12-09
 
 PR #152 fusionada en 3c5fbe312154125486040056f64a440edfd8387d. CI #969/#970, Wiki #999/#1000 y Pages #671 SUCCESS. Pages descargó validated-site 16260836915, SHA256 c87957cc1852fa97b9e65a6053915b4dcb8607fc7de2db3cede203ce4700a254 verificado; desplegó github-pages 16260068298, SHA256 8b59c280ce94ba4566715bc85073c1df5fc7eea47fde50c31158c6c89f5ba232, versión exacta del commit. Fuente visible y copia completas, literal/hash separados. Pendiente aceptación física Art10: recuperación inicial, cambio de artículo, copia y comparación literal; HTTP independiente no verificado. No repetir CI/Wiki verdes. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.

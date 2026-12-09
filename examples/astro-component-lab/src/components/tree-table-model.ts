@@ -371,7 +371,7 @@ const escapeAttr = (value: string) => value.replaceAll('&', '&amp;').replaceAll(
  * Inline markup boundaries are deliberately not crossed.
  */
 function studyLabelHtml(html: string): string {
-  return html.replace(/<br\s*\/?\s*>/gi, ' ').split(/(<[^>]+>)/g).map(part => part.startsWith('<') ? part : part.replace(/\s+/g,' ').replace(/\s+(y|e|o|u)(?=\s)/gi,'&nbsp;$1').replace(/\b(de|desde|para|por|del|al|en|con|sin|a)\s+(?=\S)/gi,'$1&nbsp;')).join('');
+  return html.split(/(<[^>]+>)/g).map(part => part.startsWith('<') ? part : part.replace(/\s+/g,' ').replace(/\s+(y|e|o|u)(?=\s)/gi,'&nbsp;$1').replace(/\b(de|desde|para|por|del|al|en|con|sin|a)\s+(?=\S)/gi,'$1&nbsp;')).join('');
 }
 
 /** Shared HTML contract for Astro SSR and the live editor. Labels come from renderInline. */

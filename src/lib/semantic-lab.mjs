@@ -3,7 +3,7 @@ import {gfm,gfmHtml} from 'micromark-extension-gfm';
 import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import {reportFailure} from './diagnostics.mjs';
 export function renderLab(pmd,source){
- const rows=buildTreeTableRows(micromark(pmd,{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
+ const rows=buildTreeTableRows(micromark(pmd.split('\n').map(line=>{const indent=/^(\s*)- /.exec(line)?.[1];return indent===undefined?line:line.replace(/(?<!\\)<br\s*\/?\s*>/gi,'  \n'+indent+'  ');}).join('\n'),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
  const literal=treeReadingSegments(rows).map(s=>s.text).join(' ');
  const normalize=s=>s.replace(/\s+/g,' ').trim();
  return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:normalize(literal)===normalize(source)};

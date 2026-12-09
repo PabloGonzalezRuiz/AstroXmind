@@ -71,3 +71,20 @@ test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
  }
  });
 import {hashText} from '../src/lib/semantic-core.mjs';
+
+test('TT-WRAP-01 nested explicit breaks preserve literal and visual cell',()=>{
+ const pmd='- El [numbering=none]\n  - Congreso<br />y Senado [numbering=none]\n  - conjuntamente [numbering=none]';
+ const r=renderLab(pmd,'El Congreso y Senado conjuntamente');
+ const plan=JSON.parse(r.html.match(/data-tree-reading-plan="([^"]+)"/)[1].replaceAll('&quot;','"'));
+ assert.deepEqual(plan.map(x=>x.text),['El','Congreso y Senado','conjuntamente']);
+ assert.equal(plan[1].treeParent,plan[0].key);
+ assert.ok(r.faithful);assert.match(r.html,/Congreso\s*<br\s*\/?\s*>(?:\s|&nbsp;)*y/);
+});
+
+test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
+ const provenance={commit:'a'.repeat(40),path:'fixture.md'};
+ const pmd='- Congreso<br />y Senado [numbering=none]';
+ const r=await inspectProposal('Congreso y Senado',pmd,provenance);
+ assert.ok(r.structure&&r.faithful);
+ for(const tag of ['<script>','<br onclick="alert(1)" />','<img src=x>']) assert.equal((await inspectProposal('Congreso y Senado',pmd.replace('<br />',tag),provenance)).structure,false);
+});
