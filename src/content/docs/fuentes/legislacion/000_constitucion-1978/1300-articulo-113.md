@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1300-articulo-113
 
 ## Texto legal consolidado (BOE)
 
+Artículo 113
+
 1. El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.
 
 2. La moción de censura deberá ser propuesta al menos por la décima parte de los Diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.

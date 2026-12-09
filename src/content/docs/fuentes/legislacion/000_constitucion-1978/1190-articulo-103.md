@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1190-articulo-103
 
 ## Texto legal consolidado (BOE)
 
+Artículo 103
+
 1. La Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.
 
 2. Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley.

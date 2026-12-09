@@ -52,3 +52,12 @@ test('SEM-REVIEW-CATALOG-01 lists only published raw constitutional articles',as
  assert.equal(entries.some(x=>x.provenance.title==='Artículo 56'),false);
  assert.equal(new Set(entries.map(x=>x.provenance.document)).size,entries.length);
 });
+
+import {literalReviewSource} from '../scripts/semantic-review-sources.mjs';
+test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
+ const literal='1. Texto original.\n\nArtículo 70';
+ assert.equal(literalReviewSource('Artículo 70\n\n'+literal,'Artículo 70'),literal);
+ assert.equal(literalReviewSource('Artículo 70\r\n\r\n'+literal,'Artículo 70'),literal);
+ assert.equal(literalReviewSource(literal,'Artículo 70'),literal);
+ assert.equal(literalReviewSource('Artículo 71\n\n'+literal,'Artículo 70'),'Artículo 71\n\n'+literal);
+});

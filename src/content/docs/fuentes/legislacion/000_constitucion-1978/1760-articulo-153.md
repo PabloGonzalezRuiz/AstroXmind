@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1760-articulo-153
 
 ## Texto legal consolidado (BOE)
 
+Artículo 153
+
 El control de la actividad de los órganos de las Comunidades Autónomas se ejercerá:
 
 a) Por el Tribunal Constitucional, el relativo a la constitucionalidad de sus disposiciones normativas con fuerza de ley.

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0960-articulo-082
 
 ## Texto legal consolidado (BOE)
 
+Artículo 82
+
 1. Las Cortes Generales podrán delegar en el Gobierno la potestad de dictar normas con rango de ley sobre materias determinadas no incluidas en el artículo anterior.
 
 2. La delegación legislativa deberá otorgarse mediante una ley de bases cuando su objeto sea la formación de textos articulados o por una ley ordinaria cuando se trate de refundir varios textos legales en uno solo.

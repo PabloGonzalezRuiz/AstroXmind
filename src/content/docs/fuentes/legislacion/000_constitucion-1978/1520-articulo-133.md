@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1520-articulo-133
 
 ## Texto legal consolidado (BOE)
 
+Artículo 133
+
 1. La potestad originaria para establecer los tributos corresponde exclusivamente al Estado, mediante ley.
 
 2. Las Comunidades Autónomas y las Corporaciones locales podrán establecer y exigir tributos, de acuerdo con la Constitución y las leyes.

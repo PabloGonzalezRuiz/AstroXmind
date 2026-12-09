@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1910-articulo-166
 
 ## Texto legal consolidado (BOE)
 
+Artículo 166
+
 La iniciativa de reforma constitucional se ejercerá en los términos previstos en los apartados 1 y 2 del artículo 87.
 
 ## Elaboración de estudio

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0990-articulo-085
 
 ## Texto legal consolidado (BOE)
 
+Artículo 85
+
 Las disposiciones del Gobierno que contengan legislación delegada recibirán el título de Decretos Legislativos.
 
 ## Elaboración de estudio

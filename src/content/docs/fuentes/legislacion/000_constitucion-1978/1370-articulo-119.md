@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1370-articulo-119
 
 ## Texto legal consolidado (BOE)
 
+Artículo 119
+
 La justicia será gratuita cuando así lo disponga la ley y, en todo caso, respecto de quienes acrediten insuficiencia de recursos para litigar.
 
 ## Elaboración de estudio

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0840-articulo-071
 
 ## Texto legal consolidado (BOE)
 
+Artículo 71
+
 1. Los Diputados y Senadores gozarán de inviolabilidad por las opiniones manifestadas en el ejercicio de sus funciones.
 
 2. Durante el período de su mandato los Diputados y Senadores gozarán asimismo de inmunidad y sólo podrán ser detenidos en caso de flagrante delito. No podrán ser inculpados ni procesados sin la previa autorización de la Cámara respectiva.

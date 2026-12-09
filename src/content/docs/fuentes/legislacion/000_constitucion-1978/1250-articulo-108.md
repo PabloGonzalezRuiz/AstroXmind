@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1250-articulo-108
 
 ## Texto legal consolidado (BOE)
 
+Artículo 108
+
 El Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados.
 
 ## Elaboración de estudio

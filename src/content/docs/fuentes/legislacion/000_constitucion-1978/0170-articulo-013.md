@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0170-articulo-013
 
 ## Texto legal consolidado (BOE)
 
+Artículo 13
+
 1. Los extranjeros gozarán en España de las libertades públicas que garantiza el presente Título en los términos que establezcan los tratados y la ley.
 
 2. Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.

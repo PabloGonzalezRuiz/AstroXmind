@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1940-articulo-169
 
 ## Texto legal consolidado (BOE)
 
+Artículo 169
+
 No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.
 
 ## Elaboración de estudio

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0930-articulo-080
 
 ## Texto legal consolidado (BOE)
 
+Artículo 80
+
 Las sesiones plenarias de las Cámaras serán públicas, salvo acuerdo en contrario de cada Cámara, adoptado por mayoría absoluta o con arreglo al Reglamento.
 
 ## Elaboración de estudio

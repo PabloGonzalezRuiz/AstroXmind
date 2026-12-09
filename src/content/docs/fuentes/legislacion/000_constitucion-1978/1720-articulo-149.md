@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1720-articulo-149
 
 ## Texto legal consolidado (BOE)
 
+Artículo 149
+
 1. El Estado tiene competencia exclusiva sobre las siguientes materias:
 
 1.ª La regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales.

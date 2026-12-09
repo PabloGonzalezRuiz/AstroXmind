@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0970-articulo-083
 
 ## Texto legal consolidado (BOE)
 
+Artículo 83
+
 Las leyes de bases no podrán en ningún caso:
 
 a) Autorizar la modificación de la propia ley de bases.

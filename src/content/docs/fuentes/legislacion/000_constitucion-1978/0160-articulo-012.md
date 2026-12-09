@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0160-articulo-012
 
 ## Texto legal consolidado (BOE)
 
+Artículo 12
+
 Los españoles son mayores de edad a los dieciocho años.
 
 ## Elaboración de estudio

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1440-articulo-126
 
 ## Texto legal consolidado (BOE)
 
+Artículo 126
+
 La policía judicial depende de los Jueces, de los Tribunales y del Ministerio Fiscal en sus funciones de averiguación del delito y descubrimiento y aseguramiento del delincuente, en los términos que la ley establezca.
 
 ## Elaboración de estudio

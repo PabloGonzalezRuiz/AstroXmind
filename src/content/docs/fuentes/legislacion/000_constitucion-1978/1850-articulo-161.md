@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1850-articulo-161
 
 ## Texto legal consolidado (BOE)
 
+Artículo 161
+
 1. El Tribunal Constitucional tiene jurisdicción en todo el territorio español y es competente para conocer:
 
 a) Del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley. La declaración de inconstitucionalidad de una norma jurídica con rango de ley, interpretada por la jurisprudencia, afectará a ésta, si bien la sentencia o sentencias recaídas no perderán el valor de cosa juzgada.

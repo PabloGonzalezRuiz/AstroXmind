@@ -84,7 +84,7 @@ test('TT-04: editable article 159 projection reads the exact legal text, without
   assert.ok(part);
   const model=buildTreeTableRows(renderEditorMarkdown(part.markdown),treeProperties(part.opening));
   const source=read('src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.md');
-  const literal=source.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0];
+  const literal=literalReviewSource(source.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0],'Artículo 159');
   const normalize=s=>s.replace(/\s+/gu,' ').trim();
   assert.equal(normalize(treeReadingSegments(model).map(s=>s.text).join(' ')),normalize(literal));
   assert.deepEqual(model.flat().filter(c=>c.numberingOrigin==='original').map(c=>c.numberLabel),['1.','2.','3.','4.','5.']);
@@ -861,3 +861,5 @@ test('DEVICE-TCL-01 measures actual CSS geometry and excludes sensitive fields; 
  try{const w=dom.window,d=w.document;w.matchMedia=q=>({matches:q.includes('coarse')||q.includes('landscape')});Object.defineProperty(w,'innerWidth',{value:1200,writable:true});Object.defineProperty(w,'innerHeight',{value:800});const m=measureDevice(w);assert.equal(m.viewport.width,1200);assert.equal(m.orientation,'landscape');assert.equal(m.coarse,true);assert.equal(m.memoryGiB,null);let calls=0,stops=0;const lab=installDeviceLab(d.querySelector('section'),w,{unlock:()=>Promise.resolve(),play:()=>{calls++;},stop:()=>{stops++;}});assert.equal(calls,0);d.querySelector('[data-device-piper]').click();await Promise.resolve();assert.equal(calls,1);d.querySelector('[data-device-stop]').click();assert.equal(stops,1);assert.equal(lab.report.piper.outcome,'cancelled');w.innerWidth=800;w.dispatchEvent(new w.Event('resize'));assert.equal(lab.report.capabilities.viewport.width,800);assert.doesNotMatch(JSON.stringify(lab.report),/PRIVATE SAMPLE|userAgent|token/);
  }finally{dom.window.close();}
 });
+
+import {literalReviewSource} from '../scripts/semantic-review-sources.mjs';

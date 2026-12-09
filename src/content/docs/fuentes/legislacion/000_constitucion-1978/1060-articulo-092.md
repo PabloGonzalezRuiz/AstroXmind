@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1060-articulo-092
 
 ## Texto legal consolidado (BOE)
 
+Artículo 92
+
 1. Las decisiones políticas de especial trascendencia podrán ser sometidas a referéndum consultivo de todos los ciudadanos.
 
 2. El referéndum será convocado por el Rey, mediante propuesta del Presidente del Gobierno, previamente autorizada por el Congreso de los Diputados.

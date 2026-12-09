@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1330-articulo-116
 
 ## Texto legal consolidado (BOE)
 
+Artículo 116
+
 1. Una ley orgánica regulará los estados de alarma, de excepción y de sitio, y las competencias y limitaciones correspondientes.
 
 2. El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros por un plazo máximo de quince días, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto y sin cuya autorización no podrá ser prorrogado dicho plazo. El decreto determinará el ámbito territorial a que se extienden los efectos de la declaración.

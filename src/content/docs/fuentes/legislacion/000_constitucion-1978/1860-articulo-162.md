@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1860-articulo-162
 
 ## Texto legal consolidado (BOE)
 
+Artículo 162
+
 1. Están legitimados:
 
 a) Para interponer el recurso de inconstitucionalidad, el Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados, 50 Senadores, los órganos colegiados ejecutivos de las Comunidades Autónomas y, en su caso, las Asambleas de las mismas.

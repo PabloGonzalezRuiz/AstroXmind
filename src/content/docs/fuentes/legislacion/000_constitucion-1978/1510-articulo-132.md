@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1510-articulo-132
 
 ## Texto legal consolidado (BOE)
 
+Artículo 132
+
 1. La ley regulará el régimen jurídico de los bienes de dominio público y de los comunales, inspirándose en los principios de inalienabilidad, imprescriptibilidad e inembargabilidad, así como su desafectación.
 
 2. Son bienes de dominio público estatal los que determine la ley y, en todo caso, la zona marítimo-terrestre, las playas, el mar territorial y los recursos naturales de la zona económica y la plataforma continental.

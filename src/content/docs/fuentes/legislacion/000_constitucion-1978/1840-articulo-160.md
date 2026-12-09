@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1840-articulo-160
 
 ## Texto legal consolidado (BOE)
 
+Artículo 160
+
 El Presidente del Tribunal Constitucional será nombrado entre sus miembros por el Rey, a propuesta del mismo Tribunal en pleno y por un período de tres años.
 
 ## Elaboración de estudio

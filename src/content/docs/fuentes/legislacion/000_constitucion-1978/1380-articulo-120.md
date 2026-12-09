@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1380-articulo-120
 
 ## Texto legal consolidado (BOE)
 
+Artículo 120
+
 1. Las actuaciones judiciales serán públicas, con las excepciones que prevean las leyes de procedimiento.
 
 2. El procedimiento será predominantemente oral, sobre todo en materia criminal.

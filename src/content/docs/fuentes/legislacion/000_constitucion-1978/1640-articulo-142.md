@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1640-articulo-142
 
 ## Texto legal consolidado (BOE)
 
+Artículo 142
+
 Las Haciendas locales deberán disponer de los medios suficientes para el desempeño de las funciones que la ley atribuye a las Corporaciones respectivas y se nutrirán fundamentalmente de tributos propios y de participación en los del Estado y de las Comunidades Autónomas.
 
 ## Elaboración de estudio

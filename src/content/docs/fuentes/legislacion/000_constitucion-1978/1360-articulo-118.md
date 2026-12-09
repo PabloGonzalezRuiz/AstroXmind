@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1360-articulo-118
 
 ## Texto legal consolidado (BOE)
 
+Artículo 118
+
 Es obligado cumplir las sentencias y demás resoluciones firmes de los Jueces y Tribunales, así como prestar la colaboración requerida por éstos en el curso del proceso y en la ejecución de lo resuelto.
 
 ## Elaboración de estudio

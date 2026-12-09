@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1160-articulo-100
 
 ## Texto legal consolidado (BOE)
 
+Artículo 100
+
 Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.
 
 ## Elaboración de estudio

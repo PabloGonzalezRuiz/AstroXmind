@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1710-articulo-148
 
 ## Texto legal consolidado (BOE)
 
+Artículo 148
+
 1. Las Comunidades Autónomas podrán asumir competencias en las siguientes materias:
 
 1.ª Organización de sus instituciones de autogobierno.

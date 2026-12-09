@@ -15,10 +15,19 @@ export async function reviewSources(root){
   if(sections.length!==1||!sections[0][1].trim())continue;
   const title=e.title.replace(/^⚪\s*/u,'');
   if(!/^Artículo \d+$/.test(title))continue;
-  const source=sections[0][1].trim();
+  const source=literalReviewSource(sections[0][1],title);
+  if(!source)continue;
   let verifiedCommit=null;
   try{if(commit&&execFileSync('git',['show',commit+':'+path],{cwd:root,encoding:'utf8'})===text)verifiedCommit=commit;}catch{}
   out.push({source,provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
  }
  return out;
+}
+
+// Only the exact editorial title in its own first paragraph is excluded.
+export function literalReviewSource(section,title){
+ const value=section.trim();
+ if(!/^Artículo \d+$/.test(title))return value;
+ const prefix=title+'\n\n',crlf=title+'\r\n\r\n';
+ return value.startsWith(prefix)?value.slice(prefix.length):value.startsWith(crlf)?value.slice(crlf.length):value;
 }

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1580-articulo-137
 
 ## Texto legal consolidado (BOE)
 
+Artículo 137
+
 El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.
 
 ## Elaboración de estudio

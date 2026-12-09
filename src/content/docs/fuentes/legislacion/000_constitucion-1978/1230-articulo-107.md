@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1230-articulo-107
 
 ## Texto legal consolidado (BOE)
 
+Artículo 107
+
 El Consejo de Estado es el supremo órgano consultivo del Gobierno. Una ley orgánica regulará su composición y competencia.
 
 ## Elaboración de estudio

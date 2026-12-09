@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1700-articulo-147
 
 ## Texto legal consolidado (BOE)
 
+Artículo 147
+
 1. Dentro de los términos de la presente Constitución, los Estatutos serán la norma institucional básica de cada Comunidad Autónoma y el Estado los reconocerá y amparará como parte integrante de su ordenamiento jurídico.
 
 2. Los Estatutos de autonomía deberán contener:
