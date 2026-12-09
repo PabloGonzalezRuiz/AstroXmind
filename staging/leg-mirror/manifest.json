@@ -243,5 +243,55 @@
     "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1360-articulo-118.md",
     "blob": "5ddca5409cdba296222ed9873f1a5e1a8bdb7cc6",
     "pmd": "- **Artículo 118** [role=heading; readable=true; numbering=none]\n  - **CUMPLIMIENTO Y COLABORACIÓN JUDICIAL** [role=descriptor; readable=false; numbering=none]\n- Es obligado [numbering=none]\n  - cumplir las sentencias y demás resoluciones firmes de los Jueces y Tribunales, así como [numbering=arabic; numberingOrigin=editorial]\n  - prestar la colaboración requerida por éstos en el curso del proceso y en la ejecución de lo resuelto. [numbering=arabic; numberingOrigin=editorial]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1370-articulo-119.md",
+    "blob": "3256e0820eb422bd77429ece739f74c35846dec0",
+    "pmd": "- **Artículo 119** [role=heading; readable=true; numbering=none]\n  - **JUSTICIA GRATUITA** [role=descriptor; readable=false; numbering=none]\n- La justicia será gratuita [numbering=none]\n  - cuando así lo disponga la ley y, [numbering=arabic; numberingOrigin=editorial]\n  - en todo caso, respecto de quienes acrediten insuficiencia de recursos para litigar. [numbering=arabic; numberingOrigin=editorial]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1380-articulo-120.md",
+    "blob": "2cf4717a983ef48db7388a1c39f9828e05f91887",
+    "pmd": "- **Artículo 120** [role=heading; readable=true; numbering=none]\n  - **PUBLICIDAD Y ORALIDAD** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - Las actuaciones judiciales serán públicas, [numbering=none]\n  - con las excepciones que prevean las leyes de procedimiento. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - El procedimiento será predominantemente oral, [numbering=none]\n  - sobre todo en materia criminal. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - Las sentencias serán siempre motivadas y se pronunciarán en audiencia pública. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1390-articulo-121.md",
+    "blob": "6696f6966924fa7db532608afd1a4e75354626b4",
+    "pmd": "- **Artículo 121** [role=heading; readable=true; numbering=none]\n  - **INDEMNIZACIÓN POR DAÑOS** [role=descriptor; readable=false; numbering=none]\n- Los daños causados por error judicial, así como los que sean consecuencia del funcionamiento anormal de la Administración de Justicia, [numbering=none]\n- darán derecho a una indemnización a cargo del Estado, [numbering=none]\n- conforme a la ley. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1400-articulo-122.md",
+    "blob": "9eee1d43634978ba6a113ea4eab6474aae658f2a",
+    "pmd": "- **Artículo 122** [role=heading; readable=true; numbering=none]\n  - **CONSEJO GENERAL DEL PODER JUDICIAL** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - La ley orgánica del poder judicial determinará [numbering=none]\n    - la constitución, funcionamiento y gobierno de los Juzgados y Tribunales, así como [numbering=arabic; numberingOrigin=editorial]\n    - el estatuto jurídico de los Jueces y Magistrados de carrera, que formarán un Cuerpo único, y del personal al servicio de la Administración de Justicia. [numbering=arabic; numberingOrigin=editorial]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - El Consejo General del Poder Judicial es el órgano de gobierno del mismo. [numbering=none]\n  - La ley orgánica establecerá su estatuto y el régimen de incompatibilidades de sus miembros y sus funciones, en particular en materia de nombramientos, ascensos, inspección y régimen disciplinario. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - El Consejo General del Poder Judicial estará integrado [numbering=none]\n    - por el Presidente del Tribunal Supremo, que lo presidirá, y [numbering=arabic; numberingOrigin=editorial]\n    - por veinte miembros nombrados por el Rey por un período de cinco años. [numbering=arabic; numberingOrigin=editorial]\n  - De éstos, [numbering=none]\n    - doce entre Jueces y Magistrados de todas las categorías judiciales, en los términos que establezca la ley orgánica; [numbering=arabic; numberingOrigin=editorial]\n    - cuatro a propuesta del Congreso de los Diputados, y [numbering=arabic; numberingOrigin=editorial]\n    - cuatro a propuesta del Senado, [numbering=arabic; numberingOrigin=editorial]\n  - elegidos en ambos casos por mayoría de tres quintos de sus miembros, entre abogados y otros juristas, todos ellos de reconocida competencia y con más de quince años de ejercicio en su profesión. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1410-articulo-123.md",
+    "blob": "b5db534a60d089df8dde258ee5ece16221391214",
+    "pmd": "- **Artículo 123** [role=heading; readable=true; numbering=none]\n  - **TRIBUNAL SUPREMO** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - El Tribunal Supremo, con jurisdicción en toda España, es el órgano jurisdiccional superior en todos los órdenes, [numbering=none]\n  - salvo lo dispuesto en materia de garantías constitucionales. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - El Presidente del Tribunal Supremo será nombrado por el Rey, [numbering=none]\n  - a propuesta del Consejo General del Poder Judicial, [numbering=none]\n  - en la forma que determine la ley. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1420-articulo-124.md",
+    "blob": "a2fcd0fec180d03513c3536c20af76a8b230b889",
+    "pmd": "- **Artículo 124** [role=heading; readable=true; numbering=none]\n  - **MINISTERIO FISCAL** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - El Ministerio Fiscal, sin perjuicio de las funciones encomendadas a otros órganos, tiene por misión [numbering=none]\n    - promover la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley, de oficio o a petición de los interesados, así como [numbering=arabic; numberingOrigin=editorial]\n    - velar por la independencia de los Tribunales y [numbering=arabic; numberingOrigin=editorial]\n    - procurar ante éstos la satisfacción del interés social. [numbering=arabic; numberingOrigin=editorial]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - El Ministerio Fiscal ejerce sus funciones por medio de órganos propios [numbering=none]\n  - conforme a los principios de unidad de actuación y dependencia jerárquica [numbering=none]\n  - y con sujeción, en todo caso, a los de legalidad e imparcialidad. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - La ley regulará el estatuto orgánico del Ministerio Fiscal. [numbering=none]\n- 4\\. [numberingOrigin=original; numbering=none]\n  - El Fiscal General del Estado será nombrado por el Rey, [numbering=none]\n  - a propuesta del Gobierno, [numbering=none]\n  - oído el Consejo General del Poder Judicial. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1430-articulo-125.md",
+    "blob": "49b8f5ca703f55316ef25a4ed32fb4b6728b95f5",
+    "pmd": "- **Artículo 125** [role=heading; readable=true; numbering=none]\n  - **PARTICIPACIÓN CIUDADANA EN LA JUSTICIA** [role=descriptor; readable=false; numbering=none]\n- Los ciudadanos podrán [numbering=none]\n  - ejercer la acción popular y [numbering=arabic; numberingOrigin=editorial]\n  - participar en la Administración de Justicia mediante la institución del Jurado, en la forma y con respecto a aquellos procesos penales que la ley determine, así como en los Tribunales consuetudinarios y tradicionales. [numbering=arabic; numberingOrigin=editorial]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1440-articulo-126.md",
+    "blob": "beb2e7e0b13682a34c191a4b98eb0ce65342ce3f",
+    "pmd": "- **Artículo 126** [role=heading; readable=true; numbering=none]\n  - **POLICÍA JUDICIAL** [role=descriptor; readable=false; numbering=none]\n- La policía judicial depende [numbering=none]\n  - de los Jueces, [numbering=arabic; numberingOrigin=editorial]\n  - de los Tribunales y [numbering=arabic; numberingOrigin=editorial]\n  - del Ministerio Fiscal [numbering=arabic; numberingOrigin=editorial]\n- en sus funciones de averiguación del delito y descubrimiento y aseguramiento del delincuente, [numbering=none]\n- en los términos que la ley establezca. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1450-articulo-127.md",
+    "blob": "9048b686148952a082b68463a04eafe010afd07f",
+    "pmd": "- **Artículo 127** [role=heading; readable=true; numbering=none]\n  - **INCOMPATIBILIDADES JUDICIALES** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - Los Jueces y Magistrados así como los Fiscales, mientras se hallen en activo, no podrán [numbering=none]\n    - desempeñar otros cargos públicos, ni [numbering=arabic; numberingOrigin=editorial]\n    - pertenecer a partidos políticos o sindicatos. [numbering=arabic; numberingOrigin=editorial]\n  - La ley establecerá el sistema y modalidades de asociación profesional de los Jueces, Magistrados y Fiscales. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - La ley establecerá el régimen de incompatibilidades de los miembros del poder judicial, [numbering=none]\n  - que deberá asegurar la total independencia de los mismos. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1470-articulo-128.md",
+    "blob": "81cde706e05c71e63056dc381cc5ce0eb6bd0603",
+    "pmd": "- **Artículo 128** [role=heading; readable=true; numbering=none]\n  - **RIQUEZA E INICIATIVA PÚBLICA** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - Toda la riqueza del país en sus distintas formas y sea cual fuere su titularidad está subordinada al interés general. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Se reconoce la iniciativa pública en la actividad económica. [numbering=none]\n  - Mediante ley se podrá [numbering=none]\n    - reservar al sector público recursos o servicios esenciales, especialmente en caso de monopolio y asimismo [numbering=arabic; numberingOrigin=editorial]\n    - acordar la intervención de empresas cuando así lo exigiere el interés general. [numbering=arabic; numberingOrigin=editorial]"
   }
 ]
