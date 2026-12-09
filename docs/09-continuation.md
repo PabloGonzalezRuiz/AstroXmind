@@ -1192,3 +1192,8 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 ### 2026-12-09 — Aceptación física PR #160 · Artículo 76
 
 **10/10 OK.** Usuario confirma descripción temática, descriptores blancos y mayúsculas, numeración original, editorial con fondo negro, capitalización visual, alineación superior derecha de El y Sus conclusiones, BR y jerarquía, Eco lee cabecera y omite descriptores, cotejo literal satisfactorio. Sin fallos pendientes. TT-ALIGN-01 y elaboración semántica Art76 aceptadas; SEM-WRAP-01 jerarquía y BR aceptados. PR #160 merge 552e5059c72987edd9b5325710e75f327a90cfef; CI 48290605356, Wiki 48290952278, Pages 48290952481 success. Usuario anuncia mejora posterior aún sin especificar; no anticipar cambios. Esta aceptación no cierra SEM-PERSIST-01 ni TT-06.5 global.
+
+
+### TT-BORDER-03 / TT-GRAY-01 (2026-12-09)
+- TT-BORDER-03: aceptación visual del usuario («muy bien») con captura del artículo 76 tras Pages #48304952205, commit 03a42505. Perímetro de cabecera aceptado; no implica aceptación independiente de plegado.
+- TT-GRAY-01: PR #164, gris estructural común #536274 para cabecera, descriptores y numeración original en estudio, incluidas variantes contraste/color. Numeración editorial y contenido legible conservados. Pendiente CI, Pages y aceptación física.
