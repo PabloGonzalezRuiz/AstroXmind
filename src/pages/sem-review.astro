@@ -4,17 +4,18 @@ import {reviewEngines} from '../lib/semantic-batch-review.mjs';
 import {reviewSources} from '../../scripts/semantic-review-sources.mjs';
 const sources=await reviewSources(process.cwd());
 const initial=sources.find((x: {provenance:{document:string}})=>x.provenance.document==='Constitucion1978.TituloIII.CapituloI.Articulo070')??sources[0];
-if(!initial)throw new Error('No hay fuentes elegibles');
+
 import promptTemplate from '../../docs/semantic-prompt.md?raw';
 import {buildSemanticPrompt} from '../lib/semantic-prompt.mjs';
-const provenance=initial.provenance;
-const source=initial.source;
-const prompt=buildSemanticPrompt(promptTemplate,initial);
+const provenance=initial?.provenance;
+const source=initial?.source??'';
+const prompt=initial?buildSemanticPrompt(promptTemplate,initial):'';
 const pmd='';
 ---
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><title>Revisión de propuesta · AstroXmind</title></head>
 <body>
+  {initial && provenance ? <>
   <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
   <main data-sem-lab data-copy-format="complete" data-provenance={JSON.stringify(provenance)} data-sources={JSON.stringify(sources)} data-prompt-template={promptTemplate}>
     <label>Artículo sin elaboración <select data-review-source>{sources.map((item: {provenance:{document:string,title:string}})=><option value={item.provenance.document} selected={item.provenance.document===provenance.document}>{item.provenance.title}</option>)}</select></label>
@@ -29,6 +30,7 @@ const pmd='';
     <p data-review-status role="status"></p><details><summary>Procedencia y comprobaciones</summary><pre data-review-manifest></pre></details>
     <p>Por ahora, copia el contenido del bloque de código generado por ChatGPT y pégalo en la segunda columna. La tabla se actualiza al escribir. No hay API de IA conectada; no se envía texto a ningún servidor.</p>
   </main>
+  </> : <main><h1>Revisión de propuesta</h1><p role="status">No hay artículos sin elaboración elegibles para revisión.</p><p>Los artículos ya elaborados permanecen protegidos. No se ha habilitado ninguna propuesta ni escritura.</p></main>}
 </body></html>
 <script>
  import '../../examples/astro-component-lab/src/components/tree-table-client';
