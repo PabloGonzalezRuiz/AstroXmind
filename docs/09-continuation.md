@@ -1181,3 +1181,9 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 ### TT-WRAP-01B.2 — aceptación física (2026-12-09)
 - Pablo confirma OK en exportación sin edición, apertura XMind Desktop y reimportación AstroXmind con saltos conservados.
 - Siguiente: TT-WRAP-01B.3, editar saltos en PMD mediante `<br />`, añadir y eliminar saltos dentro del mismo nodo, comprobar previsualización, exportación y reimportación; conservar identidad y estructura.
+
+
+### TT-WRAP-01B.3 — aceptación física definitiva (2026-12-09)
+- OK confirmado por Pablo mediante capturas de XMind Desktop y reimportación AstroXmind: título editado con tres renglones, sin br literal ni saltos duplicados.
+- PR #156, merge 08ab68273e804bfbbf5c2f5335cac1d26c0b0edd. CI superado tras reintento por fallo transitorio de descarga Piper; Wiki Build superado. Publicación confirmada físicamente por usuario.
+- TT-WRAP-01A y TT-WRAP-01B.1/B.2/B.3 aceptados. Siguiente: retomar SEM-FIX y TT-ALIGN según dependencias; TT-FONT-01 diferido para próximo despliegue funcional.
