@@ -1173,3 +1173,6 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 - OK confirmado por Pablo en Original, Alto contraste y XMind Color (provisional), tras PR #155 y Pages #48273478371, commit 9fcac5b88560ce672c65fa6197c83b16432a98d0.
 - Los cuatro saltos internos permanecen en una única celda, sin etiquetas HTML visibles.
 - Siguiente: TT-WRAP-01B.2, exportación XMind y reimportación, verificar título nativo, identidad y estructura.
+
+
+- **TT-FONT-01 (mejora menor diferida):** Pablo observa que los controles de tamaño de fuente no producen efecto en el perfil Original del importador XMind, aunque funcionan en otros perfiles. Revisar la precedencia CSS y hacer efectivo el ajuste también en Original, conservando el tamaño inicial nativo; comprobar los tres perfiles. Incorporar en un próximo desarrollo con despliegue previsto, sin bloquear TT-WRAP ni abrir una publicación funcional exclusiva.
