@@ -169,3 +169,8 @@ html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) 
 /* Fallback must escape ancestor stacking contexts without reparenting the live table. */
 html:has(.tree-table-frame.is-fullscreen) :is(header.header, mobile-starlight-toc, [data-ax-mobile-index-host], .sidebar-pane, .right-sidebar-container, nav.source-mobile-tree) { visibility:hidden; pointer-events:none; }
 .tree-table-frame.is-fullscreen .tree-actions-layer { z-index:20; }
+
+/* TT-GRAY-01: structural labels share the original-number neutral palette in study mode. */
+astro-xmind-tree-table[data-tree-profile="study"] { --ax-tree-structural-gray: #536274; }
+astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]),
+html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]) { background:var(--ax-tree-structural-gray); color:#fff; }
