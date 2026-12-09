@@ -1,3 +1,7 @@
+## TT-WRAP-01A — aceptación visual física 2026-12-09
+
+PR #154 fusionada en d062949fec67e1efb7e558f8e64ad51147f282ae; CI 48270222359 y Wiki 48270512640 SUCCESS; Pages 48270512695 completado según captura. Pablo confirma OK visual en /sem-review/: dos celdas, segunda con cinco líneas internas, sin nodos adicionales. Pendiente TT-WRAP-01B reversibilidad XMind y Eco; no extrapolar aceptación. PR #153 conserva contrato semántico pendiente.
+
 
 ## TT-WRAP-01 — integración en revisión
 
