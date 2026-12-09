@@ -487,3 +487,7 @@ PMD usa `<br />`; Markdown convencional usa dos espacios finales y LF; XMind nat
 
 ### SEM-WRAP-01 — jerarquía de apartados
  Cada apartado con numeración original debe ser padre de todo su contenido hasta el siguiente apartado del mismo nivel. Indenta dos espacios adicionales sus descripciones y fragmentos; los hijos de enumeraciones internas añaden otros dos. Si el número ocupa un nodo propio, usa el número escapado (por ejemplo 1 seguido de barra inversa y punto) con numberingOrigin=original y numbering=none; nunca dejes sus bloques como hermanos del número. La cabecera del artículo permanece hermana de los apartados. Los saltos internos no cambian la indentación.
+
+
+### TT-ALIGN-01 y elaboración editorial
+ Tras la cabecera identificativa añade un descriptor temático editorial hermano, con role=descriptor; readable=false; numbering=none. Todos los textos descriptivos añadidos usan esos atributos, nunca role=heading. Numera editorialmente las enumeraciones semánticas reales mediante numbering=arabic; numberingOrigin=editorial; conserva las letras originales en el PMD y deja la capitalización al perfil de estudio. No numeres fragmentos lineales. TT-ALIGN-01: contenido padre no numerado arriba a la derecha, terminales arriba a la izquierda; el renderizador aplica la regla automáticamente.
