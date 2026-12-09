@@ -61,3 +61,13 @@ test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
  assert.equal(literalReviewSource(literal,'Artículo 70'),literal);
  assert.equal(literalReviewSource('Artículo 71\n\n'+literal,'Artículo 70'),'Artículo 71\n\n'+literal);
 });
+
+ test('SEM-REVIEW editorial source preserves complete content and literal hash independently',async()=>{
+ const entries=await reviewSources(process.cwd());
+ for(const title of ['Artículo 10','Artículo 100','Artículo 169']){
+ const item=entries.find(x=>x.provenance.title===title);assert.ok(item);
+ assert.equal(item.displaySource,title+'\n\n'+item.source);
+ assert.equal(item.provenance.sourceHash,await hashText(item.source));
+ }
+ });
+import {hashText} from '../src/lib/semantic-core.mjs';
