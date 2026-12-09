@@ -88,3 +88,12 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.ok(r.structure&&r.faithful);
  for(const tag of ['<script>','<br onclick="alert(1)" />','<img src=x>']) assert.equal((await inspectProposal('Congreso y Senado',pmd.replace('<br />',tag),provenance)).structure,false);
 });
+
+ test('SEM-WRAP-01 article 76 actual validator',async()=>{
+ const entries=await reviewSources(process.cwd());
+ const item=entries.find(x=>x.provenance.title==='Artículo 76');assert.ok(item);
+ const proposal="- **Artículo 76** [role=heading; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n- **NOMBRAMIENTO DE<br />COMISIONES DE INVESTIGACIÓN** [role=heading; readable=false; numbering=none]\n- El Congreso y [numbering=none]\n- el Senado, y, [numbering=none]\n- en su caso, ambas Cámaras conjuntamente, [numbering=none]\n- podrán nombrar Comisiones de investigación<br />sobre cualquier asunto de interés público. [numbering=none]\n- **CONCLUSIONES** [role=heading; readable=false; numbering=none]\n- Sus conclusiones [numbering=none]\n  - no serán vinculantes para los Tribunales, ni [numbering=none]\n  - afectarán a las resoluciones judiciales, [numbering=none]\n- **COMUNICACIÓN<br />AL MINISTERIO FISCAL** [role=heading; readable=false; numbering=none]\n- sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal<br />para el ejercicio, cuando proceda,<br />de las acciones oportunas. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n- **OBLIGACIÓN DE<br />COMPARECER** [role=heading; readable=false; numbering=none]\n- Será obligatorio comparecer<br />a requerimiento de las Cámaras. [numbering=none]\n- **SANCIONES POR<br />INCUMPLIMIENTO** [role=heading; readable=false; numbering=none]\n- La ley regulará las sanciones<br />que puedan imponerse por incumplimiento<br />de esta obligación. [numbering=none]";
+ const result=await inspectProposal(item.source,proposal,item.provenance);
+ for(const key of ['structure','faithful','numbering','header']) assert.equal(result[key],true,key);
+ assert.match(renderLab(proposal,item.source).html,/COMUNICACIÓN\s*<br\s*\/?\s*>/);
+ });
