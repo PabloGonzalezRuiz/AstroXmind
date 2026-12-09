@@ -491,3 +491,6 @@ PMD usa `<br />`; Markdown convencional usa dos espacios finales y LF; XMind nat
 
 ### TT-ALIGN-01 y elaboración editorial
  Tras la cabecera identificativa añade un descriptor temático editorial hermano, con role=descriptor; readable=false; numbering=none. Todos los textos descriptivos añadidos usan esos atributos, nunca role=heading. Numera editorialmente las enumeraciones semánticas reales mediante numbering=arabic; numberingOrigin=editorial; conserva las letras originales en el PMD y deja la capitalización al perfil de estudio. No numeres fragmentos lineales. TT-ALIGN-01: contenido padre no numerado arriba a la derecha, terminales arriba a la izquierda; el renderizador aplica la regla automáticamente.
+
+
+SEM-FIX: prevalece la cabecera legible con un único hijo descriptor temático; la cabecera es hermana de los apartados. Excluir únicamente la cabecera identificativa del cotejo, no de Eco. Numerar coordinaciones reales con introducción común, por ejemplo El > Congreso y / el Senado, y, / en su caso, ambas Cámaras conjuntamente,. Mantener literal y BR.
