@@ -8,6 +8,9 @@ const git=(...args)=>execFileSync('git',args,{cwd:root});
 const apply=process.argv.includes('--apply');
 const candidates=await reviewSources(root);
 const plan=[];
+const eligiblePaths=new Set(candidates.map(x=>x.provenance.path));
+const changedPaths=git('diff','--name-only','-z',base,'--','src/content/docs').toString('utf8').split('\0').filter(Boolean);
+for(const path of changedPaths)if(!eligiblePaths.has(path))throw Error('Changed excluded document: '+path);
 for(const {source,provenance:{path,title}} of candidates){
  const before=git('show',base+':'+path);
  const original=before.toString('utf8');
