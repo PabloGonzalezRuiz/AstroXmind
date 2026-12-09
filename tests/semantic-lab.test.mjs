@@ -162,3 +162,20 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.match(rule,/data-ax-tree-appearance="contrast"/);
  assert.match(rule,/data-ax-tree-appearance="color"/);
  });
+
+import {buildSemanticPrompt} from '../src/lib/semantic-prompt.mjs';
+test('SEM-PROMPT-02 complete independent request preserves example and switches target',async()=>{
+ const rules=readFileSync(new URL('../docs/semantic-prompt.md',import.meta.url),'utf8');
+ const items=await reviewSources(process.cwd());
+ for(const title of ['Artículo 70','Artículo 76']){
+ const item=items.find(x=>x.provenance.title===title);assert.ok(item);
+ const prompt=buildSemanticPrompt(rules,item);assert.ok(prompt.startsWith(rules));
+ assert.ok(prompt.endsWith(item.source));assert.ok(prompt.includes(JSON.stringify(item.provenance)));
+ assert.ok(prompt.includes('Primera fila exacta: - **'+title+'**'));
+ assert.ok(prompt.includes('## Ejemplo aceptado: artículo 76'));
+ }
+ const pmd=rules.split('PMD de referencia:\n```markdown\n')[1].split('\n```')[0];
+ const item=items.find(x=>x.provenance.title==='Artículo 76');
+ const result=await inspectProposal(item.source,pmd,item.provenance);
+ for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
+});
