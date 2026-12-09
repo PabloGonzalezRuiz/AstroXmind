@@ -411,6 +411,13 @@ export function renderTreeTableHtml(rows: TableCell[][], idPrefix = ''): string 
       }
       ancestor = positions.get(ancestor.parent)?.cell;
     }
+    const root = rows[0]?.[0];
+    if (root?.role === 'heading' && pos.index === 0) {
+      edges.add('top');
+      edges.add('bottom');
+      if (cell === root) edges.add('left');
+      if (cell.level + (cell.colspan ?? 1) >= depth || cell === header) edges.add('right');
+    }
     return [...edges].map(edge=>'border-'+edge+':2px solid #000').join(';');
   };
   const renderCell = (cell: TableCell) => {
