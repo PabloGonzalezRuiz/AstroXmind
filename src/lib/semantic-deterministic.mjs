@@ -11,6 +11,14 @@ export function explicitCoordination(text){
  if(items.some(x=>x.split(/\s+/).length>9||/[():;]/u.test(x)||/\b(?:que|cuando|aunque|si|pero|porque)\b/iu.test(x)))return null;
  return {parent:m[1],items};
 }
+// R15: repeated determiner in a short nominal coordination after a shared infinitive.
+export function implicitCoordination(text){
+ const m=text.match(/^(.+?\b(?:de|a|por|para)\s+)(el|la|los|las)\s+([^,;.!?]+?)\s+(y|o|ni)\s+(el|la|los|las)\s+([^,;!?]+)$/u);
+ if(!m)return null;
+ const [,prefix,det,left,conj,det2,right]=m;
+ if(left.split(/\s+/).length>4||right.split(/\s+/).length>4||/\b(?:que|cuando|si|pero|aunque)\b/u.test(left+' '+right))return null;
+ return {parent:prefix.trim(),items:[det+' '+left+' '+conj,det2+' '+right]};
+}
 export function generateDeterministic(source,title,{revision=2}={}){
  if(!/^Artículo \d+$/u.test(title)||!source.trim())throw Error('Unsupported source');
  const rows=[],literal=[];
@@ -27,7 +35,7 @@ export function generateDeterministic(source,title,{revision=2}={}){
   for(const chunk of chunks){
    add(depth,descriptor,'');
    const parts=revision>=2?chunk.split(/(?<=;)\s+(?=\p{L})/u):[chunk];
-   for(const part of parts.flatMap(p=>revision>=3?p.split(/(?<=,)\s+(?=(?:sin perjuicio de que|cuando proceda,)\b)/u):[p])){const coordination=revision>=4?explicitCoordination(part):null;if(coordination){literal.push(coordination.parent,...coordination.items);add(depth,escape(coordination.parent));for(const item of coordination.items)add(depth+1,escape(item),' [numbering=arabic; numberingOrigin=editorial]');continue;}literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
+   for(const part of parts.flatMap(p=>revision>=3?p.split(/(?<=,)\s+(?=(?:sin perjuicio de que|cuando proceda,)\b)/u):[p])){const coordination=revision>=4?(explicitCoordination(part)||(revision>=5?implicitCoordination(part):null)):null;if(coordination){literal.push(coordination.parent,...coordination.items);add(depth,escape(coordination.parent));for(const item of coordination.items)add(depth+1,escape(item),' [numbering=arabic; numberingOrigin=editorial]');continue;}literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
   }
  }
  if(norm(literal.join(' '))!==norm(source))throw Error('Literal reconstruction mismatch');

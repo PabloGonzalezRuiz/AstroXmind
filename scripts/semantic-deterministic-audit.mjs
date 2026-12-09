@@ -11,7 +11,7 @@ for(const file of files){
  const literal=source?.replace(new RegExp('^'+title+'\\s*\\n\\s*\\n'),'');
  let classification='missing';const versions={};
  if(literal&&reference){try{const check=await inspectProposal(literal,reference,{title});classification=check.faithful&&check.structure&&check.numbering&&check.header?'canonical-literal':'not-canonical-literal';}catch{classification='unparseable';}}
- if(literal){for(const revision of [1,2,3,4]){try{const p=generateDeterministic(literal,title,{revision});const c=await inspectProposal(literal,p.pmd,{title});const v={faithful:c.faithful,structure:c.structure,numbering:c.numbering,header:c.header,rows:p.pmd.split('\n').length};versions['v'+revision]=v;}catch(e){versions['v'+revision]={error:e.message};}}}
+ if(literal){for(const revision of [1,2,3,4,5]){try{const p=generateDeterministic(literal,title,{revision});const c=await inspectProposal(literal,p.pmd,{title});const v={faithful:c.faithful,structure:c.structure,numbering:c.numbering,header:c.header,rows:p.pmd.split('\n').length};versions['v'+revision]=v;}catch(e){versions['v'+revision]={error:e.message};}}}
  results.push({file,split:n%5===0?'evaluation':'development',classification,...versions});
 }
 console.log(JSON.stringify({count:files.length,results},null,2));
