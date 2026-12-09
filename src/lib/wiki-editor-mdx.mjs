@@ -1,4 +1,5 @@
 import {resolvePageMode,pageProfileProps} from '../../examples/astro-component-lab/src/components/page-mode.mjs';
+import {treeBreakMarkdown} from './tree-break-markdown.mjs';
 import {semanticBody} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
@@ -106,7 +107,7 @@ function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
   const props = pageProfileProps(treeProperties(part.opening),resolvePageMode(doc.defaultView,doc.documentElement.dataset.pageMode));
   const semantic=semanticBody(part.markdown);
   const raw=semantic.record?part.markdown.slice(semantic.offset):part.markdown;
-  const rows = buildTreeTableRows(renderMarkdown(raw), props);
+  const rows = buildTreeTableRows(renderMarkdown(treeBreakMarkdown(raw)), props);
   const template = doc.createElement('template');
   template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`);
   const element = template.content.firstElementChild;

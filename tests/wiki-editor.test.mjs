@@ -1192,3 +1192,19 @@ test('PAGE-MODE-01 measures actual variant HTML overhead and Eco targets selecte
  cleanup();
  }finally{eco.window.close();}
 });
+
+test('TT-WRAP imported TreeTable preserves breaks and source ranges', () => {
+  const dom = new JSDOM(renderPage('xmind'), {url:'https://example.test/AstroXmind/xmind/'});
+  try {
+    const doc=dom.window.document;
+    const root=doc.querySelector('[data-practice-editor]');
+    const source='<TreeTable>\n\n- Todo seguido [numbering=none]\n- con saltos<br />dentro<br />de<br />la<br />celda [numbering=none]\n\n</TreeTable>';
+    const target=doc.createElement('div');
+    createMdxPreview(root,source,renderEditorMarkdown)(source,target);
+    const cells=target.querySelectorAll('[data-tree-key]');
+    assert.equal(cells.length,2);
+    assert.equal(cells[1].querySelectorAll('br').length,4);
+    assert.doesNotMatch(cells[1].textContent,/<br\s*\/>/);
+    assert.equal(source.split('\n').filter(l=>l.startsWith('- ')).length,2);
+  } finally {dom.window.close();}
+});
