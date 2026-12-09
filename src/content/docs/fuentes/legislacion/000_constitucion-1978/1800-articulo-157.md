@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1800-articulo-157
 
 ## Texto legal consolidado (BOE)
 
+Artículo 157
+
 1. Los recursos de las Comunidades Autónomas estarán constituidos por:
 
 a) Impuestos cedidos total o parcialmente por el Estado; recargos sobre impuestos estatales y otras participaciones en los ingresos del Estado.

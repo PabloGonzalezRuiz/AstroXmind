@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1670-articulo-144
 
 ## Texto legal consolidado (BOE)
 
+Artículo 144
+
 Las Cortes Generales, mediante ley orgánica, podrán, por motivos de interés nacional:
 
 a) Autorizar la constitución de una comunidad autónoma cuando su ámbito territorial no supere el de una provincia y no reúna las condiciones del apartado 1 del artículo 143.

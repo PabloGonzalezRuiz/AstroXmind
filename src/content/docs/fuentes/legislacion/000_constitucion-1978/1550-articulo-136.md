@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1550-articulo-136
 
 ## Texto legal consolidado (BOE)
 
+Artículo 136
+
 1. El Tribunal de Cuentas es el supremo órgano fiscalizador de las cuentas y de la gestión económica de Estado, así como del sector público.
 
 Dependerá directamente de las Cortes Generales y ejercerá sus funciones por delegación de ellas en el examen y comprobación de la Cuenta General del Estado.

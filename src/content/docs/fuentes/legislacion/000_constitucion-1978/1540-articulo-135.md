@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1540-articulo-135
 
 ## Texto legal consolidado (BOE)
 
+Artículo 135
+
 1. Todas las Administraciones Públicas adecuarán sus actuaciones al principio de estabilidad presupuestaria.
 
 2. El Estado y las Comunidades Autónomas no podrán incurrir en un déficit estructural que supere los márgenes establecidos, en su caso, por la Unión Europea para sus Estados Miembros.

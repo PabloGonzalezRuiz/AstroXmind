@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1630-articulo-141
 
 ## Texto legal consolidado (BOE)
 
+Artículo 141
+
 1. La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado. Cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica.
 
 2. El gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones de carácter representativo.

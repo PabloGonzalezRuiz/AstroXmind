@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1530-articulo-134
 
 ## Texto legal consolidado (BOE)
 
+Artículo 134
+
 1. Corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales, su examen, enmienda y aprobación.
 
 2. Los Presupuestos Generales del Estado tendrán carácter anual, incluirán la totalidad de los gastos e ingresos del sector público estatal y en ellos se consignará el importe de los beneficios fiscales que afecten a los tributos del Estado.

@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1210-articulo-105
 
 ## Texto legal consolidado (BOE)
 
+Artículo 105
+
 La ley regulará:
 
 a) La audiencia de los ciudadanos, directamente o a través de las organizaciones y asociaciones reconocidas por la ley, en el procedimiento de elaboración de las disposiciones administrativas que les afecten.

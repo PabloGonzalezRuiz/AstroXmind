@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1350-articulo-117
 
 ## Texto legal consolidado (BOE)
 
+Artículo 117
+
 1. La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial, independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.
 
 2. Los Jueces y Magistrados no podrán ser separados, suspendidos, trasladados ni jubilados, sino por alguna de las causas y con las garantías previstas en la ley.

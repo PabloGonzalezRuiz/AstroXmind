@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1890-articulo-165
 
 ## Texto legal consolidado (BOE)
 
+Artículo 165
+
 Una ley orgánica regulará el funcionamiento del Tribunal Constitucional, el estatuto de sus miembros, el procedimiento ante el mismo y las condiciones para el ejercicio de las acciones.
 
 ## Elaboración de estudio
