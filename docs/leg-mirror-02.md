@@ -5,3 +5,7 @@ El Action de 100 propuestas 48379265044 terminó SUCCESS. La rama de preparació
 ## Verificación y LEG-MIRROR-03
 
 Action 48379772970: SUCCESS, pasos 5–8 completados (doble generación, árbol y artefacto). Se añade análisis MDX aislado, comparación YAML, rutas e índice virtual, importación de CSS y comprobación exacta de 100 bajas y 100 altas con blobs esperados. La nueva ejecución debe confirmar estos controles. LEG-MIRROR-03 requiere autorización explícita: regenerar sobre base actual, verificar SHA y árbol, crear commit único en rama de integración, ejecutar controles y solicitar revisión antes de fusionar/publicar. No se aplica en esta fase. El análisis MDX no equivale a compilación Astro ni aceptación visual.
+
+## Cierre verificado
+
+Action 48420001700, job 148718350287, commit 1916f49dc1df09d76353e9bc57e4d52d574fb47c: SUCCESS. Dos ejecuciones: inventory 100 validated drafts 100. Validador: mdx=100, navigation=100, styles=100, status=100. Árbol previsto 06739a540ac3fea3f13c16e1c469263bda7d76e2, count=100, changes=200, mode=preview-only. Comparación exacta de bajas/altas y blobs superada. Artefacto subido correctamente. LEG-MIRROR-02 cerrado técnicamente; LEG-MIRROR-03 listo para autorización. El árbol corresponde a la base indicada y debe regenerarse tras cualquier cambio de base, incluido este registro documental. No se han aplicado originales ni publicado. Compilación Astro y aceptación visual pendientes.
