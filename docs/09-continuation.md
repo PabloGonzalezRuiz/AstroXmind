@@ -1,3 +1,7 @@
+## SEM-REVIEW editorial source — cierre técnico 2026-12-09
+
+PR #152 fusionada en 3c5fbe312154125486040056f64a440edfd8387d. CI #969/#970, Wiki #999/#1000 y Pages #671 SUCCESS. Pages descargó validated-site 16260836915, SHA256 c87957cc1852fa97b9e65a6053915b4dcb8607fc7de2db3cede203ce4700a254 verificado; desplegó github-pages 16260068298, SHA256 8b59c280ce94ba4566715bc85073c1df5fc7eea47fde50c31158c6c89f5ba232, versión exacta del commit. Fuente visible y copia completas, literal/hash separados. Pendiente aceptación física Art10: recuperación inicial, cambio de artículo, copia y comparación literal; HTTP independiente no verificado. No repetir CI/Wiki verdes. TT-06.5 y SEM-PERSIST-01 abiertos; PR #134 suspendida; Aurora intacta.
+
 ## LEG-HEADER-01 — cierre técnico 2026-12-09
 
 100 artículos normalizados; PR #151 fusionada en 770df3057cc1925daed7ff3aa40bd1ba5d611b8a. CI #967, Wiki #997 y Pages #669 SUCCESS. Artefacto 16259971355, SHA256 750f1739bb4438114877da63d2926f543c157d0134c334d08dbd0eff6a0a79f2 verificado en logs de Wiki y Pages. Aceptación física pendiente; no repetir auditoría. Siguiente: SEM-REVIEW-CATALOG-01 tras aceptación; TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta. OBS diagnóstico no bloqueante.
