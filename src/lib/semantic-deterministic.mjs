@@ -3,6 +3,14 @@ const norm=s=>s.replace(/\s+/gu,' ').trim();
 const plain=' [numbering=none]';
 const descriptor='**PENDIENTE DE DESCRIPCIÓN** [role=descriptor; readable=false; numbering=none]';
 const escape=s=>s.replace(/[\\\x60*_[\]<>#&~{}]/gu,'\\$&');
+// R10–R14: only explicit colon-led, simple parallel lists; abstain on ambiguous clauses.
+export function explicitCoordination(text){
+ const m=text.match(/^([^:;.!?]+:)\s+([^:;!?]+)$/u);if(!m)return null;
+ const items=m[2].split(/(?<=,)\s+|\s+(?=(?:y|o|ni)\s)/u);
+ if(items.length<2||items.length>8||!items.slice(0,-1).every(x=>x.endsWith(','))||!/^(?:y|o|ni)\s/u.test(items.at(-1)))return null;
+ if(items.some(x=>x.split(/\s+/).length>9||/[():;]/u.test(x)||/\b(?:que|cuando|aunque|si|pero|porque)\b/iu.test(x)))return null;
+ return {parent:m[1],items};
+}
 export function generateDeterministic(source,title,{revision=2}={}){
  if(!/^Artículo \d+$/u.test(title)||!source.trim())throw Error('Unsupported source');
  const rows=[],literal=[];
@@ -19,7 +27,7 @@ export function generateDeterministic(source,title,{revision=2}={}){
   for(const chunk of chunks){
    add(depth,descriptor,'');
    const parts=revision>=2?chunk.split(/(?<=;)\s+(?=\p{L})/u):[chunk];
-   for(const part of parts.flatMap(p=>revision>=3?p.split(/(?<=,)\s+(?=(?:sin perjuicio de que|cuando proceda,)\b)/u):[p])){literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
+   for(const part of parts.flatMap(p=>revision>=3?p.split(/(?<=,)\s+(?=(?:sin perjuicio de que|cuando proceda,)\b)/u):[p])){const coordination=revision>=4?explicitCoordination(part):null;if(coordination){literal.push(coordination.parent,...coordination.items);add(depth,escape(coordination.parent));for(const item of coordination.items)add(depth+1,escape(item),' [numbering=arabic; numberingOrigin=editorial]');continue;}literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
   }
  }
  if(norm(literal.join(' '))!==norm(source))throw Error('Literal reconstruction mismatch');
