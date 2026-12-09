@@ -1,3 +1,7 @@
+## LEG-HEADER-01 — cierre técnico 2026-12-09
+
+100 artículos normalizados; PR #151 fusionada en 770df3057cc1925daed7ff3aa40bd1ba5d611b8a. CI #967, Wiki #997 y Pages #669 SUCCESS. Artefacto 16259971355, SHA256 750f1739bb4438114877da63d2926f543c157d0134c334d08dbd0eff6a0a79f2 verificado en logs de Wiki y Pages. Aceptación física pendiente; no repetir auditoría. Siguiente: SEM-REVIEW-CATALOG-01 tras aceptación; TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta. OBS diagnóstico no bloqueante.
+
 ## DOC-SYNC-01 — prioridad operativa 2026-12-09
 
 Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
