@@ -1,0 +1,39 @@
+name: LEG header migration audit
+on:
+  push:
+    branches: [fix/leg-header-01]
+    paths:
+      - '.github/workflows/leg-header-audit.yml'
+      - 'scripts/leg-header-migrate.mjs'
+      - 'scripts/semantic-review-sources.mjs'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Dry run
+        run: node scripts/leg-header-migrate.mjs
+      - name: Apply in disposable checkout and verify idempotence
+        run: |
+          node scripts/leg-header-migrate.mjs --apply
+          node scripts/leg-header-migrate.mjs > /tmp/leg-header-plan.json
+          node -e "const p=require('/tmp/leg-header-plan.json'); if(p.pending!==0)process.exit(1); console.log(p)"
+          git diff --check
+          npm run test:semantic
+      - name: Export candidate patch for review
+        run: git diff --binary -- src/content/docs > /tmp/leg-header.patch
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leg-header-candidate
+          path: |
+            /tmp/leg-header.patch
+            /tmp/leg-header-plan.json
