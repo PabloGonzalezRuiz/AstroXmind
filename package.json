@@ -33,7 +33,7 @@
     "obs:gate:strict": "AX_OBS_STRICT=1 node scripts/obs-gate.mjs",
     "test:visual": "node --test tests/guias-sangria.test.mjs tests/layout-chromium.test.mjs",
     "semantic:check": "node scripts/semantic-check.mjs",
-    "test:semantic": "node --test tests/semantic-objects.test.mjs tests/semantic-persist.test.mjs tests/semantic-lab.test.mjs",
+    "test:semantic": "node --test tests/semantic-objects.test.mjs tests/semantic-persist.test.mjs tests/semantic-lab.test.mjs tests/semantic-agent.test.mjs",
     "test:security": "node --test tests/obs-transport.test.mjs tests/obs-boundaries.test.mjs",
     "dev:cost": "node scripts/dev-cost.mjs"
   },

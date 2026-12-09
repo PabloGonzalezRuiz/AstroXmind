@@ -1,0 +1,47 @@
+name: Semantic agent · Individual
+on:
+  workflow_dispatch:
+    inputs:
+      document:
+        description: Exact eligible document ID
+        required: true
+        type: string
+      model:
+        description: GitHub Models model identifier
+        required: true
+        type: string
+      provider:
+        description: Inference provider
+        type: choice
+        options: [github-models]
+        default: github-models
+permissions:
+  contents: read
+  models: read
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/semantic-agent.mjs
+        env:
+          AX_DOCUMENT: ${{ inputs.document }}
+          AX_MODEL: ${{ inputs.model }}
+          AX_PROVIDER: ${{ inputs.provider }}
+          AX_MODELS_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-agent-evidence
+          path: semantic-agent-evidence.json
+          retention-days: 7
+          if-no-files-found: warn
