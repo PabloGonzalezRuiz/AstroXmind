@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/1090-articulo-094
 
 ## Texto legal consolidado (BOE)
 
+Artículo 94
+
 1. La prestación del consentimiento del Estado para obligarse por medio de tratados o convenios requerirá la previa autorización de las Cortes Generales, en los siguientes casos:
 
 a) Tratados de carácter político.
