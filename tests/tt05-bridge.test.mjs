@@ -17,3 +17,14 @@ test('TT05: Astro renderer keeps identity and translates only supported edits to
   assert.throws(()=>restoreTreeTableFromAstro(core,source,'s','r',baseline.mdx.replace('Texto [','**Texto** [')),/RICH_TITLE/);
   assert.throws(()=>restoreTreeTableFromAstro(core,source,'s','r',baseline.mdx.replace('Texto [numbering=none','Texto [numbering=arabic')),/UNSUPPORTED_EDIT/);
 });
+
+test('TT-WRAP: edited breaks become native LF without changing identity',()=>{
+  const multiline={...core,exportNativeTreeTablePmd:()=>{const p=core.exportNativeTreeTablePmd();return {...p,markdown:p.markdown.replace('Texto [','Texto<br />original<br />final [')};}};
+  const baseline=projectTreeTableForAstro(multiline,source,'s','r');
+  assert.deepEqual(restoreTreeTableFromAstro(multiline,source,'s','r',baseline.mdx).edits,[]);
+  const edited=baseline.mdx.replace('Texto<br />original<br />final','Texto unido<br />salto añadido');
+  const result=restoreTreeTableFromAstro(multiline,source,'s','r',edited);
+  assert.deepEqual(result.edits,[{id:'a',title:'1. Texto unido\nsalto añadido'}]);
+  assert.deepEqual(JSON.parse(result.pmd).edits,result.edits);
+  assert.throws(()=>restoreTreeTableFromAstro(multiline,source,'s','r',edited.replace('Texto unido','**Texto unido**')),/RICH_TITLE/);
+});
