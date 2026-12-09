@@ -1,0 +1,17 @@
+[
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0130-articulo-010.md",
+    "blob": "8dbdccdf297e674e2f7ad102d130eb6fec3ac97e",
+    "pmd": "- **Artículo 10** [role=heading; readable=true; numbering=none]\n  - **DIGNIDAD Y DERECHOS FUNDAMENTALES** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - La dignidad de la persona, [numbering=arabic; numberingOrigin=editorial]\n  - los derechos inviolables que le son inherentes, [numbering=arabic; numberingOrigin=editorial]\n  - el libre desarrollo de la personalidad, [numbering=arabic; numberingOrigin=editorial]\n  - el respeto a la ley y a los derechos de los demás [numbering=arabic; numberingOrigin=editorial]\n  - son fundamento del orden político y de la paz social. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce [numbering=none]\n  - se interpretarán de conformidad con [numbering=none]\n    - la Declaración Universal de Derechos Humanos y [numbering=arabic; numberingOrigin=editorial]\n    - los tratados y acuerdos internacionales sobre las mismas materias ratificados por España. [numbering=arabic; numberingOrigin=editorial]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0150-articulo-011.md",
+    "blob": "3699a41535957f4e4d37ffa98d4c4425e42a21d8",
+    "pmd": "- **Artículo 11** [role=heading; readable=true; numbering=none]\n  - **NACIONALIDAD ESPAÑOLA** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - La nacionalidad española [numbering=none]\n    - se adquiere, [numbering=arabic; numberingOrigin=editorial]\n    - se conserva y [numbering=arabic; numberingOrigin=editorial]\n    - se pierde [numbering=arabic; numberingOrigin=editorial]\n  - de acuerdo con lo establecido por la ley. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - Ningún español de origen podrá ser privado de su nacionalidad. [numbering=none]\n- 3\\. [numberingOrigin=original; numbering=none]\n  - El Estado podrá concertar tratados de doble nacionalidad con [numbering=none]\n    - los países iberoamericanos o [numbering=arabic; numberingOrigin=editorial]\n    - con aquellos que hayan tenido o tengan una particular vinculación con España. [numbering=arabic; numberingOrigin=editorial]\n  - En estos mismos países, [numbering=none]\n  - aun cuando no reconozcan a sus ciudadanos un derecho recíproco, [numbering=none]\n  - podrán naturalizarse los españoles sin perder su nacionalidad de origen. [numbering=none]"
+  },
+  {
+    "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0160-articulo-012.md",
+    "blob": "3b1204743725c782e48827cc5c6e6e2762ce96d4",
+    "pmd": "- **Artículo 12** [role=heading; readable=true; numbering=none]\n  - **MAYORÍA DE EDAD** [role=descriptor; readable=false; numbering=none]\n- Los españoles son mayores de edad a los dieciocho años. [numbering=none]"
+  }
+]

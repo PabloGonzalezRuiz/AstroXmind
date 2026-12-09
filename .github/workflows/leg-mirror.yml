@@ -1,0 +1,26 @@
+name: LEG Mirror
+on:
+  push:
+    branches: [feat/leg-mirror-01]
+    paths: ['staging/leg-mirror/manifest.json', 'scripts/leg-mirror.mjs', '.github/workflows/leg-mirror.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: leg-mirror-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/feat/leg-mirror-01'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node scripts/leg-mirror.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leg-mirror-${{ github.sha }}
+          path: staging/leg-mirror/
