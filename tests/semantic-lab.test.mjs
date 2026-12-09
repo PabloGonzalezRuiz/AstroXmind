@@ -137,3 +137,8 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.match(html,/border-left:2px solid #000/);
  assert.match(html,/border-right:2px solid #000/);
  });
+
+ test('TT-BORDER-02 complete table perimeter includes heading',()=>{
+ const html=renderLab('- **Artículo 76** [role=heading; readable=true; numbering=none]','').html;
+ assert.match(html,/<table class="xmind-tree-table" style="border:2px solid #000">/);
+ });
