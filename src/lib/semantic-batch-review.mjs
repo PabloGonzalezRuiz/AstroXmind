@@ -13,7 +13,9 @@ export async function inspectProposal(source,pmd,provenance){
  const structure=shape&&levels[0]===0&&levels.every((v,i)=>!i||v<=levels[i-1]+1);
  const expected=provenance?.title;
  const headingLine=expected?'- **'+expected+'** [role=heading; readable=false; numbering=none]':null;
- const header=expected?lines[0]===headingLine&&lines.length>1&&levels[1]===0&&lines.filter(l=>l.trim()===headingLine).length===1:true;
+ const readableHeading=headingLine?.replace('readable=false','readable=true');
+ const descriptorChild=lines[1]?.startsWith('  - **')&&lines[1]?.endsWith('** [role=descriptor; readable=false; numbering=none]');
+ const header=expected?((lines[0]===headingLine&&levels[1]===0)||(lines[0]===readableHeading&&descriptorChild&&levels[2]===0))&&lines.filter(l=>[headingLine,readableHeading].includes(l.trim())).length===1:true;
  if(!structure)return {...base,structure:false,faithful:false,numbering:false,header:false};
  const result=renderLab(pmd,source);
  const original=source.split(/\r?\n/).flatMap(l=>l.match(/^\s*(\d+\.|[a-z]\))\s+/u)?.[1]??[]);
