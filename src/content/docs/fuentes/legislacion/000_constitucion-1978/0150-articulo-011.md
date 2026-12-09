@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0150-articulo-011
 
 ## Texto legal consolidado (BOE)
 
+Artículo 11
+
 1. La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley.
 
 2. Ningún español de origen podrá ser privado de su nacionalidad.

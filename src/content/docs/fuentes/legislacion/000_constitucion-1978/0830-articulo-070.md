@@ -11,6 +11,8 @@ slug: fuentes/legislacion/000_constitucion-1978/0830-articulo-070
 
 ## Texto legal consolidado (BOE)
 
+Artículo 70
+
 1. La ley electoral determinará las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores, que comprenderán, en todo caso:
 
 a) A los componentes del Tribunal Constitucional.
