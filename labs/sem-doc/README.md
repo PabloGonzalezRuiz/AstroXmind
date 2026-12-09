@@ -1,0 +1,2 @@
+# LAB-LITE-01
+Experimental branch, no PR until acceptance. Download index.html and open locally. Run node labs/sem-doc/test.mjs. No dependencies, no wiki build, no Pages deployment. Only phase 01/02. Full integration checks after acceptance. Existing Pages deployment must not be overwritten. Pilot 169/169 exact repository roundtrip logged in CI 1033; full CI failed. This standalone version has synthetic sample, not full Constitution.
