@@ -18,6 +18,10 @@ try{
   git(['update-index','--add','--cacheinfo','100644,'+blob+','+p.target],{env});
  }
  const tree=git(['write-tree'],{env});
- console.log(JSON.stringify({head,tree,count:plan.length,mode:'preview-only'}));
+ const changes=git(['diff-tree','--no-commit-id','--name-status','--no-renames','-r',head,tree]).split('\n').sort();
+ const expected=plan.flatMap(p=>['D\t'+p.source,'A\t'+p.target]).sort();
+ if(JSON.stringify(changes)!==JSON.stringify(expected))throw Error('Unexpected tree changes');
+ for(const p of plan)if(git(['rev-parse',tree+':'+p.target])!==git(['hash-object',p.mirror]))throw Error('Tree blob mismatch');
+ console.log(JSON.stringify({head,tree,count:plan.length,changes:changes.length,mode:'preview-only'}));
  // No commit, ref update, checkout or push in preparation mode.
 }finally{rmSync(temp,{recursive:true,force:true});}
