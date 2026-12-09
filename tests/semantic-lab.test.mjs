@@ -142,3 +142,11 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  const html=renderLab('- **Artículo 76** [role=heading; readable=true; numbering=none]','').html;
  assert.match(html,/<table class="xmind-tree-table" style="border:2px solid #000">/);
  });
+
+ test('TT-BORDER-03 heading row has explicit bottom perimeter',()=>{
+ const html=renderLab('- **Artículo 76** [role=heading; readable=true; numbering=none]\n  - **COMISIONES** [role=descriptor; readable=false; numbering=none]\n- Texto [numbering=none]','Texto').html;
+ const row=html.match(/<tbody><tr>(.*?)<\/tr>/s)[1];
+ const tags=row.match(/<td\b[^>]*>/g);assert.equal(tags.length,2);
+ for(const tag of tags){assert.match(tag,/border-top:2px solid #000/);assert.match(tag,/border-bottom:2px solid #000/);}
+ assert.match(tags[0],/border-left:2px solid #000/);assert.match(tags[1],/border-right:2px solid #000/);
+ });
