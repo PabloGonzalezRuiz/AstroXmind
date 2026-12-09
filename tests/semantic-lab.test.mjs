@@ -21,10 +21,15 @@ test('SEM-BATCH-REVIEW-01 distinguishes checks and rejects altered or executable
  assert.equal((await inspectProposal(source,'- <script>',provenance)).structure,false);
 });
 
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
+import {loadNavigationEntries} from '../scripts/navigation-content.mjs';
+const canonicalRoot='src/content/docs/fuentes/legislacion/000_constitucion-1978/';
+function canonicalPath(path){const stem=path.replace(/\.mdx?$/,'');const paths=['.md','.mdx'].map(ext=>stem+ext).filter(p=>existsSync(p));assert.equal(paths.length,1);return paths[0];}
+async function canonicalItem(title){const n=title.split(' ').at(-1).padStart(3,'0');const files=readdirSync(canonicalRoot).filter(p=>p.endsWith('-articulo-'+n+'.md')||p.endsWith('-articulo-'+n+'.mdx'));assert.equal(files.length,1);const path=canonicalRoot+files[0],text=readFileSync(path,'utf8');const displaySource=text.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0].trim();const source=literalReviewSource(displaySource,title);const entry=loadNavigationEntries(process.cwd()).find(e=>'src/content/docs/'+e.source===path);assert.ok(entry);return {source,displaySource,provenance:{title,path,document:entry.navigation.id,sourceHash:await hashText(source)}};}
+
 test('SEM-BATCH-REVIEW-02 complete generative Art70 proposal',async()=>{
  const f=JSON.parse(readFileSync(new URL('./fixtures/semantic-art70-proposal.json',import.meta.url),'utf8'));
- const sourceFile=readFileSync(new URL('../'+f.provenance.path,import.meta.url),'utf8');
+ const sourceFile=readFileSync(canonicalPath(f.provenance.path),'utf8');
  assert.ok(sourceFile.includes(f.source));
  const r=await inspectProposal(f.source,f.proposal,f.provenance);
  assert.equal(r.structure,true);assert.equal(r.faithful,true);assert.equal(r.numbering,true);
@@ -45,8 +50,10 @@ test('SEM-HEADER-01 requires a unique unreadable sibling header without changing
 import {reviewSources} from '../scripts/semantic-review-sources.mjs';
 test('SEM-REVIEW-CATALOG-01 lists only published raw constitutional articles',async()=>{
  const entries=await reviewSources(process.cwd());
- const a=entries.find(x=>x.provenance.title==='Artículo 70');
- const b=entries.find(x=>x.provenance.title==='Artículo 71');
+ const a=await canonicalItem('Artículo 70');
+ const b=await canonicalItem('Artículo 71');
+ for(const item of [a,b])assert.equal(entries.some(e=>e.provenance.document===item.provenance.document),item.provenance.path.endsWith('.md'));
+ for(const item of entries){assert.match(item.provenance.path,/\.md$/);assert.match(readFileSync(item.provenance.path,'utf8'),/\*\*Sin elaboración detectada\.\*\*/);}
  assert.ok(a&&b);assert.notEqual(a.source,b.source);assert.notEqual(a.provenance.sourceHash,b.provenance.sourceHash);
  assert.equal(entries.some(x=>x.provenance.title==='Artículo 69'),false);
  assert.equal(entries.some(x=>x.provenance.title==='Artículo 56'),false);
@@ -65,7 +72,7 @@ test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
  test('SEM-REVIEW editorial source preserves complete content and literal hash independently',async()=>{
  const entries=await reviewSources(process.cwd());
  for(const title of ['Artículo 10','Artículo 100','Artículo 169']){
- const item=entries.find(x=>x.provenance.title===title);assert.ok(item);
+ const item=await canonicalItem(title);assert.ok(item);
  assert.equal(item.displaySource,title+'\n\n'+item.source);
  assert.equal(item.provenance.sourceHash,await hashText(item.source));
  }
@@ -91,7 +98,7 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
 
  test('SEM-WRAP-01 article 76 actual validator',async()=>{
  const entries=await reviewSources(process.cwd());
- const item=entries.find(x=>x.provenance.title==='Artículo 76');assert.ok(item);
+ const item=await canonicalItem('Artículo 76');assert.ok(item);
  const proposal="- **Artículo 76** [role=heading; readable=true; numbering=none]\n  - **COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - **NOMBRAMIENTO DE<br />COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n  - El [numbering=none]\n    - Congreso y [numbering=arabic; numberingOrigin=editorial]\n    - el Senado, y, [numbering=arabic; numberingOrigin=editorial]\n    - en su caso, ambas Cámaras conjuntamente, [numbering=arabic; numberingOrigin=editorial]\n  - podrán nombrar Comisiones de investigación<br />sobre cualquier asunto de interés público. [numbering=none]\n  - **CONCLUSIONES** [role=descriptor; readable=false; numbering=none]\n  - Sus conclusiones [numbering=none]\n    - no serán vinculantes para los Tribunales, ni [numbering=arabic; numberingOrigin=editorial]\n    - afectarán a las resoluciones judiciales, [numbering=arabic; numberingOrigin=editorial]\n  - **COMUNICACIÓN<br />AL MINISTERIO FISCAL** [role=descriptor; readable=false; numbering=none]\n  - sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal<br />para el ejercicio, cuando proceda,<br />de las acciones oportunas. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - **OBLIGACIÓN DE<br />COMPARECER** [role=descriptor; readable=false; numbering=none]\n  - Será obligatorio comparecer<br />a requerimiento de las Cámaras. [numbering=none]\n  - **SANCIONES POR<br />INCUMPLIMIENTO** [role=descriptor; readable=false; numbering=none]\n  - La ley regulará las sanciones<br />que puedan imponerse por incumplimiento<br />de esta obligación. [numbering=none]";
  const result=await inspectProposal(item.source,proposal,item.provenance);
  for(const key of ['structure','faithful','numbering','header']) assert.equal(result[key],true,key);
@@ -114,7 +121,7 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  });
 
  test('SEM-SEGMENT-01 article 76 four sibling reading units preserve literal and BR',async()=>{
- const item=(await reviewSources(process.cwd())).find(x=>x.provenance.title==='Artículo 76');assert.ok(item);
+ const item=await canonicalItem('Artículo 76');assert.ok(item);
  const proposal="- **Artículo 76** [role=heading; readable=true; numbering=none]\n  - **COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - **NOMBRAMIENTO DE<br />COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n  - El [numbering=none]\n    - Congreso y [numbering=arabic; numberingOrigin=editorial]\n    - el Senado, y, [numbering=arabic; numberingOrigin=editorial]\n    - en su caso, ambas Cámaras conjuntamente, [numbering=arabic; numberingOrigin=editorial]\n  - podrán nombrar Comisiones de investigación<br />sobre cualquier asunto de interés público. [numbering=none]\n  - **CONCLUSIONES** [role=descriptor; readable=false; numbering=none]\n  - Sus conclusiones [numbering=none]\n    - no serán vinculantes para los Tribunales, ni [numbering=arabic; numberingOrigin=editorial]\n    - afectarán a las resoluciones judiciales, [numbering=arabic; numberingOrigin=editorial]\n  - **COMUNICACIÓN<br />AL MINISTERIO FISCAL** [role=descriptor; readable=false; numbering=none]\n  - sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal [numbering=none]\n  - para el ejercicio, [numbering=none]\n  - cuando proceda, [numbering=none]\n  - de las acciones oportunas. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - **OBLIGACIÓN DE<br />COMPARECER** [role=descriptor; readable=false; numbering=none]\n  - Será obligatorio comparecer<br />a requerimiento de las Cámaras. [numbering=none]\n  - **SANCIONES POR<br />INCUMPLIMIENTO** [role=descriptor; readable=false; numbering=none]\n  - La ley regulará las sanciones<br />que puedan imponerse por incumplimiento<br />de esta obligación. [numbering=none]";
  const result=await inspectProposal(item.source,proposal,item.provenance);
  for(const key of ['structure','faithful','numbering','header']) assert.equal(result[key],true,key);
@@ -168,14 +175,14 @@ test('SEM-PROMPT-02 complete independent request preserves example and switches 
  const rules=readFileSync(new URL('../docs/semantic-prompt.md',import.meta.url),'utf8');
  const items=await reviewSources(process.cwd());
  for(const title of ['Artículo 70','Artículo 76']){
- const item=items.find(x=>x.provenance.title===title);assert.ok(item);
+ const item=await canonicalItem(title);assert.ok(item);
  const prompt=buildSemanticPrompt(rules,item);assert.ok(prompt.startsWith(rules));
  assert.ok(prompt.endsWith(item.source));assert.ok(prompt.includes(JSON.stringify(item.provenance)));
  assert.ok(prompt.includes('Primera fila exacta: - **'+title+'**'));
  assert.ok(prompt.includes('## Ejemplo aceptado: artículo 76'));
  }
  const pmd=rules.split('PMD de referencia:\n```markdown\n')[1].split('\n```')[0];
- const item=items.find(x=>x.provenance.title==='Artículo 76');
+ const item=await canonicalItem('Artículo 76');
  const result=await inspectProposal(item.source,pmd,item.provenance);
  for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
 });
