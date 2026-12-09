@@ -1197,3 +1197,7 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 ### TT-BORDER-03 / TT-GRAY-01 (2026-12-09)
 - TT-BORDER-03: aceptación visual del usuario («muy bien») con captura del artículo 76 tras Pages #48304952205, commit 03a42505. Perímetro de cabecera aceptado; no implica aceptación independiente de plegado.
 - TT-GRAY-01: PR #164, gris estructural común #536274 para cabecera, descriptores y numeración original en estudio, incluidas variantes contraste/color. Numeración editorial y contenido legible conservados. Pendiente CI, Pages y aceptación física.
+
+
+### TT-GRAY-01 — aceptación física (2026-12-09)
+Usuario confirma «MUY BIEN» tras publicación de PR #164, merge 9bad4816c84330153de87683063f41de80473d5f. CI #48309149576, Wiki #48309478453 y Pages #48309478895 success. Paleta estructural aceptada globalmente; no se atribuyen pruebas individuales no comunicadas. Preservar prompt de análisis SEM Review y patrón artículo 76 como referencia de generación. TT-06.5 y SEM-PERSIST-01 permanecen abiertos.
