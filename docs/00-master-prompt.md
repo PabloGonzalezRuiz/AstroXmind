@@ -1,3 +1,9 @@
+## SEM-PROMPT-NODE-01 — contrato permanente del agente
+
+Cada nodo PMD debe contener texto real no vacío, aparte de su numeración y metadatos. Nunca generes un nodo que contenga solo un número, aunque tenga hijos. Integra el primer fragmento literal del apartado en el mismo nodo numerado; conserva el orden de lectura y la puntuación. Ejemplo de sintaxis válida: - 1\. Texto del apartado [numberingOrigin=original; numbering=none]. Antes de devolver la propuesta, revisa todos los nodos y rechaza cualquier nodo vacío.
+
+Regresión observada en Artículo 76: nodo exclusivamente numérico rechazado por TreeTable. Aplicar a toda generación futura, sin alterar literal ni cabecera hermana.
+
 ## DOC-SYNC-01 — prioridad operativa 2026-12-09
 
 Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
