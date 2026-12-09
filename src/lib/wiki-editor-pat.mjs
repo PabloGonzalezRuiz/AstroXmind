@@ -1,3 +1,4 @@
+import {assertMirrorTransition} from './leg-approval.mjs';
 import {assertSemanticRecords} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import { parseDocument } from 'yaml';
@@ -166,6 +167,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
     }
     validatePageSource(draft, root.dataset.documentId);
     if(path.startsWith('src/content/docs/fuentes/')&&path.endsWith('.mdx'))await assertSemanticRecords(draft,baseline);
+    await assertMirrorTransition(draft,baseline,path,root.dataset.documentId);
     const previous = sha;
     const revision = window.crypto.randomUUID();
     const markdown = stampPageRevision(draft, previous, revision, new Date().toISOString());
