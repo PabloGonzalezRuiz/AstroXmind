@@ -106,7 +106,7 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.equal((await inspectProposal(item.source,proposal.replace('Congreso y','Congreso o'),item.provenance)).faithful,false);
  assert.equal((await inspectProposal(item.source,proposal.replace('  - **COMISIONES DE INVESTIGACIÓN**','- **COMISIONES DE INVESTIGACIÓN**'),item.provenance)).header,false);
  const conclusion=plan.find(x=>x.text==='Sus conclusiones');assert.ok(conclusion);
- assert.match(html,new RegExp('<td(?=[^>]*data-tree-key="'+conclusion.key+'")(?=[^>]*style="text-align:right;vertical-align:top")[^>]*>'));
+ assert.match(html,new RegExp('<td(?=[^>]*data-tree-key="'+conclusion.key+'")(?=[^>]*style="text-align:right;vertical-align:top(?:;[^"]*)?")[^>]*>'));
  assert.match(html,/data-tree-role="descriptor" data-tree-readable="false"/);
  assert.match(html,/data-tree-number-origin="editorial"/);assert.match(html,/tree-capitalize/);
  assert.ok(!plan.some(x=>x.text.includes('NOMBRAMIENTO')));
@@ -127,4 +127,13 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  assert.ok(units.every(x=>x.treeParent===units[0].treeParent));
  assert.match(html,/investigación\s*<br\s*\/?\s*>/);
  assert.equal((await inspectProposal(item.source,proposal.replace('cuando proceda,','cuando proceda'),item.provenance)).faithful,false);
+ });
+
+ test('TT-BORDER-01 separate original and editorial counters have complete perimeter',()=>{
+ const html=renderLab('- 1\\. [numberingOrigin=original; numbering=none]\\n  - El [numbering=none]\\n    - Congreso [numbering=arabic; numberingOrigin=editorial]\\n    - Senado [numbering=arabic; numberingOrigin=editorial]'.replaceAll('\\n','\n'),'1. El Congreso Senado').html;
+ assert.match(html,/style="border:2px solid #000" class="tree-number-cell/);
+ assert.match(html,/border-top:2px solid #000/);
+ assert.match(html,/border-bottom:2px solid #000/);
+ assert.match(html,/border-left:2px solid #000/);
+ assert.match(html,/border-right:2px solid #000/);
  });
