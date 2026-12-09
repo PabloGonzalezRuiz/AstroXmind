@@ -18,8 +18,8 @@ export function generateDeterministic(source,title,{revision=2}={}){
   const chunks=body.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÜÑ])/u);
   for(const chunk of chunks){
    add(depth,descriptor,'');
-   const parts=revision===2?chunk.split(/(?<=;)\s+(?=\p{L})/u):[chunk];
-   for(const part of parts){literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
+   const parts=revision>=2?chunk.split(/(?<=;)\s+(?=\p{L})/u):[chunk];
+   for(const part of parts.flatMap(p=>revision>=3?p.split(/(?<=,)\s+(?=(?:sin perjuicio de que|cuando proceda,)\b)/u):[p])){literal.push(part);let line='',wrapped=[];for(const word of part.split(' ')){if(line&&line.length+word.length+1>76){wrapped.push(line);line='';}line+=(line?' ':'')+word;}if(line)wrapped.push(line);add(depth,wrapped.map(escape).join('<br />'));}
   }
  }
  if(norm(literal.join(' '))!==norm(source))throw Error('Literal reconstruction mismatch');
