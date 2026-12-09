@@ -15,10 +15,10 @@ const pmd='';
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><title>Revisión de propuesta · AstroXmind</title></head>
 <body>
-  <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
+  <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa interactiva · GitHub Models. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
   <main data-sem-lab data-copy-format="complete" data-provenance={JSON.stringify(provenance)} data-sources={JSON.stringify(sources)} data-prompt-template={promptTemplate}>
     <label>Artículo sin elaboración <select data-review-source>{sources.map((item: {provenance:{document:string,title:string}})=><option value={item.provenance.document} selected={item.provenance.document===provenance.document}>{item.provenance.title}</option>)}</select></label>
-    <div class="columns">
+    <section class="agent-panel"><h2>Agente de transformación</h2><label>Modelo <input data-agent-model value="openai/gpt-4.1" /></label> <button data-agent-generate type="button">Generar propuesta</button> <button data-agent-cancel type="button" disabled>Cancelar</button><p data-agent-status role="status" aria-live="polite"></p><small>Usa el token de GitHub guardado en este navegador. Requiere permiso Models: read. Envía el prompt y el texto legal a GitHub Models.</small></section><div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source hidden readonly aria-label="Texto original" spellcheck="false">{source}</textarea><textarea data-lab-display-source readonly aria-label="Contenido completo" spellcheck="false">{initial.displaySource}</textarea></section>
       <section><h2>2. PMD editable</h2><textarea data-lab-pmd aria-label="PMD" spellcheck="false">{pmd}</textarea></section>
       <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
@@ -27,12 +27,13 @@ const pmd='';
     <button data-lab-copy type="button">Copiar petición al agente</button>
     <span data-lab-copy-status role="status"></span>
     <p data-review-status role="status"></p><details><summary>Procedencia y comprobaciones</summary><pre data-review-manifest></pre></details>
-    <p>Por ahora, copia el contenido del bloque de código generado por ChatGPT y pégalo en la segunda columna. La tabla se actualiza al escribir. No hay API de IA conectada; no se envía texto a ningún servidor.</p>
+    <p>La generación directa rellena el PMD y actualiza la tabla. La copia manual sigue disponible como alternativa. Ninguna propuesta se guarda automáticamente.</p>
   </main>
 </body></html>
 <script>
  import '../../examples/astro-component-lab/src/components/tree-table-client';
  import {buildSemanticPrompt} from '../lib/semantic-prompt.mjs';
+ import {installInteractiveAgent} from '../lib/semantic-agent-ui.mjs';
  import {installSemanticLab} from '../lib/semantic-lab.mjs';
  const root=document.querySelector('[data-sem-lab]');
  import {inspectProposal} from '../lib/semantic-batch-review.mjs';
@@ -54,6 +55,7 @@ const pmd='';
    source.value=item.source;root.querySelector<HTMLTextAreaElement>('[data-lab-display-source]')!.value=item.displaySource;pmd.value='';root.querySelector<HTMLElement>('[data-lab-copy-status]')!.textContent='';
    source.dispatchEvent(new Event('input'));pmd.dispatchEvent(new Event('input'));
   });
+  installInteractiveAgent(root,items);
   void check();
  }
 </script>
@@ -70,4 +72,5 @@ const pmd='';
  [data-lab-prompt]{height:240px}
  details{margin:12px 0}
  button{font:inherit;padding:8px 14px}
+ .agent-panel{margin:14px 0;background:#f4f7fb;border-radius:8px} [data-agent-status]{white-space:pre-wrap} input{font:inherit;padding:8px;max-width:100%}
 </style>
