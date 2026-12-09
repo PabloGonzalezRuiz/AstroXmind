@@ -36,7 +36,7 @@ export function toList(rows){return rows.map(r=>'- '+r.text.replace(/^(\d+)\. /,
 export const semanticMarker = /^\s*\{\/\* ax-semantic:([^\s]+) \*\/\}[ \t]*\n/;
 export function semanticBody(markdown){const m=markdown.match(semanticMarker);return {record:m?decodeRecord(m[1]):null,body:m?markdown.slice(m[0].length).trim():markdown.trim(),offset:m?m[0].length:0};}
 export function encodeRecord(record){return encodeURIComponent(JSON.stringify(record)).replace(/'/g,'%27');}
-export function decodeRecord(value){try{const r=JSON.parse(decodeURIComponent(value));if(r.schema!==1||!r.id||!reviewStates.includes(r.review)||typeof r.source!=='string'||!Array.isArray(r.history)||!Number.isInteger(r.revision)||!r.sourceHash||typeof r.bodyHash!=='string'||!agents[r.agent])fail('SEM_INVALID');return r;}catch{fail('SEM_INVALID');}}
+export function decodeRecord(value){try{const r=JSON.parse(decodeURIComponent(value));if(r.schema!==1||!r.id||!reviewStates.includes(r.review)||typeof r.source!=='string'||!Array.isArray(r.history)||!Number.isInteger(r.revision)||!r.sourceHash||typeof r.bodyHash!=='string'||(!agents[r.agent]&&r.agent!=='LEG-MIRROR'))fail('SEM_INVALID');return r;}catch{fail('SEM_INVALID');}}
 export async function propose({source,record,previous='',id,agent='AI.SEM',authorized=false}){
  if(record?.review==='validated'&&!authorized)fail('SEM_PROTECTED');
  const sourceHash=await hashText(source);
