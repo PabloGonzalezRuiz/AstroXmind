@@ -98,9 +98,9 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  const html=renderLab(proposal,item.source).html;
  const plan=JSON.parse(html.match(/data-tree-reading-plan="([^"]+)"/)[1].replaceAll('&quot;','"'));
  for(const [number,first,last] of [['1.','El Congreso y','sin perjuicio'],['2.','Será obligatorio','La ley regulará']]) {
-  const parent=plan.find(x=>x.text===number);assert.ok(parent);
+  const parent=plan.find(x=>x.text===number);assert.ok(parent);assert.equal(parent.originalEnumeration,true);
   for(const prefix of [first,last]) assert.equal(plan.find(x=>x.text.startsWith(prefix)).treeParent,parent.key);
-  assert.match(html,new RegExp('data-tree-number-for="'+parent.key+'"[^>]*rowspan="[2-9][0-9]*"|data-tree-number-for="'+parent.key+'"[^>]*rowspan="1[0-9]+"'));
+  const tag=html.match(new RegExp('<td(?=[^>]*data-tree-number-for="'+parent.key+'")(?=[^>]*data-tree-number-origin="original")[^>]*>'))?.[0];assert.ok(tag);assert.match(tag,new RegExp('rowspan="'+(number==='1.'?10:4)+'"'));assert.match(tag,/tree-number-cell/);assert.doesNotMatch(tag,/original-prefix-ambiguous/);
  }
  assert.match(html,/COMUNICACIÓN\s*<br\s*\/?\s*>/);
  });
