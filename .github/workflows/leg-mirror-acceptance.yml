@@ -1,0 +1,29 @@
+name: LEG Mirror acceptance
+on:
+  push:
+    branches: [feat/leg-mirror-03]
+    paths: ['.github/workflows/leg-mirror-acceptance.yml', 'scripts/leg-mirror-acceptance.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    if: github.ref == 'refs/heads/feat/leg-mirror-03'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/leg-mirror-acceptance.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leg-mirror-acceptance-${{ github.sha }}
+          path: acceptance/
+          if-no-files-found: error
+          retention-days: 14
