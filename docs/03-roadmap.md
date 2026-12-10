@@ -1,3 +1,7 @@
+## PMD-AI-01 — contrato universal IA (2026-12-10)
+
+Prioridad de optimización semántica: [docs/pmd-ai-protocol.md](pmd-ai-protocol.md). Un reglamento general para todos los motores, sintaxis PMD por perfil explícito, ejemplos separados, reserva de evaluación inaccesible al generador, JSON Schema local y Promptfoo para evaluación de respuestas manuales o API. Harmony solo adaptador GPT-OSS. Reutilizar constructor y validadores existentes; no crear IR paralelo. PR #188 integrada en f8106889 con CI/Wiki verdes; producción pendiente. Siguiente PMD-AI-02: inventario exhaustivo de gramática, parsers, catálogo y pruebas en Python, TS fijado y Astro; consolidar especificación antes de experimentar. Art159 v001 congelado pero aplazado, no abrir histórico ni modificar aprobaciones. Sin lotes, servicios contratados ni llamadas IA externas. Diseño documentado, no implementado.
+
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
