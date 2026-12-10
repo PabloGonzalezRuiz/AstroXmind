@@ -2,6 +2,7 @@ import {execFileSync} from 'node:child_process';
 import {readFileSync,statSync} from 'node:fs';
 import {assertSemanticRecords} from '../src/lib/semantic-core.mjs';
 import {assertMirrorTransition,isMirrorPath} from '../src/lib/leg-approval.mjs';
+import {assertCanonicalSources} from './semantic-canonical-source.mjs';
 import {readFrontmatter} from './navigation-content.mjs';
 try {
     let base=process.argv[2]||process.env.OBS_BASE||'HEAD^';
@@ -14,5 +15,6 @@ try {
       if(current.includes('ax-semantic:')||previous.includes('ax-semantic:'))await assertSemanticRecords(current,previous);
       if(previous&&isMirrorPath(p))await assertMirrorTransition(current,previous,p,readFrontmatter(previous,p).navigation.id);
     }
+    await assertCanonicalSources(process.cwd());
     console.log('[SEMANTIC-CHECK] OK');
 }catch(error){console.error('[SEMANTIC-CHECK]',error.message);process.exitCode=1;}
