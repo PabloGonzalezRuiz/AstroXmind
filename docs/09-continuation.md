@@ -1,3 +1,11 @@
+## SEM-SOURCE-READER — PR acotada verificada · 2026-12-10
+
+PR [#183](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/183) abierta sobre main. Incluye el lector de solo lectura, el control de identidad por ruta registrada y la regresión del Artículo 76. La prueba coteja literal y hash con la aprobación persistida, rechaza cambios de literal o identidad y comprueba los 169 artículos en orden. El MDX conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96` y la aprobación `515020f`.
+
+En `7e1d7d88137a1a89bd9748bd33954ac0a22505b2`, [CI 48587689829](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48587689829) y [Wiki Build 48587689729](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48587689729) SUCCESS. En local, 33 pruebas semánticas, 8 de seguridad e integridad semántica OK. Laboratorio y reglas experimentales continúan en #169.
+
+Siguiente: comprobar la base y los checks de #183, fusionar si siguen válidos y verificar CI, Pages y el Artículo 76 publicado. Reconciliar #169 con el lector integrado al retomar el laboratorio.
+
 ## SEM-DET-01 — lector de fuente canónica validado en PR #169 · 2026-12-10
 
 La PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) incorpora main. El lector documental y la auditoría determinista consultan el registro canónico para el Artículo 76. La auditoría confirma `canonical-literal` y `skipped-validated`. La prueba verifica el hash de la aprobación persistida, rechaza un literal discrepante y confirma la reconstrucción exacta de 169 artículos. El MDX del 76 conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96` y la aprobación de `515020f`.
