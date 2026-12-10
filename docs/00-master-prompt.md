@@ -1,6 +1,10 @@
-## DOC-SYNC-01 — prioridad operativa 2026-12-09
+## LEG-APPROVAL-01D — punto de arranque del 10 de diciembre de 2026
 
-Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
+Retomar LEG-APPROVAL-01D desde el [registro de continuidad](09-continuation.md#leg-approval-01d--punto-de-arranque-del-10-de-diciembre-de-2026). La revisión de elaboraciones constitucionales es individual. Conservar literal BOE, PMD e identidad, y usar el estado de guardado de GitHub para confirmar cada operación. La aceptación del artículo 76 y cualquier aprobación real corresponden a Pablo.
+
+## DOC-SYNC-01 — registro operativo del 9 de diciembre de 2026
+
+Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). En ese punto, la prioridad era LEG-HEADER-01C: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
 
 ## Cierre verificado OBS-LITE-01 / TEST-LITE-01 / CI-LITE-01 — 2026-12-08
 
