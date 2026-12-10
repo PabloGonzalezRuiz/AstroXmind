@@ -30,3 +30,34 @@ Motor: contrato documental y transporte en xmind-md-ts docs/pmd-implemented-cont
 
 ## Editor MDX
 src/lib/wiki-editor-mdx.mjs splitEditorMdx reconoce componentes conocidos y aliases, separa front matter/imports y cercas; no ejecuta JS/MDX editado. treeProperties admite únicamente propiedades de catálogo conocidas, sin repetición, con valores entre comillas. Un bloque sin cierre se marca unclosed. El editor utiliza el mismo buildTreeTableRows y renderTreeTableHtml; no es otro lenguaje. El contrato de salida IA permanece lista compacta, no JSX ejecutable.
+
+
+## PMD-AI-02D — matriz normativa compacta
+
+El perfil compacto no utiliza front matter, directivas :::pmd ni style_overrides del perfil documental. La generación legislativa emite una lista, no MDX ejecutable. La conformidad se evalúa separadamente de la capacidad de importación nativa.
+
+| ID | Regla | Verificador / evidencia | Ejemplo o condición |
+|---|---|---|---|
+| C01 | Anotación final reservada, claves únicas | tree-table-model.ts; component-catalog.test.mjs | numbering=arabic; start=2 |
+| C02 | Contadores activos, herencia y corte | mismo; node numbering dependencies | numbering=none corta contador heredado |
+| C03 | Formatos romanos y alfabéticos | TT05 editorial counters | IV.z., IV.aa.; romano máximo 3999 |
+| C04 | Origen original y editorial independiente | TT-03.7 original labels | original conserva literal, editorial no se lee |
+| C05 | Descriptores y lectura local | TT-03.1; treeReadingSegments | role=descriptor, readable=auto |
+| C06 | Casillas dedicadas y plegado selectivo | TT-03.2, TT-03.4, TT05 mixed selective folding | no plegar indiscriminadamente hijos sin número |
+| C07 | Cabecera y contenido legislativo | semantic-batch-review.mjs inspectProposal | cabecera editorial separada del literal; compatibilidad histórica no equivale a conformidad estricta |
+| C08 | Transporte vinculado, identidad y edición limitada | scripts/tt05-bridge.mjs; tests/tt05-bridge.test.mjs | ref-xm, título plano y marcador original; no alterar topología |
+| C09 | Saltos dentro de nodo | src/lib/tree-break-markdown.mjs | br como salto visual; sin introducir palabras |
+| C10 | Estilo visual sin cambiar lectura | TT-03.3 study presentation | mayúsculas de descriptor y capitalización visual |
+
+Ejemplo sintético compacto (pendiente fixture independiente):
+
+```markdown
+- Documento [role=heading]
+- Apartado [numbering=arabic; numberingOrigin=editorial]
+  - DESCRIPCIÓN [role=descriptor; numbering=none]
+  - Texto de ejemplo. [numbering=none]
+```
+
+Variantes negativas derivadas de reglas del parser: repetir numbering dentro de una anotación reconocida; start=0 en contador compacto; id no conforme; repetir un ID; añadir clave desconocida a una anotación reconocida. No equiparar estas reglas con las de listas Markdown documentales (start=0 permitido allí). No declarar que el ejemplo sintético ha sido ejecutado. Para generación legislativa se aplica además el reglamento semántico vigente, que preserva literal, orden y puntuación; no deducirlo de este ejemplo genérico.
+
+Contrato documental coordinado: xmind-md-ts commit 5102a7ecd396cf9937408a8497c6f39b2e4fb190, docs/pmd-implemented-contract.md. Baseline de comportamiento permanece da322a39.
