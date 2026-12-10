@@ -20,10 +20,13 @@ test('SEM-VIS-02 exclusive workspace and discard guard',()=>{
 
 
 import {mirrorArticle,transitionMirror,assertMirrorTransition} from '../src/lib/leg-approval.mjs';
+
+// The approval and editor scenarios always start from the pre-approval revision.
+const pendingArt76 = readFileSync(new URL('./fixtures/art76-pending.mdx', import.meta.url), 'utf8');
 test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',async()=>{
  const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
  const id='Constitucion1978.TituloIII.CapituloI.Articulo076';
- const source=readFileSync(path,'utf8'),a=mirrorArticle(source,path,id);
+ const source=pendingArt76,a=mirrorArticle(source,path,id);
  assert.ok(a);
  const next=await transitionMirror(source,{path,id,state:'validated',expectedSource:source,date:'2026-12-09T00:00:00Z'});
  const b=mirrorArticle(next,path,id);
@@ -46,7 +49,7 @@ test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',asy
 test('LEG-APPROVAL-01 does not save from the published table without a current GitHub revision', async t => {
   const path = 'src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
   const id = 'Constitucion1978.TituloIII.CapituloI.Articulo076';
-  const source = readFileSync(path, 'utf8');
+  const source = pendingArt76;
   const scenarios = [
     { name: 'GitHub disconnected', opened: false, disabled: true, remote: source, message: /Conecta GitHub/ },
     { name: 'published revision is stale', opened: true, disabled: false, remote: source + '\n', message: /SEM_STALE/ },
@@ -120,7 +123,9 @@ test('SEM-SOURCE-01 Art76 canonical source, mirror and approval share a hash',as
  await assertCanonicalSources(process.cwd());
  await assert.rejects(canonicalSource(process.cwd(),id,path,page.replace('El Congreso y el Senado','El Congreso o el Senado')),/SEM_SOURCE_MISMATCH/);
  await assert.rejects(canonicalSource(process.cwd(),id,path,page.replace('order: 890','order: 891')),/SEM_SOURCE_IDENTITY/);
- const next=await transitionMirror(page,{path,id,state:'validated',expectedSource:page});
- assert.equal(mirrorArticle(next,path,id).item.record.approval.sourceHash,source.sourceHash);
- assert.equal((await canonicalSource(process.cwd(),id,path,next)).sourceHash,source.sourceHash);
+ const record=mirrorArticle(page,path,id).item.record;
+ assert.equal(record.review,'validated');
+ assert.equal(record.sourceHash,source.sourceHash);
+ assert.equal(record.approval.sourceHash,source.sourceHash);
+ await assertSemanticRecords(page);
 });

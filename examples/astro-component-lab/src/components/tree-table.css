@@ -168,7 +168,23 @@ html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) 
 
 /* Fallback must escape ancestor stacking contexts without reparenting the live table. */
 html:has(.tree-table-frame.is-fullscreen) :is(header.header, mobile-starlight-toc, [data-ax-mobile-index-host], .sidebar-pane, .right-sidebar-container, nav.source-mobile-tree) { visibility:hidden; pointer-events:none; }
+/* Starlight's floating menu can set its own visibility inside the hidden header. */
+html:has(.tree-table-frame.is-fullscreen) starlight-menu-button { display: none !important; }
 .tree-table-frame.is-fullscreen .tree-actions-layer { z-index:20; }
+
+.tree-table-frame .tree-fullscreen[aria-pressed="true"] {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .4rem;
+  width: auto;
+  min-height: 44px;
+  padding-inline: .65rem;
+}
+.tree-fullscreen[aria-pressed="true"]::after { content: "Salir"; }
+.tree-table-frame .tree-fullscreen[aria-pressed="true"] .fullscreen-contract { display: none; }
+.tree-table-frame:fullscreen .tree-toggle-all,
+.tree-table-frame.is-fullscreen .tree-toggle-all { display: none; }
 
 /* TT-GRAY-01: structural labels share the original-number neutral palette in study mode. */
 astro-xmind-tree-table[data-tree-profile="study"] { --ax-tree-structural-gray: #536274; }
