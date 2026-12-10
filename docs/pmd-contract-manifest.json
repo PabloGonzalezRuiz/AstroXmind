@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "status": "candidate-static-audit",
+  "status": "candidate-guarded",
   "astroCodeCommit": "f810688964d387abb587821a528394cae900edf7",
   "coreRepository": "PabloGonzalezRuiz/xmind-md-ts",
   "coreCodeCommit": "da322a39c85a583df1020c8d2f07d68e88767965",
-  "coreDocumentationCommit": "5e6753b3886fb15e2ee90e4daddec9da8c40a1bf",
+  "coreDocumentationCommit": "4b61735b7f851df1230d6cac5fffc08238079626",
   "coreDocumentationPath": "docs/pmd-implemented-contract.md",
   "compactDocumentationPath": "docs/pmd-treetable-implemented.md",
   "trackedAstroBlobs": {
@@ -13,7 +13,13 @@
     "src/lib/tt05-core-pin.mjs": "d1b79a8a599dfcd0cf9e9fe5ebd4e78486ded32f",
     "src/lib/tree-break-markdown.mjs": "9b3e6b9b582accc8c84698f6bdf22c5e3d192058",
     "src/lib/semantic-lab.mjs": "875942eff1ee9702a22d00c291955a6a14676548",
-    "examples/astro-component-lab/src/catalog/components.json": "7238565901ef0ff183aff051dfe26e3e21fc28e5"
+    "examples/astro-component-lab/src/catalog/components.json": "7238565901ef0ff183aff051dfe26e3e21fc28e5",
+    "src/lib/wiki-editor-mdx.mjs": "5d99b54607e69500cd0fce182bdaab46e083682e",
+    "src/lib/tt05-workspace.mjs": "d1a05437330c4a0cd3231bc61cf1a7ff404f97d0",
+    "src/lib/semantic-batch-review.mjs": "50ad05137aaecdbf56ddb29e1959d1f469c95c84",
+    "scripts/prepare-tt05-core.mjs": "d5544868e1bc79d591bf0671e75f7eb9a6ed1582"
   },
-  "policy": "review contracts and cross-repository tests before changing tracked inputs; automatic enforcement pending"
+  "policy": "review contracts and cross-repository tests before changing tracked inputs; local CI guard checks tracked blobs and pin; remote provenance checked during coordinated review",
+  "coreDocumentationBlob": "a8a03cf9c2188267e4418cd6964dbc1c271767ca",
+  "compactDocumentationBlob": "3fb52ddfb38f36628cd397228c91861119fba64d"
 }
