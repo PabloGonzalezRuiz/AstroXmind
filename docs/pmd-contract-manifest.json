@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "status": "candidate-static-audit",
+  "astroCodeCommit": "f810688964d387abb587821a528394cae900edf7",
+  "coreRepository": "PabloGonzalezRuiz/xmind-md-ts",
+  "coreCodeCommit": "da322a39c85a583df1020c8d2f07d68e88767965",
+  "coreDocumentationCommit": "5e6753b3886fb15e2ee90e4daddec9da8c40a1bf",
+  "coreDocumentationPath": "docs/pmd-implemented-contract.md",
+  "compactDocumentationPath": "docs/pmd-treetable-implemented.md",
+  "trackedAstroBlobs": {
+    "examples/astro-component-lab/src/components/tree-table-model.ts": "3fe1d1a397e6cdadee114918299ff7daf6fb99c3",
+    "scripts/tt05-bridge.mjs": "5093fdc9c28b1a746f4de6432abc398afe4d3df2",
+    "src/lib/tt05-core-pin.mjs": "d1b79a8a599dfcd0cf9e9fe5ebd4e78486ded32f",
+    "src/lib/tree-break-markdown.mjs": "9b3e6b9b582accc8c84698f6bdf22c5e3d192058",
+    "src/lib/semantic-lab.mjs": "875942eff1ee9702a22d00c291955a6a14676548",
+    "examples/astro-component-lab/src/catalog/components.json": "7238565901ef0ff183aff051dfe26e3e21fc28e5"
+  },
+  "policy": "review contracts and cross-repository tests before changing tracked inputs; automatic enforcement pending"
+}
