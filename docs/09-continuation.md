@@ -1,3 +1,11 @@
+## SEM-DOC — laboratorio de texto plano publicado · 2026-12-10
+
+PR [#184](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/184) fusionada en `4e0f8683e753f52c433636eee32d91462770de91`. [CI main 48594447388](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48594447388), [Wiki Build 48594793594](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48594793594) y [Pages 48594793686](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48594793686) SUCCESS. Pages descartó la ejecución disparada por el CI del commit documental anterior, como prevé el control de main vigente.
+
+Validación directa de [`/sem-document/`](https://pablogonzalezruiz.github.io/AstroXmind/sem-document/) en Chromium 158: 12/12 casos. Piloto de 169 artículos y literal canónico del 76, limpieza, división, rechazo de cabeceras ambiguas, conservación de la salida anterior y muestra con texto ajeno al piloto. Las acciones observadas no enviaron escrituras y recargar restauró el piloto. El MDX del 76 mantiene el blob de la aprobación `515020f`.
+
+Queda pendiente el alta automatizada de leyes en el catálogo. Siguiente: definir en una sola entrega el flujo mínimo para incorporar una segunda ley de prueba como contenido, reutilizando fuente oficial, versión, identidad y comprobación literal. Las reglas experimentales permanecen en #169.
+
 ## SEM-DOC — PR acotada del laboratorio de texto plano · 2026-12-10
 
 PR [#184](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/184) preparada sobre main en `8c2c718aa4b1a333952608cc2ff883ef9512d396`. Incluye limpieza de transporte, división conservadora, conservación de la salida anterior y regresiones. Utiliza el lector canónico que se integró en #183. El generador, la auditoría experimental y la alineación XMind siguen en #169.
