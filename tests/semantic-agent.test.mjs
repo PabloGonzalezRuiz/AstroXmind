@@ -42,3 +42,28 @@ test('blind manual trial uses only executable rules and literal, freezes evidenc
  assert.equal(evidence.validation.bodyHash.length,64);
  assert.equal(evidence.rulesHash.length,64);
 });
+
+test('manual CLI refuses overwrite and changed prepared prompt',async()=>{
+ const {mkdtemp,writeFile,readFile,rm}=await import('node:fs/promises');
+ const {tmpdir}=await import('node:os');
+ const {join}=await import('node:path');
+ const {spawnSync}=await import('node:child_process');
+ const dir=await mkdtemp(join(tmpdir(),'ax-blind-'));
+ try{
+ const source=join(dir,'source.md'),prompt=join(dir,'prompt.txt'),response=join(dir,'response.txt'),evidence=join(dir,'evidence.json');
+ await writeFile(source,item.source);await writeFile(response,'```markdown\n'+pmd+'\n```');
+ const run=(mode,out,...rest)=>spawnSync(process.execPath,['scripts/semantic-blind-manual.mjs',mode,source,item.provenance.title,item.provenance.document,out,...rest],{encoding:'utf8'});
+ const prepared=run('prepare',prompt);assert.equal(prepared.status,0,prepared.stderr);
+ const hashes=JSON.parse(prepared.stdout);
+ assert.notEqual(run('prepare',prompt).status,0);
+ await writeFile(source,'1. Changed.');
+ assert.notEqual(run('freeze',evidence,response,prompt).status,0);
+ await assert.rejects(readFile(evidence),{code:'ENOENT'});
+ await writeFile(source,item.source);
+ const frozen=run('freeze',evidence,response,prompt);assert.equal(frozen.status,0,frozen.stderr);
+ const raw=await readFile(evidence,'utf8');const e=JSON.parse(raw);
+ for(const key of ['rulesHash','sourceHash','promptHash'])assert.equal(e[key],hashes[key]);
+ assert.notEqual(run('freeze',evidence,response,prompt).status,0);
+ assert.equal(await readFile(evidence,'utf8'),raw);
+ }finally{await rm(dir,{recursive:true,force:true});}
+});
