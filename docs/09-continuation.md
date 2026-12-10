@@ -1,3 +1,7 @@
+## CORE-RELEASE-02L (2026-12-10)
+
+Motor TS PR #3: dependencias integradas 101adf86; regresiones phase-6 86b96f87; continuidad TS f70e1c61. CI final, alcance UUID, obligaciones de terceros y reconciliación documental completa pendientes. Conector sin operación Release directa; preparar GitHub Actions controlado. Mantener pin funcional da322a39 y aplazar PMD-AI-03 hasta distribución y equivalencia verificadas. No modificar aprobaciones.
+
 ## CORE-RELEASE-01 — prioridad de consolidación (2026-12-10)
 
 Pablo prioriza motor oficial antes de PMD-AI-03. TS main 6aca81b5; pin funcional Astro da322a39; documentación integrada 9f8b4bb9 con CI push 48627096384 verde. Candidato TS PR #3 release/core-0.2.0-candidate HEAD 3d0c073580307d49ff8553a9c0a55f0f92188c39; contiene linaje completo, prueba de tema recuperada sin perder LF, versión paquete/API/lock 0.2.0, preflight no-publicación. Rama phase-6 conserva 62 commits exclusivos, revisar pruebas/contratos antes de dar reconciliación por cerrada; no borrar ramas. Pendiente CI, formato, seguridad/licencias, preflight y revisión de paquete; no fusionar/publicar hasta puertas verdes. No hay release ni migración aún. Mantener pin da322a39 y rollback. Después publicar GitHub Release con tarball, checksum y manifiesto, probar instalación y equivalencia real de Astro antes de migrar. PMD-AI-03 aplazado, aprobaciones intactas.
