@@ -1,0 +1,56 @@
+---
+import {constitutionPilot} from '../../scripts/semantic-document-sources.mjs';
+const pilot=await constitutionPilot();
+---
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>SEM-DOC · Laboratorio</title></head><body>
+<h1>Laboratorio documental · Fases 01 y 02</h1>
+<p>Piloto reconstruido desde las fuentes legales del repositorio. No es una descarga íntegra del BOE. Sin guardado automático.</p>
+<main><section><label for="source">Entrada editable</label><textarea id="source">{pilot.text}</textarea><button id="clean">01 · Limpiar</button> <button id="split">02 · Dividir</button></section><section><h2>Resultado</h2><p id="status" role="status"></p><p id="previous-result" hidden>Resultado anterior. Corresponde a una ejecución válida previa.</p><div id="result"></div></section></main>
+<script>
+import {cleanLaw,splitLaw} from '../lib/semantic-document.mjs';
+const source = document.querySelector<HTMLTextAreaElement>('#source')!;
+const result = document.querySelector<HTMLElement>('#result')!;
+const status = document.querySelector<HTMLElement>('#status')!;
+const previousResult = document.querySelector<HTMLElement>('#previous-result')!;
+
+function markPrevious(message: string) {
+ status.textContent = message;
+ previousResult.hidden = !result.hasChildNodes();
+}
+
+function showCleaned() {
+ const pre = document.createElement('pre');
+ pre.textContent = cleanLaw(source.value);
+ result.replaceChildren(pre);
+ previousResult.hidden = true;
+ status.textContent = 'Fase 01: normalización de transporte únicamente';
+}
+
+function showDivision() {
+ const division = splitLaw(source.value);
+ if ('reason' in division) {
+  markPrevious(division.reason);
+  return;
+ }
+
+ const articles = document.createDocumentFragment();
+ for (const article of division.articles) {
+  const details = document.createElement('details');
+  const summary = document.createElement('summary');
+  const pre = document.createElement('pre');
+  summary.textContent = article.heading;
+  pre.textContent = article.body;
+  details.append(summary, pre);
+  articles.append(details);
+ }
+ result.replaceChildren(articles);
+ previousResult.hidden = true;
+ status.textContent = division.articles.length + ' artículos · reconstrucción exacta';
+}
+
+document.querySelector('#clean')?.addEventListener('click', showCleaned);
+document.querySelector('#split')?.addEventListener('click', showDivision);
+source.addEventListener('input', () => markPrevious('Entrada modificada; vuelve a ejecutar.'));
+showDivision();
+</script>
+<style>body{font-family:system-ui;margin:1rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}textarea{width:100%;box-sizing:border-box;height:65vh}pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{max-height:70vh;overflow:auto}button{padding:.6rem}details{border-bottom:1px solid #aaa;padding:.5rem}</style></body></html>

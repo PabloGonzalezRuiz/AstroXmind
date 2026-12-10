@@ -1,0 +1,2 @@
+# Cycle 1
+CI 48324111101 job 148374378549: 69/69 V1 and V2 pass all four validator checks; development 57, evaluation 12. All 69 classified not-canonical-literal (combined criteria, not proof of literal mismatch). Wiki 48324111135 success. Article 76 canonical accepted reference is development only. V3 experimental discourse boundary split; compare token boundaries and exact span/depth, not row count. No independent gold evaluation yet. Do not tune against held-out articles.
