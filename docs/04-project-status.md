@@ -1,3 +1,7 @@
+## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
+
+Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
+
 ## LEG-HEADER-01 — cierre técnico 2026-12-09
 
 100 artículos normalizados; PR #151 fusionada en 770df3057cc1925daed7ff3aa40bd1ba5d611b8a. CI #967, Wiki #997 y Pages #669 SUCCESS. Artefacto 16259971355, SHA256 750f1739bb4438114877da63d2926f543c157d0134c334d08dbd0eff6a0a79f2 verificado en logs de Wiki y Pages. Aceptación física pendiente; no repetir auditoría. Siguiente: SEM-REVIEW-CATALOG-01 tras aceptación; TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta. OBS diagnóstico no bloqueante.
