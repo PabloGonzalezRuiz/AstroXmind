@@ -1,0 +1,9 @@
+{
+  "files": ["src/pages/sem-review.astro", "scripts/semantic-agent.mjs"],
+  "phases": ["quality.gate"],
+  "codes": ["OBS_GATE_REJECTED"],
+  "tests": ["tests/semantic-lab.test.mjs"],
+  "inducedFailure": "La prueba de integración falla si el revisor o el agente apunta a un contrato distinto del catálogo.",
+  "sanitizedResult": "La aserción informa qué entrada está mal conectada. OBS-GATE registra su código fijo sin contenido legal ni credenciales.",
+  "limitations": "Comprueba el cableado de las dos entradas y el ejemplo 76. No certifica la reproducción histórica ni la estabilidad de un modelo generativo."
+}
