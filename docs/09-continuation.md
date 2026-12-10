@@ -1,3 +1,7 @@
+## Prioridad vigente — PMD-AI · 2026-12-10
+
+Decisión expresa de Pablo: objetivo principal especificación normativa, completa y verificable de PMD para generación IA, derivada del código, parser, exportador y pruebas reales. Consolidación interna suficiente con CI, seguridad esencial, versión y rollback; distribución pública, GitHub Release y trabajos accesorios de publicación aplazados. Candidato TS cb2e13ee: CI 48640035742, licencias 48640034725 y preflight 48640034605 SUCCESS. Riesgo UUID residual documentado, no declarar ausencia universal ni autorización pública. Mantener pin Astro da322a39 hasta equivalencia; preservar ramas históricas y aprobaciones. PMD-AI-01/02 continúa inmediatamente con matriz normativa por perfiles, fuentes exactas, restricciones, ejemplos y pruebas; después contrato IA único y ensayo ciego. Esta decisión prevalece sobre prioridades de release anteriores.
+
 ## CORE-RELEASE-02L (2026-12-10)
 
 Motor TS PR #3: dependencias integradas 101adf86; regresiones phase-6 86b96f87; continuidad TS f70e1c61. CI final, alcance UUID, obligaciones de terceros y reconciliación documental completa pendientes. Conector sin operación Release directa; preparar GitHub Actions controlado. Mantener pin funcional da322a39 y aplazar PMD-AI-03 hasta distribución y equivalencia verificadas. No modificar aprobaciones.
