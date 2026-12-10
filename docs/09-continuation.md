@@ -1,3 +1,11 @@
+## SEM-DET-01 — PR #169 reconciliada con el lector integrado · 2026-12-10
+
+PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) actualizada en `84ddd58d0199ca6c42dd20b3f6c9c2107114bbec` sobre main `2904fde1ebbcec5802937a2518402f8526813484`. La auditoría y el laboratorio reutilizan el lector de #183, idéntico al de main. La regresión canónica del Artículo 76 se ejecuta desde `semantic-persist.test.mjs`; el laboratorio conserva su prueba de reconstrucción exacta de 169 artículos. El MDX, la aprobación y las reglas experimentales se conservaron.
+
+[CI 48590319040](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48590319040) y [Wiki Build 48590319044](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48590319044) SUCCESS. En local pasaron `npm run check`, integridad semántica y la prueba Python de alineación XMind. #169 sigue abierta para decidir el alcance de publicación.
+
+Siguiente: revisar el build del laboratorio `/sem-document/` en la rama, comprobar limpieza, división y rechazo de entradas ambiguas, y revisar qué parte de #169 conviene publicar antes de fusionar.
+
 ## SEM-SOURCE-READER — lector canónico integrado y publicado · 2026-12-10
 
 PR [#183](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/183) fusionada en `8dd21134511252fd44d75b136806c72a38293eef`. Los controles de la PR estaban en verde y main solo había avanzado en este registro. [CI main 48588467012](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48588467012), [Wiki Build 48589028196](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48589028196) y [Pages 48589028117](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48589028117) SUCCESS. Pages reutilizó el artefacto validado.
