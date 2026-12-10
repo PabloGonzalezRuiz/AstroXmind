@@ -1,0 +1,30 @@
+name: PMD blind prepare
+on:
+  push:
+    branches: [docs/pmd-ai-01]
+    paths: ['.github/workflows/pmd-blind-prepare.yml']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Execute original constructor
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          node scripts/semantic-blind-manual.mjs prepare experiments/semantic-blind/art159-v002/source.txt 'Artículo 159' 'Constitucion1978.TituloIX.Articulo159' evidence/request.txt | tee evidence/hashes.json
+          sha256sum docs/semantic-prompt.md experiments/semantic-blind/art159-v002/source.txt evidence/request.txt
+          node --input-type=module -e 'import fs from "node:fs"; import crypto from "node:crypto"; import assert from "node:assert/strict"; const h=JSON.parse(fs.readFileSync("evidence/hashes.json")); for(const [k,p] of Object.entries({rulesHash:"docs/semantic-prompt.md",sourceHash:"experiments/semantic-blind/art159-v002/source.txt",promptHash:"evidence/request.txt"})) assert.equal(h[k],crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex"));'
+          cat evidence/request.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: art159-v002-request
+          path: evidence/
+          if-no-files-found: error

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "version": "1.0.0-candidate",
+  "profile": "compact-legislative",
+  "research": {
+    "commit": "a574c49a0a509cf94d9ac8132112a8963a8e8886",
+    "path": "docs/ai-semantic-protocol-research.md"
+  },
+  "knowledge": [
+    "ai/semantic/v1/README.md",
+    "docs/pmd-treetable-implemented.md",
+    "ai/semantic/v1/catalog.json",
+    "docs/semantic-prompt.md",
+    "ai/semantic/v1/examples.md",
+    "ai/semantic/v1/validation.md"
+  ],
+  "cases": [
+    {
+      "id": "art159",
+      "document": "Constitucion1978.TituloIX.Articulo159",
+      "title": "Artículo 159",
+      "source": "experiments/semantic-blind/art159-v002/source.txt",
+      "baselineResponse": "experiments/semantic-blind/art159-v002/response.pmd"
+    }
+  ],
+  "providers": [
+    {
+      "id": "manual",
+      "enabled": true
+    },
+    {
+      "id": "groq",
+      "model": "openai/gpt-oss-120b",
+      "enabled": false,
+      "secret": "GROQ_API_KEY"
+    },
+    {
+      "id": "gemini",
+      "enabled": false,
+      "secret": "GEMINI_API_KEY"
+    }
+  ],
+  "excludedProviders": [
+    "github-models"
+  ],
+  "policy": {
+    "publication": false,
+    "approval": false,
+    "automaticFallback": false,
+    "caseLimit": 1,
+    "blind": true
+  }
+}

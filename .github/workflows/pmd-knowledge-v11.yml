@@ -1,0 +1,36 @@
+name: PMD knowledge v1.1
+on:
+  push:
+    branches: [docs/pmd-ai-01]
+    paths:
+      - '.github/workflows/pmd-knowledge-v11.yml'
+      - 'ai/semantic/v1.1/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --test ai/semantic/v1.1/pack.test.mjs
+      - name: Prepare separate sources and packages
+        run: |
+          mkdir -p evidence
+          printf 'Artículo 159\n\n' > evidence/source159.txt
+          cat experiments/semantic-blind/art159-v002/source.txt >> evidence/source159.txt
+          node ai/semantic/v1.1/pack.mjs experiments/semantic-blind/art13-v001/source.txt evidence/art13
+          node ai/semantic/v1.1/pack.mjs evidence/source159.txt evidence/art159
+          cmp evidence/art13/knowledge.md evidence/art159/knowledge.md
+          cmp evidence/art13/instruction.txt evidence/art159/instruction.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pmd-knowledge-v11
+          path: evidence/
+          if-no-files-found: error

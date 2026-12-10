@@ -12,7 +12,7 @@
     "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs tests/tt05-workspace.test.mjs",
     "preview": "astro preview",
     "package:wiki": "npm run build && node scripts/package-local-wiki.mjs",
-    "check": "npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && npm run test:semantic && npm run test:security && astro check",
+    "check": "npm run pmd:check && npm run navigation:check && npm run test:navigation && npm run test:catalog && npm run test:transform && npm run test:programa && npm run test:editor-programa && npm run test:estudio && npm run test:semantic && npm run test:security && astro check",
     "test:diagnostics": "node --test tests/diagnostics.test.mjs tests/obs-transport.test.mjs",
     "obs:gate": "node scripts/obs-gate.mjs",
     "diagnostics:analyze": "node scripts/analyze-diagnostics.mjs",
@@ -35,7 +35,8 @@
     "semantic:check": "node scripts/semantic-check.mjs",
     "test:semantic": "node --test tests/semantic-objects.test.mjs tests/semantic-persist.test.mjs tests/semantic-lab.test.mjs tests/semantic-agent.test.mjs tests/semantic-document.test.mjs",
     "test:security": "node --test tests/obs-transport.test.mjs tests/obs-boundaries.test.mjs",
-    "dev:cost": "node scripts/dev-cost.mjs"
+    "dev:cost": "node scripts/dev-cost.mjs",
+    "pmd:check": "node --test tests/pmd-contract.test.mjs && node scripts/pmd-contract-check.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",

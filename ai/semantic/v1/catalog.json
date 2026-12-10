@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "profile": "compact-legislative",
+  "sourceBlob": "7238565901ef0ff183aff051dfe26e3e21fc28e5",
+  "properties": {
+    "role": {
+      "label": "Función semántica",
+      "description": "Distingue contenido, descriptor auxiliar y encabezado; no se hereda.",
+      "type": "enum",
+      "default": "content",
+      "values": [
+        "content",
+        "descriptor",
+        "heading"
+      ],
+      "valueLabels": {
+        "content": "Contenido",
+        "descriptor": "Descriptor",
+        "heading": "Encabezado"
+      },
+      "inheritance": "none"
+    },
+    "readable": {
+      "label": "Lectura por voz",
+      "description": "Auto excluye descriptores; sí y no son excepciones locales, nunca heredadas.",
+      "type": "enum",
+      "default": "auto",
+      "values": [
+        "auto",
+        "true",
+        "false"
+      ],
+      "valueLabels": {
+        "auto": "Según función",
+        "true": "Sí",
+        "false": "No"
+      },
+      "inheritance": "none"
+    },
+    "numbering": {
+      "label": "Numeración",
+      "description": "Formato editorial heredable; none corta la numeración de la rama. Romana 1–3999; letras A–Z, AA–AZ, etc.",
+      "type": "enum",
+      "default": "none",
+      "values": [
+        "none",
+        "arabic"
+      ],
+      "valueLabels": {
+        "arabic": "Arábiga",
+        "none": "Sin numeración",
+        "roman-upper": "Romana mayúscula",
+        "roman-lower": "Romana minúscula",
+        "alpha-upper": "Alfabética mayúscula",
+        "alpha-lower": "Alfabética minúscula"
+      },
+      "inheritance": "parent"
+    },
+    "numberingOrigin": {
+      "label": "Procedencia de enumeración",
+      "description": "Original conserva un prefijo literal confirmado o hace legible un contador explícito sin prefijo literal; editorial conserva el contador automático no legible. No se hereda. Si el prefijo literal es ambiguo se conserva el título completo.",
+      "type": "enum",
+      "default": "editorial",
+      "values": [
+        "original",
+        "editorial"
+      ],
+      "valueLabels": {
+        "original": "Original de la fuente",
+        "editorial": "Editorial (estudio)"
+      },
+      "inheritance": "none"
+    }
+  },
+  "constraints": [
+    "Heading: readable=true, numbering=none; exactly one descriptor child.",
+    "Descriptor: readable=false, numbering=none; editorial uppercase bold.",
+    "Original marker: literal escaped marker, numbering=none, numberingOrigin=original.",
+    "Editorial enumeration: numbering=arabic, numberingOrigin=editorial; no added literal numeral.",
+    "Only these four properties are permitted in generated PMD; wider engine catalog is descriptive only."
+  ]
+}

@@ -1,5 +1,9 @@
 # AstroXmind
 
+## Contratos PMD vigentes · PMD-AI-02B
+
+[Perfil compacto TreeTable](docs/pmd-treetable-implemented.md) · [Manifiesto de sincronización](docs/pmd-contract-manifest.json) · [Protocolo IA](docs/pmd-ai-protocol.md). Motor documental y transporte nativo: [contrato del núcleo fijado](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/4b61735b7f851df1230d6cac5fffc08238079626/docs/pmd-implemented-contract.md). No confundir sintaxis documental y lista compacta. `npm run pmd:check` verifica cambios de blobs locales y pin; revisión remota coordinada por commit. Candidato pendiente de CI de PR #189; no cambia el motor.
+
 ## Corte vigente TT-05 · 06-12-2026
 
 **TT-05 · Plegado por celda — ACEPTADO (06-12-2026).** Pablo confirma en la wiki publicada el anclaje y los cinco grupos: originales (3), editoriales (4), mixto (4), largo (20), sin numeración (0); quedan visibles las observaciones sin número y no hay botón en el grupo sin números. Replegado estable. Base funcional `a323e79c8ffcff824cb229ad1f72979b4853a836`: [CI #700](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182695), [Build #733](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182693), [Pages #550](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182717) correctos; 333/333, cero fallos. [Banco publicado](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#tt05-banco-plegado). La prueba móvil espera la alerta real de solapamiento con límite de 2 s, sin eliminar la aserción.

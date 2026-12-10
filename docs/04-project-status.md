@@ -1,3 +1,7 @@
+## Punto de control vinculante — auditoría 2026-12-10
+
+Consultar [auditoría y hoja de ruta operativa](audits/2026-12-10-pmd-ai-checkpoint.md), commit 90267da8. Prevalece sobre las prioridades históricas incompatibles. P0.1 PMD-AI-BANCO-01: completar catalog.json, examples.md y validation.md; tres de seis documentos verificados presentes. Después PACK, EVAL (Promptfoo offline), TRIAL, RULES, PROVIDERS y GENERALIZE. Protocolo aislado, Harmony solo para GPT-OSS, JSON Schema, reglas generales y controles independientes; GitHub Models excluido. No reproducir Art159 histórico, no lotes ni releases, no mover pin ni modificar Aurora o aprobados. Astro CI 48650874189 y Wiki 48650874030 verdes para 01bddb35; TS main 9015c22a con CI/licencias/preflight verdes. Pages de Astro main no comprobado en esta auditoría. PR antiguas requieren reconciliación, no fusión indiscriminada. No reiniciar investigación general.
+
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.

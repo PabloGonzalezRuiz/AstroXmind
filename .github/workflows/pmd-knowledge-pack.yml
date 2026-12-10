@@ -1,0 +1,30 @@
+name: PMD knowledge package
+on:
+  push:
+    branches: [docs/pmd-ai-01]
+    paths:
+      - '.github/workflows/pmd-knowledge-pack.yml'
+      - 'ai/semantic/v1/**'
+      - 'docs/semantic-prompt.md'
+      - 'docs/pmd-treetable-implemented.md'
+      - 'experiments/semantic-blind/**/source.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test ai/semantic/v1/pack.test.mjs
+      - run: node ai/semantic/v1/pack.mjs art159 evidence
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pmd-knowledge-art159
+          path: evidence/
+          if-no-files-found: error

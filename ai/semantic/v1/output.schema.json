@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "pmd"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "candidate",
+        "needs_review"
+      ]
+    },
+    "pmd": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "candidate"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pmd": {
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}
