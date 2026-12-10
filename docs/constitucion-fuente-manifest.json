@@ -897,7 +897,14 @@
     "order": 890,
     "status": "sin-elaborar",
     "filename": "0890-articulo-076.md",
-    "slug": "fuentes/legislacion/000_constitucion-1978/0890-articulo-076"
+    "slug": "fuentes/legislacion/000_constitucion-1978/0890-articulo-076",
+    "canonical_source": {
+      "path": "semantic/sources/constitucion-1978/articulo-076/original.md",
+      "sha256": "918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad",
+      "origin_commit": "749fcf492c311259a3774e56cb30917e5f28f918",
+      "origin_path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx",
+      "format": "markdown-utf8-literal-v1"
+    }
   },
   {
     "id": "Constitucion1978.TituloIII.CapituloI.Articulo077",

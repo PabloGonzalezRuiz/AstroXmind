@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {loadNavigationEntries,loadNavigation} from './navigation-content.mjs';
+import {canonicalSource} from './semantic-canonical-source.mjs';
 import {hashText} from '../src/lib/semantic-core.mjs';
 export async function reviewSources(root){
  const index=loadNavigation(root),entries=loadNavigationEntries(root),out=[];
@@ -15,11 +16,12 @@ export async function reviewSources(root){
   if(sections.length!==1||!sections[0][1].trim())continue;
   const title=e.title.replace(/^⚪\s*/u,'');
   if(!/^Artículo \d+$/.test(title))continue;
-  const source=literalReviewSource(sections[0][1],title);
+  const canonical=await canonicalSource(root,e.navigation.id,path,text);
+  const source=canonical?.source??literalReviewSource(sections[0][1],title);
   if(!source)continue;
   let verifiedCommit=null;
   try{if(commit&&execFileSync('git',['show',commit+':'+path],{cwd:root,encoding:'utf8'})===text)verifiedCommit=commit;}catch{}
-  out.push({source,displaySource:sections[0][1].trim(),provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
+  out.push({source,displaySource:sections[0][1].trim(),provenance:{document:e.navigation.id,title,path,commit:verifiedCommit,sourceHash:await hashText(source),...(canonical?{canonicalPath:canonical.path,originCommit:canonical.originCommit}:{}),instructionsVersion:'SEM-REVIEW-CATALOG-01'}});
  }
  return out;
 }

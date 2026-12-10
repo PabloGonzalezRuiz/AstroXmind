@@ -108,3 +108,19 @@ test('LEG-APPROVAL-01 does not save from the published table without a current G
     });
   }
 });
+
+
+import {canonicalSource,assertCanonicalSources} from '../scripts/semantic-canonical-source.mjs';
+test('SEM-SOURCE-01 Art76 canonical source, mirror and approval share a hash',async()=>{
+ const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx',id='Constitucion1978.TituloIII.CapituloI.Articulo076';
+ const page=readFileSync(path,'utf8');
+ const source=await canonicalSource(process.cwd(),id,path,page);
+ assert.equal(source.source,mirrorArticle(page,path,id).text);
+ assert.equal(source.sourceHash,'918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad');
+ await assertCanonicalSources(process.cwd());
+ await assert.rejects(canonicalSource(process.cwd(),id,path,page.replace('El Congreso y el Senado','El Congreso o el Senado')),/SEM_SOURCE_MISMATCH/);
+ await assert.rejects(canonicalSource(process.cwd(),id,path,page.replace('order: 890','order: 891')),/SEM_SOURCE_IDENTITY/);
+ const next=await transitionMirror(page,{path,id,state:'validated',expectedSource:page});
+ assert.equal(mirrorArticle(next,path,id).item.record.approval.sourceHash,source.sourceHash);
+ assert.equal((await canonicalSource(process.cwd(),id,path,next)).sourceHash,source.sourceHash);
+});
