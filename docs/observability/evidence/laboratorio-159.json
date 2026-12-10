@@ -1,5 +1,5 @@
 {
-  "files": ["src/pages/laboratorio-159.astro", "src/examples/tree-table/articulo-159-visual.mdx"],
+  "files": ["scripts/laboratorio-159.mjs", "src/pages/laboratorio-159.astro", "src/examples/tree-table/articulo-159-visual.mdx"],
   "phases": ["quality.gate"],
   "codes": ["OBS_GATE_REJECTED"],
   "tests": ["tests/laboratorio-159.test.mjs"],
