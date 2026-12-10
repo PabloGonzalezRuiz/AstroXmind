@@ -42,3 +42,69 @@ test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',asy
  await assertMirrorTransition(rejected,source,path,id);
  await assert.rejects(assertMirrorTransition(source.replace('title: "🟡','title: "🟢'),source,path,id));
 });
+
+test('LEG-APPROVAL-01 does not save from the published table without a current GitHub revision', async t => {
+  const path = 'src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
+  const id = 'Constitucion1978.TituloIII.CapituloI.Articulo076';
+  const source = readFileSync(path, 'utf8');
+  const scenarios = [
+    { name: 'GitHub disconnected', opened: false, disabled: true, remote: source, message: /Conecta GitHub/ },
+    { name: 'published revision is stale', opened: true, disabled: false, remote: source + '\n', message: /SEM_STALE/ },
+  ];
+
+  for (const scenario of scenarios) {
+    await t.test(scenario.name, async () => {
+      const dom = new JSDOM(`
+        <eco-markdown-reader><div class="sl-markdown-content">
+          <astro-xmind-tree-table><div class="tree-table-frame"></div></astro-xmind-tree-table>
+        </div></eco-markdown-reader>
+        <div data-root>
+          <textarea></textarea><div data-preview></div><button data-pat-save></button>
+          <section data-semantic-panel><span data-semantic-status></span>
+            <textarea data-semantic-pmd></textarea>
+            <button data-semantic-save-pmd></button><button data-semantic-close></button>
+            <button data-semantic-apply></button><button data-semantic-copy></button>
+            <button data-semantic-generate></button><button data-semantic-mark></button>
+            <button data-semantic-restore></button>
+          </section>
+        </div>`);
+      try {
+        const { window } = dom;
+        const root = window.document.querySelector('[data-root]');
+        const input = root.querySelector('textarea');
+        const save = root.querySelector('[data-pat-save]');
+        root.dataset.sourcePath = path;
+        root.dataset.documentId = id;
+        input.defaultValue = source;
+        save.disabled = scenario.disabled;
+        let writes = 0;
+        let edits = 0;
+        let opens = 0;
+        save.addEventListener('click', () => { writes++; });
+        window.confirm = () => true;
+        root.semanticOpenEditor = async () => {
+          opens++;
+          input.value = scenario.remote;
+          return scenario.opened;
+        };
+        installSemanticEditor(root, input, root.querySelector('[data-preview]'), {
+          apply() { edits++; return true; },
+        });
+
+        const button = window.document.querySelector('[data-leg-approval="validated"]');
+        assert.ok(button);
+        button.click();
+        await new Promise(resolve => setImmediate(resolve));
+
+        assert.equal(opens, 1);
+        assert.equal(edits, 0);
+        assert.equal(writes, 0);
+        assert.equal(input.value, scenario.remote);
+        assert.match(root.querySelector('[data-semantic-status]').textContent, scenario.message);
+        assert.equal(button.disabled, false);
+      } finally {
+        dom.window.close();
+      }
+    });
+  }
+});
