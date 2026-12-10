@@ -5,7 +5,7 @@ import {reviewSources} from '../../scripts/semantic-review-sources.mjs';
 const sources=await reviewSources(process.cwd());
 const initial=sources.find((x: {provenance:{document:string}})=>x.provenance.document==='Constitucion1978.TituloIII.CapituloI.Articulo070')??sources[0];
 
-import promptTemplate from '../../docs/semantic-prompt.md?raw';
+import promptTemplate from '../../prompts/legislacion-treetable/v1/prompt.md?raw';
 import {buildSemanticPrompt} from '../lib/semantic-prompt.mjs';
 const provenance=initial?.provenance;
 const source=initial?.source??'';

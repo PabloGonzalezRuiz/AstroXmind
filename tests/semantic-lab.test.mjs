@@ -172,7 +172,7 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
 
 import {buildSemanticPrompt} from '../src/lib/semantic-prompt.mjs';
 test('SEM-PROMPT-02 complete independent request preserves example and switches target',async()=>{
- const rules=readFileSync(new URL('../docs/semantic-prompt.md',import.meta.url),'utf8');
+ const rules=readFileSync(new URL('../prompts/legislacion-treetable/v1/prompt.md',import.meta.url),'utf8');
  const items=await reviewSources(process.cwd());
  for(const title of ['Artículo 70','Artículo 76']){
  const item=await canonicalItem(title);assert.ok(item);
@@ -185,4 +185,12 @@ test('SEM-PROMPT-02 complete independent request preserves example and switches 
  const item=await canonicalItem('Artículo 76');
  const result=await inspectProposal(item.source,pmd,item.provenance);
  for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
+});
+
+test('manual review and automated agent use the versioned legislative prompt', () => {
+ const path = 'prompts/legislacion-treetable/v1/prompt.md';
+ const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+ assert.ok(read(path).includes('`' + path + '`'), 'The prompt cites its versioned source');
+ assert.ok(read('src/pages/sem-review.astro').includes("from '../../" + path + "?raw'"), 'Review page uses the catalog');
+ assert.ok(read('scripts/semantic-agent.mjs').includes("readFile('" + path + "','utf8')"), 'Agent uses the catalog');
 });
