@@ -1,3 +1,13 @@
+## SEM-DOC — PR acotada del laboratorio de texto plano · 2026-12-10
+
+PR [#184](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/184) preparada sobre main en `8c2c718aa4b1a333952608cc2ff883ef9512d396`. Incluye limpieza de transporte, división conservadora, conservación de la salida anterior y regresiones. Utiliza el lector canónico que se integró en #183. El generador, la auditoría experimental y la alineación XMind siguen en #169.
+
+[CI 48593521586](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48593521586) y [Wiki Build 48593521573](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48593521573) SUCCESS. En local, 38 pruebas semánticas y 353 del build pasaron. Chromium 158, 12/12 casos: incluye una muestra ajena a la Constitución, con artículos 12 y 13, que se pega y divide sin escrituras. Confirmado el literal canónico del Artículo 76 en el piloto.
+
+Para probar otra ley en el laboratorio basta pegar texto plano con cabeceras claras. La incorporación de leyes al catálogo sigue pendiente de automatizar: exige fuente oficial, versión e identidades. El objetivo es reutilizar los controles del lector para que el alta ordinaria sea una operación de contenido.
+
+Siguiente: revisar #184, fusionar y confirmar Pages y el laboratorio publicado si se aprueba su publicación. Agrupar la verificación y el cierre en una entrega.
+
 ## SEM-DOC — correcciones del laboratorio verificadas · 2026-12-10
 
 PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) actualizada en `2f37b37f6d2c63451a9e6b71489c689419a44b19`. El analizador rechaza las líneas de cabecera abreviada `Art. N` sin bloquear referencias dentro de una frase. La interfaz mantiene los nodos y el estado de la última salida válida al editar o rechazar una entrada, los marca como resultado anterior y sustituye el resultado y retira el aviso al completar otra ejecución válida.
