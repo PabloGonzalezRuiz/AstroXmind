@@ -1,0 +1,45 @@
+name: PMD trial evaluation
+on:
+  push:
+    branches: [docs/pmd-ai-01]
+    paths:
+      - '.github/workflows/pmd-trial-evaluation.yml'
+      - 'experiments/semantic-blind/**/response*.pmd'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - name: Evaluate frozen responses using existing motor
+        run: |
+          mkdir -p evidence
+          node --input-type=module <<'JS' | tee evidence/comparison.json
+          import {readFile} from 'node:fs/promises';
+          import {inspectProposal} from './src/lib/semantic-batch-review.mjs';
+          import {createHash} from 'node:crypto';
+          const base='experiments/semantic-blind/art159-v002/';
+          const source=await readFile(base+'source.txt','utf8');
+          const results=[];
+          for(const [id,file] of [['A','response.pmd'],['B','response-b.pmd']]){
+            const pmd=await readFile(base+file,'utf8');
+            try{
+              const check=await inspectProposal(source,pmd,{title:'Artículo 159',document:'Constitucion1978.TituloIX.Articulo159'});
+              results.push({id,...check,strictHeading:pmd.startsWith('- **Artículo 159** [role=heading; readable=true; numbering=none]'),responseSha256:createHash('sha256').update(pmd).digest('hex')});
+            }catch(e){results.push({id,error:String(e)});}
+          }
+          console.log(JSON.stringify({results,approval:'pending',historicalComparison:false},null,2));
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pmd-trial-comparison
+          path: evidence/
+          if-no-files-found: error
