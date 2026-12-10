@@ -8,7 +8,7 @@ export function splitLaw(raw){
  const reject=reason=>({ok:false,reason,cleaned,articles:[]});
  const headings=[...cleaned.matchAll(/^Artículo ([1-9]\d*)[ \t]*\.?[ \t]*$/gmu)];
  if(!headings.length||headings[0].index!==0)return reject('Cabecera inicial no inequívoca');
- if(/^[ \t]*(?:Artículo|ARTÍCULO|Art\.)\b.*$/mu.test(cleaned.replace(/^Artículo [1-9]\d*[ \t]*\.?[ \t]*$/gmu,'')))return reject('Posible cabecera no reconocida');
+ if(/^[ \t]*(?:(?:Artículo|ARTÍCULO)\b|(?:Art|ART)\.[ \t]*[0-9]).*$/mu.test(cleaned.replace(/^Artículo [1-9]\d*[ \t]*\.?[ \t]*$/gmu,'')))return reject('Posible cabecera no reconocida');
  const articles=[];
  for(let i=0;i<headings.length;i++){
   const m=headings[i],number=Number(m[1]),end=headings[i+1]?.index??cleaned.length;
