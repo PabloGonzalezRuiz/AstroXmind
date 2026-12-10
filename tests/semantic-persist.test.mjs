@@ -20,10 +20,13 @@ test('SEM-VIS-02 exclusive workspace and discard guard',()=>{
 
 
 import {mirrorArticle,transitionMirror,assertMirrorTransition} from '../src/lib/leg-approval.mjs';
+
+// The approval and editor scenarios always start from the pre-approval revision.
+const pendingArt76 = readFileSync(new URL('./fixtures/art76-pending.mdx', import.meta.url), 'utf8');
 test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',async()=>{
  const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
  const id='Constitucion1978.TituloIII.CapituloI.Articulo076';
- const source=readFileSync(path,'utf8'),a=mirrorArticle(source,path,id);
+ const source=pendingArt76,a=mirrorArticle(source,path,id);
  assert.ok(a);
  const next=await transitionMirror(source,{path,id,state:'validated',expectedSource:source,date:'2026-12-09T00:00:00Z'});
  const b=mirrorArticle(next,path,id);
@@ -46,7 +49,7 @@ test('LEG-APPROVAL-01 Art76 approval preserves legal text, PMD and identity',asy
 test('LEG-APPROVAL-01 does not save from the published table without a current GitHub revision', async t => {
   const path = 'src/content/docs/fuentes/legislacion/000_constitucion-1978/0890-articulo-076.mdx';
   const id = 'Constitucion1978.TituloIII.CapituloI.Articulo076';
-  const source = readFileSync(path, 'utf8');
+  const source = pendingArt76;
   const scenarios = [
     { name: 'GitHub disconnected', opened: false, disabled: true, remote: source, message: /Conecta GitHub/ },
     { name: 'published revision is stale', opened: true, disabled: false, remote: source + '\n', message: /SEM_STALE/ },
