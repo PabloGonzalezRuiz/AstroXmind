@@ -1,5 +1,4 @@
 import {readFile,writeFile} from 'node:fs/promises';
-import {generateSemantic} from '../src/lib/semantic-agent.mjs';
 import {buildSemanticPrompt} from '../src/lib/semantic-prompt.mjs';
 import {createHash} from 'node:crypto';
 const hash=text=>createHash('sha256').update(text).digest('hex');
@@ -16,6 +15,7 @@ if(mode==='prepare'){
  const prepared=await readFile(preparedPath,'utf8');
  if(prepared!==prompt)throw Error('Prepared prompt mismatch: source, rules or identity changed');
  const response=await readFile(responsePath,'utf8');
+ const {generateSemantic}=await import('../src/lib/semantic-agent.mjs');
  const evidence=await generateSemantic({rules,item,model:'unverified',provider:'chatgpt-manual',request:async()=>({text:response})});
  await writeFile(output,JSON.stringify({...evidence,sourceHash:hash(source),isolation:'operator-declared-not-verified',recordedAt:new Date().toISOString()},null,2)+'\n',{flag:'wx'});
  if(evidence.status!=='review-pending')process.exitCode=1;
