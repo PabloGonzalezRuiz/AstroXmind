@@ -1,3 +1,11 @@
+## SEM-DET-01 — lector de fuente canónica validado en PR #169 · 2026-12-10
+
+La PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) incorpora main. El lector documental y la auditoría determinista consultan el registro canónico para el Artículo 76. La auditoría confirma `canonical-literal` y `skipped-validated`. La prueba verifica el hash de la aprobación persistida, rechaza un literal discrepante y confirma la reconstrucción exacta de 169 artículos. El MDX del 76 conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96` y la aprobación de `515020f`.
+
+En `905d6299331b275730075d8c01424099be1623d5`, [CI 48586728503](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48586728503) y [Wiki Build 48586728916](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48586728916) SUCCESS. Se corrigió el acceso al motivo de rechazo que detectó el primer chequeo TypeScript. Pruebas semánticas, seguridad e integridad OK. La PR sigue abierta porque incluye el laboratorio y la investigación experimental V1–V5.
+
+Siguiente: preparar una PR acotada sobre main con el lector canónico de solo lectura y su regresión. Mantener el laboratorio y las reglas experimentales en #169 para revisión independiente. Coordinar con #138, #168 y #172 antes de ampliar el piloto.
+
 ## SEM-SOURCE-01B — piloto Artículo 76 publicado · 2026-12-10
 
 PR [#173](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/173) reconciliada con main y fusionada en `be03dfac8f52d55ff0b92a3a1d7472b70cdc946c`. Fuente literal independiente en `semantic/sources/constitucion-1978/articulo-076/original.md`, SHA-256 `918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad`. La prueba coteja la fuente, la copia BOE y la aprobación persistida de `515020f`. El MDX conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96`. El catálogo sigue filtrando documentos sin elaboración.
