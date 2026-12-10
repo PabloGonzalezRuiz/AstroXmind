@@ -1,3 +1,4 @@
+import { blindRequest } from "../scripts/laboratorio-159-ciego.mjs";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import test from 'node:test';
@@ -21,4 +22,10 @@ test('visual candidate is reproduced from the source with the pilot cuts', () =>
   const generated = execFileSync(process.execPath, [fileURLToPath(script)], { encoding: 'utf8' });
   assert.equal(generated, read('src/examples/tree-table/articulo-159-visual.mdx'));
   assert.equal(generated, read('src/examples/tree-table/articulo-159.mdx'));
+});
+
+test('blind request includes only the declared rules and legal section', () => {
+  const article = '## Texto legal consolidado (BOE)\n\nLiteral de prueba.\n\n## Elaboración de estudio\nResultado reservado.';
+  assert.equal(blindRequest('Regla de prueba.', article), 'Regla de prueba.\n\n## Texto objetivo\n\nLiteral de prueba.');
+  assert.throws(() => blindRequest('Regla de prueba.', 'Resultado reservado.'), /Missing rules or source/);
 });

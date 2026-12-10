@@ -1,0 +1,32 @@
+name: Laboratorio 159 · prueba ciega
+on:
+  push:
+    branches: [feat/laboratorio-visual-159]
+permissions:
+  contents: read
+  models: read
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - name: Generar con literal y reglas
+        run: node scripts/laboratorio-159-ciego.mjs
+        env:
+          AX_MODELS_TOKEN: ${{ github.token }}
+      - name: Comparar la respuesta ya guardada
+        run: node scripts/laboratorio-159-ciego.mjs compare
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: laboratorio-159-prueba-ciega
+          path: laboratorio-159-*.json
+          retention-days: 7
+          if-no-files-found: warn
