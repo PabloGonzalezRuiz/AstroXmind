@@ -7,7 +7,9 @@ export const manifestPath='docs/constitucion-fuente-manifest.json';
 export async function canonicalSource(root,document,pagePath,pageText){
  const manifest=JSON.parse(readFileSync(resolve(root,manifestPath),'utf8'));
  const matches=manifest.filter(x=>x.id===document);
- if(matches.length>1)throw Error('SEM_SOURCE_DUPLICATE');
+ const locations=manifest.filter(x=>x.canonical_source?.origin_path===pagePath);
+ if(matches.length>1||locations.length>1)throw Error('SEM_SOURCE_DUPLICATE');
+ if(locations[0]&&locations[0].id!==document)throw Error('SEM_SOURCE_IDENTITY');
  const item=matches[0],entry=item?.canonical_source;
  if(!entry)return null;
  const n=document.match(/\.Articulo(\d{3})$/)?.[1];

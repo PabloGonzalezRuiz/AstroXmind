@@ -129,3 +129,24 @@ test('SEM-SOURCE-01 Art76 canonical source, mirror and approval share a hash',as
  assert.equal(record.approval.sourceHash,source.sourceHash);
  await assertSemanticRecords(page);
 });
+
+import {canonicalArticleSource,constitutionDir,constitutionPilot} from '../scripts/semantic-document-sources.mjs';
+test('document reader preserves the approved Art76 and checks its canonical identity', async () => {
+ const path = constitutionDir + '/0890-articulo-076.mdx';
+ const page = readFileSync(path, 'utf8');
+ const id = 'Constitucion1978.TituloIII.CapituloI.Articulo076';
+ const approved = mirrorArticle(page, path, id);
+ assert.equal(approved.state, 'validated');
+
+ const {articles} = await constitutionPilot();
+ assert.deepEqual(articles.map(article => article.number), Array.from({length:169}, (_, index) => index + 1));
+ const article = articles.find(item => item.number === 76);
+ assert.equal(article.body, approved.text);
+ assert.equal(article.canonical.sourceHash, approved.item.record.approval.sourceHash);
+ assert.equal(article.body, readFileSync(article.canonical.path, 'utf8'));
+
+ const changedLiteral = page.replace('El Congreso y el Senado', 'El Congreso o el Senado');
+ const changedId = page.replace('  id: ' + id, '  id: ' + id.replace('076', '075'));
+ await assert.rejects(canonicalArticleSource(process.cwd(), path, changedLiteral), /SEM_SOURCE_MISMATCH/);
+ await assert.rejects(canonicalArticleSource(process.cwd(), path, changedId), /SEM_SOURCE_IDENTITY/);
+});
