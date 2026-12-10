@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 import { getNavigationContext } from '../src/lib/navigation/context.mjs';
 import { matrixView, matrixTopicStyle } from '../src/lib/matrix-view.mjs';
@@ -129,7 +129,8 @@ test('Constitución: cada nodo tiene página propia y el recorrido cruza capítu
  for(const article of manifest.filter(r=>/^BOE-A-1978-31229#a\d+$/.test(r.source_id))){
   const page=readPage(index.nodes[article.id].url);
   assert.ok(page.querySelector('h1.legislation-title'));
-  const hasStudy=article.status!=='sin-elaborar';
+  const migrated=JSON.parse(readFileSync(new URL('../staging/leg-mirror/manifest.json',import.meta.url),'utf8')).some(entry=>entry.path.endsWith('-articulo-'+article.source_id.split('#a')[1].padStart(3,'0')+'.md') && !existsSync(entry.path) && existsSync(entry.path+'x'));
+  const hasStudy=article.status!=='sin-elaborar'||migrated;
   const body=page.querySelector('.sl-markdown-content');
   assert.equal(Boolean(body.querySelector('astro-xmind-tree-table')),hasStudy);
   assert.ok(body.querySelector('.legislation-literal').text.trim());
@@ -252,4 +253,18 @@ test('the local graph groups direct hierarchy and citations into one link per ne
 import {installDesktopTreeToggle} from '../src/lib/desktop-tree-toggle.mjs';
 test('VIS-01 compiled Eco page resolves the real sidebar and preserves current document',()=>{
  const html=readFileSync(new URL('../dist/fuentes/banco-eco/index.html',import.meta.url),'utf8');const dom=new JSDOM(html);try{const d=dom.window.document;dom.window.matchMedia=()=>({matches:true,addEventListener(){},removeEventListener(){}});dom.window.requestAnimationFrame=fn=>fn();const button=d.querySelector('[data-desktop-tree-toggle]'),nav=d.querySelector('[data-sync-sidebar]');assert.ok(button&&nav);const current=nav.querySelector('[aria-current="page"]');const clean=installDesktopTreeToggle(d);assert.ok(clean,'compiled sidebar must resolve');const panel=d.getElementById(button.getAttribute('aria-controls'));assert.ok(panel?.contains(nav));assert.ok(!panel.contains(button));button.click();assert.ok(d.documentElement.hasAttribute('data-desktop-tree-hidden'));button.click();assert.ok(!d.documentElement.hasAttribute('data-desktop-tree-hidden'));assert.equal(nav.querySelector('[aria-current="page"]'),current);clean();}finally{dom.window.close();}
+});
+
+
+test('SEM-REVIEW-EMPTY-01 compiled review safely handles an exhausted catalog',async()=>{
+ const {reviewSources}=await import('../scripts/semantic-review-sources.mjs');
+ const sources=await reviewSources(process.cwd());
+ const page=parse(readFileSync(new URL('../dist/sem-review/index.html',import.meta.url),'utf8'));
+ if(sources.length===0){
+  assert.match(page.querySelector('main [role="status"]').text,/No hay artículos sin elaboración elegibles/);
+  for(const selector of ['[data-sem-lab]','[data-review-source]','[data-lab-pmd]','[data-lab-copy]'])assert.equal(page.querySelector(selector),null,selector);
+ }else{
+  assert.ok(page.querySelector('[data-sem-lab]'));
+  assert.equal(page.querySelectorAll('[data-review-source] option').length,sources.length);
+ }
 });

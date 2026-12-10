@@ -1,3 +1,19 @@
+## SEM-SOURCE-01B — piloto Artículo 76 publicado · 2026-12-10
+
+PR [#173](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/173) reconciliada con main y fusionada en `be03dfac8f52d55ff0b92a3a1d7472b70cdc946c`. Fuente literal independiente en `semantic/sources/constitucion-1978/articulo-076/original.md`, SHA-256 `918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad`. La prueba coteja la fuente, la copia BOE y la aprobación persistida de `515020f`. El MDX conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96`. El catálogo sigue filtrando documentos sin elaboración.
+
+32 pruebas semánticas, 8 de seguridad e integridad semántica OK en local. CI de PR 48574470249 y Wiki de PR 48574470287 SUCCESS. CI main [48575018761](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575018761), Wiki [48575376831](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575376831) y Pages [48575376659](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575376659) SUCCESS. Tras Pages, la página pública muestra el estado verde y ambos apartados numerados coinciden con la fuente canónica.
+
+Siguiente: revisar #169 sobre main y adaptar el lector determinista al contrato de fuente canónica con un caso acotado y de solo lectura. Coordinar con #138, #168 y #172 antes de ampliar el piloto. La aprobación existente sigue vigente.
+
+## LEG-APPROVAL-01D — Artículo 76 publicado en verde · 2026-12-10
+
+La aprobación humana de `515020f0266bf01ee6674d3cc4fd36a4b9e32a1f` sigue vigente. La PR [#182](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/182), fusionada en `9a6e43b8f88a1e9a34cc4c01564d04c7408c9aa2`, conserva el MDX con el mismo blob `6b3b671599132fadc11950f6a66fae45c6df7a96`. El CI [48553258582](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48553258582) fallaba porque los casos de transición y de interfaz tomaban como pendiente el documento ya validado. Ambos usan ahora la revisión pendiente fija en `tests/fixtures/art76-pending.mdx`, con las aserciones y la protección de validadas vigentes.
+
+CI de PR [48553857342](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48553857342), Wiki de PR [48553857453](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48553857453), CI de main [48554234509](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48554234509), Wiki de main [48554568763](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48554568763) y Pages [48554568384](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48554568384): SUCCESS. Pages reutilizó el artefacto del CI exacto. En el [Artículo 76 publicado](https://pablogonzalezruiz.github.io/AstroXmind/fuentes/legislacion/000_constitucion-1978/0890-articulo-076/) se verificaron el título verde, la etiqueta «Elaboración validada.» y los dos apartados numerados, idénticos al [BOE oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76).
+
+Siguiente: reconciliar la PR #173 con main y adaptar su prueba de fuente canónica para comprobar la aprobación existente o usar la muestra pendiente si necesita probar una transición. Conservar hash, PMD e identidad del Artículo 76. La aprobación existente es suficiente.
+
 ## TT-WRAP-01A — aceptación visual física 2026-12-09
 
 PR #154 fusionada en d062949fec67e1efb7e558f8e64ad51147f282ae; CI 48270222359 y Wiki 48270512640 SUCCESS; Pages 48270512695 completado según captura. Pablo confirma OK visual en /sem-review/: dos celdas, segunda con cinco líneas internas, sin nodos adicionales. Pendiente TT-WRAP-01B reversibilidad XMind y Eco; no extrapolar aceptación. PR #153 conserva contrato semántico pendiente.

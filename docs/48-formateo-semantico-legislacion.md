@@ -35,3 +35,8 @@ SEM-LAB-01 — prioridad actual: aislar entrenamiento del agente antes de integr
 
 
 SEM-PERSIST-01 — piloto Art69 desde Markdown estándar original, fuente literal separada de notas BOE y PMD independiente con identidad/hash/revisión. AI.NORM normaliza bruto a Markdown estándar sin cambiar contenido; fuente bruta/referencia preservada si existe. AI.SEM modos desde cero (predeterminado) / conservar estructura; ejecución ChatGPT manual copiable, no API. Tres paneles desde componente; guardado mediante PAT existente y seguimiento publicación. PR #134 suspendida. AI-INBOX y TT-06.5 abiertos aplazados. No Aurora.
+
+
+## SEM-SOURCE-01 — fuente canónica independiente
+
+Ver [contrato y piloto Art76](semantic-source-contract.md). Identidad documental y navegación permanecen en la colección publicada; la fuente original MD se conserva fuera de ella y la copia BOE del MDX se coteja con el hash canónico. No habilita lotes ni sustituye aprobaciones.

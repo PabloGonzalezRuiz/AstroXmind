@@ -1,3 +1,4 @@
+import {mirrorArticle,transitionMirror} from './leg-approval.mjs';
 import {splitEditorMdx} from './wiki-editor-mdx.mjs';
 import {relativeComponentImport,catalogComponentAliases} from './wiki-editor-transform.mjs';
 import {propose,review,decodeRecord,encodeRecord,hashText,updateStatus,semanticBody} from './semantic-core.mjs';
@@ -43,7 +44,7 @@ export function installSemanticEditor(root,input,preview,history){
  function drawLab(){try{const r=renderLab(q('pmd').value,q('original').value);q('live').innerHTML=r.html;q('fidelity').textContent=r.faithful?'Literal coincide':'El PMD no coincide con el original';return r.faithful;}catch(e){q('live').replaceChildren();q('fidelity').textContent='PMD no válido: '+e.message;return false;}}
  q('pmd').addEventListener('input',drawLab);
  q('copy').addEventListener('click',async()=>{try{const t=fresh();if(!t.item?.record)throw Error('SEM_SOURCE_UNVERIFIED');const mode=q('mode').value;await win.navigator.clipboard.writeText('Genera exclusivamente PMD nativo TreeTable. Conserva palabras, puntuación, orden y numeración original. Anida sujeto, predicado, complementos y coordinaciones; conjunción al final de rama; numeración editorial arábiga, cabecera hermana no legible. '+(mode==='from-scratch'?'Interpreta desde cero, ignora cualquier elaboración previa.':'Aprovecha la estructura del Markdown estándar.')+'\n\n'+t.item.record.source);status.textContent='Petición copiada. Pégala en ChatGPT y pega el PMD resultante aquí.';}catch(e){error(e);}});
- q('save-pmd').addEventListener('click',async()=>{try{const t=fresh(),old=t.item?.record;if(!old||!drawLab())throw Error('SEM_INVALID');if(old.review==='validated'&&!win.confirm('¿Sustituir la revisión validada conservando su historial?'))return;const save=root.querySelector('[data-pat-save]');if(!save||save.disabled){status.textContent='Configura o recupera la conexión GitHub antes de guardar. Tu PMD sigue aquí.';return;}const body=q('pmd').value.trim();const r=await reviseSemanticPmd(old,body,q('mode').value,old.review==='validated');fresh();commit(transaction(t,wrap(t,r,body)));save.click();}catch(e){error(e);}});
+ q('save-pmd').addEventListener('click',async()=>{try{const t=fresh(),old=t.item?.record;if(!old||!drawLab())throw Error('SEM_INVALID');if(old.review==='validated'&&!win.confirm('¿Sustituir la revisión validada conservando su historial?'))return;const save=root.querySelector('[data-pat-save]');if(!save||save.disabled){status.textContent='Configura o recupera la conexión GitHub antes de guardar. Tu PMD sigue aquí.';return;}const body=q('pmd').value.trim();if(old.agent==='LEG-MIRROR'){const next=await transitionMirror(input.value,{path:root.dataset.sourcePath,id:root.dataset.documentId,state:'draft',body,expectedSource:t.snapshot});fresh();commit({ok:true,before:{value:input.value,start:0,end:0},after:{value:next,start:0,end:0}});save.click();return;}const r=await reviseSemanticPmd(old,body,q('mode').value,old.review==='validated');fresh();commit(transaction(t,wrap(t,r,body)));save.click();}catch(e){error(e);}});
  function fresh(){if(!target||target.snapshot!==input.value||input.readOnly)throw Error('SEM_STALE');return target;}
  function transaction(t,replacement){
   const from=t.part?.start??t.start,to=t.part?.end??t.end;
@@ -89,6 +90,29 @@ export function installSemanticEditor(root,input,preview,history){
   const state=doc.createElement('span');state.dataset.semanticTableState='';
   try{const item=extractPart(source,part);state.textContent=labels[item.record?.review]??'Sin revisar';}catch{state.textContent='Metadatos inválidos';}
   actions.append(btn,state);
+  let mirror=null;try{mirror=mirrorArticle(source,root.dataset.sourcePath,root.dataset.documentId);}catch{}
+  if(isPublished&&mirror&&mirror.state!=='validated'){
+   btn.textContent='Editar elaboración';
+   const feedback=doc.createElement('span');feedback.setAttribute('role','status');
+   const buttons=[];
+   for(const [label,decision] of [['Validar elaboración','validated'],['Rechazar elaboración','rejected']]){
+    const action=doc.createElement('button');action.type='button';action.textContent=label;action.dataset.legApproval=decision;buttons.push(action);actions.append(action);
+    action.addEventListener('click',async()=>{
+     if(!win.confirm(label+' de '+mirror.title+'?'))return;
+     buttons.forEach(b=>b.disabled=true);
+     try{
+      const ok=await root.semanticOpenEditor?.();const save=root.querySelector('[data-pat-save]');
+      if(!ok||!save||save.disabled)throw Error('Conecta GitHub antes de guardar.');
+      if(input.value!==source)throw Error('SEM_STALE: actualiza la página antes de aprobar.');
+      const next=await transitionMirror(input.value,{path:root.dataset.sourcePath,id:root.dataset.documentId,state:decision,expectedSource:source});
+      if(input.value!==source||save.disabled)throw Error('SEM_STALE');
+      if(!history.apply({ok:true,before:{value:source,start:0,end:0},after:{value:next,start:0,end:0}}))throw Error('SEM_STALE');
+      save.click();feedback.textContent='Solicitud de guardado; comprueba la confirmación de GitHub.';
+     }catch(e){feedback.textContent=e.message;status.textContent=e.message;}finally{buttons.forEach(b=>b.disabled=false);}
+    });
+   }
+   actions.append(feedback);
+  }
   btn.addEventListener('click',async()=>{
    if(!isPublished){if(input.value!==source)return error(Error('SEM_STALE'));open(part);return;}
    // Opening the editor also loads the remote revision. Never use a stale offset.
@@ -96,7 +120,9 @@ export function installSemanticEditor(root,input,preview,history){
    if(!ok)return error(Error('SEM_STALE'));
    const id=extractPart(source,part).record?.id;
    const current=id?parts().find(p=>extractPart(input.value,p).record?.id===id):input.value===source?parts().find(p=>p.start===part.start):null;
-   if(!current)return error(Error('SEM_STALE'));open(current);
+   if(!current)return error(Error('SEM_STALE'));
+   if(mirror){try{if(input.value!==source)throw Error('SEM_STALE');if(mirror.state==='validated')throw Error('SEM_PROTECTED');if(!mirror.item.record){const next=await transitionMirror(source,{path:root.dataset.sourcePath,id:root.dataset.documentId,state:'draft',expectedSource:source});if(input.value!==source)throw Error('SEM_STALE');if(!history.apply({ok:true,before:{value:source,start:0,end:0},after:{value:next,start:0,end:0}}))throw Error('SEM_STALE');}open(parts()[0]);return;}catch(e){return error(e);}}
+   open(current);
   });
   table.querySelector('.tree-table-frame')?.prepend(actions);
  }

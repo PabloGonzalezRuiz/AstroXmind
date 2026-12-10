@@ -41,6 +41,21 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  }
  const touchPage=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
  await touchPage.goto('http://127.0.0.1:4329/AstroXmind/fuentes/piloto-layout-v2/?mode=normal');
+ const mobileFrame=touchPage.locator('.tree-table-frame').first();
+ const mobileExit=mobileFrame.locator('.tree-fullscreen');
+ const mobileMenu=touchPage.locator('starlight-menu-button button');
+ await mobileFrame.evaluate(frame=>{frame.requestFullscreen=()=>Promise.reject(new Error('Force mobile fullscreen fallback'));});
+ assert.ok(await mobileMenu.isVisible());
+ for(let attempt=0;attempt<2;attempt++){
+   await mobileExit.tap();
+   await touchPage.waitForSelector('.tree-table-frame.is-fullscreen');
+   assert.equal(await mobileMenu.isVisible(),false,'site menu must disappear over the expanded table');
+   assert.equal(await mobileFrame.locator('.tree-toggle-all').isVisible(),false);
+   assert.ok((await mobileExit.boundingBox()).height>=44);
+   await mobileExit.tap();
+   await touchPage.waitForSelector('.tree-table-frame.is-fullscreen',{state:'detached'});
+   assert.ok(await mobileMenu.isVisible());
+ }
  await touchPage.waitForFunction(()=>document.querySelectorAll('.eco-selection-menu').length>0);
  for(const kind of ['markdown','table']){
  const result=await touchPage.evaluate(kind=>{
