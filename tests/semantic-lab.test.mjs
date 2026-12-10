@@ -171,7 +171,7 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  });
 
 import {buildSemanticPrompt} from '../src/lib/semantic-prompt.mjs';
-test('SEM-PROMPT-02 complete independent request preserves example and switches target',async()=>{
+test('SEM-PROMPT-03 independent request excludes training example and switches target',async()=>{
  const rules=readFileSync(new URL('../docs/semantic-prompt.md',import.meta.url),'utf8');
  const items=await reviewSources(process.cwd());
  for(const title of ['Artículo 70','Artículo 76']){
@@ -179,9 +179,10 @@ test('SEM-PROMPT-02 complete independent request preserves example and switches 
  const prompt=buildSemanticPrompt(rules,item);assert.ok(prompt.startsWith(rules));
  assert.ok(prompt.endsWith(item.source));assert.ok(prompt.includes(JSON.stringify(item.provenance)));
  assert.ok(prompt.includes('Primera fila exacta: - **'+title+'**'));
- assert.ok(prompt.includes('## Ejemplo aceptado: artículo 76'));
+ assert.ok(!prompt.includes('## Ejemplo aceptado: artículo 76'));
  }
- const pmd=rules.split('PMD de referencia:\n```markdown\n')[1].split('\n```')[0];
+ const training=readFileSync(new URL('../docs/semantic-training/articulo-076.md',import.meta.url),'utf8');
+ const pmd=training.split('PMD de referencia:\n```markdown\n')[1].split('\n```')[0];
  const item=await canonicalItem('Artículo 76');
  const result=await inspectProposal(item.source,pmd,item.provenance);
  for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
