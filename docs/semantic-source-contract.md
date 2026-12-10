@@ -11,3 +11,9 @@ Decisión de Pablo, 2026-12-10. Piloto Artículo 76; no habilita regeneración n
 Piloto: semantic/sources/constitucion-1978/articulo-076/original.md; SHA-256 918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad. El MDX no se modifica, ni se concede aprobación persistente nueva. semantic:check verifica fuente, copia, identidad y hash incluso si no cambia el MDX. El catálogo de revisión sigue reservado a documentos sin elaboración. La protección del Artículo 76 se verifica con la aprobación persistida en 515020f. SEM-SOURCE-01B pendiente de CI y aceptación; después adaptar consumidores y pruebas de regresión, antes de cualquier migración. OBS diagnóstico no bloqueante.
 
 El lector documental de solo lectura `constitutionPilot(root)`, en `scripts/semantic-document-sources.mjs`, devuelve el texto y los artículos ordenados. Para una fuente registrada verifica identidad, literal y hash antes de devolverla con su procedencia. En los artículos pendientes de incorporación conserva la lectura desde la sección legal del documento. Una discrepancia en una fuente registrada detiene la lectura.
+
+## Laboratorio documental · fases 01 y 02
+
+La ruta `/sem-document/` permite pegar texto plano, normalizar caracteres de transporte y dividir artículos con cabeceras independientes `Artículo N`. El piloto inicial usa la Constitución reconstruida con el lector canónico. Una entrada ambigua se rechaza y el resultado anterior permanece marcado. La recarga restaura el piloto.
+
+Para probar otra ley en el laboratorio basta con pegar su texto. Incorporarla al catálogo publicado es un paso distinto: requiere registrar su fuente oficial y revisión, asociar las identidades y cotejar el literal. La incorporación automática al catálogo queda pendiente. Los controles del lector son reutilizables para las fuentes registradas que sigan el contrato.
