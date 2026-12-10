@@ -1,3 +1,11 @@
+## SEM-SOURCE-01B — piloto Artículo 76 publicado · 2026-12-10
+
+PR [#173](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/173) reconciliada con main y fusionada en `be03dfac8f52d55ff0b92a3a1d7472b70cdc946c`. Fuente literal independiente en `semantic/sources/constitucion-1978/articulo-076/original.md`, SHA-256 `918271893452a69ab5bd8e70ab44cc9bf098b9570e3495fbf07e9aa15617fcad`. La prueba coteja la fuente, la copia BOE y la aprobación persistida de `515020f`. El MDX conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96`. El catálogo sigue filtrando documentos sin elaboración.
+
+32 pruebas semánticas, 8 de seguridad e integridad semántica OK en local. CI de PR 48574470249 y Wiki de PR 48574470287 SUCCESS. CI main [48575018761](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575018761), Wiki [48575376831](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575376831) y Pages [48575376659](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48575376659) SUCCESS. Tras Pages, la página pública muestra el estado verde y ambos apartados numerados coinciden con la fuente canónica.
+
+Siguiente: revisar #169 sobre main y adaptar el lector determinista al contrato de fuente canónica con un caso acotado y de solo lectura. Coordinar con #138, #168 y #172 antes de ampliar el piloto. La aprobación existente sigue vigente.
+
 ## LEG-APPROVAL-01D — Artículo 76 publicado en verde · 2026-12-10
 
 La aprobación humana de `515020f0266bf01ee6674d3cc4fd36a4b9e32a1f` sigue vigente. La PR [#182](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/182), fusionada en `9a6e43b8f88a1e9a34cc4c01564d04c7408c9aa2`, conserva el MDX con el mismo blob `6b3b671599132fadc11950f6a66fae45c6df7a96`. El CI [48553258582](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48553258582) fallaba porque los casos de transición y de interfaz tomaban como pendiente el documento ya validado. Ambos usan ahora la revisión pendiente fija en `tests/fixtures/art76-pending.mdx`, con las aserciones y la protección de validadas vigentes.
