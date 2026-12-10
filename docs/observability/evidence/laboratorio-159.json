@@ -1,0 +1,9 @@
+{
+  "files": ["src/pages/laboratorio-159.astro", "src/examples/tree-table/articulo-159-visual.mdx"],
+  "phases": ["quality.gate"],
+  "codes": ["OBS_GATE_REJECTED"],
+  "tests": ["tests/laboratorio-159.test.mjs"],
+  "inducedFailure": "La prueba rechaza una página que cargue un ejemplo distinto o monte varias propuestas.",
+  "sanitizedResult": "El control registra el código fijo de calidad y las aserciones no imprimen el literal.",
+  "limitations": "El control cubre la conexión de la propuesta visual. La valoración estética corresponde a la revisión humana."
+}
