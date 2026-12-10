@@ -1,3 +1,7 @@
+## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
+
+Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
+
 ## DOC-SYNC-01 — prioridad operativa 2026-12-09
 
 Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
