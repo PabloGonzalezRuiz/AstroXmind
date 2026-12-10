@@ -1,3 +1,12 @@
+## SEM-DOC — validación del build de PR #169 · 2026-12-10
+
+Validado el commit `84ddd58d0199ca6c42dd20b3f6c9c2107114bbec` de la PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169). `npm run build` generó 250 páginas y sus 353 pruebas pasaron. En Chromium 158, con el build servido localmente en `/sem-document/`, 9 de 11 casos pasaron. OK: carga de 169 artículos y coincidencia del literal del 76 con su fuente canónica, limpieza de transporte sin alterar puntuación ni espacios internos, división con referencias internas y cabecera con punto, rechazo de preámbulo, saltos, duplicados, artículos vacíos y cabeceras con título. Al recargar se recupera el piloto y las acciones observadas solo solicitaron GET.
+
+- FAIL de análisis: una línea aislada `Art. 2` dentro del cuerpo se acepta como parte del artículo anterior. Reproducción: `Artículo 1\nA\nArt. 2\nB`. El estado anuncia reconstrucción exacta de un artículo; debe rechazar la cabecera ambigua.
+- FAIL de interfaz: después de una división válida de dos artículos, editar y dividir una entrada con salto de numeración muestra el diagnóstico y elimina ambos resultados. El contrato prevé conservar la última salida válida. Debe quedar visible y marcada como anterior.
+
+Propuesta: mantener #169 abierta. Corregir ambos casos y verificar regresiones y el build antes de preparar una PR acotada para publicar las fases 01–02 como laboratorio de texto plano sin persistencia. Mantener el generador V1–V5, la auditoría experimental y la alineación XMind en #169 para revisión independiente. El lector canónico ya está integrado por #183.
+
 ## SEM-DET-01 — PR #169 reconciliada con el lector integrado · 2026-12-10
 
 PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) actualizada en `84ddd58d0199ca6c42dd20b3f6c9c2107114bbec` sobre main `2904fde1ebbcec5802937a2518402f8526813484`. La auditoría y el laboratorio reutilizan el lector de #183, idéntico al de main. La regresión canónica del Artículo 76 se ejecuta desde `semantic-persist.test.mjs`; el laboratorio conserva su prueba de reconstrucción exacta de 169 artículos. El MDX, la aprobación y las reglas experimentales se conservaron.
