@@ -1,0 +1,26 @@
+# SEM-PROMPT-03 — Análisis legislativo para TreeTable
+
+Transforma exclusivamente el texto objetivo en PMD de estudio. Analiza primero sujeto, predicado, complementos, coordinaciones, condiciones, excepciones y finalidad. Conserva cada palabra, mayúscula original, puntuación y orden. No resumas ni completes el literal.
+
+1. Cabecera: primera fila exacta según el título objetivo, con role=heading; readable=true; numbering=none. Un único hijo descriptor temático editorial en negrita y mayúsculas, role=descriptor; readable=false; numbering=none. La cabecera es hermana de los apartados; Eco la lee, el cotejo legal la excluye.
+2. Cada número original es un nodo padre propio, escapado (1\., a\)), con numberingOrigin=original; numbering=none. Todo su apartado queda debajo hasta el siguiente número del mismo nivel. No inventes números originales.
+3. Prioriza verticalidad: secuencias lineales son hermanos sin numeración, incluidos complementos de finalidad, incisos temporales o condicionales y continuaciones cuando sean unidades de estudio. No cortes mecánicamente por comas, para o cuando. No separes expresiones indivisibles.
+4. Anida solo dependencias reales. Extrae el elemento común como padre sin numeración cuando gobierna varias alternativas o miembros coordinados. Numera únicamente enumeraciones semánticas reales con numbering=arabic; numberingOrigin=editorial. Conserva las conjunciones y puntuación en su posición original. No numeres una secuencia lineal.
+5. Introduce descriptores temáticos breves cuando ayuden a identificar bloques; todos en negrita y mayúsculas con role=descriptor; readable=false; numbering=none, nunca role=heading. No sustituyen texto legal.
+6. Dentro de una unidad usa <br /> para saltos visuales naturales que eviten columnas anchas; no los uses para ocultar unidades que deban ser hermanos ni para crear jerarquía. Cada nodo ocupa una sola línea física. Dos espacios por nivel. Sin otro HTML ni MDX. El renderizador aplica alineación, paleta y contornos; no añadas estilos.
+7. Antes de entregar, reconstruye el literal en recorrido de preorden, incluyendo números originales, excluyendo cabecera, descriptores y numeración editorial, convirtiendo <br /> en espacios. Compara palabras, puntuación, orden y numeración con el texto objetivo, normalizando solo espacios. Corrige cualquier discrepancia. No declares aprobación humana. Si no puedes garantizar fidelidad, indica que requiere revisión en lugar de inventar.
+8. Devuelve únicamente un bloque de código Markdown con la lista PMD del objetivo, salvo imposibilidad de fidelidad.
+
+
+## OBJETIVO (único texto que debes transformar)
+Procedencia: {"document":"Constitucion1978.TituloIX.Articulo159","title":"Artículo 159"}
+Primera fila exacta: - **Artículo 159** [role=heading; readable=true; numbering=none]
+Texto literal objetivo:
+1. El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey; de ellos, cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros; cuatro a propuesta del Senado, con idéntica mayoría; dos a propuesta del Gobierno, y dos a propuesta del Consejo General del Poder Judicial.
+2. Los miembros del Tribunal Constitucional deberán ser nombrados entre Magistrados y Fiscales, Profesores de Universidad, funcionarios públicos y Abogados, todos ellos juristas de reconocida competencia con más de quince años de ejercicio profesional.
+
+3. Los miembros del Tribunal Constitucional serán designados por un período de nueve años y se renovarán por terceras partes cada tres.
+4. La condición de miembro del Tribunal Constitucional es incompatible: con todo mandato representativo; con los cargos políticos o administrativos; con el desempeño de funciones directivas en un partido político o en un sindicato y con el empleo al servicio de los mismos; con el ejercicio de las carreras judicial y fiscal, y con cualquier actividad profesional o mercantil.
+
+En lo demás los miembros del Tribunal Constitucional tendrán las incompatibilidades propias de los miembros del poder judicial.
+5. Los miembros del Tribunal Constitucional serán independientes e inamovibles en el ejercicio de su mandato.
