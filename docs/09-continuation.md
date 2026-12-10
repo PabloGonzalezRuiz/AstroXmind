@@ -1,3 +1,11 @@
+## SEM-DOC — correcciones del laboratorio verificadas · 2026-12-10
+
+PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) actualizada en `2f37b37f6d2c63451a9e6b71489c689419a44b19`. El analizador rechaza las líneas de cabecera abreviada `Art. N` sin bloquear referencias dentro de una frase. La interfaz mantiene los nodos y el estado de la última salida válida al editar o rechazar una entrada, los marca como resultado anterior y sustituye el resultado y retira el aviso al completar otra ejecución válida.
+
+Regresión del analizador para espacio, tabulador, abreviatura sin espacio, mayúsculas y referencias dentro de prosa. `npm run build`: 353/353. Chromium 158 sobre el build local: 11/11, incluidos los dos fallos previos, conservación del despliegue de una fila, sustitución en limpieza y división y coincidencia del literal del Artículo 76. [CI 48592479198](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48592479198) y [Wiki Build 48592478889](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48592478889) SUCCESS.
+
+Siguiente: preparar una PR acotada sobre main con el laboratorio de texto plano de fases 01–02 y sus pruebas, reutilizando el lector canónico de #183. El generador, la auditoría experimental y la alineación XMind siguen en #169. Publicación pendiente de la PR acotada.
+
 ## SEM-DOC — validación del build de PR #169 · 2026-12-10
 
 Validado el commit `84ddd58d0199ca6c42dd20b3f6c9c2107114bbec` de la PR [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169). `npm run build` generó 250 páginas y sus 353 pruebas pasaron. En Chromium 158, con el build servido localmente en `/sem-document/`, 9 de 11 casos pasaron. OK: carga de 169 artículos y coincidencia del literal del 76 con su fuente canónica, limpieza de transporte sin alterar puntuación ni espacios internos, división con referencias internas y cabecera con punto, rechazo de preámbulo, saltos, duplicados, artículos vacíos y cabeceras con título. Al recargar se recupera el piloto y las acciones observadas solo solicitaron GET.
