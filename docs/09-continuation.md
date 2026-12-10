@@ -1,3 +1,11 @@
+## SEM-SOURCE-READER — lector canónico integrado y publicado · 2026-12-10
+
+PR [#183](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/183) fusionada en `8dd21134511252fd44d75b136806c72a38293eef`. Los controles de la PR estaban en verde y main solo había avanzado en este registro. [CI main 48588467012](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48588467012), [Wiki Build 48589028196](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48589028196) y [Pages 48589028117](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48589028117) SUCCESS. Pages reutilizó el artefacto validado.
+
+Tras el despliegue, el [Artículo 76](https://pablogonzalezruiz.github.io/AstroXmind/fuentes/legislacion/000_constitucion-1978/0890-articulo-076/) muestra título verde y la etiqueta «Elaboración validada.». Sus dos apartados numerados coinciden con la fuente canónica y con el [BOE oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76). El blob del MDX es idéntico al de la aprobación `515020f`.
+
+Siguiente: reconciliar #169 con el lector integrado en main, resolver el solapamiento del lector y conservar el laboratorio y las reglas experimentales en esa rama. Verificar CI de #169 y registrar el resultado antes de decidir su publicación.
+
 ## SEM-SOURCE-READER — PR acotada verificada · 2026-12-10
 
 PR [#183](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/183) abierta sobre main. Incluye el lector de solo lectura, el control de identidad por ruta registrada y la regresión del Artículo 76. La prueba coteja literal y hash con la aprobación persistida, rechaza cambios de literal o identidad y comprueba los 169 artículos en orden. El MDX conserva el blob `6b3b671599132fadc11950f6a66fae45c6df7a96` y la aprobación `515020f`.
