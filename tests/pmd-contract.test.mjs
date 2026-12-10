@@ -18,3 +18,25 @@ test('PMD guard rejects drift, changed pin, removed entry and traversal',()=>{
  m.trackedAstroBlobs['src/../outside']='0'.repeat(40);
  assert.ok(checkPmdContract(m,read,tt05CoreCommit).some(e=>e.includes('invalid tracked entry')));
 });
+
+test('PMD compact synthetic normative example preserves readable text',async()=>{
+ const {buildTreeTableRows,treeReadingSegments}=await import('../examples/astro-component-lab/src/components/tree-table-model.ts');
+ const {renderEditorMarkdown}=await import('../src/lib/wiki-editor.mjs');
+ const input=[
+  '- Documento [role=heading]',
+  '- Apartado [numbering=arabic; numberingOrigin=editorial]',
+  '  - DESCRIPCIÓN [role=descriptor; numbering=none]',
+  '  - Texto de ejemplo. [numbering=none]'
+ ].join('\n');
+ const model=buildTreeTableRows(renderEditorMarkdown(input),{profile:'study',numbering:'path'});
+ assert.deepEqual(treeReadingSegments(model).map(s=>s.text),['Documento','Apartado','Texto de ejemplo.']);
+ for(const bad of [
+  '- A [numbering=arabic; numbering=none]',
+  '- A [numbering=arabic; start=0]',
+  '- A [numbering=arabic; id=INVALID]',
+  '- A [numbering=arabic; unknown=1]',
+  '- A [id=ref-duplicate]\n- B [id=ref-duplicate]'
+ ]){
+  assert.throws(()=>buildTreeTableRows(renderEditorMarkdown(bad),{profile:'study',numbering:'path'}),undefined,bad);
+ }
+});
