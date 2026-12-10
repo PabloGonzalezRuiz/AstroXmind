@@ -1,3 +1,11 @@
+## LEG-APPROVAL-01D — punto de arranque del 10 de diciembre de 2026
+
+La [PR #171](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/171) quedó fusionada en [`749fcf492`](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/749fcf492c311259a3774e56cb30917e5f28f918). La revisión individual conserva literal BOE, PMD e identidad en el caso Art76. [CI #1044](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48509432074) confirma que el botón de validar no escribe con GitHub desconectado ni con una revisión publicada obsoleta. [Wiki Build #1075](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/48509432069) pasó para el mismo HEAD de la PR, `1aab9081`.
+
+1. Verificar el despliegue de Pages que contiene el commit de fusión. El estado de producción sigue pendiente de comprobación.
+2. En la wiki publicada, abrir el artículo 76, verificar las acciones individuales y cancelar el diálogo. Comprobar que la cancelación no genera un commit. Una validación real corresponde a Pablo. La aceptación física sigue pendiente.
+3. Registrar el resultado antes de cerrar LEG-APPROVAL-01D. Los controles técnicos del HEAD ya verificado quedan como evidencia del cierre técnico de la PR.
+
 ## TT-WRAP-01A — aceptación visual física 2026-12-09
 
 PR #154 fusionada en d062949fec67e1efb7e558f8e64ad51147f282ae; CI 48270222359 y Wiki 48270512640 SUCCESS; Pages 48270512695 completado según captura. Pablo confirma OK visual en /sem-review/: dos celdas, segunda con cinco líneas internas, sin nodos adicionales. Pendiente TT-WRAP-01B reversibilidad XMind y Eco; no extrapolar aceptación. PR #153 conserva contrato semántico pendiente.
@@ -14,9 +22,9 @@ PR #152 fusionada en 3c5fbe312154125486040056f64a440edfd8387d. CI #969/#970, Wik
 
 100 artículos normalizados; PR #151 fusionada en 770df3057cc1925daed7ff3aa40bd1ba5d611b8a. CI #967, Wiki #997 y Pages #669 SUCCESS. Artefacto 16259971355, SHA256 750f1739bb4438114877da63d2926f543c157d0134c334d08dbd0eff6a0a79f2 verificado en logs de Wiki y Pages. Aceptación física pendiente; no repetir auditoría. Siguiente: SEM-REVIEW-CATALOG-01 tras aceptación; TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida, Aurora intacta. OBS diagnóstico no bloqueante.
 
-## DOC-SYNC-01 — prioridad operativa 2026-12-09
+## DOC-SYNC-01 — registro operativo del 9 de diciembre de 2026
 
-Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). Prevalece sobre prioridades históricas incompatibles. LEG-HEADER-01C primero: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
+Consultar [hoja de trabajo consolidada](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/fix/leg-header-01/docs/2026-12-09-workplan.md). En ese punto, la prioridad era LEG-HEADER-01C: migración controlada con reviewSources, inventario de 100 candidatos, checkpoint df7fbbf7 (30 comunicados, elegibilidad y literalidad global aún pendientes). Cabecera editorial única, fuente BOE byte a byte, proteger elaboraciones e identidades; comparación y copia sin duplicación. DEV-COST y CHAIN-01 vigentes; OBS diagnóstico no bloqueante; controles críticos obligatorios. Aurora intacta, TT-06.5 y SEM-PERSIST-01 abiertos, PR #134 suspendida. No Work/Codex. No publicar ni declarar aceptación sin evidencia. Coordinar por HEAD y no sobrescribir cambios concurrentes.
 
 ## SEM-HEADER-01 / SEM-CLIPBOARD-01 — aceptación física OK
 
