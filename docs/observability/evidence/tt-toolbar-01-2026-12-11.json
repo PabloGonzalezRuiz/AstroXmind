@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "task": "TT-TOOLBAR-01",
-  "status": "published-awaiting-physical-acceptance",
+  "status": "closed-physical-accepted",
   "pr": 199,
   "validatedHead": "6e42f04bd8503aeb81006589693886861620545b",
   "publishedCommit": "c3a85992f530fab1053d461578349cf86083d783",
@@ -55,20 +55,60 @@
   "limitations": [
     "Native fullscreen tested by exiting before resizing; no simulated native live rotation.",
     "Audio uses synthetic PCM rather than Piper synthesis.",
-    "Deployment verified by GitHub; direct live browser inspection and physical TCL acceptance pending."
+    "Deployment verified by GitHub; physical TCL acceptance reported by user; no independent direct browser inspection of production."
   ],
   "scope": "No PMD-AI, PMD editor or legislative changes. PMD-EDITOR-01 and TT-ALIGN-01 remain accepted.",
   "physical": {
-    "status": "pending",
+    "status": "accepted",
+    "reportedBy": "Pablo",
+    "date": "2026-12-11",
+    "device": "TCL",
+    "pilot": "Artículo 40",
+    "source": "Declaración de aceptación física del usuario",
     "tests": [
-      "Una sola fila en horizontal",
-      "Barra compacta en vertical",
-      "Iconos visibles y reconocibles",
-      "Selector de perfil legible",
-      "Tamaño de fuente y botones +/− visibles",
-      "Repetición de Eco",
-      "Cambio de perfil durante lectura",
-      "Salir de pantalla completa"
-    ]
+      {
+        "test": "Una sola fila en horizontal",
+        "status": "OK"
+      },
+      {
+        "test": "Barra compacta en vertical",
+        "status": "OK"
+      },
+      {
+        "test": "Iconos visibles y reconocibles",
+        "status": "OK"
+      },
+      {
+        "test": "Selector de perfil legible",
+        "status": "OK"
+      },
+      {
+        "test": "Tamaño de fuente y botones +/− visibles",
+        "status": "OK"
+      },
+      {
+        "test": "Repetición de Eco",
+        "status": "OK"
+      },
+      {
+        "test": "Cambio de perfil durante lectura",
+        "status": "OK"
+      },
+      {
+        "test": "Salir de pantalla completa",
+        "status": "OK"
+      }
+    ],
+    "summary": {
+      "ok": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "observations": []
+  },
+  "closure": {
+    "status": "closed",
+    "scope": "TT-TOOLBAR-01 en piloto Art40",
+    "disposition": "8/8 criterios físicos OK; ningún fallo comunicado; no cambios funcionales."
   }
 }
