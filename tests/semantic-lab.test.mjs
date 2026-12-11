@@ -249,3 +249,31 @@ test('TT-ROOT-01B read-only constitutional TreeTable inventory',async()=>{
  assert.ok(files.length>0);
  console.log('TTROOT01B_INVENTORY '+JSON.stringify({scope:files.length,records}));
 });
+
+
+test('TT-ROOT-01B pinned native core, synthetic bound archive roundtrip',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const {existsSync,mkdtempSync,rmSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');
+ const {join,resolve}=await import('node:path');
+ const {pathToFileURL}=await import('node:url');
+ const {tt05CoreCommit,tt05CoreAsset}=await import('../src/lib/tt05-core-pin.mjs');
+ assert.equal(tt05CoreCommit,'da322a39c85a583df1020c8d2f07d68e88767965');
+ const asset=resolve('public',tt05CoreAsset);
+ if(!existsSync(asset))execFileSync('npm',['run','prepare:tt05'],{stdio:'pipe',timeout:180000});
+ const core=await import(pathToFileURL(asset).href);
+ const doc=[{id:'s',title:'Synthetic',rootTopic:{id:'r',title:'Artículo 901 — PROCEDIMIENTO',structureClass:'org.xmind.ui.treetable.toptitle',children:{attached:[{id:'a',title:'El órgano resolverá.'},{id:'b',title:'El plazo será de un mes.'}]}}}];
+ const zip=core.zipSync({'content.json':core.strToU8(JSON.stringify(doc)),'metadata.json':core.strToU8('{}'),'manifest.json':core.strToU8('{}')});
+ const exported=core.exportNativeTreeTablePmd(zip,'s','r');
+ assert.equal(exported.markdown.split('\n').filter(l=>l.startsWith('- ')).length,1);
+ assert.equal(exported.nodes.length,3);
+ const restored=core.restoreNativeTreeTablePmd(zip,exported.pmd);
+ const after=core.exportNativeTreeTablePmd(restored,'s','r');
+ assert.equal(after.markdown,exported.markdown);
+ assert.deepEqual(after.nodes,exported.nodes);
+ assert.deepEqual(core.readNativeXMind(restored).content,doc);
+ const changed=core.editNativeTreeTablePmd(exported.pmd,[{id:'r',title:'Artículo 901 — RESOLUCIÓN'}]);
+ const reread=core.readNativeXMind(core.restoreNativeTreeTablePmd(zip,changed));
+ assert.equal(reread.sheets[0].topics[0].title,'Artículo 901 — RESOLUCIÓN');
+ console.log('TTROOT01B_NATIVE '+JSON.stringify({pin:tt05CoreCommit,fixture:'synthetic content.json',nodes:exported.nodes.length,markdown:exported.markdown,roundtrip:true,headingEdit:true,diagnostics:exported.diagnostics}));
+});
