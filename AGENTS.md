@@ -1,3 +1,7 @@
+## MET-01 — Metodología permanente de desarrollo (2026-12-11)
+
+Consultar y aplicar [Ingeniería experimental verificable](docs/met-01-ingenieria-experimental.md). Contrato transversal: medir antes de optimizar, separar generación y evaluación, diagnosticar causas, conservar regresiones y verificar generalización antes de escalar. Complementa SEM-BLIND-01, CHAIN-01, DEV-COST y los contratos vigentes; no cambia prioridades, permisos, aprobaciones ni la política OBS diagnóstica.
+
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./docs/semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
