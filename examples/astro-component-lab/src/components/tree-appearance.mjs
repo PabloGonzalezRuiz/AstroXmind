@@ -34,15 +34,15 @@ export function installTreeAppearance(table){
  if(frame.querySelector(':scope > .ax-tree-appearance-controls')){store.paint();return;}
 
  const bar=doc.createElement('div');bar.className='ax-tree-appearance-controls';bar.setAttribute('data-reading-ignore','true');
- const label=doc.createElement('label');label.textContent='Perfil visual ';
- const select=doc.createElement('select');select.dataset.axTreeAppearance='';
+ const label=doc.createElement('label');const profileText=doc.createElement('span');profileText.className='tree-toolbar-label';profileText.textContent='Perfil visual ';label.append(profileText);
+ const select=doc.createElement('select');select.dataset.axTreeAppearance='';select.setAttribute('aria-label','Perfil visual');select.title='Perfil visual';
  for(const [id,title] of [['default','Original'],['contrast',config.profiles.contrast.label],['color',config.profiles.color.label]]){const o=doc.createElement('option');o.value=id;o.textContent=title;select.append(o);}
  label.append(select);bar.append(label);
- const sizeLabel=doc.createElement('label');sizeLabel.textContent=' Tamaño (px) ';
- const size=doc.createElement('input');size.type='number';size.min='14';size.max='28';size.step='1';size.dataset.axTreeSize='';size.setAttribute('aria-label','Tamaño de letra en píxeles');
+ const sizeLabel=doc.createElement('label');const sizeText=doc.createElement('span');sizeText.className='tree-toolbar-label';sizeText.textContent=' Tamaño (px) ';sizeLabel.append(sizeText);
+ const size=doc.createElement('input');size.type='number';size.min='14';size.max='28';size.step='1';size.dataset.axTreeSize='';size.setAttribute('aria-label','Tamaño de letra en píxeles');size.title='Tamaño de letra en píxeles';
  const group=doc.createElement('span');group.className='ax-tree-size-stepper';
  const minus=doc.createElement('button'),plus=doc.createElement('button');
- for(const [button,delta,title] of [[minus,-1,'Reducir tamaño de letra'],[plus,1,'Aumentar tamaño de letra']]){button.type='button';button.textContent=delta<0?'−':'+';button.setAttribute('aria-label',title);button.dataset.axTreeSizeStep=String(delta);button.addEventListener('click',()=>{size.value=String(Math.max(14,Math.min(28,store.state.size+delta)));update();});}
+ for(const [button,delta,title] of [[minus,-1,'Reducir tamaño de letra'],[plus,1,'Aumentar tamaño de letra']]){button.type='button';button.textContent=delta<0?'−':'+';button.setAttribute('aria-label',title);button.title=title;button.dataset.axTreeSizeStep=String(delta);button.addEventListener('click',()=>{size.value=String(Math.max(14,Math.min(28,store.state.size+delta)));update();});}
  group.append(minus,size,plus);sizeLabel.append(group);bar.append(sizeLabel);
  const update=()=>store.update({profile:select.value,size:size.value});
  select.addEventListener('change',update);size.addEventListener('change',update);size.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();update();}});
