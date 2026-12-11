@@ -38,24 +38,34 @@
     },
     {
       "test": "Previsualización inmediata",
-      "status": "PENDING"
+      "status": "OK"
     },
     {
       "test": "Alineación derecha de padres numerados",
-      "status": "PENDING"
+      "status": "OK"
     }
   ],
   "summary": {
-    "ok": 7,
+    "ok": 9,
     "fail": 0,
-    "pending": 2
+    "pending": 0
   },
   "observations": [],
-  "disposition": "Aceptación parcial; no cambios funcionales; conservar PMD-AI y piloto intactos. No cerrar TT-ALIGN ni aceptación completa hasta comprobar pendientes.",
+  "disposition": "Aceptación física completa del piloto Art40: PMD-EDITOR-01 y TT-ALIGN-01 cerradas en este alcance. No hay defectos comunicados en los nueve criterios. TT-TOOLBAR-01 permanece abierta e independiente (PR #199). No se modifica PMD-AI, editor, TreeTable ni contenido.",
   "ci": {
     "run": 48828935278,
     "wiki": 48829349132,
     "pages": 48829349067,
     "chromiumPR": 48816575959
+  },
+  "closure": {
+    "accepted": [
+      "PMD-EDITOR-01",
+      "TT-ALIGN-01"
+    ],
+    "open": [
+      "TT-TOOLBAR-01"
+    ],
+    "scope": "Piloto Art40; no implica aprobación legislativa ni generalización a otros artículos."
   }
 }
