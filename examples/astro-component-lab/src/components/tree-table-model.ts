@@ -287,7 +287,7 @@ export function buildTreeTableRows(htmlSlot: string, props: Props = {}, inspecti
           node.numberLabel = prefix[1];
           node.labelHtml = node.labelHtml.slice(prefix[0].length);
           // Original numbers remain readable and participate in numbered folding.
-        } else if (node.children.length && /^(?:\d+\.[ªº]|\d+(?:\.\d+)*[.)]|[A-Za-z][.)])$/u.test(node.labelHtml)) {
+        } else if (node.children.length && /^(?:\d+\.[ªº]|\d+(?:\.\d+)*[.)]|[A-Za-z][.)]|[IVXLCDMivxlcdm]+[.)])$/u.test(node.labelHtml)) {
           node.originalLabelHtml = node.labelHtml;
           node.numberLabel = node.labelHtml;
           node.labelHtml = '';
