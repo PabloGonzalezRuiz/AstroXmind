@@ -47,7 +47,11 @@ test('TT-TOOLBAR-01 actual Art40 fullscreen geometry, contrast and Eco',{skip:!p
    await page.waitForFunction(()=>!!document.fullscreenElement||!!document.querySelector('.tree-table-frame.is-fullscreen'));
    assert.equal(await page.evaluate(()=>document.fullscreenElement?'native':'fallback'),mode);
    for(const [width,height] of [[1049,535],[699,981]]){
-    await page.setViewportSize({width,height});
+    // Chromium cannot resize its native fullscreen window; exit and re-enter at each orientation.
+    if(mode==='native'&&(page.viewportSize().width!==width||page.viewportSize().height!==height)){
+     await exit.click();await page.waitForFunction(()=>!document.fullscreenElement);
+     await page.setViewportSize({width,height});await exit.click();await page.waitForFunction(()=>!!document.fullscreenElement);
+    }else if(mode==='fallback')await page.setViewportSize({width,height});
     await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
     for(const theme of ['default','contrast','color']){
      await profile.selectOption(theme);
@@ -61,7 +65,10 @@ test('TT-TOOLBAR-01 actual Art40 fullscreen geometry, contrast and Eco',{skip:!p
      assert.ok(g.table.h>height*.7);
     }
    }
-   await page.setViewportSize({width:1049,height:535});
+   if(mode==='native'){
+    await exit.click();await page.waitForFunction(()=>!document.fullscreenElement);
+    await page.setViewportSize({width:1049,height:535});await exit.click();await page.waitForFunction(()=>!!document.fullscreenElement);
+   }else await page.setViewportSize({width:1049,height:535});
    await size.fill('27');await size.press('Enter');await frame.locator('[data-ax-tree-size-step="-1"]').click();assert.equal(await size.inputValue(),'26');
    await frame.locator('.tree-reading-controls label').click();assert.equal(await loop.isChecked(),true);
    await frame.locator('[data-tree-read="all"]').click();
