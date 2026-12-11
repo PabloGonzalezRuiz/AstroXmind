@@ -203,3 +203,28 @@ test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',asyn
   assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
  }
 });
+
+test('TT-ALIGN-01 actual HTML preserves numbered parents, leaves, root and Eco',async()=>{
+ const {parse}=await import('node-html-parser');
+ const {micromark}=await import('micromark');
+ const {gfm,gfmHtml}=await import('micromark-extension-gfm');
+ const {treeBreakMarkdown}=await import('../src/lib/tree-break-markdown.mjs');
+ const {buildTreeTableRows,renderTreeTableHtml}=await import('../examples/astro-component-lab/src/components/tree-table-model.ts');
+ const pmd='- **Artículo 901 — PRUEBA** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - El órgano [numbering=none]\n      - aprobará los<br />acuerdos, [numbering=arabic; numberingOrigin=editorial]\n        - escritos y [numbering=arabic; numberingOrigin=editorial]\n        - firmados. [numbering=arabic; numberingOrigin=editorial]\n      - informará. [numbering=arabic; numberingOrigin=editorial]';
+ const html=micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]});
+ for(const profile of ['study','classic']){
+  const rows=buildTreeTableRows(html,{numbering:'siblings',profile,collapsible:'true',numberingLayout:'separate'});
+  const dom=parse(renderTreeTableHtml(rows));
+  const table=dom.querySelector('astro-xmind-tree-table');
+  const plan=JSON.parse(table.getAttribute('data-tree-reading-plan'));
+  const cell=text=>dom.querySelector('[data-tree-key="'+plan.find(p=>p.text===text).key+'"]');
+  for(const t of ['El órgano','aprobará los acuerdos,'])assert.match(cell(t).getAttribute('style'),/text-align:right;vertical-align:top/);
+  for(const t of ['escritos y','firmados.','informará.'])assert.match(cell(t).getAttribute('style'),/text-align:left;vertical-align:top/);
+  assert.equal(cell('1.').getAttribute('style')?.includes('text-align:right'),false);
+  assert.equal(cell('Artículo 901 — PRUEBA').getAttribute('data-tree-header'),'true');
+  assert.equal(cell('Artículo 901 — PRUEBA').getAttribute('style')?.includes('text-align:right'),false);
+  assert.equal(plan.slice(1).map(s=>s.text).join(' '),'1. El órgano aprobará los acuerdos, escritos y firmados. informará.');
+  assert.equal(dom.querySelectorAll('[data-tree-number-origin="editorial"]').length,4);
+  console.log('TTALIGN01 '+JSON.stringify({profile,parent:cell('aprobará los acuerdos,').getAttribute('style'),terminal:cell('firmados.').getAttribute('style'),plan}));
+ }
+});
