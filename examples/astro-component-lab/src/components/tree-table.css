@@ -190,3 +190,83 @@ html:has(.tree-table-frame.is-fullscreen) starlight-menu-button { display: none 
 astro-xmind-tree-table[data-tree-profile="study"] { --ax-tree-structural-gray: #536274; }
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]),
 html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]) { background:var(--ax-tree-structural-gray); color:#fff; }
+
+
+/* TT-TOOLBAR-01: preserve the existing controls and focus order.
+   Fullscreen uses one grid row where space permits; the table alone scrolls. */
+astro-xmind-tree-table .tree-toolbar-icon { display:none; }
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) {
+  --tt-bar-bg:#18212c; --tt-control-bg:#303e50; --tt-control-fg:#fff;
+  --tt-control-border:#9aa8b8; --tt-disabled-bg:#26313f; --tt-disabled-fg:#bdc7d4;
+  display:grid; grid-template-columns:minmax(0,1fr) auto auto;
+  grid-template-rows:auto minmax(0,1fr); align-items:center;
+  gap:4px 6px; padding:6px; background:var(--tt-bar-bg); color:var(--tt-control-fg);
+  font:14px/1.2 system-ui,sans-serif;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-reading-controls {
+  grid-column:1;grid-row:1;display:flex;flex-wrap:wrap;gap:4px;margin:0;
+  align-items:center;min-width:0;align-self:center;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .ax-tree-appearance-controls {
+  grid-column:2;grid-row:1;display:flex;flex-wrap:nowrap;gap:4px;margin:0;padding:0;
+  align-items:center;min-width:0;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-actions-layer {
+  grid-column:3;grid-row:1;position:static;inset:auto;align-self:center;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-actions {
+  position:static;inset:auto;margin:0;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-table-scroll {
+  grid-column:1/-1;grid-row:2;height:100%;min-height:0;min-width:0;align-self:stretch;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) :is(.tree-reading-controls,.ax-tree-appearance-controls,.tree-actions) {
+  color:var(--tt-control-fg);font:inherit;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) :is(.tree-reading-controls button,.ax-tree-appearance-controls button,.ax-tree-appearance-controls select,.ax-tree-appearance-controls input,.tree-fullscreen,.tree-reading-controls label) {
+  box-sizing:border-box;min-width:44px;min-height:44px;height:44px;margin:0;padding:4px;
+  color:var(--tt-control-fg);background:var(--tt-control-bg);
+  border:1px solid var(--tt-control-border);border-radius:5px;font:inherit;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) :is(.tree-reading-controls button,.tree-reading-controls label,.tree-fullscreen) {
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls [data-tree-read="all"] {
+  flex:0 0 44px;background:#1756b5;color:#fff;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls button:disabled {
+  opacity:1;color:var(--tt-disabled-fg);background:var(--tt-disabled-bg);
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-toolbar-icon { display:inline-flex;align-items:center;justify-content:center; }
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-toolbar-label {
+  position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls label {position:relative;cursor:pointer;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls label input {
+  position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls label:has(input:checked) {background:#1756b5;border-color:#fff;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) :is(button,input,select):focus-visible,
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-reading-controls label:has(input:focus-visible) {
+  outline:2px solid #facc15;outline-offset:1px;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .ax-tree-appearance-controls label {display:inline-flex;align-items:center;gap:0;margin:0;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .ax-tree-appearance-controls select {width:9rem;color-scheme:dark;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .ax-tree-size-stepper {gap:4px;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .ax-tree-size-stepper input {width:48px;color-scheme:dark;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-fullscreen[aria-pressed="true"]::after {content:none;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) .tree-fullscreen[aria-pressed="true"] .fullscreen-contract {display:block;}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) [data-tree-read-status] {
+  flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;
+}
+astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-eco-dock {
+  background:#18212c;color:#fff;
+  --sl-color-bg:#303e50;--sl-color-text:#fff;--sl-color-gray-4:#9aa8b8;
+}
+@media(max-width:570px){
+  astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) {grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(0,1fr);}
+  astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-reading-controls {grid-column:1;grid-row:1;}
+  astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-actions-layer {grid-column:2;grid-row:1;}
+  astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .ax-tree-appearance-controls {grid-column:1/-1;grid-row:2;flex-wrap:wrap;}
+  astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-table-scroll {grid-row:3;}
+}
