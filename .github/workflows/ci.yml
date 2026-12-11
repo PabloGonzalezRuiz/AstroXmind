@@ -63,6 +63,19 @@ jobs:
       - name: Experimental reversible compact/documentary bridge
         if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-consumer-03'
         run: node --test tests/pmd-ai-consumer-03.test.mjs
+      - name: Experimental native archive bridge
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-consumer-04'
+        env:
+          AX_NATIVE_PHYSICAL_DIR: ${{ runner.temp }}/ax-native-physical
+        run: node --test tests/pmd-ai-consumer-04.test.mjs
+      - name: Upload experimental Desktop acceptance archive
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-consumer-04'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Art40-native-physical
+          path: ${{ runner.temp }}/ax-native-physical/
+          if-no-files-found: error
+          retention-days: 14
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
