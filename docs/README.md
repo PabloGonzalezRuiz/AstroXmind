@@ -1,3 +1,7 @@
+## MET-01 — Metodología permanente de desarrollo (2026-12-11)
+
+Consultar y aplicar [Ingeniería experimental verificable](met-01-ingenieria-experimental.md). Contrato transversal: medir antes de optimizar, separar generación y evaluación, diagnosticar causas, conservar regresiones y verificar generalización antes de escalar. Complementa SEM-BLIND-01, CHAIN-01, DEV-COST y los contratos vigentes; no cambia prioridades, permisos, aprobaciones ni la política OBS diagnóstica.
+
 # Documentación de AstroXmind
 
 ## Corte vigente TT-05 · 06-12-2026
