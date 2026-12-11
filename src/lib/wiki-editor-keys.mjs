@@ -40,6 +40,28 @@ export function editIndentation(value, start, end, key, shift = false) {
   return { from: lineStart, to, text, start: newStart, end: newEnd };
 }
 
+// Shared operation for keyboard and touch controls. Prefer the browser's native undo transaction.
+export function applyEditorKey(input,key,shift=false){
+  if(input.readOnly||input.disabled)return false;
+  const edit=editIndentation(input.value,input.selectionStart,input.selectionEnd,key,shift);
+  if(!edit)return false;
+  if(input.maxLength>=0&&input.value.length-(edit.to-edit.from)+edit.text.length>input.maxLength)return true;
+  if(input.value.slice(edit.from,edit.to)===edit.text)return true;
+  const direction=input.selectionDirection, doc=input.ownerDocument;
+  const before=input.value;
+  input.setSelectionRange(edit.from,edit.to);
+  let native=false;
+  if(doc.activeElement===input&&typeof doc.execCommand==='function'){
+    try{native=doc.execCommand('insertText',false,edit.text);}catch{}
+  }
+  if(!native&&input.value===before){
+    input.setRangeText(edit.text,edit.from,edit.to,'preserve');
+    input.dispatchEvent(new doc.defaultView.Event('input',{bubbles:true}));
+  }
+  input.setSelectionRange(edit.start,edit.end,direction);
+  return true;
+}
+
 export function installEditorKeys(input, { continuarLista = true } = {}) {
   let navigateNextTab = false;
   input.addEventListener('blur', () => { navigateNextTab = false; });
@@ -54,14 +76,6 @@ export function installEditorKeys(input, { continuarLista = true } = {}) {
     if (event.key === 'Tab' && navigateNextTab) { navigateNextTab = false; return; }
     navigateNextTab = false;
     if (input.readOnly || (event.key === 'Enter' && (event.shiftKey || !continuarLista))) return;
-    const edit = editIndentation(input.value, input.selectionStart, input.selectionEnd, event.key, event.shiftKey);
-    if (!edit) return;
-    event.preventDefault();
-    if (input.maxLength >= 0 && input.value.length - (edit.to - edit.from) + edit.text.length > input.maxLength) return;
-    if (input.value.slice(edit.from, edit.to) === edit.text) return;
-    const direction = input.selectionDirection;
-    input.setRangeText(edit.text, edit.from, edit.to, 'preserve');
-    input.setSelectionRange(edit.start, edit.end, direction);
-    input.dispatchEvent(new input.ownerDocument.defaultView.Event('input', { bubbles: true }));
+    if(applyEditorKey(input,event.key,event.shiftKey))event.preventDefault();
   });
 }
