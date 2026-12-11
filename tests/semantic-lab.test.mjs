@@ -203,3 +203,77 @@ test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',asyn
   assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
  }
 });
+
+
+test('TT-ROOT-01B real TreeTable and Eco plan, opt-in and legacy',async()=>{
+ const {parse}=await import('node-html-parser');
+ const title='Artículo 901',source='1. El órgano resolverá.\n2. El plazo será de un mes.';
+ const pmd='- **Artículo 901 — PROCEDIMIENTO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - El órgano<br />resolverá. [numbering=none]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - El plazo será de un mes. [numbering=none]';
+ const profile='compact-legislative-root-01',opts={profile,title};
+ const rendered=renderLab(pmd,source,opts);
+ assert.ok(rendered.faithful);
+ const dom=parse(rendered.html),table=dom.querySelector('astro-xmind-tree-table');
+ const header=dom.querySelector('[data-tree-header="true"]');
+ assert.ok(header);assert.equal(header.parentNode.querySelectorAll('td').length,1);assert.ok(Number(header.getAttribute('colspan'))>=2);
+ const plan=JSON.parse(table.getAttribute('data-tree-reading-plan'));
+ assert.deepEqual(plan.map(x=>x.text),['Artículo 901 — PROCEDIMIENTO','1.','El órgano resolverá.','2.','El plazo será de un mes.']);
+ assert.equal(plan[1].treeParent,plan[0].key);assert.equal(plan[3].treeParent,plan[0].key);
+ assert.ok(plan[1].originalEnumeration&&plan[3].originalEnumeration);assert.match(rendered.html,/El órgano\s*<br\s*\/?\s*>/);
+ const reviewed=await inspectProposal(source,pmd,opts);
+ for(const key of ['structure','header','faithful','numbering'])assert.equal(reviewed[key],true,key);
+ assert.equal((await inspectProposal(source,pmd,{title})).header,false);
+ const legacy=pmd.split('\n').slice(1).map(l=>l.slice(2)).join('\n');
+ const old='- **Artículo 901** [role=heading; readable=false; numbering=none]\n'+legacy;
+ const oldResult=await inspectProposal(source,old,{title});for(const k of ['structure','header','faithful','numbering'])assert.ok(oldResult[k],k);
+ for(const bad of [pmd.replace('901','902'),pmd+'\n- Extra.',pmd.replace('readable=true','readable=false'),pmd.replace(' — PROCEDIMIENTO','')]){
+  assert.equal((await inspectProposal(source,bad,opts)).header,false);
+  assert.equal(renderLab(bad,source,opts).faithful,false);
+ }
+ console.log('TTROOT01B_WEB '+JSON.stringify({header:header.text,columns:header.getAttribute('colspan'),plan,review:reviewed,legacy:oldResult.header}));
+});
+
+
+test('TT-ROOT-01B read-only constitutional TreeTable inventory',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const files=execFileSync('git',['ls-files','src/content/docs/fuentes/legislacion/000_constitucion-1978'],{encoding:'utf8'}).trim().split('\n').filter(p=>/-articulo-\d+\.mdx?$/.test(p));
+ const records=[];
+ for(const path of files){
+  const text=readFileSync(path,'utf8');
+  const blocks=[...text.matchAll(/<TreeTable\b[^>]*>\s*([\s\S]*?)<\/TreeTable>/g)];
+  const tables=blocks.map(m=>{
+   const lines=m[1].split(/\r?\n/).filter(l=>/^\s*- /.test(l));const roots=lines.filter(l=>l.startsWith('- '));
+   return {roots:roots.length,kind:!roots.length?'unknown':roots.length>1?'multiple-roots':roots[0].includes('role=heading')?'single-heading':'single-other',splitHeading:roots.length>1&&lines[0]?.includes('role=heading')&&lines[1]?.startsWith('  - ')&&lines[1]?.includes('role=descriptor')};
+  });
+  if(tables.length)records.push({path,tables});
+ }
+ assert.ok(files.length>0);
+ console.log('TTROOT01B_INVENTORY '+JSON.stringify({scope:files.length,records}));
+});
+
+
+test('TT-ROOT-01B pinned native core, synthetic bound archive roundtrip',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const {existsSync,mkdtempSync,rmSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');
+ const {join,resolve}=await import('node:path');
+ const {pathToFileURL}=await import('node:url');
+ const {tt05CoreCommit,tt05CoreAsset}=await import('../src/lib/tt05-core-pin.mjs');
+ assert.equal(tt05CoreCommit,'da322a39c85a583df1020c8d2f07d68e88767965');
+ const asset=resolve('public',tt05CoreAsset);
+ if(!existsSync(asset))execFileSync('npm',['run','prepare:tt05'],{stdio:'pipe',timeout:180000});
+ const core=await import(pathToFileURL(asset).href);
+ const doc=[{id:'s',title:'Synthetic',rootTopic:{id:'r',title:'Artículo 901 — PROCEDIMIENTO',structureClass:'org.xmind.ui.treetable.toptitle',children:{attached:[{id:'a',title:'El órgano resolverá.'},{id:'b',title:'El plazo será de un mes.'}]}}}];
+ const zip=core.zipSync({'content.json':core.strToU8(JSON.stringify(doc)),'metadata.json':core.strToU8('{}'),'manifest.json':core.strToU8('{}')});
+ const exported=core.exportNativeTreeTablePmd(zip,'s','r');
+ assert.equal(exported.markdown.split('\n').filter(l=>l.startsWith('- ')).length,1);
+ assert.equal(exported.nodes.length,3);
+ const restored=core.restoreNativeTreeTablePmd(zip,exported.pmd);
+ const after=core.exportNativeTreeTablePmd(restored,'s','r');
+ assert.equal(after.markdown,exported.markdown);
+ assert.deepEqual(after.nodes,exported.nodes);
+ assert.deepEqual(core.readNativeXMind(restored).content,doc);
+ const changed=core.editNativeTreeTablePmd(exported.pmd,[{id:'r',title:'Artículo 901 — RESOLUCIÓN'}]);
+ const reread=core.readNativeXMind(core.restoreNativeTreeTablePmd(zip,changed));
+ assert.equal(reread.sheets[0].topics[0].title,'Artículo 901 — RESOLUCIÓN');
+ console.log('TTROOT01B_NATIVE '+JSON.stringify({pin:tt05CoreCommit,fixture:'synthetic content.json',nodes:exported.nodes.length,markdown:exported.markdown,roundtrip:true,headingEdit:true,diagnostics:exported.diagnostics}));
+});

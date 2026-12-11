@@ -3,12 +3,18 @@ import {micromark} from 'micromark';
 import {gfm,gfmHtml} from 'micromark-extension-gfm';
 import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import {reportFailure} from './diagnostics.mjs';
-export function renderLab(pmd,source){
+export function renderLab(pmd,source,options={}){
  const rows=buildTreeTableRows(micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
- const editorialHeader=rows.flat().find(cell=>cell.parent===''&&cell.role==='heading'&&/^<strong>Artículo \d+<\/strong>$/u.test(cell.labelHtml));
+ const roots=rows.flat().filter(cell=>cell.parent==='');
+ const rootProfile=options.profile==='compact-legislative-root-01';
+ const root=roots[0];
+ const headingText=root?.labelHtml.match(/^<strong>(Artículo \d+) — [^<>]+<\/strong>$/u);
+ const editorialHeader=rootProfile
+  ? (roots.length===1&&root?.role==='heading'&&root.readable&&!root.numberLabel&&headingText?.[1]===options.title ? root : undefined)
+  : rows.flat().find(cell=>cell.parent===''&&cell.role==='heading'&&/^<strong>Artículo \d+<\/strong>$/u.test(cell.labelHtml));
  const literal=treeReadingSegments(rows).filter(s=>s.key!==editorialHeader?.key).map(s=>s.text).join(' ');
  const normalize=s=>s.replace(/\s+/g,' ').trim();
- return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:normalize(literal)===normalize(source)};
+ return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:(!rootProfile||Boolean(editorialHeader))&&normalize(literal)===normalize(source)};
 }
 export function installSemanticLab(root){
  const q=s=>root.querySelector('[data-lab-'+s+']');
