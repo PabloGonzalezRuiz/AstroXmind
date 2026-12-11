@@ -17,7 +17,7 @@ export async function inspectProposal(source,pmd,provenance){
  const descriptorChild=lines[1]?.startsWith('  - **')&&lines[1]?.endsWith('** [role=descriptor; readable=false; numbering=none]');
  const rootProfile=provenance?.profile==='compact-legislative-root-01';
  const legacyHeader=expected?((lines[0]===headingLine&&levels[1]===0)||(lines[0]===readableHeading&&descriptorChild&&levels[2]===0))&&lines.filter(l=>[headingLine,readableHeading].includes(l.trim())).length===1:true;
- const rootHeader=lines[0]?.match(/^\- \*\*(Artículo \d+) — [^*<>]+\*\* \[role=heading; readable=true; numbering=none\]$/u);
+ const rootHeader=lines[0]?.match(/^- \*\*(Artículo \d+) — [^*<>]+\*\* \[role=heading; readable=true; numbering=none\]$/u);
  const header=rootProfile?Boolean(expected&&rootHeader?.[1]===expected&&levels.filter(v=>v===0).length===1&&levels[1]===1&&lines.filter(l=>l.includes('role=heading')).length===1):legacyHeader;
  if(!structure)return {...base,structure:false,faithful:false,numbering:false,header:false};
  const result=renderLab(pmd,source,rootProfile?{profile:provenance.profile,title:expected}:{});
