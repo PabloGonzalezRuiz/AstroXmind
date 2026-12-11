@@ -203,3 +203,31 @@ test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',asyn
   assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
  }
 });
+
+
+test('TT-ROOT-01B real TreeTable and Eco plan, opt-in and legacy',async()=>{
+ const {parse}=await import('node-html-parser');
+ const title='Artículo 901',source='1. El órgano resolverá.\n2. El plazo será de un mes.';
+ const pmd='- **Artículo 901 — PROCEDIMIENTO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - El órgano<br />resolverá. [numbering=none]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - El plazo será de un mes. [numbering=none]';
+ const profile='compact-legislative-root-01',opts={profile,title};
+ const rendered=renderLab(pmd,source,opts);
+ assert.ok(rendered.faithful);
+ const dom=parse(rendered.html),table=dom.querySelector('astro-xmind-tree-table');
+ const header=dom.querySelector('[data-tree-header="true"]');
+ assert.ok(header);assert.equal(header.parentNode.querySelectorAll('td').length,1);assert.ok(Number(header.getAttribute('colspan'))>=2);
+ const plan=JSON.parse(table.getAttribute('data-tree-reading-plan'));
+ assert.deepEqual(plan.map(x=>x.text),['Artículo 901 — PROCEDIMIENTO','1.','El órgano resolverá.','2.','El plazo será de un mes.']);
+ assert.equal(plan[1].treeParent,plan[0].key);assert.equal(plan[3].treeParent,plan[0].key);
+ assert.ok(plan[1].originalEnumeration&&plan[3].originalEnumeration);assert.match(rendered.html,/El órgano\s*<br\s*\/?\s*>/);
+ const reviewed=await inspectProposal(source,pmd,opts);
+ for(const key of ['structure','header','faithful','numbering'])assert.equal(reviewed[key],true,key);
+ assert.equal((await inspectProposal(source,pmd,{title})).header,false);
+ const legacy=pmd.split('\n').slice(1).map(l=>l.slice(2)).join('\n');
+ const old='- **Artículo 901** [role=heading; readable=false; numbering=none]\n'+legacy;
+ const oldResult=await inspectProposal(source,old,{title});for(const k of ['structure','header','faithful','numbering'])assert.ok(oldResult[k],k);
+ for(const bad of [pmd.replace('901','902'),pmd+'\n- Extra.',pmd.replace('readable=true','readable=false'),pmd.replace(' — PROCEDIMIENTO','')]){
+  assert.equal((await inspectProposal(source,bad,opts)).header,false);
+  assert.equal(renderLab(bad,source,opts).faithful,false);
+ }
+ console.log('TTROOT01B_WEB '+JSON.stringify({header:header.text,columns:header.getAttribute('colspan'),plan,review:reviewed,legacy:oldResult.header}));
+});
