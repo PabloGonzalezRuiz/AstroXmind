@@ -10,6 +10,8 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
 <body>
   <header><h1>Laboratorio semántico</h1><p>Texto original → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
   <main data-sem-lab>
+    <p><a href="?pilot=40">Abrir piloto de edición: artículo 40</a> · <a href="?">Ejemplo inicial</a></p>
+    <p data-lab-pilot hidden role="status"></p>
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
       <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
@@ -24,8 +26,17 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
 <script>
  import '../../examples/astro-component-lab/src/components/tree-table-client';
  import {installSemanticLab} from '../lib/semantic-lab.mjs';
+ import pilot from '../lib/fixtures/pmd-editor-art40.json';
  const root=document.querySelector('[data-sem-lab]');
- if(root)installSemanticLab(root);
+ if(root){
+  if(new URLSearchParams(location.search).get('pilot')==='40'){
+   root.querySelector<HTMLTextAreaElement>('[data-lab-source]')!.value=pilot.source;
+   root.querySelector<HTMLTextAreaElement>('[data-lab-pmd]')!.value=pilot.pmd;
+   const status=root.querySelector<HTMLElement>('[data-lab-pilot]')!;
+   status.hidden=false;status.textContent=pilot.title+' · copia local, sin guardado ni aprobación automática. La validación de cabecera combinada sigue siendo experimental.';
+  }
+  installSemanticLab(root);
+ }
 </script>
 <style>
  :global(html){color-scheme:light;background:#fff;color:#151515;font-family:system-ui,sans-serif}
