@@ -1,0 +1,34 @@
+---
+interface Props { value: string }
+const {value}=Astro.props;
+---
+<div data-pmd-editor>
+  <div class="pmd-tools" role="group" aria-label="Edición PMD">
+    <button type="button" data-pmd-action="outdent" title="Mayús+Tab">− Sangría</button>
+    <button type="button" data-pmd-action="indent" title="Tab">+ Sangría</button>
+    <button type="button" data-pmd-action="undo">Deshacer</button>
+    <button type="button" data-pmd-action="redo">Rehacer</button>
+    <button type="button" data-pmd-guides aria-pressed="true">Guías</button>
+    <button type="button" data-pmd-spaces aria-pressed="false">Espacios</button>
+    <button type="button" data-pmd-action="expand" aria-pressed="false">Ampliar editor</button>
+    <small data-pmd-level> Nivel 0 · 0 espacios</small>
+    <small data-pmd-feedback role="status"></small>
+  </div>
+  <div class="pmd-area">
+    <textarea data-lab-pmd aria-label="PMD" spellcheck="false" wrap="off">{value}</textarea>
+    <canvas data-pmd-canvas aria-hidden="true"></canvas>
+  </div>
+  <small>Tab / Mayús+Tab: sangría · Escape y Tab: salir del editor.</small>
+</div>
+<style>
+ [data-pmd-editor]{min-width:0;display:flex;flex-direction:column;gap:.45rem}
+ .pmd-tools{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+ .pmd-tools button{font:inherit;font-size:.85rem;min-height:44px;padding:.35rem .55rem;cursor:pointer}
+ .pmd-tools button[aria-pressed=true]{background:#dbeafe;color:#15396b;border:1px solid #4779b5}
+ .pmd-area{position:relative;min-width:0;max-width:100%;overflow:hidden}
+ textarea{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;height:62vh;min-height:10rem;font:15px/1.5 monospace;padding:10px;resize:vertical;background:#fff;color:#151515;border:1px solid #999;white-space:pre;overflow:auto;tab-size:2;margin:0}
+ canvas{position:absolute;max-width:100%;max-height:100%;pointer-events:none;z-index:1;display:block;margin:0}
+ [data-pmd-editor][data-expanded]{position:fixed;inset:0;z-index:2147483640;padding:12px;background:#fff;color:#151515;box-sizing:border-box;overflow:auto}
+ [data-pmd-editor][data-expanded] .pmd-area{flex:1;display:flex;min-height:0}
+ [data-pmd-editor][data-expanded] textarea{height:auto;flex:1;resize:none}
+</style>

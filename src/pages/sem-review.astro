@@ -1,4 +1,5 @@
 ---
+import PmdEditor from '../components/PmdEditor.astro';
 import '../../examples/astro-component-lab/src/components/tree-table.css';
 import {reviewEngines} from '../lib/semantic-batch-review.mjs';
 import {reviewSources} from '../../scripts/semantic-review-sources.mjs';
@@ -13,7 +14,7 @@ const prompt=initial?buildSemanticPrompt(promptTemplate,initial):'';
 const pmd='';
 ---
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"/><title>Revisión de propuesta · AstroXmind</title></head>
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Revisión de propuesta · AstroXmind</title></head>
 <body>
   {initial && provenance ? <>
   <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
@@ -21,7 +22,7 @@ const pmd='';
     <label>Artículo sin elaboración <select data-review-source>{sources.map((item: {provenance:{document:string,title:string}})=><option value={item.provenance.document} selected={item.provenance.document===provenance.document}>{item.provenance.title}</option>)}</select></label>
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source hidden readonly aria-label="Texto original" spellcheck="false">{source}</textarea><textarea data-lab-display-source readonly aria-label="Contenido completo" spellcheck="false">{initial.displaySource}</textarea></section>
-      <section><h2>2. PMD editable</h2><textarea data-lab-pmd aria-label="PMD" spellcheck="false">{pmd}</textarea></section>
+      <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
     </div>
     <details><summary>Prompt del agente</summary><textarea data-lab-prompt readonly aria-label="Prompt">{prompt}</textarea></details>
@@ -61,15 +62,16 @@ const pmd='';
 </script>
 <style>
  :global(html){color-scheme:light;background:#fff;color:#151515;font-family:system-ui,sans-serif}
- body{margin:18px}
+ body{margin:18px;min-width:0} main{min-width:0;max-width:100%}
  pre{white-space:pre-wrap;overflow-wrap:anywhere}
  h1{font-size:22px;margin:0}
  h2{font-size:16px;margin:0 0 10px}
  .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
- section{border:1px solid #bbb;padding:12px;min-width:0}
+ section{border:1px solid #bbb;padding:12px;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
  textarea{box-sizing:border-box;width:100%;height:62vh;font:15px/1.5 monospace;padding:10px;resize:vertical;background:#fff;color:#151515;border:1px solid #999}
- [data-lab-preview]{overflow:auto;max-height:62vh}
+ [data-lab-preview]{overflow:auto;max-height:62vh;min-width:0;max-width:100%}
  [data-lab-prompt]{height:240px}
- details{margin:12px 0}
+ details{margin:12px 0;min-width:0;max-width:100%;overflow-wrap:anywhere}
  button{font:inherit;padding:8px 14px}
+ @media(max-width:760px){.columns{grid-template-columns:minmax(0,1fr)} body{margin:10px}}
 </style>
