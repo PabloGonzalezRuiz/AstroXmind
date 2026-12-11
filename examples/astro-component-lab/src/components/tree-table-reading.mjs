@@ -73,5 +73,29 @@ export function installTreeTableReading(table,frame,workerUrl,playerOverride){
       return true;
     }
   };
-  return installEcoReading(adapter,frame,workerUrl,playerOverride);
+  const cleanup=installEcoReading(adapter,frame,workerUrl,playerOverride);
+  // Only decorate TreeTable controls; the shared Eco controller retains its DOM and handlers.
+  const controls=frame.querySelector(':scope > .tree-reading-controls');
+  const icons={
+    all:'<path d="M8 5v14l11-7z"/>',
+    selected:'<path d="M4 4h16v16H4z" stroke-dasharray="3 3"/><path d="m9 8 6 4-6 4z"/>',
+    from:'<path d="M5 5v14M9 7l9 5-9 5z"/>',
+    stop:'<rect x="6" y="6" width="12" height="12" rx="1"/>'
+  };
+  const svg=path=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+path+'</svg>';
+  for(const button of controls.querySelectorAll('button[data-tree-read]')){
+    const label=button.textContent;
+    button.setAttribute('aria-label',label);button.title=label;
+    const text=docSpan(button.ownerDocument,label);
+    button.replaceChildren(text);
+    const icon=button.ownerDocument.createElement('span');icon.className='tree-toolbar-icon';icon.innerHTML=svg(icons[button.dataset.treeRead]);button.prepend(icon);
+  }
+  const loop=controls.querySelector('[data-tree-read-loop]');
+  const loopLabel=loop.closest('label');loop.setAttribute('aria-label','Repetir lectura');loopLabel.title='Repetir lectura';
+  const loopText=docSpan(loop.ownerDocument,'Repetir');
+  const loopIcon=loop.ownerDocument.createElement('span');loopIcon.className='tree-toolbar-icon';loopIcon.innerHTML=svg('<path d="m17 2 4 4-4 4M3 11V8a2 2 0 0 1 2-2h16M7 22l-4-4 4-4m14-1v3a2 2 0 0 1-2 2H3"/>');
+  loopLabel.replaceChildren(loop,loopIcon,loopText);
+  return cleanup;
 }
+
+function docSpan(doc,label){const span=doc.createElement('span');span.className='tree-toolbar-label';span.textContent=label;return span;}
