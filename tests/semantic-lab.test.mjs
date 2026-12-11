@@ -201,6 +201,5 @@ test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',asyn
   assert.ok(r.faithful);assert.equal(reviewed.numbering,true);assert.ok(segment?.originalEnumeration);assert.ok(plan.find(x=>x.text==='Texto.')?.treeParent===segment.key);
   assert.doesNotMatch(r.html,/original-prefix-ambiguous/);
   assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
-  console.log('DIFF117_FIX_ROMAN '+JSON.stringify({marker,faithful:r.faithful,reviewNumbering:reviewed.numbering,originalEnumeration:segment.originalEnumeration}));
  }
 });
