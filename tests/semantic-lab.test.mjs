@@ -202,7 +202,7 @@ test('DIFF-01 PMD-AI v1.1.6 actual consumer observations',async()=>{
  const base='5db056ed0fc14b9454604d017d798a3373f0a78f';
  execFileSync('git',['merge-base','--is-ancestor',base,'HEAD']);
  assert.equal(tt05CoreCommit,'da322a39c85a583df1020c8d2f07d68e88767965');
- const blobs={'src/lib/tt05-core-pin.mjs':'d1b79a8a599dfcd0cf9e9fe5ebd4e78486ded32f','src/lib/semantic-lab.mjs':'875942eff1ee9702a22d00c291955a6a14676548','src/lib/semantic-batch-review.mjs':'50ad05137aaecdbf56ddb29e1959d1f469c95c84','src/lib/tree-break-markdown.mjs':'9b3e6b9b582accc8c84698f6bdf22c5e3d192058','examples/astro-component-lab/src/components/tree-table-model.ts':'3fe1d1a397e6cdadee114918299ff7daf6fb99c3','package.json':'07d411731b2ff64ac1d0feed265ff4a3f19d7b69'};
+ const blobs={'src/lib/tt05-core-pin.mjs':'d1b79a8a599dfcd0cf9e9fe5ebd4e78486ded32f','src/lib/semantic-lab.mjs':'875942eff1ee9702a22d00c291955a6a14676548','src/lib/semantic-batch-review.mjs':'df6e67802a4c56908d7f676b9fe2c98252ca9a29','src/lib/tree-break-markdown.mjs':'9b3e6b9b582accc8c84698f6bdf22c5e3d192058','examples/astro-component-lab/src/components/tree-table-model.ts':'f15e8c39b7e0dc2e067eec59b5ff5e231ec926a4','package.json':'07d411731b2ff64ac1d0feed265ff4a3f19d7b69'};
  for(const [p,sha] of Object.entries(blobs))assert.equal(execFileSync('git',['hash-object',p],{encoding:'utf8'}).trim(),sha,p);
  const title='Artículo 901', header='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - **PRUEBA** [role=descriptor; readable=false; numbering=none]\n';
  const O=' [numberingOrigin=original; numbering=none]', E=' [numbering=arabic; numberingOrigin=editorial]';
@@ -242,5 +242,34 @@ test('DIFF-01 PMD-AI v1.1.6 actual consumer observations',async()=>{
  for(const meta of ['numbering=none;',';numbering=none','numbering=none;;readable=true']){
   let error=null;try{renderLab(header+'- La comisión resuelve. ['+meta+']','La comisión resuelve.');}catch(e){error=String(e);}
   console.log('DIFF117_D01 '+JSON.stringify({meta,error}));
+ }
+});
+
+
+test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',async()=>{
+ const title='Artículo 901', header='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - **PRUEBA** [role=descriptor; readable=false; numbering=none]\n';
+ for(const marker of ['II.','iv)','XII.','IX)']){
+  const source=marker+' Texto.';
+  const pmd=header+'- '+marker.slice(0,-1)+'\\'+marker.at(-1)+' [numberingOrigin=original; numbering=none]\n  - Texto.';
+  const r=renderLab(pmd,source), reviewed=await inspectProposal(source,pmd,{title});
+  const {parse}=await import('node-html-parser');
+  const plan=JSON.parse(parse(r.html).querySelector('astro-xmind-tree-table').getAttribute('data-tree-reading-plan'));
+  const segment=plan.find(x=>x.text===marker);
+  assert.ok(r.faithful);assert.equal(reviewed.numbering,true);assert.ok(segment?.originalEnumeration);assert.ok(plan.find(x=>x.text==='Texto.')?.treeParent===segment.key);
+  assert.doesNotMatch(r.html,/original-prefix-ambiguous/);
+  assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
+  console.log('DIFF117_FIX_ROMAN '+JSON.stringify({marker,faithful:r.faithful,reviewNumbering:reviewed.numbering,originalEnumeration:segment.originalEnumeration}));
+ }
+});
+
+test('DIFF-01 D03 escaped entity references preserve literal in actual consumer',()=>{
+ const header='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - **PRUEBA** [role=descriptor; readable=false; numbering=none]\n';
+ for(const entity of ['&amp;','&#65;','&#x41;']){
+  const source='Texto '+entity+' final.';
+  const unescaped=renderLab(header+'- '+source,source).faithful;
+  const escaped=renderLab(header+'- Texto \\'+entity+' final.',source).faithful;
+  console.log('DIFF117_FIX_ENTITY '+JSON.stringify({entity,unescaped,escaped}));
+  assert.equal(unescaped,false);
+  assert.equal(escaped,true);
  }
 });
