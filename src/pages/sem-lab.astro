@@ -1,17 +1,18 @@
 ---
+import PmdEditor from '../components/PmdEditor.astro';
 import '../../examples/astro-component-lab/src/components/tree-table.css';
 import prompt from '../../docs/48-formateo-semantico-legislacion.md?raw';
 const source='1. El Rey es el Jefe del Estado, símbolo de su unidad y permanencia.';
 const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [numbering=none]\n    - Jefe del Estado, [numbering=none]\n    - símbolo de su [numbering=none]\n      - unidad y [numbering=arabic; numberingOrigin=editorial]\n      - permanencia. [numbering=arabic; numberingOrigin=editorial]';
 ---
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"/><title>SEM-LAB-01 · Laboratorio semántico</title></head>
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>SEM-LAB-01 · Laboratorio semántico</title></head>
 <body>
   <header><h1>Laboratorio semántico</h1><p>Texto original → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
   <main data-sem-lab>
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
-      <section><h2>2. PMD editable</h2><textarea data-lab-pmd aria-label="PMD" spellcheck="false">{pmd}</textarea></section>
+      <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
     </div>
     <details><summary>Prompt del agente (editable)</summary><textarea data-lab-prompt aria-label="Prompt">{prompt}</textarea></details>
@@ -31,7 +32,7 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
  body{margin:18px}
  h1{font-size:22px;margin:0}
  h2{font-size:16px;margin:0 0 10px}
- .columns{display:grid;grid-template-columns:1fr 1.1fr 1.3fr;gap:14px;min-width:1000px}
+ .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
  section{border:1px solid #bbb;padding:12px;min-width:0}
  textarea{box-sizing:border-box;width:100%;height:62vh;font:15px/1.5 monospace;padding:10px;resize:vertical;background:#fff;color:#151515;border:1px solid #999}
  [data-lab-preview]{overflow:auto;max-height:62vh}
