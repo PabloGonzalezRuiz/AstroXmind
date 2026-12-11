@@ -37,7 +37,10 @@ test('PMD-EDITOR-01 real Chromium keyboard, touch and history',{skip:!process.en
     const rect=await page.locator('[data-pmd-editor]').boundingBox();assert.ok(rect.width>=1048);
     await page.locator('[data-pmd-action="expand"]').tap();assert.equal(await area.inputValue(),indented);
     await page.setViewportSize({width:699,height:981});
-    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+    const geometry=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,12).map(e=>({tag:e.tagName,cls:String(e.className),right:e.getBoundingClientRect().right}))}));
+    console.log('PMDEDITOR01_GEOMETRY '+JSON.stringify({path,...geometry}));
+    assert.ok(geometry.scrollWidth<=geometry.width+2,JSON.stringify(geometry));
     await page.setViewportSize({width:1049,height:699});
    }
    console.log('PMDEDITOR01 '+JSON.stringify({path,keyboard:true,nativeHistory:true,touch:lab}));
