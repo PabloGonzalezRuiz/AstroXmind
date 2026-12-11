@@ -1,0 +1,17 @@
+{
+  "files": [
+    "scripts/dev-report.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/dev-report.test.mjs"
+  ],
+  "inducedFailure": "Missing OBS evidence, CI build failure, stale and hostile diagnostic inputs",
+  "sanitizedResult": "Exact known file or phase-only attribution; allowlisted reproduction commands and stale result exclusion",
+  "limitations": "Consumes existing diagnostic reports; does not parse arbitrary logs or infer failing source lines"
+}
