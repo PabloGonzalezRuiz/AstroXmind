@@ -277,3 +277,43 @@ test('TT-ROOT-01B pinned native core, synthetic bound archive roundtrip',async()
  assert.equal(reread.sheets[0].topics[0].title,'Artículo 901 — RESOLUCIÓN');
  console.log('TTROOT01B_NATIVE '+JSON.stringify({pin:tt05CoreCommit,fixture:'synthetic content.json',nodes:exported.nodes.length,markdown:exported.markdown,roundtrip:true,headingEdit:true,diagnostics:exported.diagnostics}));
 });
+
+test('SEM-LAB-13B.2 actual consumer: frozen A and B',async()=>{
+ const {createHash}=await import('node:crypto');
+ const {parse}=await import('node-html-parser');
+ const source="1. Los extranjeros gozarán en España de las libertades públicas que garantiza el presente Título en los términos que establezcan los tratados y la ley.\n\n2. Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.\n\n3. La extradición sólo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad. Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo.\n\n4. La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España.";
+ const cases=[{"id":"A-root-only","pmd":"- **Artículo 13 — EXTRANJERÍA, EXTRADICIÓN Y ASILO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - **LIBERTADES PÚBLICAS DE LOS EXTRANJEROS** [role=descriptor; readable=false; numbering=none]\n    - Los extranjeros gozarán en España<br />de las libertades públicas<br />que garantiza el presente Título [numbering=none]\n    - en los términos que establezcan [numbering=none]\n      - los tratados y [numbering=arabic; numberingOrigin=editorial]\n      - la ley. [numbering=arabic; numberingOrigin=editorial]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - **TITULARIDAD DE DERECHOS** [role=descriptor; readable=false; numbering=none]\n    - Solamente los españoles serán titulares<br />de los derechos reconocidos en el artículo 23, [numbering=none]\n    - **EXCEPCIÓN RELATIVA AL SUFRAGIO MUNICIPAL** [role=descriptor; readable=false; numbering=none]\n    - salvo lo que, [numbering=none]\n    - atendiendo a criterios de reciprocidad, [numbering=none]\n    - pueda establecerse por [numbering=none]\n      - tratado o [numbering=arabic; numberingOrigin=editorial]\n      - ley [numbering=arabic; numberingOrigin=editorial]\n    - para el derecho de sufragio [numbering=none]\n      - activo y [numbering=arabic; numberingOrigin=editorial]\n      - pasivo [numbering=arabic; numberingOrigin=editorial]\n    - en las elecciones municipales. [numbering=none]\n  - 3\\. [numberingOrigin=original; numbering=none]\n    - **REQUISITOS DE LA EXTRADICIÓN** [role=descriptor; readable=false; numbering=none]\n    - La extradición sólo se concederá [numbering=none]\n    - en cumplimiento [numbering=none]\n      - de un tratado o [numbering=arabic; numberingOrigin=editorial]\n      - de la ley, [numbering=arabic; numberingOrigin=editorial]\n    - atendiendo al principio de reciprocidad. [numbering=none]\n    - **EXCLUSIÓN DE LOS DELITOS POLÍTICOS** [role=descriptor; readable=false; numbering=none]\n    - Quedan excluidos de la extradición<br />los delitos políticos, [numbering=none]\n    - no considerándose como tales<br />los actos de terrorismo. [numbering=none]\n  - 4\\. [numberingOrigin=original; numbering=none]\n    - **DERECHO DE ASILO** [role=descriptor; readable=false; numbering=none]\n    - La ley establecerá los términos en que [numbering=none]\n      - los ciudadanos de otros países y [numbering=arabic; numberingOrigin=editorial]\n      - los apátridas [numbering=arabic; numberingOrigin=editorial]\n    - podrán gozar del derecho de asilo en España. [numbering=none]\n","sha":"76653173e3ddaa5786b3d666bd13508f28bf9c229a7ec6f9eac8084cae004b6a"},{"id":"B","pmd":"- **Artículo 13 — EXTRANJERÍA, EXTRADICIÓN Y ASILO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Los extranjeros gozarán en España [numbering=none]\n    - de las libertades públicas<br />que garantiza el presente Título [numbering=none]\n    - en los términos que establezcan [numbering=none]\n      - los tratados y [numbering=arabic; numberingOrigin=editorial]\n      - la ley. [numbering=arabic; numberingOrigin=editorial]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - Solamente los españoles serán titulares [numbering=none]\n    - de los derechos reconocidos<br />en el artículo 23, [numbering=none]\n    - **EXCEPCIÓN** [role=descriptor; readable=false; numbering=none]\n    - salvo lo que, [numbering=none]\n    - atendiendo a criterios de reciprocidad, [numbering=none]\n    - pueda establecerse por [numbering=none]\n      - tratado o [numbering=arabic; numberingOrigin=editorial]\n      - ley [numbering=arabic; numberingOrigin=editorial]\n      - para el derecho de sufragio [numbering=none]\n        - activo y [numbering=arabic; numberingOrigin=editorial]\n        - pasivo [numbering=arabic; numberingOrigin=editorial]\n        - en las elecciones municipales. [numbering=none]\n  - 3\\. [numberingOrigin=original; numbering=none]\n    - La extradición sólo se concederá [numbering=none]\n    - en cumplimiento [numbering=none]\n      - de un tratado o [numbering=arabic; numberingOrigin=editorial]\n      - de la ley, [numbering=arabic; numberingOrigin=editorial]\n    - atendiendo al principio de reciprocidad. [numbering=none]\n    - Quedan excluidos de la extradición [numbering=none]\n    - los delitos políticos, [numbering=none]\n    - no considerándose como tales [numbering=none]\n    - los actos de terrorismo. [numbering=none]\n  - 4\\. [numberingOrigin=original; numbering=none]\n    - La ley establecerá los términos en que [numbering=none]\n      - los ciudadanos de otros países y [numbering=arabic; numberingOrigin=editorial]\n      - los apátridas [numbering=arabic; numberingOrigin=editorial]\n      - podrán gozar del derecho de asilo<br />en España. [numbering=none]\n","sha":"015959cec8e5ced0fd21b6a8a120e061c0e1a6439fade8a2f791c8ce5df0e7bf"}];
+ const hash=s=>createHash('sha256').update(s).digest('hex');
+ assert.equal(hash(source),'3f8462fcceb214966b8cd3c47b990380f52ca454b9ad5a5ab51c9f245bdbf7e1');
+ const opts={profile:'compact-legislative-root-01',title:'Artículo 13'};
+ for(const c of cases){
+  assert.equal(hash(c.pmd),c.sha);
+  const review=await inspectProposal(source,c.pmd,opts);
+  for(const k of ['structure','header','faithful','numbering'])assert.equal(review[k],true,c.id+':'+k);
+  const {html}=renderLab(c.pmd,source,opts);
+  const dom=parse(html),table=dom.querySelector('astro-xmind-tree-table');
+  const plan=JSON.parse(table.getAttribute('data-tree-reading-plan'));
+  const root=dom.querySelector('[data-tree-header="true"]');
+  assert.ok(root);assert.equal(root.parentNode.querySelectorAll('td').length,1);
+  assert.equal(plan.filter(s=>s.originalEnumeration).length,4);
+  assert.equal(plan.slice(1).map(s=>s.text).join(' '),source.replace(/\s+/g,' '));
+  const cells=dom.querySelectorAll('[data-tree-key]');
+  const editorial=dom.querySelectorAll('[data-tree-number-origin="editorial"]');
+  const scope=[];
+  if(c.id==='B'){
+   for(const [parent,children] of [
+    ['pueda establecerse por',['tratado o','ley','para el derecho de sufragio']],
+    ['para el derecho de sufragio',['activo y','pasivo','en las elecciones municipales.']],
+    ['La ley establecerá los términos en que',['los ciudadanos de otros países y','los apátridas','podrán gozar del derecho de asilo en España.']]
+   ]){
+    const p=plan.find(s=>s.text===parent);
+    const group=plan.filter(s=>s.treeParent===p.key);
+    assert.deepEqual(group.map(s=>s.text),children);
+    const observed=group.map(s=>({text:s.text,number:dom.querySelector('[data-tree-number-for="'+s.key+'"]')?.text.trim()??null}));
+    assert.deepEqual(observed.map(s=>s.number),['1.','2.',null]);
+    scope.push({parent,children:observed});
+   }
+  }
+  console.log('SEMLAB13B2 '+JSON.stringify({id:c.id,sha:c.sha,sourceHash:hash(source),review,header:root.getAttribute('colspan'),plan,scope,cellCount:cells.length,editorialCount:editorial.length,htmlHash:hash(html)}));
+ }
+});
