@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {mkdtempSync,readFileSync,rmSync} from 'node:fs';
+import {mkdtempSync,readFileSync,rmSync,mkdirSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -31,7 +31,7 @@ test('PMD-AI-CONSUMER-04 native synthetic archive roundtrip',async()=>{
   console.log('PMDAICONSUMER04_LF '+JSON.stringify({before:hash(a40.pmd),after:hash(a40.pmd+'\n'),bytes:Buffer.byteLength(a40.pmd),delta:1}));
   assert.equal(hash(a40.source),'25968183a0c7ccd7c0ff06b643b45d8add81b2cc3c88da8b3f6fee53c56c391f');
   assert.equal(hash(a13.source),a13.sourceHash);for(const c of a13.cases)assert.equal(hash(c.pmd),c.sha);
-  let sample;
+  let sample,physical;
   for(const [id,title,source,pmd] of [['Art40','Artículo 40',a40.source,a40.pmd],...a13.cases.map(c=>['Art13-'+c.id,'Artículo 13',a13.source,c.pmd])]){
    const context='consumer04:'+id+':rev1',nodes=readCompact(pmd,context);
    const document=toDocument(nodes,context),parsed=core.parsePmdConvergent(document,'maps/'+id+'.pmd.md');
@@ -49,7 +49,7 @@ test('PMD-AI-CONSUMER-04 native synthetic archive roundtrip',async()=>{
    assert.equal(out.projection.topics.filter(n=>n.original).length,original);
    assert.equal(out.projection.topics.filter(n=>n.descriptive).length,desc);
    console.log('PMDAICONSUMER04_NATIVE '+JSON.stringify({id,nodes:nodes.length,archiveHash:hash(bytes),bytes:bytes.length,entries:out.doc.entries.map(e=>({name:e.name,sha:e.sha256})),original,desc,editorial:out.projection.topics.filter(n=>n.numbering).length,br:expectedBr,treeEqual:true,ecoEqual:true,legal:true,documentEqual:true,byteEqual:out.compact===pmd,readerDiagnostics:out.doc.diagnostics,projectionDiagnostics:out.projection.diagnostics}));
-   if(id==='Art40')sample={bytes,context};
+   if(id==='Art40'){sample={bytes,context};physical={bytes,manifest:{schema:1,profile:'PMD-AI-CONSUMER-04',context,pin:tt05CoreCommit,sourceHash:hash(source),compactHash:hash(pmd),recoveredHash:hash(out.compact),archiveHash:hash(bytes),nodes:nodes.length,original,editorial:out.projection.topics.filter(n=>n.numbering).length,br:expectedBr,diagnostics:out.projection.diagnostics,topics:out.doc.sheets[0].topics.map(t=>({id:t.id,title:t.title,parent:t.parentIndex===null?null:out.doc.sheets[0].topics[t.parentIndex].id}))}};}
   }
   for(const [id,mutate] of [
    ['title',d=>{d.sheets[0].topics[1].raw.title+=' alterado'}],
@@ -63,6 +63,13 @@ test('PMD-AI-CONSUMER-04 native synthetic archive roundtrip',async()=>{
    mutate(d);files['content.json']=zip.strToU8(JSON.stringify(d.content));
    assert.throws(()=>recoverNative(zip.zipSync(files),sample.context,core));
    console.log('PMDAICONSUMER04_NEGATIVE '+JSON.stringify({id,rejected:true}));
+  }
+  if(process.env.AX_NATIVE_PHYSICAL_DIR){
+   const target=process.env.AX_NATIVE_PHYSICAL_DIR;
+   mkdirSync(target,{recursive:true});
+   writeFileSync(join(target,'Art40.xmind'),physical.bytes,{flag:'wx'});
+   writeFileSync(join(target,'manifest.json'),JSON.stringify(physical.manifest,null,2)+'\n',{flag:'wx'});
+   console.log('PMDAICONSUMER04_PHYSICAL '+JSON.stringify({archiveHash:physical.manifest.archiveHash,files:['Art40.xmind','manifest.json']}));
   }
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
