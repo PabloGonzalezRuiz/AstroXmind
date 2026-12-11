@@ -187,3 +187,60 @@ test('SEM-PROMPT-03 independent request excludes training example and switches t
  const result=await inspectProposal(item.source,pmd,item.provenance);
  for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
 });
+
+ 
+// DIFF-01 temporary branch-only laboratory; no generation, no publication.
+test('DIFF-01 PMD-AI v1.1.6 actual consumer observations',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const {createHash}=await import('node:crypto');
+ const {micromark}=await import('micromark');
+ const {gfm,gfmHtml}=await import('micromark-extension-gfm');
+ const {parse}=await import('node-html-parser');
+ const {treeBreakMarkdown}=await import('../src/lib/tree-break-markdown.mjs');
+ const model=await import('../examples/astro-component-lab/src/components/tree-table-model.ts');
+ const {tt05CoreCommit}=await import('../src/lib/tt05-core-pin.mjs');
+ const base='5db056ed0fc14b9454604d017d798a3373f0a78f';
+ execFileSync('git',['merge-base','--is-ancestor',base,'HEAD']);
+ assert.equal(tt05CoreCommit,'da322a39c85a583df1020c8d2f07d68e88767965');
+ const blobs={'src/lib/tt05-core-pin.mjs':'d1b79a8a599dfcd0cf9e9fe5ebd4e78486ded32f','src/lib/semantic-lab.mjs':'875942eff1ee9702a22d00c291955a6a14676548','src/lib/semantic-batch-review.mjs':'50ad05137aaecdbf56ddb29e1959d1f469c95c84','src/lib/tree-break-markdown.mjs':'9b3e6b9b582accc8c84698f6bdf22c5e3d192058','examples/astro-component-lab/src/components/tree-table-model.ts':'3fe1d1a397e6cdadee114918299ff7daf6fb99c3','package.json':'07d411731b2ff64ac1d0feed265ff4a3f19d7b69'};
+ for(const [p,sha] of Object.entries(blobs))assert.equal(execFileSync('git',['hash-object',p],{encoding:'utf8'}).trim(),sha,p);
+ const title='Artículo 901', header='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - **PRUEBA** [role=descriptor; readable=false; numbering=none]\n';
+ const O=' [numberingOrigin=original; numbering=none]', E=' [numbering=arabic; numberingOrigin=editorial]';
+ const cases=[
+ ['linear','La comisión resuelve.','- La comisión resuelve.'],
+ ['break','La comisión resuelve.','- La comisión<br />resuelve.'],
+ ['original','1. Texto.\n2. Fin.','- 1\\.'+O+'\n  - Texto.\n- 2\\.'+O+'\n  - Fin.'],
+ ['editorial','Solicitará: informe; certificado.','- Solicitará:\n  - informe;'+E+'\n  - certificado.'+E],
+ ['nested','1. Texto:\na) Uno.\nb) Dos.','- 1\\.'+O+'\n  - Texto:\n  - a\\)'+O+'\n    - Uno.\n  - b\\)'+O+'\n    - Dos.'],
+ ['roman','II. Texto.','- II\\.'+O+'\n  - Texto.'],
+ ['brackets','Texto [anexo IV].','- Texto [anexo IV].'],
+ ['entity','Texto &amp; final.','- Texto &amp; final.'],
+ ['inheritance','Uno Dos','- Uno'+E+'\n  - Dos'],
+ ['mixed-fold','Texto: Uno Dos Fin','- Texto:\n  - Uno'+E+'\n  - Dos [numbering=none]\n  - Fin'+E]];
+ const hash=s=>createHash('sha256').update(s).digest('hex');
+ const normalize=s=>s.replace(/\s+/gu,' ').trim();
+ console.log('DIFF117_META '+JSON.stringify({base,head:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),pin:tt05CoreCommit,blobs,node:process.version}));
+ for(const [id,source,body] of cases){
+  const pmd=header+body,input={document:'Synthetic.'+id,title,source};
+  let observed;
+  try{
+   const slot=micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]});
+   const rows=model.buildTreeTableRows(slot,{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
+   const cells=rows.flat().sort((a,b)=>Number(a.key)-Number(b.key));
+   const heading=cells.find(c=>c.role==='heading'&&c.parent==='');
+   const plan=model.treeReadingSegments(rows);
+   const rendered=model.renderTreeTableHtml(rows,'diff-');
+   const planAttr=parse(rendered).querySelector('astro-xmind-tree-table')?.getAttribute('data-tree-reading-plan');
+   const review=await inspectProposal(source,pmd,{title});
+   const classic=model.buildTreeTableRows(slot,{numbering:'siblings',profile:'classic',collapsible:'true',numberingLayout:'inline'});
+   const classicPlan=model.treeReadingSegments(classic);
+   const classicCells=classic.flat().sort((a,b)=>Number(a.key)-Number(b.key));
+   observed={classicPlan,classicCells:classicCells.map(c=>({key:c.key,parent:c.parent,level:c.level,foldMode:c.foldMode,hiddenCount:c.hiddenCount,number:c.numberLabel??null})),literal:normalize(plan.filter(s=>s.key!==heading?.key).map(s=>s.text).join(' ')),plan,embeddedPlan:JSON.parse(planAttr),labFaithful:renderLab(pmd,source).faithful,review:{structure:review.structure,header:review.header,numbering:review.numbering,faithful:review.faithful},cells:cells.map(c=>({key:c.key,parent:c.parent,level:c.level,role:c.role,readable:c.readable,number:c.numberLabel??null,origin:c.numberingOrigin,enumerated:c.enumerated,collapsible:c.collapsible,hiddenCount:c.hiddenCount,folded:c.folded,diagnostic:c.enumerationDiagnostic??null,breaks:(c.labelHtml.match(/<br\s*\/?\s*>/gi)||[]).length})),htmlHash:hash(rendered)};
+  }catch(e){observed={error:String(e)};}
+  console.log('DIFF117_CASE '+JSON.stringify({id,inputHash:hash(JSON.stringify(input)),pmdHash:hash(pmd),observed}));
+ }
+ for(const meta of ['numbering=none;',';numbering=none','numbering=none;;readable=true']){
+  let error=null;try{renderLab(header+'- La comisión resuelve. ['+meta+']','La comisión resuelve.');}catch(e){error=String(e);}
+  console.log('DIFF117_D01 '+JSON.stringify({meta,error}));
+ }
+});
