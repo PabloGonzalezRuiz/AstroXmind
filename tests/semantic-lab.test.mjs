@@ -187,3 +187,19 @@ test('SEM-PROMPT-03 independent request excludes training example and switches t
  const result=await inspectProposal(item.source,pmd,item.provenance);
  for(const key of ['structure','faithful','numbering','header'])assert.equal(result[key],true,key);
 });
+
+
+test('DIFF-01 D02/D04 original Roman marker only, exact reading and review',async()=>{
+ const title='Artículo 901', header='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - **PRUEBA** [role=descriptor; readable=false; numbering=none]\n';
+ for(const marker of ['II.','iv)','XII.','IX)']){
+  const source=marker+' Texto.';
+  const pmd=header+'- '+marker.slice(0,-1)+'\\'+marker.at(-1)+' [numberingOrigin=original; numbering=none]\n  - Texto.';
+  const r=renderLab(pmd,source), reviewed=await inspectProposal(source,pmd,{title});
+  const {parse}=await import('node-html-parser');
+  const plan=JSON.parse(parse(r.html).querySelector('astro-xmind-tree-table').getAttribute('data-tree-reading-plan'));
+  const segment=plan.find(x=>x.text===marker);
+  assert.ok(r.faithful);assert.equal(reviewed.numbering,true);assert.ok(segment?.originalEnumeration);assert.ok(plan.find(x=>x.text==='Texto.')?.treeParent===segment.key);
+  assert.doesNotMatch(r.html,/original-prefix-ambiguous/);
+  assert.equal((await inspectProposal('III. Texto.',pmd,{title})).numbering,false);
+ }
+});
