@@ -17,3 +17,28 @@ Create minimal synthetic root/ZIP; use real appendNativeTopics to add descendant
 ## Tests prepared
 
 Art40 and Art13 A/B frozen, verify hashes, real pinned API candidate validation, append, native reader and projection, IDs/parents/order, original/descriptive marker classification, BR counts, reconstruction tree/document/Eco and legal checks. Six adverse mutations title, missing note, missing original marker, missing TreeTable, missing editorial numbering and reorder. CI step scoped to this draft branch. Evidence tags PMDAICONSUMER04_LF, NATIVE, NEGATIVE. Pending CI results; do not certify until logs retrieved. No changes to production, pin, approvals or rules.
+
+## Evidencia CI verificada — 2a61ad865cb507839045c8c7248d2c25f6bb3be8
+
+CI 48898033178 y Wiki 48898033128 SUCCESS; job 150381569647. LF confirmado: 2022 bytes + 1 LF produce exactamente hash recuperado 8d13ae5f3673dc93f0cf41b3b6504f47809c06c85acdcc50e433795b095bcf10.
+
+| Caso | Nodos | Original | Editorial | Descriptor | BR | SHA-256 ZIP del ensayo |
+|---|---:|---:|---:|---:|---:|---|
+| Art40 | 26 | 2 | 16 | 0 | 20 | bbb98ec4104a894be1e4dbc80c7d093e3e9ef8b9d9b71523aabbc8aaf2fa7d04 |
+| Art13 A | 36 | 4 | 10 | 6 | 5 | 55bfd2692edcad7b6c4797c2843263c9472d2d49e0a70a7ad137c76d0ac4d0bf |
+| Art13 B | 35 | 4 | 10 | 1 | 3 | b92fc4ce6b45b1aef75a97bb83527aafcb337642f52119b0c399544e81e256d9 |
+
+97 nodos; treeEqual, ecoEqual, legal, documentEqual true en los tres. Reader diagnostics [] en los tres. Proyección nativa: 2+4+4 ENUM_AMBIGUOUS_PREFIX en nodos de número aislado. No ocultar ni resolver cambiando el pin: la reconstrucción experimental usa metadatos de nodo y no equivale a una proyección directa libre de diagnósticos. ByteEqual true Art13 A/B, Art40 solo LF. Seis mutaciones rechazadas (title, missing-note, marker, tree-structure, numbering, order). Ningún fallo de ensayo que requiera corrección. No se guardaron los ZIP de aquella ejecución.
+
+## Aceptación física — pendiente
+
+Nuevo paso experimental de CI guarda Art40.xmind y manifest.json en RUNNER_TEMP solo tras las aserciones, y sube artefacto Art40-native-physical con retención 14 días. Cambios 0ec53adc y 6a89210 exclusivamente en test/workflow de rama. El hash válido para descarga es el de su propio manifest y logs, no necesariamente el ZIP del ensayo anterior (metadatos ZIP). No afirmar artefacto disponible hasta comprobar upload y ejecución del nuevo SHA.
+
+Protocolo Desktop 26.05.01107 (registrar versión real):
+1. Descargar ZIP de artefacto, extraer y conservar Art40.xmind original y manifest.json. No abrir/guardar encima del original.
+2. Abrir Art40.xmind en Desktop. Registrar si abre sin reparación o errores; capturar vista completa, estructura TreeTable y títulos.
+3. Inspeccionar apartados 1 y 2, jerarquía, numeraciones originales/editoriales, continuaciones sin numeración y saltos de título. Verificar legibilidad; el énfasis y los atributos Eco están en notas, no se presupone representación visual equivalente.
+4. Inspeccionar una nota de nodo (prefijo ASTROXMIND-LEGISLATIVE-1). No modificar texto, árbol ni notas. Guardar como Art40-desktop.xmind, cerrar, reabrir. Capturar anomalías.
+5. Entregar archivo guardado y manifest original, además de versión y observaciones. Comparar por lector nativo los IDs/parents/orden de 26 nodos, 2 marcadores originales, 16 extensiones editoriales, 20 LF, notas y títulos. Recuperar PMD y comparar literal y plan Eco; no exigir mismo ZIP SHA. Cualquier pérdida o reparación es evidencia de incompatibilidad, no aprobación. No realizar edición arbitraria todavía.
+
+Estado: roundtrip de archivo sintético PASS; Desktop pendiente. No fusionar, publicar ni modificar reglamento, pin, aprobaciones. 
