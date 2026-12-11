@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "task": "TT-TOOLBAR-01",
+  "status": "published-awaiting-physical-acceptance",
+  "pr": 199,
+  "validatedHead": "6e42f04bd8503aeb81006589693886861620545b",
+  "publishedCommit": "c3a85992f530fab1053d461578349cf86083d783",
+  "pilot": "https://pablogonzalezruiz.github.io/AstroXmind/sem-lab/?pilot=40",
+  "evidence": {
+    "prCI": 48884712437,
+    "prWiki": 48884712395,
+    "productionCI": 48885736750,
+    "productionWiki": 48885995087,
+    "pages": 48885994938,
+    "conclusion": "success",
+    "geometryCases": 12,
+    "ecoCases": 2,
+    "viewports": [
+      [
+        1049,
+        535
+      ],
+      [
+        699,
+        981
+      ]
+    ],
+    "modes": [
+      "native",
+      "fallback"
+    ],
+    "profiles": [
+      "default",
+      "contrast",
+      "color"
+    ],
+    "toolbarHeightPx": 54,
+    "controlRowHeightPx": 44,
+    "minControlWidthPx": 44,
+    "minControlHeightPx": 44,
+    "minContrast": 6.919762443124901,
+    "tableHeightPx": {
+      "landscape": 475,
+      "portrait": 921
+    },
+    "eco": {
+      "active": true,
+      "repeat": true,
+      "profile": true,
+      "size": true,
+      "exit": true,
+      "syntheticPCM": true
+    }
+  },
+  "limitations": [
+    "Native fullscreen tested by exiting before resizing; no simulated native live rotation.",
+    "Audio uses synthetic PCM rather than Piper synthesis.",
+    "Deployment verified by GitHub; direct live browser inspection and physical TCL acceptance pending."
+  ],
+  "scope": "No PMD-AI, PMD editor or legislative changes. PMD-EDITOR-01 and TT-ALIGN-01 remain accepted.",
+  "physical": {
+    "status": "pending",
+    "tests": [
+      "Una sola fila en horizontal",
+      "Barra compacta en vertical",
+      "Iconos visibles y reconocibles",
+      "Selector de perfil legible",
+      "Tamaño de fuente y botones +/− visibles",
+      "Repetición de Eco",
+      "Cambio de perfil durante lectura",
+      "Salir de pantalla completa"
+    ]
+  }
+}
