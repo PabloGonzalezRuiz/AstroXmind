@@ -231,3 +231,21 @@ test('TT-ROOT-01B real TreeTable and Eco plan, opt-in and legacy',async()=>{
  }
  console.log('TTROOT01B_WEB '+JSON.stringify({header:header.text,columns:header.getAttribute('colspan'),plan,review:reviewed,legacy:oldResult.header}));
 });
+
+
+test('TT-ROOT-01B read-only constitutional TreeTable inventory',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const files=execFileSync('git',['ls-files','src/content/docs/fuentes/legislacion/000_constitucion-1978'],{encoding:'utf8'}).trim().split('\n').filter(p=>/-articulo-\d+\.mdx?$/.test(p));
+ const records=[];
+ for(const path of files){
+  const text=readFileSync(path,'utf8');
+  const blocks=[...text.matchAll(/<TreeTable\b[^>]*>\s*([\s\S]*?)<\/TreeTable>/g)];
+  const tables=blocks.map(m=>{
+   const lines=m[1].split(/\r?\n/).filter(l=>/^\s*- /.test(l));const roots=lines.filter(l=>l.startsWith('- '));
+   return {roots:roots.length,kind:!roots.length?'unknown':roots.length>1?'multiple-roots':roots[0].includes('role=heading')?'single-heading':'single-other',splitHeading:roots.length>1&&lines[0]?.includes('role=heading')&&lines[1]?.startsWith('  - ')&&lines[1]?.includes('role=descriptor')};
+  });
+  if(tables.length)records.push({path,tables});
+ }
+ assert.ok(files.length>0);
+ console.log('TTROOT01B_INVENTORY '+JSON.stringify({scope:files.length,records}));
+});
