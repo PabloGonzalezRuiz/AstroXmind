@@ -1,4 +1,5 @@
 ---
+import PmdEditor from '../components/PmdEditor.astro';
 import '../../examples/astro-component-lab/src/components/tree-table.css';
 import {reviewEngines} from '../lib/semantic-batch-review.mjs';
 import {reviewSources} from '../../scripts/semantic-review-sources.mjs';
@@ -13,7 +14,7 @@ const prompt=initial?buildSemanticPrompt(promptTemplate,initial):'';
 const pmd='';
 ---
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"/><title>Revisión de propuesta · AstroXmind</title></head>
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Revisión de propuesta · AstroXmind</title></head>
 <body>
   {initial && provenance ? <>
   <header><h1>Revisión de propuesta · <span data-review-title>{provenance.title}</span></h1><p>{reviewEngines.generator.name} · IA generativa manual · modelo no verificado. {reviewEngines.validator.name} v{reviewEngines.validator.version} · algoritmo determinista. Sin guardado ni aprobación automática.</p></header>
@@ -21,7 +22,7 @@ const pmd='';
     <label>Artículo sin elaboración <select data-review-source>{sources.map((item: {provenance:{document:string,title:string}})=><option value={item.provenance.document} selected={item.provenance.document===provenance.document}>{item.provenance.title}</option>)}</select></label>
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source hidden readonly aria-label="Texto original" spellcheck="false">{source}</textarea><textarea data-lab-display-source readonly aria-label="Contenido completo" spellcheck="false">{initial.displaySource}</textarea></section>
-      <section><h2>2. PMD editable</h2><textarea data-lab-pmd aria-label="PMD" spellcheck="false">{pmd}</textarea></section>
+      <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
     </div>
     <details><summary>Prompt del agente</summary><textarea data-lab-prompt readonly aria-label="Prompt">{prompt}</textarea></details>
