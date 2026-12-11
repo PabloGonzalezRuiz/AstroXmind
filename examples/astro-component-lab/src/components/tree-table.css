@@ -198,7 +198,7 @@ astro-xmind-tree-table .tree-toolbar-icon { display:none; }
 astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) {
   --tt-bar-bg:#18212c; --tt-control-bg:#303e50; --tt-control-fg:#fff;
   --tt-control-border:#9aa8b8; --tt-disabled-bg:#26313f; --tt-disabled-fg:#bdc7d4;
-  display:grid; grid-template-columns:minmax(0,1fr) auto auto;
+  display:grid !important; grid-template-columns:minmax(0,1fr) auto auto;
   grid-template-rows:auto minmax(0,1fr); align-items:center;
   gap:4px 6px; padding:6px; background:var(--tt-bar-bg); color:var(--tt-control-fg);
   font:14px/1.2 system-ui,sans-serif;
