@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "reportedBy": "Pablo",
+  "scope": "PMD-EDITOR-01 / TT-ALIGN",
+  "pilot": "Artículo 40",
+  "url": "https://pablogonzalezruiz.github.io/AstroXmind/sem-lab/?pilot=40",
+  "publishedCommit": "22da853159238be63d9394231ca997596416c7e9",
+  "device": "TCL (contexto de aceptación; modelo y versión del navegador no comunicados)",
+  "source": "Declaración de aceptación física del usuario",
+  "results": [
+    {
+      "test": "PMD del artículo 40 precargado",
+      "status": "OK"
+    },
+    {
+      "test": "Guías de sangría visibles",
+      "status": "OK"
+    },
+    {
+      "test": "Visualización de espacios",
+      "status": "OK"
+    },
+    {
+      "test": "Tab y Shift+Tab",
+      "status": "OK"
+    },
+    {
+      "test": "Sangría táctil por bloques",
+      "status": "OK"
+    },
+    {
+      "test": "Deshacer y rehacer",
+      "status": "OK"
+    },
+    {
+      "test": "Ampliar y cerrar editor",
+      "status": "OK"
+    },
+    {
+      "test": "Previsualización inmediata",
+      "status": "PENDING"
+    },
+    {
+      "test": "Alineación derecha de padres numerados",
+      "status": "PENDING"
+    }
+  ],
+  "summary": {
+    "ok": 7,
+    "fail": 0,
+    "pending": 2
+  },
+  "observations": [],
+  "disposition": "Aceptación parcial; no cambios funcionales; conservar PMD-AI y piloto intactos. No cerrar TT-ALIGN ni aceptación completa hasta comprobar pendientes.",
+  "ci": {
+    "run": 48828935278,
+    "wiki": 48829349132,
+    "pages": 48829349067,
+    "chromiumPR": 48816575959
+  }
+}
