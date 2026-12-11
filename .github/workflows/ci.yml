@@ -63,6 +63,9 @@ jobs:
       - name: Experimental reversible compact/documentary bridge
         if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-consumer-03'
         run: node --test tests/pmd-ai-consumer-03.test.mjs
+      - name: Experimental native archive bridge
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-consumer-04'
+        run: node --test tests/pmd-ai-consumer-04.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
