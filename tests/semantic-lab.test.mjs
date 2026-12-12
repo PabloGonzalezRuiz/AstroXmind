@@ -232,11 +232,11 @@ test('TT-ALIGN-01 actual HTML preserves numbered parents, leaves, root and Eco',
 import {exportSemanticTreeTable} from '../src/lib/semantic-lab-xmind.mjs';
 test('XM-NATIVE-STYLE-02 lab export preserves explicit node style and black sheet background',()=>{
  const styles=new Map([['0',{'fo:color':'#FFFFFFFF','svg:fill':'#263544FF','fo:font-size':'18'}]]);
- const core={strToU8:s=>Buffer.from(s),zipSync:entries=>entries};
+ const core={createNativeTreeTable:request=>request};
  const archive=exportSemanticTreeTable(core,'- **Artículo 157** [role=heading; readable=true; numbering=none]','Artículo 157','test',styles);
- const [sheet]=JSON.parse(archive['content.json'].toString());
- assert.equal(sheet.theme.map.properties['svg:fill'],'#000000');
- assert.deepEqual(sheet.rootTopic.style.properties,styles.get('0'));
- assert.equal(sheet.rootTopic.title,'Artículo 157');
- assert.equal(JSON.parse(archive['metadata.json'].toString()).promptVersion,'test');
+ assert.equal(archive.mapStyle.properties['svg:fill'],'#000000');
+ assert.deepEqual(archive.cells[0].style.properties,styles.get('0'));
+ assert.equal(archive.cells[0].title,'Artículo 157');
+ assert.equal(archive.promptVersion,'test');
+ assert.equal(archive.pmd,'- **Artículo 157** [role=heading; readable=true; numbering=none]');
 });
