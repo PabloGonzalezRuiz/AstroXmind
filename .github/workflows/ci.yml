@@ -82,6 +82,12 @@ jobs:
       - name: Experimental upstream 0.2.0 integration differential
         if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-num-literal-03'
         run: node --test tests/pmd-ai-num-literal-03.test.mjs
+      - name: Experimental Chromium candidate core integration
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-num-literal-04'
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-ai-num-literal-04-chromium.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
