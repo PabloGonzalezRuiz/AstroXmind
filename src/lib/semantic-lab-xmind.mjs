@@ -47,7 +47,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  const rootStyle=styles.get('')??styles.get(cells[0].key);
  if(rootStyle)root.style={id:crypto.randomUUID(),properties:rootStyle};
  const topics=new Map();
- const original=[],descriptive=new Set();
+ const descriptive=new Set();
  for(const cell of cells){
   const topic=cell===heading?root:{id:crypto.randomUUID()};
   const html=cell.originalLabelHtml??cell.labelHtml;
@@ -60,7 +60,8 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
    topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
   }
   if(cell.numberingOrigin==='original'){
-   original.push(topic.id);
+   if(!/^(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)]$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
+   topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
   }else if(cell.numberLabel){
    if(/^\d+\.$/.test(cell.numberLabel)){
     topic.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
@@ -81,10 +82,6 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
   'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
- if(original.length){
-  const projected=core.projectNativeEnumerationTreeTable(archive,sheetId,root.id);
-  archive=core.applyNativeOriginalEnumeration(archive,projected,original);
- }
  if(descriptive.size){
   const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
   const markdown=projected.markdown.split('\n').map((line,i)=>
