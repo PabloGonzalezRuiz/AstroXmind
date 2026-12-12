@@ -205,3 +205,45 @@ test('Laboratory native ZIP preserves selected PMD identity, structural numberin
     assert.equal(metadata.pmdSha256,hash);
   }
 });
+
+test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance through real ZIP export',async()=>{
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ const {exportSemanticTreeTable,previewTopicStyles}=await import('../src/lib/semantic-lab-xmind.mjs');
+ const {renderLab}=await import('../src/lib/semantic-lab.mjs');
+ const pmd='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - **DESCRIPTOR<br />DE PRUEBA** [role=descriptor; readable=false; numbering=none]\n    - Texto. [numbering=none]';
+ const html=renderLab(pmd,'1. Texto.','Artículo 901').html;
+ const dom=new JSDOM(html);
+ try{
+  const cells=[...dom.window.document.querySelectorAll('td[data-tree-key]')];
+  assert.equal(cells.length,4);
+  const number=cells.find(c=>c.matches('.tree-number-cell[data-tree-number-origin="original"]'));
+  const descriptor=cells.find(c=>c.dataset.treeRole==='descriptor');
+  assert.ok(number);assert.ok(descriptor);
+  for(const [name,fill,fg,size] of [['classic','rgb(30, 41, 59)','rgb(255, 255, 255)','16px'],['contrast','rgb(8, 8, 8)','rgb(255, 255, 255)','18px'],['color','rgb(83, 98, 116)','rgb(240, 243, 247)','20px']]){
+   for(const cell of cells){
+    cell.style.cssText+=';background-color:'+fill+';color:'+fg+';font-family:Roboto;font-size:'+size+';font-weight:700;font-style:normal;text-align:center;border-right:2px solid rgb(0, 0, 0)';
+    for(const label of cell.querySelectorAll('.tree-label,.tree-number,strong')){
+     label.style.cssText='color:'+fg+';font-family:Roboto;font-size:'+size+';font-weight:700;font-style:normal';
+    }
+   }
+   const styles=previewTopicStyles(dom.window.document);
+   assert.ok(styles.has(number.dataset.treeKey),name);
+   assert.equal(styles.get(descriptor.dataset.treeKey)['fo:font-size'],String(parseInt(size)),name);
+   const bytes=exportSemanticTreeTable(core,pmd,'Artículo 901','test',styles,'fixture-hash');
+   const doc=core.readNativeXMind(bytes),sheet=doc.sheets[0],root=sheet.topics[0];
+   assert.equal(sheet.raw.theme.map.properties['svg:fill'],'#000000',name);
+   for(const [cell,title] of [[number,'1.'],[descriptor,'DESCRIPTOR\nDE PRUEBA']]){
+    const node=sheet.topics.find(t=>t.title===title);
+    assert.ok(node,name+': '+title);
+    assert.deepEqual(node.raw.style.properties,JSON.parse(JSON.stringify(styles.get(cell.dataset.treeKey))),name);
+    assert.equal(node.raw.style.properties['fill-pattern'],'solid',name);
+   }
+   const projection=core.projectNativeEnumerationTreeTable(bytes,sheet.id,root.id);
+   assert.equal(projection.topics.find(t=>t.title==='1.').original,true,name);
+   assert.equal(projection.topics.find(t=>t.title==='DESCRIPTOR\nDE PRUEBA').descriptive,true,name);
+   assert.ok(doc.entries.some(e=>e.name.startsWith('resources/')&&e.name.endsWith('.png')),name);
+   const metadata=JSON.parse(new TextDecoder().decode(doc.entries.find(e=>e.name==='metadata.json').readBytes()));
+   assert.equal(metadata.pmdSha256,'fixture-hash',name);
+  }
+ }finally{dom.window.close();}
+});
