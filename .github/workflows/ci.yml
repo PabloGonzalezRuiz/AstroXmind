@@ -57,6 +57,12 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
           AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/tt-toolbar-chromium.test.mjs
+      - name: XMind export appearance browser regression
+        if: github.event_name == 'pull_request' && github.head_ref == 'fix/xm-native-style-03'
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/semantic-xmind-chromium.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
