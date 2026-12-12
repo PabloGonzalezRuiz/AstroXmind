@@ -240,3 +240,25 @@ test('XM-NATIVE-STYLE-02 lab export preserves explicit node style and black shee
  assert.equal(archive.promptVersion,'test');
  assert.equal(archive.pmd,'- **Artículo 157** [role=heading; readable=true; numbering=none]');
 });
+
+test('Consolidated PMD review agrees with TreeTable for frozen compact articles',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const cases=JSON.parse(await readFile(new URL('./fixtures/semantic-compact-development.json',import.meta.url),'utf8'));
+ for(const {n,source,pmd} of cases){
+  const title='Artículo '+n, provenance={title,profile:'compact-legislative-root-01'};
+  const review=await inspectProposal(source,pmd,provenance);
+  for(const key of ['structure','header','faithful','numbering'])assert.equal(review[key],true,title+' '+key);
+  assert.equal(renderLab(pmd,source,title).faithful,true);
+  assert.equal((await inspectProposal(source,pmd,{title})).header,false);
+  for(const bad of [
+   pmd.replace(title,'Artículo 999'),
+   pmd+'\n- Otra raíz',
+   pmd.replace('readable=true','readable=false'),
+  ]){
+   const rejected=await inspectProposal(source,bad,provenance);
+   assert.equal(rejected.header,false);
+   assert.equal(rejected.faithful,false);
+  }
+  assert.equal((await inspectProposal(source+' Texto alterado.',pmd,provenance)).faithful,false);
+ }
+});
