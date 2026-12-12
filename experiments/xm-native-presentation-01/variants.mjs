@@ -6,7 +6,7 @@ const marker='ax-original-marker';
 const clone=x=>JSON.parse(JSON.stringify(x));
 export function variants(bytes,core,zip){
  const input=core.readNativeXMind(bytes);
- const original=JSON.stringify(input.content);
+
  const results=[];
  for(const [id,meta,style,literal] of [
   ['A-meta-extension','extension',false,false],
@@ -42,7 +42,7 @@ export function variants(bytes,core,zip){
   assert.deepEqual(reopened.diagnostics,[]);
   const actual=reopened.sheets[0];
   assert.deepEqual(actual.topics.map(t=>[t.id,t.parentIndex,t.title]),input.sheets[0].topics.map(t=>[t.id,t.parentIndex,t.title]));
-  const archiveMeta=JSON.parse(zip.strFromU8(files['metadata.json'])).astroxmindLegislativeV1??{};
+  const archiveMeta=JSON.parse(zip.strFromU8(reopened.entries.find(e=>e.name==='metadata.json').readBytes())).astroxmindLegislativeV1??{};
   let notes=0,hidden=0,originals=0,editorial=0,breaks=0,visibleMarkers=0;
   // Reverse only the fields deliberately changed, from the reopened transport.
   for(const [i,t] of actual.topics.entries()){
@@ -82,7 +82,7 @@ export function variants(bytes,core,zip){
   if(meta==='archive')restoredFiles['metadata.json']=input.entries.find(e=>e.name==='metadata.json').readBytes();
   const normalized=zip.zipSync(restoredFiles);
   const restored=core.readNativeXMind(normalized);
-  assert.equal(JSON.stringify(restored.content),original);
+  assert.deepEqual(restored.content,input.content);
   results.push({id,variant,normalized,metrics:{nodes:26,originals,editorial,breaks,visibleNotes:notes,hiddenMetadata:hidden,visibleOriginalMarkers:visibleMarkers,style:style?[20,18]:null,roundtrip:true}});
  }
  return results;
