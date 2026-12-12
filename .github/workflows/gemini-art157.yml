@@ -1,0 +1,96 @@
+name: Gemini · Artículo 157
+on:
+  push:
+    branches: [lab/gemini-api-smoke]
+    paths: [.github/workflows/gemini-art157.yml]
+permissions: {}
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Enviar el prompt aprobado y recuperar la respuesta
+        env:
+          GEMINI_API_KEY: ${{ secrets.AXTROXMIND_GEMINI }}
+        run: |
+          python3 - <<'PY'
+          import base64
+          import hashlib
+          import json
+          import os
+          import pathlib
+          import subprocess
+          import tempfile
+          import time
+          import urllib.error
+          import urllib.request
+          
+          def run(*args, data=None):
+              return subprocess.check_output(["openssl", *args], input=data, stderr=subprocess.DEVNULL)
+          
+          def rsa(data, key, mode):
+              public = ["-pubin"] if mode == "encrypt" else []
+              return run("pkeyutl", "-" + mode, *public, "-inkey", str(key),
+                         "-pkeyopt", "rsa_padding_mode:oaep", "-pkeyopt", "rsa_oaep_md:sha256", data=data)
+          
+          def aes(data, material, decrypt=False):
+              mode = ["-d"] if decrypt else []
+              return run("enc", "-aes-256-ctr", *mode, "-K", material[:32].hex(),
+                         "-iv", material[32:].hex(), data=data)
+          
+          def fetch_request():
+              url = "https://raw.githubusercontent.com/PabloGonzalezRuiz/AstroXmind/refs/heads/lab/gemini-api-smoke/experiments/semantic-lab/gemini-157-45cb318a/request-encrypted.json"
+              for attempt in range(40):
+                  try:
+                      with urllib.request.urlopen(f"{url}?attempt={time.time_ns()}", timeout=5) as response:
+                          return json.load(response)
+                  except (urllib.error.URLError, TimeoutError):
+                      if attempt < 39:
+                          time.sleep(4)
+              raise SystemExit("No se recibió la petición cifrada.")
+          
+          def call_gemini(prompt):
+              key = os.environ.get("GEMINI_API_KEY")
+              if not key:
+                  raise SystemExit("Falta el secreto AXTROXMIND_GEMINI.")
+              url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent"
+              body = {"contents": [{"role": "user", "parts": [{"text": prompt.decode("utf-8")}]}]}
+              request = urllib.request.Request(
+                  url, data=json.dumps(body).encode("utf-8"),
+                  headers={"Content-Type": "application/json", "x-goog-api-key": key},
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=60) as response:
+                      print(f"GEMINI_HTTP {response.status}", flush=True)
+                      return response.read()
+              except urllib.error.HTTPError as error:
+                  print(f"GEMINI_HTTP {error.code}", flush=True)
+                  return error.read()
+              except (urllib.error.URLError, TimeoutError):
+                  raise SystemExit("No se obtuvo una respuesta de Gemini.") from None
+          
+          with tempfile.TemporaryDirectory() as directory:
+              root = pathlib.Path(directory)
+              private = root / "runner-private.pem"
+              client = root / "client-public.pem"
+              client.write_bytes(base64.b64decode("LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUF0V2JRNHJwVHBLK2hOZVZNT2hpRwp5T0tLNndWSkxvMWdqVzZMKzcrS29UcXFuaFpzYlpOT1pWOTVZN3pwVWpuS1pPMmZzc2ZFdUNodFpONGtpMFM4CkNyUkVTbVRNdmZzQUtXN1BYVzI1Z08yeEV4ZmpqeStZd3JCMFNKeC9IVDRIVE4xcmI4cWNnWVM0cGJQbHNsaysKam9jS2xYOEJCakc4YVp1bnkrQ3ExQ0pLbHI2Z0s0STUycjBJdXNKTUZLNk1vRjhKYUdmWlZFaS82QnFsbTl6ZApYcHlwemY5ZXVxSTZ4WXIzVnQ4QjVOS2swUTRWN2t1aEN2SmdyT2ZVckptdjlKVURqVFlMcnlpTmZJVmx4eXloCk1xTVRHVE12YlpBWWc5ZElRdnA2WEI4YURKdlJYMVdaUXZRUDhDOUpacjZQcjNoL1U1cWVGWStRcXl1MEErcVYKQlFJREFRQUIKLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==", validate=True))
+              run("genpkey", "-quiet", "-algorithm", "RSA", "-pkeyopt", "rsa_keygen_bits:2048", "-out", str(private))
+              public = run("pkey", "-in", str(private), "-pubout")
+              print("G157_PUBLIC " + base64.b64encode(public).decode(), flush=True)
+              envelope = fetch_request()
+              material = rsa(base64.b64decode(envelope["key"], validate=True), private, "decrypt")
+              if len(material) != 48:
+                  raise SystemExit("Petición cifrada inválida.")
+              prompt = aes(base64.b64decode(envelope["data"], validate=True), material, decrypt=True)
+              digest = hashlib.sha256(prompt).hexdigest()
+              if digest != "45cb318ad00c07038ab537d18bcfcf4e01e0b59d69727b5fadbb890b18898e75":
+                  raise SystemExit("El texto no coincide con la versión aprobada.")
+              print("G157_PROMPT_SHA " + digest, flush=True)
+              response = call_gemini(prompt)
+              key = os.urandom(48)
+              print("G157_RESPONSE_KEY " + base64.b64encode(rsa(key, client, "encrypt")).decode(), flush=True)
+              data = base64.b64encode(aes(response, key)).decode()
+              for start in range(0, len(data), 700):
+                  print(f"G157_RESPONSE_CHUNK {start // 700:04d} {data[start:start+700]}", flush=True)
+              print("G157_RESPONSE_SHA " + hashlib.sha256(response).hexdigest(), flush=True)
+          PY
