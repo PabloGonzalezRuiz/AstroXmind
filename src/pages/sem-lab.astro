@@ -1,7 +1,8 @@
 ---
 import PmdEditor from '../components/PmdEditor.astro';
 import '../../examples/astro-component-lab/src/components/tree-table.css';
-import rules from '../../docs/semantic-prompt.md?raw';
+import rules03 from '../../docs/semantic-prompt.md?raw';
+import rules05 from '../../docs/semantic-prompt-05.md?raw';
 import article157 from '../content/docs/fuentes/legislacion/000_constitucion-1978/1800-articulo-157.mdx?raw';
 import {literalReviewSource} from '../../scripts/semantic-review-sources.mjs';
 import {tt05CoreAsset} from '../lib/tt05-core-pin.mjs';
@@ -25,11 +26,26 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
       <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
     </div>
-    <details><summary>Reglas de elaboración</summary><label>Reglas sin el literal objetivo<textarea data-lab-rules spellcheck="false">{rules}</textarea></label></details>
+    <label>Versión para la petición
+      <select data-lab-prompt-version>
+        <option value="SEM-PROMPT-05" selected>SEM-PROMPT-05 · Seis pasos</option>
+        <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
+      </select>
+    </label>
+    <template data-lab-rules-05>{rules05}</template>
+    <template data-lab-rules-03>{rules03}</template>
+    <details><summary>Reglas de elaboración</summary><textarea data-lab-rules readonly aria-label="Reglas sin el literal objetivo">{rules05}</textarea></details>
     <details><summary>Petición completa</summary><textarea data-lab-prompt readonly aria-label="Petición completa"></textarea></details>
     <button data-lab-copy type="button">Copiar para chat temporal</button>
     <span data-lab-copy-status role="status"></span>
     <p>Pega la petición en un chat temporal nuevo y trae el PMD de vuelta a la segunda columna.</p>
+    <p><label>Versión usada para generar el PMD pegado
+      <select data-lab-pmd-version>
+        <option value="">Sin indicar</option>
+        <option value="SEM-PROMPT-05">SEM-PROMPT-05</option>
+        <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
+      </select>
+    </label></p>
     <button data-lab-xmind type="button">Preparar XMind</button>
     <a data-lab-xmind-link hidden>Descargar XMind</a>
     <span data-lab-xmind-status role="status"></span>
