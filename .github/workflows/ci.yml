@@ -67,7 +67,7 @@ jobs:
         if: github.event_name == 'pull_request' && github.head_ref == 'test/xm-core-02-equivalence'
         run: |
           git clone --no-checkout https://github.com/PabloGonzalezRuiz/xmind-md-ts.git "$RUNNER_TEMP/xm-candidate"
-          git -C "$RUNNER_TEMP/xm-candidate" checkout --detach bf44ccd05c6b4178a3909ed5d971a87376c8afb3
+          git -C "$RUNNER_TEMP/xm-candidate" checkout --detach 1214f7a3c46fff0a36c1ec5a61a02d7c93e3277c
           (cd "$RUNNER_TEMP/xm-candidate" && npm ci --ignore-scripts --no-audit --no-fund)
           node_modules/.bin/esbuild "$RUNNER_TEMP/xm-candidate/src/core-api.ts" --bundle --platform=node --format=esm --outfile="$RUNNER_TEMP/xm-candidate.mjs"
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
