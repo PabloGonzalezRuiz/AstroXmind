@@ -69,7 +69,9 @@ jobs:
           git clone --no-checkout https://github.com/PabloGonzalezRuiz/xmind-md-ts.git "$RUNNER_TEMP/xm-candidate"
           git -C "$RUNNER_TEMP/xm-candidate" checkout --detach 1214f7a3c46fff0a36c1ec5a61a02d7c93e3277c
           (cd "$RUNNER_TEMP/xm-candidate" && npm ci --ignore-scripts --no-audit --no-fund)
-          node_modules/.bin/esbuild "$RUNNER_TEMP/xm-candidate/src/core-api.ts" --bundle --platform=node --format=esm --outfile="$RUNNER_TEMP/xm-candidate.mjs"
+          printf '%s\n' 'export {createNativeTreeTable} from "./src/adapters/xmind/native-treetable-create.ts";' 'export {readNativeXMind} from "./src/adapters/xmind/native-reader.ts";' > "$RUNNER_TEMP/xm-candidate/xm-equivalence-entry.ts"
+          node_modules/.bin/esbuild "$RUNNER_TEMP/xm-candidate/xm-equivalence-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/xm-candidate.mjs"
+          node --input-type=module -e 'const m=await import(process.argv[1]); if(typeof m.createNativeTreeTable!=="function"||typeof m.readNativeXMind!=="function") throw Error("XM-CORE-02 candidate API missing"); console.log("XM-CORE-02 portable bundle import PASS")' "$RUNNER_TEMP/xm-candidate.mjs"
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install chromium
           AX_CANDIDATE="$RUNNER_TEMP/xm-candidate.mjs" AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/xm-core-02-equivalence.test.mjs
