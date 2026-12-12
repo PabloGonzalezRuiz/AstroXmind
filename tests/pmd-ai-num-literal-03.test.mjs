@@ -1,0 +1,147 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {mkdtempSync,readFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
+import {parse as parseHtml} from 'node-html-parser';
+import {tt05CoreCommit} from '../src/lib/tt05-core-pin.mjs';
+import {inspectProposal} from '../src/lib/semantic-batch-review.mjs';
+import {renderLab} from '../src/lib/semantic-lab.mjs';
+import {readCompact,toDocument} from '../experiments/pmd-ai-consumer-03/bridge.mjs';
+
+import {micromark} from 'micromark';
+import {gfm,gfmHtml} from 'micromark-extension-gfm';
+import {treeBreakMarkdown} from '../src/lib/tree-break-markdown.mjs';
+import {buildTreeTableRows,treeReadingSegments} from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {createNative,recoverNative} from '../experiments/pmd-ai-consumer-04/native-bridge.mjs';
+const hash=s=>createHash('sha256').update(s).digest('hex');
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+const plan=(pmd,source,title)=>JSON.parse(parseHtml(renderLab(pmd,source,{profile:'compact-legislative-root-01',title}).html).querySelector('astro-xmind-tree-table').getAttribute('data-tree-reading-plan'));
+test('PMD-AI-NUM-LITERAL-03 exact upstream core differential',async()=>{
+ const dir=mkdtempSync(join(tmpdir(),'ax-native-'));
+ const run=(cmd,args)=>execFileSync(cmd,args,{cwd:dir,encoding:'utf8',timeout:240000});
+ try{
+  assert.equal(tt05CoreCommit,'da322a39c85a583df1020c8d2f07d68e88767965');
+  run('git',['init','-q']);run('git',['fetch','--depth=1','https://github.com/PabloGonzalezRuiz/xmind-md-ts.git',tt05CoreCommit]);run('git',['checkout','--detach','FETCH_HEAD']);
+  assert.equal(run('git',['rev-parse','HEAD']).trim(),tt05CoreCommit);
+  run('npm',['ci','--ignore-scripts','--no-audit','--no-fund']);run('npm',['run','build']);
+  const core=await import(pathToFileURL(join(dir,'dist/src/core-api.js')).href);
+  const zip=await import(pathToFileURL(join(dir,'node_modules/fflate/esm/index.mjs')).href);
+  // Load baseline in this process, then compile patched checkout in a different directory
+  // to avoid module cache reuse.
+  const patchedDir=mkdtempSync(join(tmpdir(),'ax-num-literal-'));
+  try{
+  const revision='fe49038168a259ac50197ea6b0cba40c20b5ddc3';
+  const next=(cmd,args)=>execFileSync(cmd,args,{cwd:patchedDir,encoding:'utf8',timeout:240000});
+  next('git',['init','-q']);next('git',['fetch','--depth=1','https://github.com/PabloGonzalezRuiz/xmind-md-ts.git',revision]);next('git',['checkout','--detach','FETCH_HEAD']);
+  assert.equal(next('git',['rev-parse','HEAD']).trim(),revision);
+  next('npm',['ci','--ignore-scripts','--no-audit','--no-fund']);next('npm',['run','build']);
+  const patched=await import(pathToFileURL(join(patchedDir,'dist/src/core-api.js')).href);
+  assert.equal(patched.coreApiVersion,'0.2.0');
+  const bridgeZip=await import(pathToFileURL(join(patchedDir,'node_modules/fflate/esm/index.mjs')).href);
+  // Reuse the production bundler's exact static options, changing only checkout and output path.
+  const prepare=readFileSync(new URL('../scripts/prepare-tt05-core.mjs',import.meta.url),'utf8');
+  const match=prepare.match(/stdin:\{contents:'([^']+)',resolveDir:repo\}/);
+  assert.ok(match,'production browser bridge entry not found');
+  const {build}=await import(pathToFileURL(join(patchedDir,'node_modules/esbuild/lib/main.js')).href);
+  const target=join(patchedDir,'experimental-browser.mjs');
+  const bundle=await build({absWorkingDir:patchedDir,stdin:{contents:match[1],resolveDir:patchedDir},outfile:target,bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'linked',metafile:true});
+  const browser=await import(pathToFileURL(target).href);
+  for(const name of ['zipSync','strToU8','originalEnumerationMarkerPng','ORIGINAL_ENUMERATION_MARKER_SHA256','projectNativeEnumerationTreeTable','descriptiveMarkerPng','DESCRIPTIVE_MARKER_SHA256','readNativeXMind','exportNativeTreeTablePmd','editNativeTreeTablePmd','restoreNativeTreeTablePmd'])assert.ok(name in browser,name);
+  const a40=read('../src/lib/fixtures/pmd-editor-art40.json'),a13=read('../experiments/pmd-ai-consumer-02/art13-frozen.json');
+  assert.equal(hash(a40.pmd),'4a9062b776bdca0bf545186aaeffe9dcbd4fb6b994a9c38096f87ff43855730a');
+  assert.equal(hash(a40.pmd+'\n'),'8d13ae5f3673dc93f0cf41b3b6504f47809c06c85acdcc50e433795b095bcf10');
+  console.log('PMDAICONSUMER04_LF '+JSON.stringify({before:hash(a40.pmd),after:hash(a40.pmd+'\n'),bytes:Buffer.byteLength(a40.pmd),delta:1}));
+  assert.equal(hash(a40.source),'25968183a0c7ccd7c0ff06b643b45d8add81b2cc3c88da8b3f6fee53c56c391f');
+  assert.equal(hash(a13.source),a13.sourceHash);for(const c of a13.cases)assert.equal(hash(c.pmd),c.sha);
+  let sample;
+  for(const [id,title,source,pmd] of [['Art40','Artículo 40',a40.source,a40.pmd],...a13.cases.map(c=>['Art13-'+c.id,'Artículo 13',a13.source,c.pmd])]){
+   const context='consumer04:'+id+':rev1',nodes=readCompact(pmd,context);
+   const document=toDocument(nodes,context),parsed=core.parsePmdConvergent(document,'maps/'+id+'.pmd.md');
+   const bytes=createNative(parsed.candidate,context,core,zip);
+   const out=recoverNative(bytes,context,core);
+   assert.deepEqual(readCompact(out.compact,context),nodes);
+   assert.deepEqual(plan(out.compact,source,title),plan(pmd,source,title));
+   assert.equal(toDocument(readCompact(out.compact,context),context),document);
+   assert.deepEqual(out.doc.sheets[0].topics.map(t=>[t.id,t.parentIndex===null?null:out.doc.sheets[0].topics[t.parentIndex].id]),nodes.map(n=>[n.id,n.parent]));
+   assert.equal(out.doc.sheets[0].topics.length,nodes.length);
+   for(const input of [pmd,out.compact]){const v=await inspectProposal(source,input,{title,profile:'compact-legislative-root-01'});for(const k of ['structure','header','faithful','numbering'])assert.equal(v[k],true,id+':'+k);}
+   const expectedBr=nodes.reduce((n,x)=>n+x.fragments.length-1,0);
+   assert.equal(out.doc.sheets[0].topics.reduce((n,t)=>n+t.title.split('\n').length-1,0),expectedBr);
+   const original=nodes.filter(n=>n.attributes.numberingOrigin==='original').length,desc=nodes.filter(n=>n.attributes.role==='descriptor').length;
+   assert.equal(out.projection.topics.filter(n=>n.original).length,original);
+   assert.equal(out.projection.topics.filter(n=>n.descriptive).length,desc);
+   console.log('PMDAICONSUMER04_NATIVE '+JSON.stringify({id,nodes:nodes.length,archiveHash:hash(bytes),bytes:bytes.length,entries:out.doc.entries.map(e=>({name:e.name,sha:e.sha256})),original,desc,editorial:out.projection.topics.filter(n=>n.numbering).length,br:expectedBr,treeEqual:true,ecoEqual:true,legal:true,documentEqual:true,byteEqual:out.compact===pmd,readerDiagnostics:out.doc.diagnostics,projectionDiagnostics:out.projection.diagnostics}));
+   const fixed=recoverNative(bytes,context,patched);
+   const before=out.projection,after=fixed.projection;
+   assert.equal(before.diagnostics.length,original);
+   assert.ok(before.diagnostics.every(d=>d.code==='ENUM_AMBIGUOUS_PREFIX'));
+   assert.deepEqual(after.diagnostics,[]);
+   assert.deepEqual(after.topics,before.topics);
+   assert.deepEqual(readCompact(fixed.compact,context),nodes);
+   assert.deepEqual(plan(fixed.compact,source,title),plan(pmd,source,title));
+   const nativeRows=buildTreeTableRows(micromark(treeBreakMarkdown(after.markdown),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'}).flat();
+   const expectedRows=buildTreeTableRows(micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'}).flat();
+   for(const topic of after.topics.filter(t=>t.original)){
+    const index=after.topics.findIndex(t=>t.id===topic.id);
+    const actual=nativeRows.find(c=>c.key===String(index)),expected=expectedRows.find(c=>c.key===String(index));
+    for(const key of ['numberLabel','numberingOrigin','parent','enumerated','hiddenCount','collapsible'])assert.equal(actual[key],expected[key],id+':'+key);
+   }
+   const actualEco=treeReadingSegments([nativeRows]).filter(s=>s.originalEnumeration),expectedEco=treeReadingSegments([expectedRows]).filter(s=>s.originalEnumeration);
+   assert.deepEqual(actualEco,expectedEco);
+   const restored=patched.restoreNativeTreeTablePmd(bytes,patched.exportNativeTreeTablePmd(bytes,fixed.doc.sheets[0].id,fixed.doc.sheets[0].topics[0].id).pmd);
+   assert.equal(hash(restored),hash(bytes));
+   console.log('PMDAINUM_LITERAL03 '+JSON.stringify({id,before:before.diagnostics,after:after.diagnostics,original,treeEqual:true,ecoEqual:true,foldEqual:true,boundRestore:true}));
+   const newer=patched.parsePmdConvergent(document,'maps/'+id+'.pmd.md');
+   assert.equal(patched.validatePmdConvergentCandidate(newer.candidate).valid,true);
+   const newBytes=createNative(newer.candidate,context,patched,bridgeZip);
+   const newOut=recoverNative(newBytes,context,patched);
+   assert.deepEqual(newOut.projection.diagnostics,[]);
+   assert.deepEqual(readCompact(newOut.compact,context),nodes);
+   assert.deepEqual(plan(newOut.compact,source,title),plan(pmd,source,title));
+   assert.equal(toDocument(readCompact(newOut.compact,context),context),document);
+   const sheet=fixed.doc.sheets[0],root=sheet.topics[0];
+   assert.deepEqual(browser.projectNativeEnumerationTreeTable(bytes,sheet.id,root.id),after);
+   assert.deepEqual(browser.readNativeXMind(bytes).sheets[0].topics.map(t=>[t.id,t.title,t.parentIndex]),sheet.topics.map(t=>[t.id,t.title,t.parentIndex]));
+   const bp=browser.exportNativeTreeTablePmd(bytes,sheet.id,root.id);
+   assert.equal(hash(browser.restoreNativeTreeTablePmd(bytes,bp.pmd)),hash(bytes));
+   console.log('PMDAINUM_LITERAL03_BROWSER '+JSON.stringify({id,revision,api:patched.coreApiVersion,bundleBytes:readFileSync(target).length,inputs:Object.keys(bundle.metafile.inputs).length,nativeNew:true,browserEqual:true,browserRestore:true}));
+   if(id==='Art40')sample={bytes,context};
+  }
+  for(const [id,mutate] of [
+   ['title',d=>{d.sheets[0].topics[1].raw.title+=' alterado'}],
+   ['missing-note',d=>{delete d.sheets[0].topics[1].raw.notes}],
+   ['marker',d=>{delete d.sheets[0].topics[1].raw.markers}],
+   ['tree-structure',d=>{delete d.sheets[0].topics[0].raw.structureClass}],
+   ['numbering',d=>{const t=d.sheets[0].topics.find(t=>t.raw.extensions?.some(e=>e.provider==='org.xmind.ui.numbering'));delete t.raw.extensions}],
+   ['order',d=>{d.sheets[0].topics[0].raw.children.attached.reverse()}]
+  ]){
+   const d=core.readNativeXMind(sample.bytes),files=Object.fromEntries(d.entries.map(e=>[e.name,e.readBytes()]));
+   mutate(d);files['content.json']=zip.strToU8(JSON.stringify(d.content));
+   assert.throws(()=>recoverNative(zip.zipSync(files),sample.context,core));
+   assert.throws(()=>recoverNative(zip.zipSync(files),sample.context,patched));
+   console.log('PMDAICONSUMER04_NEGATIVE '+JSON.stringify({id,rejected:true}));
+  }
+  // Exercise actual projector on malformed and counter-conflicting titles.
+  for(const [id,title,counter,expected] of [
+   ['unmarked-text','Texto',false,'ENUM_AMBIGUOUS_PREFIX'],
+   ['bare-number','1',false,'ENUM_AMBIGUOUS_PREFIX'],
+   ['roman','IV.',false,null],
+   ['prefixed','1. Texto',false,null],
+   ['counter-conflict','1.',true,'ENUM_MARKER_COUNTER_CONFLICT']
+  ]){
+   const d=core.readNativeXMind(sample.bytes),t=d.sheets[0].topics[1];
+   t.raw.title=title;
+   if(counter)t.raw.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
+   const files=Object.fromEntries(d.entries.map(e=>[e.name,e.readBytes()]));
+   files['content.json']=zip.strToU8(JSON.stringify(d.content));
+   const bytes=zip.zipSync(files),v=patched.projectNativeEnumerationTreeTable(bytes,d.sheets[0].id,d.sheets[0].topics[0].id);
+   assert.deepEqual(v.diagnostics.filter(x=>x.id===t.id).map(x=>x.code),expected?[expected]:[]);
+   console.log('PMDAINUM_LITERAL03_BOUNDARY '+JSON.stringify({id,expected,actual:v.diagnostics.filter(x=>x.id===t.id)}));
+  }
+  }finally{rmSync(patchedDir,{recursive:true,force:true});}
+ }finally{rmSync(dir,{recursive:true,force:true});}
+});
