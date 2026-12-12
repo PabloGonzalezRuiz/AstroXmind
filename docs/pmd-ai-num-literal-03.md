@@ -1,0 +1,7 @@
+# PMD-AI-NUM-LITERAL-03 — integration differential
+
+Base experimental 48f4301d1ec2e5513f94e85621ac637f51e16201 (PR #204); production pin da322a39c85a583df1020c8d2f07d68e88767965 untouched. Candidate core fe49038168a259ac50197ea6b0cba40c20b5ddc3 (0.2.0), upstream PR #4, full CI 48904087430 SUCCESS 281/281 on Linux/Windows, 28 new tests. No merge or publication.
+
+Reuses #204 differential against frozen Art40/13 A/B, replacing temporary patch with separately fetched and compiled exact upstream SHA. Tests old archive in new core; additionally generates a new archive from new convergent API, validates candidate, checks recovered tree, Eco, legal comparison inherited baseline, document equality, bound native restore, original-number segments and fold metadata, diagnostics 10→0, adversarial mutations and boundary cases. Browser bridge built in temporary directory with exact production script entry and equivalent esbuild browser options, verify exports, native projection and IDs/parents and restore against new Node core. This is browser-target bundle execution under Node, not physical browser/UI acceptance; Chrome real already passed upstream but AstroXmind-specific browser runtime still requires separate acceptance. No generated public asset/pin change.
+
+Logs PMDAINUM_LITERAL03, PMDAINUM_LITERAL03_BROWSER, PMDAINUM_LITERAL03_BOUNDARY plus inherited native and negative evidence. CI pending. No claim until actual results. Upstream audit 2 moderate xmind/uuid findings, separate scope. Desktop acceptance remains pending.
