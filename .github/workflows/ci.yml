@@ -96,6 +96,14 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
           AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-ai-num-literal-04-chromium.test.mjs
+      - name: Experimental native presentation variants
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/xm-native-presentation-01'
+        env:
+          AX_NATIVE_PRESENTATION_DIR: ${{ runner.temp }}/ax-native-presentation
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-ai-num-literal-04-chromium.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
@@ -109,6 +117,14 @@ jobs:
         with:
           name: Art40-native-physical-core020
           path: ${{ runner.temp }}/ax-literal05-physical/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload experimental native presentation variants
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/xm-native-presentation-01'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Art40-native-presentation-variants
+          path: ${{ runner.temp }}/ax-native-presentation/
           if-no-files-found: error
           retention-days: 14
       - name: Upload validated main site
