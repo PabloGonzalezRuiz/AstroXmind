@@ -11,9 +11,16 @@ export function semanticLabRows(pmd){
  const fenced=/^\s*```(?:markdown|md|pmd)?[ \t]*\r?\n([\s\S]*?)\r?\n```\s*$/i.exec(pmd);
  return buildTreeTableRows(micromark(treeBreakMarkdown(fenced?.[1]??pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
 }
-export function renderLab(pmd,source){
+export function renderLab(pmd,source,title){
  const rows=semanticLabRows(pmd);
- const editorialHeader=rows.flat().find(cell=>cell.parent===''&&cell.role==='heading'&&/^<strong>Artículo \d+<\/strong>$/u.test(cell.labelHtml));
+ const roots=rows.flat().filter(cell=>cell.parent==='');
+ const editorialHeader=roots.find(cell=>{
+  if(cell.role!=='heading')return false;
+  const label=cell.labelHtml.match(/^<strong>([^<>]+)<\/strong>$/u)?.[1];
+  if(!label)return false;
+  if(/^Artículo \d+$/u.test(label))return true;
+  return roots.length===1&&Boolean(title)&&label.startsWith(title+' — ')&&label.length>title.length+3;
+ });
  const literal=treeReadingSegments(rows).filter(s=>s.key!==editorialHeader?.key).map(s=>s.text).join(' ');
  const normalize=s=>s.replace(/\s+/g,' ').trim();
  return {html:renderTreeTableHtml(rows,'sem-lab-'),faithful:normalize(literal)===normalize(source)};
@@ -47,10 +54,24 @@ export function installSemanticLab(root){
    });
   }
  }
- function render(){try{const r=renderLab(pmd.value,source.value);preview.innerHTML=r.html;status.textContent=r.faithful?'Literal coincide (espacios normalizados).':'El PMD no coincide con el literal actual.';}catch(e){reportFailure(win,'editor.preview',e,'expected');preview.replaceChildren();status.textContent='PMD no válido: '+e.message;}}
+ function render(){try{const r=renderLab(pmd.value,source.value,q('title')?.value.trim());preview.innerHTML=r.html;status.textContent=r.faithful?'Literal coincide (espacios normalizados).':'El PMD no coincide con el literal actual.';}catch(e){reportFailure(win,'editor.preview',e,'expected');preview.replaceChildren();status.textContent='PMD no válido: '+e.message;}}
  source.addEventListener('input',render);pmd.addEventListener('input',render);
  const prompt=q('prompt'),copy=q('copy'),copyStatus=q('copy-status');
  const title=q('title'),rules=q('rules');
+ const promptVersion=q('prompt-version'),pmdVersion=q('pmd-version');
+ title?.addEventListener('input',render);
+ if(pmdVersion){
+  const setProvenance=()=>{
+   if(pmdVersion.value)preview.dataset.promptVersion=pmdVersion.value;
+   else delete preview.dataset.promptVersion;
+  };
+  pmdVersion.addEventListener('change',setProvenance);
+  pmd.addEventListener('paste',()=>{
+   pmdVersion.value='';
+   pmdVersion.dispatchEvent(new win.Event('change'));
+  });
+  setProvenance();
+ }
  if(title&&rules){
   const assemble=()=>{
    const ready=Boolean(title.value.trim()&&rules.value.trim()&&source.value.trim());
@@ -59,7 +80,14 @@ export function installSemanticLab(root){
    copyStatus.textContent='';
   };
   for(const field of [source,title,rules])field.addEventListener('input',assemble);
-  assemble();
+  if(promptVersion){
+   const selectRules=()=>{
+    rules.value=q(promptVersion.value==='SEM-PROMPT-05'?'rules-05':'rules-03').content.textContent;
+    assemble();
+   };
+   promptVersion.addEventListener('change',selectRules);
+   selectRules();
+  }else assemble();
  }
  copy.addEventListener('click',async()=>{
   try{
