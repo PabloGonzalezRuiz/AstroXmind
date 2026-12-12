@@ -1305,3 +1305,7 @@ SEM-VIS-02 — aceptación física SEM-PERSIST-01: acceso publicado OK con defec
 
 ### TT-GRAY-01 — aceptación física (2026-12-09)
 Usuario confirma «MUY BIEN» tras publicación de PR #164, merge 9bad4816c84330153de87683063f41de80473d5f. CI #48309149576, Wiki #48309478453 y Pages #48309478895 success. Paleta estructural aceptada globalmente; no se atribuyen pruebas individuales no comunicadas. Preservar prompt de análisis SEM Review y patrón artículo 76 como referencia de generación. TT-06.5 y SEM-PERSIST-01 permanecen abiertos.
+
+
+### 2026-12-12 — XM-NATIVE-STYLE-02 / XM-NATIVE-LITERAL-01
+Fondo negro #000000 aceptado físicamente; la reconstrucción manual de Art157 fue rechazada y no constituye referencia. Exportar exclusivamente el PMD seleccionado, conservar jerarquía, saltos, estilos de vista previa y numeración editorial. El laboratorio registra pmdSha256 y usa metadatos estructurales invisibles org.astroxmind.pmd.numbering sin marcador circular. Núcleo xmind-md-ts PR #5 fusionado en 0a9b5ec5e495a1da5f8539da6e59ff9823c359be tras CI #48972330356 verde en Linux, Windows y seguridad; 254/254 pruebas Linux en CI previo #48972075997. Workflow auxiliar eliminado. Pin actualizado en PR #214; integración, fidelidad estructural y publicación Pages pendientes de verificación. No atribuir aceptación física a la nueva exportación completa ni sustituir PMD por otra elaboración.
