@@ -1,3 +1,7 @@
+## HYBRID-EDIT-01 — Objetivo posterior a PMD-AI (2026-12-11)
+
+[Contrato arquitectónico permanente](hybrid-edit-01.md): edición bidireccional Wiki ↔ XMind por ramas, punto de entrada ligado a navegación y revisión base, identidades persistentes, exportación recursiva, importación diferencial con altas y cambios de topología, conflictos a tres bandas y reversión. Estado: planificado; iniciar solo después de estabilizar PMD-AI y sus controles, sin adelantar implementación ni modificar el pin, contenido aprobado o publicación. TCL es dispositivo prioritario de aceptación visual de TreeTable y del circuito de estudio; no extrapolar aceptación física. No altera las restricciones vigentes de seguridad ni de integración.
+
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
