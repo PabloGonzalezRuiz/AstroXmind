@@ -42,64 +42,31 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
  const heading=cells[0].role==='heading'?cells[0]:null;
- const sheetId=crypto.randomUUID();
- const root={id:crypto.randomUUID(),title,structureClass:'org.xmind.ui.treetable.toptitle'};
+ const sheetId=crypto.randomUUID(),rootId=crypto.randomUUID();
  const rootStyle=styles.get('')??styles.get(cells[0].key);
- if(rootStyle)root.style={id:crypto.randomUUID(),properties:rootStyle};
- const topics=new Map();
- const descriptive=new Set();
+ const root={id:rootId,parentId:null,title,...(rootStyle?{style:{id:crypto.randomUUID(),properties:rootStyle}}:{})};
+ const nativeCells=[root],ids=new Map();
  for(const cell of cells){
-  const topic=cell===heading?root:{id:crypto.randomUUID()};
+  const topic=cell===heading?root:{id:crypto.randomUUID(),parentId:ids.get(cell.parent)??rootId};
   const html=cell.originalLabelHtml??cell.labelHtml;
   topic.title=html.split(/<br\s*\/?>\r?\n?/gi).map(line=>parse(line).text).join('\n');
   if(!topic.title.trim())throw Error('Hay una celda sin texto que XMind no puede representar.');
   const properties=styles.get(cell.key);
-  if(properties){
-   topic.style={id:crypto.randomUUID(),properties};
-  }else if(/^<(?:strong|b)>[\s\S]*<\/(?:strong|b)>$/.test(html)){
-   topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
-  }
+  if(properties)topic.style={id:crypto.randomUUID(),properties};
+  else if(/^<(?:strong|b)>[\s\S]*<\/(?:strong|b)>$/.test(html))topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
   if(cell.numberingOrigin==='original'){
-   if(!/^(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)]$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
-   topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
+   topic.numbering='original-structural';
   }else if(cell.numberLabel){
-   if(/^\d+\.$/.test(cell.numberLabel)){
-    topic.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
-   }else{
-    topic.title=cell.numberLabel+' '+topic.title;
-   }
+   if(/^\d+\.$/.test(cell.numberLabel))topic.numbering='editorial-arabic';
+   else topic.title=cell.numberLabel+' '+topic.title;
   }
-  if(cell.role==='descriptor'||!cell.readable)descriptive.add(topic.id);
-  topics.set(cell.key,topic);
-  if(topic!==root){
-   const parent=topics.get(cell.parent)??root;
-   (parent.children??={attached:[]}).attached.push(topic);
-  }
+  topic.descriptive=cell.role==='descriptor'||!cell.readable;
+  ids.set(cell.key,topic.id);
+  if(topic!==root)nativeCells.push(topic);
  }
+ const archive=core.createNativeTreeTable({sheetId,title,pmd,promptVersion,mapStyle:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}},cells:nativeCells});
+ if(sourceHash&&core.readNativeXMind(archive).metadata.pmdSha256!==sourceHash)throw Error('El hash PMD no coincide con la selección.');
 
- let archive=core.zipSync({
-  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
-  'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
- });
- if(descriptive.size){
-  const saved=new Map([...topics.values()].map(topic=>[topic.id,{title:topic.title,style:topic.style}]));
-  const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
-  const markdown=projected.markdown.split('\n').map((line,i)=>
-   descriptive.has(projected.topicIds[i])?line.replace(/\]$/,'; descriptive=true]'):line
-  ).join('\n');
-  archive=core.applyNativeDescriptiveTreeTable(archive,projected,markdown);
-  // Semantic markers must not replace the selected preview appearance or line breaks.
-  const doc=core.readNativeXMind(archive);
-  for(const node of doc.sheets[0].topics){
-   const before=saved.get(node.id);
-   if(!before)throw Error('Identidad de celda perdida durante la exportación.');
-   node.raw.title=before.title;
-   if(before.style)node.raw.style=before.style;
-   else delete node.raw.style;
-  }
-  archive=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):entry.readBytes()])));
- }
  return archive;
 }
 
