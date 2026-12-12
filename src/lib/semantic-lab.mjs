@@ -5,8 +5,14 @@ import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../
 import {installEditorKeys,applyEditorKey} from './wiki-editor-keys.mjs';
 import {instalarGuiasSangria} from './guias-sangria.mjs';
 import {reportFailure} from './diagnostics.mjs';
+import {buildSemanticPrompt} from './semantic-prompt.mjs';
+
+export function semanticLabRows(pmd){
+ const fenced=/^\s*```(?:markdown|md|pmd)?[ \t]*\r?\n([\s\S]*?)\r?\n```\s*$/i.exec(pmd);
+ return buildTreeTableRows(micromark(treeBreakMarkdown(fenced?.[1]??pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
+}
 export function renderLab(pmd,source){
- const rows=buildTreeTableRows(micromark(treeBreakMarkdown(pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
+ const rows=semanticLabRows(pmd);
  const editorialHeader=rows.flat().find(cell=>cell.parent===''&&cell.role==='heading'&&/^<strong>Artículo \d+<\/strong>$/u.test(cell.labelHtml));
  const literal=treeReadingSegments(rows).filter(s=>s.key!==editorialHeader?.key).map(s=>s.text).join(' ');
  const normalize=s=>s.replace(/\s+/g,' ').trim();
@@ -43,6 +49,31 @@ export function installSemanticLab(root){
  }
  function render(){try{const r=renderLab(pmd.value,source.value);preview.innerHTML=r.html;status.textContent=r.faithful?'Literal coincide (espacios normalizados).':'El PMD no coincide con el literal actual.';}catch(e){reportFailure(win,'editor.preview',e,'expected');preview.replaceChildren();status.textContent='PMD no válido: '+e.message;}}
  source.addEventListener('input',render);pmd.addEventListener('input',render);
- q('copy').addEventListener('click',async()=>{try{await win.navigator.clipboard.writeText(root.dataset.copyFormat==='complete'?q('prompt').value:q('prompt').value+(root.dataset.copyFormat==='fenced'?'\n\nDevuelve exclusivamente un bloque de código Markdown con el PMD nativo de TreeTable. Usa el botón Copiar código. Fuente literal:\n':'\n\nDevuelve exclusivamente el PMD nativo de TreeTable, sin bloque de código. Fuente literal:\n')+ (q('display-source')?'\nLa primera cabecera editorial, si está presente, no forma parte del literal legal.\n'+q('display-source').value:source.value));q('copy-status').textContent='Petición copiada. Pégala en ChatGPT.';}catch(e){q('copy-status').textContent='No se pudo copiar. Selecciona manualmente el prompt y el texto.';}});
+ const prompt=q('prompt'),copy=q('copy'),copyStatus=q('copy-status');
+ const title=q('title'),rules=q('rules');
+ if(title&&rules){
+  const assemble=()=>{
+   const ready=Boolean(title.value.trim()&&rules.value.trim()&&source.value.trim());
+   prompt.value=ready?buildSemanticPrompt(rules.value,{source:source.value,provenance:{title:title.value.trim()}},{explicitHeading:false}):'';
+   copy.disabled=!ready;
+   copyStatus.textContent='';
+  };
+  for(const field of [source,title,rules])field.addEventListener('input',assemble);
+  assemble();
+ }
+ copy.addEventListener('click',async()=>{
+  try{
+   const packet=root.dataset.copyFormat==='complete'?prompt.value:prompt.value+(root.dataset.copyFormat==='fenced'?'\n\nDevuelve exclusivamente un bloque de código Markdown con el PMD nativo de TreeTable. Usa el botón Copiar código. Fuente literal:\n':'\n\nDevuelve exclusivamente el PMD nativo de TreeTable, sin bloque de código. Fuente literal:\n')+ (q('display-source')?'\nLa primera cabecera editorial, si está presente, no forma parte del literal legal.\n'+q('display-source').value:source.value);
+   await win.navigator.clipboard.writeText(packet);
+   copyStatus.textContent='Petición copiada. Pégala en un chat temporal nuevo.';
+  }catch{
+   if(root.dataset.copyFormat==='complete'){
+    const details=prompt.closest('details');
+    if(details)details.open=true;
+    prompt.focus();prompt.select();
+    copyStatus.textContent='Copia manualmente la petición seleccionada.';
+   }else copyStatus.textContent='No se pudo copiar. Selecciona manualmente el prompt y el texto.';
+  }
+ });
  render();
 }
