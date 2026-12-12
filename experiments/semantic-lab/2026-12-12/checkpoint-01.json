@@ -1,0 +1,78 @@
+{
+  "rulesCommit": "ddf0682048cfc42bd33e5ea88a5e1100e6fa18cb",
+  "rulesPath": "experiments/semantic-lab/2026-12-12/semantic-prompt-04.md",
+  "proof": {
+    "rulesHash": "6c72933d12fbe443b264401f8c727c4176a0326c28ea9c7b6bf44483a2999e5b",
+    "results": [
+      {
+        "article": "155",
+        "sourceHash": "eb03c00bc74d19178cb3a44834a6d749f8669cb3452b3e5395277d7f7bc8b2d4",
+        "proposalHash": "f88282849dd0ff30c39cb30f29874a333c104ff1c57f4a0019e92b5c2105b657"
+      },
+      {
+        "article": "157",
+        "sourceHash": "ae3636cdf8e32c88ef7bb4d91fbfdfeec6b0828b9e0d50418592d193a1e8c803",
+        "proposalHash": "7db18354c14af61084ca815e58d0899600ced2316c7509d51e402bcbb4622cfb"
+      },
+      {
+        "article": "169",
+        "sourceHash": "f9c52e990f310712d89c0dc4050d6bcf36ac03d1c542dc8081796cada86b59be",
+        "proposalHash": "921a955cc498cbda6d562b038052b2d4ed9925b346fcf840c7adfcb496d047c1"
+      }
+    ],
+    "synthetic": {
+      "sourceHash": "c1a10e19edf289b590342cff680a6b1988bede2c76e529d7acaeda19f17988ae",
+      "proposalHash": "a67371ec58dfe161c65fc4453f771dc80901b413337a845285435347c16e3cbc"
+    }
+  },
+  "phase": "desarrollo en conversación activa; reserva independiente pendiente",
+  "renderer": {
+    "treeTableBlob": "30393a8be0f0975b29a83fb7b6ba9383387b4a50",
+    "options": {
+      "numbering": "siblings",
+      "profile": "study",
+      "collapsible": "true",
+      "numberingLayout": "separate"
+    },
+    "readingFaithful": [
+      "155",
+      "157",
+      "169",
+      "synthetic"
+    ],
+    "syntheticBoldCells": [
+      "doce años",
+      "veinte miembros"
+    ],
+    "comparisonExcludes": "raíz editorial"
+  },
+  "knownBlocker": "inspectProposal y renderLab de main todavía requieren adaptar cabecera de raíz única; control ejecutado directamente con TreeTable",
+  "next": "Resolver compatibilidad del laboratorio, probar 151 y 148, congelar versión y evaluar reserva en contexto nuevo y otras leyes antes de lotes.",
+  "proposals": [
+    {
+      "n": "155",
+      "sha": "e1a5981dbb34f1e28ab41810cbe4dc3b49e890cb",
+      "source": "1. Si una Comunidad Autónoma no cumpliere las obligaciones que la Constitución u otras leyes le impongan, o actuare de forma que atente gravemente al interés general de España, el Gobierno, previo requerimiento al Presidente de la Comunidad Autónoma y, en el caso de no ser atendido, con la aprobación por mayoría absoluta del Senado, podrá adoptar las medidas necesarias para obligar a aquélla al cumplimiento forzoso de dichas obligaciones o para la protección del mencionado interés general.\n\n2. Para la ejecución de las medidas previstas en el apartado anterior, el Gobierno podrá dar instrucciones a todas las autoridades de las Comunidades Autónomas.",
+      "pmd": "- **Artículo 155 — MEDIDAS DEL ESTADO EN CASO DE INCUMPLIMIENTO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Si una Comunidad Autónoma no cumpliere las obligaciones<br />que la Constitución u otras leyes le impongan, [numbering=none]\n    - o actuare de forma que atente gravemente<br />al interés general de España, [numbering=none]\n    - el Gobierno, [numbering=none]\n    - previo requerimiento al Presidente<br />de la Comunidad Autónoma y, [numbering=none]\n    - en el caso de no ser atendido,<br />con la aprobación por mayoría absoluta del Senado, [numbering=none]\n    - podrá adoptar las medidas necesarias [numbering=none]\n      - para obligar a aquélla al cumplimiento forzoso<br />de dichas obligaciones o [numbering=arabic; numberingOrigin=editorial]\n      - para la protección del mencionado interés general. [numbering=arabic; numberingOrigin=editorial]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - Para la ejecución de las medidas previstas en el apartado anterior, [numbering=none]\n    - el Gobierno podrá dar instrucciones<br />a todas las autoridades de las Comunidades Autónomas. [numbering=none]",
+      "faithful": true
+    },
+    {
+      "n": "157",
+      "sha": "7164f5407ed3b19cdaa0a4f29d0ad73675758da4",
+      "source": "1. Los recursos de las Comunidades Autónomas estarán constituidos por:\n\na) Impuestos cedidos total o parcialmente por el Estado; recargos sobre impuestos estatales y otras participaciones en los ingresos del Estado.\n\nb) Sus propios impuestos, tasas y contribuciones especiales.\n\nc) Transferencias de un Fondo de Compensación interterritorial y otras asignaciones con cargo a los Presupuestos Generales del Estado.\n\nd) Rendimientos procedentes de su patrimonio e ingresos de derecho privado.\n\ne) El producto de las operaciones de crédito.\n\n2. Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre circulación de mercancías o servicios.\n\n3. Mediante ley orgánica podrá regularse el ejercicio de las competencias financieras enumeradas en el precedente apartado 1, las normas para resolver los conflictos que pudieran surgir y las posibles formas de colaboración financiera entre las Comunidades Autónomas y el Estado.",
+      "pmd": "- **Artículo 157 — RECURSOS Y COMPETENCIAS FINANCIERAS AUTONÓMICAS** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Los recursos de las Comunidades Autónomas estarán constituidos por: [numbering=none]\n      - a\\) [numberingOrigin=original; numbering=none]\n        - Impuestos cedidos total o parcialmente por el Estado;<br />recargos sobre impuestos estatales<br />y otras participaciones en los ingresos del Estado. [numbering=none]\n      - b\\) [numberingOrigin=original; numbering=none]\n        - Sus propios impuestos, tasas y contribuciones especiales. [numbering=none]\n      - c\\) [numberingOrigin=original; numbering=none]\n        - Transferencias de un Fondo de Compensación interterritorial<br />y otras asignaciones con cargo a los Presupuestos Generales del Estado. [numbering=none]\n      - d\\) [numberingOrigin=original; numbering=none]\n        - Rendimientos procedentes de su patrimonio<br />e ingresos de derecho privado. [numbering=none]\n      - e\\) [numberingOrigin=original; numbering=none]\n        - El producto de las operaciones de crédito. [numbering=none]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias [numbering=none]\n      - sobre bienes situados fuera de su territorio o [numbering=arabic; numberingOrigin=editorial]\n      - que supongan obstáculo para la libre circulación de mercancías o servicios. [numbering=arabic; numberingOrigin=editorial]\n  - 3\\. [numberingOrigin=original; numbering=none]\n    - Mediante ley orgánica podrá regularse [numbering=none]\n      - el ejercicio de las competencias financieras enumeradas<br />en el precedente apartado 1, [numbering=arabic; numberingOrigin=editorial]\n      - las normas para resolver los conflictos que pudieran surgir y [numbering=arabic; numberingOrigin=editorial]\n      - las posibles formas de colaboración financiera<br />entre las Comunidades Autónomas y el Estado. [numbering=arabic; numberingOrigin=editorial]",
+      "faithful": true
+    },
+    {
+      "n": "169",
+      "sha": "f5aa5921969987680b94e099d0228c416442d73e",
+      "source": "No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.",
+      "pmd": "- **Artículo 169 — LÍMITES A LA INICIATIVA DE REFORMA CONSTITUCIONAL** [role=heading; readable=true; numbering=none]\n  - No podrá iniciarse la reforma constitucional [numbering=none]\n    - en tiempo de guerra o [numbering=arabic; numberingOrigin=editorial]\n    - de vigencia de alguno de los estados previstos en el artículo 116. [numbering=arabic; numberingOrigin=editorial]",
+      "faithful": true
+    }
+  ],
+  "synthetic": {
+    "source": "Los períodos de doce años se acordarán con veinte miembros.",
+    "pmd": "- **Artículo 1 — PRUEBA DE CANTIDADES** [role=heading; readable=true; numbering=none]\n  - Los períodos de [numbering=none]\n    - **doce años** [numbering=none]\n  - se acordarán con [numbering=none]\n    - **veinte miembros**. [numbering=none]"
+  }
+}
