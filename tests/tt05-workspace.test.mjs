@@ -182,3 +182,26 @@ test('TT-NATIVE-CREATE-01 generated article 56 is deterministic and survives rea
  const restored=core.restoreNativeTreeTablePmd(file,result.pmd.pmd);
  assert.deepEqual(Buffer.from(restored),file);
 });
+
+test('Laboratory native ZIP preserves selected PMD identity, structural numbering, line breaks and styles',async()=>{
+  const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+  const {exportSemanticTreeTable}=await import('../src/lib/semantic-lab-xmind.mjs');
+  const {createHash}=await import('node:crypto');
+  const a='- **Artículo 901 — PRUEBA** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Texto<br />literal. [numbering=none]';
+  const b=a.replace('Texto<br />literal.','Otro texto.');
+  const styles=new Map([['0',{'fo:color':'#FFFFFFFF','svg:fill':'#263544FF','fo:font-size':'18'}]]);
+  for(const pmd of [a,b]){
+    const hash=createHash('sha256').update(pmd).digest('hex');
+    const bytes=exportSemanticTreeTable(core,pmd,'Artículo 901','test',styles,hash);
+    const doc=core.readNativeXMind(bytes),sheet=doc.sheets[0],root=sheet.topics[0];
+    assert.equal(sheet.raw.theme.map.properties['svg:fill'],'#000000');
+    assert.deepEqual(root.raw.style.properties,styles.get('0'));
+    assert.equal(root.title,'Artículo 901 — PRUEBA');
+    const projected=core.projectNativeEnumerationTreeTable(bytes,sheet.id,root.id);
+    assert.deepEqual(projected.topics.filter(t=>t.original).map(t=>t.title),['1.']);
+    assert.equal(sheet.topics.find(t=>t.title==='1.').raw.markers,undefined);
+    assert.ok(projected.topics.some(t=>t.title===(pmd===a?'Texto\nliteral.':'Otro texto.')));
+    const metadata=JSON.parse(new TextDecoder().decode(doc.entries.find(e=>e.name==='metadata.json').readBytes()));
+    assert.equal(metadata.pmdSha256,hash);
+  }
+});

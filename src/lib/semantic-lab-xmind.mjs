@@ -37,7 +37,7 @@ export function previewTopicStyles(preview){
  return styles;
 }
 
-export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map()){
+export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
  const cells=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
@@ -47,7 +47,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  const rootStyle=styles.get('')??styles.get(cells[0].key);
  if(rootStyle)root.style={id:crypto.randomUUID(),properties:rootStyle};
  const topics=new Map();
- const original=[],descriptive=new Set();
+ const descriptive=new Set();
  for(const cell of cells){
   const topic=cell===heading?root:{id:crypto.randomUUID()};
   const html=cell.originalLabelHtml??cell.labelHtml;
@@ -60,7 +60,8 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
    topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
   }
   if(cell.numberingOrigin==='original'){
-   original.push(topic.id);
+   if(!/^(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)]$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
+   topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
   }else if(cell.numberLabel){
    if(/^\d+\.$/.test(cell.numberLabel)){
     topic.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
@@ -77,14 +78,10 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  }
 
  let archive=core.zipSync({
-  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{})})),
+  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
+  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
- if(original.length){
-  const projected=core.projectNativeEnumerationTreeTable(archive,sheetId,root.id);
-  archive=core.applyNativeOriginalEnumeration(archive,projected,original);
- }
  if(descriptive.size){
   const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
   const markdown=projected.markdown.split('\n').map((line,i)=>
@@ -132,14 +129,17 @@ export function installSemanticXMind(root,loadCore){
   const current=revision;
   const selectedTitle=title?.value.trim()||JSON.parse(root.dataset.provenance??'{}').title||'AstroXmind';
   const snapshot=pmd.value;
+  const selectedVersion=pmdVersion?.value;
   busy=true;
   button.disabled=true;
   status.textContent='Preparando el archivo XMind…';
   try{
    const styles=previewTopicStyles(preview);
    const core=await loadCore();
-   if(current!==revision)return;
-   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle,pmdVersion?.value,styles);
+   const digest=await win.crypto.subtle.digest('SHA-256',new TextEncoder().encode(snapshot));
+   const sourceHash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+   if(current!==revision||pmd.value!==snapshot||pmdVersion?.value!==selectedVersion)throw Error('El PMD seleccionado ha cambiado; vuelve a exportar.');
+   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle,selectedVersion,styles,sourceHash);
    url=win.URL.createObjectURL(new win.Blob([bytes],{type:'application/zip'}));
    link.href=url;
    link.download=(selectedTitle.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_').replace(/[. ]+$/,'').slice(0,160)||'AstroXmind')+'.xmind';

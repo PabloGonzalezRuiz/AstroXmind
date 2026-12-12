@@ -36,7 +36,7 @@ export function createNativeTreeTable(core,source,path,documentId){
   if(!parent)throw Error('TT_NATIVE_CREATE_TOPOLOGY');
   (parent.children??={attached:[]}).attached.push(nodes.get(cell.key));
  }
- const sheet={id:sheetId,class:'sheet',title:'Piloto artículo 56',rootTopic:root,customMarkerGroups:[{id:digest(documentId+':markers'),markers:[{id:originalId,name:'Enumeración original',resource:'xap:'+originalResource},{id:descriptorId,name:'Descriptivo',resource:'xap:'+descriptorResource}]}]};
+ const sheet={id:sheetId,class:'sheet',title:'Piloto artículo 56',rootTopic:root,theme:{map:{id:digest(documentId+':map-style'),properties:{'svg:fill':'#000000'}}},customMarkerGroups:[{id:digest(documentId+':markers'),markers:[{id:originalId,name:'Enumeración original',resource:'xap:'+originalResource},{id:descriptorId,name:'Descriptivo',resource:'xap:'+descriptorResource}]}]};
  const json=v=>core.strToU8(JSON.stringify(v));
  const bytes=core.zipSync({'content.json':json([sheet]),'manifest.json':json({'file-entries':{'content.json':{},[originalResource]:{},[descriptorResource]:{}}}),[originalResource]:core.originalEnumerationMarkerPng(),[descriptorResource]:core.descriptiveMarkerPng()},{mtime:new Date('2026-01-01T00:00:00Z')});
  const projection=core.projectNativeEnumerationTreeTable(bytes,sheetId,rootId);
