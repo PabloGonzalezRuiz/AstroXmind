@@ -2,7 +2,7 @@ import {parse} from 'node-html-parser';
 import {semanticLabRows} from './semantic-lab.mjs';
 import {reportFailure} from './diagnostics.mjs';
 
-export function exportSemanticTreeTable(core,pmd,title){
+export function exportSemanticTreeTable(core,pmd,title,promptVersion){
  const cells=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
@@ -38,7 +38,7 @@ export function exportSemanticTreeTable(core,pmd,title){
 
  let archive=core.zipSync({
   'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'}})),
+  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{})})),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
  if(original.length){
@@ -62,6 +62,7 @@ export function installSemanticXMind(root,loadCore){
  const status=root.querySelector('[data-lab-xmind-status]');
  const pmd=root.querySelector('[data-lab-pmd]');
  const title=root.querySelector('[data-lab-title]');
+ const pmdVersion=root.querySelector('[data-lab-pmd-version]');
  let revision=0,url=null,busy=false;
  const refresh=()=>{
   revision++;
@@ -74,6 +75,7 @@ export function installSemanticXMind(root,loadCore){
  };
  pmd.addEventListener('input',refresh);
  title?.addEventListener('input',refresh);
+ pmdVersion?.addEventListener('change',refresh);
  win.addEventListener('pagehide',refresh);
  button.addEventListener('click',async()=>{
   refresh();
@@ -86,7 +88,7 @@ export function installSemanticXMind(root,loadCore){
   try{
    const core=await loadCore();
    if(current!==revision)return;
-   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle);
+   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle,pmdVersion?.value);
    url=win.URL.createObjectURL(new win.Blob([bytes],{type:'application/zip'}));
    link.href=url;
    link.download=(selectedTitle.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_').replace(/[. ]+$/,'').slice(0,160)||'AstroXmind')+'.xmind';
