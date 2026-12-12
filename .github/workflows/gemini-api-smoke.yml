@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Comprobar la respuesta de Gemini
         env:
-          GEMINI_API_KEY: ${{ secrets.ASTROXMIND_GEMINI }}
+          GEMINI_API_KEY: ${{ secrets.AXTROXMIND_GEMINI }}
         run: |
           python3 - <<'PY'
           import json
@@ -21,7 +21,7 @@ jobs:
 
           key = os.environ.get("GEMINI_API_KEY")
           if not key:
-              raise SystemExit("Falta el secreto ASTROXMIND_GEMINI.")
+              raise SystemExit("Falta el secreto AXTROXMIND_GEMINI.")
 
           model = "gemini-3.1-flash-lite"
           body = {"contents": [{"parts": [{"text": "¿Cuánto es dos más dos? Responde solo con el número."}]}]}
