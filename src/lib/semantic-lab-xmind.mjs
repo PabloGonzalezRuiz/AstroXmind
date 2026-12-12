@@ -11,8 +11,8 @@ function nativeColor(cssColor){
 export function previewTopicStyles(preview){
  const win=preview.ownerDocument.defaultView;
  const styles=new Map();
- for(const cell of preview.querySelectorAll('td[data-tree-key]:not(.tree-number-cell)')){
-  const label=cell.querySelector('.tree-label')??cell;
+ for(const cell of preview.querySelectorAll('td[data-tree-key]')){
+  const label=cell.matches('.tree-number-cell')?(cell.querySelector('.tree-number')??cell):(cell.querySelector('.tree-label')??cell);
   const formattedLabel=label.children.length===1&&label.firstElementChild.matches('strong,b,em,i')
    && label.textContent===label.firstElementChild.textContent?label.firstElementChild:label;
   const text=win.getComputedStyle(formattedLabel);
@@ -83,11 +83,22 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
  if(descriptive.size){
+  const saved=new Map([...topics.values()].map(topic=>[topic.id,{title:topic.title,style:topic.style}]));
   const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
   const markdown=projected.markdown.split('\n').map((line,i)=>
    descriptive.has(projected.topicIds[i])?line.replace(/\]$/,'; descriptive=true]'):line
   ).join('\n');
   archive=core.applyNativeDescriptiveTreeTable(archive,projected,markdown);
+  // Semantic markers must not replace the selected preview appearance or line breaks.
+  const doc=core.readNativeXMind(archive);
+  for(const node of doc.sheets[0].topics){
+   const before=saved.get(node.id);
+   if(!before)throw Error('Identidad de celda perdida durante la exportación.');
+   node.raw.title=before.title;
+   if(before.style)node.raw.style=before.style;
+   else delete node.raw.style;
+  }
+  archive=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):entry.readBytes()])));
  }
  return archive;
 }
