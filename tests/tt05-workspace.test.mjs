@@ -221,7 +221,7 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
   assert.ok(number);assert.ok(descriptor);
   for(const [name,fill,fg,size] of [['classic','rgb(30, 41, 59)','rgb(255, 255, 255)','16px'],['contrast','rgb(8, 8, 8)','rgb(255, 255, 255)','18px'],['color','rgb(83, 98, 116)','rgb(240, 243, 247)','20px']]){
    for(const cell of cells){
-    cell.style.cssText+=';background-color:'+fill+';color:'+fg+';font-family:Roboto;font-size:'+size+';font-weight:700;font-style:normal;text-align:center;border-right:2px solid rgb(0, 0, 0)';
+    Object.assign(cell.style,{backgroundColor:fill,color:fg,fontFamily:'Roboto',fontSize:size,fontWeight:'700',fontStyle:'normal',textAlign:'center',borderRight:'2px solid rgb(0, 0, 0)'});
     for(const label of cell.querySelectorAll('.tree-label,.tree-number,strong')){
      label.style.cssText='color:'+fg+';font-family:Roboto;font-size:'+size+';font-weight:700;font-style:normal';
     }
