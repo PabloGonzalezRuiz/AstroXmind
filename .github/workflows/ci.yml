@@ -38,6 +38,8 @@ jobs:
         run: npm run check
       - name: Build site
         id: build
+        env:
+          AX_XM_CORE_CANDIDATE: ${{ github.head_ref == 'feature/xm-core-03' && '9a64de8a6661a51b64bad8c17099f8813a454f3e' || '' }}
         run: npm run build
       - name: Chromium responsive geometry
         if: github.event_name == 'workflow_dispatch'
@@ -75,6 +77,15 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install chromium
           AX_CANDIDATE="$RUNNER_TEMP/xm-candidate.mjs" AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/xm-core-02-equivalence.test.mjs
+      - name: XM-CORE-03 Chromium integration
+        if: github.event_name == 'pull_request' && github.head_ref == 'feature/xm-core-03'
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/semantic-xmind-chromium.test.mjs
+          node --test tests/tt-native-create-candidate.test.mjs
+          candidate_asset=$(node --input-type=module -e 'import {tt05CoreAsset} from "./src/lib/tt05-core-pin.mjs"; process.stdout.write(tt05CoreAsset)')
+          AX_CANDIDATE="$PWD/dist/$candidate_asset" AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/xm-core-02-equivalence.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}

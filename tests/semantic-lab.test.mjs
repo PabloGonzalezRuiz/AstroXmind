@@ -232,11 +232,33 @@ test('TT-ALIGN-01 actual HTML preserves numbered parents, leaves, root and Eco',
 import {exportSemanticTreeTable} from '../src/lib/semantic-lab-xmind.mjs';
 test('XM-NATIVE-STYLE-02 lab export preserves explicit node style and black sheet background',()=>{
  const styles=new Map([['0',{'fo:color':'#FFFFFFFF','svg:fill':'#263544FF','fo:font-size':'18'}]]);
- const core={strToU8:s=>Buffer.from(s),zipSync:entries=>entries};
+ const core={createNativeTreeTable:request=>request};
  const archive=exportSemanticTreeTable(core,'- **Artículo 157** [role=heading; readable=true; numbering=none]','Artículo 157','test',styles);
- const [sheet]=JSON.parse(archive['content.json'].toString());
- assert.equal(sheet.theme.map.properties['svg:fill'],'#000000');
- assert.deepEqual(sheet.rootTopic.style.properties,styles.get('0'));
- assert.equal(sheet.rootTopic.title,'Artículo 157');
- assert.equal(JSON.parse(archive['metadata.json'].toString()).promptVersion,'test');
+ assert.equal(archive.mapStyle.properties['svg:fill'],'#000000');
+ assert.deepEqual(archive.cells[0].style.properties,styles.get('0'));
+ assert.equal(archive.cells[0].title,'Artículo 157');
+ assert.equal(archive.promptVersion,'test');
+ assert.equal(archive.pmd,'- **Artículo 157** [role=heading; readable=true; numbering=none]');
+});
+
+test('Consolidated PMD review agrees with TreeTable for frozen compact articles',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const cases=JSON.parse(await readFile(new URL('./fixtures/semantic-compact-development.json',import.meta.url),'utf8'));
+ for(const {n,source,pmd} of cases){
+  const title='Artículo '+n, provenance={title,profile:'compact-legislative-root-01'};
+  const review=await inspectProposal(source,pmd,provenance);
+  for(const key of ['structure','header','faithful','numbering'])assert.equal(review[key],true,title+' '+key);
+  assert.equal(renderLab(pmd,source,title).faithful,true);
+  assert.equal((await inspectProposal(source,pmd,{title})).header,false);
+  for(const bad of [
+   pmd.replace(title,'Artículo 999'),
+   pmd+'\n- Otra raíz',
+   pmd.replace('readable=true','readable=false'),
+  ]){
+   const rejected=await inspectProposal(source,bad,provenance);
+   assert.equal(rejected.header,false);
+   assert.equal(rejected.faithful,false);
+  }
+  assert.equal((await inspectProposal(source+' Texto alterado.',pmd,provenance)).faithful,false);
+ }
 });

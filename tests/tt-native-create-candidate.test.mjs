@@ -1,0 +1,45 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
+import {semanticLabRows} from '../src/lib/semantic-lab.mjs';
+import {createNativeTreeTableCandidate} from '../scripts/tt-native-create-candidate.mjs';
+
+const pmd='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - **DESCRIPTOR<br />DE PRUEBA** [role=descriptor; readable=false; numbering=none]\n    - Texto<br />literal. [numbering=arabic; numberingOrigin=editorial]';
+const digest=(s)=>createHash('sha256').update(s).digest('hex');
+const rows=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+const referenceIds=new Map(rows.map((row,i)=>[row.key,'ref-fixture-'+i]));
+const style={'fo:font-size':'18','fo:color':'#FFFFFFFF','svg:fill':'#263544FF','border-line-color':'#000000FF','border-line-width':'2','border-line-pattern':'solid','fill-pattern':'solid'};
+const options={pmd,documentId:'fixture-xm-core-03',title:'Artículo 901',promptVersion:'test',referenceIds,styles:new Map(rows.map(row=>[row.key,style]))};
+
+test('XM-CORE-03 TT05 actual core: deterministic topic identity, LF, metadata, hash and exact restoration',async()=>{
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ assert.equal(typeof core.createNativeTreeTable,'function','experimental core required');
+ const a=createNativeTreeTableCandidate(core,options),b=createNativeTreeTableCandidate(core,options);
+ const doc=core.readNativeXMind(a.bytes),sheet=doc.sheets[0];
+ assert.equal(a.sheetId,b.sheetId);
+ assert.equal(a.rootId,b.rootId);
+ assert.deepEqual(sheet.topics.map(t=>t.id),core.readNativeXMind(b.bytes).sheets[0].topics.map(t=>t.id));
+ assert.deepEqual(sheet.topics.map(t=>t.id),[digest(options.documentId+':table').slice(0,32),...rows.slice(1).map(row=>digest(options.documentId+':'+referenceIds.get(row.key)).slice(0,32))]);
+ assert.equal(sheet.topics.length,4);
+ assert.equal(new Set(sheet.topics.map(t=>t.id)).size,4);
+ assert.equal(doc.metadata.pmdSha256,digest(pmd));
+ const original=sheet.topics.find(t=>t.title==='1.');
+ assert.ok(original);
+ assert.equal(original.raw.markers,undefined);
+ assert.ok(original.raw.extensions.some(e=>e.provider==='org.astroxmind.pmd.numbering'&&e.content.origin==='original'));
+ const projection=core.projectNativeEnumerationTreeTable(a.bytes,a.sheetId,a.rootId);
+ assert.equal(projection.topics.find(t=>t.title==='1.').original,true);
+ assert.equal(projection.topics.find(t=>t.title==='DESCRIPTOR\nDE PRUEBA').descriptive,true);
+ assert.ok(sheet.topics.some(t=>t.title==='Texto\nliteral.'));
+ assert.ok(doc.entries.some(e=>e.name.startsWith('resources/')&&e.sha256===core.DESCRIPTIVE_MARKER_SHA256));
+ for(const topic of sheet.topics)assert.deepEqual(topic.raw.style.properties,style);
+ assert.deepEqual(Buffer.from(core.restoreNativeTreeTablePmd(a.bytes,a.transport.pmd)),Buffer.from(a.bytes));
+ assert.deepEqual(Buffer.from(core.restoreNativeTreeTablePmd(b.bytes,b.transport.pmd)),Buffer.from(b.bytes));
+ const changed=createNativeTreeTableCandidate(core,{...options,documentId:'different-fixture'});
+ assert.notEqual(changed.rootId,a.rootId);
+ assert.throws(()=>createNativeTreeTableCandidate(core,{...options,referenceIds:new Map()}),/STABLE_REFERENCE_REQUIRED/);
+ const ambiguous=pmd.replace('1\\. [numberingOrigin=original; numbering=none]','1\\. Texto integrado [numberingOrigin=original; numbering=none]');
+ assert.throws(()=>createNativeTreeTableCandidate(core,{...options,pmd:ambiguous}),/INTEGRATED_ORIGINAL_UNSUPPORTED/);
+ console.log('XM-CORE-03 TT05 identity/LF/hash/metadata/restoration PASS');
+});

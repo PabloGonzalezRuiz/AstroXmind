@@ -55,6 +55,8 @@ jobs:
       - name: Build Astro wiki
         if: github.event_name != 'workflow_run'
         id: build
+        env:
+          AX_XM_CORE_CANDIDATE: ${{ github.event_name == 'pull_request' && github.head_ref == 'feature/xm-core-03' && '9a64de8a6661a51b64bad8c17099f8813a454f3e' || '' }}
         run: npm run build
       - name: Semantic integrity — Verify records
         if: github.event_name != 'workflow_run'
