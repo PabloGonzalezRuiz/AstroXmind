@@ -77,7 +77,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  }
 
  let archive=core.zipSync({
-  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root}])),
+  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
   'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{})})),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
