@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync,spawn} from 'node:child_process';
-import {mkdtempSync,readFileSync,rmSync} from 'node:fs';
+import {mkdtempSync,readFileSync,rmSync,mkdirSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -72,7 +72,7 @@ test('PMD-AI-NUM-LITERAL-04 Chromium integration',{timeout:240000},async()=>{
   console.log('PMDAICONSUMER04_LF '+JSON.stringify({before:hash(a40.pmd),after:hash(a40.pmd+'\n'),bytes:Buffer.byteLength(a40.pmd),delta:1}));
   assert.equal(hash(a40.source),'25968183a0c7ccd7c0ff06b643b45d8add81b2cc3c88da8b3f6fee53c56c391f');
   assert.equal(hash(a13.source),a13.sourceHash);for(const c of a13.cases)assert.equal(hash(c.pmd),c.sha);
-  let sample;
+  let sample,physical;
   for(const [id,title,source,pmd] of [['Art40','Artículo 40',a40.source,a40.pmd],...a13.cases.map(c=>['Art13-'+c.id,'Artículo 13',a13.source,c.pmd])]){
    const context='consumer04:'+id+':rev1',nodes=readCompact(pmd,context);
    const document=toDocument(nodes,context),parsed=core.parsePmdConvergent(document,'maps/'+id+'.pmd.md');
@@ -154,7 +154,21 @@ test('PMD-AI-NUM-LITERAL-04 Chromium integration',{timeout:240000},async()=>{
    assert.deepEqual(JSON.parse(await table.getAttribute('data-tree-reading-plan')),reading);
    assert.deepEqual(errors,[]);
    console.log('PMDAINUM_LITERAL04_CHROMIUM '+JSON.stringify({id,revision,diagnostics:real.projection.diagnostics,restore:true,identity:true,originalLabels:labels,ecoPlan:true,foldToggle:true,consoleErrors:errors}));
-   if(id==='Art40')sample={bytes,context};
+   if(id==='Art40'){
+    sample={bytes,context};
+    const s=newOut.doc.sheets[0],projections=new Map(newOut.projection.topics.map(t=>[t.id,t]));
+    const topics=s.topics.map(t=>{
+     const p=projections.get(t.id),note=t.raw.notes?.plain?.content;
+     assert.equal(typeof note,'string');
+     assert.ok(note.startsWith('ASTROXMIND-LEGISLATIVE-1\n'));
+     return {id:t.id,parent:t.parentIndex===null?null:s.topics[t.parentIndex].id,title:t.title,structureClass:t.structureClass??null,original:p.original,descriptor:p.descriptive,numbering:p.numbering??null,markers:t.raw.markers??[],note,noteSha256:hash(note),lineBreaks:t.title.split('\n').length-1};
+    });
+    const manifest={schema:1,profile:'PMD-AI-NUM-LITERAL-05',coreCommit:revision,coreApi:patched.coreApiVersion,productionPin:tt05CoreCommit,context,sourceSha256:hash(source),compactSha256:hash(pmd),recoveredSha256:hash(newOut.compact),documentSha256:hash(document),archiveSha256:hash(newBytes),archiveBytes:newBytes.length,sheetId:s.id,rootId:s.topics[0].id,entries:newOut.doc.entries.map(e=>({name:e.name,sha256:e.sha256})),counts:{nodes:topics.length,original:topics.filter(t=>t.original).length,editorial:topics.filter(t=>t.numbering&&!t.original).length,descriptors:topics.filter(t=>t.descriptor).length,notes:topics.length,lineBreaks:topics.reduce((n,t)=>n+t.lineBreaks,0)},readerDiagnostics:newOut.doc.diagnostics,projectionDiagnostics:newOut.projection.diagnostics,ecoPlan:reading,topics};
+    assert.deepEqual(manifest.counts,{nodes:26,original:2,editorial:16,descriptors:0,notes:26,lineBreaks:20});
+    assert.deepEqual(manifest.readerDiagnostics,[]);
+    assert.deepEqual(manifest.projectionDiagnostics,[]);
+    physical={bytes:newBytes,manifest};
+   }
   }
   for(const [id,mutate] of [
    ['title',d=>{d.sheets[0].topics[1].raw.title+=' alterado'}],
@@ -186,6 +200,15 @@ test('PMD-AI-NUM-LITERAL-04 Chromium integration',{timeout:240000},async()=>{
    const bytes=zip.zipSync(files),v=patched.projectNativeEnumerationTreeTable(bytes,d.sheets[0].id,d.sheets[0].topics[0].id);
    assert.deepEqual(v.diagnostics.filter(x=>x.id===t.id).map(x=>x.code),expected?[expected]:[]);
    console.log('PMDAINUM_LITERAL03_BOUNDARY '+JSON.stringify({id,expected,actual:v.diagnostics.filter(x=>x.id===t.id)}));
+  }
+  if(process.env.AX_LITERAL05_PHYSICAL_DIR){
+   assert.ok(physical,'candidate archive was verified');
+   const target=process.env.AX_LITERAL05_PHYSICAL_DIR;
+   mkdirSync(target,{recursive:true});
+   writeFileSync(join(target,'Art40.xmind'),physical.bytes,{flag:'wx'});
+   writeFileSync(join(target,'manifest.json'),JSON.stringify(physical.manifest,null,2)+'\n',{flag:'wx'});
+   assert.equal(hash(readFileSync(join(target,'Art40.xmind'))),physical.manifest.archiveSha256);
+   console.log('PMDAINUM_LITERAL05_PHYSICAL '+JSON.stringify({revision,archiveSha256:physical.manifest.archiveSha256,archiveBytes:physical.manifest.archiveBytes,manifestSha256:hash(readFileSync(join(target,'manifest.json'))),counts:physical.manifest.counts,diagnostics:physical.manifest.projectionDiagnostics,files:['Art40.xmind','manifest.json']}));
   }
   }finally{await chrome?.close();server.kill();}
   }finally{rmSync(patchedDir,{recursive:true,force:true});}
