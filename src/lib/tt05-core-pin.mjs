@@ -1,2 +1,2 @@
-export const tt05CoreCommit='da322a39c85a583df1020c8d2f07d68e88767965';
+export const tt05CoreCommit='0a9b5ec5e495a1da5f8539da6e59ff9823c359be';
 export const tt05CoreAsset=`generated/tt05-core-${tt05CoreCommit.slice(0,12)}.mjs`;
