@@ -24,7 +24,22 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
       <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
-      <section><h2>3. TreeTable real</h2><div data-lab-preview></div><p data-lab-status role="status"></p></section>
+      <section>
+        <h2>3. TreeTable real</h2>
+        <div data-lab-preview></div>
+        <p data-lab-status role="status"></p>
+        <p>La exportación a XMind usa el perfil visual y la tipografía de esta previsualización.</p>
+        <p><label>Versión usada para generar el PMD pegado
+          <select data-lab-pmd-version>
+            <option value="">Sin indicar</option>
+            <option value="SEM-PROMPT-05">SEM-PROMPT-05</option>
+            <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
+          </select>
+        </label></p>
+        <button data-lab-xmind type="button">Preparar XMind</button>
+        <a data-lab-xmind-link hidden>Descargar XMind</a>
+        <span data-lab-xmind-status role="status"></span>
+      </section>
     </div>
     <label>Versión para la petición
       <select data-lab-prompt-version>
@@ -39,16 +54,6 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
     <button data-lab-copy type="button">Copiar para chat temporal</button>
     <span data-lab-copy-status role="status"></span>
     <p>Pega la petición en un chat temporal nuevo y trae el PMD de vuelta a la segunda columna.</p>
-    <p><label>Versión usada para generar el PMD pegado
-      <select data-lab-pmd-version>
-        <option value="">Sin indicar</option>
-        <option value="SEM-PROMPT-05">SEM-PROMPT-05</option>
-        <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
-      </select>
-    </label></p>
-    <button data-lab-xmind type="button">Preparar XMind</button>
-    <a data-lab-xmind-link hidden>Descargar XMind</a>
-    <span data-lab-xmind-status role="status"></span>
   </main>
 </body></html>
 <script>
