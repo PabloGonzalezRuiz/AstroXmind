@@ -1,0 +1,47 @@
+name: Gemini · Prueba de API
+on:
+  push:
+    branches: [lab/gemini-api-smoke]
+    paths: [.github/workflows/gemini-api-smoke.yml]
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Comprobar la respuesta de Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.ASTROXMIND_GEMINI }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.request
+
+          key = os.environ.get("GEMINI_API_KEY")
+          if not key:
+              raise SystemExit("Falta el secreto ASTROXMIND_GEMINI.")
+
+          model = "gemini-3.1-flash-lite"
+          body = {"contents": [{"parts": [{"text": "¿Cuánto es dos más dos? Responde solo con el número."}]}]}
+          request = urllib.request.Request(
+              f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+              data=json.dumps(body).encode("utf-8"),
+              headers={"Content-Type": "application/json", "x-goog-api-key": key},
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.load(response)
+          except urllib.error.HTTPError as error:
+              raise SystemExit(f"Gemini devolvió HTTP {error.code}.") from None
+          except (urllib.error.URLError, TimeoutError, ValueError):
+              raise SystemExit("Gemini no devolvió una respuesta JSON legible.") from None
+
+          candidates = result.get("candidates") or [{}]
+          parts = candidates[0].get("content", {}).get("parts", [])
+          answer = "".join(part.get("text", "") for part in parts if not part.get("thought"))
+          if answer.strip() != "4":
+              raise SystemExit("Gemini respondió, pero no devolvió el número esperado.")
+          print(f"{model} · HTTP 200 · Respuesta: 4")
+          PY
