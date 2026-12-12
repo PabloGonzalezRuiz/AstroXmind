@@ -9,6 +9,17 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Crear clave pública efímera
+        run: |
+          umask 077
+          openssl genpkey -quiet -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out "$RUNNER_TEMP/g157-private.pem"
+          openssl pkey -in "$RUNNER_TEMP/g157-private.pem" -pubout -out "$RUNNER_TEMP/g157-public.pem"
+      - name: Publicar solo la clave pública efímera
+        uses: actions/upload-artifact@v4
+        with:
+          name: gemini-157-public-key
+          path: ${{ runner.temp }}/g157-public.pem
+          retention-days: 1
       - name: Enviar el prompt aprobado y recuperar la respuesta
         env:
           GEMINI_API_KEY: ${{ secrets.AXTROXMIND_GEMINI }}
@@ -39,7 +50,7 @@ jobs:
                          "-iv", material[32:].hex(), data=data)
           
           def fetch_request():
-              url = "https://raw.githubusercontent.com/PabloGonzalezRuiz/AstroXmind/refs/heads/lab/gemini-api-smoke/experiments/semantic-lab/gemini-157-45cb318a/request-encrypted.json"
+              url = "https://raw.githubusercontent.com/PabloGonzalezRuiz/AstroXmind/refs/heads/lab/gemini-api-smoke/experiments/semantic-lab/gemini-157-45cb318a/request-v2-encrypted.json"
               for attempt in range(40):
                   try:
                       with urllib.request.urlopen(f"{url}?attempt={time.time_ns()}", timeout=5) as response:
@@ -71,12 +82,9 @@ jobs:
           
           with tempfile.TemporaryDirectory() as directory:
               root = pathlib.Path(directory)
-              private = root / "runner-private.pem"
+              private = pathlib.Path(os.environ["RUNNER_TEMP"]) / "g157-private.pem"
               client = root / "client-public.pem"
               client.write_bytes(base64.b64decode("LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FROEFNSUlCQ2dLQ0FRRUF0V2JRNHJwVHBLK2hOZVZNT2hpRwp5T0tLNndWSkxvMWdqVzZMKzcrS29UcXFuaFpzYlpOT1pWOTVZN3pwVWpuS1pPMmZzc2ZFdUNodFpONGtpMFM4CkNyUkVTbVRNdmZzQUtXN1BYVzI1Z08yeEV4ZmpqeStZd3JCMFNKeC9IVDRIVE4xcmI4cWNnWVM0cGJQbHNsaysKam9jS2xYOEJCakc4YVp1bnkrQ3ExQ0pLbHI2Z0s0STUycjBJdXNKTUZLNk1vRjhKYUdmWlZFaS82QnFsbTl6ZApYcHlwemY5ZXVxSTZ4WXIzVnQ4QjVOS2swUTRWN2t1aEN2SmdyT2ZVckptdjlKVURqVFlMcnlpTmZJVmx4eXloCk1xTVRHVE12YlpBWWc5ZElRdnA2WEI4YURKdlJYMVdaUXZRUDhDOUpacjZQcjNoL1U1cWVGWStRcXl1MEErcVYKQlFJREFRQUIKLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==", validate=True))
-              run("genpkey", "-quiet", "-algorithm", "RSA", "-pkeyopt", "rsa_keygen_bits:2048", "-out", str(private))
-              public = run("pkey", "-in", str(private), "-pubout")
-              print("G157_PUBLIC " + base64.b64encode(public).decode(), flush=True)
               envelope = fetch_request()
               material = rsa(base64.b64decode(envelope["key"], validate=True), private, "decrypt")
               if len(material) != 48:
