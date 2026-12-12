@@ -88,6 +88,14 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
           AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-ai-num-literal-04-chromium.test.mjs
+      - name: Experimental candidate physical archive
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-num-literal-05'
+        env:
+          AX_LITERAL05_PHYSICAL_DIR: ${{ runner.temp }}/ax-literal05-physical
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
+          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-ai-num-literal-04-chromium.test.mjs
       - name: Semantic integrity — Verify records
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
@@ -95,6 +103,14 @@ jobs:
       - name: Verify generated entrypoint
         id: verify
         run: test -f dist/index.html
+      - name: Upload verified candidate Desktop archive
+        if: github.event_name == 'pull_request' && github.head_ref == 'test/pmd-ai-num-literal-05'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Art40-native-physical-core020
+          path: ${{ runner.temp }}/ax-literal05-physical/
+          if-no-files-found: error
+          retention-days: 14
       - name: Upload validated main site
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@v4
