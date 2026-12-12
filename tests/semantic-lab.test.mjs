@@ -228,3 +228,15 @@ test('TT-ALIGN-01 actual HTML preserves numbered parents, leaves, root and Eco',
   console.log('TTALIGN01 '+JSON.stringify({profile,parent:cell('aprobará los acuerdos,').getAttribute('style'),terminal:cell('firmados.').getAttribute('style'),plan}));
  }
 });
+
+import {exportSemanticTreeTable} from '../src/lib/semantic-lab-xmind.mjs';
+test('XM-NATIVE-STYLE-02 lab export preserves explicit node style and black sheet background',()=>{
+ const styles=new Map([['0',{'fo:color':'#FFFFFFFF','svg:fill':'#263544FF','fo:font-size':'18'}]]);
+ const core={strToU8:s=>Buffer.from(s),zipSync:entries=>entries};
+ const archive=exportSemanticTreeTable(core,'- **Artículo 157** [role=heading; readable=true; numbering=none]','Artículo 157','test',styles);
+ const [sheet]=JSON.parse(archive['content.json'].toString());
+ assert.equal(sheet.theme.map.properties['svg:fill'],'#000000');
+ assert.deepEqual(sheet.rootTopic.style.properties,styles.get('0'));
+ assert.equal(sheet.rootTopic.title,'Artículo 157');
+ assert.equal(JSON.parse(archive['metadata.json'].toString()).promptVersion,'test');
+});
