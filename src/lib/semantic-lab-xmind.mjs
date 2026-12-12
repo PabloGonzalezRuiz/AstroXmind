@@ -37,7 +37,7 @@ export function previewTopicStyles(preview){
  return styles;
 }
 
-export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map()){
+export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
  const cells=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
@@ -78,7 +78,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
 
  let archive=core.zipSync({
   'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{})})),
+  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
  if(original.length){
@@ -132,14 +132,17 @@ export function installSemanticXMind(root,loadCore){
   const current=revision;
   const selectedTitle=title?.value.trim()||JSON.parse(root.dataset.provenance??'{}').title||'AstroXmind';
   const snapshot=pmd.value;
+  const selectedVersion=pmdVersion?.value;
   busy=true;
   button.disabled=true;
   status.textContent='Preparando el archivo XMind…';
   try{
    const styles=previewTopicStyles(preview);
    const core=await loadCore();
-   if(current!==revision)return;
-   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle,pmdVersion?.value,styles);
+   const digest=await win.crypto.subtle.digest('SHA-256',new TextEncoder().encode(snapshot));
+   const sourceHash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+   if(current!==revision||pmd.value!==snapshot||pmdVersion?.value!==selectedVersion)throw Error('El PMD seleccionado ha cambiado; vuelve a exportar.');
+   const bytes=exportSemanticTreeTable(core,snapshot,selectedTitle,selectedVersion,styles,sourceHash);
    url=win.URL.createObjectURL(new win.Blob([bytes],{type:'application/zip'}));
    link.href=url;
    link.download=(selectedTitle.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_').replace(/[. ]+$/,'').slice(0,160)||'AstroXmind')+'.xmind';
