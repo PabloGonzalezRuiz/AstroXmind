@@ -17,6 +17,7 @@ import {gfm,gfmHtml} from 'micromark-extension-gfm';
 import {treeBreakMarkdown} from '../src/lib/tree-break-markdown.mjs';
 import {buildTreeTableRows,treeReadingSegments} from '../examples/astro-component-lab/src/components/tree-table-model.ts';
 import {createNative,recoverNative} from '../experiments/pmd-ai-consumer-04/native-bridge.mjs';
+import {variants} from '../experiments/xm-native-presentation-01/variants.mjs';
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 const plan=(pmd,source,title)=>JSON.parse(parseHtml(renderLab(pmd,source,{profile:'compact-legislative-root-01',title}).html).querySelector('astro-xmind-tree-table').getAttribute('data-tree-reading-plan'));
@@ -209,6 +210,24 @@ test('PMD-AI-NUM-LITERAL-04 Chromium integration',{timeout:240000},async()=>{
    writeFileSync(join(target,'manifest.json'),JSON.stringify(physical.manifest,null,2)+'\n',{flag:'wx'});
    assert.equal(hash(readFileSync(join(target,'Art40.xmind'))),physical.manifest.archiveSha256);
    console.log('PMDAINUM_LITERAL05_PHYSICAL '+JSON.stringify({revision,archiveSha256:physical.manifest.archiveSha256,archiveBytes:physical.manifest.archiveBytes,manifestSha256:hash(readFileSync(join(target,'manifest.json'))),counts:physical.manifest.counts,diagnostics:physical.manifest.projectionDiagnostics,files:['Art40.xmind','manifest.json']}));
+  }
+  if(process.env.AX_NATIVE_PRESENTATION_DIR){
+   assert.ok(physical);
+   const target=process.env.AX_NATIVE_PRESENTATION_DIR;
+   mkdirSync(target,{recursive:true});
+   const evidence=[];
+   for(const v of variants(physical.bytes,patched,bridgeZip)){
+    const recovered=recoverNative(v.normalized,physical.manifest.context,patched);
+    assert.equal(hash(recovered.compact),physical.manifest.recoveredSha256);
+    assert.deepEqual(recovered.projection.diagnostics,[]);
+    const file='Art40-'+v.id+'.xmind';
+    writeFileSync(join(target,file),v.variant,{flag:'wx'});
+    const result={file,sha256:hash(v.variant),...v.metrics,compactEqual:true};
+    evidence.push(result);
+    console.log('XMNATIVE_PRESENTATION01 '+JSON.stringify(result));
+   }
+   writeFileSync(join(target,'evidence.json'),JSON.stringify(evidence,null,2)+'\n');
+   writeFileSync(join(target,'original-manifest.json'),JSON.stringify(physical.manifest,null,2)+'\n');
   }
   }finally{await chrome?.close();server.kill();}
   }finally{rmSync(patchedDir,{recursive:true,force:true});}
