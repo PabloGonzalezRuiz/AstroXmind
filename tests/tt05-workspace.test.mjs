@@ -226,7 +226,7 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
      label.style.cssText='color:'+fg+';font-family:Roboto;font-size:'+size+';font-weight:700;font-style:normal';
     }
    }
-   const styles=previewTopicStyles(dom.window.document);
+   const styles=previewTopicStyles(dom.window.document.body);
    assert.ok(styles.has(number.dataset.treeKey),name);
    assert.equal(styles.get(descriptor.dataset.treeKey)['fo:font-size'],String(parseInt(size)),name);
    const bytes=exportSemanticTreeTable(core,pmd,'Artículo 901','test',styles,'fixture-hash');
