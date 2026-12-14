@@ -120,3 +120,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Rúbrica v3 y microcalibración dirigida
 
 [Complemento v3](calibration/rubric-v3.md), nueve casos nuevos y [protocolo](calibration/micro-protocol.md). Separar C1/C2/C7/C12 en controles técnicos y juicio, C3 crítico, registro único por defecto. CI Node 24 ejecuta consumidor real y emite evidencia pública MICRO_EVIDENCE por caso. Microcalibración pendiente de evidencia CI y dos revisores independientes, no repetir veinte casos anteriores. No modificar E2-R1 ni otros prompts, motor o pin. Consumidor privado pendiente, no fase 2.
+
+## Microcalibración v3 materializada
+
+124/124 PASS confirmadas en logs de CI 49316973083/job 151749541743; jobs generales correctos y sin publicación. [Registro de entrega](calibration/micro-delivery.md). Nueve evidencias reales recuperadas; dos TXT locales de nueve propuestas, 18 códigos únicos, contrato 05 y rúbricas v1/v3 íntegros, hashes y contenido verificados. Clave privada separada; no publicar paquetes ni correspondencias. Siguiente: dos dictámenes independientes reducidos, congelación antes de revelar y adjudicación dirigida. No repetir pruebas ni veinte casos anteriores. E2-R1 intacta e inactiva, consumidor privado pendiente; no fase 2.
