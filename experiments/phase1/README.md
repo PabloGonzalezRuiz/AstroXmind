@@ -112,3 +112,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## E2-R1 y calibración materializada
 
 113/113 PASS confirmadas en logs de CI 49301723818; CI general correcto, sin publicación. [Revisión R1 y entrega](calibration/E2-R1-delivery.md). E2 original intacto y hash congelado; R1 separado, no acumulativo, sin activación. Dos paquetes de 20 propuestas materializados localmente, 40 códigos únicos y hashes verificados; clave separada privada, no publicada. Dos controles de integridad y ensamblado R1 añadidos a CI. Siguiente: dos dictámenes independientes en lote, congelar, adjudicar con clave y revisar R1 antes de nueva reserva. Consumidor privado pendiente. No fase 2.
+
+## Adjudicación de calibración
+
+115/115 PASS en CI 49302745915, jobs generales success sin publicación. [Adjudicación agregada](calibration/calibration-adjudication.md): 2 PDF congelados, 16 propuestas emparejables, 233/254 acuerdo legible (91,73%), 184/189 excluyendo NV (97,35%). Calibración parcial, no certificada: S06 corte de herencia no detectado por R2, R1 oculto; precisar C1/C2/C7/C12, aportar evidencia técnica y contrato completo, añadir control crítico de literal. Incidencia R2 2/2 y ocultaciones registradas. Sin publicación de dictámenes ni clave. E2-R1 inactiva, consumidor privado pendiente, no fase 2.
