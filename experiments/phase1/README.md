@@ -108,3 +108,7 @@ Logs definitivos anteriores: 84/84 PASS, cero fallos/omitidas/canceladas ([job 1
 ## Auditoría E2 y paquetes de calibración
 
 CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Auditoría de E2](calibration/E2-audit.md) documenta tensiones de unidad/cantidad, padre literal/descriptor y pérdida de ejemplos específicos E1, sin modificar candidato. Generador de dos paquetes de 20 propuestas, códigos independientes y clave separada: `node experiments/phase1/calibration/calibration-packets.mjs DIRECTORIO_NUEVO_EXTERNO`. No publicar clave generada; fixtures públicos, no reserva. Dos sesiones manuales independientes en modo lote reducen intervención; declarar exposición a pares dentro del lote y no confundir con independencia por propuesta. Revisión interevaluador pendiente; no simular. Prueba pública de empaquetado añadida a CI. E2 inactiva, 05/E1 intactos, consumidor privado pendiente. No fase 2.
+
+## E2-R1 y calibración materializada
+
+113/113 PASS confirmadas en logs de CI 49301723818; CI general correcto, sin publicación. [Revisión R1 y entrega](calibration/E2-R1-delivery.md). E2 original intacto y hash congelado; R1 separado, no acumulativo, sin activación. Dos paquetes de 20 propuestas materializados localmente, 40 códigos únicos y hashes verificados; clave separada privada, no publicada. Dos controles de integridad y ensamblado R1 añadidos a CI. Siguiente: dos dictámenes independientes en lote, congelar, adjudicar con clave y revisar R1 antes de nueva reserva. Consumidor privado pendiente. No fase 2.
