@@ -1,0 +1,11 @@
+# XM-ORDINAL-01 / XM-BINDING-01 / XM-IDENTITY-01
+
+Experimental only. Pin 0a9b5ec5; creator candidate 1214f7a3. No production imports. Previous logs 49273797821/151598570425 confirm 30+4+24 PASS, 0 failures/skips/cancellations.
+
+ORDINAL: accept standalone positive Spanish ordinal digits followed by dot and º/ª; preserve exact Unicode. Reject degree sign, missing dot, zero, leading zero, trailing punctuation/text. Legacy markers unchanged. Test actual TreeTable projection/reading and both unchanged creators' expected rejection. This is diagnosis and proposed grammar, not native ordinal support. Future core change must align writer, reader, structural detection and restoration and physically validate Desktop/Android.
+
+BINDING: derive ordered cells independently using existing semanticLabRows and HTML label extraction; compare supplied ID, parent, exact projected title, effective numbering, descriptive flag, count/order and PMD bytes before creator invocation. SHA-256 of PMD and ordered semantic projection are separate. Styles, local authored flags, rich emphasis, legal source fidelity and authentication are outside this prototype. The creator still trusts the caller if bypassed. Test actual candidate archives for ten public positive cases and reject five field mutations, reorder and stale source.
+
+IDENTITY: persistent external map scoped to document ID and exact PMD hash; random sheet/node IDs allocated once, serialized and reused for identical snapshot. Refuse changed hash/document or invalid map instead of guessing by position/title. Not a durable registry yet; no migration across changed snapshots, no copy/paste semantics, no authentication, no physical save/reopen guarantee. Test two actual creations with same map, new identity, changed source/document, corrupt map. Map belongs outside generative prompt and must be persisted atomically in future integration. The position key is a locator only within exact snapshot.
+
+Reproduce with Node 24, same pinned and candidate builds as native-create.test.mjs. Run native-contract.test.mjs using XMIND_MD_TS_CHECKOUT and AX_CREATOR. 26 tests planned (6 ordinal, 16 binding, 4 identity). No private input. No approval or phase 2.

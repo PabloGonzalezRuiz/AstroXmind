@@ -66,6 +66,7 @@ jobs:
           printf '%s\n' 'export {createNativeTreeTable} from "./src/adapters/xmind/native-treetable-create.ts";' > "$candidate/public-entry.ts"
           node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-public-creator.mjs"
           XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-create.test.mjs
+          XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-contract.test.mjs
       - name: Type and content checks
         if: steps.scope.outputs.docs != 'true'
         id: check
