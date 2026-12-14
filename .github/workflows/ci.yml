@@ -43,6 +43,20 @@ jobs:
         if: steps.scope.outputs.docs != 'true'
         id: install
         run: npm ci --no-audit --no-fund
+      - name: PMD-AI-03B public synthetic consumer and pinned round-trip
+        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -euo pipefail
+          node --test experiments/phase1/calibration/scope-static.test.mjs experiments/phase1/calibration/scope-consumer.test.mjs
+          pin=$(node --input-type=module -e 'import {tt05CoreCommit} from "./src/lib/tt05-core-pin.mjs"; console.log(tt05CoreCommit)')
+          test "$pin" = 0a9b5ec5e495a1da5f8539da6e59ff9823c359be
+          core="$RUNNER_TEMP/pmd-public-core"
+          git init -q "$core"
+          git -C "$core" fetch --depth=1 https://github.com/PabloGonzalezRuiz/xmind-md-ts.git "$pin"
+          git -C "$core" checkout --detach FETCH_HEAD
+          test "$(git -C "$core" rev-parse HEAD)" = "$pin"
+          (cd "$core" && npm ci --ignore-scripts --no-audit --no-fund && npm run build)
+          XMIND_MD_TS_CHECKOUT="$core" node --test experiments/phase1/calibration/native-bound.test.mjs
       - name: Type and content checks
         if: steps.scope.outputs.docs != 'true'
         id: check
