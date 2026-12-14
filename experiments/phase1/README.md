@@ -71,3 +71,7 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 | 03B.7 Nueva reserva inédita | 03B.6 | Pendiente; protocolo acreditado antes de afirmar generalización. |
 
 [Informe comparativo 03B.4–5](reserve/03B-comparison.md). No activa fase 2 ni modifica la hoja de ruta de producción. No usar estos casos como reserva inédita una vez evaluados.
+
+## Continuidad 03B.6A–B · calibración preliminar
+
+[Rúbrica v1](calibration/rubric.md) · [Especificación E2 no activa](calibration/E2-spec.md) · [Ejecutor privado](calibration/run-private.mjs). Diagnóstico DNS de GitHub y npm fallido, Node local 22.16.0, dependencias ausentes. 03B.3 sigue bloqueada; ejecutar en checkout autorizado con Node 24, npm ci --ignore-scripts y custodia extraída fuera del repositorio. Desde raíz: `node experiments/phase1/calibration/run-private.mjs DIRECTORIO_PRIVADO INFORME_PRIVADO_NUEVO.json`. Ejecutar `node --test experiments/phase1/calibration/rubric.test.mjs` para helpers. 12/12 fixtures de helpers ejecutados en V8 aislado; archivo Node y consumidor real no ejecutados. 03B.6A especificación preliminar, calibración entre revisores pendiente; 03B.6B diseño condicionado, no activar. 03B.7 bloqueada. Sin cambios a prompts ni fase 2.

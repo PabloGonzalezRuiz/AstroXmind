@@ -39,3 +39,7 @@ Tras congelar todas las devoluciones, el operador asigna cuatro códigos aleator
 
 ## Cierre y siguiente acción
 [Comparación exploratoria 03B.4–5](03B-comparison.md). Cuatro PDF congelados y matriz previa al desvelado guardada en custodia privada. Dos etiquetas ocultas, divergencia en literal exacto por criterio de reconstrucción, ninguna mejora diferencial demostrada de 05-E1. Pendiente 03B.3 consumidor real y calibración de rúbrica antes de refinamiento. No modificar prompt, pin, motor o producción, no fusionar, publicar originales ni iniciar fase 2. Reversión: retirar el material documental experimental conservando la evidencia privada.
+
+## Continuidad de calibración
+
+Intentos git ls-remote y npm view fallaron por DNS. Node 22.16.0, sin dependencias requeridas ni cache detectada. No transferir evidencia a CI. Se añade ejecutor privado para Node 24 (no ejecutado), rúbrica calibrada propuesta, helpers y 12 fixtures comprobados en V8; no confundir con ejecución Node/TreeTable. [Hoja de ruta](../README.md#continuidad-03b6ab--calibración-preliminar). Especificación E2 condicionada, no prompt activo; motor y round-trip pendientes. No nuevos dictámenes.
