@@ -67,6 +67,10 @@ jobs:
           node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-public-creator.mjs"
           XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-create.test.mjs
           XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-contract.test.mjs
+          node experiments/phase1/calibration/patch-ordinal.mjs "$core" "$candidate"
+          (cd "$core" && npm run build)
+          node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-ordinal-creator.mjs"
+          XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-ordinal-creator.mjs" node --test experiments/phase1/calibration/native-revision.test.mjs
       - name: Type and content checks
         if: steps.scope.outputs.docs != 'true'
         id: check
