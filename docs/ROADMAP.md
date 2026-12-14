@@ -8,7 +8,7 @@
 
 | Fase | Estado | Evidencia y pendiente |
 |---|---|---|
-| 0 · Consolidación | Cerrada con publicación de etiqueta aplazada | [#221](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/221) y [#222](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/222). STABLE-01 a 15 verificados. STABLE-16 cerrado por decisión del titular con una excepción documentada. Publicar y verificar la etiqueta anotada astroxmind-stable-00 sobre 33b41d8 queda aplazado sin bloquear la fase 1. |
+| 0 · Consolidación | Cerrada | [#221](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/221) y [#222](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/222). STABLE-01 a 15 verificados. STABLE-16 verificado. [Etiqueta anotada astroxmind-stable-00](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/astroxmind-stable-00) publicada sobre 33b41d8. |
 | 0.5 · Rendimiento | Publicada | [#223](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/223), [CI](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243168922), [Wiki](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243476100) y [Pages](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243476209) correctos. FAST, STANDARD y FULL disponibles. |
 
 El [registro de fase 0](stability/task-registry.json) conserva el detalle STABLE. El [cierre definitivo de la campaña documental](stability/close-00.md) amplía el [informe inicial](stability/final-report.md). El [histórico](03-roadmap.md) conserva las decisiones anteriores.

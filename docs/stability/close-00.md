@@ -46,3 +46,7 @@ En Work leer los [puntos de control](blocks-00.json) y verificar main, el result
 Fase 0 cerrada por decisión del titular con publicación de etiqueta aplazada. La [PR #222](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/222) se integró en `33b41d871afbeed199a2dd8117cf8eb0c1b5b07a` con [CI](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49239970053), [Wiki](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49240271199) y [Pages](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49240271246) correctos. Las 336 sumas verificadas en la recuperación corresponden a esa revisión.
 
 La consulta remota no devolvió la etiqueta. El objeto anotado local `astroxmind-stable-00` es `05570c37e0fe6376b76e889a69ed76d4c413aa1c`. Conservar el bundle homónimo. Al reanudar con autorización, verificar objeto y destino, publicar sólo esa referencia sin forzar y comprobar ambos SHA remotos. Detenerse ante cualquier discrepancia. Esta excepción no bloquea PMD-AI-01.
+
+### Publicación completada · 14 de diciembre de 2026
+
+El titular autorizó reanudar la publicación. La [ejecución 49245878037](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49245878037) publicó la etiqueta original sin forzar. Una segunda consulta con `git ls-remote origin 'refs/tags/astroxmind-stable-00*'` confirmó el objeto anotado `05570c37e0fe6376b76e889a69ed76d4c413aa1c` y el destino `33b41d871afbeed199a2dd8117cf8eb0c1b5b07a`. Queda resuelto el aplazamiento anterior. El workflow puntual se retiró de la rama operativa sin modificar main.

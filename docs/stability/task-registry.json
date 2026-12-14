@@ -201,11 +201,11 @@
     "dependencias": [
       "STABLE-15"
     ],
-    "estado": "Cerrado con publicación de etiqueta aplazada",
+    "estado": "Verificado",
     "evidencia": "close-00.md",
     "autonomia": "Depende del acceso Git",
     "coste": "Medio",
-    "aceptacion": "Fusión, CI, Wiki, Pages, recuperación. Por decisión del titular se aplaza la publicación y verificación de la etiqueta anotada remota"
+    "aceptacion": "Fusión, CI, Wiki, Pages, recuperación y etiqueta anotada remota"
   },
   {
     "id": "RES-1",
