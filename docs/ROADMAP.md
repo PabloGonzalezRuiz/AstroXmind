@@ -1,17 +1,42 @@
-**Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](stability/close-00.md) · [Registro 01–16](stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
+# AstroXmind · Hoja de ruta
 
-# Hoja de ruta · AstroXmind
+**14 de diciembre de 2026** · Base verificada [7f0b321](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/7f0b321725f3d5c0db362ab13f2207ee83d3eaa5).
 
-El [registro de tareas](stability/task-registry.json) es la fuente única del estado de esta campaña. P0 identifica el alcance aprobado. P2 identifica propuestas aplazadas. Costes relativos, sin estimación de cuota.
+**Próxima entrega propuesta · PMD-AI-01.** Cotejar los seis documentos de SEM-PROMPT-05 con sus originales y elaborar un inventario de diferencias. La fase 1 sigue sin iniciar. La etiqueta de la fase 0 es independiente de esta auditoría.
 
-| Bloque | Secuencia | Evidencia |
+## Punto de partida
+
+| Fase | Estado | Evidencia y pendiente |
 |---|---|---|
-| A | 01 inventario → 02 ramas → 03 auditoría | [Base](stability/baseline.md) |
-| B | 04 instrucciones → 05 plan | [Continuidad](09-continuation.md) |
-| C | 06 pruebas → 07 recuperación | [Cierre](stability/final-report.md) |
+| 0 · Consolidación | Integrada y publicada, cierre formal pendiente | [#221](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/221) y [#222](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/222). STABLE-01 a 15 verificados. STABLE-16 pendiente de publicar y comprobar la etiqueta anotada astroxmind-stable-00 sobre 33b41d8 cuando se autorice reanudarla. |
+| 0.5 · Rendimiento | Publicada | [#223](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/223), [CI](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243168922), [Wiki](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243476100) y [Pages](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49243476209) correctos. FAST, STANDARD y FULL disponibles. |
 
-Para reanudar, leer el último checkpoint y verificar los SHA antes de repetir acciones. Actualizar estado y evidencia juntos. Verificado exige cumplir la aceptación descrita. Si hay un bloqueo, registrar la causa y seguir con tareas independientes.
+El [registro de fase 0](stability/task-registry.json) conserva el detalle STABLE. El [cierre definitivo de la campaña documental](stability/close-00.md) amplía el [informe inicial](stability/final-report.md). El [histórico](03-roadmap.md) conserva las decisiones anteriores.
 
-## Fuera de la campaña
+### Seguimiento sin abrir una campaña nueva
 
-Orden propuesto para futuras decisiones según el [histórico](03-roadmap.md) y el alcance actual. Primero PMD-AI y la evaluación independiente del motor compartido. Después compatibilidad física y conservación de identificadores. Sólo con ambas líneas validadas plantear reconstrucción legislativa, experiencia de estudio y temario TAI. Ninguna de estas líneas se activa aquí.
+- Medir en las próximas PR reales el tiempo hasta la integración y el despliegue, los aciertos de caché y el coste de restauración. Entre #222 y #223 Wiki pasó de 92 a 13 s y CI de 98 a 101 s. Se eliminó una compilación redundante. La espera total aún no muestra una mejora sostenida. [Mediciones y reversión](performance.md).
+- Consultar el [catálogo de rescate](stability/rescue-00.md) al tocar cada módulo. Evaluar los nueve scripts y las dependencias con varias versiones antes de retirar nada. Mantener la generación del artículo 56, los índices y las pruebas agrupadas por familias.
+
+## 1 · PMD-AI — prioridad funcional
+
+| Entrega | Trabajo | Criterio de cierre |
+|---|---|---|
+| PMD-AI-01 | Identificar originales, versiones, rutas, orden y hashes SHA-256 de los seis documentos. Comparar con [05](semantic-prompt-05.md), [03](semantic-prompt.md) y la petición que construye el laboratorio. | Matriz por documento con diferencias literales, reglas afectadas y procedencia. Una fuente ausente queda sin verificar. No sustituir contratos ni generar propuestas durante el cotejo. |
+| PMD-AI-02 | Reconciliar cabecera temática, descriptores, numeración estructural y enumerativa, saltos, comas, conjunciones y lectura Eco. Separar defectos del consumidor de problemas del prompt. | Reglas versionadas con ejemplos positivos y negativos. Verificar jerarquía, identidad y literalidad exacta por separado del cotejo con espacios normalizados. |
+| PMD-AI-03 | Evaluar manualmente en ChatGPT con [protocolo ciego](semantic-blind-regression.md) y [MET-01](met-01-ingenieria-experimental.md). Usar 13, 40 y 159 como desarrollo y reservar casos inéditos. | Congelar cada propuesta antes del cotejo, registrar fallos y demostrar generalización sin regresiones críticas. Sin proveedores externos ni lotes. |
+| PMD-AI-04 | Vincular agente, versión, hash de fuente y hash PMD a cada revisión. | Impedir aprobar una propuesta obsoleta. Mantener la aprobación individual y preservar revisiones anteriores. |
+
+## 2–6 · Secuencia propuesta
+
+| Fase | Dependencia | Resultado verificable |
+|---|---|---|
+| 2 · Motor XMind compartido | Referencia [#215](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/215) y pruebas [#216](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/216). Evaluación técnica independiente de 1. | Revisar [#217](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/217), aún borrador. Demostrar equivalencia desde PMD hasta archivo en tres perfiles, incluidos IDs, estilos, numeración, recursos y restauración. Mantener el pin 0a9b5ec5 mientras se evalúa el candidato 9a64de8a. |
+| 3 · Compatibilidad nativa | Candidato verificable de 2 | Abrir, editar, guardar, reabrir, copiar nodos entre documentos y reimportar en Desktop y Android. Comparar IDs, extensiones y estilos por plataforma. Registrar resultados físicos antes de decidir el cambio de pin. |
+| 4 · Constitución | 1 validada y 2–3 aceptadas | Inventariar 169 artículos y disposiciones. Probar 13, 40, 69, 76, 149, 157, 159 y 169. Priorizar cabeceras antiguas de varias celdas. Exigir fuente BOE íntegra, elaboración personal preservada, reversibilidad y revisión individual antes de ampliar. |
+| 5 · Experiencia de estudio | Tablas piloto estables para la regresión integrada | Resolver Eco en iPad, teclado pendiente y pantalla completa en iPhone. Comprobar navegación y persistencia. Repetir en TCL sólo lo afectado. |
+| 6 · Circuito TAI | Flujo de estudio y fuentes validados | Completar TAI.LBR.2025 desde pregunta hasta temario, legislación, estudio y retorno a XMind. Integrar estadísticas y seguimiento tras validar el piloto. |
+
+## Reanudación
+
+Seguir [continuidad](09-continuation.md) y ejecutar `npm run dev:status`. Registrar el estado de cada entrega con su SHA, evidencia, bloqueos y próxima acción. Las fases propuestas requieren un encargo de ejecución. Se mantienen aplazadas las llamadas a proveedores externos, la fusión de #217 y la regeneración masiva.
