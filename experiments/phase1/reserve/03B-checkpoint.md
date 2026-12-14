@@ -91,3 +91,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Microcalibración v3 adjudicada
 
 97/99 acuerdo total, 71/71 sustantivo; C4 NA/PASS en dos ítems; tres pérdidas críticas y contador indebido detectados por ambos. Alcance M08 crítico para ambos, mayor en adjudicación conservadora salvo cambio inequívoco de significado. Cierre dirigido con reservas, no certificación universal. E2-R1 congelada como snapshot experimental sin promoción; lanzamiento de nueva reserva pendiente de protocolo/custodia y revisión del bloqueo privado 03B.3. No fase 2.
+
+## Nueva reserva 03B congelada
+
+[Registro previo](new-reserve-freeze.md). Cuatro fuentes inéditas sintéticas, tres brazos, doce solicitudes individuales congeladas en custodia local (0/12 generaciones). E2-R1 y rúbricas intactas. Node 24 localizado en Playwright; 03B.3 privado sigue bloqueado por checkout/dependencias/DNS, custodia anterior 4/4 verificada. No publicar fuentes, solicitudes ni clave; no simular generaciones. Una repetición no estima variabilidad. No iniciar fase 2.
