@@ -1,0 +1,15 @@
+# Hoja de ruta · AstroXmind
+
+El [registro de tareas](stability/task-registry.json) es la fuente única del estado de esta campaña. P0 identifica el alcance aprobado. P2 identifica propuestas aplazadas. Costes relativos, sin estimación de cuota.
+
+| Bloque | Secuencia | Evidencia |
+|---|---|---|
+| A | 01 inventario → 02 ramas → 03 auditoría | [Base](stability/baseline.md) |
+| B | 04 instrucciones → 05 plan | [Continuidad](09-continuation.md) |
+| C | 06 pruebas → 07 recuperación | [Cierre](stability/final-report.md) |
+
+Para reanudar, leer el último checkpoint y verificar los SHA antes de repetir acciones. Actualizar estado y evidencia juntos. Verificado exige cumplir la aceptación descrita. Si hay un bloqueo, registrar la causa y seguir con tareas independientes.
+
+## Fuera de la campaña
+
+Orden propuesto para futuras decisiones según el [histórico](03-roadmap.md) y el alcance actual. Primero PMD-AI y la evaluación independiente del motor compartido. Después compatibilidad física y conservación de identificadores. Sólo con ambas líneas validadas plantear reconstrucción legislativa, experiencia de estudio y temario TAI. Ninguna de estas líneas se activa aquí.

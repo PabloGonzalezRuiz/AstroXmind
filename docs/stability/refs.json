@@ -1,0 +1,3931 @@
+{
+  "base": "77929bdab7f26b9761a01fbe32de143b195b9dab",
+  "ramas": {
+    "automation/ci-run-index": {
+      "sha": "764ce0fda85a18e58c102fcf0bb05d0e8c4119cd",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "4ba2fcc7a1d5c0598bf697678a4acd37707caa3c",
+      "adelanto": 716,
+      "retraso": 1246,
+      "diferencias": [
+        "audit/latest-run.json",
+        "ci/latest-run.json",
+        "security/latest-run.json"
+      ]
+    },
+    "backup/2026-11-14-wiki-funcional": {
+      "sha": "a4ea18658aa90323c5a2f83116d6130229b8cd96",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "a4ea18658aa90323c5a2f83116d6130229b8cd96",
+      "adelanto": 0,
+      "retraso": 1258,
+      "diferencias": []
+    },
+    "codex/sem-lab-versiones-prompt": {
+      "sha": "dfaa957bc49d437cc2b59e9b4c5c3c4223b14eee",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "065efed279a6719d23e0fb77c5b9e2203bdfe2d7",
+      "adelanto": 4,
+      "retraso": 37,
+      "diferencias": [
+        "src/lib/semantic-lab-xmind.mjs",
+        "src/pages/sem-lab.astro"
+      ]
+    },
+    "content/apuntes-republica-guerra-civil": {
+      "sha": "683add0fa032a3badba6eca579f7f314a8338ac6",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "683add0fa032a3badba6eca579f7f314a8338ac6",
+      "adelanto": 0,
+      "retraso": 733,
+      "diferencias": []
+    },
+    "content/aurora-apuntes-lengua": {
+      "sha": "ac3e01875468ac53ad3c343fa94de920da4d8294",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "749fcf492c311259a3774e56cb30917e5f28f918",
+      "adelanto": 1,
+      "retraso": 106,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx",
+        "src/examples/aurora-narrativa.mjs"
+      ]
+    },
+    "content/aurora-lengua-original": {
+      "sha": "4487c751f32e438c5b0aa25a0c3f9d5c1dea722f",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "3291a3ba46487de6d75fa46888529fe31b5ce0b6",
+      "adelanto": 1,
+      "retraso": 105,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/aurora-lengua-paginas-12-17": {
+      "sha": "3924ce9ecca9904ef59b95d2637c9aeb2cdc5a74",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "ee42bf98bcbde2954eed79910e5720f8d836a0e2",
+      "adelanto": 2,
+      "retraso": 101,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/aurora-lengua-paginas-18-23": {
+      "sha": "71d90ce63299eb69a55017da4dc46e36e897e214",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d40445f1967d82406f10155317cfbcc62be54b69",
+      "adelanto": 3,
+      "retraso": 100,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/aurora-lengua-texto": {
+      "sha": "a9b1faf625261b5090288f20058c036e86fb4978",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "45b121de227f32858665a01972c59332ad610ee4",
+      "adelanto": 1,
+      "retraso": 104,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/aurora-revision-lengua-3-11": {
+      "sha": "4a9520a31cfdf9a8cd71e9a5a4c32637c6c53c88",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "933a805808768155d5d42b9502d0100e3b88f410",
+      "adelanto": 1,
+      "retraso": 102,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/aurora-titulos-pagina-5": {
+      "sha": "ea0afaac2d7cf54032b4a7d50cff09b2ec45c54b",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b2df6361c00d97ac2e624b63df64a9402a0d349a",
+      "adelanto": 2,
+      "retraso": 103,
+      "diferencias": [
+        "src/content/docs/aurora/apuntes-lengua.mdx"
+      ]
+    },
+    "content/historia-transcripcion-literal": {
+      "sha": "4fb7993a50fa3a1a19eafc37685a0089caefc192",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4fb7993a50fa3a1a19eafc37685a0089caefc192",
+      "adelanto": 0,
+      "retraso": 731,
+      "diferencias": []
+    },
+    "content/tai-practicos-fusion": {
+      "sha": "12e627990a08a7dc5bfd4a52bd1275ce0ba053ac",
+      "pr": 2,
+      "estado": "Revisar",
+      "baseComun": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+      "adelanto": 21,
+      "retraso": 1202,
+      "diferencias": [
+        "astro.config.mjs",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/09-continuation.md",
+        "docs/audits/2026-11-15-iphone-private-site.md",
+        "docs/audits/2026-11-15-practicos-fusion.md",
+        "docs/practicos-sources.json",
+        "package.json",
+        "scripts/generate-app-assets.mjs",
+        "src/content/docs/index.mdx",
+        "src/content/docs/iphone.md",
+        "src/content/docs/practicos/cuaderno.md",
+        "src/content/docs/practicos/fuentes.md",
+        "src/content/docs/practicos/index.md",
+        "src/content/docs/practicos/soluciones.md"
+      ]
+    },
+    "demo/matrix-format-levels": {
+      "sha": "548e66f1c6297bd5de7f9edbf734c8fb919b2b72",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "1c9e35dac4677e54b9562d5792279047b2fe971f",
+      "adelanto": 1,
+      "retraso": 616,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "navigation-ids.json",
+        "src/components/examples/MatrixLevels.astro",
+        "src/content/docs/componentes/matrix.mdx",
+        "src/content/docs/index.mdx",
+        "tests/navigation-rendered.test.mjs"
+      ]
+    },
+    "demo/tree-table-showcase-20261115": {
+      "sha": "67aaf75bd8525e72f045f56d8408ab5e8369a834",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+      "adelanto": 5,
+      "retraso": 1202,
+      "diferencias": [
+        "astro.config.mjs",
+        "src/content/docs/demo-tablas/arbol-horizontal.mdx",
+        "src/content/docs/demo-tablas/arbol-vertical.mdx",
+        "src/content/docs/demo-tablas/comparativa.mdx",
+        "src/content/docs/demo-tablas/index.mdx"
+      ]
+    },
+    "docs/architecture-clean-install-20261117": {
+      "sha": "e0e3d620896ae7b91010a7d113e420bd9b2f3bac",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e0e3d620896ae7b91010a7d113e420bd9b2f3bac",
+      "adelanto": 0,
+      "retraso": 1098,
+      "diferencias": []
+    },
+    "docs/architecture-locations-20261115": {
+      "sha": "813456e715985c57be75e74e49c12ef38039627f",
+      "pr": 4,
+      "estado": "Documental",
+      "baseComun": "9651f247c6da1f44632fa44d3dfd46cc916a00e1",
+      "adelanto": 6,
+      "retraso": 1201,
+      "diferencias": [
+        "README.md",
+        "astro.config.mjs",
+        "docs/architecture-locations.md",
+        "src/content/docs/ubicaciones.mdx"
+      ]
+    },
+    "docs/ast-035-astro-editing-survey": {
+      "sha": "40f2fdb6192d4e0021dbd3f7e2c8fab5f5d13cd0",
+      "pr": 10,
+      "estado": "Documental",
+      "baseComun": "9b7bfb8f804f90cbcaf17e9bacb0171aaf03eb34",
+      "adelanto": 1,
+      "retraso": 1065,
+      "diferencias": [
+        "docs/26-astro-editing-patterns.md"
+      ]
+    },
+    "docs/audit-20261208-operational": {
+      "sha": "110f2f9d553b9dc0ba5efe4f25965914e3ad7bd4",
+      "pr": 140,
+      "estado": "Documental",
+      "baseComun": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+      "adelanto": 1,
+      "retraso": 253,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/45-observabilidad.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "docs/audits/2026-12-08-integral-checkpoint.md"
+      ]
+    },
+    "docs/auditoria-procesado-20261123": {
+      "sha": "53bffdff573269f32d01adba72216a39f51ede78",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "53bffdff573269f32d01adba72216a39f51ede78",
+      "adelanto": 0,
+      "retraso": 970,
+      "diferencias": []
+    },
+    "docs/aurora-lengua-paginas-192-202-210": {
+      "sha": "dd25f5a20c7d9356e74c5895335b2c9a3c2473ae",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "dd25f5a20c7d9356e74c5895335b2c9a3c2473ae",
+      "adelanto": 0,
+      "retraso": 3,
+      "diferencias": []
+    },
+    "docs/aurora-resumenes-manuscritos": {
+      "sha": "755367c1f6a1b8e1393aafa483c92197eed33a2f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "755367c1f6a1b8e1393aafa483c92197eed33a2f",
+      "adelanto": 0,
+      "retraso": 1,
+      "diferencias": []
+    },
+    "docs/chain-01-continuation": {
+      "sha": "6b4f2e2ccadcc9a6fec1275bb87fa68bae1f7820",
+      "pr": 109,
+      "estado": "Documental",
+      "baseComun": "96f12c0127a4dbfdd744542ba497f9a50a553920",
+      "adelanto": 3,
+      "retraso": 330,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/09-continuation.md"
+      ]
+    },
+    "docs/ci-lite-prod-01": {
+      "sha": "eb318c63b76b2f51aeb870447824af4cc7d4bb8e",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "c13a2dd738043c0d3ae453c728aa205a40f6d96d",
+      "adelanto": 1,
+      "retraso": 251,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md"
+      ]
+    },
+    "docs/development-audit-20261117": {
+      "sha": "b88ee8cd2491dbc9728e9e3aba1f01acd0c055fe",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "b88ee8cd2491dbc9728e9e3aba1f01acd0c055fe",
+      "adelanto": 0,
+      "retraso": 1109,
+      "diferencias": []
+    },
+    "docs/eco-aurora-05-hito": {
+      "sha": "5978f961dde3853b389d77aba22525f133838384",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "c1c6a17eda25ffa3163247431b62f4707a356dd1",
+      "adelanto": 2,
+      "retraso": 708,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/39-lectura-resaltada-piper.md"
+      ]
+    },
+    "docs/estudio-tai": {
+      "sha": "0bd92171e1bda8b27ae962d5d456c213313e77e3",
+      "pr": 11,
+      "estado": "Documental",
+      "baseComun": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+      "adelanto": 28,
+      "retraso": 1005,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/estudio/00-prompt-maestro.md",
+        "docs/estudio/01-hoja-de-ruta.md",
+        "docs/estudio/02-estado.md",
+        "docs/estudio/03-ingesta.md",
+        "docs/estudio/README.md",
+        "estudio/convocatorias/README.md",
+        "estudio/entrada/convocatorias/README.md",
+        "estudio/revision/README.md",
+        "estudio/scripts/ingesta_convocatoria.py",
+        "navigation-ids.json",
+        "package-lock.json",
+        "package.json",
+        "src/components/estudio/GestorConvocatorias.astro",
+        "src/content/docs/estudio/convocatorias.mdx",
+        "src/content/docs/index.mdx",
+        "src/lib/convocatorias.mjs"
+      ]
+    },
+    "docs/gpt-oss-research-2026-12-10": {
+      "sha": "a574c49a0a509cf94d9ac8132112a8963a8e8886",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "986317b01eb9b261f2c684faac5772c46a43404d",
+      "adelanto": 1,
+      "retraso": 79,
+      "diferencias": [
+        "docs/ai-semantic-protocol-research.md"
+      ]
+    },
+    "docs/hybrid-edit-01": {
+      "sha": "79bb04eeebd0dd4ac872c7c5205847d42edf3a4f",
+      "pr": 196,
+      "estado": "Documental",
+      "baseComun": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "adelanto": 4,
+      "retraso": 47,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/hybrid-edit-01.md"
+      ]
+    },
+    "docs/leg-approval-01d-checkpoint": {
+      "sha": "a2d0979d58b7626b130b71bc7fc4dad8ac1f31a0",
+      "pr": 172,
+      "estado": "Documental",
+      "baseComun": "749fcf492c311259a3774e56cb30917e5f28f918",
+      "adelanto": 5,
+      "retraso": 106,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md"
+      ]
+    },
+    "docs/met-01-ingenieria-experimental": {
+      "sha": "deca87cc350a1d257d8e4a8962d4fea079c9cea8",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "deca87cc350a1d257d8e4a8962d4fea079c9cea8",
+      "adelanto": 0,
+      "retraso": 53,
+      "diferencias": []
+    },
+    "docs/milestone-frame-20261122": {
+      "sha": "deac5c038ed0d51dc70b03df469752f924892510",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+      "adelanto": 1,
+      "retraso": 1005,
+      "diferencias": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "README.md",
+        "docs/00-master-prompt.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/06-issues-and-risks.md",
+        "docs/07-test-and-audit.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/18-development-history.md",
+        "docs/29-frame-ejemplo.md",
+        "docs/30-milestone-20261122.md",
+        "docs/README.md"
+      ]
+    },
+    "docs/mobile-acceptance": {
+      "sha": "c35cc9b5227439f71d36bb6e162b1ab7a7b39868",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "1cffbdd7e9b7d09a67a6004d7b72616f4ed04de3",
+      "adelanto": 1,
+      "retraso": 1073,
+      "diferencias": [
+        "docs/03-roadmap.md"
+      ]
+    },
+    "docs/nav-06-acceptance": {
+      "sha": "bf3554c96fb000a94206d4b57cd4d4c261b6951d",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "bf3554c96fb000a94206d4b57cd4d4c261b6951d",
+      "adelanto": 0,
+      "retraso": 1081,
+      "diferencias": []
+    },
+    "docs/nav-08-acceptance": {
+      "sha": "4497801fce5bcf921b4501ea8d3d1442b309418c",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "d460de121b15dbed385a50eebef4cc99c0d26acf",
+      "adelanto": 1,
+      "retraso": 1075,
+      "diferencias": [
+        "docs/03-roadmap.md",
+        "docs/05-task-register.md",
+        "docs/audits/2026-11-18-nav08-handoff.md"
+      ]
+    },
+    "docs/navigation-phase-20261117": {
+      "sha": "3b14131712df66b917bcb58a41e3e4744b3488e3",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3b14131712df66b917bcb58a41e3e4744b3488e3",
+      "adelanto": 0,
+      "retraso": 1103,
+      "diferencias": []
+    },
+    "docs/pmd-ai-01": {
+      "sha": "10f3aa499e7602effd293b11d76ddbe67a4a428a",
+      "pr": 189,
+      "estado": "Documental",
+      "baseComun": "f810688964d387abb587821a528394cae900edf7",
+      "adelanto": 61,
+      "retraso": 57,
+      "diferencias": [
+        ".github/workflows/pmd-blind-prepare.yml",
+        ".github/workflows/pmd-knowledge-pack.yml",
+        ".github/workflows/pmd-knowledge-v11.yml",
+        ".github/workflows/pmd-trial-evaluation.yml",
+        "AGENTS.md",
+        "README.md",
+        "ai/semantic/v1.1/examples.md",
+        "ai/semantic/v1.1/pack.mjs",
+        "ai/semantic/v1.1/pack.test.mjs",
+        "ai/semantic/v1.1/segmentation.md",
+        "ai/semantic/v1/README.md",
+        "ai/semantic/v1/catalog.json",
+        "ai/semantic/v1/examples.md",
+        "ai/semantic/v1/input.schema.json",
+        "ai/semantic/v1/manifest.json",
+        "ai/semantic/v1/output.schema.json",
+        "ai/semantic/v1/pack.mjs",
+        "ai/semantic/v1/pack.test.mjs",
+        "ai/semantic/v1/validation.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/audits/2026-12-10-pmd-ai-checkpoint.md",
+        "docs/pmd-ai-protocol.md",
+        "docs/pmd-contract-manifest.json",
+        "docs/pmd-treetable-implemented.md",
+        "docs/semantic-prompt.md",
+        "experiments/semantic-blind/art13-v001/response-gemini.pmd",
+        "experiments/semantic-blind/art13-v001/response.pmd",
+        "experiments/semantic-blind/art13-v001/source.txt",
+        "experiments/semantic-blind/art159-v002/response-b.pmd",
+        "experiments/semantic-blind/art159-v002/response.pmd",
+        "experiments/semantic-blind/art159-v002/source.txt",
+        "package.json",
+        "scripts/pmd-contract-check.mjs",
+        "scripts/semantic-blind-manual.mjs",
+        "tests/pmd-contract.test.mjs"
+      ]
+    },
+    "docs/procesamiento-temario": {
+      "sha": "316b487cfe6620044d79a4c77e966cb1422344e5",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+      "adelanto": 3,
+      "retraso": 1005,
+      "diferencias": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "README.md",
+        "docs/00-master-prompt.md",
+        "docs/01-project-vision.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/06-issues-and-risks.md",
+        "docs/07-test-and-audit.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/18-development-history.md",
+        "docs/29-frame-ejemplo.md",
+        "docs/30-milestone-20261122.md",
+        "docs/ProcesamientoTemario/01-modelo-y-arquitectura.md",
+        "docs/ProcesamientoTemario/02-metricas-y-generacion.md",
+        "docs/ProcesamientoTemario/03-hoja-de-ruta.md",
+        "docs/ProcesamientoTemario/04-prompt-continuidad.md",
+        "docs/ProcesamientoTemario/05-cierre-20261122.md",
+        "docs/ProcesamientoTemario/AstroXmind-Arquitectura-Maestra.md",
+        "docs/ProcesamientoTemario/AstroXmind-Catalogo-INAP-TAI.md",
+        "docs/ProcesamientoTemario/AstroXmind-Perfiles-Evaluacion-TAI.md",
+        "docs/ProcesamientoTemario/README.md",
+        "docs/ProcesamientoTemario/VinculacionPreguntasRespuesta.md",
+        "docs/README.md"
+      ]
+    },
+    "docs/reconcile-state-20261116": {
+      "sha": "9b89526641a3faa014ad74d8585447eb02abcbb1",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "6aff07e65b8cbd8e89f56a2f9a39d04f5a0af372",
+      "adelanto": 1,
+      "retraso": 1114,
+      "diferencias": [
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "README.md",
+        "docs/00-master-prompt.md",
+        "docs/01-project-vision.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/06-issues-and-risks.md",
+        "docs/07-test-and-audit.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/10-declarative-language-architecture.md",
+        "docs/10-manual-reconstruccion.md",
+        "docs/11-xmind-json-defaults.md",
+        "docs/12-markxmind-compatibility.md"
+      ]
+    },
+    "docs/sem-blind-regression-01": {
+      "sha": "766f8535f35433734634a2e53b5d3c30642cae03",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "766f8535f35433734634a2e53b5d3c30642cae03",
+      "adelanto": 0,
+      "retraso": 70,
+      "diferencias": []
+    },
+    "docs/state-audit-20261118": {
+      "sha": "877180b261d723bae8bf3d535921969dfdb4f946",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "877180b261d723bae8bf3d535921969dfdb4f946",
+      "adelanto": 0,
+      "retraso": 1094,
+      "diferencias": []
+    },
+    "docs/treetable-syntax-audit": {
+      "sha": "a12154c2e86465b3bded8affa80919c5094312e4",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "a12154c2e86465b3bded8affa80919c5094312e4",
+      "adelanto": 0,
+      "retraso": 1067,
+      "diferencias": []
+    },
+    "docs/wiki-editing-research-2026-11-18": {
+      "sha": "ee93c66b80af1400698dab0230280fa01930ca45",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "d87deba886e1c61a6ce18d915c89e0fb79cc511f",
+      "adelanto": 1,
+      "retraso": 1066,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/25-wiki-editing-proposal.md",
+        "docs/README.md"
+      ]
+    },
+    "docs/wiki-editing-roadmap-20261117": {
+      "sha": "f7b3aba4dc4deb544391e538b7684f890373a599",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "f3e2259d76ff62c2949b29a01292cd988b4b3e99",
+      "adelanto": 5,
+      "retraso": 1095,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md"
+      ]
+    },
+    "docs/wiki-editor-roadmap": {
+      "sha": "ff1042766d6e5d5591e86faceb760f45238e71bd",
+      "pr": null,
+      "estado": "Documental",
+      "baseComun": "a12154c2e86465b3bded8affa80919c5094312e4",
+      "adelanto": 14,
+      "retraso": 1067,
+      "diferencias": [
+        ".github/workflows/dependency-audit.yml",
+        "AGENTS.md",
+        "README.md",
+        "docs/00-master-prompt.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/09-continuation.md",
+        "docs/25-wiki-editing-proposal.md",
+        "docs/README.md",
+        "scripts/audit_dependencies.py"
+      ]
+    },
+    "editor/drafts": {
+      "sha": "63001b396c3e1ee21ca7303f26e3e774f721c5da",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "9b7bfb8f804f90cbcaf17e9bacb0171aaf03eb34",
+      "adelanto": 3,
+      "retraso": 1065,
+      "diferencias": [
+        "editor-drafts/preview.md"
+      ]
+    },
+    "experiment/xm-native-black-background": {
+      "sha": "d586279a796def962d19bcc3e07c84ac834c31a0",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d586279a796def962d19bcc3e07c84ac834c31a0",
+      "adelanto": 0,
+      "retraso": 27,
+      "diferencias": []
+    },
+    "feat/canonical-document-reader": {
+      "sha": "7e1d7d88137a1a89bd9748bd33954ac0a22505b2",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "603f019011fe47991776a2183f4bbae98a9c292f",
+      "adelanto": 1,
+      "retraso": 92,
+      "diferencias": [
+        "docs/semantic-source-contract.md"
+      ]
+    },
+    "feat/device-tcl-01": {
+      "sha": "6be897a51de844d305b0798b95e05ee9c5842c1c",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "bdc5de8529e3ebb75665c8ff8d776a4a00f461d8",
+      "adelanto": 1,
+      "retraso": 309,
+      "diferencias": [
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/46-tt065-aceptacion-fisica.md",
+        "tests/component-catalog.test.mjs",
+        "tests/layout-chromium.test.mjs"
+      ]
+    },
+    "feat/eco-rhythm-01": {
+      "sha": "404e37bc8aafbb19d1d743f3d54285d0f881eb14",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "fa7c0ecbeab3510457f2a00d508994481683640f",
+      "adelanto": 34,
+      "retraso": 323,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/09-continuation.md",
+        "examples/astro-component-lab/src/components/eco-reading.mjs",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "scripts/obs-gate.mjs",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feat/laboratorio-visual-159": {
+      "sha": "2cd4132431fa399e2c1362ff35ff85d4f40a8257",
+      "pr": 186,
+      "estado": "Revisar",
+      "baseComun": "986317b01eb9b261f2c684faac5772c46a43404d",
+      "adelanto": 3,
+      "retraso": 79,
+      "diferencias": [
+        ".github/workflows/laboratorio-159.yml",
+        "docs/observability/evidence/laboratorio-159.json",
+        "prompts/legislacion-treetable/piloto-159/prompt-ciego.md",
+        "prompts/legislacion-treetable/piloto-159/reglas.md",
+        "scripts/laboratorio-159-ciego.mjs",
+        "scripts/laboratorio-159.mjs",
+        "src/examples/tree-table/articulo-159-visual.mdx",
+        "src/pages/laboratorio-159.astro",
+        "tests/laboratorio-159.test.mjs"
+      ]
+    },
+    "feat/leg-approval-01": {
+      "sha": "1aab90818159bf5e40dfdf1498f72b42da2f4e7e",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "1aab90818159bf5e40dfdf1498f72b42da2f4e7e",
+      "adelanto": 0,
+      "retraso": 107,
+      "diferencias": []
+    },
+    "feat/leg-mirror-01": {
+      "sha": "73d4b68ebd77f4e61dae71b1985d3f9ec1bbb644",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "73d4b68ebd77f4e61dae71b1985d3f9ec1bbb644",
+      "adelanto": 0,
+      "retraso": 124,
+      "diferencias": []
+    },
+    "feat/leg-mirror-03": {
+      "sha": "48e9dc073a5ac99665c0e62c2de603ff725e60da",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "48e9dc073a5ac99665c0e62c2de603ff725e60da",
+      "adelanto": 0,
+      "retraso": 115,
+      "diferencias": []
+    },
+    "feat/legislative-prompt-catalog": {
+      "sha": "e0267b763a9cc4b176df3e1a1df6e0c52eb31994",
+      "pr": 185,
+      "estado": "Revisar",
+      "baseComun": "986317b01eb9b261f2c684faac5772c46a43404d",
+      "adelanto": 1,
+      "retraso": 79,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/observability/evidence/sem-prompt-catalog.json",
+        "docs/semantic-prompt.md",
+        "prompts/README.md",
+        "prompts/legislacion-treetable/v1/README.md",
+        "prompts/legislacion-treetable/v1/prompt.md",
+        "scripts/semantic-agent.mjs",
+        "src/pages/sem-review.astro",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "feat/page-mode-01": {
+      "sha": "d04b2d0dee1c1e065ed88edf76d5fa0e0acde55a",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "29da1d8dc218480b763a2fa7225d977e6080f470",
+      "adelanto": 17,
+      "retraso": 324,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "examples/astro-component-lab/src/components/page-mode.mjs",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "src/components/WikiEditor.astro",
+        "src/lib/wiki-editor-mdx.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "feat/sem-agent-01": {
+      "sha": "866c948b0ba0897383e25af5528d2d4c46e421e7",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "866c948b0ba0897383e25af5528d2d4c46e421e7",
+      "adelanto": 0,
+      "retraso": 146,
+      "diferencias": []
+    },
+    "feat/sem-agent-interactive": {
+      "sha": "c071afbdde302d161005da2e658939d621d3c831",
+      "pr": 168,
+      "estado": "Revisar",
+      "baseComun": "88c0f0aa090de2ab4478a0050ef53c557e45696e",
+      "adelanto": 1,
+      "retraso": 143,
+      "diferencias": [
+        "src/lib/semantic-agent-ui.mjs",
+        "src/lib/semantic-agent.mjs",
+        "src/pages/sem-review.astro"
+      ]
+    },
+    "feat/sem-det-01": {
+      "sha": "2f37b37f6d2c63451a9e6b71489c689419a44b19",
+      "pr": 169,
+      "estado": "Revisar",
+      "baseComun": "2904fde1ebbcec5802937a2518402f8526813484",
+      "adelanto": 11,
+      "retraso": 89,
+      "diferencias": [
+        "docs/audits/2026-12-09-sem-det-cycle-01.md",
+        "docs/audits/2026-12-09-sem-det-cycle-03.md",
+        "docs/audits/2026-12-09-sem-det-cycle-05.md",
+        "docs/audits/2026-12-09-sem-det-cycle-06.md",
+        "docs/audits/2026-12-09-sem-det-cycle-07.md",
+        "docs/semantic-deterministic.md",
+        "docs/semantic-document-roadmap.md",
+        "package.json",
+        "scripts/semantic-deterministic-audit.mjs",
+        "scripts/semantic-xmind-align.py",
+        "src/lib/semantic-deterministic-metrics.mjs",
+        "src/lib/semantic-deterministic.mjs",
+        "tests/semantic-deterministic-metrics.test.mjs",
+        "tests/semantic-deterministic.test.mjs",
+        "tests/semantic-xmind-align-test.py"
+      ]
+    },
+    "feat/sem-lab-copy-xmind": {
+      "sha": "2858317b9f1cc8c1c492aa596477be0287a143a6",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "2858317b9f1cc8c1c492aa596477be0287a143a6",
+      "adelanto": 0,
+      "retraso": 38,
+      "diferencias": []
+    },
+    "feat/sem-source-01-art76": {
+      "sha": "f296f93507fcf5b416ab6840613f0fe991064cb6",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a1e09a0a022e4f00710adc9254a13b3639e82e07",
+      "adelanto": 2,
+      "retraso": 95,
+      "diferencias": [
+        "docs/48-formateo-semantico-legislacion.md",
+        "docs/semantic-source-contract.md",
+        "scripts/semantic-canonical-source.mjs",
+        "tests/semantic-persist.test.mjs"
+      ]
+    },
+    "feat/semantic-document-lab": {
+      "sha": "8c2c718aa4b1a333952608cc2ff883ef9512d396",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "dec8e5bc1b68e0222b50d4b56c8f65cf9aa0460e",
+      "adelanto": 1,
+      "retraso": 86,
+      "diferencias": [
+        "docs/semantic-source-contract.md"
+      ]
+    },
+    "feat/tt-header-02-art56": {
+      "sha": "e79cb9badd54e00c6360dd1b05ac6574ee609b71",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a78c127d6aa6e44ae5d1587af973bb20e6b1371f",
+      "adelanto": 11,
+      "retraso": 320,
+      "diferencias": [
+        "navigation-ids.json",
+        "package.json",
+        "scripts/prepare-tt05-core.mjs",
+        "scripts/tt-native-create.mjs",
+        "src/content/docs/fuentes/piloto-articulo-056.mdx",
+        "tests/component-catalog.test.mjs",
+        "tests/tt05-workspace.test.mjs"
+      ]
+    },
+    "feature/anotaciones-historia": {
+      "sha": "1df5fad2fcf820c91a800a9f92fb0f82e5dcefea",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "1df5fad2fcf820c91a800a9f92fb0f82e5dcefea",
+      "adelanto": 0,
+      "retraso": 729,
+      "diferencias": []
+    },
+    "feature/ast-003-release-hardening": {
+      "sha": "6edd7a3ce0a4360a399e482bef842e4a1e6f9710",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "640747c1b9c49ba3ce7aa75946b2bd7b41da3982",
+      "adelanto": 8,
+      "retraso": 1254,
+      "diferencias": [
+        ".github/workflows/ast-003-lockfile.yml",
+        ".github/workflows/wiki-ci.yml",
+        ".github/workflows/wiki-pages.yml",
+        "docs/03-roadmap.md",
+        "docs/07-test-and-audit.md",
+        "package-lock.json"
+      ]
+    },
+    "feature/ast-012-markdown-regression-tests": {
+      "sha": "51c9b694dd16edc758d9ed39e810330817005039",
+      "pr": 5,
+      "estado": "Revisar",
+      "baseComun": "f6fda9f743d038ab7ee08ee0b71ad65c790c34db",
+      "adelanto": 3,
+      "retraso": 1124,
+      "diferencias": [
+        ".github/workflows/wiki-ci.yml",
+        "package.json",
+        "tests/remark-semantic.test.mjs"
+      ]
+    },
+    "feature/ast-017-level-classes": {
+      "sha": "28dd01bf5c30439accdc25dceb89d1079a43eaaf",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "7bf4535eed87f379f3a356425ef951868bc717ad",
+      "adelanto": 8,
+      "retraso": 1119,
+      "diferencias": [
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/09-continuation.md",
+        "docs/10-declarative-language-architecture.md",
+        "scripts/remark-semantic.mjs",
+        "src/content/docs/demo-tablas/galeria-remark-directive.md"
+      ]
+    },
+    "feature/ast-020-mdx-source-access": {
+      "sha": "419171462a4b456b651ce669aa72b6eddc53c8cf",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "5dd5273c03ed8efd10155420f44a04f8a254d67f",
+      "adelanto": 18,
+      "retraso": 1117,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/wiki-ci.yml",
+        ".github/workflows/wiki-pages.yml",
+        "README.md",
+        "astro.config.mjs",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/09-continuation.md",
+        "docs/10-declarative-language-architecture.md",
+        "examples/astro-component-lab/README.md",
+        "examples/astro-component-lab/src/components/TreeTable.astro",
+        "examples/astro-component-lab/src/pages/index.mdx",
+        "package.json",
+        "src/content/docs/clases-astro.mdx",
+        "src/content/docs/componentes/tree-table.mdx",
+        "src/content/docs/index.mdx",
+        "src/content/docs/laboratorio-componentes.md"
+      ]
+    },
+    "feature/ast-021-tree-fold-state": {
+      "sha": "e7bfb8e7f41ec5637c685e62698eb12b7ab1b658",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e7bfb8e7f41ec5637c685e62698eb12b7ab1b658",
+      "adelanto": 0,
+      "retraso": 1110,
+      "diferencias": []
+    },
+    "feature/ast-022-bracket-numbering": {
+      "sha": "9eef3047ad863cf8b6c17ea4b35cf8e8c80b44df",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "92eb104a0baec17ac1600fc344d95137d772d474",
+      "adelanto": 2,
+      "retraso": 1115,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/09-continuation.md",
+        "docs/10-declarative-language-architecture.md",
+        "examples/astro-component-lab/README.md",
+        "examples/astro-component-lab/src/components/TreeTable.astro",
+        "examples/astro-component-lab/src/pages/index.mdx",
+        "src/content/docs/clases-astro.mdx",
+        "src/content/docs/componentes/tree-table.mdx",
+        "src/content/docs/laboratorio-componentes.md"
+      ]
+    },
+    "feature/ast-025-inherited-collapse": {
+      "sha": "1a80d4c51b078dcb1aab7fd8f722f4e2eba58245",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "1a80d4c51b078dcb1aab7fd8f722f4e2eba58245",
+      "adelanto": 0,
+      "retraso": 1111,
+      "diferencias": []
+    },
+    "feature/ast-028-folded-compact-toggle": {
+      "sha": "a6bd5810a4b61e4c75b4b0531ebe85da6cedbc13",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "a6bd5810a4b61e4c75b4b0531ebe85da6cedbc13",
+      "adelanto": 0,
+      "retraso": 1108,
+      "diferencias": []
+    },
+    "feature/ast-030-example-tabs": {
+      "sha": "428c62cee3a004d3e838a095234f246b96381a58",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "428c62cee3a004d3e838a095234f246b96381a58",
+      "adelanto": 0,
+      "retraso": 1107,
+      "diferencias": []
+    },
+    "feature/ast-032-table-fullscreen": {
+      "sha": "4823eccb4d8da807b8deb7d28bf0efa06c7828ec",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4823eccb4d8da807b8deb7d28bf0efa06c7828ec",
+      "adelanto": 0,
+      "retraso": 1105,
+      "diferencias": []
+    },
+    "feature/aurora-biblioteca": {
+      "sha": "3a4c1925252a222c7a94947e7153a30299613794",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3a4c1925252a222c7a94947e7153a30299613794",
+      "adelanto": 0,
+      "retraso": 716,
+      "diferencias": []
+    },
+    "feature/aurora-bucle-sidebar": {
+      "sha": "8030bf18da2f2cd170643afd57aac05b7ac7dbd8",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "8030bf18da2f2cd170643afd57aac05b7ac7dbd8",
+      "adelanto": 0,
+      "retraso": 714,
+      "diferencias": []
+    },
+    "feature/aurora-flashcards": {
+      "sha": "19095207819cc61f615848a08a84a216460a92b7",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b047f30e909954cc484a43217252ca3dbb74b05f",
+      "adelanto": 6,
+      "retraso": 699,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/AuroraFlashcards.astro",
+        "src/components/navigation/MarkdownContent.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "feature/aurora-quiz": {
+      "sha": "ef329488588a1b364353cd844949300a8ed857f9",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b1244d3c95023d4b07a7552606e9d100eb136a09",
+      "adelanto": 8,
+      "retraso": 701,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "navigation-ids.json",
+        "src/components/navigation/AuroraQuiz.astro",
+        "src/components/navigation/MarkdownContent.astro",
+        "src/content/docs/aurora/preguntas-online.md",
+        "src/data/aurora/republica-quiz.json",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "feature/call-01": {
+      "sha": "6c214c9770602120191e62d1c922cacdbe5982df",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6c214c9770602120191e62d1c922cacdbe5982df",
+      "adelanto": 0,
+      "retraso": 989,
+      "diferencias": []
+    },
+    "feature/call-01-identidad": {
+      "sha": "f6d2f511a5ae5a1100e1db016e282e46e2f74009",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f6d2f511a5ae5a1100e1db016e282e46e2f74009",
+      "adelanto": 0,
+      "retraso": 988,
+      "diferencias": []
+    },
+    "feature/call-05-editor-programa": {
+      "sha": "58a2b56ca24e526c636afe9a22a80b0efa6cb5a8",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "58a2b56ca24e526c636afe9a22a80b0efa6cb5a8",
+      "adelanto": 0,
+      "retraso": 946,
+      "diferencias": []
+    },
+    "feature/call-05-programa-aceptado": {
+      "sha": "d294eae2d3b2d32006a7bbd59da65cf1ba4bb52b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d294eae2d3b2d32006a7bbd59da65cf1ba4bb52b",
+      "adelanto": 0,
+      "retraso": 756,
+      "diferencias": []
+    },
+    "feature/circuito-tcl-01": {
+      "sha": "14769b7093dd433dea8595fe66eb6899b32aa368",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "14769b7093dd433dea8595fe66eb6899b32aa368",
+      "adelanto": 0,
+      "retraso": 262,
+      "diferencias": []
+    },
+    "feature/device-tcl-02": {
+      "sha": "62edb15e9114495ac800a66eb4d35c372427d93c",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "62edb15e9114495ac800a66eb4d35c372427d93c",
+      "adelanto": 0,
+      "retraso": 292,
+      "diferencias": []
+    },
+    "feature/eco-aurora-03": {
+      "sha": "f8e83001ad1814ab057e9ff5566c84ea66467b74",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f8e83001ad1814ab057e9ff5566c84ea66467b74",
+      "adelanto": 0,
+      "retraso": 712,
+      "diferencias": []
+    },
+    "feature/eco-sleep-timer": {
+      "sha": "dfef9647719ac672f3c38fb889d7efe6999ab11e",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "6cd86cc2a199faf00c3e369638b3be5330218b91",
+      "adelanto": 4,
+      "retraso": 705,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "feature/ed-01-editor-contract": {
+      "sha": "6ec4bfed9a9222a83d2ef0dcac3ba3ae2f323fe4",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6ec4bfed9a9222a83d2ef0dcac3ba3ae2f323fe4",
+      "adelanto": 0,
+      "retraso": 915,
+      "diferencias": []
+    },
+    "feature/ed-04a-identidad": {
+      "sha": "4d36def1344882f681324e0057df931c29b4853e",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4d36def1344882f681324e0057df931c29b4853e",
+      "adelanto": 0,
+      "retraso": 888,
+      "diferencias": []
+    },
+    "feature/ed-04b-persistencia": {
+      "sha": "75d4fbd0278e9f31cd15afcbc8f15ffa5e7d1fa9",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "75d4fbd0278e9f31cd15afcbc8f15ffa5e7d1fa9",
+      "adelanto": 0,
+      "retraso": 864,
+      "diferencias": []
+    },
+    "feature/ed-04c-integracion": {
+      "sha": "cd13eab6925428ca12e382fae8412f94d1b2a787",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "cd13eab6925428ca12e382fae8412f94d1b2a787",
+      "adelanto": 0,
+      "retraso": 815,
+      "diferencias": []
+    },
+    "feature/ed-05-aceptacion": {
+      "sha": "ff8fed7f2c731949977fb4aa0e957f41786c540a",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ff8fed7f2c731949977fb4aa0e957f41786c540a",
+      "adelanto": 0,
+      "retraso": 804,
+      "diferencias": []
+    },
+    "feature/ed03-paneles-v2": {
+      "sha": "27a3c9af57b23f483756572b5b2af79a6ecfe479",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "085069bc918aa12c02c2be9634641e22a27f8023",
+      "adelanto": 1,
+      "retraso": 914,
+      "diferencias": [
+        "AGENTS.md",
+        "docs/37-ed03-v2.md",
+        "docs/README.md",
+        "package.json",
+        "src/lib/editor-v2.mjs",
+        "src/pages/editor-programa-v2.astro",
+        "src/pages/editor-programa.astro",
+        "tests/editor-v2.test.mjs"
+      ]
+    },
+    "feature/est-01-control-estudio": {
+      "sha": "831be55f1bb1bab7a02ae5cb9db20d9a94e908c3",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a7b71ed0d264aacaa2457d5c4d02893515ff0ba5",
+      "adelanto": 2,
+      "retraso": 654,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "package.json",
+        "src/lib/oposiciones.mjs",
+        "src/pages/control-estudio.astro"
+      ]
+    },
+    "feature/frame-ejemplo": {
+      "sha": "d5ceb2269927c1c3e110b1f03ea4bf9da4c65638",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d5ceb2269927c1c3e110b1f03ea4bf9da4c65638",
+      "adelanto": 0,
+      "retraso": 1008,
+      "diferencias": []
+    },
+    "feature/guias-sangria-editor": {
+      "sha": "6dd9c80c11224870e155acdb5d6d6c08b35e276b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6dd9c80c11224870e155acdb5d6d6c08b35e276b",
+      "adelanto": 0,
+      "retraso": 762,
+      "diferencias": []
+    },
+    "feature/idx-01-almacen": {
+      "sha": "9453ec2d9c0ff802071291da990c1dd214eec822",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9453ec2d9c0ff802071291da990c1dd214eec822",
+      "adelanto": 0,
+      "retraso": 798,
+      "diferencias": []
+    },
+    "feature/idx-01-cache": {
+      "sha": "837341eb5d6e693fd11bda69faf2a11213abefb5",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "837341eb5d6e693fd11bda69faf2a11213abefb5",
+      "adelanto": 0,
+      "retraso": 777,
+      "diferencias": []
+    },
+    "feature/idx-01-inicializar": {
+      "sha": "c338701429bec8eb5c6d38b837b702c53eb5d046",
+      "pr": 24,
+      "estado": "Revisar",
+      "baseComun": "eff928cfac59b3222e5fafd8651b3a15aee395d0",
+      "adelanto": 4,
+      "retraso": 776,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/lib/oposiciones.mjs",
+        "src/pages/laboratorio-indice.astro",
+        "tests/oposiciones.test.mjs"
+      ]
+    },
+    "feature/idx-01-laboratorio": {
+      "sha": "5a99ccdab8106ff5aa55d283a4dd3dd1f7aa9f46",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5a99ccdab8106ff5aa55d283a4dd3dd1f7aa9f46",
+      "adelanto": 0,
+      "retraso": 791,
+      "diferencias": []
+    },
+    "feature/lectura-completa-piper": {
+      "sha": "3524de7140eb8948a2b61dddfe7b546f44c86b17",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3524de7140eb8948a2b61dddfe7b546f44c86b17",
+      "adelanto": 0,
+      "retraso": 718,
+      "diferencias": []
+    },
+    "feature/lectura-resaltada-piper": {
+      "sha": "e8572c028d6755ed1694a3ba5547bce30d690bb7",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e8572c028d6755ed1694a3ba5547bce30d690bb7",
+      "adelanto": 0,
+      "retraso": 723,
+      "diferencias": []
+    },
+    "feature/maintenance-audit": {
+      "sha": "1fc1bc7eae3a1d595cfd6302873d0697db75c0a1",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a12154c2e86465b3bded8affa80919c5094312e4",
+      "adelanto": 1,
+      "retraso": 1067,
+      "diferencias": [
+        ".github/workflows/dependency-audit.yml",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "scripts/audit_dependencies.py"
+      ]
+    },
+    "feature/matrix-02a": {
+      "sha": "6791da04af371c00b97221bb316ca87476024a34",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "636a3a5b7e975fcfa82ed3f5aea6c0a287325b86",
+      "adelanto": 1,
+      "retraso": 596,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "navigation-ids.json",
+        "src/components/Matrix.astro",
+        "src/content/docs/componentes/matrix.mdx",
+        "src/examples/matrix-format-rules.mjs",
+        "src/lib/matrix-view.mjs",
+        "tests/navigation-rendered.test.mjs"
+      ]
+    },
+    "feature/matrix-02a-regression": {
+      "sha": "2e1182b670d31492a14bb18334a49389f2e5ea4a",
+      "pr": 74,
+      "estado": "Revisar",
+      "baseComun": "7c521797def554f234133bfb3ce4e7ff0baa1d7c",
+      "adelanto": 2,
+      "retraso": 593,
+      "diferencias": [
+        "package.json",
+        "tests/matrix-view.test.mjs"
+      ]
+    },
+    "feature/mdx-tree-table": {
+      "sha": "47e0acb2da9a380ef2f3a3ebd0b693580d4eb09c",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "7bf4535eed87f379f3a356425ef951868bc717ad",
+      "adelanto": 36,
+      "retraso": 1119,
+      "diferencias": [
+        "AGENTS.md",
+        "README.md",
+        "astro.config.mjs",
+        "docs/00-master-prompt.md",
+        "docs/01-project-vision.md",
+        "docs/02-architecture.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/05-task-register.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/10-declarative-language-architecture.md",
+        "docs/adr/ADR-002-native-mdx-tree-table.md",
+        "examples/astro-component-lab/README.md",
+        "examples/astro-component-lab/src/components/TreeTable.astro",
+        "examples/astro-component-lab/src/pages/index.mdx",
+        "package-lock.json",
+        "package.json",
+        "src/content/docs/demo-tablas/tabla-arbol-mdx.mdx",
+        "src/content/docs/laboratorio-componentes.md"
+      ]
+    },
+    "feature/myst-real-parser": {
+      "sha": "a213adeafaf09a2ec5e2565516181897638ec7f1",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a891a172931866ca3cdc776e132a69ea21815254",
+      "adelanto": 4,
+      "retraso": 1180,
+      "diferencias": [
+        "package.json",
+        "scripts/render-myst.mjs",
+        "src/content/docs/index.mdx",
+        "src/myst/demo.myst"
+      ]
+    },
+    "feature/nav-01-document-tree": {
+      "sha": "2cdba361920b58a5002faa063e46660f22ff36ef",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "2cdba361920b58a5002faa063e46660f22ff36ef",
+      "adelanto": 0,
+      "retraso": 1099,
+      "diferencias": []
+    },
+    "feature/nav-04": {
+      "sha": "9db1d1d245a3d34e87907cc97c8711d4d483363d",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9db1d1d245a3d34e87907cc97c8711d4d483363d",
+      "adelanto": 0,
+      "retraso": 1089,
+      "diferencias": []
+    },
+    "feature/nav-05": {
+      "sha": "7ad0fe823a2082c6070a7a98a0461bed32e81764",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "7ad0fe823a2082c6070a7a98a0461bed32e81764",
+      "adelanto": 0,
+      "retraso": 1086,
+      "diferencias": []
+    },
+    "feature/nav-06": {
+      "sha": "c09788a4f18905f74d3b04116d81348e6baa704d",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "c09788a4f18905f74d3b04116d81348e6baa704d",
+      "adelanto": 0,
+      "retraso": 1083,
+      "diferencias": []
+    },
+    "feature/nav-07": {
+      "sha": "35b386d375813988d460dbedb807393e27487b53",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "35b386d375813988d460dbedb807393e27487b53",
+      "adelanto": 0,
+      "retraso": 1079,
+      "diferencias": []
+    },
+    "feature/nav-08": {
+      "sha": "e0b6bf1ff51130f98f79e80e835c2b90917b792b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e0b6bf1ff51130f98f79e80e835c2b90917b792b",
+      "adelanto": 0,
+      "retraso": 1076,
+      "diferencias": []
+    },
+    "feature/navigation-order-created-20261117": {
+      "sha": "f9272968aaff825baf969d6673fb6c328799074d",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f9272968aaff825baf969d6673fb6c328799074d",
+      "adelanto": 0,
+      "retraso": 1096,
+      "diferencias": []
+    },
+    "feature/pmd-tree-table-preview": {
+      "sha": "24ec1febf0cbe4bc4c953abb6b4b1fb344df1962",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+      "adelanto": 85,
+      "retraso": 1202,
+      "diferencias": [
+        ".github/workflows/ast-003-5-license-evidence.yml",
+        ".github/workflows/ast-003-6-navigation.yml",
+        ".github/workflows/security-upgrade-candidate.yml",
+        ".github/workflows/stable-candidate-acceptance.yml",
+        "LICENSE",
+        "astro.config.mjs",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/05-task-register.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/audits/2026-11-14-ast-003-5-license-review.md",
+        "docs/audits/2026-11-14-ast-003-6-navigation.md",
+        "docs/audits/2026-11-14-pre-merge-final-review.md",
+        "docs/audits/2026-11-15-deep-audit-roadmap.md",
+        "docs/audits/2026-11-15-third-party-license-matrix.md",
+        "docs/audits/ast-003-5-upgrade-candidate.md",
+        "package-lock.json",
+        "package.json",
+        "public/404/index.html",
+        "public/favicon.svg",
+        "scripts/check_navigation.py",
+        "scripts/license_distribution_evidence.py",
+        "scripts/test_check_navigation.py",
+        "src/content/docs/examenes-oficiales/index.md",
+        "src/content/docs/index.mdx",
+        "src/content/docs/practicos-tai/index.md"
+      ]
+    },
+    "feature/private-01": {
+      "sha": "f6c536e64b07701ae464ac9db4f62391ad0f40f3",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f6c536e64b07701ae464ac9db4f62391ad0f40f3",
+      "adelanto": 0,
+      "retraso": 992,
+      "diferencias": []
+    },
+    "feature/prog-01-contrato-programa": {
+      "sha": "2b20a047015d69fffae1df994fa4202b757fc306",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "2b20a047015d69fffae1df994fa4202b757fc306",
+      "adelanto": 0,
+      "retraso": 949,
+      "diferencias": []
+    },
+    "feature/prog-02-generacion-programa": {
+      "sha": "0ed06670b2aec8c423669484b73a104a07b64f4f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "0ed06670b2aec8c423669484b73a104a07b64f4f",
+      "adelanto": 0,
+      "retraso": 948,
+      "diferencias": []
+    },
+    "feature/prog-02-vista-wiki": {
+      "sha": "35d328441f9948df726693936545a83a5ef85b12",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "35d328441f9948df726693936545a83a5ef85b12",
+      "adelanto": 0,
+      "retraso": 947,
+      "diferencias": []
+    },
+    "feature/robustness-lab": {
+      "sha": "1cffbdd7e9b7d09a67a6004d7b72616f4ed04de3",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "1cffbdd7e9b7d09a67a6004d7b72616f4ed04de3",
+      "adelanto": 0,
+      "retraso": 1073,
+      "diferencias": []
+    },
+    "feature/sem-batch-catalog-02": {
+      "sha": "4f955189d52f0bd1039ef8eed92cf0b798879634",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "59b0a063bb26ba98acabda4d6587f69883a918bc",
+      "adelanto": 3,
+      "retraso": 249,
+      "diferencias": [
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "tests/semantic-objects.test.mjs"
+      ]
+    },
+    "feature/sem-batch-plan-01": {
+      "sha": "e007c1432f0d5b430d0325cf232543a827768eed",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "c9d4fc67b313a998fc426a085d7b6b0f5b90aa93",
+      "adelanto": 1,
+      "retraso": 250,
+      "diferencias": [
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "src/lib/semantic-batch-plan.mjs",
+        "tests/semantic-objects.test.mjs"
+      ]
+    },
+    "feature/sem-batch-review-01": {
+      "sha": "fd9cf7973c09f087b2e17e8f5935119a6bdd24cd",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "36e35ab7fc9656ec6d69b1b10c0a51b7aee18474",
+      "adelanto": 2,
+      "retraso": 246,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "src/lib/semantic-batch-review.mjs",
+        "src/pages/sem-review.astro",
+        "tests/fixtures/semantic-art70-proposal.json",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "feature/sem-batch-ui-01": {
+      "sha": "6b1b778741690dc406a75a00b1eb90a19bfd82ac",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "0daa70211e22edb9be797fab561f871606d04785",
+      "adelanto": 5,
+      "retraso": 248,
+      "diferencias": [
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "src/pages/sem-batch.astro"
+      ]
+    },
+    "feature/sem-blind-03": {
+      "sha": "991f7c5436df43f1d6c32143b2127b950421cabb",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "991f7c5436df43f1d6c32143b2127b950421cabb",
+      "adelanto": 0,
+      "retraso": 58,
+      "diferencias": []
+    },
+    "feature/sem-engine-identity-01": {
+      "sha": "e069b1926e8e0a4af11f2ec5d6a2cfc97a1aad3e",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "80f1142f1e0dcc9a1768def802a9f9a56a574b97",
+      "adelanto": 2,
+      "retraso": 247,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/pages/sem-batch.astro"
+      ]
+    },
+    "feature/sem-lab-01": {
+      "sha": "5369148bd00b4dd1d168b29de445c4439f9bbbe6",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5369148bd00b4dd1d168b29de445c4439f9bbbe6",
+      "adelanto": 0,
+      "retraso": 260,
+      "diferencias": []
+    },
+    "feature/sem-persist-01": {
+      "sha": "8a966096d4ac72ffb160735a9c2432382dd63774",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "8a966096d4ac72ffb160735a9c2432382dd63774",
+      "adelanto": 0,
+      "retraso": 256,
+      "diferencias": []
+    },
+    "feature/sem-review-catalog-01": {
+      "sha": "62ca2ab854203135e07bbeecf605942b7cd3399a",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a4abd4ca5d6c1df6a27864d3725ee1ccfe669e8a",
+      "adelanto": 1,
+      "retraso": 243,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "scripts/semantic-review-sources.mjs",
+        "src/pages/sem-review.astro",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "feature/source-nav-constitucion": {
+      "sha": "8e3355c4b2bbeb87c1677a09ebc1a456b54e7788",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "8e3355c4b2bbeb87c1677a09ebc1a456b54e7788",
+      "adelanto": 0,
+      "retraso": 559,
+      "diferencias": []
+    },
+    "feature/source-nav-labels": {
+      "sha": "f1193d61cb84d76462a5886aea999811a58243ce",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f1193d61cb84d76462a5886aea999811a58243ce",
+      "adelanto": 0,
+      "retraso": 558,
+      "diferencias": []
+    },
+    "feature/source-nav-mobile-tree": {
+      "sha": "6b0ef2a1cdbb8ef0d49b4728f7b326ed625c6c57",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6b0ef2a1cdbb8ef0d49b4728f7b326ed625c6c57",
+      "adelanto": 0,
+      "retraso": 554,
+      "diferencias": []
+    },
+    "feature/source-nav-reading-position": {
+      "sha": "8ce8590a3d91519ef06a500ffc9ea0231fffe0c6",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "8ce8590a3d91519ef06a500ffc9ea0231fffe0c6",
+      "adelanto": 0,
+      "retraso": 556,
+      "diferencias": []
+    },
+    "feature/source-nav-reading-priority": {
+      "sha": "49ea05c0759ceb4531cb1ba3f0c44e77a0fd9169",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "49ea05c0759ceb4531cb1ba3f0c44e77a0fd9169",
+      "adelanto": 0,
+      "retraso": 555,
+      "diferencias": []
+    },
+    "feature/source-nav-semantic-ids": {
+      "sha": "24479e595dba9ac61982ee7f7a306a3d7e22afc0",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "24479e595dba9ac61982ee7f7a306a3d7e22afc0",
+      "adelanto": 0,
+      "retraso": 557,
+      "diferencias": []
+    },
+    "feature/source-study-clean-view": {
+      "sha": "7b03ec06ee1537886f72f14e909948c4491871fb",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "7b03ec06ee1537886f72f14e909948c4491871fb",
+      "adelanto": 0,
+      "retraso": 553,
+      "diferencias": []
+    },
+    "feature/struct-02-directorio-reversible": {
+      "sha": "31d01f8c22fa83893da764f5e053882012f812d0",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "287df27ac272aecfc67f3d431d7535c1f7d7fa4e",
+      "adelanto": 6,
+      "retraso": 569,
+      "diferencias": [
+        "scripts/struct02/question-pilot.py",
+        "scripts/struct02/struct-markers.mjs",
+        "scripts/struct02/struct-markers.test.mjs",
+        "scripts/struct02/struct-package.py",
+        "scripts/struct02/struct-runner.mjs",
+        "scripts/struct02/struct-topic-package.py"
+      ]
+    },
+    "feature/tcl-font-01": {
+      "sha": "bf4612010a1eff4047d3367e00aad2d63da5689b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "bf4612010a1eff4047d3367e00aad2d63da5689b",
+      "adelanto": 0,
+      "retraso": 281,
+      "diferencias": []
+    },
+    "feature/treetable-descriptive": {
+      "sha": "187aba128d2dc51aba8891f971764e2da805de1f",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "7b03ec06ee1537886f72f14e909948c4491871fb",
+      "adelanto": 2,
+      "retraso": 553,
+      "diferencias": [
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/42-treetable-descriptive.md",
+        "docs/43-astroxmind-style-roadmap.md",
+        "docs/44-astroxmind-style-prompt.md",
+        "docs/README.md",
+        "examples/astro-component-lab/src/catalog/components.json",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "src/lib/reading-sync.mjs",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feature/tt-03-1-semantica": {
+      "sha": "ef4cb8ca617c4fdd7bade96ccc8b71f8eba87c86",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "7cd1093a0a8d04a9b33b728ff043df08424c3710",
+      "adelanto": 3,
+      "retraso": 550,
+      "diferencias": [
+        "examples/astro-component-lab/src/catalog/components.json",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feature/tt-03-2-geometria": {
+      "sha": "780f9ea94a82479b495f250c45f5715e400eb625",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "e165e48da7c22e89e9d711cda5d2c3852460dffb",
+      "adelanto": 9,
+      "retraso": 549,
+      "diferencias": [
+        "examples/astro-component-lab/src/catalog/components.json",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feature/tt-03-3-estudio": {
+      "sha": "f51f4a9b25141025042ea33cf6693384fce4f4ff",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "3b634d5a5dc8292dfea476bab01d788f0b300a66",
+      "adelanto": 5,
+      "retraso": 547,
+      "diferencias": [
+        "examples/astro-component-lab/src/catalog/components.json",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feature/tt-03-4-plegado": {
+      "sha": "c92647feda9e053033bf2620e2d22b24886a8b57",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d4f5be60c6be6198019490cc5390de8f596cb70b",
+      "adelanto": 5,
+      "retraso": 546,
+      "diferencias": [
+        "examples/astro-component-lab/src/catalog/components.json",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "feature/tt-03-5-inspector": {
+      "sha": "1fd04d11ecc28222f60e4d40417d50b0d72b59d5",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b4278c0a89000f2a399eb07a4ce4020e7207ab8e",
+      "adelanto": 3,
+      "retraso": 545,
+      "diferencias": [
+        "src/lib/wiki-editor-node-inspector.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "feature/tt-03-6-validacion": {
+      "sha": "dd105ca6d55deaff632e5957be96ec24448255f5",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "f7c2ed32cc8c0a05a8a9e209ddf0cbc93cdb8f93",
+      "adelanto": 3,
+      "retraso": 544,
+      "diferencias": [
+        "src/content/docs/componentes/tree-table.mdx",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "feature/tt-03-8-dynamic-study": {
+      "sha": "57c90b511253dc600f031f298fc8f647a9da6a1b",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "bf23fd70e4fafc35e412cbc4557a780f76d39522",
+      "adelanto": 10,
+      "retraso": 539,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/TreeTable.astro",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "scripts/reference-validation.mjs",
+        "src/lib/wiki-editor-mdx.mjs",
+        "tests/references.test.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "feature/tt-03-8-single-render": {
+      "sha": "31d853df51614bb8e9a42df06423fc6294990050",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "31d853df51614bb8e9a42df06423fc6294990050",
+      "adelanto": 0,
+      "retraso": 537,
+      "diferencias": []
+    },
+    "feature/tt06-eco-dock-20261206": {
+      "sha": "9c177321088c1f6512bd4802aa2865fd9f4968a5",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9c177321088c1f6512bd4802aa2865fd9f4968a5",
+      "adelanto": 0,
+      "retraso": 465,
+      "diferencias": []
+    },
+    "feature/tt06-piper-davefx-20261206": {
+      "sha": "4ea7742dcbc67ec95676869bbcc239aa16d77179",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4ea7742dcbc67ec95676869bbcc239aa16d77179",
+      "adelanto": 0,
+      "retraso": 468,
+      "diferencias": []
+    },
+    "feature/tt06-playback-20261206": {
+      "sha": "6dbe8886c89ddface18e508916fefb53c06f3174",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6dbe8886c89ddface18e508916fefb53c06f3174",
+      "adelanto": 0,
+      "retraso": 470,
+      "diferencias": []
+    },
+    "feature/tt061-eco-common-20261206": {
+      "sha": "08ac3ca96bb479a3349256aab56d03d279eb2996",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "08ac3ca96bb479a3349256aab56d03d279eb2996",
+      "adelanto": 0,
+      "retraso": 462,
+      "diferencias": []
+    },
+    "feature/tt061-eco-markdown-20261206": {
+      "sha": "5307578bf1358432f217d73d03914d99876239b9",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5307578bf1358432f217d73d03914d99876239b9",
+      "adelanto": 0,
+      "retraso": 457,
+      "diferencias": []
+    },
+    "feature/tt064-eco-sync-20261206": {
+      "sha": "e26e82ec866b99c426b9451387336f44d1185623",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e26e82ec866b99c426b9451387336f44d1185623",
+      "adelanto": 0,
+      "retraso": 452,
+      "diferencias": []
+    },
+    "feature/tt064-native-identity-20261206": {
+      "sha": "b1d06606d0c258854e0fed9dbb9b3076f34d37c1",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "b1d06606d0c258854e0fed9dbb9b3076f34d37c1",
+      "adelanto": 0,
+      "retraso": 450,
+      "diferencias": []
+    },
+    "feature/tt065-eco-fix-93": {
+      "sha": "2e1509b251aee7f49678c6c264dfc3c9a3a39fa4",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "2e1509b251aee7f49678c6c264dfc3c9a3a39fa4",
+      "adelanto": 0,
+      "retraso": 436,
+      "diferencias": []
+    },
+    "feature/tt065-r1-r3": {
+      "sha": "fb7d915928d2d322a1865010e272950cc55337c4",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "fb7d915928d2d322a1865010e272950cc55337c4",
+      "adelanto": 0,
+      "retraso": 423,
+      "diferencias": []
+    },
+    "feature/tt065-r41-r5": {
+      "sha": "558fa44db92fbb46994aedfbebbcb69b1b9ed822",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "558fa44db92fbb46994aedfbebbcb69b1b9ed822",
+      "adelanto": 0,
+      "retraso": 415,
+      "diferencias": []
+    },
+    "feature/tt065-r51-r6": {
+      "sha": "5388316c66b59adb11c75d49f085908e53db1e30",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5388316c66b59adb11c75d49f085908e53db1e30",
+      "adelanto": 0,
+      "retraso": 408,
+      "diferencias": []
+    },
+    "feature/wiki-editor-github-drafts": {
+      "sha": "aed652d28b3b1620f858476de00b7cd63afe1da4",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d87deba886e1c61a6ce18d915c89e0fb79cc511f",
+      "adelanto": 1,
+      "retraso": 1066,
+      "diferencias": [
+        "docs/03-roadmap.md",
+        "docs/25-wiki-editing-proposal.md",
+        "docs/26-wiki-editor-github.md",
+        "package.json",
+        "server/wiki-editor-github.mjs",
+        "src/components/WikiEditor.astro",
+        "src/lib/wiki-editor-remote.mjs",
+        "src/lib/wiki-editor.mjs",
+        "tests/wiki-editor-github.test.mjs"
+      ]
+    },
+    "feature/wiki-editor-pat": {
+      "sha": "dfb426630ae18ef0500dbb6cedae65a8363ad0af",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "dfb426630ae18ef0500dbb6cedae65a8363ad0af",
+      "adelanto": 0,
+      "retraso": 1064,
+      "diferencias": []
+    },
+    "feature/work-tt05-tt06-20261206": {
+      "sha": "ad4c2b5f4be89fc8e4b779f424ea88118ebd1797",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ad4c2b5f4be89fc8e4b779f424ea88118ebd1797",
+      "adelanto": 0,
+      "retraso": 472,
+      "diferencias": []
+    },
+    "feature/xm-core-03": {
+      "sha": "e42bb4a346273ac0deb69142b42f57e5df7ca102",
+      "pr": 217,
+      "estado": "Experimental",
+      "baseComun": "4e95a88e6ee3b5a13a1faae1a6b678a93dd8c3fa",
+      "adelanto": 11,
+      "retraso": 5,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/wiki-ci.yml",
+        "docs/09-continuation.md",
+        "scripts/prepare-tt05-core.mjs",
+        "scripts/tt-native-create-candidate.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab-xmind.mjs",
+        "tests/fixtures/semantic-compact-development.json",
+        "tests/semantic-lab.test.mjs",
+        "tests/tt-native-create-candidate.test.mjs",
+        "tests/tt05-workspace.test.mjs"
+      ]
+    },
+    "fix/alinear-nodos-programa": {
+      "sha": "12bc524455bead351214a8bf7fbb892b2410484b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "12bc524455bead351214a8bf7fbb892b2410484b",
+      "adelanto": 0,
+      "retraso": 748,
+      "diferencias": []
+    },
+    "fix/apartado-hereda-tema": {
+      "sha": "3ae4bc181d7e5e9bf35d1f071e5265dc2fed0c0f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3ae4bc181d7e5e9bf35d1f071e5265dc2fed0c0f",
+      "adelanto": 0,
+      "retraso": 751,
+      "diferencias": []
+    },
+    "fix/art76-pending-test-fixture": {
+      "sha": "b365e1fb38ed20f7c8a1b5efebf4f901b15fbb68",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "515020f0266bf01ee6674d3cc4fd36a4b9e32a1f",
+      "adelanto": 1,
+      "retraso": 97,
+      "diferencias": [
+        "tests/semantic-persist.test.mjs"
+      ]
+    },
+    "fix/ast-031-numbering-boundary": {
+      "sha": "2d76b8ce1249a21ea9f5c92db145d518dfea0d87",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "2d76b8ce1249a21ea9f5c92db145d518dfea0d87",
+      "adelanto": 0,
+      "retraso": 1106,
+      "diferencias": []
+    },
+    "fix/ast-033-fullscreen-center-scroll": {
+      "sha": "5f1a33ff7a846a42914f33be61782adb0e5f8452",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5f1a33ff7a846a42914f33be61782adb0e5f8452",
+      "adelanto": 0,
+      "retraso": 1104,
+      "diferencias": []
+    },
+    "fix/aurora-next-visible": {
+      "sha": "b06f09f8014ead0e3e5d70cb00611ef9afd3781a",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b90eb7775b6efd08edb534147c8d4f055a9669c7",
+      "adelanto": 1,
+      "retraso": 697,
+      "diferencias": [
+        "src/components/navigation/AuroraQuiz.astro"
+      ]
+    },
+    "fix/aurora-question-scroll": {
+      "sha": "2f50f1e444b423671e0411346636b3ef60e56ef7",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d4452ae79150869936a09dc384874cdb6e62146d",
+      "adelanto": 1,
+      "retraso": 698,
+      "diferencias": [
+        "src/components/navigation/AuroraQuiz.astro"
+      ]
+    },
+    "fix/aurora-quiz-section-labels": {
+      "sha": "d3b5c60cff6e87342443ce6c651ec7865e0ca629",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "88a719f04167ebde337e14417ad0fe327eff94d4",
+      "adelanto": 1,
+      "retraso": 700,
+      "diferencias": [
+        "src/components/navigation/AuroraQuiz.astro"
+      ]
+    },
+    "fix/aurora-test-fragmentos": {
+      "sha": "f822e932c92ba3245a4464c05f930dda5b13dff7",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "0afd0c6aecb090e27e6490b5b0ea108164c62f90",
+      "adelanto": 4,
+      "retraso": 690,
+      "diferencias": [
+        "src/components/navigation/AuroraQuiz.astro"
+      ]
+    },
+    "fix/cierre-call-05": {
+      "sha": "70923aa3ff1e620bad36afa7c070eccc9fbf5e7d",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "70923aa3ff1e620bad36afa7c070eccc9fbf5e7d",
+      "adelanto": 0,
+      "retraso": 655,
+      "diferencias": []
+    },
+    "fix/dev-context-01": {
+      "sha": "140ab3f3d71e097bda12ac9a64790dad6689ff63",
+      "pr": 139,
+      "estado": "Revisar",
+      "baseComun": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+      "adelanto": 3,
+      "retraso": 253,
+      "diferencias": [
+        "docs/dev-context.md",
+        "docs/dev-preflight.md",
+        "docs/dev-report.md",
+        "docs/observability/evidence/dev-context.json",
+        "docs/observability/evidence/dev-preflight.json",
+        "docs/observability/evidence/dev-report.json",
+        "scripts/dev-context.mjs",
+        "scripts/dev-preflight.mjs",
+        "scripts/dev-report.mjs",
+        "tests/dev-context.test.mjs",
+        "tests/dev-preflight.test.mjs",
+        "tests/dev-report.test.mjs"
+      ]
+    },
+    "fix/eco-android-media-session": {
+      "sha": "46fbf641e400c322c9a9974ce38a4e24bfd7e18c",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "0afd0c6aecb090e27e6490b5b0ea108164c62f90",
+      "adelanto": 1,
+      "retraso": 690,
+      "diferencias": [
+        "src/components/navigation/ReadingSync.astro"
+      ]
+    },
+    "fix/eco-ios-loop-start": {
+      "sha": "9965afb7acfd530e4795f2e1142af8e9dd9b65eb",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "ebe7bbda267a72fe131a9bccc38c99e57214da9c",
+      "adelanto": 3,
+      "retraso": 696,
+      "diferencias": [
+        "src/components/navigation/ReadingSync.astro",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-key03-arrows": {
+      "sha": "7e95fde0b97ec2dbf11dddc5ca22c054967f9d3c",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "7e95fde0b97ec2dbf11dddc5ca22c054967f9d3c",
+      "adelanto": 0,
+      "retraso": 374,
+      "diferencias": []
+    },
+    "fix/eco-load-seek": {
+      "sha": "6b8157037b2cb5a6a8889ee37443a796f376cf59",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "6b8157037b2cb5a6a8889ee37443a796f376cf59",
+      "adelanto": 0,
+      "retraso": 360,
+      "diferencias": []
+    },
+    "fix/eco-loop-ios-gesture": {
+      "sha": "64b37d003782e91d93ac1875c471529de3e61b0d",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "8fc81955cee687516cb4e5d77c192bade92263d9",
+      "adelanto": 3,
+      "retraso": 691,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-menu-overlay": {
+      "sha": "5c4d17ef129e44294c1ca7ef47f64fb6d302d102",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "ef4e46cc01d7ad744c9e0271cc1bc0d68f7f4c7f",
+      "adelanto": 1,
+      "retraso": 710,
+      "diferencias": [
+        "src/components/navigation/StudyReader.astro"
+      ]
+    },
+    "fix/eco-norm01-terminal-punctuation": {
+      "sha": "5dcfbe51c17cf277cb34b229bca272f5383b6666",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5dcfbe51c17cf277cb34b229bca272f5383b6666",
+      "adelanto": 0,
+      "retraso": 366,
+      "diferencias": []
+    },
+    "fix/eco-page-breaks": {
+      "sha": "fc754c4f30bf363e9323eac1b4a0deb3d8fa4155",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "91a7fcce0286dde16cb54e5efb69b047f6611d8b",
+      "adelanto": 1,
+      "retraso": 707,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/39-lectura-resaltada-piper.md",
+        "public/audio/republica-y-guerra-civil/marcas.json",
+        "public/audio/republica-y-guerra-civil/narracion.mp3",
+        "src/components/navigation/ReadingSync.astro",
+        "src/lib/reading-sync.mjs",
+        "src/lib/study-reader.mjs",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-preview-02": {
+      "sha": "ec869f1b71f9700b8a4101b9662963cc0f1488d9",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ec869f1b71f9700b8a4101b9662963cc0f1488d9",
+      "adelanto": 0,
+      "retraso": 268,
+      "diferencias": []
+    },
+    "fix/eco-primary-read": {
+      "sha": "d631e44d6aa68b5066c68c3906922510e59ef9c9",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "efc62484b8eb5964d41f0c9a0f2e02f5022e565e",
+      "adelanto": 3,
+      "retraso": 703,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-reading-parity-normalization": {
+      "sha": "712883217374c311a6d850648a93feb2370aae66",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "712883217374c311a6d850648a93feb2370aae66",
+      "adelanto": 0,
+      "retraso": 379,
+      "diferencias": []
+    },
+    "fix/eco-restore-document-playback": {
+      "sha": "55aed9cff2668920db50239b861ee9df6c858a47",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d2db0772d910b24ca1aae5207607a47cde88467b",
+      "adelanto": 3,
+      "retraso": 694,
+      "diferencias": [
+        "src/components/navigation/ReadingSync.astro",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-restore-stable-reader": {
+      "sha": "a77f3e4b18fa41418f64e3cab1cfe10906094fb2",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "4b6ffcfe9ca480197e3f3fa64f38c73a3e0aafa2",
+      "adelanto": 5,
+      "retraso": 693,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/ReadingSync.astro",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-screen-wake-lock": {
+      "sha": "b81bc9d6518ddb6119b8e9eeaf0db76452637313",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "4d9fd5e00561bd2b7ff538c16af7c0ad92331d30",
+      "adelanto": 3,
+      "retraso": 695,
+      "diferencias": [
+        "src/components/navigation/StudyReader.astro",
+        "src/lib/study-reader.mjs",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-section-loop": {
+      "sha": "788206f7ad18a91ccbd763f4fca2650785e67c21",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "ee0ebadaf0f4fe0a2b08f54da84e81fb687bf379",
+      "adelanto": 2,
+      "retraso": 702,
+      "diferencias": [
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-select-complete-section": {
+      "sha": "0a9773d7738907568d37e17ab7b61ec75e86bb80",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d41571ebd37828d50edd3b24d5b159eeddcbcbbd",
+      "adelanto": 1,
+      "retraso": 709,
+      "diferencias": [
+        "src/components/navigation/StudyReader.astro"
+      ]
+    },
+    "fix/eco-select-section-continuous": {
+      "sha": "7c9b670cb3933c316c3d645985f13ba2a520ddb1",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "53cd8f2d3cbf763e157c6db1d84fae1b0de65da2",
+      "adelanto": 7,
+      "retraso": 692,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro",
+        "src/content/docs/aurora/republica-y-guerra-civil.md",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-space-fold": {
+      "sha": "66a87444fe38960efd3490750c7d3b08e27c4fc0",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "66a87444fe38960efd3490750c7d3b08e27c4fc0",
+      "adelanto": 0,
+      "retraso": 339,
+      "diferencias": []
+    },
+    "fix/eco-synopsis-touch": {
+      "sha": "515f377af9f2e014f767ed8848eaf3eb138256f9",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "5da5a3ef540c2d4480a8f02f97dcf103600dbc5a",
+      "adelanto": 4,
+      "retraso": 711,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro"
+      ]
+    },
+    "fix/eco-timer-dock": {
+      "sha": "fcf9c66af94411cd6fe8b0a80c6c7090a3d24081",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "34bbfba7f74616650f23533cddeea9f3803ea070",
+      "adelanto": 3,
+      "retraso": 704,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/StudyReader.astro",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/eco-touch-01": {
+      "sha": "836739013404256d63a0df36a459a6d6bf394842",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "feffd29fe8d7c064342ba5f293f5f95ea42d4e9c",
+      "adelanto": 2,
+      "retraso": 310,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "tests/component-catalog.test.mjs",
+        "tests/layout-chromium.test.mjs"
+      ]
+    },
+    "fix/eco-visual-navigation": {
+      "sha": "9e91886c21c64cb846ea12f05e3a1a18ece10348",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9e91886c21c64cb846ea12f05e3a1a18ece10348",
+      "adelanto": 0,
+      "retraso": 351,
+      "diferencias": []
+    },
+    "fix/eco-voice-numbering": {
+      "sha": "ed92215d4c18c8ecebf4db8c13d31ec515598a48",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "ce5d092cb28c036bae13c9506d0ca51407cf17a1",
+      "adelanto": 2,
+      "retraso": 706,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/39-lectura-resaltada-piper.md",
+        "src/components/navigation/ReadingSync.astro",
+        "src/components/navigation/StudyReader.astro",
+        "src/lib/reading-sync.mjs",
+        "tests/reading-sync.test.mjs"
+      ]
+    },
+    "fix/ed03-herencia-decimal": {
+      "sha": "98d984a0d20720adb73e32c29b58e4071c963086",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "98d984a0d20720adb73e32c29b58e4071c963086",
+      "adelanto": 0,
+      "retraso": 903,
+      "diferencias": []
+    },
+    "fix/editor-aceptado-resumen": {
+      "sha": "18b338cac42147c056674e66df3f973829134fdb",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "18b338cac42147c056674e66df3f973829134fdb",
+      "adelanto": 0,
+      "retraso": 753,
+      "diferencias": []
+    },
+    "fix/editor-ventana-completa": {
+      "sha": "27ef92471e7e5c522543f5c117529f63af10f377",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "27ef92471e7e5c522543f5c117529f63af10f377",
+      "adelanto": 0,
+      "retraso": 809,
+      "diferencias": []
+    },
+    "fix/formato-visual-programa": {
+      "sha": "0af231a96f661f37e4a04ca79cc072f18dba8ad1",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "0af231a96f661f37e4a04ca79cc072f18dba8ad1",
+      "adelanto": 0,
+      "retraso": 744,
+      "diferencias": []
+    },
+    "fix/guias-en-ambos-paneles": {
+      "sha": "e96b604f7b52cb2f99097750b8ecbd32979d964a",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e96b604f7b52cb2f99097750b8ecbd32979d964a",
+      "adelanto": 0,
+      "retraso": 758,
+      "diferencias": []
+    },
+    "fix/leg-header-01": {
+      "sha": "10673f4b233f6020fdaec268069f2a7b16b8288a",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "10673f4b233f6020fdaec268069f2a7b16b8288a",
+      "adelanto": 0,
+      "retraso": 223,
+      "diferencias": []
+    },
+    "fix/menu-privado-hamburguesa": {
+      "sha": "e33e77ef1b1b48dbf0e391b2beffd1bf664795a1",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e33e77ef1b1b48dbf0e391b2beffd1bf664795a1",
+      "adelanto": 0,
+      "retraso": 991,
+      "diferencias": []
+    },
+    "fix/menu-procesado-temarios": {
+      "sha": "58cb2b154ef0f5d257159bae2d56f489662aa7c8",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "58cb2b154ef0f5d257159bae2d56f489662aa7c8",
+      "adelanto": 0,
+      "retraso": 990,
+      "diferencias": []
+    },
+    "fix/mobile-tree-fullscreen-exit": {
+      "sha": "0f04036e0d7856e291791953fd1170583702eda1",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "e16d16eecb830983aec89c25829b4787e124e9e8",
+      "adelanto": 1,
+      "retraso": 99,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table.css"
+      ]
+    },
+    "fix/navigation-dense-numbering-20261117": {
+      "sha": "f3e2259d76ff62c2949b29a01292cd988b4b3e99",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f3e2259d76ff62c2949b29a01292cd988b4b3e99",
+      "adelanto": 0,
+      "retraso": 1095,
+      "diferencias": []
+    },
+    "fix/nombres-completos-bloques": {
+      "sha": "3d5729893b96a29763e8d63f3838d6101ec809cf",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3d5729893b96a29763e8d63f3838d6101ec809cf",
+      "adelanto": 0,
+      "retraso": 746,
+      "diferencias": []
+    },
+    "fix/numeracion-bloques-temas": {
+      "sha": "3f7976b4807f3acc9651cd4bf65da61e0b5334cf",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "3f7976b4807f3acc9651cd4bf65da61e0b5334cf",
+      "adelanto": 0,
+      "retraso": 786,
+      "diferencias": []
+    },
+    "fix/numeracion-jerarquica-apartados": {
+      "sha": "615b0b89bd456da59412f545ea51f522ba045a1a",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "615b0b89bd456da59412f545ea51f522ba045a1a",
+      "adelanto": 0,
+      "retraso": 740,
+      "diferencias": []
+    },
+    "fix/obs-editor-01": {
+      "sha": "d3cd5b2e455b60c63f5ee39ae8b54dba20421810",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "78279aa1064edd1d5f0f5d9dd4a238c48803d1c2",
+      "adelanto": 8,
+      "retraso": 329,
+      "diferencias": [
+        "docs/45-observabilidad.md",
+        "scripts/obs-gate.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/obs-editor-02-publication-state": {
+      "sha": "f6aec9f2781cc12a350d5f522705f5e6208c6cd1",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "f4094312703fefdc1d4997050fe9e065e15516bb",
+      "adelanto": 9,
+      "retraso": 325,
+      "diferencias": [
+        "docs/45-observabilidad.md",
+        "src/components/WikiEditor.astro",
+        "src/lib/wiki-editor-pat.mjs",
+        "src/lib/wiki-editor.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/obs-gate-manual-01": {
+      "sha": "7a6b1894df801a28d89793b058ab5f97a5f56813",
+      "pr": 112,
+      "estado": "Revisar",
+      "baseComun": "b69678a4188da7a304b2019433f6ef20a151a4b8",
+      "adelanto": 7,
+      "retraso": 328,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/wiki-ci.yml",
+        ".github/workflows/wiki-pages.yml",
+        "docs/45-observabilidad.md",
+        "docs/observability/evidence/obs-gate-manual-01.json",
+        "scripts/obs-gate.mjs",
+        "tests/obs-gate.test.mjs"
+      ]
+    },
+    "fix/obs-light-development": {
+      "sha": "f102455bcc6996d94df882f22234b7ea52b8ceb6",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+      "adelanto": 1,
+      "retraso": 253,
+      "diferencias": [
+        "AGENTS.md",
+        "package.json",
+        "scripts/obs-gate.mjs"
+      ]
+    },
+    "fix/pmd-ai-d02-d04": {
+      "sha": "9b2b3ef76fb4a52313377409d41eae0458f77fb5",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9b2b3ef76fb4a52313377409d41eae0458f77fb5",
+      "adelanto": 0,
+      "retraso": 48,
+      "diferencias": []
+    },
+    "fix/pmd-editor-01": {
+      "sha": "08e9af30f3b64c92e10b3b4295df8adaba3de71b",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "cdb018cb8d97c8131cbc01934ba80b33b75e2cd2",
+      "adelanto": 14,
+      "retraso": 46,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "src/lib/semantic-lab.mjs",
+        "src/pages/sem-lab.astro"
+      ]
+    },
+    "fix/recarga-convocatorias": {
+      "sha": "700fb10189c091f5f89feefd465ce6763053f075",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "700fb10189c091f5f89feefd465ce6763053f075",
+      "adelanto": 0,
+      "retraso": 657,
+      "diferencias": []
+    },
+    "fix/sem-agent-diagnostics": {
+      "sha": "66adbad817099e5c6d1da1ae1aeb69178d04f86f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "66adbad817099e5c6d1da1ae1aeb69178d04f86f",
+      "adelanto": 0,
+      "retraso": 144,
+      "diferencias": []
+    },
+    "fix/sem-header-clipboard-01": {
+      "sha": "89a7835aca528884b4ea36b034cc90a23ce7f43e",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "252947667fdb7f90e0c5a04c15a369a2aaa123f2",
+      "adelanto": 1,
+      "retraso": 245,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "src/pages/sem-review.astro",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "fix/sem-lab-xmind-preview-style": {
+      "sha": "d05b2bd2a21bd78a53286da710ba33683386dbbd",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "860847c6ee2c811e15c0c961b93e6ea6547aafa9",
+      "adelanto": 2,
+      "retraso": 36,
+      "diferencias": [
+        "src/lib/semantic-lab-xmind.mjs"
+      ]
+    },
+    "fix/sem-prompt-02": {
+      "sha": "5f69344d3eff9bfa848a7151312b39de190034ab",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5f69344d3eff9bfa848a7151312b39de190034ab",
+      "adelanto": 0,
+      "retraso": 148,
+      "diferencias": []
+    },
+    "fix/sem-prompt-cell-breaks": {
+      "sha": "49b1d20f48925949e6dd7c07457432fdd8f02e19",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "49b1d20f48925949e6dd7c07457432fdd8f02e19",
+      "adelanto": 0,
+      "retraso": 187,
+      "diferencias": []
+    },
+    "fix/sem-prompt-numbered-content": {
+      "sha": "e1ac8d1a18385bfc0a8725aa8057460baad6c281",
+      "pr": 153,
+      "estado": "Revisar",
+      "baseComun": "7424a65487e2afb3e0c2d1aca850cb48bf93c257",
+      "adelanto": 10,
+      "retraso": 215,
+      "diferencias": [
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/09-continuation.md",
+        "src/pages/sem-review.astro"
+      ]
+    },
+    "fix/sem-review-editorial-source": {
+      "sha": "d31666ece2fc169c866a2cc2271eca3726cd4968",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d31666ece2fc169c866a2cc2271eca3726cd4968",
+      "adelanto": 0,
+      "retraso": 217,
+      "diferencias": []
+    },
+    "fix/sem-segment-01": {
+      "sha": "9faf64744f42225f8af85f6c750c9c5501fecd6f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9faf64744f42225f8af85f6c750c9c5501fecd6f",
+      "adelanto": 0,
+      "retraso": 162,
+      "diferencias": []
+    },
+    "fix/sem-storage-01": {
+      "sha": "4c2e3d850a731e247d4d5871bd5e5d9bdab0a702",
+      "pr": 138,
+      "estado": "Revisar",
+      "baseComun": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+      "adelanto": 10,
+      "retraso": 253,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/audits/2026-12-08-dev-simplification.md",
+        "docs/observability/evidence/sem-storage-atomic.json",
+        "docs/observability/evidence/sem-storage-editor.json",
+        "docs/observability/evidence/sem-storage-pat.json",
+        "docs/observability/evidence/sem-storage-preview.json",
+        "docs/observability/evidence/sem-storage-reference.json",
+        "docs/observability/evidence/sem-storage-resolver.json",
+        "semantic/objects/constitucion-1978/articulo-069-estudio/elaboracion.pmd",
+        "semantic/objects/constitucion-1978/articulo-069-estudio/metadata.json",
+        "semantic/objects/constitucion-1978/articulo-069-estudio/original.md",
+        "semantic/prompts/legislacion-treetable/v1.0.0.md",
+        "src/components/WikiEditor.astro",
+        "src/components/navigation/PageTitle.astro",
+        "src/lib/semantic-editor.mjs",
+        "src/lib/semantic-git-save.mjs",
+        "src/lib/semantic-storage.mjs",
+        "src/lib/wiki-editor-mdx.mjs",
+        "src/lib/wiki-editor-pat.mjs",
+        "tests/semantic-editor-external.test.mjs",
+        "tests/semantic-git-save.test.mjs",
+        "tests/semantic-pat-integration.test.mjs",
+        "tests/semantic-preview-reference.test.mjs",
+        "tests/semantic-storage.test.mjs"
+      ]
+    },
+    "fix/sem-vis-01": {
+      "sha": "259d447273dca46a465c38dee97e2f7c4267ae2d",
+      "pr": 134,
+      "estado": "Suspendida",
+      "baseComun": "d534ae526bdd22866d194ccb77eb4d1f432d6e96",
+      "adelanto": 1,
+      "retraso": 261,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "docs/48-formateo-semantico-legislacion.md",
+        "docs/observability/evidence/sem-vis-01.json",
+        "scripts/obs-gate.mjs",
+        "src/components/WikiEditor.astro",
+        "src/lib/semantic-core.mjs",
+        "src/lib/semantic-editor.mjs",
+        "tests/semantic-objects.test.mjs"
+      ]
+    },
+    "fix/sem-vis-02": {
+      "sha": "e02d50ad1433d5eeea6cb11a926539d8f4da178b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e02d50ad1433d5eeea6cb11a926539d8f4da178b",
+      "adelanto": 0,
+      "retraso": 254,
+      "diferencias": []
+    },
+    "fix/sem-wrap-hierarchy": {
+      "sha": "e10eebbc1a3f486dc5014be26d81e82735095e1e",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e10eebbc1a3f486dc5014be26d81e82735095e1e",
+      "adelanto": 0,
+      "retraso": 179,
+      "diferencias": []
+    },
+    "fix/tcl-physical-panels": {
+      "sha": "a7fc067dc2a32d8d7c8b03b50e0ccad9ba2827e3",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "a7fc067dc2a32d8d7c8b03b50e0ccad9ba2827e3",
+      "adelanto": 0,
+      "retraso": 288,
+      "diferencias": []
+    },
+    "fix/tema-codigo-jerarquico": {
+      "sha": "9a7b1b0a635af747d283c532aa4957a410b82f53",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9a7b1b0a635af747d283c532aa4957a410b82f53",
+      "adelanto": 0,
+      "retraso": 768,
+      "diferencias": []
+    },
+    "fix/tema-numeracion-heredada": {
+      "sha": "ac2fc3233ba39db8ec29e2822ce097a00da9417a",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ac2fc3233ba39db8ec29e2822ce097a00da9417a",
+      "adelanto": 0,
+      "retraso": 773,
+      "diferencias": []
+    },
+    "fix/test-ci-lite-01": {
+      "sha": "806c48a0ad43a8a7ac84e481cdb677a7bac9ab75",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "282b19d4426b9e9eceaa19f3b35bc0fe9eb7dff7",
+      "adelanto": 2,
+      "retraso": 252,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "AGENTS.md",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/04-project-status.md",
+        "docs/09-continuation.md",
+        "docs/45-observabilidad.md",
+        "package.json",
+        "scripts/dev-cost.mjs",
+        "scripts/semantic-check.mjs"
+      ]
+    },
+    "fix/treetable-annotation-diagnostics": {
+      "sha": "87238e04a85b791a484ccf28f1e8f57c12994f55",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "87238e04a85b791a484ccf28f1e8f57c12994f55",
+      "adelanto": 0,
+      "retraso": 1068,
+      "diferencias": []
+    },
+    "fix/treetable-keyboard-fullscreen": {
+      "sha": "e831269d3d38385f8bb60e095a91d54701e29ef0",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "e831269d3d38385f8bb60e095a91d54701e29ef0",
+      "adelanto": 0,
+      "retraso": 1074,
+      "diferencias": []
+    },
+    "fix/treetable-large-sublists": {
+      "sha": "f540a3f57a0b53ae194a056c9e5ce9f713b851fd",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "f540a3f57a0b53ae194a056c9e5ce9f713b851fd",
+      "adelanto": 0,
+      "retraso": 1070,
+      "diferencias": []
+    },
+    "fix/treetable-sticky-controls": {
+      "sha": "d83ef7bfc9cf12bcb38453965d175e543c8beff0",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d83ef7bfc9cf12bcb38453965d175e543c8beff0",
+      "adelanto": 0,
+      "retraso": 1069,
+      "diferencias": []
+    },
+    "fix/tt-align-sem-elaboration": {
+      "sha": "a8e0e9773f5a11dee5f2e6aff401c477c2ad5b2e",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "a8e0e9773f5a11dee5f2e6aff401c477c2ad5b2e",
+      "adelanto": 0,
+      "retraso": 169,
+      "diferencias": []
+    },
+    "fix/tt-border-02": {
+      "sha": "02bc9a87691f3e3c77fd3515566598c8bb0de609",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "02bc9a87691f3e3c77fd3515566598c8bb0de609",
+      "adelanto": 0,
+      "retraso": 159,
+      "diferencias": []
+    },
+    "fix/tt-border-03": {
+      "sha": "4b1643fbee7d36f8734a5976deb3efb865147dd6",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4b1643fbee7d36f8734a5976deb3efb865147dd6",
+      "adelanto": 0,
+      "retraso": 156,
+      "diferencias": []
+    },
+    "fix/tt-gray-01": {
+      "sha": "30ce6ae56e5173c407f44efa6de2a4dc76eb46d9",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "30ce6ae56e5173c407f44efa6de2a4dc76eb46d9",
+      "adelanto": 0,
+      "retraso": 152,
+      "diferencias": []
+    },
+    "fix/tt-mobile-floating-margin": {
+      "sha": "709893b0bd497139f3f4fb7b930bcfdcc19f2536",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "31d853df51614bb8e9a42df06423fc6294990050",
+      "adelanto": 1,
+      "retraso": 537,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table-client.ts"
+      ]
+    },
+    "fix/tt-mobile-toc-boundary": {
+      "sha": "1bf15c68b6ca02f6d91dd61e2c2535ad4dafa33c",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "3dcf6c5db0d77716e77f28e6f04865b1bb1b7fa2",
+      "adelanto": 2,
+      "retraso": 536,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/tt-toolbar-01": {
+      "sha": "6e42f04bd8503aeb81006589693886861620545b",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "2506d07a12858afc73c8f9365fe5f7350e68a07e",
+      "adelanto": 7,
+      "retraso": 44,
+      "diferencias": [
+        ".github/workflows/ci.yml"
+      ]
+    },
+    "fix/tt-v14-floating": {
+      "sha": "cfa64f1b56d88d9057c553404dbef3e720ba6f35",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "5008159a1c78ffac05020c2e67430f7f9af08bcd",
+      "adelanto": 3,
+      "retraso": 540,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/tt-wrap-01": {
+      "sha": "01ebe7adfcbfc5660f4c5ecb5e7ab77027a4bd9e",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "01ebe7adfcbfc5660f4c5ecb5e7ab77027a4bd9e",
+      "adelanto": 0,
+      "retraso": 204,
+      "diferencias": []
+    },
+    "fix/tt-wrap-export": {
+      "sha": "605a054c599892a81b2b435b5fcb068176c21632",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "605a054c599892a81b2b435b5fcb068176c21632",
+      "adelanto": 0,
+      "retraso": 191,
+      "diferencias": []
+    },
+    "fix/tt-wrap-import": {
+      "sha": "ca2e36390a5d9a867f5bc8c041ded9ae2e5fd982",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ca2e36390a5d9a867f5bc8c041ded9ae2e5fd982",
+      "adelanto": 0,
+      "retraso": 198,
+      "diferencias": []
+    },
+    "fix/tt065-11-classic-selection": {
+      "sha": "8044a579d6e204c28d0454800e6a00070575e70b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "8044a579d6e204c28d0454800e6a00070575e70b",
+      "adelanto": 0,
+      "retraso": 401,
+      "diferencias": []
+    },
+    "fix/tt065-15-keyboard-focus": {
+      "sha": "5e9829095ae2b2eccd88d44ad720571cbb87187c",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "5e9829095ae2b2eccd88d44ad720571cbb87187c",
+      "adelanto": 0,
+      "retraso": 387,
+      "diferencias": []
+    },
+    "fix/vis-layout-01-pilot-style": {
+      "sha": "b4ef2aba4c29d041589244b68fc05caf2908912d",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "9dabcedb56a9e03d5eafeeb7efe4276caf1cb3c7",
+      "adelanto": 7,
+      "retraso": 317,
+      "diferencias": [
+        "docs/00-master-prompt.md",
+        "docs/09-continuation.md",
+        "examples/astro-component-lab/src/components/tree-table.css",
+        "src/components/navigation/SiteTitle.astro",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "fix/vis-layout-02": {
+      "sha": "bacc685fdf0a1000f720533d633edc20043cb4c3",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "56f766c33363ab89b300b3d916eb0c19a352a1b5",
+      "adelanto": 2,
+      "retraso": 316,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/09-continuation.md",
+        "navigation-ids.json",
+        "src/components/navigation/SiteTitle.astro",
+        "src/lib/desktop-tree-toggle.mjs",
+        "tests/component-catalog.test.mjs",
+        "tests/layout-chromium.test.mjs"
+      ]
+    },
+    "fix/vis-layout-03": {
+      "sha": "d329f198f176d1d7e048c1332e8701078f248ee2",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "292af6bbf8c00eedcfe0100f0b926f5066e20add",
+      "adelanto": 5,
+      "retraso": 312,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "examples/astro-component-lab/src/components/tree-table-client.ts",
+        "src/components/navigation/SiteTitle.astro",
+        "tests/component-catalog.test.mjs",
+        "tests/layout-chromium.test.mjs",
+        "tests/navigation-rendered.test.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/vis01-real-sidebar": {
+      "sha": "b6d2f0b3784387b42752d2488329734ce8b983dd",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "b6d2f0b3784387b42752d2488329734ce8b983dd",
+      "adelanto": 0,
+      "retraso": 344,
+      "diferencias": []
+    },
+    "fix/vis02-readable-tree": {
+      "sha": "159a4cd173f88ee89a47b58079c7ab7f72766da1",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "159a4cd173f88ee89a47b58079c7ab7f72766da1",
+      "adelanto": 0,
+      "retraso": 332,
+      "diferencias": []
+    },
+    "fix/vis02-tt-header": {
+      "sha": "c4d1f7cb8901d1a770acb65a4a27b64f1d1eb872",
+      "pr": 110,
+      "estado": "Revisar",
+      "baseComun": "96f12c0127a4dbfdd744542ba497f9a50a553920",
+      "adelanto": 13,
+      "retraso": 330,
+      "diferencias": [
+        "docs/00-master-prompt.md",
+        "docs/observability/evidence/vis02-tt-header.json",
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "src/components/navigation/Sidebar.astro",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0030-articulo-001.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0040-articulo-002.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0050-articulo-003.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0060-articulo-004.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0070-articulo-005.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0080-articulo-006.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0090-articulo-007.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0100-articulo-008.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0110-articulo-009.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0190-articulo-014.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0210-articulo-015.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0220-articulo-016.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0230-articulo-017.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0240-articulo-018.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0250-articulo-019.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0260-articulo-020.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0270-articulo-021.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0280-articulo-022.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0290-articulo-023.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0300-articulo-024.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0310-articulo-025.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0320-articulo-026.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0330-articulo-027.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0340-articulo-028.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0350-articulo-029.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0370-articulo-030.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0380-articulo-031.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0390-articulo-032.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0400-articulo-033.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0410-articulo-034.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0420-articulo-035.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0430-articulo-036.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0440-articulo-037.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0450-articulo-038.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0470-articulo-039.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0480-articulo-040.mdx",
+        "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+        "src/lib/eco-sidebar.mjs",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "fix/vis03-2-real-table-title": {
+      "sha": "527d7cf38101e0f488cc129ed14dfed04eafbbd7",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "c67d2954d33bd0f4a19da780b54b962402096d0e",
+      "adelanto": 5,
+      "retraso": 327,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "src/components/navigation/Sidebar.astro",
+        "src/lib/eco-sidebar.mjs",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/vis03-3-representation-icons": {
+      "sha": "5e11e27b2e6cbc141fa31bf12313fb0a2b9d077b",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "d73843b6d1c5826956e28f902669ff127fbeaa82",
+      "adelanto": 7,
+      "retraso": 326,
+      "diferencias": [
+        "docs/09-continuation.md",
+        "src/components/navigation/Sidebar.astro",
+        "tests/wiki-editor.test.mjs"
+      ]
+    },
+    "fix/vis03-semantic-titles": {
+      "sha": "8390ba1f2c200e2fc8885426b9662238f1f07f61",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "b69678a4188da7a304b2019433f6ef20a151a4b8",
+      "adelanto": 4,
+      "retraso": 328,
+      "diferencias": [
+        "src/components/navigation/Sidebar.astro",
+        "src/lib/eco-sidebar.mjs",
+        "tests/component-catalog.test.mjs"
+      ]
+    },
+    "fix/vista-plana-programa": {
+      "sha": "d59906114555d0502e788626408f7f73ba76c243",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "d59906114555d0502e788626408f7f73ba76c243",
+      "adelanto": 0,
+      "retraso": 742,
+      "diferencias": []
+    },
+    "fix/xm-native-style-03": {
+      "sha": "4672fa8d6cc84d2b9efd6a246d55755f238d3825",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "4672fa8d6cc84d2b9efd6a246d55755f238d3825",
+      "adelanto": 0,
+      "retraso": 19,
+      "diferencias": []
+    },
+    "lab/gemini-api-smoke": {
+      "sha": "67c4bf1bcecfe31e82025412f64538a92b0ac53b",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 5,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/gemini-api-smoke.yml",
+        ".github/workflows/gemini-art157.yml",
+        "experiments/semantic-lab/gemini-157-45cb318a/request-v2-encrypted.json"
+      ]
+    },
+    "lab/pmd-ai-2026-12-12": {
+      "sha": "f289d615011abb8427a8ed4fe480185c431e7674",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 2,
+      "retraso": 39,
+      "diferencias": [
+        "experiments/semantic-lab/2026-12-12/checkpoint-01.json",
+        "experiments/semantic-lab/2026-12-12/semantic-prompt-04.md"
+      ]
+    },
+    "lab/sem-doc-lite": {
+      "sha": "4efee646a7af76e6d4607d0879a08be2dc692325",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "818d822fe5ac4ec2166a886ed1a756fb4e0fb6a3",
+      "adelanto": 1,
+      "retraso": 142,
+      "diferencias": [
+        "labs/sem-doc/README.md",
+        "labs/sem-doc/index.html",
+        "labs/sem-doc/test.mjs"
+      ]
+    },
+    "main": {
+      "sha": "77929bdab7f26b9761a01fbe32de143b195b9dab",
+      "pr": null,
+      "estado": "Base",
+      "baseComun": "77929bdab7f26b9761a01fbe32de143b195b9dab",
+      "adelanto": 0,
+      "retraso": 0,
+      "diferencias": []
+    },
+    "research/treetable-ai-01": {
+      "sha": "22350e0745a6ce9f408e075076698eb5bef64bc2",
+      "pr": null,
+      "estado": "Revisar",
+      "baseComun": "7b03ec06ee1537886f72f14e909948c4491871fb",
+      "adelanto": 2,
+      "retraso": 553,
+      "diferencias": [
+        "docs/treetable/04-prompt-generador.md",
+        "docs/treetable/README.md"
+      ]
+    },
+    "security/ast-003-5-dependency-upgrade": {
+      "sha": "9009ca94f7ef604b9c0fd2178ff84394d7642807",
+      "pr": 1,
+      "estado": "Revisar",
+      "baseComun": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+      "adelanto": 84,
+      "retraso": 1202,
+      "diferencias": [
+        ".github/workflows/ast-003-5-license-evidence.yml",
+        ".github/workflows/ast-003-6-navigation.yml",
+        ".github/workflows/security-upgrade-candidate.yml",
+        ".github/workflows/stable-candidate-acceptance.yml",
+        "LICENSE",
+        "astro.config.mjs",
+        "docs/00-master-prompt.md",
+        "docs/03-roadmap.md",
+        "docs/05-task-register.md",
+        "docs/08-decisions.md",
+        "docs/09-continuation.md",
+        "docs/audits/2026-11-14-ast-003-5-license-review.md",
+        "docs/audits/2026-11-14-ast-003-6-navigation.md",
+        "docs/audits/2026-11-14-pre-merge-final-review.md",
+        "docs/audits/2026-11-15-deep-audit-roadmap.md",
+        "docs/audits/2026-11-15-third-party-license-matrix.md",
+        "docs/audits/ast-003-5-upgrade-candidate.md",
+        "package-lock.json",
+        "package.json",
+        "public/404/index.html",
+        "public/favicon.svg",
+        "scripts/check_navigation.py",
+        "scripts/license_distribution_evidence.py",
+        "scripts/test_check_navigation.py",
+        "src/content/docs/examenes-oficiales/index.md",
+        "src/content/docs/index.mdx",
+        "src/content/docs/practicos-tai/index.md"
+      ]
+    },
+    "test/blind-01-art159-manual": {
+      "sha": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "adelanto": 0,
+      "retraso": 47,
+      "diferencias": []
+    },
+    "test/eco-identity-01": {
+      "sha": "311f967356c01237f7aa4308ff3828c8377a3c08",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "311f967356c01237f7aa4308ff3828c8377a3c08",
+      "adelanto": 0,
+      "retraso": 272,
+      "diferencias": []
+    },
+    "test/eco-lifecycle-01": {
+      "sha": "bddd8df43b321be6549a519fb36cedc61086ffa9",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "bddd8df43b321be6549a519fb36cedc61086ffa9",
+      "adelanto": 0,
+      "retraso": 274,
+      "diferencias": []
+    },
+    "test/eco-mixed-qa-01": {
+      "sha": "9f87ef80911e1efd4f11fb789fe724b0b8bb2e9f",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "9f87ef80911e1efd4f11fb789fe724b0b8bb2e9f",
+      "adelanto": 0,
+      "retraso": 276,
+      "diferencias": []
+    },
+    "test/modelo-suma": {
+      "sha": "f4e4bf730f2149122f4e19107cf53a42b56a81ed",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "986317b01eb9b261f2c684faac5772c46a43404d",
+      "adelanto": 1,
+      "retraso": 79,
+      "diferencias": [
+        ".github/workflows/modelo-suma.yml"
+      ]
+    },
+    "test/pmd-ai-consumer-01": {
+      "sha": "d3027171f72453248e57224514d67cc7c146b445",
+      "pr": 200,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 5,
+      "retraso": 39,
+      "diferencias": [
+        "docs/pmd-ai-consumer-01.md",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-consumer-02": {
+      "sha": "4ecb3977d7d3b76e74193f9fdb830f8ff5ac50ab",
+      "pr": 201,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 10,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-consumer-03": {
+      "sha": "a5ce85a803a3b06c054cd14ce13b9be85601f788",
+      "pr": 202,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 15,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-consumer-04": {
+      "sha": "8d0db6e34e21aea5e47c98f715b7e6d5781d4587",
+      "pr": 203,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 22,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-diff-117": {
+      "sha": "b5ab7398b1b3aad0bc60851e69b2855b6ced021a",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "5db056ed0fc14b9454604d017d798a3373f0a78f",
+      "adelanto": 1,
+      "retraso": 52,
+      "diferencias": [
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-diff-117-fixes": {
+      "sha": "01450db23cc5478382ccf1cdd10999b0d413c78a",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "5db056ed0fc14b9454604d017d798a3373f0a78f",
+      "adelanto": 4,
+      "retraso": 52,
+      "diferencias": [
+        "examples/astro-component-lab/src/components/tree-table-model.ts",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-num-literal-01": {
+      "sha": "48f4301d1ec2e5513f94e85621ac637f51e16201",
+      "pr": 204,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 27,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "docs/pmd-ai-num-literal-01.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/pmd-ai-num-literal-01.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-num-literal-03": {
+      "sha": "e80c78070e18ce9c1955d63a2f1141299d9da578",
+      "pr": 205,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 31,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "docs/pmd-ai-num-literal-01.md",
+        "docs/pmd-ai-num-literal-03.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/pmd-ai-num-literal-01.test.mjs",
+        "tests/pmd-ai-num-literal-03.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-num-literal-04": {
+      "sha": "26e86a2a9eb22a6f21809818adbd9d18a206cd2e",
+      "pr": 206,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 35,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "docs/pmd-ai-num-literal-01.md",
+        "docs/pmd-ai-num-literal-03.md",
+        "docs/pmd-ai-num-literal-04.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/pmd-ai-num-literal-01.test.mjs",
+        "tests/pmd-ai-num-literal-03.test.mjs",
+        "tests/pmd-ai-num-literal-04-chromium.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/pmd-ai-num-literal-05": {
+      "sha": "b6e8bdda7a679ccae96b050835fd26629a61f1f6",
+      "pr": 207,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 39,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "docs/pmd-ai-num-literal-01.md",
+        "docs/pmd-ai-num-literal-03.md",
+        "docs/pmd-ai-num-literal-04.md",
+        "docs/pmd-ai-num-literal-05.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/pmd-ai-num-literal-01.test.mjs",
+        "tests/pmd-ai-num-literal-03.test.mjs",
+        "tests/pmd-ai-num-literal-04-chromium.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/remark-directive": {
+      "sha": "1fc28339266d6b31ca8f789a95a21ecca69ab010",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "1fc28339266d6b31ca8f789a95a21ecca69ab010",
+      "adelanto": 0,
+      "retraso": 1132,
+      "diferencias": []
+    },
+    "test/sem-lab-13b2": {
+      "sha": "265e4053353a2cd3313e3fc202cf47d0794b55d2",
+      "pr": 195,
+      "estado": "Experimental",
+      "baseComun": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "adelanto": 8,
+      "retraso": 47,
+      "diferencias": [
+        "docs/tt-root-01-contract.md",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/sem-wrap-art76": {
+      "sha": "ba5bed3b479966cb144f5589d6cce92de0b09e3c",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "ba5bed3b479966cb144f5589d6cce92de0b09e3c",
+      "adelanto": 0,
+      "retraso": 185,
+      "diferencias": []
+    },
+    "test/tt-align-vertical-01": {
+      "sha": "6e4e9ee95c717ea4934b10f3b023c621c9e8d02c",
+      "pr": null,
+      "estado": "Experimental",
+      "baseComun": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "adelanto": 3,
+      "retraso": 47,
+      "diferencias": [
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/tt-root-01b": {
+      "sha": "7aca0601838e428e0fd769f610c6dd9fc071384b",
+      "pr": 194,
+      "estado": "Experimental",
+      "baseComun": "90e91d95bb30f0e42403739256299c1fd82694a2",
+      "adelanto": 7,
+      "retraso": 47,
+      "diferencias": [
+        "docs/tt-root-01-contract.md",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "test/tt065-auto-audit": {
+      "sha": "00d276ad656526c19ed85d282436c5e9dc27c767",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "00d276ad656526c19ed85d282436c5e9dc27c767",
+      "adelanto": 0,
+      "retraso": 266,
+      "diferencias": []
+    },
+    "test/xm-core-02-equivalence": {
+      "sha": "fbb8f92ad9e957627d8990c70c3fa93d50ae1d8b",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "fbb8f92ad9e957627d8990c70c3fa93d50ae1d8b",
+      "adelanto": 0,
+      "retraso": 8,
+      "diferencias": []
+    },
+    "test/xm-native-presentation-01": {
+      "sha": "8bc4a3d1f55cc3e476e49f8f021b1c15030600bf",
+      "pr": 208,
+      "estado": "Experimental",
+      "baseComun": "7eb71565d2375913fee58dee25ffb97555872077",
+      "adelanto": 44,
+      "retraso": 39,
+      "diferencias": [
+        ".github/workflows/ci.yml",
+        "docs/pmd-ai-consumer-01.md",
+        "docs/pmd-ai-consumer-02.md",
+        "docs/pmd-ai-consumer-03.md",
+        "docs/pmd-ai-consumer-04.md",
+        "docs/pmd-ai-num-literal-01.md",
+        "docs/pmd-ai-num-literal-03.md",
+        "docs/pmd-ai-num-literal-04.md",
+        "docs/pmd-ai-num-literal-05.md",
+        "docs/xm-native-presentation-01.md",
+        "experiments/pmd-ai-consumer-02/art13-frozen.json",
+        "experiments/pmd-ai-consumer-03/bridge.mjs",
+        "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+        "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+        "experiments/xm-native-presentation-01/variants.mjs",
+        "src/lib/semantic-batch-review.mjs",
+        "src/lib/semantic-lab.mjs",
+        "tests/pmd-ai-consumer-02.test.mjs",
+        "tests/pmd-ai-consumer-03.test.mjs",
+        "tests/pmd-ai-consumer-04.test.mjs",
+        "tests/pmd-ai-num-literal-01.test.mjs",
+        "tests/pmd-ai-num-literal-03.test.mjs",
+        "tests/pmd-ai-num-literal-04-chromium.test.mjs",
+        "tests/semantic-lab.test.mjs"
+      ]
+    },
+    "work/tt065-eco-fixture": {
+      "sha": "84aef3c70a2352d84855f01bce17cd5b999fd5e1",
+      "pr": null,
+      "estado": "Integrada",
+      "baseComun": "84aef3c70a2352d84855f01bce17cd5b999fd5e1",
+      "adelanto": 0,
+      "retraso": 368,
+      "diferencias": []
+    }
+  },
+  "prs": [
+    [
+      217,
+      "feature/xm-core-03",
+      "e42bb4a346273ac0deb69142b42f57e5df7ca102",
+      "XM-CORE-03: experimental shared native creation",
+      true
+    ],
+    [
+      208,
+      "test/xm-native-presentation-01",
+      "8bc4a3d1f55cc3e476e49f8f021b1c15030600bf",
+      "XM-NATIVE presentation — metadata, style, literal (NO FUSIONAR)",
+      true
+    ],
+    [
+      207,
+      "test/pmd-ai-num-literal-05",
+      "b6e8bdda7a679ccae96b050835fd26629a61f1f6",
+      "PMD-AI-NUM-LITERAL-05 — physical candidate Art40 archive (NO FUSIONAR)",
+      true
+    ],
+    [
+      206,
+      "test/pmd-ai-num-literal-04",
+      "26e86a2a9eb22a6f21809818adbd9d18a206cd2e",
+      "PMD-AI-NUM-LITERAL-04 — real Chromium integration (NO FUSIONAR)",
+      true
+    ],
+    [
+      205,
+      "test/pmd-ai-num-literal-03",
+      "e80c78070e18ce9c1955d63a2f1141299d9da578",
+      "PMD-AI-NUM-LITERAL-03 — upstream 0.2.0 integration (NO FUSIONAR)",
+      true
+    ],
+    [
+      204,
+      "test/pmd-ai-num-literal-01",
+      "48f4301d1ec2e5513f94e85621ac637f51e16201",
+      "PMD-AI-NUM-LITERAL-01 — isolated original numeric titles (NO FUSIONAR)",
+      true
+    ],
+    [
+      203,
+      "test/pmd-ai-consumer-04",
+      "8d0db6e34e21aea5e47c98f715b7e6d5781d4587",
+      "PMD-AI-CONSUMER-04 — native archive transport (NO FUSIONAR)",
+      true
+    ],
+    [
+      202,
+      "test/pmd-ai-consumer-03",
+      "a5ce85a803a3b06c054cd14ce13b9be85601f788",
+      "PMD-AI-CONSUMER-03 — reversible bridge experiment (NO FUSIONAR)",
+      true
+    ],
+    [
+      201,
+      "test/pmd-ai-consumer-02",
+      "4ecb3977d7d3b76e74193f9fdb830f8ff5ac50ab",
+      "PMD-AI-CONSUMER-02 — pinned convergent API differential (NO FUSIONAR)",
+      true
+    ],
+    [
+      200,
+      "test/pmd-ai-consumer-01",
+      "d3027171f72453248e57224514d67cc7c146b445",
+      "PMD-AI-CONSUMER-01 — root profile compatibility (NO FUSIONAR)",
+      true
+    ],
+    [
+      196,
+      "docs/hybrid-edit-01",
+      "79bb04eeebd0dd4ac872c7c5205847d42edf3a4f",
+      "docs: HYBRID-EDIT-01 objetivo permanente posterior a PMD-AI",
+      false
+    ],
+    [
+      195,
+      "test/sem-lab-13b2",
+      "265e4053353a2cd3313e3fc202cf47d0794b55d2",
+      "SEM-LAB-13B.2 — contraste A/B (NO FUSIONAR)",
+      true
+    ],
+    [
+      194,
+      "test/tt-root-01b",
+      "7aca0601838e428e0fd769f610c6dd9fc071384b",
+      "TT-ROOT-01B — laboratorio de raíz única (NO FUSIONAR)",
+      true
+    ],
+    [
+      189,
+      "docs/pmd-ai-01",
+      "10f3aa499e7602effd293b11d76ddbe67a4a428a",
+      "PMD-AI-01: provider-neutral generation and evaluation protocol",
+      false
+    ],
+    [
+      186,
+      "feat/laboratorio-visual-159",
+      "2cd4132431fa399e2c1362ff35ff85d4f40a8257",
+      "Laboratorio visual aislado del artículo 159",
+      false
+    ],
+    [
+      185,
+      "feat/legislative-prompt-catalog",
+      "e0267b763a9cc4b176df3e1a1df6e0c52eb31994",
+      "Versionar el prompt legislativo de TreeTable",
+      false
+    ],
+    [
+      172,
+      "docs/leg-approval-01d-checkpoint",
+      "a2d0979d58b7626b130b71bc7fc4dad8ac1f31a0",
+      "Documentar el punto de arranque de LEG-APPROVAL-01D",
+      false
+    ],
+    [
+      169,
+      "feat/sem-det-01",
+      "2f37b37f6d2c63451a9e6b71489c689419a44b19",
+      "SEM-DET-01: deterministic PMD baseline and corpus audit",
+      false
+    ],
+    [
+      168,
+      "feat/sem-agent-interactive",
+      "c071afbdde302d161005da2e658939d621d3c831",
+      "SEM-AGENT-02 interactive GitHub Models generation",
+      false
+    ],
+    [
+      153,
+      "fix/sem-prompt-numbered-content",
+      "e1ac8d1a18385bfc0a8725aa8057460baad6c281",
+      "SEM-PROMPT-NODE-01: prohibit empty numbered PMD nodes",
+      false
+    ],
+    [
+      140,
+      "docs/audit-20261208-operational",
+      "110f2f9d553b9dc0ba5efe4f25965914e3ad7bd4",
+      "Auditoría integral — checkpoint operativo y curso de acción",
+      true
+    ],
+    [
+      139,
+      "fix/dev-context-01",
+      "140ab3f3d71e097bda12ac9a64790dad6689ff63",
+      "DEV-CONTEXT-01 — Contexto operativo compacto",
+      true
+    ],
+    [
+      138,
+      "fix/sem-storage-01",
+      "4c2e3d850a731e247d4d5871bd5e5d9bdab0a702",
+      "SEM-STORAGE-01 — Persistencia semántica separada",
+      true
+    ],
+    [
+      134,
+      "fix/sem-vis-01",
+      "259d447273dca46a465c38dee97e2f7c4267ae2d",
+      "SEM-VIS-01 — transformación directa y estructura Art56",
+      true
+    ],
+    [
+      112,
+      "fix/obs-gate-manual-01",
+      "7a6b1894df801a28d89793b058ab5f97a5f56813",
+      "fix: OBS-GATE-MANUAL-01 event-aware validation base",
+      false
+    ],
+    [
+      110,
+      "fix/vis02-tt-header",
+      "c4d1f7cb8901d1a770acb65a4a27b64f1d1eb872",
+      "fix: VIS-02 contextual width and TT-HEADER-01 article 55",
+      false
+    ],
+    [
+      109,
+      "docs/chain-01-continuation",
+      "6b4f2e2ccadcc9a6fec1275bb87fa68bae1f7820",
+      "docs: CHAIN-01 protocolo encadenado y bloqueo CI",
+      false
+    ],
+    [
+      74,
+      "feature/matrix-02a-regression",
+      "2e1182b670d31492a14bb18334a49389f2e5ea4a",
+      "MATRIX-02A: pruebas de regresión dedicadas",
+      false
+    ],
+    [
+      24,
+      "feature/idx-01-inicializar",
+      "c338701429bec8eb5c6d38b837b702c53eb5d046",
+      "IDX-01: inicialización controlada del catálogo vacío",
+      false
+    ],
+    [
+      11,
+      "docs/estudio-tai",
+      "0bd92171e1bda8b27ae962d5d456c213313e77e3",
+      "EST-H01 · Gestor de convocatorias y metadatos",
+      false
+    ],
+    [
+      10,
+      "docs/ast-035-astro-editing-survey",
+      "40f2fdb6192d4e0021dbd3f7e2c8fab5f5d13cd0",
+      "docs: document Astro wiki editing patterns",
+      false
+    ],
+    [
+      5,
+      "feature/ast-012-markdown-regression-tests",
+      "51c9b694dd16edc758d9ed39e810330817005039",
+      "AST-012 · Pruebas de regresión del lenguaje Markdown/XMind",
+      true
+    ],
+    [
+      4,
+      "docs/architecture-locations-20261115",
+      "813456e715985c57be75e74e49c12ef38039627f",
+      "Documentar ubicaciones, wiki operativa y diagrama de AstroXmind",
+      false
+    ],
+    [
+      2,
+      "content/tai-practicos-fusion",
+      "12e627990a08a7dc5bfd4a52bd1275ce0ba053ac",
+      "Prácticos TAI: fusionar cinco cuadernos con 22 apartados y soluciones",
+      true
+    ],
+    [
+      1,
+      "security/ast-003-5-dependency-upgrade",
+      "9009ca94f7ef604b9c0fd2178ff84394d7642807",
+      "security: upgrade Astro and Starlight (AST-003.5)",
+      true
+    ]
+  ]
+}

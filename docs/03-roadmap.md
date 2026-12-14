@@ -1,3 +1,13 @@
+# Índice histórico de planes · 14-12-2026
+
+La planificación activa se mantiene exclusivamente en el registro enlazado desde la hoja de ruta. Consultar aquí las decisiones y su contexto original.
+
+[Maestro](00-master-prompt.md) · [Continuidad](09-continuation.md) · [Hoja de ruta](ROADMAP.md) · [Base](stability/baseline.md)
+
+Esta cabecera y el registro prevalecen para prioridades y estado. En las entradas anteriores se consideran sustituidas las colas incompatibles y las restricciones de sesión sobre Work para esta campaña autorizada. Se preservan contratos, evidencias y decisiones técnicas. Fase 0 sólo documental, sin publicación, fusión, limpieza destructiva ni inicio de fase 1.
+
+---
+
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el PMD esperado. Aplicar el [protocolo obligatorio](./semantic-blind-regression.md): congelar propuesta antes de consultar el histórico, comparar, inferir causas generalizables, versionar el único reglamento y repetir regresiones con reserva independiente. ChatGPT, GPT-OSS, Gemini y futuros motores comparten reglas y criterios. Prioridad de la línea de optimización semántica; no modifica aprobaciones ni autoriza publicación. Estado: protocolo documentado, auditoría estática parcial, primera iteración pendiente.
