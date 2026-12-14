@@ -1,0 +1,18 @@
+[
+  {
+    "id": "SYN-03A-A",
+    "version": 1,
+    "title": "Artículo A (experimental, sin valor jurídico)",
+    "file": "A.txt",
+    "bytes": 511,
+    "sha256": "0b2978aef61af3325e9ba0efb2e2d9dfc460a9740403e176b9dfd7019645f664"
+  },
+  {
+    "id": "SYN-03A-B",
+    "version": 1,
+    "title": "Artículo B (experimental, sin valor jurídico)",
+    "file": "B.txt",
+    "bytes": 1088,
+    "sha256": "8ff6411635ad062b83e09765f63002dbdf7eaf61cd5bc101ba760182096138cc"
+  }
+]

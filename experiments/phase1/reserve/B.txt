@@ -1,0 +1,8 @@
+1. La red de jardines de ecos mantendrá dos registros separados, uno para las capturas de sonido y otro para los traslados de semillas resonantes.
+2. Antes de autorizar un traslado, la estación de destino comprobará:
+a) Respecto de cada cápsula, la fecha de cierre y la frecuencia de reposo.
+b) Respecto del envío, que concurra alguna de las siguientes circunstancias:
+1.º Que el jardín de origen haya suspendido la captación nocturna y disponga de una cámara de reserva.
+2.º Que la ruta ordinaria esté cerrada por heladas o que, aun estando abierta, el trayecto supere las seis horas.
+3. Cuando la frecuencia medida durante la descarga difiera de la declarada, la estación, previa audiencia del responsable del envío, aislará las cápsulas afectadas y notificará la incidencia al jardín de origen y a la unidad de escucha que figure en el registro.
+4. Si transcurren tres días sin respuesta, la estación podrá devolver las cápsulas o prolongar el aislamiento por un máximo de cuarenta y ocho horas, salvo que la unidad de escucha haya ordenado su apertura inmediata.
