@@ -64,7 +64,7 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 |---|---|---|
 | 03B.1 Recepción y congelación | 03A | Completo para textos recibidos; no certifica bytes del chat de origen. |
 | 03B.2 Diagnóstico técnico estático | 03B.1 | Completo parcial: preflight estructural y proyección literal; no es prueba de motor. |
-| 03B.3 Consumidor y validación real | 03B.1 | Pendiente entorno Node 24 con dependencias; conservar originales; separar envoltura y cuerpo. |
+| 03B.3 Consumidor y validación real | 03B.1 | CI público: paso 8 success (a3e64c2); cuatro originales privados pendientes de ejecución local. |
 | 03B.4 Dictámenes ciegos | 03B.1 | Paquetes y dictámenes PDF 4/4; congelación y extracción cerradas con reservas; dos etiquetas ocultas; aislamiento no plenamente acreditado. |
 | 03B.5 Comparación y diagnóstico causal | 03B.3–4 | Comparación documental exploratoria realizada; diagnóstico causal definitivo pendiente de 03B.3 y nueva reserva. |
 | 03B.6 Decisión sobre refinamiento | 03B.5 | No promover E1; mantener 05 como referencia existente. Pendiente consumidor real y calibración de rúbrica antes de proponer E2. Sin cambios de prompt. |
@@ -78,4 +78,8 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 
 ## Continuidad 03B.6B–C
 
-[Casos públicos y round-trip](calibration/scope-roundtrip.md). Pin efectivo 0a9b5ec5, distinto de baseline documental da322a39. Diez pares de desarrollo, pruebas estáticas y consumidor, cuatro pruebas nativas vinculadas. No se acredita creación arbitraria compacto→nativo ni cambio topológico. Consumidor y core pendientes de entorno. E2 sigue inactiva.
+[Casos públicos y round-trip](calibration/scope-roundtrip.md). Pin efectivo 0a9b5ec5, distinto de baseline documental da322a39. Diez pares de desarrollo, pruebas estáticas y consumidor, cuatro pruebas nativas vinculadas. No se acredita creación arbitraria compacto→nativo ni cambio topológico. Consumidor y restauración vinculada públicos ejecutados en CI; ver registro siguiente. E2 sigue inactiva.
+
+## CI público · 14-12-2026
+
+Revisión probada a3e64c2ef19c8c759ca7cd54eb960f7410ed58fd. [Run 49271245618, job 151589766955](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49271245618/job/151589766955): paso 8, `PMD-AI-03B public synthetic consumer and pinned round-trip`, completed/success; instalación Node 24 y lockfile correctas. El shell usa set -euo pipefail y ejecuta 10 pruebas estáticas, 20 de consumidor y cuatro nativas vinculadas, con checkout y compilación del pin efectivo 0a9b5ec5e495a1da5f8539da6e59ff9823c359be. Los comandos finalizaron correctamente según el estado del paso; logs individuales aún no recuperables (404 BlobNotFound), no se certifica recuento TAP observado. CI general todavía en ejecución al registrar. Wiki Build 49271245586 success; construcción, paquete y carga de sitio omitidos en ese workflow de PR. CI de PR no publica Pages. Sin originales privados, sin cambios de motor, pin o prompt. 03B.3 público superado a nivel de paso; 03B.3 privado pendiente. 03B.6C restauración vinculada pública superada a nivel de paso; creación generativa y revisión física pendientes. S03/S07 siguen requiriendo juicio semántico. Próximo: comprobar logs, calibrar revisores con casos públicos y definir contrato de creación compacta sin confundirlo con restauración vinculada. E2 no activa ni fase 2.
