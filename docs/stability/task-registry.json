@@ -91,29 +91,172 @@
     "aceptacion": "Hashes comprobables, alcance documental verificado y revisión por PR preparada"
   },
   {
-    "id": "RES-DOC",
-    "tarea": "Revisar diferencias de ramas",
-    "prioridad": "P2",
+    "id": "STABLE-08",
+    "tarea": "Inventario profundo",
+    "prioridad": "P0",
     "dependencias": [
       "STABLE-07"
     ],
-    "estado": "Aplazado",
-    "evidencia": "refs.json",
-    "autonomia": "Parcial",
+    "estado": "Verificado",
+    "evidencia": "recovery-00.json",
+    "autonomia": "Completa",
     "coste": "Medio",
-    "aceptacion": "Decisión documentada con evidencia y alcance autorizado"
+    "aceptacion": "Fecha, ancestro, PR y delta por rama"
   },
   {
-    "id": "RES-CI",
-    "tarea": "Evaluar cobertura automática por rutas",
+    "id": "STABLE-09",
+    "tarea": "Rescate",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-08"
+    ],
+    "estado": "Verificado",
+    "evidencia": "rescue-00.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Material recuperable identificado"
+  },
+  {
+    "id": "STABLE-10",
+    "tarea": "Revisión de PR",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-09"
+    ],
+    "estado": "Verificado",
+    "evidencia": "rescue-00.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "35 orígenes y bases comprobados"
+  },
+  {
+    "id": "STABLE-11",
+    "tarea": "Limpieza",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-10"
+    ],
+    "estado": "Verificado",
+    "evidencia": "changes-00.json",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Bajas recuperables contrastadas con remoto"
+  },
+  {
+    "id": "STABLE-12",
+    "tarea": "Residuos",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-11"
+    ],
+    "estado": "Verificado",
+    "evidencia": "static-00.json",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Candidatos y duplicados inventariados"
+  },
+  {
+    "id": "STABLE-13",
+    "tarea": "Dependencias",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-12"
+    ],
+    "estado": "Verificado",
+    "evidencia": "static-00.json",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Rangos cotejados con el lockfile"
+  },
+  {
+    "id": "STABLE-14",
+    "tarea": "Coste",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-13"
+    ],
+    "estado": "Verificado",
+    "evidencia": "close-00.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Matriz A–H definida"
+  },
+  {
+    "id": "STABLE-15",
+    "tarea": "Jerarquía documental",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-14"
+    ],
+    "estado": "Verificado",
+    "evidencia": "close-00.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Precedencia y excepciones identificadas"
+  },
+  {
+    "id": "STABLE-16",
+    "tarea": "Versión estable",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-15"
+    ],
+    "estado": "Comprobar evidencia externa",
+    "evidencia": "blocks-00.json",
+    "autonomia": "Depende del acceso Git",
+    "coste": "Medio",
+    "aceptacion": "Fusión, CI, Wiki, Pages, recuperación y etiqueta anotada remota"
+  },
+  {
+    "id": "RES-1",
+    "tarea": "Revisar candidatos recuperables",
     "prioridad": "P2",
     "dependencias": [
-      "STABLE-07"
+      "STABLE-16"
     ],
     "estado": "Aplazado",
-    "evidencia": "ci-and-regressions.md",
+    "evidencia": "rescue-00.md",
     "autonomia": "Parcial",
     "coste": "Medio",
-    "aceptacion": "Decisión documentada con evidencia y alcance autorizado"
+    "aceptacion": "Informe reproducible y decisión de alcance"
+  },
+  {
+    "id": "RES-2",
+    "tarea": "Medir CI por rutas",
+    "prioridad": "P2",
+    "dependencias": [
+      "STABLE-16"
+    ],
+    "estado": "Aplazado",
+    "evidencia": "close-00.md",
+    "autonomia": "Parcial",
+    "coste": "Medio",
+    "aceptacion": "Informe reproducible y decisión de alcance"
+  },
+  {
+    "id": "RES-3",
+    "tarea": "Confirmar usos de scripts y dependencias",
+    "prioridad": "P2",
+    "dependencias": [
+      "STABLE-16"
+    ],
+    "estado": "Aplazado",
+    "evidencia": "static-00.json",
+    "autonomia": "Parcial",
+    "coste": "Medio",
+    "aceptacion": "Informe reproducible y decisión de alcance"
+  },
+  {
+    "id": "RES-4",
+    "tarea": "Cotejar los seis documentos de 05",
+    "prioridad": "P2",
+    "dependencias": [
+      "STABLE-16"
+    ],
+    "estado": "Aplazado",
+    "evidencia": "close-00.md",
+    "autonomia": "Parcial",
+    "coste": "Medio",
+    "aceptacion": "Informe reproducible y decisión de alcance"
   }
 ]
