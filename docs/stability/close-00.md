@@ -40,3 +40,9 @@ Consultar [inventario de pruebas](coverage.json). En #221 CI y Wiki vuelven a co
 Para recuperar una rama usar su SHA previo tras comprobar que sigue libre el nombre. En un clon con historial ejecutar git cat-file -e sobre el SHA y crear una rama local mediante git branch NOMBRE SHA. No sobrescribir referencias. Los hashes iniciales de checkpoint.json se verifican en 7cc11d7, antes de actualizar la hoja de ruta. Para esta revisión comprobar SHA256SUMS desde la raíz con sha256sum -c docs/stability/SHA256SUMS. El manifiesto excluye su propio fichero.
 
 En Work leer los [puntos de control](blocks-00.json) y verificar main, el resultado de la PR de cierre y la etiqueta remota. Si falta la etiqueta sólo queda publicarla con Git autenticado sobre el SHA verificado y comprobar su objeto anotado. La siguiente fase requiere un encargo distinto. Su primer paso sería cotejar los seis documentos de 05 y sus hashes sin generar propuestas.
+
+## Cierre de STABLE-16 · 14 de diciembre de 2026
+
+Fase 0 cerrada por decisión del titular con publicación de etiqueta aplazada. La [PR #222](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/222) se integró en `33b41d871afbeed199a2dd8117cf8eb0c1b5b07a` con [CI](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49239970053), [Wiki](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49240271199) y [Pages](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49240271246) correctos. Las 336 sumas verificadas en la recuperación corresponden a esa revisión.
+
+La consulta remota no devolvió la etiqueta. El objeto anotado local `astroxmind-stable-00` es `05570c37e0fe6376b76e889a69ed76d4c413aa1c`. Conservar el bundle homónimo. Al reanudar con autorización, verificar objeto y destino, publicar sólo esa referencia sin forzar y comprobar ambos SHA remotos. Detenerse ante cualquier discrepancia. Esta excepción no bloquea PMD-AI-01.
