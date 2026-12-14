@@ -1,12 +1,12 @@
 # PMD-AI-03B · Entrega y recepción independiente
 Fecha: 2026-12-14. PR #225. Checkpoint inicial 7c64bfd0aa20565454fe5d4d90ca11ea696eb322.
-Estado: BLOQUEADO_GENERACION_INDEPENDIENTE. Preparación 4/4; respuestas 0/4; dictámenes 0/4.
+Estado vigente: RECEPCION_COMPLETA_VALIDACION_PARCIAL_PENDIENTE_DICTAMEN_CIEGO. Preparación 4/4; respuestas recibidas y congeladas localmente 4/4; paquetes ciegos 4/4; dictámenes independientes 0/4.
 
-## Evidencia
+## Evidencia de preparación (checkpoint d95a3e8)
 - 732903a35efd9b6efc19fe0fd0606c10f2470cc9 materializa los cuatro TXT de dispatch/.
 - Reproducción de la concatenación definida por packets.mjs a partir de fuentes y reglas congeladas. Los SHA-256 de reglas, anexo, fuentes y cuatro solicitudes coinciden con requests.json. SHA-256 implementado localmente y contrastado con el vector abc.
 - Diff del commit limitado a cuatro TXT nuevos. Lectura posterior por identificador de commit correcta.
-- No se ejecutó Node ni se repitieron las pruebas 03A en este entorno. No se dispone de clon local ni de sesiones independientes verificables. No se han generado respuestas. No se han utilizado servicios de inferencia externos.
+- No se ejecutó Node ni se repitieron las pruebas 03A en este entorno. No se dispone de clon local ni de sesiones independientes verificables. En ese checkpoint todavía no se habían recibido respuestas. No se habían utilizado servicios de inferencia externos.
 - No se modifican reglas, fuentes, matriz, consumidor, pines ni producción. No fusionar, desplegar o iniciar fase 2.
 
 ## Entrega individual
@@ -28,5 +28,14 @@ El validador existente congela respuesta y hash sin sobrescribir y emite diagnó
 ## Evaluación ciega
 Tras congelar todas las devoluciones, el operador asigna cuatro códigos aleatorios opacos, guarda la correspondencia en archivo privado separado y entrega a un evaluador independiente sólo la fuente, propuesta y código, nunca nombre original, variante, prompt, agente o resultados de otros evaluadores. Aplicar la matriz de README.md con el juicio manual requerido. Cerrar y congelar dictámenes antes de revelar la clave. Separar ausencia de evidencia, defecto de validador y defecto de generador. No convertir diagnóstico en aprobación ni afirmar generalización con dos casos.
 
+## Recepción y controles · 14-12-2026
+
+- Cuatro textos de devolución conservados localmente en UTF-8 sin LF final; SHA-256 distintos y verificados por lectura de los bytes en Python y Node. Los hashes de fuentes A/B coinciden con sources.json. Identidad de solicitud asociada según orden declarado de entrega; no se certifica el mensaje efectivamente enviado en cada chat. Los hashes de los TXT de entrada se habían reproducido en 732903a.
+- Modelo y razonamiento declarados por operador: GPT-6.2 · High. Confirma cuatro chats temporales separados. No acredita configuración constante, prompt único ni ausencia de regeneraciones o instrucciones adicionales; modo no personalizado, herramientas, versión interna y condiciones individuales desconocidos. No interpretar casillas no confirmadas como infracciones demostradas. Aislamiento no acreditado; resultados exploratorios, no comparación causal concluyente.
+- Los textos recibidos carecen de cercas Markdown externas (0/4). No se puede determinar si se perdieron al copiar o si el generador omitió la envoltura. No se añade ni modifica una cerca en el original.
+- Diagnóstico estático en Python y sección estructural transcrita de validate.mjs ejecutada separadamente con Node 22.16.0: 4/4 de sintaxis de lista y catálogo, forma de jerarquía, secuencia/nivel/padre de marcadores originales, coherencia formal editorial y metadatos de descriptores; concordancia entre ambas implementaciones. Proyección literal estática: cabecera 4/4, cotejo exacto con LF de fuente 0/4, cotejo normalizado sólo espacios 4/4, secuencia de puntuación 4/4 y conjunciones 4/4; 17 saltos internos, 4 inmediatamente tras coma y 0 comas desplazadas. No juzga naturalidad, ámbito semántico, calidad de descriptores ni cantidades.
+- No se ejecutó validate.mjs completo, compare05 ni TreeTable real: runtime Node 22, dependencias y clon no disponibles, red del contenedor sin acceso a GitHub. No se repiten ni se declaran nuevas pruebas de integración/CI. Sin nuevos servicios de inferencia externos. No confundir diagnóstico estático con V06, fidelidad del consumidor o aprobación.
+- Cuatro paquetes individuales con código aleatorio opaco, fuente, propuesta y rúbrica común, sin variante, agente, resultados ni clave. Se verificó separación de códigos, coincidencia del texto de propuesta con la copia congelada y contenido de ZIP. Custodia de originales, hashes, ficha y diagnósticos privada fuera de GitHub; clave de correspondencia en archivo independiente. No se incorporan originales, códigos, clave ni dictámenes al repositorio.
+
 ## Siguiente acción y reversión
-Recibir cuatro devoluciones con sus fichas. Sin ellas no hay cotejo ni selección de variante. Reversión: retirar dispatch/ y este registro en la rama experimental, sin afectar a 03A.
+Ejecutar consumidor real en checkout autorizado con Node 24 y dependencias, sin alterar los originales; distinguir ausencia de envoltura recibida del análisis del cuerpo. Obtener cuatro dictámenes independientes con la rúbrica común y los paquetes individuales, congelarlos antes de desvelar la clave. Sólo entonces comparar resultados, clasificar causas y decidir si procede proponer cambios al prompt. Dado el aislamiento no acreditado y los dos casos, cualquier conclusión será exploratoria; repetir con reserva inédita y controles acreditados antes de certificar una mejora. No modificar prompt, pin, motor o producción, no fusionar, publicar ni iniciar fase 2. Reversión: retirar el material de preparación y sus enlaces en la rama experimental, conservando la evidencia privada.

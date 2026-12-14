@@ -54,4 +54,20 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 
 ## Continuidad PMD-AI-03A
 
-[Reserva sintética, matriz y protocolo](reserve/README.md). Sustituye la selección provisional de 125 y 150 como reserva. Ambos quedan para regresión histórica. Generación independiente pendiente.
+[Reserva sintética, matriz y protocolo](reserve/README.md). Sustituye la selección provisional de 125 y 150 como reserva. Ambos quedan para regresión histórica.
+
+## Hoja de ruta inmediata · PMD-AI-03B
+
+[Checkpoint de recepción y limitaciones](reserve/03B-checkpoint.md). Se han recibido cuatro devoluciones y preparado cuatro paquetes ciegos; los originales, hashes individuales, diagnósticos por identidad y clave se conservan fuera del repositorio. La independencia no se considera acreditada.
+
+| Paso | Dependencia | Estado / condición de salida |
+|---|---|---|
+| 03B.1 Recepción y congelación | 03A | Completo para textos recibidos; no certifica bytes del chat de origen. |
+| 03B.2 Diagnóstico técnico estático | 03B.1 | Completo parcial: preflight estructural y proyección literal; no es prueba de motor. |
+| 03B.3 Consumidor y validación real | 03B.1 | Pendiente entorno Node 24 con dependencias; conservar originales; separar envoltura y cuerpo. |
+| 03B.4 Dictámenes ciegos | 03B.1 | Paquetes 4/4; dictámenes 0/4; evaluadores independientes, clave privada y cierre previo a desvelar. |
+| 03B.5 Comparación y diagnóstico causal | 03B.3–4 | Pendiente; conclusiones exploratorias por aislamiento no acreditado. |
+| 03B.6 Decisión sobre refinamiento | 03B.5 | Pendiente autorización y evidencia; sin cambio actual a 05 ni 05-E1. |
+| 03B.7 Nueva reserva inédita | 03B.6 | Pendiente; protocolo acreditado antes de afirmar generalización. |
+
+No activa fase 2 ni modifica la hoja de ruta de producción. No usar estos casos como reserva inédita una vez evaluados.
