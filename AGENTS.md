@@ -1,3 +1,5 @@
+**Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](docs/stability/close-00.md) · [Registro 01–16](docs/stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
+
 # Inicio de trabajo · 14-12-2026
 
 Leer primero el documento maestro, después la continuidad y el registro enlazado. Verificar rama, SHA, cambios locales y último checkpoint antes de actuar. WORK-LITE-01 permite trabajo documental autorizado en Work. Reutilizar evidencias por SHA, agrupar lecturas y ejecutar sólo verificaciones pertinentes. No relanzar CI sin causa. Registrar impedimentos y avanzar en tareas independientes.

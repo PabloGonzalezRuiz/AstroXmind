@@ -1,0 +1,68 @@
+[
+  {
+    "bloque": "A",
+    "fecha": "2026-12-14",
+    "inicio": "77929bdab7f26b9761a01fbe32de143b195b9dab",
+    "resultado": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "tareas": "07C",
+    "evidencia": "close-00.md",
+    "riesgo": "SHA concurrente",
+    "proxima": "08",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  },
+  {
+    "bloque": "B",
+    "fecha": "2026-12-14",
+    "inicio": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "resultado": "árbol documental de la PR docs/stable-00-close",
+    "tareas": "08–11",
+    "evidencia": "changes-00.json",
+    "riesgo": "No recrear ramas encima de cambios",
+    "proxima": "12",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  },
+  {
+    "bloque": "C",
+    "fecha": "2026-12-14",
+    "inicio": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "resultado": "árbol documental de la PR docs/stable-00-close",
+    "tareas": "12–13",
+    "evidencia": "static-00.json",
+    "riesgo": "Uso dinámico",
+    "proxima": "14",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  },
+  {
+    "bloque": "D",
+    "fecha": "2026-12-14",
+    "inicio": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "resultado": "árbol documental de la PR docs/stable-00-close",
+    "tareas": "14",
+    "evidencia": "close-00.md",
+    "riesgo": "Duraciones no disponibles",
+    "proxima": "15",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  },
+  {
+    "bloque": "E",
+    "fecha": "2026-12-14",
+    "inicio": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "resultado": "árbol documental de la PR docs/stable-00-close",
+    "tareas": "15",
+    "evidencia": "task-registry.json",
+    "riesgo": "Conservar histórico",
+    "proxima": "16",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  },
+  {
+    "bloque": "F",
+    "fecha": "2026-12-14",
+    "inicio": "237b6a34cf0dd4bc0d429408cfa1c6fcc13306cb",
+    "resultado": "árbol documental de la PR docs/stable-00-close",
+    "tareas": "16",
+    "evidencia": "SHA256SUMS",
+    "riesgo": "Etiqueta remota requiere Git autenticado",
+    "proxima": "Verificar merge y etiqueta, detener",
+    "recuperacion": "worktree aislado sobre inicio y manifiesto"
+  }
+]

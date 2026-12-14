@@ -1,3 +1,5 @@
+**Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](stability/close-00.md) · [Registro 01–16](stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
+
 # Reanudación de WORK-FASE-00 · 14-12-2026
 
 Base 77929bd tras #220. Consultar el último checkpoint disponible en docs/stability y comparar con main. #212 incorporó SEM-PROMPT-05 y conserva 03. #216 aportó pruebas. #217 permanece experimental. No retomar automáticamente CONSUMER-01 ni las colas de diciembre. Tras el bloque C termina la campaña. La revisión de la PR queda separada de cualquier fusión.

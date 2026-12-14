@@ -1,3 +1,5 @@
+**Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](stability/close-00.md) · [Registro 01–16](stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
+
 # Mandato operativo · 14-12-2026
 
 Mantener la reversibilidad XMind ↔ PMD, la identidad de nodos, la fuente canónica y la aprobación individual. Aplicar MET-01 y SEM-BLIND-01 en su ámbito. OBS es diagnóstico. Las pruebas críticas siguen vigentes. Distinguir resultados de CI, despliegue y aceptación física. Registrar evidencia, dependencias y criterio de cierre antes de cambiar estados.
