@@ -65,9 +65,9 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 | 03B.1 Recepción y congelación | 03A | Completo para textos recibidos; no certifica bytes del chat de origen. |
 | 03B.2 Diagnóstico técnico estático | 03B.1 | Completo parcial: preflight estructural y proyección literal; no es prueba de motor. |
 | 03B.3 Consumidor y validación real | 03B.1 | Pendiente entorno Node 24 con dependencias; conservar originales; separar envoltura y cuerpo. |
-| 03B.4 Dictámenes ciegos | 03B.1 | Paquetes 4/4; dictámenes 0/4; evaluadores independientes, clave privada y cierre previo a desvelar. |
-| 03B.5 Comparación y diagnóstico causal | 03B.3–4 | Pendiente; conclusiones exploratorias por aislamiento no acreditado. |
-| 03B.6 Decisión sobre refinamiento | 03B.5 | Pendiente autorización y evidencia; sin cambio actual a 05 ni 05-E1. |
+| 03B.4 Dictámenes ciegos | 03B.1 | Paquetes y dictámenes PDF 4/4; congelación y extracción cerradas con reservas; dos etiquetas ocultas; aislamiento no plenamente acreditado. |
+| 03B.5 Comparación y diagnóstico causal | 03B.3–4 | Comparación documental exploratoria realizada; diagnóstico causal definitivo pendiente de 03B.3 y nueva reserva. |
+| 03B.6 Decisión sobre refinamiento | 03B.5 | No promover E1; mantener 05 como referencia existente. Pendiente consumidor real y calibración de rúbrica antes de proponer E2. Sin cambios de prompt. |
 | 03B.7 Nueva reserva inédita | 03B.6 | Pendiente; protocolo acreditado antes de afirmar generalización. |
 
-No activa fase 2 ni modifica la hoja de ruta de producción. No usar estos casos como reserva inédita una vez evaluados.
+[Informe comparativo 03B.4–5](reserve/03B-comparison.md). No activa fase 2 ni modifica la hoja de ruta de producción. No usar estos casos como reserva inédita una vez evaluados.

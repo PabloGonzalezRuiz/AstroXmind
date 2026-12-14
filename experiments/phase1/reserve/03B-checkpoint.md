@@ -1,6 +1,6 @@
 # PMD-AI-03B · Entrega y recepción independiente
 Fecha: 2026-12-14. PR #225. Checkpoint inicial 7c64bfd0aa20565454fe5d4d90ca11ea696eb322.
-Estado vigente: RECEPCION_COMPLETA_VALIDACION_PARCIAL_PENDIENTE_DICTAMEN_CIEGO. Preparación 4/4; respuestas recibidas y congeladas localmente 4/4; paquetes ciegos 4/4; dictámenes independientes 0/4.
+Estado vigente: DICTAMENES_RECIBIDOS_COMPARACION_EXPLORATORIA_CON_RESERVAS. Preparación 4/4; respuestas 4/4; dictámenes PDF 4/4; consumidor real pendiente.
 
 ## Evidencia de preparación (checkpoint d95a3e8)
 - 732903a35efd9b6efc19fe0fd0606c10f2470cc9 materializa los cuatro TXT de dispatch/.
@@ -37,5 +37,5 @@ Tras congelar todas las devoluciones, el operador asigna cuatro códigos aleator
 - No se ejecutó validate.mjs completo, compare05 ni TreeTable real: runtime Node 22, dependencias y clon no disponibles, red del contenedor sin acceso a GitHub. No se repiten ni se declaran nuevas pruebas de integración/CI. Sin nuevos servicios de inferencia externos. No confundir diagnóstico estático con V06, fidelidad del consumidor o aprobación.
 - Cuatro paquetes individuales con código aleatorio opaco, fuente, propuesta y rúbrica común, sin variante, agente, resultados ni clave. Se verificó separación de códigos, coincidencia del texto de propuesta con la copia congelada y contenido de ZIP. Custodia de originales, hashes, ficha y diagnósticos privada fuera de GitHub; clave de correspondencia en archivo independiente. No se incorporan originales, códigos, clave ni dictámenes al repositorio.
 
-## Siguiente acción y reversión
-Ejecutar consumidor real en checkout autorizado con Node 24 y dependencias, sin alterar los originales; distinguir ausencia de envoltura recibida del análisis del cuerpo. Obtener cuatro dictámenes independientes con la rúbrica común y los paquetes individuales, congelarlos antes de desvelar la clave. Sólo entonces comparar resultados, clasificar causas y decidir si procede proponer cambios al prompt. Dado el aislamiento no acreditado y los dos casos, cualquier conclusión será exploratoria; repetir con reserva inédita y controles acreditados antes de certificar una mejora. No modificar prompt, pin, motor o producción, no fusionar, publicar ni iniciar fase 2. Reversión: retirar el material de preparación y sus enlaces en la rama experimental, conservando la evidencia privada.
+## Cierre y siguiente acción
+[Comparación exploratoria 03B.4–5](03B-comparison.md). Cuatro PDF congelados y matriz previa al desvelado guardada en custodia privada. Dos etiquetas ocultas, divergencia en literal exacto por criterio de reconstrucción, ninguna mejora diferencial demostrada de 05-E1. Pendiente 03B.3 consumidor real y calibración de rúbrica antes de refinamiento. No modificar prompt, pin, motor o producción, no fusionar, publicar originales ni iniciar fase 2. Reversión: retirar el material documental experimental conservando la evidencia privada.
