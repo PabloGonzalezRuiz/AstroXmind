@@ -35,7 +35,12 @@
     "semantic:check": "node scripts/semantic-check.mjs",
     "test:semantic": "node --test tests/semantic-objects.test.mjs tests/semantic-persist.test.mjs tests/semantic-lab.test.mjs tests/semantic-agent.test.mjs tests/semantic-document.test.mjs",
     "test:security": "node --test tests/obs-transport.test.mjs tests/obs-boundaries.test.mjs",
-    "dev:cost": "node scripts/dev-cost.mjs"
+    "dev:cost": "node scripts/dev-cost.mjs",
+    "dev:status": "node scripts/work.mjs status",
+    "check:docs": "node scripts/work.mjs docs",
+    "check:fast": "npm run check:docs && node --test tests/work.test.mjs",
+    "check:affected": "node scripts/work.mjs affected",
+    "check:full": "npm run check:fast && npm run check && npm run build && npm run semantic:check"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",
