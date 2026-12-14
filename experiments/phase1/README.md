@@ -1,0 +1,20 @@
+# Fase 1 · Laboratorio aislado
+
+Base 7f0b321725f3d5c0db362ab13f2207ee83d3eaa5 de AstroXmind. La PR #224 contiene la planificación. La PR histórica de protocolo neutral y los experimentos de consumidor no son esta entrega. Sin importar sus ramas ni activar otro proveedor.
+
+## PMD-AI-01 · Procedencia y diferencias
+
+Desde la raíz, ejecutar `python3 experiments/phase1/audit.py DIR_ZIP DIR_DIFF` con directorios existentes. [Inventario](inventory.json) registra bytes y SHA-256 sin normalizar de cada ZIP, documento en orden de manifiesto, 03 y 05. La clave de grupo es una abreviatura del hash de la lista ordenada de rutas, tamaños y hashes. Los parches locales grupo-número comparan cada original con la sección 05. Para separar se retiran el encabezado DOCUMENTO, la línea vacía introductoria y un LF separador entre bloques. 03 se compara con el cuarto bloque. No se distribuyen fuentes privadas.
+
+15 ZIP, 90 entradas verificadas con su manifiesto interno, sin discrepancias. Esto comprueba consistencia interna, no firma ni filiación histórica. Tres grupos distintos. v1 y v1.1 hasta v1.2.0-rc.2 comparten los seis documentos (fc391618d03fd13c). 1.0.1 cambia manual y reglas (c3fd7ea3443e14a7). 1.0.2 (4a1ee0a1adbf42b6) cambia los seis y mueve bundle/manifest.json a bundle-manifest.json bajo ai/semantic/v1/. Ninguna de sus seis secciones es idéntica a 05. El número 1.0.2 del catálogo incrustado no identifica por sí solo sus bytes.
+
+| Orden y nombre en bundle | Bytes v1 / 1.0.1 / 1.0.2 / 05 | Diferencia relevante |
+|---|---|---|
+| 1 README.md | 3428 / 3018 / 671 / 725 | El ciclo experimental amplio queda fuera del manual corto. De objeto document, title, source en 1.0.2 a sección Objetivo en 05. Mantener MET-01 fuera de la generación. |
+| 2 pmd-treetable-implemented.md | 10441 / 10441 / 1998 / 1996 | El compacto omite identificación, plegado, clases, reinicio, numeración romana y otras opciones de implementación. 05 exige raíz única. No sustituir la especificación del motor. |
+| 3 catalog.json | 2712 / 2712 / 2287 / 2298 | 1.0.2 exige un descriptor hijo. 05 cambia esa restricción por una raíz que contiene todos los apartados. |
+| 4 semantic-prompt.md | 4944 / 5000 / 4545 / 3685 | Se llama semantic-rules.md dentro de 05. De JSON candidate/needs_review en 1.0.2 a bloque Markdown. Añade ordinales, cantidades destacadas, alcance y cortes gramaticales. 03 ya usa bloque Markdown pero separa el tema. |
+| 5 examples.md | 1957 / 1957 / 1739 / 1695 | En Custodia de objetos desaparece el descriptor separado. El marcador pasa bajo la raíz y se desplaza su subárbol. |
+| 6 validation.md | 1211 / 1211 / 1077 / 1149 | V02 de 1.0.2 acepta hermanos, V02 de 05 exige descendientes. V06 sigue necesitando revisión independiente. |
+
+En #212 (860847c) el laboratorio selecciona 05 por defecto. sem-lab.astro importa cada archivo completo como texto. semantic-lab.mjs usa el título recortado y el literal, sin document, con explicitHeading=false. semantic-prompt.mjs concatena reglas, procedencia JSON, título y literal. La copia complete no agrega instrucciones. El título interno semantic-rules.md no es una ruta que deba abrir Astro. Sin referencias a los dos manifiestos en src o scripts de esta base. El script semantic-blind-manual.mjs usa 03 con cabecera explícita y no reproduce 05.

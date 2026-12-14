@@ -1,0 +1,292 @@
+{
+  "packages": {
+    "pmd-ai-compact-legislative-v1.0.1.zip": {
+      "zipBytesSha256": [
+        45893,
+        "dbf40c443b52ad91b60590b7e76d6ad0dd431273ad86989075a8d8798e72f6e8"
+      ],
+      "version": "1.0.1-candidate",
+      "manifest": "ai/semantic/v1/bundle-manifest.json",
+      "group": "c3fd7ea3443e14a7",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.1.zip": {
+      "zipBytesSha256": [
+        28821,
+        "6399fb43e7a605e5ecca73a801b201ebd8e9601e0b32861a9f40b10b76a66fdd"
+      ],
+      "version": "1.1.1-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.2.zip": {
+      "zipBytesSha256": [
+        30905,
+        "4121996b958dd633471ca2d2816cb015dabb563deed3b6ae8ae08b42fdca54ba"
+      ],
+      "version": "1.1.1-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.3.zip": {
+      "zipBytesSha256": [
+        36771,
+        "2ea88541bd09f9a43250a2d17cb98512573420ae0de88c525b7ebfb5b6b794c3"
+      ],
+      "version": "1.1.3-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.4.zip": {
+      "zipBytesSha256": [
+        41599,
+        "d0daf4411b4be4c9092fb7aa5af12ae0b338427ffe7646b7726e27ea07f63b7c"
+      ],
+      "version": "1.1.4-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.5.zip": {
+      "zipBytesSha256": [
+        49657,
+        "a4b53fe03e5f4e47d8354aa8e0f9864691814ca860e6826556dbe8a7c12678e8"
+      ],
+      "version": "1.1.5-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.6.zip": {
+      "zipBytesSha256": [
+        59742,
+        "d11953c0ddc8c5c8d8f47891f92d121240589a5d905257a1f2bf422a11f8bb8c"
+      ],
+      "version": "1.1.6-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.7.zip": {
+      "zipBytesSha256": [
+        88974,
+        "e8be2da869e47456450632f0e1a44ff43e26bd514ee96937c000b74fb6ef971f"
+      ],
+      "version": "1.1.7-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.8.zip": {
+      "zipBytesSha256": [
+        115931,
+        "c4548c28e7b07f5b35183d2aa3165366f032ef30f5c22d457e71f3da144e347e"
+      ],
+      "version": "1.1.8-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.9.zip": {
+      "zipBytesSha256": [
+        122990,
+        "c4e3ebb7df3ff45f887bdfbc258a2d0d1e2761d4f834981d559eaa6106eb97b6"
+      ],
+      "version": "1.1.9-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.1.zip": {
+      "zipBytesSha256": [
+        28239,
+        "f0c6cc478aa41f572bc1bd4f6d2b464ff357e6b08579ca36b7a784d17361b50c"
+      ],
+      "version": "1.1.0-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.2.0-rc.1.zip": {
+      "zipBytesSha256": [
+        141966,
+        "cae64158becea107537d3aa3b6dcfa032221670661a6ea3c092008a182647d96"
+      ],
+      "version": "1.1.9-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.2.0-rc.2.zip": {
+      "zipBytesSha256": [
+        167507,
+        "fc968124c970f701960142ee6fb53267dbdf8d3afc38cca89a67072067e3dd9d"
+      ],
+      "version": "1.1.9-consolidated",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-system-v1.zip": {
+      "zipBytesSha256": [
+        20421,
+        "7f0341495fe29fa393b1d49fe343a99222f90d63d33913b0040255f0ced8e0d4"
+      ],
+      "version": "1.0.0-candidate",
+      "manifest": "ai/semantic/v1/bundle/manifest.json",
+      "group": "fc391618d03fd13c",
+      "mismatches": []
+    },
+    "pmd-ai-zero-leakage-v1.0.2.zip": {
+      "zipBytesSha256": [
+        46230,
+        "1e19496e10853574ddada58c4fb4ab4a69e345f00f76ea6c8b979623a5c9c600"
+      ],
+      "version": "1.0.2-candidate",
+      "manifest": "ai/semantic/v1/bundle-manifest.json",
+      "group": "4a1ee0a1adbf42b6",
+      "mismatches": []
+    }
+  },
+  "groups": {
+    "c3fd7ea3443e14a7": [
+      [
+        "ai/semantic/v1/bundle/README.md",
+        3018,
+        "d62c32167b21922f4d763770cf214f55a1ac7b2df89365baf8ec1a88b314540c"
+      ],
+      [
+        "ai/semantic/v1/bundle/pmd-treetable-implemented.md",
+        10441,
+        "3f5a5aca73171df6a9e17370a867cf72edfe175e207c576c48d5278016f9a525"
+      ],
+      [
+        "ai/semantic/v1/bundle/catalog.json",
+        2712,
+        "44649d282b0d0a364de7a6d1786c943f82aac45d0877c76d758da13b760284b7"
+      ],
+      [
+        "ai/semantic/v1/bundle/semantic-prompt.md",
+        5000,
+        "02ceb85f0cc779b2fdb7b5910cca8569ead6c304e7882f9f21e4cd2dff4d18c6"
+      ],
+      [
+        "ai/semantic/v1/bundle/examples.md",
+        1957,
+        "a4c2bd4fa9cbaa9e5dd19a59bff160bcce292d6d9f262ef23f953f2e934ded69"
+      ],
+      [
+        "ai/semantic/v1/bundle/validation.md",
+        1211,
+        "6940a0a4952a818454a8ee4a8fe51170604afae97ac0483cf893464fe94afce9"
+      ]
+    ],
+    "fc391618d03fd13c": [
+      [
+        "ai/semantic/v1/bundle/README.md",
+        3428,
+        "84431ae7f843ef0b482758238d8ca20911176e27c765d86a723c1751c65a5405"
+      ],
+      [
+        "ai/semantic/v1/bundle/pmd-treetable-implemented.md",
+        10441,
+        "3f5a5aca73171df6a9e17370a867cf72edfe175e207c576c48d5278016f9a525"
+      ],
+      [
+        "ai/semantic/v1/bundle/catalog.json",
+        2712,
+        "44649d282b0d0a364de7a6d1786c943f82aac45d0877c76d758da13b760284b7"
+      ],
+      [
+        "ai/semantic/v1/bundle/semantic-prompt.md",
+        4944,
+        "e62ecdb9deab683ef9cfb3fbdb9ce786062c11441fafdb0e3e00870cfe4d83ac"
+      ],
+      [
+        "ai/semantic/v1/bundle/examples.md",
+        1957,
+        "a4c2bd4fa9cbaa9e5dd19a59bff160bcce292d6d9f262ef23f953f2e934ded69"
+      ],
+      [
+        "ai/semantic/v1/bundle/validation.md",
+        1211,
+        "6940a0a4952a818454a8ee4a8fe51170604afae97ac0483cf893464fe94afce9"
+      ]
+    ],
+    "4a1ee0a1adbf42b6": [
+      [
+        "ai/semantic/v1/bundle/README.md",
+        671,
+        "a0f9b53d7acd4fffe17b1c74208228d605526838503714a166b9b74387833e04"
+      ],
+      [
+        "ai/semantic/v1/bundle/pmd-treetable-implemented.md",
+        1998,
+        "5e95a86a958a10ce31bbf5abfeba114dd5453acd9d3dfd02ba737dc5fe2803c5"
+      ],
+      [
+        "ai/semantic/v1/bundle/catalog.json",
+        2287,
+        "86b9d2459f909480c6a7f38367467ae8963471b6fef2dbf43d57121513947d30"
+      ],
+      [
+        "ai/semantic/v1/bundle/semantic-prompt.md",
+        4545,
+        "64cc0aa176a185d213b71db1e0adfde217a0741a032f5228d432b0fb93ecd84a"
+      ],
+      [
+        "ai/semantic/v1/bundle/examples.md",
+        1739,
+        "45cdb700f62955028bffcda111fa13bfe23a0e27df321aab520bbe973e5a4927"
+      ],
+      [
+        "ai/semantic/v1/bundle/validation.md",
+        1077,
+        "c7c6b183602ef6c70623c19c4c5ea41ce1d2aaa3ab7bce551c1a1b53bca6ef75"
+      ]
+    ]
+  },
+  "prompt03": [
+    2615,
+    "54c2f6724d84b8eac7075d403fcba865d7ccfbb80ac5d1eb3dbbeac298ba751a"
+  ],
+  "prompt05": [
+    11925,
+    "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c"
+  ],
+  "sections": [
+    [
+      "README.md",
+      725,
+      "c553083b2bfd087238176cb39518704fa43110f12782db614911aecb39f900b2"
+    ],
+    [
+      "pmd-treetable-implemented.md",
+      1996,
+      "88eb6480f3323ce8eda72d8a481dccbd41b2660bad9b59cd8e191f91f6e5344f"
+    ],
+    [
+      "catalog.json",
+      2298,
+      "7481f9a0d5fb65a4806a562da45a1c2af9b5b9a0ee04abf8425089ecd9f3239d"
+    ],
+    [
+      "semantic-rules.md",
+      3685,
+      "9fd6e7ed176007a82dd851118f539ced8e0e98301577521450ac5530e61dc149"
+    ],
+    [
+      "examples.md",
+      1695,
+      "fb8a118dd25256eefb94cb32fdab8ee62609f50c5e205e463394b92cdcfb399b"
+    ],
+    [
+      "validation.md",
+      1149,
+      "f25e0503970c28671297694501f942afaceeea725b640cc43223a910ff00b610"
+    ]
+  ]
+}
