@@ -1,0 +1,13 @@
+# 03B.6B–C · Casos públicos y pin efectivo
+
+No es reserva ciega ni cambio de prompt. Casos S01–S10 de desarrollo, cada uno con positivo y mutación negativa que conserva literal. S03 y S07 requieren juicio manual, no se declara detección automática. S04 combina testigo de alcance y relación directa. El lector estático sólo conoce este subconjunto de sintaxis; el test real usa semanticLabRows y treeReadingSegments. Verificar los contraejemplos con el consumidor, no sólo la igualdad textual. El juicio de alcance de fuentes ambiguas es una convención de los casos de desarrollo, no doctrina jurídica.
+
+## Pin efectivo
+AstroXmind src/lib/tt05-core-pin.mjs y scripts/tt05-proof.json fijan 0a9b5ec5e495a1da5f8539da6e59ff9823c359be, no da322a39 (baseline documental anterior). El core 0.2.0 exige Node >=24. No cambiar pin. native-treetable-pmd.ts exporta PMD documental vinculado con archiveSha256, sheetId/rootId e IDs; permite edición de título y marcador original, rechaza topología y propiedades no soportadas. native-enumeration proyecta descriptores a role=descriptor, raíz toptitle a heading, y sólo ciertos contadores nativos a arabic. No transporta literalmente los cuatro atributos compactos en todos los casos. Un round-trip sin edición prueba preservación de archivo, no creación arbitraria de una TreeTable desde lista generativa.
+
+## Reproducción
+Desde raíz AstroXmind: `node --test experiments/phase1/calibration/scope-static.test.mjs` (sin dependencias externas). Con Node 24 y npm ci --ignore-scripts: `node --test experiments/phase1/calibration/scope-consumer.test.mjs`.
+Para nativo: checkout separado de xmind-md-ts en pin completo, npm ci --ignore-scripts, npm run build; fijar XMIND_MD_TS_CHECKOUT a ruta absoluta; desde AstroXmind ejecutar `node --test experiments/phase1/calibration/native-bound.test.mjs`. No usa originales. Validar que la ruta de importación fflate existe en paquete instalado; si cambia, resolver export de paquete desde checkout, no sustituir por mock. Ejecutar también test/native-treetable-pmd.test.ts del core con su runner. No confundir rechazo topológico esperado con regresión. Falta ruta contractual compacto→nativo→compacto para creación y revisión física Desktop/Android; no afirmar reversibilidad generativa.
+
+## Estado
+Entorno inspeccionado Node 22.16.0/npm 10.9.2, micromark, extensión GFM, node-html-parser y fflate no resolubles; git ls-remote y npm view fallan DNS. Pruebas consumidor y core preparadas, no ejecutadas. Pruebas estáticas pendientes de ejecución del archivo exacto; se registrará resultado aparte. No CI con evidencia privada. No fase 2.

@@ -43,3 +43,7 @@ Tras congelar todas las devoluciones, el operador asigna cuatro códigos aleator
 ## Continuidad de calibración
 
 Intentos git ls-remote y npm view fallaron por DNS. Node 22.16.0, sin dependencias requeridas ni cache detectada. No transferir evidencia a CI. Se añade ejecutor privado para Node 24 (no ejecutado), rúbrica calibrada propuesta, helpers y 12 fixtures comprobados en V8; no confundir con ejecución Node/TreeTable. [Hoja de ruta](../README.md#continuidad-03b6ab--calibración-preliminar). Especificación E2 condicionada, no prompt activo; motor y round-trip pendientes. No nuevos dictámenes.
+
+## Continuidad 03B.6B–C
+
+Pin efectivo verificado en configuración y prueba de bundle: 0a9b5ec5e495a1da5f8539da6e59ff9823c359be. Se preparan casos públicos y pruebas reproducibles de alcance y restauración vinculada. Consumidor y núcleo bloqueados por DNS/dependencias/Node 24. Consultar [registro](../calibration/scope-roundtrip.md). No tocar 05/E1, no activar E2 ni fase 2.

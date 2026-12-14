@@ -75,3 +75,7 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 ## Continuidad 03B.6A–B · calibración preliminar
 
 [Rúbrica v1](calibration/rubric.md) · [Especificación E2 no activa](calibration/E2-spec.md) · [Ejecutor privado](calibration/run-private.mjs). Diagnóstico DNS de GitHub y npm fallido, Node local 22.16.0, dependencias ausentes. 03B.3 sigue bloqueada; ejecutar en checkout autorizado con Node 24, npm ci --ignore-scripts y custodia extraída fuera del repositorio. Desde raíz: `node experiments/phase1/calibration/run-private.mjs DIRECTORIO_PRIVADO INFORME_PRIVADO_NUEVO.json`. Ejecutar `node --test experiments/phase1/calibration/rubric.test.mjs` para helpers. 12/12 fixtures de helpers ejecutados en V8 aislado; archivo Node y consumidor real no ejecutados. 03B.6A especificación preliminar, calibración entre revisores pendiente; 03B.6B diseño condicionado, no activar. 03B.7 bloqueada. Sin cambios a prompts ni fase 2.
+
+## Continuidad 03B.6B–C
+
+[Casos públicos y round-trip](calibration/scope-roundtrip.md). Pin efectivo 0a9b5ec5, distinto de baseline documental da322a39. Diez pares de desarrollo, pruebas estáticas y consumidor, cuatro pruebas nativas vinculadas. No se acredita creación arbitraria compacto→nativo ni cambio topológico. Consumidor y core pendientes de entorno. E2 sigue inactiva.
