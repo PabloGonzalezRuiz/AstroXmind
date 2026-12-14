@@ -51,3 +51,7 @@ Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*
 ### Corrección aislada tras el diagnóstico de 02
 
 [Adaptador 05](preview05.mjs) y dos pruebas adicionales correctas. Comprueba raíz y tema legible, rechaza título ajeno, tema duplicado, minúsculas o raíces adicionales. Compara los segmentos leídos excluyendo la cabecera por su clave. El cotejo exacto se refiere a esa reconstrucción con un espacio entre segmentos. Los hashes de 04 distinguen además cualquier alteración de los bytes del PMD y la fuente. No sustituye a inspectProposal ni valida por sí solo todos los requisitos V01–V07. Sólo se ejecutó la prueba específica del adaptador, añadido después de iniciar el control general.
+
+## Continuidad PMD-AI-03A
+
+[Reserva sintética, matriz y protocolo](reserve/README.md). Sustituye la selección provisional de 125 y 150 como reserva. Ambos quedan para regresión histórica. Generación independiente pendiente.
