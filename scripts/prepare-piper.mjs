@@ -17,7 +17,12 @@ for(const [name,expected] of Object.entries(modelFiles)){
   else execFileSync('curl',['--fail','--location','--silent','--show-error','--retry','2','--max-time','180',modelBase+name,'--output',pending],{stdio:'inherit'});
   if(hash(pending)!==expected)throw Error('PIPER_MODEL_HASH_INVALID');renameSync(pending,target);
 }
-for(const name of ['piper_phonemize.js','piper_phonemize.wasm','piper_phonemize.data'])copyFileSync(join('node_modules/@diffusionstudio/piper-wasm/build',name),join(destination,name));
-for(const name of ['ort.wasm.min.js','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'])copyFileSync(join('node_modules/onnxruntime-web/dist',name),join(destination,name));
-copyFileSync('scripts/piper-worker.js',join(destination,'piper-worker.js'));
+for(const name of ['piper_phonemize.js','piper_phonemize.wasm','piper_phonemize.data'])syncRuntime(join('node_modules/@diffusionstudio/piper-wasm/build',name),join(destination,name));
+for(const name of ['ort.wasm.min.js','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'])syncRuntime(join('node_modules/onnxruntime-web/dist',name),join(destination,name));
+syncRuntime('scripts/piper-worker.js',join(destination,'piper-worker.js'));
 console.log('Piper DaveFX: modelo y runtime local preparados');
+
+function syncRuntime(source,target){
+  if(existsSync(target)&&readFileSync(source).equals(readFileSync(target)))return;
+  copyFileSync(source,target);
+}

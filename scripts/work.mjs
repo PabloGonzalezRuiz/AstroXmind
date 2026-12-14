@@ -1,0 +1,98 @@
+import {execFileSync,spawnSync} from 'node:child_process';
+import {readFileSync,existsSync,lstatSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {dirname,resolve} from 'node:path';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+import {coreReady} from './verified-core.mjs';
+import {tt05CoreCommit,tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
+import proof from './tt05-proof.json' with {type:'json'};
+
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8',stdio:['ignore','pipe','pipe']}).trimEnd();
+const read=f=>readFileSync(f,'utf8');
+const json=f=>JSON.parse(read(f));
+const maintenance=new Set(['AGENTS.md','docs/00-master-prompt.md','docs/09-continuation.md','docs/ROADMAP.md','docs/performance.md','docs/work-context.json']);
+const table='examples/astro-component-lab/src/components/';
+
+export function plan(files){
+  const areas=new Set(),checks=new Set();
+  let full=!files.length,standard=false;
+  for(const path of files){
+    if(maintenance.has(path)){areas.add('documentación');continue;}
+    standard=true;
+    if(path.startsWith('src/content/docs/')&&/\.mdx?$/.test(path)){
+      areas.add('wiki');checks.add('navigation:check');checks.add('test:navigation');
+      checks.add('test:semantic');checks.add('semantic:check');checks.add('build');
+      if(/aurora/i.test(path))areas.add('Aurora');
+      if(path.includes('/legislacion/'))areas.add('legislación');
+    }else if(path===table+'tree-table.css'||path===table+'TreeTable.astro'){
+      areas.add('TreeTable');checks.add('test:catalog');checks.add('test:transform');checks.add('build');
+    }else if(/^src\/lib\/semantic-(batch-ui|editor|lab)\.mjs$/.test(path)){
+      areas.add('PMD');checks.add('test:semantic');checks.add('test:security');checks.add('semantic:check');checks.add('build');
+    }else{
+      full=true;
+      for(const [re,area] of [[/tt05|xmind/i,'XMind'],[/semantic|prompt/i,'PMD-AI'],[/editor/i,'editor'],[/piper|reading/i,'Eco'],[/programa|oposiciones/i,'TAI'],[/^\.github/,'GitHub Actions'],[/obs-|diagnostic/,'diagnóstico']])
+        if(re.test(path))areas.add(area);
+    }
+  }
+  if(!areas.size)areas.add('general');
+  if(areas.has('documentación'))checks.add('check:fast');
+  return {mode:full?'FULL':standard?'STANDARD':'FAST',areas:[...areas],
+    checks:full?['check:full']:[...checks],reason:full?'Alcance global, incierto o vacío':standard?'Controles por impacto local':'Sólo mantenimiento explícito'};
+}
+
+export function changed(base){
+  if(!/^[a-f0-9]{40}$/.test(base))throw Error('Base no verificable');
+  const list=(...args)=>git(...args).split('\0').filter(Boolean);
+  return [...new Set([...list('diff','--no-renames','--name-only','-z',base,'--'),
+    ...list('diff','--cached','--no-renames','--name-only','-z',base,'--'),
+    ...list('ls-files','--others','--exclude-standard','-z')])];
+}
+
+function docs(){
+  const required=[...maintenance,...Object.values(json('docs/work-context.json')).flat()];
+  for(const item of required){
+    const [f,term]=item.split('#');
+    if(!lstatSync(f).isFile()||term&&!read(f).includes(term))throw Error(item);
+    if(maintenance.has(f))for(const [,url] of read(f).matchAll(/\]\(([^\s)]+)\)/g)){
+      if(!/^(?:https?:|mailto:|#|\/)/.test(url)&&!existsSync(resolve(dirname(f),url.split('#')[0])))throw Error(f+' → '+url);
+    }
+  }
+  for(const [f,[size,,hash]] of Object.entries(json('docs/perf-history.json'))){
+    const bytes=Buffer.from(read(f).replaceAll('\r\n','\n'));
+    if(bytes.length!==size||createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Histórico alterado '+f);
+  }
+  console.log('Documentación, índice e históricos OK');
+}
+
+function main(command){
+  if(command==='docs')return docs();
+  if(command==='ci'){
+    let mode='FULL';
+    if(process.env.GITHUB_EVENT_NAME==='pull_request'){
+      try{mode=plan(changed(process.env.PR_BASE||'')).mode;}catch{}
+    }
+    console.log('docs='+(mode==='FAST'));return;
+  }
+  let files=[],base=null;
+  try{
+    base=git('merge-base','HEAD','origin/main');
+    files=changed(base);
+  }catch{base=null;}
+  const result=plan(files);
+  if(command==='status'){
+    const index=json('docs/work-context.json');
+    console.log(JSON.stringify({branch:git('branch','--show-current'),head:git('rev-parse','HEAD'),base,
+      paths:files.slice(0,20),count:files.length,dirty:!!git('status','--porcelain'),...result,
+      context:result.areas.flatMap(a=>index[a]||[]),checkpoint:'docs/09-continuation.md',
+      coreReady:coreReady('public/'+tt05CoreAsset,tt05CoreCommit,fileURLToPath(new URL('./prepare-tt05-core.mjs',import.meta.url)),proof),
+      piperPresent:existsSync('public/generated/piper/es_ES-davefx-medium.onnx'),installed:existsSync('node_modules/astro/package.json'),
+      next:'npm run check:affected'},null,2));return;
+  }
+  if(command!=='affected'||!process.env.npm_execpath)throw Error('Usar npm run check:affected');
+  console.log(result);
+  for(const check of result.checks){
+    const run=spawnSync(process.execPath,[process.env.npm_execpath,'run',check],{stdio:'inherit'});
+    if(run.status!==0)process.exit(run.status??1);
+  }
+}
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2]);

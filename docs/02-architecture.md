@@ -241,7 +241,7 @@ StackBlitz abre una copia del laboratorio; no sincroniza cambios con GitHub ni c
 
 El código se almacena en GitHub; Pages publica dist. No hay secretos necesarios para el build de contenido. El entorno github-pages y los permisos de Actions controlan el despliegue, no un login de lectura de la wiki. GitHub/historial y las páginas actuales son públicos.
 
-CI ejecuta instalación bloqueada, check y build. Wiki Build produce el artefacto astro-xmind-site; Pages vuelve a construir y sube un artefacto propio, verificando rutas técnicas y ausencia de salidas antiguas. El deploy usa needs:build; no está condicionado mediante needs al workflow CI independiente. Consultar ambos antes de comunicar éxito. Los índices de runs se escriben en ramas automation/seguridad, separados de main.
+Consultar [operación y rendimiento](performance.md). CI construye el sitio de PR funcional y de main. Pages consume únicamente el artefacto validado de main. Comprobar ambos resultados por SHA.
 
 La auditoría de dependencias es informativa: captura npm audit aunque tenga código de salida no cero y resume metadatos de licencia del lockfile raíz. Un resultado verde acredita que el informe se generó, no cero vulnerabilidades, conformidad de licencias ni revisión automática del lockfile del laboratorio. [Operación detallada](19-operations-and-verification.md).
 

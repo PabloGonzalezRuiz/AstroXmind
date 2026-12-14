@@ -9,6 +9,9 @@ on:
 permissions:
   contents: read
   actions: read
+concurrency:
+  group: wiki-${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   build:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
@@ -43,25 +46,29 @@ jobs:
       - uses: actions/checkout@v4
         if: github.event_name != 'workflow_run'
         with:
-          fetch-depth: 0
+          fetch-depth: ${{ github.event_name == 'pull_request' && 1 || 0 }}
       - uses: actions/setup-node@v4
         if: github.event_name != 'workflow_run'
         with:
           node-version: '24'
+      - name: PR · Validar contratos de desarrollo (el sitio lo construye CI)
+        if: github.event_name == 'pull_request'
+        run: npm run check:fast
       - name: Install dependencies
-        if: github.event_name != 'workflow_run'
+        if: github.event_name == 'workflow_dispatch'
         id: install
         run: npm ci --no-audit --no-fund
       - name: Build Astro wiki
-        if: github.event_name != 'workflow_run'
+        if: github.event_name == 'workflow_dispatch'
         id: build
         run: npm run build
       - name: Semantic integrity — Verify records
-        if: github.event_name != 'workflow_run'
+        if: github.event_name == 'workflow_dispatch'
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
         run: npm run semantic:check
       - name: Upload site artifact
+        if: github.event_name != 'pull_request'
         id: upload
         uses: actions/upload-artifact@v4
         with:

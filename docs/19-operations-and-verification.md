@@ -41,9 +41,9 @@ El análisis TypeScript anterior podía alcanzar el middleware de la wiki si se 
 
 | Archivo | Disparador/ámbito | Salida y permisos relevantes |
 |---|---|---|
-| ci.yml | push a main/test/remark-directive, PR y manual | Node 22, lockfile, npm ci, check/build y entrada generada; contents:read |
-| wiki-ci.yml | main, PR y manual | Build y artefacto astro-xmind-site; contents:read |
-| wiki-pages.yml | main y manual | Build, comprobación de rutas, artefacto Pages y deploy; pages:write/id-token:write, contents:read |
+| ci.yml | push a main/test/remark-directive, PR y manual | Node 24 (laboratorio 22), [validación por alcance](performance.md); contents:read |
+| wiki-ci.yml | main, PR y manual | PR ligera, manual completo, main consume el sitio validado. Lectura de contenidos y Actions |
+| wiki-pages.yml | main y manual | Artefacto validado, comprobación de rutas y despliegue; pages:write/id-token:write, contents:read |
 | ci-run-index.yml | workflow_run de CI completado, push en main | Escribe ci/latest-run.json en automation/ci-run-index; contents:write |
 | dependency-audit.yml | main cuando cambian dependencias/script/workflow, o manual | npm audit + resumen Python, artefacto ast-003-5-dependency-audit; contents:read |
 | dependency-audit-index.yml | Auditoría completada en main | Índice en automation/ci-run-index; contents:write |
