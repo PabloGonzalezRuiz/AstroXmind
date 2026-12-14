@@ -1,0 +1,13 @@
+{
+  "base": "77929bdab7f26b9761a01fbe32de143b195b9dab",
+  "bloque": "A",
+  "salida": [
+    "baseline.json",
+    "baseline.md",
+    "branches-and-prs.md",
+    "docs-index.json",
+    "documentation-audit.md",
+    "refs.json"
+  ],
+  "siguiente": "STABLE-04"
+}
