@@ -87,3 +87,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Microcalibración v3 materializada
 
 124/124 PASS confirmadas en logs de CI 49316973083/job 151749541743; jobs generales correctos y sin publicación. [Registro de entrega](../calibration/micro-delivery.md). Nueve evidencias reales recuperadas; dos TXT locales de nueve propuestas, 18 códigos únicos, contrato 05 y rúbricas v1/v3 íntegros, hashes y contenido verificados. Clave privada separada; no publicar paquetes ni correspondencias. Siguiente: dos dictámenes independientes reducidos, congelación antes de revelar y adjudicación dirigida. No repetir pruebas ni veinte casos anteriores. E2-R1 intacta e inactiva, consumidor privado pendiente; no fase 2.
+
+## Microcalibración v3 adjudicada
+
+97/99 acuerdo total, 71/71 sustantivo; C4 NA/PASS en dos ítems; tres pérdidas críticas y contador indebido detectados por ambos. Alcance M08 crítico para ambos, mayor en adjudicación conservadora salvo cambio inequívoco de significado. Cierre dirigido con reservas, no certificación universal. E2-R1 congelada como snapshot experimental sin promoción; lanzamiento de nueva reserva pendiente de protocolo/custodia y revisión del bloqueo privado 03B.3. No fase 2.
