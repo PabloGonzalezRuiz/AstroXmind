@@ -1,0 +1,479 @@
+{
+  "workflows": {
+    "ci-run-index.yml": {
+      "eventos": {
+        "workflow_run": {
+          "workflows": [
+            "AstroXmind · CI"
+          ],
+          "types": [
+            "completed"
+          ]
+        }
+      },
+      "jobs": [
+        "record"
+      ]
+    },
+    "ci.yml": {
+      "eventos": {
+        "push": {
+          "branches": [
+            "main",
+            "test/remark-directive"
+          ]
+        },
+        "pull_request": "",
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "validate",
+        "component-lab"
+      ]
+    },
+    "dependency-audit-index.yml": {
+      "eventos": {
+        "workflow_run": {
+          "workflows": [
+            "AST-003.5 · Dependency and license audit"
+          ],
+          "types": [
+            "completed"
+          ]
+        }
+      },
+      "jobs": [
+        "record"
+      ]
+    },
+    "dependency-audit.yml": {
+      "eventos": {
+        "push": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "package.json",
+            "package-lock.json",
+            "scripts/audit_dependencies.py",
+            ".github/workflows/dependency-audit.yml"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "audit"
+      ]
+    },
+    "leg-mirror-acceptance.yml": {
+      "eventos": {
+        "push": {
+          "branches": [
+            "feat/leg-mirror-03"
+          ],
+          "paths": [
+            ".github/workflows/leg-mirror-acceptance.yml",
+            "scripts/leg-mirror-acceptance.mjs"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "acceptance"
+      ]
+    },
+    "leg-mirror.yml": {
+      "eventos": {
+        "push": {
+          "branches": [
+            "feat/leg-mirror-01",
+            "feat/leg-mirror-03"
+          ],
+          "paths": [
+            "staging/leg-mirror/manifest.json",
+            "scripts/leg-mirror.mjs",
+            "scripts/leg-mirror-plan.mjs",
+            "scripts/leg-mirror-validate.mjs",
+            ".github/workflows/leg-mirror.yml"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "validate",
+        "integrate"
+      ]
+    },
+    "security-upgrade-candidate.yml": {
+      "eventos": {
+        "push": {
+          "branches": [
+            "security/ast-003-5-dependency-upgrade"
+          ],
+          "paths": [
+            "package.json",
+            ".github/workflows/security-upgrade-candidate.yml"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "candidate"
+      ]
+    },
+    "security-upgrade-run-index.yml": {
+      "eventos": {
+        "workflow_run": {
+          "workflows": [
+            "AST-003.5 · Validate security upgrade"
+          ],
+          "types": [
+            "completed"
+          ]
+        }
+      },
+      "jobs": [
+        "record"
+      ]
+    },
+    "semantic-agent.yml": {
+      "eventos": {
+        "workflow_dispatch": {
+          "inputs": {
+            "document": {
+              "description": "Exact eligible document ID",
+              "required": "true",
+              "type": "string"
+            },
+            "model": {
+              "description": "GitHub Models model identifier",
+              "required": "true",
+              "type": "string"
+            },
+            "provider": {
+              "description": "Inference provider",
+              "type": "choice",
+              "options": [
+                "github-models"
+              ],
+              "default": "github-models"
+            }
+          }
+        }
+      },
+      "jobs": [
+        "generate"
+      ]
+    },
+    "wiki-ci.yml": {
+      "eventos": {
+        "workflow_run": {
+          "workflows": [
+            "AstroXmind · CI"
+          ],
+          "types": [
+            "completed"
+          ],
+          "branches": [
+            "main"
+          ]
+        },
+        "pull_request": "",
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "build"
+      ]
+    },
+    "wiki-pages.yml": {
+      "eventos": {
+        "workflow_run": {
+          "workflows": [
+            "AstroXmind · CI"
+          ],
+          "types": [
+            "completed"
+          ],
+          "branches": [
+            "main"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "jobs": [
+        "build",
+        "deploy"
+      ]
+    }
+  },
+  "pruebas": {
+    "tests/arbol-convocatoria.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/cache-conocimiento.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/component-catalog.test.mjs": {
+      "scripts": [
+        "test:catalog"
+      ],
+      "workflows": []
+    },
+    "tests/component-transform.test.mjs": {
+      "scripts": [
+        "test:transform"
+      ],
+      "workflows": []
+    },
+    "tests/control-estudio.test.mjs": {
+      "scripts": [
+        "test:estudio"
+      ],
+      "workflows": []
+    },
+    "tests/device-tcl-02.test.mjs": {
+      "scripts": [],
+      "workflows": []
+    },
+    "tests/diagnostics.test.mjs": {
+      "scripts": [
+        "test:diagnostics",
+        "test:diagnostics:full"
+      ],
+      "workflows": []
+    },
+    "tests/editor-apertura.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/editor-ed03.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/editor-estructura.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/editor-identidad.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/editor-persistencia.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/editor-programa.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/editor-v2.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/guias-sangria.test.mjs": {
+      "scripts": [
+        "test:visual"
+      ],
+      "workflows": []
+    },
+    "tests/indice-conocimiento.test.mjs": {
+      "scripts": [
+        "test:editor-programa"
+      ],
+      "workflows": []
+    },
+    "tests/laboratorio-indice.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/layout-chromium.test.mjs": {
+      "scripts": [
+        "test:visual"
+      ],
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    "tests/navigation-order-rebuild.test.mjs": {
+      "scripts": [
+        "test:navigation:ordering"
+      ],
+      "workflows": []
+    },
+    "tests/navigation-order.test.mjs": {
+      "scripts": [
+        "test:navigation"
+      ],
+      "workflows": []
+    },
+    "tests/navigation-rendered.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/navigation.test.mjs": {
+      "scripts": [
+        "test:navigation"
+      ],
+      "workflows": []
+    },
+    "tests/obs-boundaries.test.mjs": {
+      "scripts": [
+        "test:diagnostics:full",
+        "test:security"
+      ],
+      "workflows": []
+    },
+    "tests/obs-gate.test.mjs": {
+      "scripts": [
+        "test:diagnostics:full"
+      ],
+      "workflows": []
+    },
+    "tests/obs-transport.test.mjs": {
+      "scripts": [
+        "test:diagnostics",
+        "test:diagnostics:full",
+        "test:security"
+      ],
+      "workflows": []
+    },
+    "tests/oposiciones.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/pmd-editor-chromium.test.mjs": {
+      "scripts": [],
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    "tests/programa-generacion.test.mjs": {
+      "scripts": [
+        "test:programa"
+      ],
+      "workflows": []
+    },
+    "tests/programa-oficial.test.mjs": {
+      "scripts": [
+        "test:programa"
+      ],
+      "workflows": []
+    },
+    "tests/reading-sync.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/reference-client.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/reference-rebuild.test.mjs": {
+      "scripts": [
+        "test:references:rebuild"
+      ],
+      "workflows": []
+    },
+    "tests/references.test.mjs": {
+      "scripts": [
+        "test:navigation"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-agent.test.mjs": {
+      "scripts": [
+        "test:semantic"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-document.test.mjs": {
+      "scripts": [
+        "test:semantic"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-lab.test.mjs": {
+      "scripts": [
+        "test:semantic"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-objects.test.mjs": {
+      "scripts": [
+        "test:semantic"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-persist.test.mjs": {
+      "scripts": [
+        "test:semantic"
+      ],
+      "workflows": []
+    },
+    "tests/semantic-xmind-chromium.test.mjs": {
+      "scripts": [],
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    "tests/tt-toolbar-chromium.test.mjs": {
+      "scripts": [],
+      "workflows": [
+        "ci.yml"
+      ]
+    },
+    "tests/tt05-bridge.test.mjs": {
+      "scripts": [
+        "test:catalog"
+      ],
+      "workflows": []
+    },
+    "tests/tt05-workspace.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/wiki-editor.test.mjs": {
+      "scripts": [
+        "build"
+      ],
+      "workflows": []
+    },
+    "tests/xm-core-02-equivalence.test.mjs": {
+      "scripts": [],
+      "workflows": [
+        "ci.yml"
+      ]
+    }
+  }
+}

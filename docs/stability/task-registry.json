@@ -70,7 +70,7 @@
     "dependencias": [
       "STABLE-01"
     ],
-    "estado": "Pendiente",
+    "estado": "Verificado",
     "evidencia": "ci-and-regressions.md",
     "autonomia": "Completa",
     "coste": "Bajo",
@@ -84,7 +84,7 @@
       "STABLE-05",
       "STABLE-06"
     ],
-    "estado": "Pendiente",
+    "estado": "Verificado",
     "evidencia": "checkpoint.json",
     "autonomia": "Completa",
     "coste": "Medio",
