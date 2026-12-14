@@ -18,3 +18,9 @@ Desde la raíz, ejecutar `python3 experiments/phase1/audit.py DIR_ZIP DIR_DIFF` 
 | 6 validation.md | 1211 / 1211 / 1077 / 1149 | V02 de 1.0.2 acepta hermanos, V02 de 05 exige descendientes. V06 sigue necesitando revisión independiente. |
 
 En #212 (860847c) el laboratorio selecciona 05 por defecto. sem-lab.astro importa cada archivo completo como texto. semantic-lab.mjs usa el título recortado y el literal, sin document, con explicitHeading=false. semantic-prompt.mjs concatena reglas, procedencia JSON, título y literal. La copia complete no agrega instrucciones. El título interno semantic-rules.md no es una ruta que deba abrir Astro. Sin referencias a los dos manifiestos en src o scripts de esta base. El script semantic-blind-manual.mjs usa 03 con cabecera explícita y no reproduce 05.
+
+## PMD-AI-02 · Hipótesis y diagnóstico
+
+[Anexo 05-E1](candidate-v1.md) opcional y sin activar. [Cuatro pruebas](consumer.test.mjs) sobre el ejemplo de 05, con TreeTable y segmentos Eco reales en Node. El mismo PMD pasa renderLab con título y falla sin título. inspectProposal omite el título al renderizar y su control de cabecera exige filas hermanas. Por eso falla en cabecera y fidelidad aunque conserva numeración y reconstrucción exacta. La prueba documenta la discrepancia actual y habrá que cambiar su expectativa al corregir el consumidor. No ajustar el prompt para satisfacer esa validación antigua.
+
+Desplazar el último miembro altera su padre sin cambiar el literal. Duplicar un espacio pasa el cotejo normalizado y falla el exacto. Cambiar conjunción, coma o número altera el texto. Se verifican segmentos, no reproducción física. Las claves de preorden sirven sólo para comprobar relaciones dentro del ejemplo. El perfil compacto carece de ID estable de nodo, así que no acredita identidad entre exportaciones.
