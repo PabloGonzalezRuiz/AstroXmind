@@ -32,3 +32,22 @@ Desde la raíz, `node experiments/phase1/packets.mjs DIRECTORIO_VACIO` escribe c
 Para la reserva provisional se ordenan candidatos por hash tras excluir casos conocidos. Se usa solo la sección BOE explícita anterior a la elaboración, sin reconstrucción desde PMD. Recorte exterior y retirada del título independiente si existe. El 40 carece de ese título en la sección. Los cuatro casos conocidos y los dos provisionales son espejos de esta base. No se ha certificado fuente canónica independiente, ausencia de exposición previa ni aceptación de referencias. El único original canónico separado encontrado es el 76 y queda excluido.
 
 Antes de evaluar, verificar procedencia, reserva e identidad de la referencia sin revelar su solución. Entregar un solo TXT en contexto manual limpio sin acceso al repositorio, historial ni otros casos. Guardar la respuesta íntegra, su hash, petición, revisión, proveedor y parámetros observables antes del cotejo. Evaluar por separado estructura, literal exacto y normalizado, lectura y V06 según MET-01. No reutilizar como reserva casos revelados. No se ha generado salida independiente, por lo que faltan su congelación, comparación y regresión. Ninguna afirmación de mejora o aprobación.
+
+## PMD-AI-04 · Decisión individual experimental
+
+[Prototipo](review.mjs) y [ocho pruebas](review.test.mjs). snapshot fija identidad documental, revisión entera positiva, agente, versión y dos SHA-256 de texto UTF-8 sin normalizar. recordDecision recalcula esos campos al decidir y exige coincidencia completa. Conserva el historial previo y rechaza repetición o retroceso de revisión en el mismo documento. La prueba usa datos sintéticos, incluso para el revisor. La autoridad de los datos actuales, autenticación, escritura atómica y persistencia corresponden a una integración futura. Ninguna aprobación real ha cambiado.
+
+## Registro de ejecución · 14 de diciembre de 2026
+
+| Tarea y prioridad | Depende de | Estado, autonomía y coste relativo | Evidencia y aceptación |
+|---|---|---|---|
+| 01 P0 | Base | Auditoría completada, autónoma, bajo | d4758ac, 15 ZIP y 90 hashes. Diferencias reproducibles por documento, sin atribuir filiación no acreditada. |
+| 02 P0 | 01 | Diagnóstico completado, autónomo, bajo | 5cf92a9, 4/4. Anexo aislado. Pendiente compatibilidad del revisor con 05 y evaluación de utilidad. |
+| 03 P0 | 02 | Preparación completada, parcial, medio | bae82f9, manifiesto reproducido byte a byte. Faltan reserva acreditada, generación y evaluación independiente sin regresiones críticas. |
+| 04 P1 | 01, revisión vigente | Prototipo completado, autónomo, bajo | 8/8. Bloqueo de evidencia incompleta u obsoleta demostrado en memoria, sin integración. |
+
+Reproducir con Node 24 desde la raíz mediante `node --test experiments/phase1/*.test.mjs`. No forma parte de la selección automática de pruebas de producción. Reversión antes de integrar mediante descarte del cambio aislado en experiments/phase1. Conservar evidencia y ramas anteriores. Siguiente paso dentro de fase 1, certificar los casos de reserva antes de entregar una petición a un contexto independiente.
+
+### Corrección aislada tras el diagnóstico de 02
+
+[Adaptador 05](preview05.mjs) y dos pruebas adicionales correctas. Comprueba raíz y tema legible, rechaza título ajeno, tema duplicado, minúsculas o raíces adicionales. Compara los segmentos leídos excluyendo la cabecera por su clave. El cotejo exacto se refiere a esa reconstrucción con un espacio entre segmentos. Los hashes de 04 distinguen además cualquier alteración de los bytes del PMD y la fuente. No sustituye a inspectProposal ni valida por sí solo todos los requisitos V01–V07. Sólo se ejecutó la prueba específica del adaptador, añadido después de iniciar el control general.
