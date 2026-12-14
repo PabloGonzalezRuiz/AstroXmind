@@ -1,3 +1,13 @@
+## Punto de estabilidad — 2026-12-12
+
+La fase actual consolida código, contratos y evidencia existente. Quedan en pausa GPT-OSS y todas las llamadas a proveedores externos. La automatización de continuidad sigue este mismo alcance.
+
+- Base publicada: `4e95a88e6ee3b5a13a1faae1a6b678a93dd8c3fa` (#216, CI 48981085541, Wiki 48981254237, Pages 48981254230). Pin productivo `0a9b5ec5e495a1da5f8539da6e59ff9823c359be`.
+- Candidato unificado: [#217](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/217), reconciliado con #216. Conserva el gate histórico de equivalencia y lo reejecuta con el núcleo candidato `9a64de8a6661a51b64bad8c17099f8813a454f3e` y los tres perfiles. Incluye TT05 de identidad, numeración, LF, hash y restauración.
+- PMD: SEM-PROMPT-03 es el reglamento publicado. SEM-PROMPT-04 y los casos congelados 155, 157 y 169 proceden del [checkpoint de laboratorio](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/f289d615011abb8427a8ed4fe480185c431e7674/experiments/semantic-lab/2026-12-12/checkpoint-01.json). La revisión determinista y TreeTable comparten el tratamiento de la cabecera temática con el perfil explícito `compact-legislative-root-01`. El perfil previo permanece como predeterminado. Las propuestas son material de desarrollo.
+- Las ramas #194/#195 y #200–#208 quedan como antecedentes recuperables. #196 conserva el contrato pendiente de edición híbrida. Los estados de aprobación y fuentes legales siguen ligados al circuito de publicación existente.
+- Criterio de estabilidad del candidato: CI y Wiki en verde para el HEAD integrado, incluidos los tests de consumidor y las tres apariencias en Chromium. La persistencia física de estilo al guardar y reabrir en Android queda en #209. La migración de primeras filas multicelda sigue después de la validación del circuito.
+
 ## Punto de continuidad — PMD-AI / MET-01 · 2026-12-11
 
 Auditoría sobre main `f4592f13e70a3abc86fb184f04d0874a51f3472a`. PMD-EDITOR-01 y TT-ALIGN-01 aceptados físicamente 9/9; TT-TOOLBAR-01 aceptado 8/8, PR #199 publicada en c3a85992, CI 48885736750, Wiki 48885995087 y Pages 48885994938 SUCCESS. Evidencias: [editor y alineación](observability/evidence/pmd-editor-01-physical-2026-12-11.json), [barra](observability/evidence/tt-toolbar-01-2026-12-11.json). No reabrir sin defecto demostrado. No equivale a aprobación legislativa del piloto.

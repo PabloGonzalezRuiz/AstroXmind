@@ -210,6 +210,7 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
  const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
  const {exportSemanticTreeTable,previewTopicStyles}=await import('../src/lib/semantic-lab-xmind.mjs');
  const {renderLab}=await import('../src/lib/semantic-lab.mjs');
+ const {createHash}=await import('node:crypto');
  const pmd='- **Artículo 901** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - **DESCRIPTOR<br />DE PRUEBA** [role=descriptor; readable=false; numbering=none]\n    - Texto. [numbering=none]';
  const html=renderLab(pmd,'1. Texto.','Artículo 901').html;
  const dom=new JSDOM(html);
@@ -229,7 +230,7 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
    const styles=previewTopicStyles(dom.window.document.body);
    assert.ok(styles.has(number.dataset.treeKey),name);
    assert.equal(styles.get(descriptor.dataset.treeKey)['fo:font-size'],String(parseInt(size)),name);
-   const bytes=exportSemanticTreeTable(core,pmd,'Artículo 901','test',styles,'fixture-hash');
+   const bytes=exportSemanticTreeTable(core,pmd,'Artículo 901','test',styles,createHash('sha256').update(pmd).digest('hex'));
    const doc=core.readNativeXMind(bytes),sheet=doc.sheets[0],root=sheet.topics[0];
    assert.equal(sheet.raw.theme.map.properties['svg:fill'],'#000000',name);
    for(const [cell,title] of [[number,'1.'],[descriptor,'DESCRIPTOR\nDE PRUEBA']]){
@@ -243,7 +244,7 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
    assert.equal(projection.topics.find(t=>t.title==='DESCRIPTOR\nDE PRUEBA').descriptive,true,name);
    assert.ok(doc.entries.some(e=>e.name.startsWith('resources/')&&e.name.endsWith('.png')),name);
    const metadata=JSON.parse(new TextDecoder().decode(doc.entries.find(e=>e.name==='metadata.json').readBytes()));
-   assert.equal(metadata.pmdSha256,'fixture-hash',name);
+   assert.equal(metadata.pmdSha256,createHash('sha256').update(pmd).digest('hex'),name);
   }
  }finally{dom.window.close();}
 });

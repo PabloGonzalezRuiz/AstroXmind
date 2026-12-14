@@ -15,11 +15,17 @@ export async function inspectProposal(source,pmd,provenance){
  const headingLine=expected?'- **'+expected+'** [role=heading; readable=false; numbering=none]':null;
  const readableHeading=headingLine?.replace('readable=false','readable=true');
  const descriptorChild=lines[1]?.startsWith('  - **')&&lines[1]?.endsWith('** [role=descriptor; readable=false; numbering=none]');
- const header=expected?((lines[0]===headingLine&&levels[1]===0)||(lines[0]===readableHeading&&descriptorChild&&levels[2]===0))&&lines.filter(l=>[headingLine,readableHeading].includes(l.trim())).length===1:true;
+ const legacyHeader=expected?((lines[0]===headingLine&&levels[1]===0)||(lines[0]===readableHeading&&descriptorChild&&levels[2]===0))&&lines.filter(l=>[headingLine,readableHeading].includes(l.trim())).length===1:true;
+ const compact=provenance?.profile==='compact-legislative-root-01';
+ const root=lines[0]?.match(/^- \*\*(Artículo \d+) — [^*<>]+\*\* \[role=heading; readable=true; numbering=none\]$/u);
+ const header=compact
+  ? Boolean(expected&&root?.[1]===expected&&levels[1]===1&&levels.slice(1).every(level=>level>0)
+    &&!lines.slice(1).some(line=>/\brole\s*=\s*heading\b/u.test(line)))
+  : legacyHeader;
  if(!structure)return {...base,structure:false,faithful:false,numbering:false,header:false};
- const result=renderLab(pmd,source);
+ const result=renderLab(pmd,source,compact&&header?expected:undefined);
  const original=source.split(/\r?\n/).flatMap(l=>l.match(/^\s*(\d+\.[ªº]|\d+\.|[a-z]\)|[IVXLCDMivxlcdm]+[.)])\s+/u)?.[1]??[]);
  const actual=lines.flatMap(l=>l.includes('numberingOrigin=original')?(l.match(/^\s*- (\d+\\?\.[ªº]|\d+\\?\.|[a-z]\\?\)|[IVXLCDMivxlcdm]+\\?[.)])\s+/u)?.[1]?.replace('\\','')??'INVALID'):[]);
  const numbering=JSON.stringify(original)===JSON.stringify(actual);
- return {...base,structure,faithful:result.faithful,numbering,header};
+ return {...base,structure,faithful:(!compact||header)&&result.faithful,numbering,header};
 }
