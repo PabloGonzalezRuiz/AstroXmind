@@ -10,7 +10,7 @@ const core=await import(pathToFileURL(join(process.env.XMIND_MD_TS_CHECKOUT,'dis
 const creator=await import(pathToFileURL(process.env.AX_CREATOR));
 const heading='- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]';
 const pmd=lines=>[heading,...lines].join('\n');
-const ordinal=m=>pmd(['  - '+m+' [numberingOrigin=original; numbering=none]','    - Texto. [numbering=none]']);
+const ordinal=m=>pmd(['  - '+m.replace(/^(\d+)\.$/,'$1\\.')+' [numberingOrigin=original; numbering=none]','    - Texto. [numbering=none]']);
 for(const mark of ['1.º','1.ª','12.º','12.ª','1.','IV.'])test('XM-ORDINAL-02 round-trip '+mark,()=>{
  const p=ordinal(mark),m=allocateIdentity('ord',p),r=boundRequest('ord',p,m),b=creator.createNativeTreeTable(r);
  const sheet=core.readNativeXMind(b).sheets[0],root=sheet.topics[0].id;
