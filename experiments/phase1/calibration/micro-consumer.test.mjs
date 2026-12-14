@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
+import {treeReadingSegments,renderTreeTableHtml} from '../../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {literalMetrics} from './rubric.mjs';
+import {parseFixture,fixtureReading} from './scope-fixtures.mjs';
+const cases=JSON.parse(readFileSync(new URL('micro-cases.json',import.meta.url)));
+for(const c of cases)test(c.id+' public consumer evidence',()=>{
+ const rows=semanticLabRows(c.body),cells=rows.flat().sort((a,b)=>Number(a.key)-Number(b.key));
+ const segments=treeReadingSegments(rows).filter(s=>s.key!==cells[0].key).map(s=>s.text);
+ const actual=literalMetrics(c.source,segments);
+ const staticText=fixtureReading(parseFixture(c.body));
+ const staticResult=literalMetrics(c.source,[staticText]);
+ assert.equal(actual.exact,c.expect.exact);assert.equal(actual.normalized,c.expect.normalized);
+ assert.deepEqual(actual,staticResult);
+ assert.ok(renderTreeTableHtml(rows).includes('data-tree-reading-plan'));
+ if('numbered' in c.expect)assert.equal(Boolean(cells.at(-1).numberLabel),c.expect.numbered);
+ if('common' in c.expect)assert.equal(cells[3].parent===cells[1].key,c.expect.common);
+ console.log('MICRO_EVIDENCE '+JSON.stringify({id:c.id,projection:segments.join(' '),literal:actual,staticLiteral:staticResult,cells:cells.map(x=>({key:x.key,parent:x.parent,numberLabel:x.numberLabel??null,role:x.role,readable:x.readable}))}));
+});

@@ -51,6 +51,7 @@ jobs:
           node --test experiments/phase1/calibration/e2-calibration.test.mjs
           node --test experiments/phase1/calibration/calibration-packets.test.mjs
           node --test experiments/phase1/calibration/e2-r1.test.mjs
+          node --test experiments/phase1/calibration/micro-consumer.test.mjs
           pin=$(node --input-type=module -e 'import {tt05CoreCommit} from "./src/lib/tt05-core-pin.mjs"; console.log(tt05CoreCommit)')
           test "$pin" = 0a9b5ec5e495a1da5f8539da6e59ff9823c359be
           core="$RUNNER_TEMP/pmd-public-core"

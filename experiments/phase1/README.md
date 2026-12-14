@@ -116,3 +116,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Adjudicación de calibración
 
 115/115 PASS en CI 49302745915, jobs generales success sin publicación. [Adjudicación agregada](calibration/calibration-adjudication.md): 2 PDF congelados, 16 propuestas emparejables, 233/254 acuerdo legible (91,73%), 184/189 excluyendo NV (97,35%). Calibración parcial, no certificada: S06 corte de herencia no detectado por R2, R1 oculto; precisar C1/C2/C7/C12, aportar evidencia técnica y contrato completo, añadir control crítico de literal. Incidencia R2 2/2 y ocultaciones registradas. Sin publicación de dictámenes ni clave. E2-R1 inactiva, consumidor privado pendiente, no fase 2.
+
+## Rúbrica v3 y microcalibración dirigida
+
+[Complemento v3](calibration/rubric-v3.md), nueve casos nuevos y [protocolo](calibration/micro-protocol.md). Separar C1/C2/C7/C12 en controles técnicos y juicio, C3 crítico, registro único por defecto. CI Node 24 ejecuta consumidor real y emite evidencia pública MICRO_EVIDENCE por caso. Microcalibración pendiente de evidencia CI y dos revisores independientes, no repetir veinte casos anteriores. No modificar E2-R1 ni otros prompts, motor o pin. Consumidor privado pendiente, no fase 2.
