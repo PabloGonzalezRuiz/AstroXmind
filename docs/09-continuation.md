@@ -1,3 +1,13 @@
+# Reanudación de WORK-FASE-00 · 14-12-2026
+
+Base 77929bd tras #220. Consultar el último checkpoint disponible en docs/stability y comparar con main. #212 incorporó SEM-PROMPT-05 y conserva 03. #216 aportó pruebas. #217 permanece experimental. No retomar automáticamente CONSUMER-01 ni las colas de diciembre. Tras el bloque C termina la campaña. La revisión de la PR queda separada de cualquier fusión.
+
+[Maestro](00-master-prompt.md) · [Continuidad](09-continuation.md) · [Hoja de ruta](ROADMAP.md) · [Base](stability/baseline.md)
+
+Esta cabecera y el registro prevalecen para prioridades y estado. En las entradas anteriores se consideran sustituidas las colas incompatibles y las restricciones de sesión sobre Work para esta campaña autorizada. Se preservan contratos, evidencias y decisiones técnicas. Fase 0 sólo documental, sin publicación, fusión, limpieza destructiva ni inicio de fase 1.
+
+---
+
 ## Punto de continuidad — PMD-AI / MET-01 · 2026-12-11
 
 Auditoría sobre main `f4592f13e70a3abc86fb184f04d0874a51f3472a`. PMD-EDITOR-01 y TT-ALIGN-01 aceptados físicamente 9/9; TT-TOOLBAR-01 aceptado 8/8, PR #199 publicada en c3a85992, CI 48885736750, Wiki 48885995087 y Pages 48885994938 SUCCESS. Evidencias: [editor y alineación](observability/evidence/pmd-editor-01-physical-2026-12-11.json), [barra](observability/evidence/tt-toolbar-01-2026-12-11.json). No reabrir sin defecto demostrado. No equivale a aprobación legislativa del piloto.

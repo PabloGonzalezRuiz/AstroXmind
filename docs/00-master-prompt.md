@@ -1,3 +1,13 @@
+# Mandato operativo · 14-12-2026
+
+Mantener la reversibilidad XMind ↔ PMD, la identidad de nodos, la fuente canónica y la aprobación individual. Aplicar MET-01 y SEM-BLIND-01 en su ámbito. OBS es diagnóstico. Las pruebas críticas siguen vigentes. Distinguir resultados de CI, despliegue y aceptación física. Registrar evidencia, dependencias y criterio de cierre antes de cambiar estados.
+
+[Maestro](00-master-prompt.md) · [Continuidad](09-continuation.md) · [Hoja de ruta](ROADMAP.md) · [Base](stability/baseline.md)
+
+Esta cabecera y el registro prevalecen para prioridades y estado. En las entradas anteriores se consideran sustituidas las colas incompatibles y las restricciones de sesión sobre Work para esta campaña autorizada. Se preservan contratos, evidencias y decisiones técnicas. Fase 0 sólo documental, sin publicación, fusión, limpieza destructiva ni inicio de fase 1.
+
+---
+
 ## MET-01 — Metodología permanente de desarrollo (2026-12-11)
 
 Consultar y aplicar [Ingeniería experimental verificable](met-01-ingenieria-experimental.md). Contrato transversal: medir antes de optimizar, separar generación y evaluación, diagnosticar causas, conservar regresiones y verificar generalización antes de escalar. Complementa SEM-BLIND-01, CHAIN-01, DEV-COST y los contratos vigentes; no cambia prioridades, permisos, aprobaciones ni la política OBS diagnóstica.

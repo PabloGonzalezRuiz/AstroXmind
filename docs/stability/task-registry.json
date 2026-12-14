@@ -1,0 +1,119 @@
+[
+  {
+    "id": "STABLE-01",
+    "tarea": "Inventario",
+    "prioridad": "P0",
+    "dependencias": [],
+    "estado": "Verificado",
+    "evidencia": "baseline.json",
+    "autonomia": "Completa",
+    "coste": "Bajo",
+    "aceptacion": "Tres HEAD, pin y ejecuciones identificados"
+  },
+  {
+    "id": "STABLE-02",
+    "tarea": "Ramas",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-01"
+    ],
+    "estado": "Verificado",
+    "evidencia": "refs.json",
+    "autonomia": "Completa",
+    "coste": "Bajo",
+    "aceptacion": "Cada rama y PR inicial enlazada por SHA y clasificada"
+  },
+  {
+    "id": "STABLE-03",
+    "tarea": "Documentación",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-01"
+    ],
+    "estado": "Verificado",
+    "evidencia": "documentation-audit.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Contradicciones y enlaces relativos revisados"
+  },
+  {
+    "id": "STABLE-04",
+    "tarea": "Instrucciones",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-02",
+      "STABLE-03"
+    ],
+    "estado": "Verificado",
+    "evidencia": "../../AGENTS.md",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Cuatro cabeceras compatibles y originales preservados"
+  },
+  {
+    "id": "STABLE-05",
+    "tarea": "Plan único",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-04"
+    ],
+    "estado": "Verificado",
+    "evidencia": "../ROADMAP.md",
+    "autonomia": "Completa",
+    "coste": "Bajo",
+    "aceptacion": "Identificadores únicos y dependencias resolubles"
+  },
+  {
+    "id": "STABLE-06",
+    "tarea": "Pruebas y coste",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-01"
+    ],
+    "estado": "Pendiente",
+    "evidencia": "ci-and-regressions.md",
+    "autonomia": "Completa",
+    "coste": "Bajo",
+    "aceptacion": "Disparadores, omisiones y duplicaciones registrados"
+  },
+  {
+    "id": "STABLE-07",
+    "tarea": "Recuperación",
+    "prioridad": "P0",
+    "dependencias": [
+      "STABLE-05",
+      "STABLE-06"
+    ],
+    "estado": "Pendiente",
+    "evidencia": "checkpoint.json",
+    "autonomia": "Completa",
+    "coste": "Medio",
+    "aceptacion": "Hashes comprobables, alcance documental verificado y revisión por PR preparada"
+  },
+  {
+    "id": "RES-DOC",
+    "tarea": "Revisar diferencias de ramas",
+    "prioridad": "P2",
+    "dependencias": [
+      "STABLE-07"
+    ],
+    "estado": "Aplazado",
+    "evidencia": "refs.json",
+    "autonomia": "Parcial",
+    "coste": "Medio",
+    "aceptacion": "Decisión documentada con evidencia y alcance autorizado"
+  },
+  {
+    "id": "RES-CI",
+    "tarea": "Evaluar cobertura automática por rutas",
+    "prioridad": "P2",
+    "dependencias": [
+      "STABLE-07"
+    ],
+    "estado": "Aplazado",
+    "evidencia": "ci-and-regressions.md",
+    "autonomia": "Parcial",
+    "coste": "Medio",
+    "aceptacion": "Decisión documentada con evidencia y alcance autorizado"
+  }
+]

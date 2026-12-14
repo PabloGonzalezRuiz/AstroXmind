@@ -1,3 +1,13 @@
+# Inicio de trabajo · 14-12-2026
+
+Leer primero el documento maestro, después la continuidad y el registro enlazado. Verificar rama, SHA, cambios locales y último checkpoint antes de actuar. WORK-LITE-01 permite trabajo documental autorizado en Work. Reutilizar evidencias por SHA, agrupar lecturas y ejecutar sólo verificaciones pertinentes. No relanzar CI sin causa. Registrar impedimentos y avanzar en tareas independientes.
+
+[Maestro](docs/00-master-prompt.md) · [Continuidad](docs/09-continuation.md) · [Hoja de ruta](docs/ROADMAP.md) · [Base](docs/stability/baseline.md)
+
+Esta cabecera y el registro prevalecen para prioridades y estado. En las entradas anteriores se consideran sustituidas las colas incompatibles y las restricciones de sesión sobre Work para esta campaña autorizada. Se preservan contratos, evidencias y decisiones técnicas. Fase 0 sólo documental, sin publicación, fusión, limpieza destructiva ni inicio de fase 1.
+
+---
+
 ## MET-01 — Metodología permanente de desarrollo (2026-12-11)
 
 Consultar y aplicar [Ingeniería experimental verificable](docs/met-01-ingenieria-experimental.md). Contrato transversal: medir antes de optimizar, separar generación y evaluación, diagnosticar causas, conservar regresiones y verificar generalización antes de escalar. Complementa SEM-BLIND-01, CHAIN-01, DEV-COST y los contratos vigentes; no cambia prioridades, permisos, aprobaciones ni la política OBS diagnóstica.
