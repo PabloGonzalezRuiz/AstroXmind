@@ -1,0 +1,17 @@
+{
+  "files": [
+    "scripts/dev-context.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/dev-context.test.mjs"
+  ],
+  "inducedFailure": "Checkpoint de otra revisión y base Git inválida",
+  "sanitizedResult": "Resultados obsoletos excluidos y base inválida rechazada",
+  "limitations": "Informe de lectura; no consulta CI remoto ni sustituye OBS-GATE"
+}

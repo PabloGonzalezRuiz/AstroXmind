@@ -1,0 +1,3 @@
+# DEV-PREFLIGHT-01
+
+Desde la raíz, tras instalar dependencias bloqueadas: `node scripts/dev-preflight.mjs <SHA-base>` (sin argumento usa HEAD^). Para una PR completa usar SHA base de la PR, no sólo el último commit. Reutiliza collectContext, functional, editorialChange y validateGate. Informa JSON: archivos funcionales, errores exactos, evidencia ausente, candidatos y pruebas exigidas por el gate. Código de salida 1 si hay errores o árbol de trabajo sucio. No ejecuta pruebas, no sustituye OBS-GATE ni comprueba integridad semántica. Los archivos se leen de commits, no del árbol de trabajo. Revisar cambios sin commit por separado. Tras preflight ejecutar `npm run obs:gate -- <SHA-base>` y CI obligatorio. No hay ahorro de cuota medido.
