@@ -1,0 +1,63 @@
+name: Build offline consumer Windows
+on:
+  push:
+    branches: [lab/offline-consumer-windows-226817c]
+    paths: [.github/workflows/offline-consumer-windows.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 226817cd48f75d406ffeb3e3a96401b6db7319d3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.11.1'
+      - name: Verify checkout and install locked dependencies
+        run: |
+          if ((git rev-parse HEAD) -ne '226817cd48f75d406ffeb3e3a96401b6db7319d3') { throw 'Incorrect checkout' }
+          npm ci --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { throw 'npm ci failed' }
+          npm run prepare:tt05
+          if ($LASTEXITCODE -ne 0) { throw 'Core build failed' }
+          node --test tests/component-transform.test.mjs tests/semantic-objects.test.mjs
+          if ($LASTEXITCODE -ne 0) { throw 'Public smoke tests failed' }
+      - name: Assemble portable runtime
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'AstroXmind-offline'
+          New-Item -ItemType Directory -Path $out | Out-Null
+          git archive --format=zip --output="$env:RUNNER_TEMP/source.zip" HEAD
+          tar.exe -xf "$env:RUNNER_TEMP/source.zip" -C $out
+          if ($LASTEXITCODE -ne 0) { throw 'Extraction failed' }
+          Move-Item node_modules $out
+          New-Item -ItemType Directory -Force "$out/public/generated" | Out-Null
+          Copy-Item public/generated/tt05-core-0a9b5ec5e495.mjs* "$out/public/generated/"
+          Copy-Item (Get-Command node.exe).Source "$out/node.exe"
+          '@echo off
+          cd /d "%~dp0"
+          node.exe --test tests/component-transform.test.mjs tests/semantic-objects.test.mjs
+          pause' | Set-Content "$out/COMPROBAR.bat" -Encoding ascii
+          @('AstroXmind: 226817cd48f75d406ffeb3e3a96401b6db7319d3','Core: 0a9b5ec5e495a1da5f8539da6e59ff9823c359be','Node: 24.11.1','Public smoke tests only. No private responses. COMPROBAR.bat runs local public tests.') | Set-Content "$out/README-OFFLINE.txt"
+          Push-Location $out
+          .\node.exe --test tests/component-transform.test.mjs tests/semantic-objects.test.mjs
+          if ($LASTEXITCODE -ne 0) { throw 'Portable smoke tests failed' }
+          Pop-Location
+          tar.exe -a -cf "$env:RUNNER_TEMP/AstroXmind-offline-Windows.zip" -C $out .
+          if ($LASTEXITCODE -ne 0) { throw 'Packaging failed' }
+          (Get-FileHash "$env:RUNNER_TEMP/AstroXmind-offline-Windows.zip" -Algorithm SHA256).Hash | Set-Content "$env:RUNNER_TEMP/AstroXmind-offline-Windows.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AstroXmind-offline-Windows
+          path: |
+            ${{ runner.temp }}/AstroXmind-offline-Windows.zip
+            ${{ runner.temp }}/AstroXmind-offline-Windows.sha256
+          if-no-files-found: error
+          retention-days: 7
