@@ -1,0 +1,61 @@
+name: Archivo verificado de ramas
+on:
+  push:
+    branches: [backup/archivo-2026-12-15]
+    paths: [.github/workflows/archivar.yml]
+permissions:
+  contents: write
+  pull-requests: read
+jobs:
+  archive:
+    if: github.repository == 'PabloGonzalezRuiz/AstroXmind' && github.event.before == 'eca0465ffa1b9165d1cc39bdabdde9d581039c0a' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Comprobar solicitudes abiertas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --paginate --slurp 'repos/PabloGonzalezRuiz/AstroXmind/pulls?state=open&per_page=100' > "$RUNNER_TEMP/open.json"
+      - name: Validar cada SHA archivado y retirar solo referencias sin PR mediante transacción atómica
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=eca0465ffa1b9165d1cc39bdabdde9d581039c0a
+          git merge-base --is-ancestor "$archive" HEAD
+          git show "$archive:refs.tsv" > "$RUNNER_TEMP/names.tsv"
+          echo "241da1033dc7ed30ca4409a9cea6f94da42f47040e51c768d6f72bca0e52f9d2  $RUNNER_TEMP/names.tsv" | sha256sum --check
+          git show "$archive:ramas.json" > "$RUNNER_TEMP/branches.json"
+          git ls-remote --heads origin > "$RUNNER_TEMP/live"
+          python3 - <<'PY'
+          import os,json,subprocess
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          record=json.loads((root/'branches.json').read_text())
+          selected={n:v['sha'] for n,v in record.items() if v['pr'] is None}
+          assert len(selected)==110
+          refs={r[11:]:s for s,r in (x.split() for x in (root/'live').read_text().splitlines())}
+          assert refs['main']=='eaac3b0f66474b1a0bfbfaeef62e40a76902f02f'
+          assert refs['backup/archivo-2026-12-15']==os.environ['GITHUB_SHA']
+          assert not selected.keys() & {'main','automation/ci-run-index','editor/drafts','feat/leg-mirror-01','feat/leg-mirror-03','feature/xm-core-03','content/tai-practicos-fusion','security/ast-003-5-dependency-upgrade','backup/archivo-2026-12-15'}
+          prs=json.loads((root/'open.json').read_text())
+          assert not any(pr['head']['ref'] in selected or pr['base']['ref'] in selected for group in prs for pr in group)
+          with open(root/'selected','w') as f:
+           for n,h in selected.items():
+            assert refs.get(n)==h and n+'\t'+h in (root/'names.tsv').read_text().splitlines(),n
+            print(n,h,file=f)
+          PY
+          leases=()
+          deletions=()
+          while read -r name sha; do
+            git check-ref-format "refs/heads/$name"
+            git merge-base --is-ancestor "$sha" "$archive"
+            git cat-file -e "$sha^{tree}"
+            echo "Verificado $name $sha"
+            leases+=("--force-with-lease=refs/heads/$name:$sha")
+            deletions+=(":refs/heads/$name")
+          done < "$RUNNER_TEMP/selected"
+          git push --dry-run --atomic "${leases[@]}" origin "${deletions[@]}"
+          git push --atomic "${leases[@]}" origin "${deletions[@]}"
