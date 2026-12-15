@@ -68,7 +68,14 @@ test('W2 external copies preserve provenance',()=>{
  const target=batch(core).Destino;
  const r=review(copy(target),{base:target,current:target,source:base});
  assert.ok(r.copies.length>1);
- assert.equal(read(r.preview).nodes.size,2+r.copies.length);
+ const output=read(r.preview);
+ assert.equal(output.nodes.size,2+r.copies.length);
+ for(const {id,from} of r.copies){
+  const tag=output.nodes.get(id).tag,original=read(base).nodes.get(from).tag;
+  assert.equal(tag.tableId,output.nodes.values().next().value.tag.tableId);
+  assert.equal(tag.originTableId,original.tableId);
+  assert.equal(tag.sourceHash,original.sourceHash);
+ }
  assert.equal(review(copy(target),{base:target,current:target}).preview,undefined);
 });
 const incoming=copy();
@@ -103,3 +110,65 @@ test('contradictory provenance blocks preview',()=>{
  assert.equal(r.preview,undefined);
 });
 test('wrong base blocked',()=>assert.throws(()=>review(batch(core).Destino)));
+
+import {createSession,openSession,auditReturn} from './modern-session.mjs';
+import {recover} from './modern.mjs';
+import {mkdtempSync,rmSync,writeFileSync,readFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {execFileSync} from 'node:child_process';
+
+function sandbox(t){
+ const path=mkdtempSync(join(tmpdir(),'01i-'));
+ t.after(()=>rmSync(path,{recursive:true,force:true}));
+ return path;
+}
+test('01I trusted reload, byte-exact PMD, no overwrite or replacement',t=>{
+ const dir=join(sandbox(t),'session'),pmd=sample+'\n';
+ const first=createSession(core,dir,pmd,'Control',k3(pmd));
+ const next=openSession(core,dir);
+ assert.deepEqual(next.base,first.base);
+ assert.equal(next.source.toString(),pmd);
+ assert.throws(()=>createSession(core,dir,sample,'Control',k3(sample)));
+ const repacked=core.zipSync(read(first.base).entries,{level:0});
+ assert.equal(recover(core,dir,repacked).source.toString(),pmd);
+ assert.equal(recover(core,dir,base).source,undefined);
+ const receipt=join(dir,'receipt.json');
+ writeFileSync(join(dir,'source.pmd'),sample);
+ writeFileSync(receipt,JSON.stringify({...JSON.parse(readFileSync(receipt)),sourceHash:hash(sample)}));
+ assert.throws(()=>openSession(core,dir));
+});
+test('01I keep identity separate from visual loss and edited content',()=>{
+ const r=auditReturn(core,base,stripped);
+ assert.equal(r.stable,true);
+ assert.equal(r.state,'review');
+ assert.equal(r.vertical.lost,17);
+ assert.equal(r.bridgeExact,true);
+ const edited=auditReturn(core,base,rename('Distinto'));
+ assert.equal(edited.stable,true);
+ assert.equal(edited.counts.title,16);
+ assert.equal(edited.state,'review');
+ assert.ok(!JSON.stringify(edited).includes('Distinto'));
+});
+for(const key of ['appearanceId','knowledgeId','tableId','sourceHash'])test('01I drift '+key,()=>{
+ const altered=edit(([,x])=>x.tag[key]='other');
+ const r=auditReturn(core,base,altered);
+ assert.equal(r.stable,false);
+ assert.equal(r.counts.identity,16);
+ assert.equal(r.state,'review');
+});
+test('01I duplicate appearance requires separate copy review',()=>{
+ assert.throws(()=>auditReturn(core,base,incoming));
+});
+test('01I CLI export, audit and verified receipt',t=>{
+ const folder=sandbox(t),dir=join(folder,'ref'),file=join(folder,'source.pmd');
+ const cli=fileURLToPath(new URL('./modern-cli.mjs',import.meta.url));
+ const run=(...args)=>JSON.parse(execFileSync(process.execPath,[cli,...args]));
+ writeFileSync(file,sample);
+ const {baseHash}=run('create',file,dir,'Control');
+ const archive=join(dir,'base.xmind');
+ assert.equal(run('audit',archive,archive).returnHash,baseHash);
+ const r=run('review',dir,archive);
+ assert.equal(r.recovery,'exact');
+ assert.equal(r.stable,true);
+});

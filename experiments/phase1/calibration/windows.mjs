@@ -58,8 +58,10 @@ export function reviewWindows(core,{base,current,incoming,source=base,mode}){
  check([b,c].every(d=>d.sheets[0].id===a.sheets[0].id&&d.sheets[0].rootTopic.id===root&&
   d.meta.pmdSha256===a.meta.pmdSha256),'Wrong base');
  for(const doc of [a,origin]){
+  const table=doc.nodes.get(doc.sheets[0].rootTopic.id).tag?.tableId;
+  check(/^[a-f0-9]{64}$/.test(doc.meta.pmdSha256),'Missing source digest');
   for(const [id,x] of doc.nodes){
-   check(x.tag&&x.tag.sourceHash===doc.meta.pmdSha256,'Untrusted provenance');
+   check(x.tag&&x.tag.tableId===table&&x.tag.sourceHash===doc.meta.pmdSha256,'Untrusted provenance');
    const key=x.tag.appearanceId,prior=byAppearance.get(key);
    check(!prior||(prior.n.id===id&&same(prior.tag,x.tag)&&prior.sheet===x.sheet),'Ambiguous origin');
    byAppearance.set(key,x);
@@ -97,6 +99,11 @@ export function reviewWindows(core,{base,current,incoming,source=base,mode}){
   const old=x.tag.knowledgeId;
   if(mode==='FORK'&&!forks.has(old))forks.set(old,reserve('knowledge',old));
   const next={...x.tag,appearanceId:reserve('appearance',id),knowledgeId:forks.get(old)??old};
+  const destination=a.nodes.get(root).tag.tableId;
+  if(next.tableId!==destination){
+   next.originTableId=next.tableId;
+   next.tableId=destination;
+  }
   copies.push({id,from:x.n.id,previous:x.tag.appearanceId,next,titleChanged:x.n.title!==y.n.title});
  }
  const report={state:'review',mode,changes,conflicts,copies,absent,unknown,

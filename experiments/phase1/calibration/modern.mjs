@@ -172,6 +172,7 @@ export function recover(core,dir,incoming){
   const read=name=>readFileSync(join(dir,name));
   const r=json(read('receipt.json')),source=read('source.pmd'),base=read('base.xmind');
   requireValid(hash(source)===r.sourceHash&&hash(base)===r.archiveHash&&same(inventory(base),r.files));
+  requireValid(inspect(core,base).meta.pmdSha256===r.sourceHash);
   const result=compare(core,base,incoming);
   if(['exact','repacked'].includes(result.state))return {...result,source};
   return result;
