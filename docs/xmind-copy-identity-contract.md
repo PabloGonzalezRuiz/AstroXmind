@@ -99,3 +99,8 @@ Los experimentos nativos respaldan parte de estos casos; ninguna prueba de imple
 ## 7. Límites y decisiones pendientes
 
 Aprobación definitiva de política REUSE/FORK y propiedad de documentos, alcance de movimientos entre convocatorias, agrupaciones incompletas/no contiguas, estilo y geometría explícitos, extensiones desconocidas, esquema final PMD y fixtures sintéticos. No modificar catálogo aceptado ni archivos privados en esta tarea documental. Siguiente 3.2.4: requisitos generales del conversor y trazabilidad de pruebas.
+
+
+## Actualización experimental 01G
+
+El ensayo REUSE conserva knowledgeId y asigna appearanceId y nativeId nuevos. El ID de tabla original queda como procedencia. Una copia sin origen verificable queda en revisión. Sin integración en catálogo. [Matriz, límites y pruebas](../experiments/phase1/reserve/work-01g.md).

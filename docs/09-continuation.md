@@ -1,3 +1,5 @@
+**[WORK-FASE-01G · 15-12-2026](../experiments/phase1/reserve/work-01g.md)** · Laboratorio aislado. Windows primero, TCL al final. Próximo paso 01H, evaluar devoluciones sin sobrescribir. Reserva cerrada. Lo siguiente es histórico.
+
 **[WORK-FASE-01F · 15-12-2026](../experiments/phase1/reserve/work-01f.md)** · 32/32 locales. Reempaquetado distinguible por inventario en laboratorio. Siguiente propuesta 01G, validar guardado y edición en TCL. Reserva cerrada.
 
 **[WORK-FASE-01E · 15-12-2026](../experiments/phase1/reserve/work-01e.md)** · Prototipo de conservación de fuente 12/12 local. Sin integración. Próxima propuesta 01F, distinguir reempaquetado de edición sin sobrescribir. Reserva cerrada.

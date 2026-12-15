@@ -93,6 +93,9 @@ jobs:
         if: steps.scope.outputs.docs != 'true'
         id: build
         run: npm run build
+      - name: XMind 01G laboratory and source recovery
+        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01'
+        run: node --test experiments/phase1/calibration/modern.test.mjs experiments/phase1/calibration/source-recovery.test.mjs
       - name: Chromium responsive geometry
         if: github.event_name == 'workflow_dispatch'
         run: |
@@ -112,7 +115,7 @@ jobs:
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
           AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/tt-toolbar-chromium.test.mjs
       - name: XMind export appearance browser regression
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'fix/xm-native-style-03'
+        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && (github.head_ref == 'fix/xm-native-style-03' || github.head_ref == 'lab/work-fase-01')
         run: |
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
