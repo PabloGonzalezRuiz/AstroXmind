@@ -1,3 +1,5 @@
+**[WORK-FASE-01C · diagnóstico público](work-01c.md)** · Reproducido rechazo de ordinales en el filtro de exportación. Restauración de XMind y fidelidad textual PMD son controles distintos. Corrección pendiente de autorización. Clave cerrada.
+
 **[WORK-FASE-01B · 15-12-2026](work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
 
 # PMD-AI-03B · Entrega y recepción independiente
