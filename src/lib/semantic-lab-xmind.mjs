@@ -1,5 +1,5 @@
 import {orderedCells,topicTitle,structuralMarker,arabicCounter,descriptiveCell} from './xmind-cells.mjs';
-import {semanticLabRows} from './semantic-lab.mjs';
+import {semanticLabRows} from './pmd-rows.mjs';
 import {reportFailure} from './diagnostics.mjs';
 
 function nativeColor(cssColor){

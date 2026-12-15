@@ -1,7 +1,7 @@
 // Experimental only. Not imported by production.
 import {createHash,randomUUID} from 'node:crypto';
 import {orderedCells,topicTitle,structuralMarker,arabicCounter,descriptiveCell} from '../../../src/lib/xmind-cells.mjs';
-import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
+import {semanticLabRows} from '../../../src/lib/pmd-rows.mjs';
 export const digest=s=>createHash('sha256').update(s).digest('hex');
 export {structuralMarker};
 export function deriveCells(pmd){

@@ -6,7 +6,7 @@ import {isDeepStrictEqual as same} from 'node:util';
 import {inventory,diagnosticInventory} from './zip-inventory.mjs';
 import {exportSemanticTreeTable} from '../../../src/lib/semantic-lab-xmind.mjs';
 import {orderedCells} from '../../../src/lib/xmind-cells.mjs';
-import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
+import {semanticLabRows} from '../../../src/lib/pmd-rows.mjs';
 
 export const hash=b=>createHash('sha256').update(b).digest('hex');
 const provider='org.astroxmind.lab.identity';

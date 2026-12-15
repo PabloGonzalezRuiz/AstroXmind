@@ -1,4 +1,4 @@
-import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
+import {semanticLabRows} from '../../../src/lib/pmd-rows.mjs';
 import {generate,variant} from './modern.mjs';
 
 export const sample=String.raw`- **Artículo 901 — Estación de luz** [role=heading; readable=true; numbering=none]
