@@ -107,3 +107,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Cuatro sesiones autorizadas y reversibilidad nativa específica
 
 [Informe agregado](grouped-review.md). Cuatro TXT de seis propuestas, 24 códigos originales y dos dictámenes por propuesta; agrupación reduce aislamiento y no garantiza independencia dentro del lote. Partición 2+2+1+1 por fuente, sin repetir pares entre revisores, sin cuerpos idénticos ni fuentes adyacentes dentro del lote. 12 pruebas nativas reales: 9 exportaciones/restauraciones exactas vinculadas con literal normalizado, jerarquía y contadores preservados; 3 rechazos por ordinal 1.º, fallo de consumidor, no promover. 0/4 sesiones y 0/24 dictámenes. Originales intactos; sin publicar datos privados ni cambiar componentes congelados. No fase 2.
+
+## Recepción agrupada: cierre bloqueado
+
+[Informe de recepción](grouped-review-reception.md): 4/4 PDF recibidos, hashes locales; extracción visual provisional 432/480 celdas, 18/24 filas sin huecos, no dictámenes íntegros. Selector visible Medium/Media requiere confirmar configuración efectiva; barras flotantes ocultan información. Mantener clave cerrada y recuperar originales textuales sin regenerar. Sin promoción ni fase 2.
