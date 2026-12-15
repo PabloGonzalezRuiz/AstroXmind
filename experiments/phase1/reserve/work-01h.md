@@ -31,3 +31,8 @@ node experiments/phase1/calibration/windows-pack.mjs /ruta/Referencia /ruta/devo
 ~~~
 
 01I · Comparar V1–V3 en Windows con la miniatura W0. Guardar la ganadora y verificar propiedad, representación e identidad al reabrir. Si ninguna funciona, contrastar un archivo con alineación superior creada desde el propio cliente si ofrece el ajuste. Comprobar la nueva extensión tras guardar. Después, una aceptación final TCL. Mantener aplazadas integración permanente y fase 2. Para revertir retirar el cambio de laboratorio y el paso adicional de pruebas sin tocar entradas ni catálogo.
+
+## Evidencia posterior 01I
+
+**WORK-FASE-01I · 15-12-2026 · aceptación TCL parcial** — H-Modern: PASS de apertura; V1: FAIL de alineación vertical; V2/V3 omitidas por decisión del operador (fallo asumido, no observado); W2-REUSE y W3-REUSE: PASS visual. Persistencia de identificadores tras guardado Android no verificada. Alineación superior como incidencia independiente no bloqueante para el laboratorio. Priorizar Windows; no repetir aceptación TCL sin cambio pertinente. Pendientes integración experimental, regresiones y controles del nuevo SHA. Sin promoción, cambio de pin, despliegue, fusión ni fase 2.
+
