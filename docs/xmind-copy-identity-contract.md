@@ -104,3 +104,7 @@ Aprobación definitiva de política REUSE/FORK y propiedad de documentos, alcanc
 ## Actualización experimental 01G
 
 El ensayo REUSE conserva knowledgeId y asigna appearanceId y nativeId nuevos. El ID de tabla original queda como procedencia. Una copia sin origen verificable queda en revisión. Sin integración en catálogo. [Matriz, límites y pruebas](../experiments/phase1/reserve/work-01g.md).
+
+## Cobertura experimental de 01I
+
+[Sesión moderna](../experiments/phase1/reserve/work-01i.md). ID-01 se mide por devolución. ID-02 e ID-10 tienen pruebas de propuesta en memoria. Una copia externa recibe el tableId de destino y conserva originTableId y sourceHash de procedencia. REUSE mantiene knowledgeId y FORK reserva uno diferente. La repetición usa los mismos identificadores propuestos para la misma base y entrada. No hay registro transaccional ni aceptación de catálogo. Los controles de concurrencia y ausencia cubren parte de ID-11/12. Las propuestas mixtas quedan fuera del flujo de reapertura de una base de fuente única.

@@ -1,16 +1,8 @@
-**[WORK-FASE-01G · 15-12-2026](reserve/work-01g.md)** · Laboratorio aislado. Windows primero, TCL al final. Próximo paso 01H, evaluar devoluciones sin sobrescribir. Reserva cerrada. Lo siguiente es histórico.
-
-**[WORK-FASE-01F · 15-12-2026](reserve/work-01f.md)** · 32/32 locales. Reempaquetado distinguible por inventario en laboratorio. Siguiente propuesta 01G, validar guardado y edición en TCL. Reserva cerrada.
-
-**[WORK-FASE-01E · 15-12-2026](reserve/work-01e.md)** · Prototipo de conservación de fuente 12/12 local. Sin integración. Próxima propuesta 01F, distinguir reempaquetado de edición sin sobrescribir. Reserva cerrada.
-
-**WORK-FASE-01D · 15-12-2026** · Filtro de ordinales corregido en la rama experimental. Pendiente tratar por separado la conservación del PMD fuente. La reserva 01B permanece cerrada.
-
-**[WORK-FASE-01C · diagnóstico público](reserve/work-01c.md)** · Reproducido rechazo de ordinales en el filtro de exportación. Restauración de XMind y fidelidad textual PMD son controles distintos. Corrección pendiente de autorización. Clave cerrada.
-
-**[WORK-FASE-01B · 15-12-2026](reserve/work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
-
 # Fase 1 · Laboratorio aislado
+
+[Hoja de ruta](../../docs/ROADMAP.md) · [Sesión XMind moderna y evidencia 01I](reserve/work-01i.md) · [Histórico de pruebas](reserve/work-01h.md)
+
+## Experimentos anteriores
 
 Base 7f0b321725f3d5c0db362ab13f2207ee83d3eaa5 de AstroXmind. La PR #224 contiene la planificación. La PR histórica de protocolo neutral y los experimentos de consumidor no son esta entrega. Sin importar sus ramas ni activar otro proveedor.
 
