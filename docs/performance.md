@@ -2,6 +2,8 @@
 
 ## Inicio
 
+[WORK-CLEAN](work-clean.md) documenta la medición de módulos con npm run audit:architecture, las pruebas públicas y las regresiones XMind.
+
 Desde la raíz, usar Node 24 y `npm run dev:status`. El comando no instala ni accede a GitHub. Leer el SHA, comprobar la vigencia de origin/main antes de integrar, consultar sólo los apartados pertinentes de [contexto](work-context.json). El sufijo # en ese índice indica texto a buscar. Si faltan dependencias ejecutar npm ci. Los identificadores de tareas y sus resultados viven en la PR. No repetir lecturas de históricos o consultas por paso.
 
 | Modo | Uso | Comprobación |

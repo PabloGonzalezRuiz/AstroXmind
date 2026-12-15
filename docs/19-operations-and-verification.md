@@ -1,12 +1,14 @@
 # Operación, pruebas, CI/CD y recuperación
 
-## Auditoría vigente · H-ASTRO-01 · 30-11-2026
+[Arquitectura y controles actuales](work-clean.md) · [Plan vigente](ROADMAP.md)
+
+## Auditoría histórica · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.
 
 NAV-01–08 publicados según registros; CTX-01–05 y ED-01–04C integrados, ED-05 con aceptación editorial registrada y simulación sintética; CALL-05 programa TAI 2025 LIBRE aceptado (202 nodos editoriales + raíz técnica, 192 IDs oficiales, 37 fragmentos según continuidad), revisión documental/CPS pendiente. Catálogo con plantilla v6, vista plana y plegable; falta aceptación privada integrada. Aurora H-AURORA-01 cerrada por aceptación del usuario, mantenimiento únicamente; #63 restaura lector, #64 selección en dos pasos, #65 corrige arranque de bucle, #67 test con citas. No certificar validaciones móviles ni integración IA externa. No extraer componentes todavía.
 
-Orden vigente: (0) QA-BASE: confirmar CI/Build/Pages del SHA, ejecutar check/build y diagnosticar reconstrucciones; (1) IDX-01/UX-CONTEXTO-01: aceptación privada de catálogo y operaciones reversibles; (2) CALL-05 restante: fuentes/CPS; (3) TEM-01/02: corpus y conversión trazable; (4) PISTAS-01 y EXAM-01; (5) LINK-01; (6) TEST-01, evaluar reutilización de test Aurora sin modificarlo; (7) COVER-01, aceptación integral TAI 2025; (8) PROG-03, segunda convocatoria; (9) backlog autorizado, incluida evaluación de Eco/tarjetas; (10) DIST-01/02 al final. REUSE-01 transversal. No importar datos ni avanzar sin puertas de aceptación.
+Orden en el corte histórico: (0) QA-BASE: confirmar CI/Build/Pages del SHA, ejecutar check/build y diagnosticar reconstrucciones; (1) IDX-01/UX-CONTEXTO-01: aceptación privada de catálogo y operaciones reversibles; (2) CALL-05 restante: fuentes/CPS; (3) TEM-01/02: corpus y conversión trazable; (4) PISTAS-01 y EXAM-01; (5) LINK-01; (6) TEST-01, evaluar reutilización de test Aurora sin modificarlo; (7) COVER-01, aceptación integral TAI 2025; (8) PROG-03, segunda convocatoria; (9) backlog autorizado, incluida evaluación de Eco/tarjetas; (10) DIST-01/02 al final. REUSE-01 transversal. No importar datos ni avanzar sin puertas de aceptación.
 
 Evidencia de esta auditoría: historial de commits, documentación de continuidad, package.json y búsqueda de incidencias/PR abiertos (sin resultados). Consultas de estados y ejecuciones para ad2d846 no devolvieron resultados; no equivale a CI verde ni fallo. No se ejecutó build, no se comprobó Pages ni almacén privado en esta sesión. No modificar código ni datos privados en el cierre documental.
 
@@ -21,9 +23,9 @@ Referencia: main publicado 673482972c81e17438f6aa1ed77442ad99db0f2d, contrastado
 | npm ci | Instala exactamente el lockfile, incluidas herramientas de desarrollo | No actualiza ni corrige avisos por sí mismo |
 | npm run navigation:check | Reconstruye/valida árbol y muestra preorden | No valida fragmentos del HTML renderizado |
 | npm run navigation:id | Reserva un ID en el ledger | No crea una página; sí modifica una fuente versionada |
-| npm run test:navigation | 43 pruebas de navegación/referencias/ordenación en la revisión | No renderiza páginas en navegador real |
-| npm run check | Árbol + pruebas anteriores + astro check | No despliega |
-| npm run build | Astro build, validación de HTML/registro y 20 pruebas HTML/DOM en 6734829 | No ejecuta automáticamente test:references:rebuild |
+| npm run test:navigation | Pruebas de navegación, referencias y ordenación | No renderiza páginas en navegador real |
+| npm run check | Árbol, arquitectura, catálogo, editor, estudio, semántica, seguridad y astro check | No despliega |
+| npm run build | Astro build, validación de HTML, registro y pruebas renderizadas | No ejecuta automáticamente test:references:rebuild |
 | npm run test:references:rebuild | Prueba adicional de dos builds con caché/renombrado en copia temporal | No mueve los archivos del checkout de trabajo |
 | npm run test:navigation:ordering | Integración Astro con order opcional/duplicado y fechas distintas por 1 ms | No corre en CI habitual |
 | npm run dev | Servidor local con actualización de fuentes | No publica ni guarda cambios de usuarios remotos |

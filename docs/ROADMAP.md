@@ -11,6 +11,10 @@ La [PR #225](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/225) mantiene 
 | 01I · XMind moderno | [Sesión y devolución verificadas](../experiments/phase1/reserve/work-01i.md). 17/17 identidades en H-ModernV2. | Queda por acreditar el guardado Android con procedencia de cliente inequívoca. Reutilizar evidencia. |
 | Alineación vertical | El retorno pierde 17/17 propiedades superiores. Incidencia independiente. | Contrastar solo una evidencia nueva de alineación nativa. No bloquea el laboratorio. |
 
+## Mantenimiento transversal
+
+[WORK-CLEAN A–G](work-clean.md) consolida las rutas de Markdown, PMD y XMind y añade controles al catálogo. Mantener separada la creación histórica de TT-05 hasta demostrar equivalencia. Revisar la integridad y los resultados de CI en el SHA de la PR antes de dar por verificado cada cambio.
+
 ## Límites
 
 El [registro 01–16](stability/task-registry.json) corresponde a la [fase 0](stability/close-00.md). Las [propuestas anteriores](03-roadmap.md) conservan contexto. Se mantienen pendientes la integración permanente, la aceptación de copias en catálogo y la reconstrucción legislativa. Sin cambio de pin, publicación, fusión, despliegue ni fase 2.
