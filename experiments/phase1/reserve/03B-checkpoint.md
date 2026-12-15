@@ -103,3 +103,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Consumidor privado real desbloqueado
 
 [Informe agregado](private-consumer-real.md): artefacto Ubuntu 16858424025 recuperado e íntegro, Node 24.11.1 y 13/13 pruebas públicas locales. 12/12 respuestas privadas procesadas con consumidor original: literal normalizado 12/12, exacto 0/12 (diagnóstico espacios), HTML y plan de lectura 12/12. Celdas/contadores reales disponibles; audio físico, round-trip nativo específico y procedencia completa siguen sin verificar. 24 paquetes de evaluación actualizados con evidencia real, originales intactos; 0/24 dictámenes. No publicar evidencia privada, no revelar variantes, no promover ni fase 2.
+
+## Cuatro sesiones autorizadas y reversibilidad nativa específica
+
+[Informe agregado](grouped-review.md). Cuatro TXT de seis propuestas, 24 códigos originales y dos dictámenes por propuesta; agrupación reduce aislamiento y no garantiza independencia dentro del lote. Partición 2+2+1+1 por fuente, sin repetir pares entre revisores, sin cuerpos idénticos ni fuentes adyacentes dentro del lote. 12 pruebas nativas reales: 9 exportaciones/restauraciones exactas vinculadas con literal normalizado, jerarquía y contadores preservados; 3 rechazos por ordinal 1.º, fallo de consumidor, no promover. 0/4 sesiones y 0/24 dictámenes. Originales intactos; sin publicar datos privados ni cambiar componentes congelados. No fase 2.
