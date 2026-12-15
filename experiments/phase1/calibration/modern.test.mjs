@@ -94,8 +94,8 @@ for(const [name,kind,fn] of [
  ['lost ID','ambiguous',a=>delete a[1].id],
  ['duplicate appearance','ambiguous',a=>a[1].extensions=a[0].extensions],
  ['orphan','ambiguous',(_,s)=>s.relationships=[{id:'r',end1Id:'x',end2Id:'y'}]],
- ['incomplete','ambiguous',(_,s,e)=>delete e['manifest.json']],
- ['duplicate JSON key','ambiguous',(_,s,e)=>e['metadata.json']=core.strToU8('{"id":1,"id":2}')],
+ ['incomplete','ambiguous',(_,_s,e)=>delete e['manifest.json']],
+ ['duplicate JSON key','ambiguous',(_,_s,e)=>e['metadata.json']=core.strToU8('{"id":1,"id":2}')],
 ]){
  test('review '+name,()=>{
   const edited=change(fn),before=hash(edited),r=compare(core,base,edited);

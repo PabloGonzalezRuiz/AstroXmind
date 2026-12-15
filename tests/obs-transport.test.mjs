@@ -15,7 +15,7 @@ test('exact preview, private receiver, sanitized payload and withdrawal',async()
  const receiver=createReceiver({origin,allowedRevisions:new Set([revision])});
  const preview=prepareDiagnosticReport({...report(),secret:'SECRET'});
  const t=createDiagnosticTransport({endpoint:origin,fetcher:async(url,opts)=>{
- assert.equal(opts.credentials,'omit');assert.equal(opts.redirect,'error');assert.equal(opts.referrerPolicy,'no-referrer');assert.equal(opts.body,preview);assert.doesNotMatch(opts.body,/SECRET/);
+ assert.equal(url,new URL(origin).href);assert.equal(opts.credentials,'omit');assert.equal(opts.redirect,'error');assert.equal(opts.referrerPolicy,'no-referrer');assert.equal(opts.body,preview);assert.doesNotMatch(opts.body,/SECRET/);
  const result=receiver.receive({requestOrigin:origin,body:opts.body});return {ok:result.status===201,json:async()=>result};}});
  await assert.rejects(t.send({preview:preview+' ',consent:true}),/OBS_REPORT_INVALID/);
  const {receipt}=await t.send({preview,consent:true});assert.equal(receiver.reports().length,1);assert.equal(receiver.withdraw(receipt),true);assert.equal(receiver.reports().length,0);

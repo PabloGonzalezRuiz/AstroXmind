@@ -23,7 +23,7 @@ const isAuroraIndex = context?.current.id === 'doc-000014';
 const isQuiz = context?.current.id === 'doc-000015';
 const isStudy = Boolean(path?.replace(/^\/+/, '').startsWith('src/content/docs/aurora/')) && !isAuroraIndex && !isQuiz;
 const quizUrl = context?.index.nodes['doc-000015']?.url;
-const quizSources = Object.entries(sources).filter(([file]) => file.startsWith('/src/content/docs/aurora/')).flatMap(([file,text]) => {
+const quizSources = Object.entries(sources).filter(([file]) => file.startsWith('/src/content/docs/aurora/')).flatMap(([,text]) => {
   const id = text.match(/^\s*id:\s*(doc-\d+)/m)?.[1];
   const node = id ? context?.index.nodes[id] : undefined;
   return node && id && id !== 'doc-000014' && id !== 'doc-000015' ? [{id,title:node.title,url:node.url,text:text.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, '')}] : [];

@@ -70,7 +70,6 @@ test('LEG-HEADER-01C excludes only exact leading editorial paragraph',()=>{
 });
 
  test('SEM-REVIEW editorial source preserves complete content and literal hash independently',async()=>{
- const entries=await reviewSources(process.cwd());
  for(const title of ['Artículo 10','Artículo 100','Artículo 169']){
  const item=await canonicalItem(title);assert.ok(item);
  assert.equal(item.displaySource,title+'\n\n'+item.source);
@@ -97,7 +96,6 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
 });
 
  test('SEM-WRAP-01 article 76 actual validator',async()=>{
- const entries=await reviewSources(process.cwd());
  const item=await canonicalItem('Artículo 76');assert.ok(item);
  const proposal="- **Artículo 76** [role=heading; readable=true; numbering=none]\n  - **COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n- 1\\. [numberingOrigin=original; numbering=none]\n  - **NOMBRAMIENTO DE<br />COMISIONES DE INVESTIGACIÓN** [role=descriptor; readable=false; numbering=none]\n  - El [numbering=none]\n    - Congreso y [numbering=arabic; numberingOrigin=editorial]\n    - el Senado, y, [numbering=arabic; numberingOrigin=editorial]\n    - en su caso, ambas Cámaras conjuntamente, [numbering=arabic; numberingOrigin=editorial]\n  - podrán nombrar Comisiones de investigación<br />sobre cualquier asunto de interés público. [numbering=none]\n  - **CONCLUSIONES** [role=descriptor; readable=false; numbering=none]\n  - Sus conclusiones [numbering=none]\n    - no serán vinculantes para los Tribunales, ni [numbering=arabic; numberingOrigin=editorial]\n    - afectarán a las resoluciones judiciales, [numbering=arabic; numberingOrigin=editorial]\n  - **COMUNICACIÓN<br />AL MINISTERIO FISCAL** [role=descriptor; readable=false; numbering=none]\n  - sin perjuicio de que el resultado de la investigación<br />sea comunicado al Ministerio Fiscal<br />para el ejercicio, cuando proceda,<br />de las acciones oportunas. [numbering=none]\n- 2\\. [numberingOrigin=original; numbering=none]\n  - **OBLIGACIÓN DE<br />COMPARECER** [role=descriptor; readable=false; numbering=none]\n  - Será obligatorio comparecer<br />a requerimiento de las Cámaras. [numbering=none]\n  - **SANCIONES POR<br />INCUMPLIMIENTO** [role=descriptor; readable=false; numbering=none]\n  - La ley regulará las sanciones<br />que puedan imponerse por incumplimiento<br />de esta obligación. [numbering=none]";
  const result=await inspectProposal(item.source,proposal,item.provenance);
@@ -173,7 +171,6 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
 import {buildSemanticPrompt} from '../src/lib/semantic-prompt.mjs';
 test('SEM-PROMPT-03 independent request excludes training example and switches target',async()=>{
  const rules=readFileSync(new URL('../docs/semantic-prompt.md',import.meta.url),'utf8');
- const items=await reviewSources(process.cwd());
  for(const title of ['Artículo 70','Artículo 76']){
  const item=await canonicalItem(title);assert.ok(item);
  const prompt=buildSemanticPrompt(rules,item);assert.ok(prompt.startsWith(rules));
