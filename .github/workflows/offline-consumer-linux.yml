@@ -1,0 +1,55 @@
+name: Verify and package offline consumer Linux
+on:
+  push:
+    branches: [lab/offline-consumer-linux-226817c]
+    paths: [.github/workflows/offline-consumer-linux.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 226817cd48f75d406ffeb3e3a96401b6db7319d3
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.11.1'
+      - name: Verify frozen source and build original core
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '226817cd48f75d406ffeb3e3a96401b6db7319d3'
+          npm ci --no-audit --no-fund
+          npm run prepare:tt05
+          node --input-type=module -e 'import {coreReady} from "./scripts/verified-core.mjs"; import proof from "./scripts/tt05-proof.json" with {type:"json"}; import {tt05CoreCommit,tt05CoreAsset} from "./src/lib/tt05-core-pin.mjs"; if (!coreReady("public/"+tt05CoreAsset,tt05CoreCommit,"scripts/prepare-tt05-core.mjs",proof)) throw Error("Pinned core proof mismatch")'
+      - name: Run public checks
+        run: |
+          node --test tests/component-transform.test.mjs tests/semantic-objects.test.mjs
+      - name: Assemble and verify portable Linux runtime
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/astroxmind-offline"
+          mkdir -p "$out"
+          git archive HEAD | tar -xf - -C "$out"
+          mv node_modules "$out/"
+          mkdir -p "$out/public/generated" "$out/runtime"
+          cp public/generated/tt05-core-0a9b5ec5e495.mjs* "$out/public/generated/"
+          cp "$(command -v node)" "$out/runtime/node"
+          printf '%s\n' 'AstroXmind: 226817cd48f75d406ffeb3e3a96401b6db7319d3' 'Core: 0a9b5ec5e495a1da5f8539da6e59ff9823c359be' 'Node: 24.11.1 Linux x64' 'Public checks only; no private responses or evaluation verdicts.' > "$out/README-OFFLINE.txt"
+          printf '%s\n' '#!/usr/bin/env bash' 'set -euo pipefail' 'cd "$(dirname "$0")"' './runtime/node --test tests/component-transform.test.mjs tests/semantic-objects.test.mjs' > "$out/check.sh"
+          chmod +x "$out/check.sh"
+          "$out/check.sh"
+          tar -czf "$RUNNER_TEMP/AstroXmind-offline-Linux.tar.gz" -C "$out" .
+          cd "$RUNNER_TEMP"
+          sha256sum AstroXmind-offline-Linux.tar.gz > AstroXmind-offline-Linux.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: AstroXmind-offline-Linux
+          path: |
+            ${{ runner.temp }}/AstroXmind-offline-Linux.tar.gz
+            ${{ runner.temp }}/AstroXmind-offline-Linux.sha256
+          if-no-files-found: error
+          retention-days: 7
