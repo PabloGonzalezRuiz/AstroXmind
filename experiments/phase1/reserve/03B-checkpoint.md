@@ -95,3 +95,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Nueva reserva 03B congelada
 
 [Registro previo](new-reserve-freeze.md). Cuatro fuentes inéditas sintéticas, tres brazos, doce solicitudes individuales congeladas en custodia local (0/12 generaciones). E2-R1 y rúbricas intactas. Node 24 localizado en Playwright; 03B.3 privado sigue bloqueado por checkout/dependencias/DNS, custodia anterior 4/4 verificada. No publicar fuentes, solicitudes ni clave; no simular generaciones. Una repetición no estima variabilidad. No iniciar fase 2.
+
+## Generación cerrada y evaluación ciega preparada
+
+12/12 cuerpos y solicitudes verificados; cuatro condiciones afirmadas por operador, sin telemetría. 11 cuerpos distintos, conservar las 12 observaciones. Dos conjuntos locales de 12 dictámenes individuales (0/24); código de revisión independiente, custodia privada separada. Consumidor privado sigue NV por dependencias/checkout/DNS; permitir evaluación estática, no aprobación definitiva. Sin revelar variantes ni modificar componentes congelados. No fase 2.
