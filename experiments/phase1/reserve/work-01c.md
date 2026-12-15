@@ -1,6 +1,8 @@
 ## Actualización WORK-FASE-01D · 15-12-2026
 
-Base 887ef77d89eb6a72c7445cb05b4bdb681b4e8684. Corregido únicamente el filtro de etiquetas originales en src/lib/semantic-lab-xmind.mjs. Admite dígitos seguidos de punto y º o ª. Se conservan las formas anteriores y se rechazan texto añadido, signo de grado y formas incompletas. La prueba añadida en tests/semantic-lab.test.mjs falla antes del cambio y pasa después (7 positivos y 6 negativos). Suite local 20/20 sobre artefacto con archivos de rama superpuestos.
+Base 887ef77d89eb6a72c7445cb05b4bdb681b4e8684. Corregido únicamente el filtro de etiquetas originales en src/lib/semantic-lab-xmind.mjs. Admite enteros positivos sin ceros iniciales seguidos de punto y º o ª. Se conservan las formas anteriores y se rechazan texto añadido, signo de grado y formas incompletas. La prueba añadida en tests/semantic-lab.test.mjs falla antes del cambio y pasa después (7 positivos y 9 negativos). Suite local 20/20 sobre artefacto con archivos de rama superpuestos.
+
+La CI de a4bb01a detectó cuatro expectativas históricas de rechazo en native-contract.test.mjs. Se comprueba ahora el contenido exportado conservando el rechazo del creador experimental antiguo. Se alineó el filtro con structuralMarker para excluir 0.º y 01.º sin cambiar el contrato.
 
 Prueba nativa local con el artefacto descrito abajo, cambiando el módulo del exportador. Al procedimiento de reproducción se agregaron 12.º y 23.ª. En los ocho positivos se verificaron títulos, dependencia del texto bajo el marcador, origen original tras proyección, igualdad del plan textual de lectura, hash de origen y restauración del XMind byte a byte. El negativo con texto sigue rechazado. No se acredita apertura en dispositivo físico. La proyección vinculada sigue diferenciándose del PMD fuente en los ocho controles.
 

@@ -22,7 +22,12 @@ for(const mark of ['1.º','1.ª','12.º','12.ª'])test('XM-ORDINAL-01 '+mark,()=
  assert.equal(treeReadingSegments(semanticLabRows(p)).slice(1).map(s=>s.text).join(' '),mark+' Texto.');
  const req=boundRequest('ordinal',p,allocateIdentity('ordinal',p));
  assert.throws(()=>candidate.createNativeTreeTable(req),/NATIVE_CREATE_NUMBER/);
- assert.throws(()=>exportSemanticTreeTable(core,p,'Prueba','public-contract',new Map(),digest(p)),/numeración original/);
+ const bytes=exportSemanticTreeTable(core,p,'Prueba','public-contract',new Map(),digest(p));
+ const [sheet]=JSON.parse(core.strFromU8(core.unzipSync(bytes)['content.json']));
+ const [topic]=sheet.rootTopic.children.attached;
+ assert.equal(topic.title,mark);
+ assert.equal(topic.extensions[0].content.origin,'original');
+ assert.equal(topic.children.attached[0].title,'Texto.');
 });
 test('XM-ORDINAL-01 malformed markers rejected',()=>{
  for(const s of ['0.º','1º','1.°','1.º texto','1.ª.','01.º','1 .º'])assert.equal(structuralMarker(s),false,s);

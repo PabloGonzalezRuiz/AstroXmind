@@ -253,7 +253,7 @@ test('original ordinal labels keep their own topic and reject trailing text',()=
   assert.equal(topic.extensions[0].content.origin,'original');
   assert.equal(topic.children.attached[0].title,'Texto breve.');
  }
- for(const label of ['1.º texto','2.ª extra','1º','1.°','a.º','1.º.']){
+ for(const label of ['0.º','01.º','1 .º','1.º texto','2.ª extra','1º','1.°','a.º','1.º.']){
   assert.throws(()=>exportLabel(label),/numeración original debe ocupar una celda propia/);
  }
 });
