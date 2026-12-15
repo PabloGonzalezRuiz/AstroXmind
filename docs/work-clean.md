@@ -16,7 +16,7 @@ Punto de recuperación previo en [19813ea](https://github.com/PabloGonzalezRuiz/
 | Declaraciones CSS por selector en tree-table.css | 643 | 634 |
 | Propiedades finales por selector y contexto CSS analizado | 632 | 632 |
 | Documentos Markdown con comprobación de enlaces en work.mjs | 5 | 28 |
-| Pruebas en npm run check | 266 | 270 |
+| Pruebas en npm run check | 266 | 271 |
 
 Se rastrearon 273 archivos iniciales de código y estilos versionados fuera de public y src/content. Sin duplicados íntegros por contenido. Se retiró remark-directive 4 de la raíz tras comprobar usos y dependencias. Se mantiene la versión transitiva de Starlight. El lockfile elimina dos paquetes sin actualizar versiones. Se preservan recursos, prototipos históricos y contratos. La ausencia de una importación directa por sí sola no acredita que un script esté en desuso.
 
@@ -44,5 +44,7 @@ Ejecutar desde la raíz con Node 24. `npm run check:fast` revisa históricos y e
 - 54 pruebas públicas, 93 de XMind y 51 adicionales de fase 1, reserva pública, dispositivo simulado y OBS. 31 tópicos en la verificación literal del piloto 56. Sin regenerar contenido versionado.
 - Reutilizadas las [evidencias 01I](../experiments/phase1/reserve/work-01i.md). 17/17 identidades y restauración exacta de ambos H-Modern. 28 sumas de 01G. Cuatro propuestas W2/W3 REUSE y FORK sin conflictos y con restauración exacta. La pérdida de alineación superior persiste.
 - La compilación completa se verifica en GitHub. Se mantiene el bloqueo local de descarga de Piper. No se repiten pruebas físicas. Se distinguen tiempos de CI de recuentos de procesos. No se atribuye una aceleración total a un único run.
+
+OBS estricto detectó 21 rutas sin evidencia. Se registran por [control](observability/evidence/work-clean-control.json), [renderizado](observability/evidence/work-clean-render.json) y [XMind](observability/evidence/work-clean-xmind.json). La regresión de referencia sustituida exige cero escrituras y un diagnóstico sin identificadores. Verificar con `OBS_BASE=19813eaeb3d5ea342323f270fe4388e49215906c npm run obs:gate:strict`. El alcance de OBS excluye experiments. Las pruebas que importan dist se verifican tras la compilación en GitHub.
 
 Para reproducir el estado inicial, crear un árbol de trabajo independiente con `git worktree add --detach ../astroxmind-pre-clean 19813eaeb3d5ea342323f270fe4388e49215906c`. Para revertir, revisar primero el HEAD y revertir exclusivamente los commits CLEAN en orden inverso en una rama de revisión. Conservar los cambios posteriores, los recibos y los archivos originales. Repetir controles sobre la revisión resultante.

@@ -28,3 +28,20 @@ test('TT-WRAP: edited breaks become native LF without changing identity',()=>{
   assert.deepEqual(JSON.parse(result.pmd).edits,result.edits);
   assert.throws(()=>restoreTreeTableFromAstro(multiline,source,'s','r',edited.replace('Texto unido','**Texto unido**')),/RICH_TITLE/);
 });
+
+test('TT05: una referencia sustituida no permite guardar ni divulgar la identidad',async()=>{
+  const {createDiagnostics,sanitizeDiagnosticReport}=await import('../src/lib/diagnostics.mjs');
+  const log=createDiagnostics();
+  const baseline=projectTreeTableForAstro(core,source,'s','r');
+  const altered=baseline.mdx.replace('ref-xm-child','ref-xm-foreign');
+  let writes=0;
+  const guarded={...core,restoreNativeTreeTablePmd(){writes++;}};
+  assert.throws(()=>restoreTreeTableFromAstro(guarded,source,'s','r',altered),error=>{
+    log.record('xmind.export','error',error);
+    return error.message.startsWith('TT05_ASTRO_IDENTITY');
+  });
+  assert.equal(writes,0);
+  const report=sanitizeDiagnosticReport(log.report());
+  assert.equal(report.events[0].code,'TT05_ASTRO_IDENTITY');
+  assert.doesNotMatch(JSON.stringify(report),/ref-xm-|Texto|identidad|nodo/);
+});
