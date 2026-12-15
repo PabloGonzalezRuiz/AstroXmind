@@ -136,3 +136,7 @@ CI 49300774393, job 151692169727: 112/112 PASS en logs, CI general correcto. [Au
 ## Generación cerrada y evaluación ciega preparada
 
 12/12 cuerpos y solicitudes verificados; cuatro condiciones afirmadas por operador, sin telemetría. 11 cuerpos distintos, conservar las 12 observaciones. Dos conjuntos locales de 12 dictámenes individuales (0/24); código de revisión independiente, custodia privada separada. Consumidor privado sigue NV por dependencias/checkout/DNS; permitir evaluación estática, no aprobación definitiva. Sin revelar variantes ni modificar componentes congelados. No fase 2.
+
+## Consumidor privado real desbloqueado
+
+[Informe agregado](reserve/private-consumer-real.md): artefacto Ubuntu 16858424025 recuperado e íntegro, Node 24.11.1 y 13/13 pruebas públicas locales. 12/12 respuestas privadas procesadas con consumidor original: literal normalizado 12/12, exacto 0/12 (diagnóstico espacios), HTML y plan de lectura 12/12. Celdas/contadores reales disponibles; audio físico, round-trip nativo específico y procedencia completa siguen sin verificar. 24 paquetes de evaluación actualizados con evidencia real, originales intactos; 0/24 dictámenes. No publicar evidencia privada, no revelar variantes, no promover ni fase 2.
