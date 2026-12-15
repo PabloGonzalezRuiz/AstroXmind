@@ -240,3 +240,20 @@ test('XM-NATIVE-STYLE-02 lab export preserves explicit node style and black shee
  assert.equal(sheet.rootTopic.title,'Artículo 157');
  assert.equal(JSON.parse(archive['metadata.json'].toString()).promptVersion,'test');
 });
+
+test('original ordinal labels keep their own topic and reject trailing text',()=>{
+ const core={strToU8:s=>Buffer.from(s),zipSync:entries=>entries};
+ const exportLabel=label=>exportSemanticTreeTable(core,
+  '- **Prueba** [role=heading; readable=true; numbering=none]\n  - '+label.replace('.','\\.')+
+  ' [numberingOrigin=original; numbering=none]\n    - Texto breve. [numbering=none]','Prueba');
+ for(const label of ['1.','a)','II.','1.º','1.ª','12.º','23.ª']){
+  const [sheet]=JSON.parse(exportLabel(label)['content.json'].toString());
+  const [topic]=sheet.rootTopic.children.attached;
+  assert.equal(topic.title,label);
+  assert.equal(topic.extensions[0].content.origin,'original');
+  assert.equal(topic.children.attached[0].title,'Texto breve.');
+ }
+ for(const label of ['1.º texto','2.ª extra','1º','1.°','a.º','1.º.']){
+  assert.throws(()=>exportLabel(label),/numeración original debe ocupar una celda propia/);
+ }
+});

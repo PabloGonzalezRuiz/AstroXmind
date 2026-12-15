@@ -60,7 +60,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
    topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
   }
   if(cell.numberingOrigin==='original'){
-   if(!/^(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)]$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
+   if(!/^(?:\d+\.[ºª]|(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)])$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
    topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
   }else if(cell.numberLabel){
    if(/^\d+\.$/.test(cell.numberLabel)){
