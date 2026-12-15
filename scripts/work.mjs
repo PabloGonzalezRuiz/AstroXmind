@@ -13,21 +13,38 @@ const json=f=>JSON.parse(read(f));
 const maintenance=new Set(['AGENTS.md','docs/00-master-prompt.md','docs/09-continuation.md','docs/ROADMAP.md','docs/performance.md','docs/work-context.json']);
 const table='examples/astro-component-lab/src/components/';
 
+const scripts=json(new URL('../package.json',import.meta.url)).scripts;
+const groups=['navigation','catalog','transform','programa','editor-programa','estudio','semantic','security'];
+function unitFiles(group){
+  const cmd=scripts['test:'+group];
+  if(!cmd?.startsWith('node --test '))throw Error(group);
+  return cmd.slice('node --test '.length).split(' ');
+}
+
 export function plan(files){
   const areas=new Set(),checks=new Set();
+  // Sólo suites ejecutables sin dist. Una ruta nueva, mixta o desconocida no entra aquí.
+  if(files.length && files.every(path=>groups.some(g=>unitFiles(g).includes(path)))){
+    const affected=groups.filter(g=>unitFiles(g).some(path=>files.includes(path)));
+    for(const g of affected)checks.add('test:'+g);
+    return {mode:'UNIT',areas:['general'],checks:[...checks],reason:'Sólo pruebas unitarias registradas'};
+  }
   let full=!files.length,standard=false;
   for(const path of files){
     if(maintenance.has(path)){areas.add('documentación');continue;}
     standard=true;
     if(path.startsWith('src/content/docs/')&&/\.mdx?$/.test(path)){
       areas.add('wiki');checks.add('navigation:check');checks.add('test:navigation');
-      checks.add('test:semantic');checks.add('semantic:check');checks.add('build');
+      checks.add('test:semantic');checks.add('semantic:check');
       if(/aurora/i.test(path))areas.add('Aurora');
       if(path.includes('/legislacion/'))areas.add('legislación');
+    }else if(path==='src/lib/control-estudio.mjs'){
+      areas.add('TAI');checks.add('test:estudio');
     }else if(path===table+'tree-table.css'||path===table+'TreeTable.astro'){
-      areas.add('TreeTable');checks.add('test:catalog');checks.add('test:transform');checks.add('build');
+      areas.add('TreeTable');checks.add('test:catalog');checks.add('test:transform');
     }else if(/^src\/lib\/semantic-(batch-ui|editor|lab)\.mjs$/.test(path)){
-      areas.add('PMD');checks.add('test:semantic');checks.add('test:security');checks.add('semantic:check');checks.add('build');
+      if(path==='src/lib/semantic-lab.mjs')areas.add('XMind');
+      areas.add('PMD');checks.add('test:semantic');checks.add('test:security');checks.add('semantic:check');
     }else{
       full=true;
       for(const [re,area] of [[/tt05|xmind/i,'XMind'],[/semantic|prompt/i,'PMD-AI'],[/editor/i,'editor'],[/piper|reading/i,'Eco'],[/programa|oposiciones/i,'TAI'],[/^\.github/,'GitHub Actions'],[/obs-|diagnostic/,'diagnóstico']])
@@ -53,8 +70,11 @@ export function ciScope(files,pr){
   const docs=pr && mode==='FAST';
   const full=!pr || mode==='FULL';
   const lab=!docs && (full || areas.includes('TreeTable'));
-  const native=pr && !docs && (lab || areas.includes('PMD'));
-  return {docs,lab,native};
+  const unit=pr && mode==='UNIT';
+  const site=!docs && !unit;
+  const native=pr && (full || areas.includes('XMind') || files.includes(table+'TreeTable.astro'));
+  const browser=pr && (native || lab || areas.includes('PMD'));
+  return {docs,lab,native,unit,site,browser};
 }
 
 function docs(){
@@ -80,6 +100,13 @@ function explicitBase(args){
   return base;
 }
 
+function runUnits(selected){
+  const tests=new Set(selected.flatMap(unitFiles));
+  if(!tests.size)throw Error('Faltan pruebas');
+  const run=spawnSync(process.execPath,['--test','--test-concurrency=4',...tests],{stdio:'inherit'});
+  if(run.status!==0)process.exit(run.status??1);
+}
+
 function main(command,args){
   if(command==='docs')return docs();
   if(command==='ci'){
@@ -91,19 +118,7 @@ function main(command,args){
     for(const [key,value] of Object.entries(ciScope(files,pr)))console.log(key+'='+value);
     return;
   }
-  if(command==='unit'){
-    const scripts=json('package.json').scripts;
-    const tests=new Set();
-    for(const group of args){
-      const command=scripts['test:'+group];
-      if(!command?.startsWith('node --test '))throw Error(group);
-      for(const path of command.slice(12).split(' '))tests.add(path);
-    }
-    if(!tests.size)throw Error('Faltan pruebas');
-    const run=spawnSync(process.execPath,['--test','--test-concurrency=4',...tests],{stdio:'inherit'});
-    process.exitCode=run.status??1;
-    return;
-  }
+  if(command==='unit')return runUnits(args.length?args:groups);
   let files=[],base=null;
   try{
     base=args.length===0 ? git('merge-base','HEAD','origin/main') : explicitBase(args);
@@ -124,7 +139,10 @@ function main(command,args){
   }
   if(command!=='affected'||!process.env.npm_execpath)throw Error('Usar npm run check:affected');
   console.log(result);
-  for(const check of result.checks){
+  // Los grupos independientes comparten el mismo ejecutor que npm run check.
+  const selected=result.checks.filter(c=>c.startsWith('test:')).map(c=>c.slice(5));
+  if(selected.length)runUnits(selected);
+  for(const check of result.checks.filter(c=>!c.startsWith('test:'))){
     const run=spawnSync(process.execPath,[process.env.npm_execpath,'run',check],{stdio:'inherit'});
     if(run.status!==0)process.exit(run.status??1);
   }

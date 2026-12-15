@@ -1,0 +1,9 @@
+{
+  "files": [".github/workflows/ci.yml", "scripts/work.mjs", "package.json"],
+  "phases": ["quality.gate"],
+  "codes": ["OBS_GATE_REJECTED"],
+  "tests": ["tests/work.test.mjs"],
+  "inducedFailure": "En un árbol aislado sin dist, una excepción en la prueba de control de estudio hizo fallar check:affected.",
+  "sanitizedResult": "UNIT terminó con código 1. Al restaurar la prueba se verificó la selección por rutas, cambios mixtos y base incierta.",
+  "limitations": "El fallo provocado pertenece al ejecutor local. OBS valida el inventario de la entrega. Las pruebas del sitio se ejecutan tras compilar."
+}

@@ -20,8 +20,8 @@ test('FAST sólo para mantenimiento explícito',()=>{
 test('STANDARD une controles de contenido, estilo y semántica',()=>{
   const result=plan(['src/content/docs/fuentes/legislacion/a.mdx','examples/astro-component-lab/src/components/tree-table.css','src/lib/semantic-lab.mjs']);
   assert.equal(result.mode,'STANDARD');
-  for(const test of ['test:catalog','test:security','semantic:check','navigation:check','build'])assert.ok(result.checks.includes(test));
-  assert.equal(result.checks.filter(t=>t==='build').length,1);
+  for(const test of ['test:catalog','test:security','semantic:check','navigation:check'])assert.ok(result.checks.includes(test));
+  assert.ok(!result.checks.includes('build'));
 });
 test('Una baja o un renombrado no ocultan un cambio sensible',t=>{
   const dir=mkdtempSync(join(tmpdir(),'ax-plan-'));
@@ -60,12 +60,28 @@ test('TT05 valida motor, licencia, receta, versión y plataforma',t=>{
 
 test('El alcance de CI depende de los cambios y conserva los controles ante incertidumbre',()=>{
   const wiki='src/content/docs/tema.mdx';
-  assert.deepEqual(ciScope([wiki],true),{docs:false,lab:false,native:false});
-  assert.deepEqual(ciScope([wiki,'src/lib/semantic-editor.mjs'],true),{docs:false,lab:false,native:true});
-  assert.deepEqual(ciScope(['AGENTS.md'],false),{docs:false,lab:true,native:false});
-  assert.deepEqual(ciScope(['AGENTS.md'],true),{docs:true,lab:false,native:false});
-  for(const paths of [[],[wiki,'unknown'],['examples/astro-component-lab/src/components/TreeTable.astro']])
-    assert.deepEqual(ciScope(paths,true),{docs:false,lab:true,native:true});
+  const full={docs:false,lab:true,native:true,unit:false,site:true,browser:true};
+  const page={...full,lab:false,native:false,browser:false};
+  const table='examples/astro-component-lab/src/components/';
+  assert.deepEqual(ciScope([wiki],true),page);
+  assert.deepEqual(ciScope([wiki,'src/lib/semantic-editor.mjs'],true),{...page,browser:true});
+  assert.deepEqual(ciScope([table+'tree-table.css'],true),{...full,native:false});
+  assert.deepEqual(ciScope(['src/lib/semantic-lab.mjs'],true),{...full,lab:false});
+  assert.deepEqual(ciScope(['src/lib/control-estudio.mjs'],true),page);
+  assert.deepEqual(ciScope(['AGENTS.md'],true),{...page,docs:true,site:false});
+  for(const paths of [[],[wiki,'unknown'],[table+'TreeTable.astro'],['tests/wiki-preview.test.mjs'],
+    ['src/lib/semantic-lab-xmind.mjs'],['src/lib/tt05-core-pin.mjs']])
+    assert.deepEqual(ciScope(paths,true),full);
+  for(const paths of [[],[wiki],['AGENTS.md'],['tests/control-estudio.test.mjs']])
+    assert.deepEqual(ciScope(paths,false),{...full,browser:false,native:false});
+});
+
+test('UNIT solo reconoce pruebas registradas independientes de dist',()=>{
+  const tests=['tests/control-estudio.test.mjs','tests/semantic-objects.test.mjs','tests/semantic-agent.test.mjs'];
+  assert.deepEqual(plan(tests).checks,['test:estudio','test:semantic']);
+  assert.deepEqual(ciScope(tests,true),{docs:false,lab:false,native:false,unit:true,site:false,browser:false});
+  for(const path of ['tests/otra.test.mjs','src/lib/semantic-editor.mjs','tests/wiki-editor.test.mjs','package.json'])
+    assert.equal(plan([...tests,path]).mode,'FULL');
 });
 
 test('Los prompts del selector conservan los bytes del inventario de fase 1',()=>{
