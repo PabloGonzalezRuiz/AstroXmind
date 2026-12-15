@@ -1,3 +1,5 @@
+**[WORK-FASE-01E · 15-12-2026](reserve/work-01e.md)** · Prototipo de conservación de fuente 12/12 local. Sin integración. Próxima propuesta 01F, distinguir reempaquetado de edición sin sobrescribir. Reserva cerrada.
+
 **WORK-FASE-01D · 15-12-2026** · Filtro de ordinales corregido en la rama experimental. Pendiente tratar por separado la conservación del PMD fuente. La reserva 01B permanece cerrada.
 
 **[WORK-FASE-01C · diagnóstico público](reserve/work-01c.md)** · Reproducido rechazo de ordinales en el filtro de exportación. Restauración de XMind y fidelidad textual PMD son controles distintos. Corrección pendiente de autorización. Clave cerrada.
