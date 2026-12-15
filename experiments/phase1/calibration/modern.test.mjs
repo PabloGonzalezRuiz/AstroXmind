@@ -1,21 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {fileURLToPath} from 'node:url';
 import {mkdtempSync,rmSync,appendFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {coreReady} from '../../../scripts/verified-core.mjs';
-import proof from '../../../scripts/tt05-proof.json' with {type:'json'};
-import {tt05CoreAsset,tt05CoreCommit} from '../../../src/lib/tt05-core-pin.mjs';
 import {projectTreeTableForAstro,restoreTreeTableFromAstro} from '../../../scripts/tt05-bridge.mjs';
 import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
 import {inspect,compare,planCopy,save,recover,hash,variant,generate} from './modern.mjs';
 import {batch,sample,speech,destination} from './modern-sample.mjs';
 import {inventory,diagnosticInventory} from './zip-inventory.mjs';
 
-const asset=new URL('../../../public/'+tt05CoreAsset,import.meta.url);
-assert.ok(coreReady(fileURLToPath(asset),tt05CoreCommit,new URL('../../../scripts/prepare-tt05-core.mjs',import.meta.url),proof));
-const core=await import(asset.href);
+import {core} from './verified-lab-core.mjs';
 const archives=batch(core),base=archives.DL,read=b=>inspect(core,b);
 const original=read(archives.A),doc=read(base);
 const encode=x=>core.strToU8(JSON.stringify(x));

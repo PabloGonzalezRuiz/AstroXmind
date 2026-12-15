@@ -1,4 +1,4 @@
-import {parse} from 'node-html-parser';
+import {orderedCells,topicTitle,structuralMarker,arabicCounter,descriptiveCell} from './xmind-cells.mjs';
 import {semanticLabRows} from './semantic-lab.mjs';
 import {reportFailure} from './diagnostics.mjs';
 
@@ -38,7 +38,7 @@ export function previewTopicStyles(preview){
 }
 
 export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
- const cells=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+ const cells=orderedCells(semanticLabRows(pmd));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
  const heading=cells[0].role==='heading'?cells[0]:null;
@@ -51,7 +51,7 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
  for(const cell of cells){
   const topic=cell===heading?root:{id:crypto.randomUUID()};
   const html=cell.originalLabelHtml??cell.labelHtml;
-  topic.title=html.split(/<br\s*\/?>\r?\n?/gi).map(line=>parse(line).text).join('\n');
+  topic.title=topicTitle(html);
   if(!topic.title.trim())throw Error('Hay una celda sin texto que XMind no puede representar.');
   const properties=styles.get(cell.key);
   if(properties){
@@ -60,16 +60,16 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new 
    topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
   }
   if(cell.numberingOrigin==='original'){
-   if(!/^(?:[1-9]\d*\.[ºª]|(?:\d+(?:\.\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]|[IVXLCDMivxlcdm]+)[.)])$/u.test(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
+   if(!structuralMarker(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
    topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
   }else if(cell.numberLabel){
-   if(/^\d+\.$/.test(cell.numberLabel)){
+   if(arabicCounter(cell.numberLabel)){
     topic.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
    }else{
     topic.title=cell.numberLabel+' '+topic.title;
    }
   }
-  if(cell.role==='descriptor'||!cell.readable)descriptive.add(topic.id);
+  if(descriptiveCell(cell))descriptive.add(topic.id);
   topics.set(cell.key,topic);
   if(topic!==root){
    const parent=topics.get(cell.parent)??root;

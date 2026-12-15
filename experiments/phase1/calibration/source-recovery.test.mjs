@@ -1,5 +1,4 @@
 // Public laboratory only. The receipt belongs to a trusted local store, never the incoming ZIP.
-import {fileURLToPath} from 'node:url';
 import {inventory} from './zip-inventory.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -8,13 +7,8 @@ import {readFileSync,writeFileSync,mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {exportSemanticTreeTable} from '../../../src/lib/semantic-lab-xmind.mjs';
-import {tt05CoreAsset,tt05CoreCommit} from '../../../src/lib/tt05-core-pin.mjs';
-import {coreReady} from '../../../scripts/verified-core.mjs';
-import proof from '../../../scripts/tt05-proof.json' with {type:'json'};
 
-const asset=new URL('../../../public/'+tt05CoreAsset,import.meta.url);
-assert.ok(coreReady(fileURLToPath(asset),tt05CoreCommit,new URL('../../../scripts/prepare-tt05-core.mjs',import.meta.url),proof));
-const core=await import(asset.href);
+import {core} from './verified-lab-core.mjs';
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const body='- **Prueba** [role=heading; readable=true; numbering=none]\n  - 1.º [numberingOrigin=original; numbering=none]\n    - Café breve. [numbering=none]';
 

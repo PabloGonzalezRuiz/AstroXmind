@@ -1,5 +1,6 @@
 import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
-import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
+import { renderEditorMarkdown } from '../src/lib/markdown-gfm.mjs';
+import {orderedCells} from '../src/lib/xmind-cells.mjs';
 import { buildTreeTableRows } from '../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { treeBreakMarkdown } from '../src/lib/tree-break-markdown.mjs';
 import { parse } from 'node-html-parser';
@@ -42,7 +43,7 @@ function inspect(mdx){
   if(imports.length!==1||imports[0]!==importLine||trees.length!==1||trees[0].unclosed||parts.some(p=>!p.tree&&(p.markdown===undefined||p.markdown.trim())))throw Error('TT05_ASTRO_SCOPE');
   const tree=trees[0],props=treeProperties(tree.opening);
   const inspection=new Map();
-  const cells=buildTreeTableRows(renderEditorMarkdown(treeBreakMarkdown(tree.markdown)),props,inspection).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+  const cells=orderedCells(buildTreeTableRows(renderEditorMarkdown(treeBreakMarkdown(tree.markdown)),props,inspection));
   return {props,cells,inspection};
 }
 

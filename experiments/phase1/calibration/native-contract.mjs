@@ -1,22 +1,22 @@
 // Experimental only. Not imported by production.
 import {createHash,randomUUID} from 'node:crypto';
-import {parse} from 'node-html-parser';
+import {orderedCells,topicTitle,structuralMarker,arabicCounter,descriptiveCell} from '../../../src/lib/xmind-cells.mjs';
 import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
 export const digest=s=>createHash('sha256').update(s).digest('hex');
-export const structuralMarker=s=>/^(?:\d+(?:\.\d+)*[.)]|[1-9]\d*\.[ºª]|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][.)]|[IVXLCDMivxlcdm]+[.)])$/u.test(s);
+export {structuralMarker};
 export function deriveCells(pmd){
- const rows=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+ const rows=orderedCells(semanticLabRows(pmd));
  if(!rows.length||rows[0].role!=='heading'||rows[0].parent!=='')throw Error('BIND_ROOT');
  const seen=new Set();
  return rows.map((c,i)=>{
   if(seen.has(c.key)||(i>0&&!seen.has(c.parent)))throw Error('BIND_TOPOLOGY');
   seen.add(c.key);
-  const title=(c.originalLabelHtml??c.labelHtml).split(/<br\s*\/?>\r?\n?/gi).map(x=>parse(x).text).join('\n');
+  const title=topicTitle(c.originalLabelHtml??c.labelHtml);
   if(!title.trim())throw Error('BIND_TITLE');
   const numbering=c.numberingOrigin==='original'?'original-structural':c.numberLabel?'editorial-arabic':'none';
   if(numbering==='original-structural'&&!structuralMarker(title))throw Error('BIND_MARKER');
-  if(numbering==='editorial-arabic'&&!/^\d+\.$/.test(c.numberLabel))throw Error('BIND_COUNTER');
-  return {key:c.key,parentKey:i===0?null:c.parent,title,numbering,descriptive:c.role==='descriptor'||!c.readable};
+  if(numbering==='editorial-arabic'&&!arabicCounter(c.numberLabel))throw Error('BIND_COUNTER');
+  return {key:c.key,parentKey:i===0?null:c.parent,title,numbering,descriptive:descriptiveCell(c)};
  });
 }
 export function allocateIdentity(documentId,pmd,previous=null){

@@ -1,11 +1,5 @@
 import assert from 'node:assert/strict';
-import {fileURLToPath} from 'node:url';
-import {coreReady} from '../../../scripts/verified-core.mjs';
-import proof from '../../../scripts/tt05-proof.json' with {type:'json'};
-import {tt05CoreAsset,tt05CoreCommit} from '../../../src/lib/tt05-core-pin.mjs';
-const asset=new URL('../../../public/'+tt05CoreAsset,import.meta.url);
-assert.ok(coreReady(fileURLToPath(asset),tt05CoreCommit,new URL('../../../scripts/prepare-tt05-core.mjs',import.meta.url),proof));
-const core=await import(asset.href);
+import {core} from './verified-lab-core.mjs';
 import {readFileSync,statSync} from 'node:fs';
 import {auditReturn,createSession,openSession} from './modern-session.mjs';
 import {recover,hash} from './modern.mjs';

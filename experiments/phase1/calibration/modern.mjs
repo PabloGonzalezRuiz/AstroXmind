@@ -5,6 +5,7 @@ import {join} from 'node:path';
 import {isDeepStrictEqual as same} from 'node:util';
 import {inventory,diagnosticInventory} from './zip-inventory.mjs';
 import {exportSemanticTreeTable} from '../../../src/lib/semantic-lab-xmind.mjs';
+import {orderedCells} from '../../../src/lib/xmind-cells.mjs';
 import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
 
 export const hash=b=>createHash('sha256').update(b).digest('hex');
@@ -78,7 +79,7 @@ function parseDocument(core,bytes,allowCopies){
 export function generate(core,pmd,title,styles=new Map()){
  const bytes=exportSemanticTreeTable(core,pmd,title,undefined,styles,hash(pmd));
  const {entries,sheets,nodes}=inspect(core,bytes);
- const cells=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+ const cells=orderedCells(semanticLabRows(pmd));
  requireValid(cells.length===nodes.size && cells[0].role==='heading');
  const tableId=randomUUID();
  let i=0;
