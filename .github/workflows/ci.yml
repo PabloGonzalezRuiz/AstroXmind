@@ -69,12 +69,17 @@ jobs:
           (cd "$core" && npm run build)
           node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-ordinal-creator.mjs"
           XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-ordinal-creator.mjs" node --test experiments/phase1/calibration/native-revision.test.mjs
+      - name: Probar únicamente las familias modificadas sin construir el sitio
+        if: steps.scope.outputs.unit == 'true'
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: npm run check:affected -- --base "$PR_BASE"
       - name: Type and content checks
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.site == 'true'
         id: check
         run: npm run check
       - name: Reutilizar modelo y motor verificados por SHA-256 en prebuild
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.site == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -84,7 +89,7 @@ jobs:
             public/generated/tt05-core-*.mjs.LICENSE.txt
           key: ax-assets-v1-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('scripts/prepare-piper.mjs', 'scripts/prepare-tt05-core.mjs', 'scripts/verified-core.mjs', 'scripts/tt05-proof.json', 'src/lib/tt05-core-pin.mjs') }}
       - name: Build site
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.site == 'true'
         id: build
         run: npm run build
       - name: XMind 01G–01I · identidad, copias y recuperación
@@ -96,14 +101,21 @@ jobs:
           AX_EXPECT_LEGACY_ORDINAL=1 AX_CANDIDATE="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
           AX_CANDIDATE="$RUNNER_TEMP/pmd-ordinal-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
       - name: Chromium · controles de interfaz y exportación
-        if: steps.scope.outputs.native == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.scope.outputs.browser == 'true' || github.event_name == 'workflow_dispatch'
         env:
           AX_PLAYWRIGHT: ${{ runner.temp }}/ax-browser/node_modules/playwright/index.mjs
         run: |
           set -euo pipefail
           npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --only-shell chromium
-          node --test tests/semantic-xmind-chromium.test.mjs tests/tt-toolbar-chromium.test.mjs tests/pmd-editor-chromium.test.mjs
+          tests=(tests/pmd-editor-chromium.test.mjs)
+          if [[ "${{ steps.scope.outputs.lab }}" == true || "${{ steps.scope.outputs.native }}" == true ]]; then
+            tests+=(tests/tt-toolbar-chromium.test.mjs)
+          fi
+          if [[ "${{ steps.scope.outputs.native }}" == true || "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            tests+=(tests/semantic-xmind-chromium.test.mjs)
+          fi
+          node --test "${tests[@]}"
       - name: Geometría y equivalencia con el candidato histórico
         if: github.event_name == 'workflow_dispatch'
         env:
@@ -117,16 +129,16 @@ jobs:
           node --input-type=module -e 'const m=await import(process.argv[1]); if(typeof m.createNativeTreeTable!=="function"||typeof m.readNativeXMind!=="function") throw Error("XM-CORE-02 candidate API missing"); console.log("XM-CORE-02 portable bundle import PASS")' "$RUNNER_TEMP/xm-candidate.mjs"
           AX_CANDIDATE="$RUNNER_TEMP/xm-candidate.mjs" node --test tests/layout-chromium.test.mjs tests/xm-core-02-equivalence.test.mjs
       - name: Semantic integrity — Verify records
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.site == 'true'
         env:
           OBS_BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
         run: npm run semantic:check
       - name: Verify generated entrypoint
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.site == 'true'
         id: verify
         run: test -f dist/index.html
       - name: Conservar el sitio de revisión sin usarlo en despliegues
-        if: github.event_name == 'pull_request' && steps.scope.outputs.docs != 'true'
+        if: github.event_name == 'pull_request' && steps.scope.outputs.site == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: astro-xmind-site
