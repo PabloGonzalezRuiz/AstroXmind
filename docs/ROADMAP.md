@@ -1,3 +1,5 @@
+**[WORK-FASE-01B · 15-12-2026](../experiments/phase1/reserve/work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
+
 **Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](stability/close-00.md) · [Registro 01–16](stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
 
 # Hoja de ruta · AstroXmind

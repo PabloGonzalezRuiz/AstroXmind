@@ -1,3 +1,5 @@
+**[WORK-FASE-01B · 15-12-2026](work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
+
 # Recepción de cuatro dictámenes agrupados · 2026-12-15
 Base 8abc92f. Cuatro PDF recibidos y SHA-256 calculados localmente. Sin capa textual; imágenes JPEG originales extraídas localmente. No confundir 4/4 archivos recibidos con 24/24 dictámenes verificados. Transcripción visual provisional de matrices: 432/480 celdas, 18/24 filas sin huecos; cabecera de tabla A de R1-1 tapada, orden de columnas provisional. 48 celdas no transcritas o tapadas, no imputar ni confundir con NV del revisor. Registros individuales de defectos y justificaciones todavía no congelados. SHA-256 transcripción parcial e82eea50eb6c17d30030e6075e2701da6453050126cce8d02c882f15e4019823. PDF y transcripción permanecen privados.
 ## Limitaciones

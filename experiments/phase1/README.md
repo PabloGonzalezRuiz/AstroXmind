@@ -1,3 +1,5 @@
+**[WORK-FASE-01B · 15-12-2026](reserve/work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
+
 # Fase 1 · Laboratorio aislado
 
 Base 7f0b321725f3d5c0db362ab13f2207ee83d3eaa5 de AstroXmind. La PR #224 contiene la planificación. La PR histórica de protocolo neutral y los experimentos de consumidor no son esta entrega. Sin importar sus ramas ni activar otro proveedor.

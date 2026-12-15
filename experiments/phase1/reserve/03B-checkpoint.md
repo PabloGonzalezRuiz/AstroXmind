@@ -1,3 +1,5 @@
+**[WORK-FASE-01B · 15-12-2026](work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
+
 # PMD-AI-03B · Entrega y recepción independiente
 Fecha: 2026-12-14. PR #225. Checkpoint inicial 7c64bfd0aa20565454fe5d4d90ca11ea696eb322.
 Estado vigente: DICTAMENES_RECIBIDOS_COMPARACION_EXPLORATORIA_CON_RESERVAS. Preparación 4/4; respuestas 4/4; dictámenes PDF 4/4; consumidor real pendiente.

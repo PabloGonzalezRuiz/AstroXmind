@@ -1,3 +1,5 @@
+**[WORK-FASE-01B · 15-12-2026](../experiments/phase1/reserve/work-01b.md)** · PR #225. Cierre documental inconcluso. Medium confirmado para revisión. Clave cerrada, sin regeneración ni promoción. Conservar evidencia parcial. Siguiente propuesta independiente pendiente de autorización: caso público del ordinal 1.º. Sin fase 2. El estado anterior se conserva como histórico.
+
 # Continuidad · Optimización 0.5
 
 Consultar `npm run dev:status`, el [registro de fase 0](stability/task-registry.json) sólo si corresponde y [rendimiento](performance.md). Verificar la revisión real en GitHub. El último punto estable anterior es 33b41d871afbeed199a2dd8117cf8eb0c1b5b07a. Los hashes de stability/SHA256SUMS corresponden a ese checkout. La etiqueta remota sigue aplazada. No iniciar fase 1 ni fusionar #217. [Hoja de ruta](ROADMAP.md).
