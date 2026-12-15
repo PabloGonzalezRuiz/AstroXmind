@@ -1,3 +1,5 @@
+**[WORK-FASE-01F · 15-12-2026](reserve/work-01f.md)** · 32/32 locales. Reempaquetado distinguible por inventario en laboratorio. Siguiente propuesta 01G, validar guardado y edición en TCL. Reserva cerrada.
+
 **[WORK-FASE-01E · 15-12-2026](reserve/work-01e.md)** · Prototipo de conservación de fuente 12/12 local. Sin integración. Próxima propuesta 01F, distinguir reempaquetado de edición sin sobrescribir. Reserva cerrada.
 
 **WORK-FASE-01D · 15-12-2026** · Filtro de ordinales corregido en la rama experimental. Pendiente tratar por separado la conservación del PMD fuente. La reserva 01B permanece cerrada.
