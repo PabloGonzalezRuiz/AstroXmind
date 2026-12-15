@@ -43,8 +43,8 @@ El análisis TypeScript anterior podía alcanzar el middleware de la wiki si se 
 
 | Archivo | Disparador/ámbito | Salida y permisos relevantes |
 |---|---|---|
-| ci.yml | push a main/test/remark-directive, PR y manual | Node 24 (laboratorio 22), [validación por alcance](performance.md); contents:read |
-| wiki-ci.yml | main, PR y manual | PR ligera, manual completo, main consume el sitio validado. Lectura de contenidos y Actions |
+| ci.yml | push a main, PR y manual | Node 24 (laboratorio 22), [validación por alcance](performance.md); contents:read |
+| wiki-ci.yml | PR y manual | Contratos en PR y empaquetado Windows manual. Lectura de contenidos |
 | wiki-pages.yml | main y manual | Artefacto validado, comprobación de rutas y despliegue; pages:write/id-token:write, contents:read |
 | ci-run-index.yml | workflow_run de CI completado, push en main | Escribe ci/latest-run.json en automation/ci-run-index; contents:write |
 | dependency-audit.yml | main cuando cambian dependencias/script/workflow, o manual | npm audit + resumen Python, artefacto ast-003-5-dependency-audit; contents:read |
@@ -56,19 +56,7 @@ No ejecutar la candidata de seguridad ni fusionar su PR como efecto secundario d
 
 ## 4. Pipeline de publicación
 
-```mermaid
-flowchart TD
-  A["Push autorizado de main"] --> B["CI: check y build"]
-  A --> C["Wiki Build: artefacto"]
-  A --> D["Pages: build y comprobaciones"]
-  D --> E["Pages: deploy github-pages"]
-  E --> F["Comprobación HTTP/HTML/JSON"]
-  B --> G["Evidencia por SHA"]
-  C --> G
-  F --> G
-```
-
-Los tres workflows son independientes. Pages deploy depende de su propio build, no de la conclusión de CI en otro workflow. Verificar ambos; no afirmar que CI aprobó antes de desplegar salvo que se haya comprobado esa secuencia.
+En main, Pages depende del éxito de AstroXmind · CI en push. Consume el artefacto validated-site del mismo SHA y ejecución, comprueba el origen y rechaza revisiones desactualizadas. Para integrar sin publicar, iniciar el título del commit de fusión con `[skip pages]`. CI sigue activa. Un push posterior sin ese prefijo vuelve a publicar automáticamente el contenido acumulado. El despacho manual usa la CI satisfactoria de main.
 
 Pages verifica las cuatro rutas técnicas originales y ausencia de antiguas salidas tabulator/markmap/bloque-1. El registro de navegación y las pruebas de build validan también las nuevas páginas. Pagefind y sitemap se generan durante build. El artefacto de Wiki Build y el de Pages no son una release.
 

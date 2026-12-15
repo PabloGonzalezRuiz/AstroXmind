@@ -48,6 +48,15 @@ export function changed(base){
     ...list('ls-files','--others','--exclude-standard','-z')])];
 }
 
+export function ciScope(files,pr){
+  const {mode,areas}=plan(files);
+  const docs=pr && mode==='FAST';
+  const full=!pr || mode==='FULL';
+  const lab=!docs && (full || areas.includes('TreeTable'));
+  const native=pr && !docs && (lab || areas.includes('PMD'));
+  return {docs,lab,native};
+}
+
 function docs(){
   const required=[...maintenance,...Object.values(json('docs/work-context.json')).flat()];
   for(const item of required){
@@ -74,11 +83,26 @@ function explicitBase(args){
 function main(command,args){
   if(command==='docs')return docs();
   if(command==='ci'){
-    let mode='FULL';
-    if(process.env.GITHUB_EVENT_NAME==='pull_request'){
-      try{mode=plan(changed(process.env.PR_BASE||'')).mode;}catch{}
+    const pr=process.env.GITHUB_EVENT_NAME==='pull_request';
+    let files=[];
+    if(pr){
+      try{files=changed(process.env.PR_BASE||'');}catch{} // Base incierta exige FULL
     }
-    console.log('docs='+(mode==='FAST'));return;
+    for(const [key,value] of Object.entries(ciScope(files,pr)))console.log(key+'='+value);
+    return;
+  }
+  if(command==='unit'){
+    const scripts=json('package.json').scripts;
+    const tests=new Set();
+    for(const group of args){
+      const command=scripts['test:'+group];
+      if(!command?.startsWith('node --test '))throw Error(group);
+      for(const path of command.slice(12).split(' '))tests.add(path);
+    }
+    if(!tests.size)throw Error('Faltan pruebas');
+    const run=spawnSync(process.execPath,['--test','--test-concurrency=4',...tests],{stdio:'inherit'});
+    process.exitCode=run.status??1;
+    return;
   }
   let files=[],base=null;
   try{

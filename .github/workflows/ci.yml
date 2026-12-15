@@ -2,7 +2,7 @@ name: AstroXmind · CI
 
 on:
   push:
-    branches: [main, test/remark-directive]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -36,18 +36,15 @@ jobs:
       - name: Require committed lockfile
         id: lockfile
         run: test -f package-lock.json
-      - name: Validar documentación sin instalar el sitio
-        if: steps.scope.outputs.docs == 'true'
-        run: npm run check:docs
       - name: Install locked dependencies
         if: steps.scope.outputs.docs != 'true'
         id: install
         run: npm ci --no-audit --no-fund
       - name: PMD-AI-03B public synthetic consumer and pinned round-trip
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01' && github.event.pull_request.head.repo.full_name == github.repository
+        if: steps.scope.outputs.native == 'true' && github.event.pull_request.head.repo.full_name == github.repository
         run: |
           set -euo pipefail
-          npm run test:phase1-public
+          npm run test:phase1-public & public_tests=$!
           pin=$(node --input-type=module -e 'import {tt05CoreCommit} from "./src/lib/tt05-core-pin.mjs"; console.log(tt05CoreCommit)')
           test "$pin" = 0a9b5ec5e495a1da5f8539da6e59ff9823c359be
           core="$RUNNER_TEMP/pmd-public-core"
@@ -55,18 +52,19 @@ jobs:
           git -C "$core" fetch --depth=1 https://github.com/PabloGonzalezRuiz/xmind-md-ts.git "$pin"
           git -C "$core" checkout --detach FETCH_HEAD
           test "$(git -C "$core" rev-parse HEAD)" = "$pin"
-          (cd "$core" && npm ci --ignore-scripts --no-audit --no-fund && npm run build)
-          XMIND_MD_TS_CHECKOUT="$core" node --test experiments/phase1/calibration/native-bound.test.mjs
+          (cd "$core" && npm ci --ignore-scripts --no-audit --no-fund && npm run build) & core_build=$!
           candidate="$RUNNER_TEMP/pmd-public-creator"
           git init -q "$candidate"
           git -C "$candidate" fetch --depth=1 https://github.com/PabloGonzalezRuiz/xmind-md-ts.git 1214f7a3c46fff0a36c1ec5a61a02d7c93e3277c
           git -C "$candidate" checkout --detach FETCH_HEAD
           test "$(git -C "$candidate" rev-parse HEAD)" = 1214f7a3c46fff0a36c1ec5a61a02d7c93e3277c
           (cd "$candidate" && npm ci --ignore-scripts --no-audit --no-fund)
+          wait "$public_tests"
+          wait "$core_build"
+          XMIND_MD_TS_CHECKOUT="$core" node --test experiments/phase1/calibration/native-bound.test.mjs
           printf '%s\n' 'export {createNativeTreeTable} from "./src/adapters/xmind/native-treetable-create.ts";' > "$candidate/public-entry.ts"
           node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-public-creator.mjs"
-          XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-create.test.mjs
-          XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-contract.test.mjs
+          XMIND_MD_TS_CHECKOUT="$core" AX_CREATOR="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/native-create.test.mjs experiments/phase1/calibration/native-contract.test.mjs
           node experiments/phase1/calibration/patch-ordinal.mjs "$core" "$candidate"
           (cd "$core" && npm run build)
           node_modules/.bin/esbuild "$candidate/public-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/pmd-ordinal-creator.mjs"
@@ -90,39 +88,26 @@ jobs:
         id: build
         run: npm run build
       - name: XMind 01G–01I · identidad, copias y recuperación
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01'
+        if: steps.scope.outputs.native == 'true'
         run: npm run test:phase1-xmind
       - name: Comparar escritor XMind portátil y exportador de referencia
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01' && github.event.pull_request.head.repo.full_name == github.repository
+        if: steps.scope.outputs.native == 'true' && github.event.pull_request.head.repo.full_name == github.repository
         run: |
           AX_EXPECT_LEGACY_ORDINAL=1 AX_CANDIDATE="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
           AX_CANDIDATE="$RUNNER_TEMP/pmd-ordinal-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
-      - name: Chromium responsive geometry
+      - name: Chromium · controles de interfaz y exportación
+        if: steps.scope.outputs.native == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          AX_PLAYWRIGHT: ${{ runner.temp }}/ax-browser/node_modules/playwright/index.mjs
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --only-shell chromium
+          node --test tests/semantic-xmind-chromium.test.mjs tests/tt-toolbar-chromium.test.mjs tests/pmd-editor-chromium.test.mjs
+      - name: Geometría y equivalencia con el candidato histórico
         if: github.event_name == 'workflow_dispatch'
-        run: |
-          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
-          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
-          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/layout-chromium.test.mjs
-      - name: PMD editor browser regression
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'fix/pmd-editor-01'
-        run: |
-          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
-          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
-          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/pmd-editor-chromium.test.mjs
-      - name: TreeTable toolbar browser regression
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'fix/tt-toolbar-01'
-        run: |
-          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
-          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
-          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/tt-toolbar-chromium.test.mjs
-      - name: XMind export appearance browser regression
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && (github.head_ref == 'fix/xm-native-style-03' || github.head_ref == 'lab/work-fase-01')
-        run: |
-          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
-          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install --with-deps chromium
-          AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/semantic-xmind-chromium.test.mjs
-      - name: XM-CORE-02 actual export equivalence
-        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'test/xm-core-02-equivalence'
+        env:
+          AX_PLAYWRIGHT: ${{ runner.temp }}/ax-browser/node_modules/playwright/index.mjs
         run: |
           git clone --no-checkout https://github.com/PabloGonzalezRuiz/xmind-md-ts.git "$RUNNER_TEMP/xm-candidate"
           git -C "$RUNNER_TEMP/xm-candidate" checkout --detach 1214f7a3c46fff0a36c1ec5a61a02d7c93e3277c
@@ -130,9 +115,7 @@ jobs:
           printf '%s\n' 'export {createNativeTreeTable} from "./src/adapters/xmind/native-treetable-create.ts";' 'export {readNativeXMind} from "./src/adapters/xmind/native-reader.ts";' > "$RUNNER_TEMP/xm-candidate/xm-equivalence-entry.ts"
           node_modules/.bin/esbuild "$RUNNER_TEMP/xm-candidate/xm-equivalence-entry.ts" --bundle --platform=browser --target=es2022 --format=esm --outfile="$RUNNER_TEMP/xm-candidate.mjs"
           node --input-type=module -e 'const m=await import(process.argv[1]); if(typeof m.createNativeTreeTable!=="function"||typeof m.readNativeXMind!=="function") throw Error("XM-CORE-02 candidate API missing"); console.log("XM-CORE-02 portable bundle import PASS")' "$RUNNER_TEMP/xm-candidate.mjs"
-          npm install --prefix "$RUNNER_TEMP/ax-browser" --no-audit --no-fund playwright@1.58.2
-          "$RUNNER_TEMP/ax-browser/node_modules/.bin/playwright" install chromium
-          AX_CANDIDATE="$RUNNER_TEMP/xm-candidate.mjs" AX_PLAYWRIGHT="$RUNNER_TEMP/ax-browser/node_modules/playwright/index.mjs" node --test tests/xm-core-02-equivalence.test.mjs
+          AX_CANDIDATE="$RUNNER_TEMP/xm-candidate.mjs" node --test tests/layout-chromium.test.mjs tests/xm-core-02-equivalence.test.mjs
       - name: Semantic integrity — Verify records
         if: steps.scope.outputs.docs != 'true'
         env:
@@ -200,15 +183,15 @@ jobs:
         working-directory: .
         run: node scripts/work.mjs ci >> "$GITHUB_OUTPUT"
       - name: Install laboratory dependencies
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.lab == 'true'
         id: install
         run: npm ci --no-audit --no-fund
       - name: Check and build the laboratory
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.lab == 'true'
         id: build
         run: npm run check && npm run build
       - name: Verify generated entrypoint
-        if: steps.scope.outputs.docs != 'true'
+        if: steps.scope.outputs.lab == 'true'
         id: verify
         run: test -f dist/index.html
       - name: Generate phase diagnostics

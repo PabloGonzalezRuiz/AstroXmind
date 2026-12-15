@@ -28,6 +28,8 @@ test('Los módulos compartidos no importan experimentos ni forman ciclos en src/
 });
 
 test('TreeTable, GFM, orden de celdas y núcleo verificado conservan una implementación compartida',()=>{
+  for(const file of ['scripts/tt05-bridge.mjs','src/lib/wiki-editor-mdx.mjs','src/lib/semantic-lab-xmind.mjs'])
+    assert.ok(dependencies(file).includes('src/lib/pmd-rows.mjs'),file);
   const files=[...entries('src'),...entries('examples/astro-component-lab/src')];
   for(const name of ['TreeTable.astro','tree-table-model.ts','tree-table.css']){
     assert.deepEqual(files.filter(f=>posix.basename(f)===name),[table+name]);

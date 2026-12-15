@@ -5,15 +5,15 @@ import {readFileSync,writeFileSync,unlinkSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 test('PMD-EDITOR-01 real Chromium keyboard, touch and history',{skip:!process.env.AX_PLAYWRIGHT,timeout:90000},async()=>{
  const {chromium}=await import(pathToFileURL(process.env.AX_PLAYWRIGHT).href);
- const server=spawn('node',['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4331'],{stdio:'ignore'});
+ const server=spawn('node',['node_modules/astro/astro.js','preview','--host','127.0.0.1','--port','4334'],{stdio:'ignore'});
  let browser, dev, fixtureCreated=false;
  const fixturePath='src/pages/sem-review-editor-fixture.astro';
  try{
-  for(let i=0;i<80;i++){try{if((await fetch('http://127.0.0.1:4331/AstroXmind/')).ok)break;}catch{}await new Promise(r=>setTimeout(r,250));}
+  for(let i=0;i<80;i++){try{if((await fetch('http://127.0.0.1:4334/AstroXmind/')).ok)break;}catch{}await new Promise(r=>setTimeout(r,250));}
   browser=await chromium.launch();
   const page=await browser.newPage({viewport:{width:1049,height:699},hasTouch:true});
   for(const path of ['sem-lab/','sem-review/','editor-temario-convocatoria/']){
-   await page.goto('http://127.0.0.1:4331/AstroXmind/'+path);
+   await page.goto('http://127.0.0.1:4334/AstroXmind/'+path);
    const lab=path!=='editor-temario-convocatoria/';
    const area=page.locator(lab?'[data-lab-pmd]':'#v2-md');
    if(!await area.count()){
@@ -76,7 +76,7 @@ test('PMD-EDITOR-01 real Chromium keyboard, touch and history',{skip:!process.en
    }
    console.log('PMDEDITOR01 '+JSON.stringify({path,keyboard:true,nativeHistory:true,touch:lab,fixture:path==='sem-review/'&&fixtureCreated}));
   }
-  await page.goto('http://127.0.0.1:4331/AstroXmind/sem-lab/?pilot=40');
+  await page.goto('http://127.0.0.1:4334/AstroXmind/sem-lab/?pilot=40');
   const pilot=JSON.parse(readFileSync('src/lib/fixtures/pmd-editor-art40.json','utf8'));
   const area=page.locator('[data-lab-pmd]');
   await page.waitForFunction(p=>document.querySelector('[data-lab-pmd]')?.value===p,pilot.pmd);

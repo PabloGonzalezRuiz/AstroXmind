@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {mkdtempSync,writeFileSync,rmSync,readFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 import {createHash} from 'node:crypto';
-import {changed,plan} from '../scripts/work.mjs';
+import {changed,plan,ciScope} from '../scripts/work.mjs';
 import {coreReady} from '../scripts/verified-core.mjs';
 
 test('FAST sólo para mantenimiento explícito',()=>{
@@ -32,7 +32,7 @@ test('Una baja o un renombrado no ocultan un cambio sensible',t=>{
   const base=git('rev-parse','HEAD');
   git('mv','app.js','AGENTS.md');
   const script=resolve('scripts/work.mjs');
-  const scope=env=>execFileSync(process.execPath,[script,'ci'],{cwd:dir,env:{...process.env,...env},encoding:'utf8'}).trim();
+  const scope=env=>execFileSync(process.execPath,[script,'ci'],{cwd:dir,env:{...process.env,...env},encoding:'utf8'}).trim().split('\n')[0];
   const env={GITHUB_EVENT_NAME:'pull_request',PR_BASE:base};
   assert.equal(scope(env),'docs=false');
   git('restore','--staged','--worktree','.');
@@ -55,5 +55,23 @@ test('TT05 valida motor, licencia, receta, versión y plataforma',t=>{
   assert.equal(coreReady(target,'a',recipe,{...proof,runtime:'otra'}),false);
   for(const [f,s] of [[target,'js'],[license,'lic'],[recipe,'v1']]){
     writeFileSync(f,'bad');assert.equal(valid(),false);writeFileSync(f,s);
+  }
+});
+
+test('El alcance de CI depende de los cambios y conserva los controles ante incertidumbre',()=>{
+  const wiki='src/content/docs/tema.mdx';
+  assert.deepEqual(ciScope([wiki],true),{docs:false,lab:false,native:false});
+  assert.deepEqual(ciScope([wiki,'src/lib/semantic-editor.mjs'],true),{docs:false,lab:false,native:true});
+  assert.deepEqual(ciScope(['AGENTS.md'],false),{docs:false,lab:true,native:false});
+  assert.deepEqual(ciScope(['AGENTS.md'],true),{docs:true,lab:false,native:false});
+  for(const paths of [[],[wiki,'unknown'],['examples/astro-component-lab/src/components/TreeTable.astro']])
+    assert.deepEqual(ciScope(paths,true),{docs:false,lab:true,native:true});
+});
+
+test('Los prompts del selector conservan los bytes del inventario de fase 1',()=>{
+  const inventory=JSON.parse(readFileSync('experiments/phase1/inventory.json'));
+  for(const [path,key] of [['docs/semantic-prompt.md','prompt03'],['docs/semantic-prompt-05.md','prompt05']]){
+    const bytes=readFileSync(path);
+    assert.deepEqual([bytes.length,createHash('sha256').update(bytes).digest('hex')],inventory[key]);
   }
 });

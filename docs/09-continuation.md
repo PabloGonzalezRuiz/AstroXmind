@@ -1,9 +1,5 @@
-# Continuidad · WORK-CLEAN-G
+# Continuidad
 
-Consultar [mediciones y recuperación](work-clean.md). El mantenimiento continúa sobre la fase 1 experimental.
+Actualiza origin/main y ejecuta `npm run dev:status`. Consulta la [hoja de ruta](ROADMAP.md). Trabaja desde main en una rama temporal. Antes de integrar verifica base, HEAD, CI y Wiki de la PR y [publicación automática](19-operations-and-verification.md). Registra en la PR solo evidencia nueva, bloqueos y próxima acción.
 
-En [#225](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/225), comprobar que lab/work-fase-01 coincide con el HEAD remoto y revisar los controles de ese SHA. Ejecutar `node scripts/work.mjs status` desde la raíz. Consultar la [hoja de ruta única](ROADMAP.md), el [registro de 01I](../experiments/phase1/reserve/work-01i.md) y los [ámbitos](work-context.json).
-
-Si aparece otra devolución, comparar con su base original y recibo independiente. Si sólo hay una pareja de archivos, usar audit. No deducir plataforma del campo creator ni recuperar PMD desde una devolución modificada. No repetir pruebas físicas ya registradas. Mantener la reserva cerrada.
-
-Registrar sólo evidencia nueva, bloqueos y SHA en la PR. Referencias anteriores en el [cierre de fase 0](stability/close-00.md) y el [historial](09-continuation.history-00.md).
+Para devoluciones sigue [01I](../experiments/phase1/reserve/work-01i.md). Sin recibo independiente usa audit. El campo creator no acredita la plataforma. [Historial](09-continuation.history-00.md).

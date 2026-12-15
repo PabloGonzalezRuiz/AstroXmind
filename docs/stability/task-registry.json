@@ -201,8 +201,8 @@
     "dependencias": [
       "STABLE-15"
     ],
-    "estado": "Comprobar evidencia externa",
-    "evidencia": "blocks-00.json",
+    "estado": "Verificado",
+    "evidencia": "close-00.md",
     "autonomia": "Depende del acceso Git",
     "coste": "Medio",
     "aceptacion": "Fusión, CI, Wiki, Pages, recuperación y etiqueta anotada remota"
