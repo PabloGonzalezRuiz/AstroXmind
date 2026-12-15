@@ -1,3 +1,5 @@
+**WORK-FASE-01I · 15-12-2026 · aceptación TCL parcial** — H-Modern: PASS de apertura; V1: FAIL de alineación vertical; V2/V3 omitidas por decisión del operador (fallo asumido, no observado); W2-REUSE y W3-REUSE: PASS visual. Persistencia de identificadores tras guardado Android no verificada. Alineación superior como incidencia independiente no bloqueante para el laboratorio. Priorizar Windows; no repetir aceptación TCL sin cambio pertinente. Pendientes integración experimental, regresiones y controles del nuevo SHA. Sin promoción, cambio de pin, despliegue, fusión ni fase 2.
+
 **[WORK-FASE-01H · 15-12-2026](../experiments/phase1/reserve/work-01h.md)** · W0–W3 contrastados. DL experimental y propuestas de copia verificadas. 01I pendiente de comprobar alineación nativa en Windows y después aceptación final TCL. Reserva cerrada. Lo siguiente es histórico.
 
 **[WORK-FASE-01G · 15-12-2026](../experiments/phase1/reserve/work-01g.md)** · Laboratorio aislado. Windows primero, TCL al final. Próximo paso 01H, evaluar devoluciones sin sobrescribir. Reserva cerrada. Lo siguiente es histórico.
