@@ -12,6 +12,7 @@ La [PR #225](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/225) mantiene 
 | Alineación vertical | El retorno pierde 17/17 propiedades superiores. Incidencia independiente. | Contrastar solo una evidencia nueva de alineación nativa. No bloquea el laboratorio. |
 
 ## Mantenimiento transversal
+[Equivalencia del escritor portátil XMind](xmind-writer-equivalence.md). La candidata original rechaza ordinales. La copia corregida pasa la comparación local de tres casos.
 
 [WORK-CLEAN A–G](work-clean.md) consolida las rutas de Markdown, PMD y XMind y añade controles al catálogo. Mantener separada la creación histórica de TT-05 hasta demostrar equivalencia. Revisar la integridad y los resultados de CI en el SHA de la PR antes de dar por verificado cada cambio.
 

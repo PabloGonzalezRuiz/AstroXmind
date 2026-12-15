@@ -92,6 +92,11 @@ jobs:
       - name: XMind 01G–01I · identidad, copias y recuperación
         if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01'
         run: npm run test:phase1-xmind
+      - name: Comparar escritor XMind portátil y exportador de referencia
+        if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          AX_EXPECT_LEGACY_ORDINAL=1 AX_CANDIDATE="$RUNNER_TEMP/pmd-public-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
+          AX_CANDIDATE="$RUNNER_TEMP/pmd-ordinal-creator.mjs" node --test experiments/phase1/calibration/writer-equivalence.test.mjs
       - name: Chromium responsive geometry
         if: github.event_name == 'workflow_dispatch'
         run: |
