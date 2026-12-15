@@ -1,6 +1,6 @@
 # SEM-BLIND-01 — protocolo maestro de optimización general (2026-12-10)
 
-Estado: punto de partida normativo solicitado por Pablo; implementación y resultados experimentales pendientes.
+Protocolo histórico de evaluación. La [hoja de ruta](ROADMAP.md) determina las versiones vigentes y cuándo se puede reabrir el trabajo. Las referencias a 03 describen la configuración de diciembre.
 
 ## Principio obligatorio
 Un prompt GENERAL debe producir un resultado INDIVIDUAL sin conocer el resultado esperado del caso. Prohibido fabricar un prompt particular para reproducir cada artículo, consultar su PMD histórico durante generación, introducir excepciones por identificador o corregir manualmente una propuesta para contabilizarla como acierto. El producto a optimizar es el reglamento, no el artículo. Aplicable a ChatGPT manual, GPT-OSS, Gemini y futuros motores. Una única fuente normativa de transformación: docs/semantic-prompt.md; este protocolo regula el experimento, no duplica las reglas semánticas.

@@ -1,17 +1,18 @@
-**Cierre de fase 0 · 14-12-2026** — [Estado y precedencia](stability/close-00.md) · [Registro 01–16](stability/task-registry.json). La campaña posterior autorizó la fusión de #221, la limpieza verificada y una PR documental de cierre. Las restricciones de la primera campaña se conservan debajo como histórico. Verificar los resultados de GitHub y la etiqueta antes de declarar el cierre completo. Fase 1 inactiva.
+# AstroXmind · Hoja de ruta
 
-# Hoja de ruta · AstroXmind
+**main es la única base mantenida.** [Continuidad](09-continuation.md) y [mediciones](performance.md). Fase 0 cerrada en [astroxmind-stable-00](stability/close-00.md). Fase 1 en mantenimiento.
 
-El [registro de tareas](stability/task-registry.json) es la fuente única del estado de esta campaña. P0 identifica el alcance aprobado. P2 identifica propuestas aplazadas. Costes relativos, sin estimación de cuota.
+**PMD-AI congelado.** Conservar [05](semantic-prompt-05.md) con sus seis documentos como selección predeterminada del laboratorio y [03](semantic-prompt.md) por compatibilidad. [Hashes](../experiments/phase1/inventory.json). Sin promover anexos, generar variantes ni abrir la reserva. Reabrir solo por defecto reproducible con entrada, salida, resultado esperado y regresión.
 
-| Bloque | Secuencia | Evidencia |
+| Línea | Resultado y evidencia | Condición para avanzar |
 |---|---|---|
-| A | 01 inventario → 02 ramas → 03 auditoría | [Base](stability/baseline.md) |
-| B | 04 instrucciones → 05 plan | [Continuidad](09-continuation.md) |
-| C | 06 pruebas → 07 recuperación | [Cierre](stability/final-report.md) |
+| 01A–B · evaluación ciega | [Reserva cerrada, resultado inconcluso](../experiments/phase1/reserve/work-01b.md). Faltan 5 de 480 estados. E2-R1 congelada. | Conservar el protocolo. No inferir respuestas ni promover la candidata. |
+| 01C–D · ordinales | [Filtro corregido y pruebas del exportador](../experiments/phase1/reserve/work-01c.md). | Mantener cobertura al modificar la exportación. |
+| 01E–F · fuente | [Recibo](../experiments/phase1/reserve/work-01e.md) e [inventario](../experiments/phase1/reserve/work-01f.md) incorporados a 01I. | Recuperación automática solo con original verificado y contenido idéntico. |
+| 01G–H · traslado y copia | [A/D/L/DL](../experiments/phase1/reserve/work-01g.md) y [W0–W3](../experiments/phase1/reserve/work-01h.md). REUSE y FORK son propuestas. | Revisar conflictos y procedencia antes de aceptar. Catálogo intacto. |
+| 01I · XMind moderno | [Sesión y devolución verificadas](../experiments/phase1/reserve/work-01i.md). 17/17 identidades en H-ModernV2. | Queda por acreditar el guardado Android con procedencia de cliente inequívoca. Reutilizar evidencia. |
+| Alineación vertical | El retorno pierde 17/17 propiedades superiores. Incidencia independiente. | Contrastar solo una evidencia nueva de alineación nativa. No bloquea el laboratorio. |
 
-Para reanudar, leer el último checkpoint y verificar los SHA antes de repetir acciones. Actualizar estado y evidencia juntos. Verificado exige cumplir la aceptación descrita. Si hay un bloqueo, registrar la causa y seguir con tareas independientes.
+## Aplazado
 
-## Fuera de la campaña
-
-Orden propuesto para futuras decisiones según el [histórico](03-roadmap.md) y el alcance actual. Primero PMD-AI y la evaluación independiente del motor compartido. Después compatibilidad física y conservación de identificadores. Sólo con ambas líneas validadas plantear reconstrucción legislativa, experiencia de estudio y temario TAI. Ninguna de estas líneas se activa aquí.
+[Equivalencia XMind](xmind-writer-equivalence.md), cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.

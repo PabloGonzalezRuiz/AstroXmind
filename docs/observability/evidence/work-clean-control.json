@@ -1,0 +1,30 @@
+{
+  "files": [
+    ".github/workflows/ci.yml",
+    "package-lock.json",
+    "package.json",
+    "scripts/architecture.mjs",
+    "scripts/git-review.mjs",
+    "scripts/obs-gate.mjs",
+    "scripts/semantic-check.mjs",
+    "scripts/work.mjs",
+    ".github/workflows/wiki-ci.yml",
+    ".github/workflows/wiki-pages.yml",
+    "src/lib/wiki-editor-mdx.mjs"
+  ],
+  "phases": [
+    "quality.gate"
+  ],
+  "codes": [
+    "OBS_GATE_REJECTED"
+  ],
+  "tests": [
+    "tests/architecture.test.mjs",
+    "tests/obs-transport.test.mjs",
+    "tests/work.test.mjs",
+    "tests/pmd-editor-chromium.test.mjs"
+  ],
+  "inducedFailure": "Faltaba la evidencia de 21 rutas en el intervalo de mantenimiento. Se comprobó también el rechazo de bases ambiguas.",
+  "sanitizedResult": "El modo estricto terminó con error y evento quality.gate de código OBS_GATE_REJECTED. La prueba de transporte comprueba destino, consentimiento y saneamiento.",
+  "limitations": "La clasificación por extensión excluye experiments. El resultado depende del intervalo, que debe abarcar toda la entrega."
+}

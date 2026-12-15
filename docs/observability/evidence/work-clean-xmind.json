@@ -1,0 +1,22 @@
+{
+  "files": [
+    "scripts/tt-native-create.mjs",
+    "scripts/tt05-bridge.mjs",
+    "src/lib/semantic-lab-xmind.mjs",
+    "src/lib/xmind-cells.mjs"
+  ],
+  "phases": [
+    "xmind.export"
+  ],
+  "codes": [
+    "TT05_ASTRO_IDENTITY"
+  ],
+  "tests": [
+    "tests/tt05-bridge.test.mjs",
+    "tests/semantic-lab.test.mjs",
+    "tests/architecture.test.mjs"
+  ],
+  "inducedFailure": "Se sustituye una referencia de un nodo por otra ajena sin modificar su texto ni su posición.",
+  "sanitizedResult": "El puente rechaza el cambio antes de escribir. El informe conserva TT05_ASTRO_IDENTITY y omite las referencias y el texto.",
+  "limitations": "El fallo se induce en el puente con adaptador de prueba. Las regresiones sobre ZIP reales se registran aparte."
+}

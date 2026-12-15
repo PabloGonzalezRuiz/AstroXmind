@@ -1,0 +1,92 @@
+[
+  {
+    "id": "S01",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "Condición común: el segundo efecto queda fuera",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  },
+  {
+    "id": "S02",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "La acción posterior queda indebidamente subordinada",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  },
+  {
+    "id": "S03",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "Excepción común según supuesto didáctico; ambigua sin ese supuesto",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": true
+  },
+  {
+    "id": "S04",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "Primera acción convertida en padre de la condición exclusiva",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  },
+  {
+    "id": "S05",
+    "criterion": 8,
+    "severity": "MENOR",
+    "reason": "Etiqueta hermana: política E2 no retroactiva; asociación puede ser clara en 05",
+    "positive": "PASS",
+    "negative": "PARCIAL",
+    "manual": false
+  },
+  {
+    "id": "S06",
+    "criterion": 7,
+    "severity": "MAYOR",
+    "reason": "Falta corte explícito; comprobar contador efectivo",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  },
+  {
+    "id": "S07",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "Complemento temporal compartido según supuesto didáctico",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": true
+  },
+  {
+    "id": "S08",
+    "criterion": 13,
+    "severity": "MENOR",
+    "reason": "Cantidad fragmentada, sin alterar valor",
+    "positive": "PASS",
+    "negative": "PARCIAL",
+    "manual": false
+  },
+  {
+    "id": "S09",
+    "criterion": 4,
+    "severity": "MAYOR",
+    "reason": "Consecuencia fuera de condición intercalada",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  },
+  {
+    "id": "S10",
+    "criterion": 6,
+    "severity": "MAYOR",
+    "reason": "Segundo apartado anidado bajo primero",
+    "positive": "PASS",
+    "negative": "FAIL",
+    "manual": false
+  }
+]

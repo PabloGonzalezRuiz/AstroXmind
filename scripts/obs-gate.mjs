@@ -1,5 +1,6 @@
+import {reviewRange} from './git-review.mjs';
 import {execFileSync} from 'node:child_process';
-import {readFileSync,statSync} from 'node:fs';
+import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {fromMarkdown} from 'mdast-util-from-markdown';
 import {mdxFromMarkdown} from 'mdast-util-mdx';
@@ -60,14 +61,9 @@ export function validateGate(changed, read, exists, readBefore = ()=>undefined) 
   for(const p of required)if(!covered.has(p))errors.push('Sin evidencia OBS: '+p);
   return {errors,tests:[...tests].sort()};
 }
-function git(args){return execFileSync('git',args,{encoding:'utf8'}).trim();}
 async function main(){
   try{
-    let base=process.argv[2]||process.env.OBS_BASE||'HEAD^';
-    if(/^0+$/.test(base))base='HEAD^';
-    if(base!=='HEAD^'&&!/^[a-f0-9]{40}$/.test(base))throw Error('Base Git inválida');
-    const changed=execFileSync('git',['diff','--name-only','--no-renames','-z',base,'HEAD','--'],{encoding:'utf8'}).split('\0').filter(Boolean);
-    const exists=p=>{try{return statSync(p).isFile();}catch{return false;}};
+    const {base,changed,exists}=reviewRange();
     const result=validateGate(changed,p=>readFileSync(p,'utf8'),exists,p=>{
       try{return execFileSync('git',['show',base+':'+p],{encoding:'utf8',stdio:['ignore','pipe','ignore']});}catch{return undefined;}
     });

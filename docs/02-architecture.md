@@ -1,12 +1,14 @@
 # Arquitectura completa de AstroXmind
 
-## Auditoría vigente · H-ASTRO-01 · 30-11-2026
+[Arquitectura y controles actuales](work-clean.md) · [Plan vigente](ROADMAP.md)
+
+## Auditoría histórica · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.
 
 NAV-01–08 publicados según registros; CTX-01–05 y ED-01–04C integrados, ED-05 con aceptación editorial registrada y simulación sintética; CALL-05 programa TAI 2025 LIBRE aceptado (202 nodos editoriales + raíz técnica, 192 IDs oficiales, 37 fragmentos según continuidad), revisión documental/CPS pendiente. Catálogo con plantilla v6, vista plana y plegable; falta aceptación privada integrada. Aurora H-AURORA-01 cerrada por aceptación del usuario, mantenimiento únicamente; #63 restaura lector, #64 selección en dos pasos, #65 corrige arranque de bucle, #67 test con citas. No certificar validaciones móviles ni integración IA externa. No extraer componentes todavía.
 
-Orden vigente: (0) QA-BASE: confirmar CI/Build/Pages del SHA, ejecutar check/build y diagnosticar reconstrucciones; (1) IDX-01/UX-CONTEXTO-01: aceptación privada de catálogo y operaciones reversibles; (2) CALL-05 restante: fuentes/CPS; (3) TEM-01/02: corpus y conversión trazable; (4) PISTAS-01 y EXAM-01; (5) LINK-01; (6) TEST-01, evaluar reutilización de test Aurora sin modificarlo; (7) COVER-01, aceptación integral TAI 2025; (8) PROG-03, segunda convocatoria; (9) backlog autorizado, incluida evaluación de Eco/tarjetas; (10) DIST-01/02 al final. REUSE-01 transversal. No importar datos ni avanzar sin puertas de aceptación.
+Orden en el corte histórico: (0) QA-BASE: confirmar CI/Build/Pages del SHA, ejecutar check/build y diagnosticar reconstrucciones; (1) IDX-01/UX-CONTEXTO-01: aceptación privada de catálogo y operaciones reversibles; (2) CALL-05 restante: fuentes/CPS; (3) TEM-01/02: corpus y conversión trazable; (4) PISTAS-01 y EXAM-01; (5) LINK-01; (6) TEST-01, evaluar reutilización de test Aurora sin modificarlo; (7) COVER-01, aceptación integral TAI 2025; (8) PROG-03, segunda convocatoria; (9) backlog autorizado, incluida evaluación de Eco/tarjetas; (10) DIST-01/02 al final. REUSE-01 transversal. No importar datos ni avanzar sin puertas de aceptación.
 
 Evidencia de esta auditoría: historial de commits, documentación de continuidad, package.json y búsqueda de incidencias/PR abiertos (sin resultados). Consultas de estados y ejecuciones para ad2d846 no devolvieron resultados; no equivale a CI verde ni fallo. No se ejecutó build, no se comprobó Pages ni almacén privado en esta sesión. No modificar código ni datos privados en el cierre documental.
 
@@ -79,7 +81,7 @@ La estructura editorial y sus referencias se resuelven con código servidor/buil
 
 ## 4. Dependencias y decisiones de configuración
 
-Versiones efectivas del lockfile auditado, no equivalentes a los rangos permitidos por package.json:
+Selección de versiones del lockfile raíz. El inventario completo se obtiene con npm ls --depth=0.
 
 | Paquete | Versión raíz bloqueada | Uso |
 |---|---|---|
@@ -88,12 +90,11 @@ Versiones efectivas del lockfile auditado, no equivalentes a los rangos permitid
 | @astrojs/mdx | 4.3.14 | Imports, componentes Astro y Markdown en MDX |
 | node-html-parser | 9.0.7 | Lectura/transformación de HTML servidor y validación |
 | yaml | 2.9.1 | Frontmatter y registro documental |
-| remark-directive | 4.0.0 | Dependencia conservada de prototipos; no conectada al pipeline actual |
 | @astrojs/check | 0.9.12 | Comprobación estática, desarrollo |
 | typescript | 5.9.3 | Tipos y diagnósticos, desarrollo |
 | jsdom | 26.1.0 | Pruebas DOM; no código de cliente |
 
-CI utiliza Node.js 22 y npm ci. Ambos lockfiles son versión 3. El laboratorio tiene Astro/MDX/node-html-parser y herramientas de comprobación, sin Starlight ni jsdom como dependencias directas. No se actualizan versiones para reconstruir: npm ci reproduce el lockfile.
+La CI principal y Wiki Build utilizan Node.js 24. El laboratorio independiente usa Node.js 22. Se instala con npm ci. Ambos lockfiles son versión 3. El laboratorio tiene Astro/MDX/node-html-parser y herramientas de comprobación, sin Starlight ni jsdom como dependencias directas. No se actualizan versiones para reconstruir: npm ci reproduce el lockfile.
 
 astro.config.mjs establece site=https://pablogonzalezruiz.github.io y base=/AstroXmind. Mantener la base al generar enlaces y recursos; las incidencias iniciales de 404 demostraron que omitirla rompe enlaces aunque exista index.html. Cambiar repositorio o alojamiento requiere revisar site/base y comprobar rutas.
 

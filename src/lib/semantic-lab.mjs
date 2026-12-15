@@ -1,16 +1,11 @@
-import {treeBreakMarkdown} from './tree-break-markdown.mjs';
-import {micromark} from 'micromark';
-import {gfm,gfmHtml} from 'micromark-extension-gfm';
-import {buildTreeTableRows,renderTreeTableHtml,treeReadingSegments} from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {semanticLabRows} from './pmd-rows.mjs';
+import {renderTreeTableHtml,treeReadingSegments} from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import {installEditorKeys,applyEditorKey} from './wiki-editor-keys.mjs';
 import {instalarGuiasSangria} from './guias-sangria.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import {buildSemanticPrompt} from './semantic-prompt.mjs';
 
-export function semanticLabRows(pmd){
- const fenced=/^\s*```(?:markdown|md|pmd)?[ \t]*\r?\n([\s\S]*?)\r?\n```\s*$/i.exec(pmd);
- return buildTreeTableRows(micromark(treeBreakMarkdown(fenced?.[1]??pmd),{extensions:[gfm()],htmlExtensions:[gfmHtml()]}),{numbering:'siblings',profile:'study',collapsible:'true',numberingLayout:'separate'});
-}
+export {semanticLabRows};
 export function renderLab(pmd,source,title){
  const rows=semanticLabRows(pmd);
  const roots=rows.flat().filter(cell=>cell.parent==='');

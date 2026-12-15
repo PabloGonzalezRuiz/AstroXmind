@@ -156,3 +156,8 @@ Convertir cada hallazgo en requisito y prueba de regresión de XMind ↔ PMD ↔
 ## Importación Markdown nativa desde Desktop (observación de Pablo, 03-12-2026)
 
 Ruta comprobada por el usuario: abrir primero un mapa, incluso vacío; menú hamburguesa superior izquierdo → Archivo → Importar → Markdown. Desde la pantalla inicial sin mapa abierto, el usuario solo localizó una opción asistida por IA, cuyo resultado considera menos fiable. Para fixtures de laboratorio usar la importación nativa desde un mapa abierto, no la interpretación generativa. Observación de interfaz de la versión del usuario; no generalizar a otros clientes/versiones sin verificar.
+
+
+## Actualización experimental 01G
+
+Windows pasa a ser la plataforma iterativa y TCL la aceptación final. Separar observaciones de archivo, prueba de escritorio y aceptación móvil. [Matriz, límites y pruebas](../experiments/phase1/reserve/work-01g.md).

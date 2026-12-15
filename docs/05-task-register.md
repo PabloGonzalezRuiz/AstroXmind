@@ -1,3 +1,5 @@
+> Registro histórico. Consultar la [hoja de ruta](ROADMAP.md) para prioridades y la [continuidad](09-continuation.md) para reanudar.
+
 # Registro de tareas
 
 ## Corte operativo Work · 2026-12-07

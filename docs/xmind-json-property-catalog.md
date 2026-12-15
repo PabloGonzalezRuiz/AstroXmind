@@ -166,3 +166,8 @@ for path, counts in sorted(paths.items()):
 
 ## Limitaciones
 Solo content.json, no catálogo exhaustivo de manifest.json, metadata.json, XML legado ni recursos. No se conocen todas las variantes de notas, enlaces, tareas, geometría, extensiones o estilos. No se ha certificado conversión reversible. Los recuentos no son requisitos de obligatoriedad. Mantener campos desconocidos y distinguir ausencia, null, valores explícitos y heredados.
+
+
+## Actualización experimental 01G
+
+metadata.json puede contener dataStructureVersion y layoutEngineVersion como cadenas, creator como objeto, modifier como texto, activeSheetId como referencia opcional y android como cadena JSON opaca. revisionId aparece en la hoja. Ninguna propiedad se descarta. [Matriz, límites y pruebas](../experiments/phase1/reserve/work-01g.md).

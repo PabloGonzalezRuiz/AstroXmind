@@ -1,11 +1,10 @@
 import {mirrorArticle,transitionMirror} from './leg-approval.mjs';
 import {splitEditorMdx} from './wiki-editor-mdx.mjs';
 import {relativeComponentImport,catalogComponentAliases} from './wiki-editor-transform.mjs';
-import {propose,review,decodeRecord,encodeRecord,hashText,updateStatus,semanticBody} from './semantic-core.mjs';
+import {propose,review,encodeRecord,semanticBody,reviseSemanticPmd} from './semantic-core.mjs';
 import {renderLab} from './semantic-lab.mjs';
-import {reviseSemanticPmd} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
-function extractPart(source,part){return semanticBody(part.markdown);}
+function extractPart(part){return semanticBody(part.markdown);}
 function writeBody(record,body){return '{/* ax-semantic:'+encodeRecord(record)+' */}\n\n'+body;}
 function literal(source){
  const a=source.match(/^## Texto legal consolidado \(BOE\)\s*$/m),b=source.match(/^## Elaboración de estudio\s*$/m);
@@ -31,7 +30,7 @@ export function installSemanticEditor(root,input,preview,history){
    if(input.readOnly)throw Error('SEM_STALE');
    const start=input.selectionStart,end=input.selectionEnd;
    part=part??parts().find(p=>start>=p.start&&start<=p.end);
-   const item=part?extractPart(input.value,part):null;
+   const item=part?extractPart(part):null;
    target={snapshot:input.value,part,start,end,item};
    q('review').value=item?.record?.review==='raw'?'draft':item?.record?.review??'review';
    q('revision').textContent=item?.record?'Revisión '+item.record.revision+' · '+(labels[item.record.review]??item.record.review):'';
@@ -88,7 +87,7 @@ export function installSemanticEditor(root,input,preview,history){
   btn.textContent='Editar elaboración';
   const actions=doc.createElement('div');actions.dataset.semanticTableActions='';actions.dataset.readingIgnore='';
   const state=doc.createElement('span');state.dataset.semanticTableState='';
-  try{const item=extractPart(source,part);state.textContent=labels[item.record?.review]??'Sin revisar';}catch{state.textContent='Metadatos inválidos';}
+  try{const item=extractPart(part);state.textContent=labels[item.record?.review]??'Sin revisar';}catch{state.textContent='Metadatos inválidos';}
   actions.append(btn,state);
   let mirror=null;try{mirror=mirrorArticle(source,root.dataset.sourcePath,root.dataset.documentId);}catch{}
   if(isPublished&&mirror&&mirror.state!=='validated'){
@@ -118,8 +117,8 @@ export function installSemanticEditor(root,input,preview,history){
    // Opening the editor also loads the remote revision. Never use a stale offset.
    const ok=await root.semanticOpenEditor?.();
    if(!ok)return error(Error('SEM_STALE'));
-   const id=extractPart(source,part).record?.id;
-   const current=id?parts().find(p=>extractPart(input.value,p).record?.id===id):input.value===source?parts().find(p=>p.start===part.start):null;
+   const id=extractPart(part).record?.id;
+   const current=id?parts().find(p=>extractPart(p).record?.id===id):input.value===source?parts().find(p=>p.start===part.start):null;
    if(!current)return error(Error('SEM_STALE'));
    if(mirror){try{if(input.value!==source)throw Error('SEM_STALE');if(mirror.state==='validated')throw Error('SEM_PROTECTED');if(!mirror.item.record){const next=await transitionMirror(source,{path:root.dataset.sourcePath,id:root.dataset.documentId,state:'draft',expectedSource:source});if(input.value!==source)throw Error('SEM_STALE');if(!history.apply({ok:true,before:{value:source,start:0,end:0},after:{value:next,start:0,end:0}}))throw Error('SEM_STALE');}open(parts()[0]);return;}catch(e){return error(e);}}
    open(current);

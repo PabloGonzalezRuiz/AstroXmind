@@ -1,0 +1,155 @@
+[
+  {
+    "id": "S01",
+    "topic": "Condición antepuesta",
+    "source": "Si llueve, se cerrará la puerta y se apagará la lámpara.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Si llueve, [numbering=none]\n    - se cerrará la puerta y [numbering=arabic; numberingOrigin=editorial]\n    - se apagará la lámpara. [numbering=arabic; numberingOrigin=editorial]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Si llueve, [numbering=none]\n    - se cerrará la puerta y [numbering=arabic; numberingOrigin=editorial]\n  - se apagará la lámpara. [numbering=arabic; numberingOrigin=editorial]",
+    "witness": [
+      {
+        "governor": 1,
+        "members": [
+          2,
+          3
+        ],
+        "excluded": []
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "topic": "Alcance común y exclusión",
+    "source": "Antes de salir, se revisará el sello y se cerrará la caja. Después se archivará el acta.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Antes de salir, [numbering=none]\n    - se revisará el sello y [numbering=arabic; numberingOrigin=editorial]\n    - se cerrará la caja. [numbering=arabic; numberingOrigin=editorial]\n  - Después se archivará el acta. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Antes de salir, [numbering=none]\n    - se revisará el sello y [numbering=arabic; numberingOrigin=editorial]\n    - se cerrará la caja. [numbering=arabic; numberingOrigin=editorial]\n    - Después se archivará el acta. [numbering=none]",
+    "witness": [
+      {
+        "governor": 1,
+        "members": [
+          2,
+          3
+        ],
+        "excluded": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "topic": "Excepción pospuesta común",
+    "source": "Se cerrarán las ventanas y se apagarán las luces, salvo permiso expreso.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se cerrarán las ventanas y se apagarán las luces,<br />salvo permiso expreso. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se cerrarán las ventanas y [numbering=none]\n  - se apagarán las luces, [numbering=none]\n    - salvo permiso expreso. [numbering=none]",
+    "manual": "La fuente se interpreta para este ejemplo como excepción común; la mutación la asocia sólo al último miembro. La fuente aislada puede admitir ambigüedad: la intención de desarrollo no es una inferencia universal."
+  },
+  {
+    "id": "S04",
+    "topic": "Excepción exclusiva de un miembro",
+    "source": "Se sellará la caja y, salvo avería del lector, se registrará su código.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se sellará la caja y, [numbering=none]\n  - salvo avería del lector, [numbering=none]\n    - se registrará su código. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se sellará la caja y, [numbering=none]\n    - salvo avería del lector, [numbering=none]\n      - se registrará su código. [numbering=none]",
+    "witness": [
+      {
+        "governor": 2,
+        "members": [
+          3
+        ],
+        "excluded": [
+          1
+        ]
+      }
+    ],
+    "manual": "Revisar si la primera obligación se convierte indebidamente en padre de la segunda; el testigo de alcance de la excepción por sí solo no detecta esa mutación.",
+    "direct": [
+      {
+        "row": 2,
+        "parent": 0
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "topic": "Descriptor agrupador",
+    "source": "Se comunicarán el día y la hora.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se comunicarán [numbering=none]\n    - **DATOS** [role=descriptor; readable=false; numbering=none]\n      - el día y [numbering=arabic; numberingOrigin=editorial]\n      - la hora. [numbering=arabic; numberingOrigin=editorial]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se comunicarán [numbering=none]\n    - **DATOS** [role=descriptor; readable=false; numbering=none]\n    - el día y [numbering=arabic; numberingOrigin=editorial]\n    - la hora. [numbering=arabic; numberingOrigin=editorial]",
+    "witness": [
+      {
+        "governor": 2,
+        "members": [
+          3,
+          4
+        ],
+        "excluded": []
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "topic": "Numeración heredada y corte",
+    "source": "Se revisarán el cable y la toma de la sala.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se revisarán [numbering=none]\n    - el cable y [numbering=arabic; numberingOrigin=editorial]\n    - la toma [numbering=arabic; numberingOrigin=editorial]\n      - de la sala. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se revisarán [numbering=none]\n    - el cable y [numbering=arabic; numberingOrigin=editorial]\n    - la toma [numbering=arabic; numberingOrigin=editorial]\n      - de la sala.",
+    "numbering": [
+      {
+        "row": 4,
+        "expected": "none"
+      }
+    ],
+    "manual": "La mutación omite el corte explícito de numeración heredable. Confirmar contador efectivo con motor, no sólo atributo local."
+  },
+  {
+    "id": "S07",
+    "topic": "Dependencias cruzadas",
+    "source": "Se medirán y se pesarán las piezas antes de embalarlas.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se medirán y se pesarán las piezas<br />antes de embalarlas. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se medirán y [numbering=none]\n  - se pesarán las piezas [numbering=none]\n    - antes de embalarlas. [numbering=none]",
+    "manual": "Complemento compartido en el supuesto de desarrollo. Preservar unidad antes que imponer un padre falso; el árbol no codifica aristas cruzadas."
+  },
+  {
+    "id": "S08",
+    "topic": "Cantidad indivisible",
+    "source": "Se concederán cinco días para responder.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se concederán [numbering=none]\n    - **cinco días** [numbering=none]\n    - para responder. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se concederán [numbering=none]\n    - **cinco** [numbering=none]\n    - días para responder. [numbering=none]",
+    "quantity": "**cinco días**"
+  },
+  {
+    "id": "S09",
+    "topic": "Condición intercalada",
+    "source": "Se enviará la carta y, si hay conexión, se registrará el envío.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se enviará la carta y, [numbering=none]\n  - si hay conexión, [numbering=none]\n    - se registrará el envío. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se enviará la carta y, [numbering=none]\n  - si hay conexión, [numbering=none]\n  - se registrará el envío. [numbering=none]",
+    "witness": [
+      {
+        "governor": 2,
+        "members": [
+          3
+        ],
+        "excluded": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S10",
+    "topic": "Marcador original y ámbito",
+    "source": "1. Se guardará el recibo. 2. Se devolverá la llave.",
+    "positive": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Se guardará el recibo. [numbering=none]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - Se devolverá la llave. [numbering=none]",
+    "negative": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Se guardará el recibo. [numbering=none]\n    - 2\\. [numberingOrigin=original; numbering=none]\n      - Se devolverá la llave. [numbering=none]",
+    "witness": [
+      {
+        "governor": 1,
+        "members": [
+          2
+        ],
+        "excluded": [
+          3,
+          4
+        ]
+      }
+    ]
+  }
+]

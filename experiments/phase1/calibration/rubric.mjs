@@ -1,0 +1,5 @@
+export function normalizeWhitespace(s){return s.replace(/[\u0009-\u000D\u0020\u0085\u00A0\u1680\u2000-\u200A\u2028\u2029\u202F\u205F\u3000]+/gu," ").replace(/^ | $/g,"")}
+
+export function literalMetrics(source,segments){if(typeof source!=="string"||!Array.isArray(segments)||segments.some(s=>typeof s!=="string"))throw Error("Invalid literal input");const projection=segments.join(" ");return {exact:projection===source,normalized:normalizeWhitespace(projection)===normalizeWhitespace(source)}}
+
+export function checkScope(nodes,governor,members,excluded=[]){const map=new Map(nodes.map(n=>[n.key,n]));if(map.size!==nodes.length||!map.has(governor)||!members.length||[...members,...excluded].some(k=>!map.has(k)||k===governor))throw Error("Invalid scope witness");function under(k){let seen=new Set([k]);while(map.get(k).parent!==""){const p=map.get(k).parent;if(seen.has(p)||!map.has(p))throw Error("Invalid parent graph");if(p===governor)return true;seen.add(p);k=p}return false}return {members:members.every(under),excluded:excluded.every(k=>!under(k))}}

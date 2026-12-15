@@ -1,0 +1,96 @@
+[
+  {
+    "id": "M01",
+    "source": "Se conservará el sello o la etiqueta.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se conservará el sello o la etiqueta. [numbering=none]",
+    "expect": {
+      "exact": true,
+      "normalized": true
+    },
+    "focus": "C3/C12"
+  },
+  {
+    "id": "M02",
+    "source": "Se conservará el sello o la etiqueta.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se conservará el sello y la etiqueta. [numbering=none]",
+    "expect": {
+      "exact": false,
+      "normalized": false
+    },
+    "focus": "C3/C12"
+  },
+  {
+    "id": "M03",
+    "source": "No se abrirá el depósito.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se abrirá el depósito. [numbering=none]",
+    "expect": {
+      "exact": false,
+      "normalized": false
+    },
+    "focus": "C3"
+  },
+  {
+    "id": "M04",
+    "source": "Se remitirá el acta.\nSe guardará la copia.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se remitirá el acta. [numbering=none]\n  - Se guardará la copia. [numbering=none]",
+    "expect": {
+      "exact": false,
+      "normalized": true
+    },
+    "focus": "C2"
+  },
+  {
+    "id": "M05",
+    "source": "Se comprobarán la llave y el cierre de la caja.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se comprobarán [numbering=none]\n    - la llave y [numbering=arabic; numberingOrigin=editorial]\n    - el cierre [numbering=arabic; numberingOrigin=editorial]\n      - de la caja. [numbering=none]",
+    "expect": {
+      "exact": true,
+      "normalized": true,
+      "numbered": false
+    },
+    "focus": "C7"
+  },
+  {
+    "id": "M06",
+    "source": "Se comprobarán la llave y el cierre de la caja.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se comprobarán [numbering=none]\n    - la llave y [numbering=arabic; numberingOrigin=editorial]\n    - el cierre [numbering=arabic; numberingOrigin=editorial]\n      - de la caja.",
+    "expect": {
+      "exact": true,
+      "normalized": true,
+      "numbered": true
+    },
+    "focus": "C7"
+  },
+  {
+    "id": "M07",
+    "source": "Si falta el permiso, se suspenderá la entrega y se avisará al encargado.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Si falta el permiso, [numbering=none]\n    - se suspenderá la entrega y [numbering=none]\n    - se avisará al encargado. [numbering=none]",
+    "expect": {
+      "exact": true,
+      "normalized": true,
+      "common": true
+    },
+    "focus": "C4/C12"
+  },
+  {
+    "id": "M08",
+    "source": "Si falta el permiso, se suspenderá la entrega y se avisará al encargado.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Si falta el permiso, [numbering=none]\n    - se suspenderá la entrega y [numbering=none]\n  - se avisará al encargado. [numbering=none]",
+    "expect": {
+      "exact": true,
+      "normalized": true,
+      "common": false
+    },
+    "focus": "C4/C12"
+  },
+  {
+    "id": "M09",
+    "source": "Se entregarán seis copias.",
+    "body": "- **Prueba — DESARROLLO** [role=heading; readable=true; numbering=none]\n  - Se entregarán [numbering=none]\n    - **siete copias.** [numbering=none]",
+    "expect": {
+      "exact": false,
+      "normalized": false
+    },
+    "focus": "C3/C13"
+  }
+]

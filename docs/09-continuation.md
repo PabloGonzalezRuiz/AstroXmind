@@ -1,5 +1,5 @@
-# Continuidad · Optimización 0.5
+# Continuidad
 
-Consultar `npm run dev:status`, el [registro de fase 0](stability/task-registry.json) sólo si corresponde y [rendimiento](performance.md). Verificar la revisión real en GitHub. El último punto estable anterior es 33b41d871afbeed199a2dd8117cf8eb0c1b5b07a. Los hashes de stability/SHA256SUMS corresponden a ese checkout. La etiqueta remota sigue aplazada. No iniciar fase 1 ni fusionar #217. [Hoja de ruta](ROADMAP.md).
+Actualiza origin/main y ejecuta `npm run dev:status`. Consulta la [hoja de ruta](ROADMAP.md). Trabaja desde main en una rama temporal. Antes de integrar verifica base, HEAD, CI y Wiki de la PR y [publicación automática](19-operations-and-verification.md). Registra en la PR solo evidencia nueva, bloqueos y próxima acción.
 
-Para retomar una tarea guardar en su PR un solo bloque con ID, estado, SHA inicial y actual, rutas afectadas, evidencia, pruebas pasadas y pendientes, bloqueos, siguiente acción y documentos específicos. Contrastar el diff al volver. No duplicar la cronología. [Historial íntegro](09-continuation.history-00.md).
+Para devoluciones sigue [01I](../experiments/phase1/reserve/work-01i.md). Sin recibo independiente usa audit. El campo creator no acredita la plataforma. [Historial](09-continuation.history-00.md).

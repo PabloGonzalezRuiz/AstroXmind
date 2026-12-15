@@ -1,0 +1,38 @@
+{
+  "rulesHash": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
+  "annexHash": "46fa732d201e24192395d4b9d1e11c0985a46d33c57e92459d7b09f39cc36f42",
+  "packets": [
+    {
+      "id": "SYN-03A-A",
+      "version": 1,
+      "variant": "05",
+      "file": "SYN-03A-A-05.txt",
+      "sourceHash": "0b2978aef61af3325e9ba0efb2e2d9dfc460a9740403e176b9dfd7019645f664",
+      "packetHash": "4f2532d979a440044bd97a9c085dcb7f62a07ec1e7963cc514355b2bd30670a8"
+    },
+    {
+      "id": "SYN-03A-A",
+      "version": 1,
+      "variant": "05-E1",
+      "file": "SYN-03A-A-05-E1.txt",
+      "sourceHash": "0b2978aef61af3325e9ba0efb2e2d9dfc460a9740403e176b9dfd7019645f664",
+      "packetHash": "71fa3da69780065f36d6b86aec556422ebaa71c6a86142c6615a7fb5f5353d12"
+    },
+    {
+      "id": "SYN-03A-B",
+      "version": 1,
+      "variant": "05",
+      "file": "SYN-03A-B-05.txt",
+      "sourceHash": "8ff6411635ad062b83e09765f63002dbdf7eaf61cd5bc101ba760182096138cc",
+      "packetHash": "933eb161d37dee3dc5a1d518a2b001dcf73e91144d8f4786b3be959570c59369"
+    },
+    {
+      "id": "SYN-03A-B",
+      "version": 1,
+      "variant": "05-E1",
+      "file": "SYN-03A-B-05-E1.txt",
+      "sourceHash": "8ff6411635ad062b83e09765f63002dbdf7eaf61cd5bc101ba760182096138cc",
+      "packetHash": "890a0f001b09b37cdb39a942832515b0a86f2792a9d89dd1c85859f55b14e930"
+    }
+  ]
+}

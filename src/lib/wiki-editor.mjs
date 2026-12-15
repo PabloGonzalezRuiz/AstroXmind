@@ -1,8 +1,7 @@
 import { installSemanticEditor } from './semantic-editor.mjs';
 import {reportFailure} from './diagnostics.mjs';
-import { micromark } from 'micromark';
+import {renderEditorMarkdown} from './markdown-gfm.mjs';
 import { installGitHubPageEditor } from './wiki-editor-pat.mjs';
-import { gfm, gfmHtml } from 'micromark-extension-gfm';
 import { createMdxPreview } from './wiki-editor-mdx.mjs';
 import { annotateMarkdown, installEditorSync } from './wiki-editor-sync.mjs';
 import { installEditorKeys } from './wiki-editor-keys.mjs';
@@ -11,9 +10,7 @@ import { createComponentTransactionHistory } from './wiki-editor-transform.mjs';
 import { installOpeningInspector } from './wiki-editor-inspector.mjs';
 import { waitForPublication, installPublicationIndicator } from './wiki-editor-publication.mjs';
 
-export function renderEditorMarkdown(markdown) {
-  return micromark(markdown, { extensions: [gfm()], htmlExtensions: [gfmHtml()] });
-}
+export {renderEditorMarkdown};
 
 // Starlight isolates the main pane in its own stacking context; a fixed menu
 // cannot receive pointer events beneath the separate right-hand TOC.

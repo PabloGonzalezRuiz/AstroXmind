@@ -48,12 +48,21 @@ export function changed(base){
     ...list('ls-files','--others','--exclude-standard','-z')])];
 }
 
+export function ciScope(files,pr){
+  const {mode,areas}=plan(files);
+  const docs=pr && mode==='FAST';
+  const full=!pr || mode==='FULL';
+  const lab=!docs && (full || areas.includes('TreeTable'));
+  const native=pr && !docs && (lab || areas.includes('PMD'));
+  return {docs,lab,native};
+}
+
 function docs(){
   const required=[...maintenance,...Object.values(json('docs/work-context.json')).flat()];
   for(const item of required){
     const [f,term]=item.split('#');
     if(!lstatSync(f).isFile()||term&&!read(f).includes(term))throw Error(item);
-    if(maintenance.has(f))for(const [,url] of read(f).matchAll(/\]\(([^\s)]+)\)/g)){
+    if(f.endsWith('.md'))for(const [,url] of read(f).matchAll(/\]\(([^\s)]+)\)/g)){
       if(!/^(?:https?:|mailto:|#|\/)/.test(url)&&!existsSync(resolve(dirname(f),url.split('#')[0])))throw Error(f+' → '+url);
     }
   }
@@ -64,20 +73,45 @@ function docs(){
   console.log('Documentación, índice e históricos OK');
 }
 
-function main(command){
+function explicitBase(args){
+  if(args.length!==2||args[0]!=='--base')throw Error('Usar --base <commit>');
+  const base=git('rev-parse','--verify','--end-of-options',args[1]+'^{commit}');
+  git('merge-base','--is-ancestor',base,'HEAD');
+  return base;
+}
+
+function main(command,args){
   if(command==='docs')return docs();
   if(command==='ci'){
-    let mode='FULL';
-    if(process.env.GITHUB_EVENT_NAME==='pull_request'){
-      try{mode=plan(changed(process.env.PR_BASE||'')).mode;}catch{}
+    const pr=process.env.GITHUB_EVENT_NAME==='pull_request';
+    let files=[];
+    if(pr){
+      try{files=changed(process.env.PR_BASE||'');}catch{} // Base incierta exige FULL
     }
-    console.log('docs='+(mode==='FAST'));return;
+    for(const [key,value] of Object.entries(ciScope(files,pr)))console.log(key+'='+value);
+    return;
+  }
+  if(command==='unit'){
+    const scripts=json('package.json').scripts;
+    const tests=new Set();
+    for(const group of args){
+      const command=scripts['test:'+group];
+      if(!command?.startsWith('node --test '))throw Error(group);
+      for(const path of command.slice(12).split(' '))tests.add(path);
+    }
+    if(!tests.size)throw Error('Faltan pruebas');
+    const run=spawnSync(process.execPath,['--test','--test-concurrency=4',...tests],{stdio:'inherit'});
+    process.exitCode=run.status??1;
+    return;
   }
   let files=[],base=null;
   try{
-    base=git('merge-base','HEAD','origin/main');
+    base=args.length===0 ? git('merge-base','HEAD','origin/main') : explicitBase(args);
     files=changed(base);
-  }catch{base=null;}
+  }catch(error){
+    if(args.length)throw error;
+    base=null;
+  }
   const result=plan(files);
   if(command==='status'){
     const index=json('docs/work-context.json');
@@ -95,4 +129,4 @@ function main(command){
     if(run.status!==0)process.exit(run.status??1);
   }
 }
-if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2]);
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2],process.argv.slice(3));

@@ -2,6 +2,8 @@
 
 ## Inicio
 
+[WORK-CLEAN](work-clean.md) documenta la medición de módulos con npm run audit:architecture, las pruebas públicas y las regresiones XMind.
+
 Desde la raíz, usar Node 24 y `npm run dev:status`. El comando no instala ni accede a GitHub. Leer el SHA, comprobar la vigencia de origin/main antes de integrar, consultar sólo los apartados pertinentes de [contexto](work-context.json). El sufijo # en ese índice indica texto a buscar. Si faltan dependencias ejecutar npm ci. Los identificadores de tareas y sus resultados viven en la PR. No repetir lecturas de históricos o consultas por paso.
 
 | Modo | Uso | Comprobación |
@@ -12,13 +14,21 @@ Desde la raíz, usar Node 24 y `npm run dev:status`. El comando no instala ni ac
 
 Para elegir automáticamente usar `npm run check:affected`. La comparación local incluye el ancestro común, índice, archivos sin seguimiento y bajas. Sin base válida se intenta FULL y se debe resolver cualquier fallo de Git antes de integrar. La integridad semántica de transiciones opera sobre commits. Para validar una rama completa usar OBS_BASE con el SHA de la base de la PR. En local los cambios sin commit no acreditan esas transiciones. Los modos locales no sustituyen CI ni las pruebas específicas de dispositivo. Usar npm run dev para iterar y npm run build para producir el sitio. Evitar lanzar simultáneamente procesos que escriban en public/generated o dist.
 
-## Puntos de control
+## Consolidación de #225
+
+La clasificación está en [work.mjs](../scripts/work.mjs). En PR de contenido se conserva la validación y compilación del sitio y se evita instalar y compilar el laboratorio independiente. Las rutas inciertas activan la cobertura completa. Wiki valida los contratos de PR y conserva el paquete manual. Se elimina la segunda descarga y subida del mismo sitio tras integrar. Ver [publicación](19-operations-and-verification.md).
+
+Comparación local con Node 24, mismas dependencias y árbol, sin Astro ni build. Navegación y 271 pruebas en ocho familias consecutivas frente a un proceso de pruebas con concurrencia cuatro. Orden A/B/B/A, 14,43 / 5,19 / 4,89 / 12,08 s. Medias de 13,26 a 5,04 s. Se conservan las familias individuales. La ejecución [previa](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/49623546312) tardó 174 s en el trabajo principal, incluido el sitio. El tiempo local no estima minutos facturados.
+
+Recuperación previa en 1cd097f6 de #225 y abbfa208 de main. Ver [WORK-CLEAN](work-clean.md) para la comparación de módulos. Revertir la integración desde una rama temporal con git revert -m 1 sobre el commit de fusión tras revisar cambios posteriores.
+
+## Puntos de control históricos
 
 - A · PERF-01/02. Base 33b41d8. En #221 CI y Wiki tardaron 111 y 87 s en PR, 117 y 15 s tras fusionar. Ejecuciones concurrentes, no sumar como espera. La [auditoría previa](stability/close-00.md) documenta la duplicación.
 - B · PERF-03/05. Tres entradas de 450 815 bytes en total, con 463 repeticiones de líneas no vacías entre 1 294. Ahora 3 708 bytes. El [manifiesto](perf-history.json) conserva longitud, líneas y SHA-256 de los textos previos en su directorio original. La lectura adicional depende del dominio. No implica ahorro equivalente de cuota.
 - C · PERF-06/09. Preparación inicial TT05 19,61 s y Piper 23,41 s en paralelo con check. TT05 reutilizado 0,34–0,60 s. Piper caliente 0,79–0,87 s. Piper ya evitaba descargar el modelo válido. Se evitan siete reescrituras de runtime comprobando bytes. Modelo y runtime dañados restaurados en copia aislada. Artículo 56 conserva validación y generación completa, 1,20 s. No se cachean índices ni referencias por su dependencia del árbol completo.
 - D · PERF-10/12. [Inventario base](stability/coverage.json) de 44 archivos más tests/work.test.mjs. En la base, 265 pruebas de check y 355 tras build. Duración de las familias en segundos, navegación 0,48, catálogo 4,19, transformación 1,19, programa 0,69, editor 0,55, estudio 0,17, semántica 4,39, seguridad 1,94. Agrupar con concurrencia tres dio 14,63 s con carga concurrente. Sin mejora demostrada, se mantienen los grupos. Cuatro comprobaciones nuevas de selección, Git y caché.
-- E · PERF-13/16. En PR funcional el sitio y astro-xmind-site pasan a CI. Wiki comprueba las herramientas independientemente. Requerir ambos resultados. Las PR exclusivamente de mantenimiento pueden omitir instalaciones y compilación del sitio y del laboratorio. El contenido publicado, los prompts y los manifiestos canónicos quedan fuera de esa excepción. Los pushes de main conservan las comprobaciones completas. Wiki y Pages mantienen la validación del origen y SHA. Nunca promover un artefacto de PR. Se mantiene la compilación manual de Windows.
+- E · PERF-13/16. En PR funcional el sitio y astro-xmind-site pasan a CI. Wiki comprueba las herramientas independientemente. Requerir ambos resultados. Las PR exclusivamente de mantenimiento pueden omitir instalaciones y compilación del sitio y del laboratorio. El contenido publicado, los prompts y los manifiestos canónicos quedan fuera de esa excepción. Los pushes de main conservan las comprobaciones completas. Pages valida origen y SHA. Nunca promover un artefacto de PR. Se mantiene la compilación manual de Windows.
 - F · FAST, STANDARD y FULL. Probar con npm run check:fast. Los escenarios de CSS, TreeTable, página, semántica y XMind ejercitan la selección por rutas, sin alterar los contenidos de producción.
 - G · PERF-17/19. Usar dev:status para diagnóstico agrupado y dev:cost para antecedentes. Sin repetir controles verdes del mismo SHA y configuración. Al interrumpir seguir el formato de [continuidad](09-continuation.md).
 - H · PERF-20/21. Una muestra local de npm ci 31 s, check 35,01 s, semantic:check 0,78 s y FAST 1,47 s. En los dos builds locales Astro produjo 250 páginas y pasaron 355 pruebas. El tiempo total pasó de 203,74 s a 130,70 s, de los que Astro consumió 100,49 y 58,08 s. El primer build coincidió con la reorganización de documentos de mantenimiento ajenos al sitio. La caché de Astro y la carga concurrente variaron. Comparar las ejecuciones de la PR perf/work-05 y del SHA fusionado para cifras remotas. No atribuir a cachés todo el efecto del calentamiento local.

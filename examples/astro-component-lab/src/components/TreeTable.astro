@@ -3,12 +3,16 @@ import { buildTreeTableRows, renderTreeTableHtml, type Props } from './tree-tabl
 import './tree-table.css';
 const props: Props = Astro.props;
 const source = await Astro.slots.render('default');
-const rows = buildTreeTableRows(source, props);
-const normal = renderTreeTableHtml(buildTreeTableRows(source, {...props,profile:'classic'}));
-const study = renderTreeTableHtml(buildTreeTableRows(source, {...props,profile:'study'}));
+const selected = renderTreeTableHtml(buildTreeTableRows(source, props));
+const studySelected = props.profile === 'study';
+const alternate = renderTreeTableHtml(buildTreeTableRows(source, {
+  ...props, profile: studySelected ? 'classic' : 'study',
+}));
+const normal = studySelected ? alternate : selected;
+const study = studySelected ? selected : alternate;
 ---
 <div data-page-mode-table style="display:contents">
-  <Fragment set:html={renderTreeTableHtml(rows)} />
+  <Fragment set:html={selected} />
   <template data-page-mode-variant="normal">{normal}</template>
   <template data-page-mode-variant="study">{study}</template>
 </div>

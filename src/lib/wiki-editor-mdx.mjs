@@ -1,10 +1,10 @@
 import {resolvePageMode,pageProfileProps} from '../../examples/astro-component-lab/src/components/page-mode.mjs';
-import {treeBreakMarkdown} from './tree-break-markdown.mjs';
+import {pmdRows} from './pmd-rows.mjs';
 import {semanticBody} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
 // Only recognize published component calls; never compile or evaluate edited JS/MDX.
 import { annotateMarkdown, markSourceRange } from './wiki-editor-sync.mjs';
-import { buildTreeTableRows, renderTreeTableHtml } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import { renderTreeTableHtml } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { gfmFromMarkdown } from 'mdast-util-gfm';
 import { gfm } from 'micromark-extension-gfm';
@@ -107,7 +107,7 @@ function renderLiveTree(doc, part, renderMarkdown, prefix = '') {
   const props = pageProfileProps(treeProperties(part.opening),resolvePageMode(doc.defaultView,doc.documentElement.dataset.pageMode));
   const semantic=semanticBody(part.markdown);
   const raw=semantic.record?part.markdown.slice(semantic.offset):part.markdown;
-  const rows = buildTreeTableRows(renderMarkdown(treeBreakMarkdown(raw)), props);
+  const rows = pmdRows(raw, props, undefined, renderMarkdown);
   const template = doc.createElement('template');
   template.innerHTML = renderTreeTableHtml(rows, `editor-live-${prefix}${part.start}-`);
   const element = template.content.firstElementChild;
