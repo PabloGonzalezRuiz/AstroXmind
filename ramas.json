@@ -1,0 +1,2201 @@
+{
+  "backup/2026-11-14-wiki-funcional": {
+    "sha": "a4ea18658aa90323c5a2f83116d6130229b8cd96",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a4ea18658aa90323c5a2f83116d6130229b8cd96",
+    "files": 0,
+    "different": [],
+    "kind": "idéntico en rutas"
+  },
+  "codex/sem-lab-versiones-prompt": {
+    "sha": "dfaa957bc49d437cc2b59e9b4c5c3c4223b14eee",
+    "pr": null,
+    "base": "main",
+    "ancestor": "065efed279a6719d23e0fb77c5b9e2203bdfe2d7",
+    "files": 4,
+    "different": [
+      "src/lib/semantic-lab-xmind.mjs",
+      "src/lib/semantic-lab.mjs",
+      "src/pages/sem-lab.astro"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-apuntes-lengua": {
+    "sha": "ac3e01875468ac53ad3c343fa94de920da4d8294",
+    "pr": null,
+    "base": "main",
+    "ancestor": "749fcf492c311259a3774e56cb30917e5f28f918",
+    "files": 6,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx",
+      "src/examples/aurora-narrativa.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-lengua-original": {
+    "sha": "4487c751f32e438c5b0aa25a0c3f9d5c1dea722f",
+    "pr": null,
+    "base": "main",
+    "ancestor": "3291a3ba46487de6d75fa46888529fe31b5ce0b6",
+    "files": 25,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-lengua-paginas-12-17": {
+    "sha": "3924ce9ecca9904ef59b95d2637c9aeb2cdc5a74",
+    "pr": null,
+    "base": "main",
+    "ancestor": "ee42bf98bcbde2954eed79910e5720f8d836a0e2",
+    "files": 2,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-lengua-paginas-18-23": {
+    "sha": "71d90ce63299eb69a55017da4dc46e36e897e214",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d40445f1967d82406f10155317cfbcc62be54b69",
+    "files": 3,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-lengua-texto": {
+    "sha": "a9b1faf625261b5090288f20058c036e86fb4978",
+    "pr": null,
+    "base": "main",
+    "ancestor": "45b121de227f32858665a01972c59332ad610ee4",
+    "files": 1,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-revision-lengua-3-11": {
+    "sha": "4a9520a31cfdf9a8cd71e9a5a4c32637c6c53c88",
+    "pr": null,
+    "base": "main",
+    "ancestor": "933a805808768155d5d42b9502d0100e3b88f410",
+    "files": 1,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "content/aurora-titulos-pagina-5": {
+    "sha": "ea0afaac2d7cf54032b4a7d50cff09b2ec45c54b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b2df6361c00d97ac2e624b63df64a9402a0d349a",
+    "files": 1,
+    "different": [
+      "src/content/docs/aurora/apuntes-lengua.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "demo/matrix-format-levels": {
+    "sha": "548e66f1c6297bd5de7f9edbf734c8fb919b2b72",
+    "pr": null,
+    "base": "main",
+    "ancestor": "1c9e35dac4677e54b9562d5792279047b2fe971f",
+    "files": 6,
+    "different": [
+      "docs/09-continuation.md",
+      "navigation-ids.json",
+      "src/components/examples/MatrixLevels.astro",
+      "src/content/docs/componentes/matrix.mdx",
+      "src/content/docs/index.mdx",
+      "tests/navigation-rendered.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "demo/tree-table-showcase-20261115": {
+    "sha": "67aaf75bd8525e72f045f56d8408ab5e8369a834",
+    "pr": null,
+    "base": "main",
+    "ancestor": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+    "files": 5,
+    "different": [
+      "astro.config.mjs",
+      "src/content/docs/demo-tablas/arbol-horizontal.mdx",
+      "src/content/docs/demo-tablas/arbol-vertical.mdx",
+      "src/content/docs/demo-tablas/comparativa.mdx",
+      "src/content/docs/demo-tablas/index.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "docs/architecture-locations-20261115": {
+    "sha": "813456e715985c57be75e74e49c12ef38039627f",
+    "pr": 4,
+    "base": "main",
+    "ancestor": "9651f247c6da1f44632fa44d3dfd46cc916a00e1",
+    "files": 4,
+    "different": [
+      "README.md",
+      "astro.config.mjs",
+      "docs/architecture-locations.md",
+      "src/content/docs/ubicaciones.mdx"
+    ],
+    "kind": "divergente"
+  },
+  "docs/ast-035-astro-editing-survey": {
+    "sha": "40f2fdb6192d4e0021dbd3f7e2c8fab5f5d13cd0",
+    "pr": 10,
+    "base": "main",
+    "ancestor": "9b7bfb8f804f90cbcaf17e9bacb0171aaf03eb34",
+    "files": 1,
+    "different": [
+      "docs/26-astro-editing-patterns.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/audit-20261208-operational": {
+    "sha": "110f2f9d553b9dc0ba5efe4f25965914e3ad7bd4",
+    "pr": 140,
+    "base": "main",
+    "ancestor": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+    "files": 8,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/45-observabilidad.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "docs/audits/2026-12-08-integral-checkpoint.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/aurora-repaso-manuscritos": {
+    "sha": "47c521446fb9daff8c125e00368feb0c54a1e6f5",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7f0b321725f3d5c0db362ab13f2207ee83d3eaa5",
+    "files": 1,
+    "different": [],
+    "kind": "idéntico en rutas"
+  },
+  "docs/chain-01-continuation": {
+    "sha": "6b4f2e2ccadcc9a6fec1275bb87fa68bae1f7820",
+    "pr": 109,
+    "base": "main",
+    "ancestor": "96f12c0127a4dbfdd744542ba497f9a50a553920",
+    "files": 3,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/09-continuation.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/ci-lite-prod-01": {
+    "sha": "eb318c63b76b2f51aeb870447824af4cc7d4bb8e",
+    "pr": null,
+    "base": "main",
+    "ancestor": "c13a2dd738043c0d3ae453c728aa205a40f6d96d",
+    "files": 7,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/45-observabilidad.md",
+      "scripts/dev-cost.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "docs/eco-aurora-05-hito": {
+    "sha": "5978f961dde3853b389d77aba22525f133838384",
+    "pr": null,
+    "base": "main",
+    "ancestor": "c1c6a17eda25ffa3163247431b62f4707a356dd1",
+    "files": 2,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/39-lectura-resaltada-piper.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/estudio-tai": {
+    "sha": "0bd92171e1bda8b27ae962d5d456c213313e77e3",
+    "pr": 11,
+    "base": "main",
+    "ancestor": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+    "files": 19,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/estudio/00-prompt-maestro.md",
+      "docs/estudio/01-hoja-de-ruta.md",
+      "docs/estudio/02-estado.md",
+      "docs/estudio/03-ingesta.md",
+      "docs/estudio/README.md",
+      "estudio/convocatorias/README.md",
+      "estudio/entrada/convocatorias/README.md",
+      "estudio/revision/README.md",
+      "estudio/scripts/ingesta_convocatoria.py",
+      "navigation-ids.json",
+      "package-lock.json",
+      "package.json",
+      "src/components/estudio/GestorConvocatorias.astro",
+      "src/content/docs/estudio/convocatorias.mdx",
+      "src/content/docs/index.mdx",
+      "src/lib/convocatorias.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "docs/gpt-oss-research-2026-12-10": {
+    "sha": "a574c49a0a509cf94d9ac8132112a8963a8e8886",
+    "pr": null,
+    "base": "main",
+    "ancestor": "986317b01eb9b261f2c684faac5772c46a43404d",
+    "files": 1,
+    "different": [
+      "docs/ai-semantic-protocol-research.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/hybrid-edit-01": {
+    "sha": "79bb04eeebd0dd4ac872c7c5205847d42edf3a4f",
+    "pr": 196,
+    "base": "main",
+    "ancestor": "90e91d95bb30f0e42403739256299c1fd82694a2",
+    "files": 4,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/hybrid-edit-01.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/leg-approval-01d-checkpoint": {
+    "sha": "a2d0979d58b7626b130b71bc7fc4dad8ac1f31a0",
+    "pr": 172,
+    "base": "main",
+    "ancestor": "749fcf492c311259a3774e56cb30917e5f28f918",
+    "files": 5,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/milestone-frame-20261122": {
+    "sha": "deac5c038ed0d51dc70b03df469752f924892510",
+    "pr": null,
+    "base": "main",
+    "ancestor": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+    "files": 16,
+    "different": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "docs/00-master-prompt.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/06-issues-and-risks.md",
+      "docs/07-test-and-audit.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/18-development-history.md",
+      "docs/29-frame-ejemplo.md",
+      "docs/30-milestone-20261122.md",
+      "docs/README.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/mobile-acceptance": {
+    "sha": "c35cc9b5227439f71d36bb6e162b1ab7a7b39868",
+    "pr": null,
+    "base": "main",
+    "ancestor": "1cffbdd7e9b7d09a67a6004d7b72616f4ed04de3",
+    "files": 1,
+    "different": [
+      "docs/03-roadmap.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/nav-08-acceptance": {
+    "sha": "4497801fce5bcf921b4501ea8d3d1442b309418c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d460de121b15dbed385a50eebef4cc99c0d26acf",
+    "files": 3,
+    "different": [
+      "docs/03-roadmap.md",
+      "docs/05-task-register.md",
+      "docs/audits/2026-11-18-nav08-handoff.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/pmd-ai-01": {
+    "sha": "10f3aa499e7602effd293b11d76ddbe67a4a428a",
+    "pr": 189,
+    "base": "main",
+    "ancestor": "f810688964d387abb587821a528394cae900edf7",
+    "files": 38,
+    "different": [
+      ".github/workflows/pmd-blind-prepare.yml",
+      ".github/workflows/pmd-knowledge-pack.yml",
+      ".github/workflows/pmd-knowledge-v11.yml",
+      ".github/workflows/pmd-trial-evaluation.yml",
+      "AGENTS.md",
+      "README.md",
+      "ai/semantic/v1.1/examples.md",
+      "ai/semantic/v1.1/pack.mjs",
+      "ai/semantic/v1.1/pack.test.mjs",
+      "ai/semantic/v1.1/segmentation.md",
+      "ai/semantic/v1/README.md",
+      "ai/semantic/v1/catalog.json",
+      "ai/semantic/v1/examples.md",
+      "ai/semantic/v1/input.schema.json",
+      "ai/semantic/v1/manifest.json",
+      "ai/semantic/v1/output.schema.json",
+      "ai/semantic/v1/pack.mjs",
+      "ai/semantic/v1/pack.test.mjs",
+      "ai/semantic/v1/validation.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/audits/2026-12-10-pmd-ai-checkpoint.md",
+      "docs/pmd-ai-protocol.md",
+      "docs/pmd-contract-manifest.json",
+      "docs/pmd-treetable-implemented.md",
+      "docs/semantic-prompt.md",
+      "experiments/semantic-blind/art13-v001/response-gemini.pmd",
+      "experiments/semantic-blind/art13-v001/response.pmd",
+      "experiments/semantic-blind/art13-v001/source.txt",
+      "experiments/semantic-blind/art159-v002/response-b.pmd",
+      "experiments/semantic-blind/art159-v002/response.pmd",
+      "experiments/semantic-blind/art159-v002/source.txt",
+      "package.json",
+      "scripts/pmd-contract-check.mjs",
+      "scripts/semantic-blind-manual.mjs",
+      "tests/pmd-contract.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "docs/procesamiento-temario": {
+    "sha": "316b487cfe6620044d79a4c77e966cb1422344e5",
+    "pr": null,
+    "base": "main",
+    "ancestor": "37cfb00bb07d40fd73cb6dae9368a17e125af3be",
+    "files": 27,
+    "different": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "docs/00-master-prompt.md",
+      "docs/01-project-vision.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/06-issues-and-risks.md",
+      "docs/07-test-and-audit.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/18-development-history.md",
+      "docs/29-frame-ejemplo.md",
+      "docs/30-milestone-20261122.md",
+      "docs/ProcesamientoTemario/01-modelo-y-arquitectura.md",
+      "docs/ProcesamientoTemario/02-metricas-y-generacion.md",
+      "docs/ProcesamientoTemario/03-hoja-de-ruta.md",
+      "docs/ProcesamientoTemario/04-prompt-continuidad.md",
+      "docs/ProcesamientoTemario/05-cierre-20261122.md",
+      "docs/ProcesamientoTemario/AstroXmind-Arquitectura-Maestra.md",
+      "docs/ProcesamientoTemario/AstroXmind-Catalogo-INAP-TAI.md",
+      "docs/ProcesamientoTemario/AstroXmind-Perfiles-Evaluacion-TAI.md",
+      "docs/ProcesamientoTemario/README.md",
+      "docs/ProcesamientoTemario/VinculacionPreguntasRespuesta.md",
+      "docs/README.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/reconcile-state-20261116": {
+    "sha": "9b89526641a3faa014ad74d8585447eb02abcbb1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "6aff07e65b8cbd8e89f56a2f9a39d04f5a0af372",
+    "files": 17,
+    "different": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "docs/00-master-prompt.md",
+      "docs/01-project-vision.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/06-issues-and-risks.md",
+      "docs/07-test-and-audit.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/10-declarative-language-architecture.md",
+      "docs/10-manual-reconstruccion.md",
+      "docs/11-xmind-json-defaults.md",
+      "docs/12-markxmind-compatibility.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/wiki-editing-research-2026-11-18": {
+    "sha": "ee93c66b80af1400698dab0230280fa01930ca45",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d87deba886e1c61a6ce18d915c89e0fb79cc511f",
+    "files": 10,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/25-wiki-editing-proposal.md",
+      "docs/README.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/wiki-editing-roadmap-20261117": {
+    "sha": "f7b3aba4dc4deb544391e538b7684f890373a599",
+    "pr": null,
+    "base": "main",
+    "ancestor": "f3e2259d76ff62c2949b29a01292cd988b4b3e99",
+    "files": 5,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md"
+    ],
+    "kind": "divergente"
+  },
+  "docs/wiki-editor-roadmap": {
+    "sha": "ff1042766d6e5d5591e86faceb760f45238e71bd",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a12154c2e86465b3bded8affa80919c5094312e4",
+    "files": 15,
+    "different": [
+      ".github/workflows/dependency-audit.yml",
+      "AGENTS.md",
+      "README.md",
+      "docs/00-master-prompt.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/09-continuation.md",
+      "docs/25-wiki-editing-proposal.md",
+      "docs/README.md",
+      "scripts/audit_dependencies.py"
+    ],
+    "kind": "divergente"
+  },
+  "feat/canonical-document-reader": {
+    "sha": "7e1d7d88137a1a89bd9748bd33954ac0a22505b2",
+    "pr": null,
+    "base": "main",
+    "ancestor": "603f019011fe47991776a2183f4bbae98a9c292f",
+    "files": 4,
+    "different": [
+      "docs/semantic-source-contract.md"
+    ],
+    "kind": "divergente"
+  },
+  "feat/device-tcl-01": {
+    "sha": "6be897a51de844d305b0798b95e05ee9c5842c1c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "bdc5de8529e3ebb75665c8ff8d776a4a00f461d8",
+    "files": 10,
+    "different": [
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/46-tt065-aceptacion-fisica.md",
+      "tests/component-catalog.test.mjs",
+      "tests/layout-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/eco-rhythm-01": {
+    "sha": "404e37bc8aafbb19d1d743f3d54285d0f881eb14",
+    "pr": null,
+    "base": "main",
+    "ancestor": "fa7c0ecbeab3510457f2a00d508994481683640f",
+    "files": 18,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/09-continuation.md",
+      "examples/astro-component-lab/src/components/eco-reading.mjs",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "scripts/obs-gate.mjs",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/laboratorio-visual-159": {
+    "sha": "2cd4132431fa399e2c1362ff35ff85d4f40a8257",
+    "pr": 186,
+    "base": "main",
+    "ancestor": "986317b01eb9b261f2c684faac5772c46a43404d",
+    "files": 9,
+    "different": [
+      ".github/workflows/laboratorio-159.yml",
+      "docs/observability/evidence/laboratorio-159.json",
+      "prompts/legislacion-treetable/piloto-159/prompt-ciego.md",
+      "prompts/legislacion-treetable/piloto-159/reglas.md",
+      "scripts/laboratorio-159-ciego.mjs",
+      "scripts/laboratorio-159.mjs",
+      "src/examples/tree-table/articulo-159-visual.mdx",
+      "src/pages/laboratorio-159.astro",
+      "tests/laboratorio-159.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/legislative-prompt-catalog": {
+    "sha": "e0267b763a9cc4b176df3e1a1df6e0c52eb31994",
+    "pr": 185,
+    "base": "main",
+    "ancestor": "986317b01eb9b261f2c684faac5772c46a43404d",
+    "files": 9,
+    "different": [
+      "AGENTS.md",
+      "docs/observability/evidence/sem-prompt-catalog.json",
+      "docs/semantic-prompt.md",
+      "prompts/README.md",
+      "prompts/legislacion-treetable/v1/README.md",
+      "prompts/legislacion-treetable/v1/prompt.md",
+      "scripts/semantic-agent.mjs",
+      "src/pages/sem-review.astro",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/page-mode-01": {
+    "sha": "d04b2d0dee1c1e065ed88edf76d5fa0e0acde55a",
+    "pr": null,
+    "base": "main",
+    "ancestor": "29da1d8dc218480b763a2fa7225d977e6080f470",
+    "files": 10,
+    "different": [
+      "docs/09-continuation.md",
+      "examples/astro-component-lab/src/components/TreeTable.astro",
+      "examples/astro-component-lab/src/components/page-mode.mjs",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "src/components/WikiEditor.astro",
+      "src/lib/wiki-editor-mdx.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/sem-agent-interactive": {
+    "sha": "c071afbdde302d161005da2e658939d621d3c831",
+    "pr": 168,
+    "base": "main",
+    "ancestor": "88c0f0aa090de2ab4478a0050ef53c557e45696e",
+    "files": 3,
+    "different": [
+      "src/lib/semantic-agent-ui.mjs",
+      "src/lib/semantic-agent.mjs",
+      "src/pages/sem-review.astro"
+    ],
+    "kind": "divergente"
+  },
+  "feat/sem-det-01": {
+    "sha": "2f37b37f6d2c63451a9e6b71489c689419a44b19",
+    "pr": 169,
+    "base": "main",
+    "ancestor": "2904fde1ebbcec5802937a2518402f8526813484",
+    "files": 18,
+    "different": [
+      "docs/audits/2026-12-09-sem-det-cycle-01.md",
+      "docs/audits/2026-12-09-sem-det-cycle-03.md",
+      "docs/audits/2026-12-09-sem-det-cycle-05.md",
+      "docs/audits/2026-12-09-sem-det-cycle-06.md",
+      "docs/audits/2026-12-09-sem-det-cycle-07.md",
+      "docs/semantic-deterministic.md",
+      "docs/semantic-document-roadmap.md",
+      "package.json",
+      "scripts/semantic-deterministic-audit.mjs",
+      "scripts/semantic-xmind-align.py",
+      "src/lib/semantic-deterministic-metrics.mjs",
+      "src/lib/semantic-deterministic.mjs",
+      "tests/semantic-deterministic-metrics.test.mjs",
+      "tests/semantic-deterministic.test.mjs",
+      "tests/semantic-xmind-align-test.py"
+    ],
+    "kind": "divergente"
+  },
+  "feat/sem-source-01-art76": {
+    "sha": "f296f93507fcf5b416ab6840613f0fe991064cb6",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a1e09a0a022e4f00710adc9254a13b3639e82e07",
+    "files": 7,
+    "different": [
+      "docs/48-formateo-semantico-legislacion.md",
+      "docs/semantic-source-contract.md",
+      "scripts/semantic-canonical-source.mjs",
+      "scripts/semantic-check.mjs",
+      "tests/semantic-persist.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feat/semantic-document-lab": {
+    "sha": "8c2c718aa4b1a333952608cc2ff883ef9512d396",
+    "pr": null,
+    "base": "main",
+    "ancestor": "dec8e5bc1b68e0222b50d4b56c8f65cf9aa0460e",
+    "files": 5,
+    "different": [
+      "docs/semantic-source-contract.md",
+      "package.json"
+    ],
+    "kind": "divergente"
+  },
+  "feat/tt-header-02-art56": {
+    "sha": "e79cb9badd54e00c6360dd1b05ac6574ee609b71",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a78c127d6aa6e44ae5d1587af973bb20e6b1371f",
+    "files": 9,
+    "different": [
+      "navigation-ids.json",
+      "package.json",
+      "scripts/prepare-tt05-core.mjs",
+      "scripts/tt-native-create.mjs",
+      "src/content/docs/fuentes/piloto-articulo-056.mdx",
+      "tests/component-catalog.test.mjs",
+      "tests/tt05-workspace.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ast-003-release-hardening": {
+    "sha": "6edd7a3ce0a4360a399e482bef842e4a1e6f9710",
+    "pr": null,
+    "base": "main",
+    "ancestor": "640747c1b9c49ba3ce7aa75946b2bd7b41da3982",
+    "files": 6,
+    "different": [
+      ".github/workflows/ast-003-lockfile.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml",
+      "docs/03-roadmap.md",
+      "docs/07-test-and-audit.md",
+      "package-lock.json"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ast-012-markdown-regression-tests": {
+    "sha": "51c9b694dd16edc758d9ed39e810330817005039",
+    "pr": 5,
+    "base": "main",
+    "ancestor": "f6fda9f743d038ab7ee08ee0b71ad65c790c34db",
+    "files": 3,
+    "different": [
+      ".github/workflows/wiki-ci.yml",
+      "package.json",
+      "tests/remark-semantic.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ast-017-level-classes": {
+    "sha": "28dd01bf5c30439accdc25dceb89d1079a43eaaf",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7bf4535eed87f379f3a356425ef951868bc717ad",
+    "files": 7,
+    "different": [
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/09-continuation.md",
+      "docs/10-declarative-language-architecture.md",
+      "scripts/remark-semantic.mjs",
+      "src/content/docs/demo-tablas/galeria-remark-directive.md"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ast-020-mdx-source-access": {
+    "sha": "419171462a4b456b651ce669aa72b6eddc53c8cf",
+    "pr": null,
+    "base": "main",
+    "ancestor": "5dd5273c03ed8efd10155420f44a04f8a254d67f",
+    "files": 41,
+    "different": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml",
+      "README.md",
+      "astro.config.mjs",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/09-continuation.md",
+      "docs/10-declarative-language-architecture.md",
+      "examples/astro-component-lab/README.md",
+      "examples/astro-component-lab/src/components/TreeTable.astro",
+      "examples/astro-component-lab/src/pages/index.mdx",
+      "package.json",
+      "src/content/docs/clases-astro.mdx",
+      "src/content/docs/componentes/tree-table.mdx",
+      "src/content/docs/index.mdx",
+      "src/content/docs/laboratorio-componentes.md"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ast-022-bracket-numbering": {
+    "sha": "9eef3047ad863cf8b6c17ea4b35cf8e8c80b44df",
+    "pr": null,
+    "base": "main",
+    "ancestor": "92eb104a0baec17ac1600fc344d95137d772d474",
+    "files": 13,
+    "different": [
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/09-continuation.md",
+      "docs/10-declarative-language-architecture.md",
+      "examples/astro-component-lab/README.md",
+      "examples/astro-component-lab/src/components/TreeTable.astro",
+      "examples/astro-component-lab/src/pages/index.mdx",
+      "src/content/docs/clases-astro.mdx",
+      "src/content/docs/componentes/tree-table.mdx",
+      "src/content/docs/laboratorio-componentes.md"
+    ],
+    "kind": "divergente"
+  },
+  "feature/aurora-flashcards": {
+    "sha": "19095207819cc61f615848a08a84a216460a92b7",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b047f30e909954cc484a43217252ca3dbb74b05f",
+    "files": 6,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/AuroraFlashcards.astro",
+      "src/components/navigation/MarkdownContent.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/aurora-quiz": {
+    "sha": "ef329488588a1b364353cd844949300a8ed857f9",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b1244d3c95023d4b07a7552606e9d100eb136a09",
+    "files": 7,
+    "different": [
+      "docs/09-continuation.md",
+      "navigation-ids.json",
+      "src/components/navigation/AuroraQuiz.astro",
+      "src/components/navigation/MarkdownContent.astro",
+      "src/content/docs/aurora/preguntas-online.md",
+      "src/data/aurora/republica-quiz.json",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/eco-sleep-timer": {
+    "sha": "dfef9647719ac672f3c38fb889d7efe6999ab11e",
+    "pr": null,
+    "base": "main",
+    "ancestor": "6cd86cc2a199faf00c3e369638b3be5330218b91",
+    "files": 4,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/ed03-paneles-v2": {
+    "sha": "27a3c9af57b23f483756572b5b2af79a6ecfe479",
+    "pr": null,
+    "base": "main",
+    "ancestor": "085069bc918aa12c02c2be9634641e22a27f8023",
+    "files": 8,
+    "different": [
+      "AGENTS.md",
+      "docs/37-ed03-v2.md",
+      "docs/README.md",
+      "package.json",
+      "src/lib/editor-v2.mjs",
+      "src/pages/editor-programa-v2.astro",
+      "src/pages/editor-programa.astro",
+      "tests/editor-v2.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/est-01-control-estudio": {
+    "sha": "831be55f1bb1bab7a02ae5cb9db20d9a94e908c3",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a7b71ed0d264aacaa2457d5c4d02893515ff0ba5",
+    "files": 8,
+    "different": [
+      "docs/09-continuation.md",
+      "package.json",
+      "src/lib/oposiciones.mjs",
+      "src/pages/control-estudio.astro"
+    ],
+    "kind": "divergente"
+  },
+  "feature/idx-01-inicializar": {
+    "sha": "c338701429bec8eb5c6d38b837b702c53eb5d046",
+    "pr": 24,
+    "base": "main",
+    "ancestor": "eff928cfac59b3222e5fafd8651b3a15aee395d0",
+    "files": 4,
+    "different": [
+      "docs/09-continuation.md",
+      "src/lib/oposiciones.mjs",
+      "src/pages/laboratorio-indice.astro",
+      "tests/oposiciones.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/maintenance-audit": {
+    "sha": "1fc1bc7eae3a1d595cfd6302873d0697db75c0a1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a12154c2e86465b3bded8affa80919c5094312e4",
+    "files": 5,
+    "different": [
+      ".github/workflows/dependency-audit.yml",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "scripts/audit_dependencies.py"
+    ],
+    "kind": "divergente"
+  },
+  "feature/matrix-02a": {
+    "sha": "6791da04af371c00b97221bb316ca87476024a34",
+    "pr": null,
+    "base": "main",
+    "ancestor": "636a3a5b7e975fcfa82ed3f5aea6c0a287325b86",
+    "files": 9,
+    "different": [
+      "docs/09-continuation.md",
+      "navigation-ids.json",
+      "src/components/Matrix.astro",
+      "src/content/docs/componentes/matrix.mdx",
+      "src/examples/matrix-format-rules.mjs",
+      "src/lib/matrix-view.mjs",
+      "tests/navigation-rendered.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/matrix-02a-regression": {
+    "sha": "2e1182b670d31492a14bb18334a49389f2e5ea4a",
+    "pr": 74,
+    "base": "main",
+    "ancestor": "7c521797def554f234133bfb3ce4e7ff0baa1d7c",
+    "files": 2,
+    "different": [
+      "package.json",
+      "tests/matrix-view.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/mdx-tree-table": {
+    "sha": "47e0acb2da9a380ef2f3a3ebd0b693580d4eb09c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7bf4535eed87f379f3a356425ef951868bc717ad",
+    "files": 23,
+    "different": [
+      "AGENTS.md",
+      "README.md",
+      "astro.config.mjs",
+      "docs/00-master-prompt.md",
+      "docs/01-project-vision.md",
+      "docs/02-architecture.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/10-declarative-language-architecture.md",
+      "docs/adr/ADR-002-native-mdx-tree-table.md",
+      "examples/astro-component-lab/README.md",
+      "examples/astro-component-lab/src/components/TreeTable.astro",
+      "examples/astro-component-lab/src/pages/index.mdx",
+      "package-lock.json",
+      "package.json",
+      "src/content/docs/demo-tablas/tabla-arbol-mdx.mdx",
+      "src/content/docs/laboratorio-componentes.md"
+    ],
+    "kind": "divergente"
+  },
+  "feature/myst-real-parser": {
+    "sha": "a213adeafaf09a2ec5e2565516181897638ec7f1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a891a172931866ca3cdc776e132a69ea21815254",
+    "files": 4,
+    "different": [
+      "package.json",
+      "scripts/render-myst.mjs",
+      "src/content/docs/index.mdx",
+      "src/myst/demo.myst"
+    ],
+    "kind": "divergente"
+  },
+  "feature/pmd-tree-table-preview": {
+    "sha": "24ec1febf0cbe4bc4c953abb6b4b1fb344df1962",
+    "pr": null,
+    "base": "main",
+    "ancestor": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+    "files": 27,
+    "different": [
+      ".github/workflows/ast-003-5-license-evidence.yml",
+      ".github/workflows/ast-003-6-navigation.yml",
+      ".github/workflows/security-upgrade-candidate.yml",
+      ".github/workflows/stable-candidate-acceptance.yml",
+      "LICENSE",
+      "astro.config.mjs",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/05-task-register.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/audits/2026-11-14-ast-003-5-license-review.md",
+      "docs/audits/2026-11-14-ast-003-6-navigation.md",
+      "docs/audits/2026-11-14-pre-merge-final-review.md",
+      "docs/audits/2026-11-15-deep-audit-roadmap.md",
+      "docs/audits/2026-11-15-third-party-license-matrix.md",
+      "docs/audits/ast-003-5-upgrade-candidate.md",
+      "package-lock.json",
+      "package.json",
+      "public/404/index.html",
+      "public/favicon.svg",
+      "scripts/check_navigation.py",
+      "scripts/license_distribution_evidence.py",
+      "scripts/test_check_navigation.py",
+      "src/content/docs/examenes-oficiales/index.md",
+      "src/content/docs/index.mdx",
+      "src/content/docs/practicos-tai/index.md"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-batch-catalog-02": {
+    "sha": "4f955189d52f0bd1039ef8eed92cf0b798879634",
+    "pr": null,
+    "base": "main",
+    "ancestor": "59b0a063bb26ba98acabda4d6587f69883a918bc",
+    "files": 7,
+    "different": [
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "tests/semantic-objects.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-batch-plan-01": {
+    "sha": "e007c1432f0d5b430d0325cf232543a827768eed",
+    "pr": null,
+    "base": "main",
+    "ancestor": "c9d4fc67b313a998fc426a085d7b6b0f5b90aa93",
+    "files": 5,
+    "different": [
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "src/lib/semantic-batch-plan.mjs",
+      "tests/semantic-objects.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-batch-review-01": {
+    "sha": "fd9cf7973c09f087b2e17e8f5935119a6bdd24cd",
+    "pr": null,
+    "base": "main",
+    "ancestor": "36e35ab7fc9656ec6d69b1b10c0a51b7aee18474",
+    "files": 7,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "src/lib/semantic-batch-review.mjs",
+      "src/pages/sem-review.astro",
+      "tests/fixtures/semantic-art70-proposal.json",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-batch-ui-01": {
+    "sha": "6b1b778741690dc406a75a00b1eb90a19bfd82ac",
+    "pr": null,
+    "base": "main",
+    "ancestor": "0daa70211e22edb9be797fab561f871606d04785",
+    "files": 6,
+    "different": [
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "src/pages/sem-batch.astro"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-engine-identity-01": {
+    "sha": "e069b1926e8e0a4af11f2ec5d6a2cfc97a1aad3e",
+    "pr": null,
+    "base": "main",
+    "ancestor": "80f1142f1e0dcc9a1768def802a9f9a56a574b97",
+    "files": 2,
+    "different": [
+      "docs/09-continuation.md",
+      "src/pages/sem-batch.astro"
+    ],
+    "kind": "divergente"
+  },
+  "feature/sem-review-catalog-01": {
+    "sha": "62ca2ab854203135e07bbeecf605942b7cd3399a",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a4abd4ca5d6c1df6a27864d3725ee1ccfe669e8a",
+    "files": 4,
+    "different": [
+      "docs/09-continuation.md",
+      "scripts/semantic-review-sources.mjs",
+      "src/pages/sem-review.astro",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/struct-02-directorio-reversible": {
+    "sha": "31d01f8c22fa83893da764f5e053882012f812d0",
+    "pr": null,
+    "base": "main",
+    "ancestor": "287df27ac272aecfc67f3d431d7535c1f7d7fa4e",
+    "files": 6,
+    "different": [
+      "scripts/struct02/question-pilot.py",
+      "scripts/struct02/struct-markers.mjs",
+      "scripts/struct02/struct-markers.test.mjs",
+      "scripts/struct02/struct-package.py",
+      "scripts/struct02/struct-runner.mjs",
+      "scripts/struct02/struct-topic-package.py"
+    ],
+    "kind": "divergente"
+  },
+  "feature/treetable-descriptive": {
+    "sha": "187aba128d2dc51aba8891f971764e2da805de1f",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7b03ec06ee1537886f72f14e909948c4491871fb",
+    "files": 13,
+    "different": [
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/42-treetable-descriptive.md",
+      "docs/43-astroxmind-style-roadmap.md",
+      "docs/44-astroxmind-style-prompt.md",
+      "docs/README.md",
+      "examples/astro-component-lab/src/catalog/components.json",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "src/lib/reading-sync.mjs",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-1-semantica": {
+    "sha": "ef4cb8ca617c4fdd7bade96ccc8b71f8eba87c86",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7cd1093a0a8d04a9b33b728ff043df08424c3710",
+    "files": 3,
+    "different": [
+      "examples/astro-component-lab/src/catalog/components.json",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-2-geometria": {
+    "sha": "780f9ea94a82479b495f250c45f5715e400eb625",
+    "pr": null,
+    "base": "main",
+    "ancestor": "e165e48da7c22e89e9d711cda5d2c3852460dffb",
+    "files": 5,
+    "different": [
+      "examples/astro-component-lab/src/catalog/components.json",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-3-estudio": {
+    "sha": "f51f4a9b25141025042ea33cf6693384fce4f4ff",
+    "pr": null,
+    "base": "main",
+    "ancestor": "3b634d5a5dc8292dfea476bab01d788f0b300a66",
+    "files": 5,
+    "different": [
+      "examples/astro-component-lab/src/catalog/components.json",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-4-plegado": {
+    "sha": "c92647feda9e053033bf2620e2d22b24886a8b57",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d4f5be60c6be6198019490cc5390de8f596cb70b",
+    "files": 5,
+    "different": [
+      "examples/astro-component-lab/src/catalog/components.json",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-5-inspector": {
+    "sha": "1fd04d11ecc28222f60e4d40417d50b0d72b59d5",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b4278c0a89000f2a399eb07a4ce4020e7207ab8e",
+    "files": 3,
+    "different": [
+      "src/lib/wiki-editor-node-inspector.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-6-validacion": {
+    "sha": "dd105ca6d55deaff632e5957be96ec24448255f5",
+    "pr": null,
+    "base": "main",
+    "ancestor": "f7c2ed32cc8c0a05a8a9e209ddf0cbc93cdb8f93",
+    "files": 2,
+    "different": [
+      "src/content/docs/componentes/tree-table.mdx",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/tt-03-8-dynamic-study": {
+    "sha": "57c90b511253dc600f031f298fc8f647a9da6a1b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "bf23fd70e4fafc35e412cbc4557a780f76d39522",
+    "files": 8,
+    "different": [
+      "examples/astro-component-lab/src/components/TreeTable.astro",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "scripts/reference-validation.mjs",
+      "src/lib/wiki-editor-mdx.mjs",
+      "tests/references.test.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "feature/wiki-editor-github-drafts": {
+    "sha": "aed652d28b3b1620f858476de00b7cd63afe1da4",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d87deba886e1c61a6ce18d915c89e0fb79cc511f",
+    "files": 9,
+    "different": [
+      "docs/03-roadmap.md",
+      "docs/25-wiki-editing-proposal.md",
+      "docs/26-wiki-editor-github.md",
+      "package.json",
+      "server/wiki-editor-github.mjs",
+      "src/components/WikiEditor.astro",
+      "src/lib/wiki-editor-remote.mjs",
+      "src/lib/wiki-editor.mjs",
+      "tests/wiki-editor-github.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/art76-pending-test-fixture": {
+    "sha": "b365e1fb38ed20f7c8a1b5efebf4f901b15fbb68",
+    "pr": null,
+    "base": "main",
+    "ancestor": "515020f0266bf01ee6674d3cc4fd36a4b9e32a1f",
+    "files": 2,
+    "different": [
+      "tests/semantic-persist.test.mjs"
+    ],
+    "kind": "parche reversible"
+  },
+  "fix/aurora-next-visible": {
+    "sha": "b06f09f8014ead0e3e5d70cb00611ef9afd3781a",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b90eb7775b6efd08edb534147c8d4f055a9669c7",
+    "files": 1,
+    "different": [
+      "src/components/navigation/AuroraQuiz.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/aurora-question-scroll": {
+    "sha": "2f50f1e444b423671e0411346636b3ef60e56ef7",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d4452ae79150869936a09dc384874cdb6e62146d",
+    "files": 1,
+    "different": [
+      "src/components/navigation/AuroraQuiz.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/aurora-quiz-section-labels": {
+    "sha": "d3b5c60cff6e87342443ce6c651ec7865e0ca629",
+    "pr": null,
+    "base": "main",
+    "ancestor": "88a719f04167ebde337e14417ad0fe327eff94d4",
+    "files": 1,
+    "different": [
+      "src/components/navigation/AuroraQuiz.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/aurora-test-fragmentos": {
+    "sha": "f822e932c92ba3245a4464c05f930dda5b13dff7",
+    "pr": null,
+    "base": "main",
+    "ancestor": "0afd0c6aecb090e27e6490b5b0ea108164c62f90",
+    "files": 3,
+    "different": [
+      "src/components/navigation/AuroraQuiz.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/dev-context-01": {
+    "sha": "140ab3f3d71e097bda12ac9a64790dad6689ff63",
+    "pr": 139,
+    "base": "main",
+    "ancestor": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+    "files": 12,
+    "different": [
+      "docs/dev-context.md",
+      "docs/dev-preflight.md",
+      "docs/dev-report.md",
+      "docs/observability/evidence/dev-context.json",
+      "docs/observability/evidence/dev-preflight.json",
+      "docs/observability/evidence/dev-report.json",
+      "scripts/dev-context.mjs",
+      "scripts/dev-preflight.mjs",
+      "scripts/dev-report.mjs",
+      "tests/dev-context.test.mjs",
+      "tests/dev-preflight.test.mjs",
+      "tests/dev-report.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-android-media-session": {
+    "sha": "46fbf641e400c322c9a9974ce38a4e24bfd7e18c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "0afd0c6aecb090e27e6490b5b0ea108164c62f90",
+    "files": 1,
+    "different": [
+      "src/components/navigation/ReadingSync.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-ios-loop-start": {
+    "sha": "9965afb7acfd530e4795f2e1142af8e9dd9b65eb",
+    "pr": null,
+    "base": "main",
+    "ancestor": "ebe7bbda267a72fe131a9bccc38c99e57214da9c",
+    "files": 3,
+    "different": [
+      "src/components/navigation/ReadingSync.astro",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-loop-ios-gesture": {
+    "sha": "64b37d003782e91d93ac1875c471529de3e61b0d",
+    "pr": null,
+    "base": "main",
+    "ancestor": "8fc81955cee687516cb4e5d77c192bade92263d9",
+    "files": 3,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-menu-overlay": {
+    "sha": "5c4d17ef129e44294c1ca7ef47f64fb6d302d102",
+    "pr": null,
+    "base": "main",
+    "ancestor": "ef4e46cc01d7ad744c9e0271cc1bc0d68f7f4c7f",
+    "files": 1,
+    "different": [
+      "src/components/navigation/StudyReader.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-page-breaks": {
+    "sha": "fc754c4f30bf363e9323eac1b4a0deb3d8fa4155",
+    "pr": null,
+    "base": "main",
+    "ancestor": "91a7fcce0286dde16cb54e5efb69b047f6611d8b",
+    "files": 8,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/39-lectura-resaltada-piper.md",
+      "public/audio/republica-y-guerra-civil/marcas.json",
+      "public/audio/republica-y-guerra-civil/narracion.mp3",
+      "src/components/navigation/ReadingSync.astro",
+      "src/lib/reading-sync.mjs",
+      "src/lib/study-reader.mjs",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-primary-read": {
+    "sha": "d631e44d6aa68b5066c68c3906922510e59ef9c9",
+    "pr": null,
+    "base": "main",
+    "ancestor": "efc62484b8eb5964d41f0c9a0f2e02f5022e565e",
+    "files": 3,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-restore-document-playback": {
+    "sha": "55aed9cff2668920db50239b861ee9df6c858a47",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d2db0772d910b24ca1aae5207607a47cde88467b",
+    "files": 3,
+    "different": [
+      "src/components/navigation/ReadingSync.astro",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-restore-stable-reader": {
+    "sha": "a77f3e4b18fa41418f64e3cab1cfe10906094fb2",
+    "pr": null,
+    "base": "main",
+    "ancestor": "4b6ffcfe9ca480197e3f3fa64f38c73a3e0aafa2",
+    "files": 5,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/ReadingSync.astro",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-screen-wake-lock": {
+    "sha": "b81bc9d6518ddb6119b8e9eeaf0db76452637313",
+    "pr": null,
+    "base": "main",
+    "ancestor": "4d9fd5e00561bd2b7ff538c16af7c0ad92331d30",
+    "files": 3,
+    "different": [
+      "src/components/navigation/StudyReader.astro",
+      "src/lib/study-reader.mjs",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-section-loop": {
+    "sha": "788206f7ad18a91ccbd763f4fca2650785e67c21",
+    "pr": null,
+    "base": "main",
+    "ancestor": "ee0ebadaf0f4fe0a2b08f54da84e81fb687bf379",
+    "files": 2,
+    "different": [
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-select-complete-section": {
+    "sha": "0a9773d7738907568d37e17ab7b61ec75e86bb80",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d41571ebd37828d50edd3b24d5b159eeddcbcbbd",
+    "files": 1,
+    "different": [
+      "src/components/navigation/StudyReader.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-select-section-continuous": {
+    "sha": "7c9b670cb3933c316c3d645985f13ba2a520ddb1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "53cd8f2d3cbf763e157c6db1d84fae1b0de65da2",
+    "files": 5,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro",
+      "src/content/docs/aurora/republica-y-guerra-civil.md",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-synopsis-touch": {
+    "sha": "515f377af9f2e014f767ed8848eaf3eb138256f9",
+    "pr": null,
+    "base": "main",
+    "ancestor": "5da5a3ef540c2d4480a8f02f97dcf103600dbc5a",
+    "files": 2,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-timer-dock": {
+    "sha": "fcf9c66af94411cd6fe8b0a80c6c7090a3d24081",
+    "pr": null,
+    "base": "main",
+    "ancestor": "34bbfba7f74616650f23533cddeea9f3803ea070",
+    "files": 3,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/StudyReader.astro",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-touch-01": {
+    "sha": "836739013404256d63a0df36a459a6d6bf394842",
+    "pr": null,
+    "base": "main",
+    "ancestor": "feffd29fe8d7c064342ba5f293f5f95ea42d4e9c",
+    "files": 6,
+    "different": [
+      "docs/09-continuation.md",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "tests/component-catalog.test.mjs",
+      "tests/layout-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/eco-voice-numbering": {
+    "sha": "ed92215d4c18c8ecebf4db8c13d31ec515598a48",
+    "pr": null,
+    "base": "main",
+    "ancestor": "ce5d092cb28c036bae13c9506d0ca51407cf17a1",
+    "files": 10,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/39-lectura-resaltada-piper.md",
+      "src/components/navigation/ReadingSync.astro",
+      "src/components/navigation/StudyReader.astro",
+      "src/lib/reading-sync.mjs",
+      "tests/reading-sync.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/mobile-tree-fullscreen-exit": {
+    "sha": "0f04036e0d7856e291791953fd1170583702eda1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "e16d16eecb830983aec89c25829b4787e124e9e8",
+    "files": 2,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table.css"
+    ],
+    "kind": "parche reversible"
+  },
+  "fix/obs-editor-01": {
+    "sha": "d3cd5b2e455b60c63f5ee39ae8b54dba20421810",
+    "pr": null,
+    "base": "main",
+    "ancestor": "78279aa1064edd1d5f0f5d9dd4a238c48803d1c2",
+    "files": 5,
+    "different": [
+      "docs/45-observabilidad.md",
+      "scripts/obs-gate.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/obs-editor-02-publication-state": {
+    "sha": "f6aec9f2781cc12a350d5f522705f5e6208c6cd1",
+    "pr": null,
+    "base": "main",
+    "ancestor": "f4094312703fefdc1d4997050fe9e065e15516bb",
+    "files": 7,
+    "different": [
+      "docs/45-observabilidad.md",
+      "src/components/WikiEditor.astro",
+      "src/lib/wiki-editor-pat.mjs",
+      "src/lib/wiki-editor.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/obs-gate-manual-01": {
+    "sha": "7a6b1894df801a28d89793b058ab5f97a5f56813",
+    "pr": 112,
+    "base": "main",
+    "ancestor": "b69678a4188da7a304b2019433f6ef20a151a4b8",
+    "files": 7,
+    "different": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml",
+      "docs/45-observabilidad.md",
+      "docs/observability/evidence/obs-gate-manual-01.json",
+      "scripts/obs-gate.mjs",
+      "tests/obs-gate.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/obs-light-development": {
+    "sha": "f102455bcc6996d94df882f22234b7ea52b8ceb6",
+    "pr": null,
+    "base": "main",
+    "ancestor": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+    "files": 4,
+    "different": [
+      "AGENTS.md",
+      "package.json",
+      "scripts/obs-gate.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/pmd-editor-01": {
+    "sha": "08e9af30f3b64c92e10b3b4295df8adaba3de71b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "cdb018cb8d97c8131cbc01934ba80b33b75e2cd2",
+    "files": 8,
+    "different": [
+      ".github/workflows/ci.yml",
+      "src/lib/semantic-lab.mjs",
+      "src/pages/sem-lab.astro",
+      "tests/pmd-editor-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/sem-header-clipboard-01": {
+    "sha": "89a7835aca528884b4ea36b034cc90a23ce7f43e",
+    "pr": null,
+    "base": "main",
+    "ancestor": "252947667fdb7f90e0c5a04c15a369a2aaa123f2",
+    "files": 7,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "src/lib/semantic-batch-review.mjs",
+      "src/lib/semantic-lab.mjs",
+      "src/pages/sem-review.astro",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/sem-lab-xmind-preview-style": {
+    "sha": "d05b2bd2a21bd78a53286da710ba33683386dbbd",
+    "pr": null,
+    "base": "main",
+    "ancestor": "860847c6ee2c811e15c0c961b93e6ea6547aafa9",
+    "files": 2,
+    "different": [
+      "src/lib/semantic-lab-xmind.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/sem-prompt-numbered-content": {
+    "sha": "e1ac8d1a18385bfc0a8725aa8057460baad6c281",
+    "pr": 153,
+    "base": "main",
+    "ancestor": "7424a65487e2afb3e0c2d1aca850cb48bf93c257",
+    "files": 4,
+    "different": [
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/09-continuation.md",
+      "src/pages/sem-review.astro"
+    ],
+    "kind": "divergente"
+  },
+  "fix/sem-storage-01": {
+    "sha": "4c2e3d850a731e247d4d5871bd5e5d9bdab0a702",
+    "pr": 138,
+    "base": "main",
+    "ancestor": "a9e77f9ab32eb79ba741d00145e75fc4c2910332",
+    "files": 24,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/audits/2026-12-08-dev-simplification.md",
+      "docs/observability/evidence/sem-storage-atomic.json",
+      "docs/observability/evidence/sem-storage-editor.json",
+      "docs/observability/evidence/sem-storage-pat.json",
+      "docs/observability/evidence/sem-storage-preview.json",
+      "docs/observability/evidence/sem-storage-reference.json",
+      "docs/observability/evidence/sem-storage-resolver.json",
+      "semantic/objects/constitucion-1978/articulo-069-estudio/elaboracion.pmd",
+      "semantic/objects/constitucion-1978/articulo-069-estudio/metadata.json",
+      "semantic/objects/constitucion-1978/articulo-069-estudio/original.md",
+      "semantic/prompts/legislacion-treetable/v1.0.0.md",
+      "src/components/WikiEditor.astro",
+      "src/components/navigation/PageTitle.astro",
+      "src/lib/semantic-editor.mjs",
+      "src/lib/semantic-git-save.mjs",
+      "src/lib/semantic-storage.mjs",
+      "src/lib/wiki-editor-mdx.mjs",
+      "src/lib/wiki-editor-pat.mjs",
+      "tests/semantic-editor-external.test.mjs",
+      "tests/semantic-git-save.test.mjs",
+      "tests/semantic-pat-integration.test.mjs",
+      "tests/semantic-preview-reference.test.mjs",
+      "tests/semantic-storage.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/sem-vis-01": {
+    "sha": "259d447273dca46a465c38dee97e2f7c4267ae2d",
+    "pr": 134,
+    "base": "main",
+    "ancestor": "d534ae526bdd22866d194ccb77eb4d1f432d6e96",
+    "files": 8,
+    "different": [
+      "docs/09-continuation.md",
+      "docs/48-formateo-semantico-legislacion.md",
+      "docs/observability/evidence/sem-vis-01.json",
+      "scripts/obs-gate.mjs",
+      "src/components/WikiEditor.astro",
+      "src/lib/semantic-core.mjs",
+      "src/lib/semantic-editor.mjs",
+      "tests/semantic-objects.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/test-ci-lite-01": {
+    "sha": "806c48a0ad43a8a7ac84e481cdb677a7bac9ab75",
+    "pr": null,
+    "base": "main",
+    "ancestor": "282b19d4426b9e9eceaa19f3b35bc0fe9eb7dff7",
+    "files": 13,
+    "different": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml",
+      "AGENTS.md",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/04-project-status.md",
+      "docs/09-continuation.md",
+      "docs/45-observabilidad.md",
+      "package.json",
+      "scripts/dev-cost.mjs",
+      "scripts/obs-gate.mjs",
+      "scripts/semantic-check.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/tt-mobile-floating-margin": {
+    "sha": "709893b0bd497139f3f4fb7b930bcfdcc19f2536",
+    "pr": null,
+    "base": "main",
+    "ancestor": "31d853df51614bb8e9a42df06423fc6294990050",
+    "files": 1,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table-client.ts"
+    ],
+    "kind": "divergente"
+  },
+  "fix/tt-mobile-toc-boundary": {
+    "sha": "1bf15c68b6ca02f6d91dd61e2c2535ad4dafa33c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "3dcf6c5db0d77716e77f28e6f04865b1bb1b7fa2",
+    "files": 2,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/tt-toolbar-01": {
+    "sha": "6e42f04bd8503aeb81006589693886861620545b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "2506d07a12858afc73c8f9365fe5f7350e68a07e",
+    "files": 5,
+    "different": [
+      ".github/workflows/ci.yml",
+      "examples/astro-component-lab/src/components/tree-table.css"
+    ],
+    "kind": "divergente"
+  },
+  "fix/tt-v14-floating": {
+    "sha": "cfa64f1b56d88d9057c553404dbef3e720ba6f35",
+    "pr": null,
+    "base": "main",
+    "ancestor": "5008159a1c78ffac05020c2e67430f7f9af08bcd",
+    "files": 3,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis-layout-01-pilot-style": {
+    "sha": "b4ef2aba4c29d041589244b68fc05caf2908912d",
+    "pr": null,
+    "base": "main",
+    "ancestor": "9dabcedb56a9e03d5eafeeb7efe4276caf1cb3c7",
+    "files": 7,
+    "different": [
+      "docs/00-master-prompt.md",
+      "docs/09-continuation.md",
+      "examples/astro-component-lab/src/components/tree-table.css",
+      "src/components/navigation/SiteTitle.astro",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis-layout-02": {
+    "sha": "bacc685fdf0a1000f720533d633edc20043cb4c3",
+    "pr": null,
+    "base": "main",
+    "ancestor": "56f766c33363ab89b300b3d916eb0c19a352a1b5",
+    "files": 9,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/09-continuation.md",
+      "navigation-ids.json",
+      "src/components/navigation/SiteTitle.astro",
+      "src/lib/desktop-tree-toggle.mjs",
+      "tests/component-catalog.test.mjs",
+      "tests/layout-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis-layout-03": {
+    "sha": "d329f198f176d1d7e048c1332e8701078f248ee2",
+    "pr": null,
+    "base": "main",
+    "ancestor": "292af6bbf8c00eedcfe0100f0b926f5066e20add",
+    "files": 11,
+    "different": [
+      "docs/09-continuation.md",
+      "examples/astro-component-lab/src/components/tree-table-client.ts",
+      "src/components/navigation/SiteTitle.astro",
+      "tests/component-catalog.test.mjs",
+      "tests/layout-chromium.test.mjs",
+      "tests/navigation-rendered.test.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis02-tt-header": {
+    "sha": "c4d1f7cb8901d1a770acb65a4a27b64f1d1eb872",
+    "pr": 110,
+    "base": "main",
+    "ancestor": "96f12c0127a4dbfdd744542ba497f9a50a553920",
+    "files": 43,
+    "different": [
+      "docs/00-master-prompt.md",
+      "docs/observability/evidence/vis02-tt-header.json",
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "src/components/navigation/Sidebar.astro",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0030-articulo-001.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0040-articulo-002.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0050-articulo-003.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0060-articulo-004.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0070-articulo-005.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0080-articulo-006.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0090-articulo-007.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0100-articulo-008.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0110-articulo-009.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0190-articulo-014.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0210-articulo-015.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0220-articulo-016.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0230-articulo-017.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0240-articulo-018.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0250-articulo-019.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0260-articulo-020.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0270-articulo-021.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0280-articulo-022.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0290-articulo-023.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0300-articulo-024.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0310-articulo-025.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0320-articulo-026.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0330-articulo-027.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0340-articulo-028.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0350-articulo-029.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0370-articulo-030.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0380-articulo-031.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0390-articulo-032.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0400-articulo-033.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0410-articulo-034.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0420-articulo-035.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0430-articulo-036.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0440-articulo-037.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0450-articulo-038.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0470-articulo-039.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0480-articulo-040.mdx",
+      "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+      "src/lib/eco-sidebar.mjs",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis03-2-real-table-title": {
+    "sha": "527d7cf38101e0f488cc129ed14dfed04eafbbd7",
+    "pr": null,
+    "base": "main",
+    "ancestor": "c67d2954d33bd0f4a19da780b54b962402096d0e",
+    "files": 5,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "src/components/navigation/Sidebar.astro",
+      "src/lib/eco-sidebar.mjs",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis03-3-representation-icons": {
+    "sha": "5e11e27b2e6cbc141fa31bf12313fb0a2b9d077b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "d73843b6d1c5826956e28f902669ff127fbeaa82",
+    "files": 6,
+    "different": [
+      "docs/09-continuation.md",
+      "src/components/navigation/Sidebar.astro",
+      "tests/wiki-editor.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "fix/vis03-semantic-titles": {
+    "sha": "8390ba1f2c200e2fc8885426b9662238f1f07f61",
+    "pr": null,
+    "base": "main",
+    "ancestor": "b69678a4188da7a304b2019433f6ef20a151a4b8",
+    "files": 4,
+    "different": [
+      "src/components/navigation/Sidebar.astro",
+      "src/lib/eco-sidebar.mjs",
+      "tests/component-catalog.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "lab/gemini-api-smoke": {
+    "sha": "67c4bf1bcecfe31e82025412f64538a92b0ac53b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7eb71565d2375913fee58dee25ffb97555872077",
+    "files": 3,
+    "different": [
+      ".github/workflows/gemini-api-smoke.yml",
+      ".github/workflows/gemini-art157.yml",
+      "experiments/semantic-lab/gemini-157-45cb318a/request-v2-encrypted.json"
+    ],
+    "kind": "divergente"
+  },
+  "lab/offline-consumer-linux-226817c": {
+    "sha": "b828acbb2ad61cb55f642e7f44320d7ef03cae4b",
+    "pr": null,
+    "base": "main",
+    "ancestor": "226817cd48f75d406ffeb3e3a96401b6db7319d3",
+    "files": 1,
+    "different": [
+      ".github/workflows/offline-consumer-linux.yml"
+    ],
+    "kind": "divergente"
+  },
+  "lab/offline-consumer-windows-226817c": {
+    "sha": "d70466d543ac63cd8132ad49121009165ccd58b9",
+    "pr": null,
+    "base": "main",
+    "ancestor": "226817cd48f75d406ffeb3e3a96401b6db7319d3",
+    "files": 1,
+    "different": [
+      ".github/workflows/offline-consumer-windows.yml"
+    ],
+    "kind": "divergente"
+  },
+  "lab/pmd-ai-2026-12-12": {
+    "sha": "f289d615011abb8427a8ed4fe480185c431e7674",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7eb71565d2375913fee58dee25ffb97555872077",
+    "files": 2,
+    "different": [
+      "experiments/semantic-lab/2026-12-12/checkpoint-01.json",
+      "experiments/semantic-lab/2026-12-12/semantic-prompt-04.md"
+    ],
+    "kind": "divergente"
+  },
+  "lab/sem-doc-lite": {
+    "sha": "4efee646a7af76e6d4607d0879a08be2dc692325",
+    "pr": null,
+    "base": "main",
+    "ancestor": "818d822fe5ac4ec2166a886ed1a756fb4e0fb6a3",
+    "files": 3,
+    "different": [
+      "labs/sem-doc/README.md",
+      "labs/sem-doc/index.html",
+      "labs/sem-doc/test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "ops/stable-00-tag-05570c3": {
+    "sha": "d690251c45c0460ad04794edeb3902ad61d0a431",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7f0b321725f3d5c0db362ab13f2207ee83d3eaa5",
+    "files": 0,
+    "different": [],
+    "kind": "idéntico en rutas"
+  },
+  "research/treetable-ai-01": {
+    "sha": "22350e0745a6ce9f408e075076698eb5bef64bc2",
+    "pr": null,
+    "base": "main",
+    "ancestor": "7b03ec06ee1537886f72f14e909948c4491871fb",
+    "files": 2,
+    "different": [
+      "docs/treetable/04-prompt-generador.md",
+      "docs/treetable/README.md"
+    ],
+    "kind": "divergente"
+  },
+  "test/modelo-suma": {
+    "sha": "f4e4bf730f2149122f4e19107cf53a42b56a81ed",
+    "pr": null,
+    "base": "main",
+    "ancestor": "986317b01eb9b261f2c684faac5772c46a43404d",
+    "files": 1,
+    "different": [
+      ".github/workflows/modelo-suma.yml"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-consumer-01": {
+    "sha": "d3027171f72453248e57224514d67cc7c146b445",
+    "pr": 200,
+    "base": "main",
+    "ancestor": "7eb71565d2375913fee58dee25ffb97555872077",
+    "files": 4,
+    "different": [
+      "docs/pmd-ai-consumer-01.md",
+      "src/lib/semantic-batch-review.mjs",
+      "src/lib/semantic-lab.mjs",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-consumer-02": {
+    "sha": "4ecb3977d7d3b76e74193f9fdb830f8ff5ac50ab",
+    "pr": 201,
+    "base": "test/pmd-ai-consumer-01",
+    "ancestor": "d3027171f72453248e57224514d67cc7c146b445",
+    "files": 4,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-consumer-02.md",
+      "experiments/pmd-ai-consumer-02/art13-frozen.json",
+      "tests/pmd-ai-consumer-02.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-consumer-03": {
+    "sha": "a5ce85a803a3b06c054cd14ce13b9be85601f788",
+    "pr": 202,
+    "base": "test/pmd-ai-consumer-02",
+    "ancestor": "4ecb3977d7d3b76e74193f9fdb830f8ff5ac50ab",
+    "files": 4,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-consumer-03.md",
+      "experiments/pmd-ai-consumer-03/bridge.mjs",
+      "tests/pmd-ai-consumer-03.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-consumer-04": {
+    "sha": "8d0db6e34e21aea5e47c98f715b7e6d5781d4587",
+    "pr": 203,
+    "base": "test/pmd-ai-consumer-03",
+    "ancestor": "a5ce85a803a3b06c054cd14ce13b9be85601f788",
+    "files": 4,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-consumer-04.md",
+      "experiments/pmd-ai-consumer-04/native-bridge.mjs",
+      "tests/pmd-ai-consumer-04.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-diff-117": {
+    "sha": "b5ab7398b1b3aad0bc60851e69b2855b6ced021a",
+    "pr": null,
+    "base": "main",
+    "ancestor": "5db056ed0fc14b9454604d017d798a3373f0a78f",
+    "files": 1,
+    "different": [
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-diff-117-fixes": {
+    "sha": "01450db23cc5478382ccf1cdd10999b0d413c78a",
+    "pr": null,
+    "base": "main",
+    "ancestor": "5db056ed0fc14b9454604d017d798a3373f0a78f",
+    "files": 3,
+    "different": [
+      "examples/astro-component-lab/src/components/tree-table-model.ts",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-num-literal-01": {
+    "sha": "48f4301d1ec2e5513f94e85621ac637f51e16201",
+    "pr": 204,
+    "base": "test/pmd-ai-consumer-04",
+    "ancestor": "8d0db6e34e21aea5e47c98f715b7e6d5781d4587",
+    "files": 4,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-num-literal-01.md",
+      "experiments/pmd-ai-num-literal-01/patch-temporary-core.mjs",
+      "tests/pmd-ai-num-literal-01.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-num-literal-03": {
+    "sha": "e80c78070e18ce9c1955d63a2f1141299d9da578",
+    "pr": 205,
+    "base": "test/pmd-ai-num-literal-01",
+    "ancestor": "48f4301d1ec2e5513f94e85621ac637f51e16201",
+    "files": 3,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-num-literal-03.md",
+      "tests/pmd-ai-num-literal-03.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-num-literal-04": {
+    "sha": "26e86a2a9eb22a6f21809818adbd9d18a206cd2e",
+    "pr": 206,
+    "base": "test/pmd-ai-num-literal-03",
+    "ancestor": "e80c78070e18ce9c1955d63a2f1141299d9da578",
+    "files": 3,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-num-literal-04.md",
+      "tests/pmd-ai-num-literal-04-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/pmd-ai-num-literal-05": {
+    "sha": "b6e8bdda7a679ccae96b050835fd26629a61f1f6",
+    "pr": 207,
+    "base": "test/pmd-ai-num-literal-04",
+    "ancestor": "26e86a2a9eb22a6f21809818adbd9d18a206cd2e",
+    "files": 3,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/pmd-ai-num-literal-05.md",
+      "tests/pmd-ai-num-literal-04-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/sem-lab-13b2": {
+    "sha": "265e4053353a2cd3313e3fc202cf47d0794b55d2",
+    "pr": 195,
+    "base": "test/tt-root-01b",
+    "ancestor": "7aca0601838e428e0fd769f610c6dd9fc071384b",
+    "files": 1,
+    "different": [
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/tt-align-vertical-01": {
+    "sha": "6e4e9ee95c717ea4934b10f3b023c621c9e8d02c",
+    "pr": null,
+    "base": "main",
+    "ancestor": "90e91d95bb30f0e42403739256299c1fd82694a2",
+    "files": 3,
+    "different": [
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/tt-root-01b": {
+    "sha": "7aca0601838e428e0fd769f610c6dd9fc071384b",
+    "pr": 194,
+    "base": "main",
+    "ancestor": "90e91d95bb30f0e42403739256299c1fd82694a2",
+    "files": 4,
+    "different": [
+      "docs/tt-root-01-contract.md",
+      "src/lib/semantic-batch-review.mjs",
+      "src/lib/semantic-lab.mjs",
+      "tests/semantic-lab.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "test/xm-native-presentation-01": {
+    "sha": "8bc4a3d1f55cc3e476e49f8f021b1c15030600bf",
+    "pr": 208,
+    "base": "test/pmd-ai-num-literal-05",
+    "ancestor": "b6e8bdda7a679ccae96b050835fd26629a61f1f6",
+    "files": 4,
+    "different": [
+      ".github/workflows/ci.yml",
+      "docs/xm-native-presentation-01.md",
+      "experiments/xm-native-presentation-01/variants.mjs",
+      "tests/pmd-ai-num-literal-04-chromium.test.mjs"
+    ],
+    "kind": "divergente"
+  }
+}

@@ -1,95 +1,48 @@
-# AstroXmind
+# Archivo de ramas de AstroXmind · 15 de diciembre de 2026
 
-[Hoja de ruta](docs/ROADMAP.md) · [Continuidad](docs/09-continuation.md) · [Laboratorio de fase 1](experiments/phase1/README.md) · [Desarrollo local](#desarrollo-local)
+Sólo para recuperación. No fusionar esta rama en main. El árbol de este archivo contiene el inventario. Sus padres conservan las revisiones originales sin aplicar los cambios al sitio.
 
-Los cortes fechados recogen decisiones y pruebas de su momento. Las prioridades y tareas abiertas se mantienen en la hoja de ruta.
+[Inventario](ramas.json) · [Nombre y revisión](refs.tsv) · [Base estable](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/eaac3b0f66474b1a0bfbfaeef62e40a76902f02f)
 
-## Corte histórico TT-05 · 06-12-2026
+En un clon con historial completo, ejecutar `git fetch origin backup/archivo-2026-12-15` y `git worktree add --detach ../rescate SHA`, sustituyendo SHA por el valor de refs.tsv. Para recuperar una rama, comprobar que el nombre está libre y crearla desde ese commit sin forzar. En las cadenas de PR restaurar primero las bases. La conversación de cada PR se conserva en GitHub. Revisar los workflows antes de enviar cambios.
 
-**TT-05 · Plegado por celda — ACEPTADO (06-12-2026).** Pablo confirma en la wiki publicada el anclaje y los cinco grupos: originales (3), editoriales (4), mixto (4), largo (20), sin numeración (0); quedan visibles las observaciones sin número y no hay botón en el grupo sin números. Replegado estable. Base funcional `a323e79c8ffcff824cb229ad1f72979b4853a836`: [CI #700](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182695), [Build #733](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182693), [Pages #550](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/47655182717) correctos; 333/333, cero fallos. [Banco publicado](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/#tt05-banco-plegado). La prueba móvil espera la alerta real de solapamiento con límite de 2 s, sin eliminar la aserción.
+Las 142 entradas incluyen 137 con diferencias, 3 con las rutas tocadas idénticas a main y 2 cuyo parche se puede invertir sobre main. Una diferencia puede corresponder a trabajo pendiente, a una edición posterior o a una alternativa descartada. La prueba de parche no garantiza equivalencia funcional. Cada delta usa el ancestro común con la base indicada. Para las PR encadenadas se compara solo el eslabón propio.
 
-**Contrato de plegado:** en `foldMode=numbered` se pliega todo hijo con celda propia de numeración, sin importar procedencia ni formato; los hijos sin celda quedan visibles. No modificar plegado explícito de rama ni perfil clásico. La procedencia solo determina estilo y lectura: original negro negrita sobre transparente y legible; editorial blanco sobre negro y no legible. **TT-05 general sigue abierto:** siguiente, normalizar entrada/salida XMind: aceptar contadores automáticos nativos de entrada y materializar sus valores, formato y jerarquía; exportar ambas procedencias como celdas físicas editables, sin numeración automática de salida ni metadatos adicionales de procedencia; recuperar tipo por estilo en reimportación. Comprobar formatos alternativos y archivo guardado en Desktop, identidad, texto, estilos, recursos y jerarquía. No certificar esta normalización hasta pruebas reales; no repetir la aceptación de plegado. TT-06 lectura real después del cierre y autorización; OBS-GATE transversal, telemetría remota aplazada.
+## Propuestas conservadas
 
-Los apartados anteriores se conservan como historial cuando discrepan de este corte.
+Revisar de forma aislada las pruebas de #5 y #74, la persistencia de #138 y el contrato [HYBRID-EDIT-01](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/79bb04eeebd0dd4ac872c7c5205847d42edf3a4f/docs/hybrid-edit-01.md) de #196 cuando se retome ese objetivo. La reserva de PMD-AI sigue cerrada. La presencia de una propuesta aquí no acredita aceptación ni autoriza reactivar servicios o publicar.
 
-## Estado histórico · 05-12-2026
-
-[Auditoría consolidada](docs/audits/2026-12-05-state-handoff.md) · [Hoja de ruta](docs/03-roadmap.md) · [Reanudación](docs/09-continuation.md). TreeTable TT-MOBILE-01 y TT-03.7 aceptadas; TT-03.8/04 en aceptación, TT-05 después. Los bloques de prioridad anteriores son históricos.
-
-## Dirección histórica · TS-CORE · 02-12-2026
-
-El usuario establece ocho fases en este orden: TS-CORE-01 conocimiento XMind, 02 reparación CI TypeScript, 03 inventario reutilizable AstroXmind, 04 parser PMD Python, 05 separación CLI/núcleo, 06 códec nativo, 07 conformidad, 08 integración progresiva. [Hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/ts-core-roadmap.md) y [laboratorio transferido](https://github.com/PabloGonzalezRuiz/xmind-md-ts/tree/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/research/xmind). Siete documentos copiados con igualdad de contenido y blob SHA verificada. TypeScript motor preferente; Python referencia; AstroXmind consumidor. G0.1–G0.3 conservados; G0.4–G0.7 se integran en TS-CORE-03/06, sin darlos por cerrados. Siguiente TS-CORE-02 tras sincronización documental. Mantener TreeTable, editores, navegación, identidades, catálogo y persistencia; programa aceptado solo lectura; TEM-RAW-01 aplazado. Este orden prevalece sobre prioridades históricas incompatibles. No modificar código ni datos privados en TS-CORE-01.
-
-
-## Cierre de jornada 01-12-2026 · Reanudar 02-12-2026
-
-[Auditoría de estado y plan de mañana](docs/audits/2026-12-01-end-of-day.md). Base auditada `a0a1942`: CI, Wiki Build y Pages completados con éxito según Actions; no se repitió compilación local ni aceptación visual. H-XMIND-01 cerrado documentalmente; Matrix y conversor pendientes de implementación. Primera tarea mañana: G0, inventariar código, ramas, versiones, pruebas y contratos de xmind-md, xmind-md-ts y AstroXmind; definir responsabilidades y plan de reutilización antes de MATRIX-01. No iniciar importaciones privadas ni reactivar TEM-RAW-01. Revisar estado de Actions del nuevo HEAD al reanudar. Las prioridades inferiores son históricas cuando discrepan.
-
-
-## Continuidad histórica · 01-12-2026 · XM-COPY-01
-
-Investigación nativa básica documentada; auditoría final 3.2.1–3.2.7 completada. [Hito H-XMIND-01](docs/audits/2026-12-01-h-xmind-01.md): cierre documental de la investigación básica; siguiente G0 antes de implementar MATRIX-01. Consultar [laboratorio](docs/xmind-native-research.md), [catálogo JSON](docs/xmind-json-property-catalog.md), [identidad](docs/xmind-copy-identity-contract.md), [requisitos](docs/xmind-pmd-converter-requirements.md) y [riesgos](docs/xmind-research-limitations.md). Son contratos propuestos y evidencia empírica, no implementación certificada.
-
-Orden histórico: cerrar auditoría documental, G0 (contrastar PMD y repositorios conversores, inventario de empaquetado y seguridad), MATRIX-01/G1 (códec y fixtures sintéticos), MATRIX-02/G2 (renderizador y aceptación visual), MATRIX-03/G3 (round-trip y guardado Desktop), G4 (ampliación a documento completo según alcance), G5 (motor de reglas/procedimientos e integración controlada). Primer caso visual: 92.Reglas de formato. Mantener TreeTable sin regresiones. No escribir catálogo aceptado ni publicar originales privados. TEM-RAW-01 queda aplazado, no eliminado. Este orden prevalece sobre todas las prioridades históricas inferiores; conservar su evidencia. No declarar CI, Pages, build o reversibilidad comprobados por cambios documentales.
-
-
-**Investigación técnica reutilizable:** [Laboratorio de interoperabilidad XMind](docs/xmind-native-research.md) — experimentos, resultados, reproducción y pruebas pendientes.
-
-## Auditoría histórica · H-ASTRO-01 · 30-11-2026
-
-Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.
-
-NAV-01–08 publicados según registros; CTX-01–05 y ED-01–04C integrados, ED-05 con aceptación editorial registrada y simulación sintética; CALL-05 programa TAI 2025 LIBRE aceptado (202 nodos editoriales + raíz técnica, 192 IDs oficiales, 37 fragmentos según continuidad), revisión documental/CPS pendiente. Catálogo con plantilla v6, vista plana y plegable; falta aceptación privada integrada. Aurora H-AURORA-01 cerrada por aceptación del usuario, mantenimiento únicamente; #63 restaura lector, #64 selección en dos pasos, #65 corrige arranque de bucle, #67 test con citas. No certificar validaciones móviles ni integración IA externa. No extraer componentes todavía.
-
-Orden histórico: (0) QA-BASE: confirmar CI/Build/Pages del SHA, ejecutar check/build y diagnosticar reconstrucciones; (1) IDX-01/UX-CONTEXTO-01: aceptación privada de catálogo y operaciones reversibles; (2) CALL-05 restante: fuentes/CPS; (3) TEM-01/02: corpus y conversión trazable; (4) PISTAS-01 y EXAM-01; (5) LINK-01; (6) TEST-01, evaluar reutilización de test Aurora sin modificarlo; (7) COVER-01, aceptación integral TAI 2025; (8) PROG-03, segunda convocatoria; (9) backlog autorizado, incluida evaluación de Eco/tarjetas; (10) DIST-01/02 al final. REUSE-01 transversal. No importar datos ni avanzar sin puertas de aceptación.
-
-Evidencia de esta auditoría: historial de commits, documentación de continuidad, package.json y búsqueda de incidencias/PR abiertos (sin resultados). Consultas de estados y ejecuciones para ad2d846 no devolvieron resultados; no equivale a CI verde ni fallo. No se ejecutó build, no se comprobó Pages ni almacén privado en esta sesión. No modificar código ni datos privados en el cierre documental.
-
-## H-AURORA-01 · Cierre de fase (30-11-2026)
-
-Fase Aurora aceptada por el usuario y congelada funcionalmente. Base de código: [`ad2d846`](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67. No introducir nuevas funcionalidades ni refactorizar Aurora en este cierre. [Acta y criterios de reutilización](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-hito-aurora.md). La hoja de ruta general de AstroXmind conserva sus prioridades; la extracción de componentes Aurora queda aplazada hasta autorización expresa.
-
-**Hito de continuidad H-TEM-01 (23-11-2026; reanudar 24-11):** base funcional `0758632`, CI/Build/Pages correctos y 123 pruebas principales locales; dos integraciones adicionales de reconstrucción fallan en el entorno temporal, pendiente diagnóstico. El expediente 2025 libre sigue en REVISION, con año/modalidad explícitos y CPS separado. Próximo trabajo PROG-01: definir esquema canónico del programa desglosado (YAML), conceptos permanentes, ocurrencias versionadas y asociaciones múltiples; Markdown anidado como vista editable. Después PROG-02, CALL-05 y PROG-03; no reiniciar ni importar datos hasta validar. Las prioridades anteriores son históricas. [Auditoría y criterios de aceptación](docs/audits/2026-11-23-hito-temario.md).
-
-Wiki técnica Astro/Starlight/MDX con TreeTable y navegación documental por identidad estable. Base funcional auditada: `da19c5ba05c5ab2fd12353c3f86e22c49fedd78e` (19-11-2026).
-
-- [Wiki](https://pablogonzalezruiz.github.io/AstroXmind/)
-- [Navegación y demostración](https://pablogonzalezruiz.github.io/AstroXmind/navegacion/)
-- [Serie de artículos](https://pablogonzalezruiz.github.io/AstroXmind/pruebas-jerarquia/serie/)
-- [TreeTable](https://pablogonzalezruiz.github.io/AstroXmind/componentes/tree-table/)
-- [Guía Astro](https://pablogonzalezruiz.github.io/AstroXmind/clases-astro/)
-- [Laboratorio](https://pablogonzalezruiz.github.io/AstroXmind/laboratorio-componentes/)
-
-Once páginas técnicas/de prueba, catorce referencias y demostraciones Resultado/Código. No se publica temario ni normativa. Migas arriba, árbol lateral y DocumentNavigator al pie; los artículos pueden compartir carpeta y pertenecer a distintas profundidades lógicas. Una rama se mueve cambiando su parent.
-
-TreeTable soporta clases por nivel/nodo, numeración/tiered heredables, start local, plegado/folded, IDs locales y fullscreen centrado con scroll. NAV-01 a NAV-08 publicados. Editor MD/MDX con guardado GitHub, sincronización, TreeTable inline y teclado disponibles.
-
-## Documentación completa
-
-| Tema | Entrada |
-|---|---|
-| Índice y orden de lectura | [docs/README.md](docs/README.md) |
-| Arquitectura y módulos | [Arquitectura completa](docs/02-architecture.md) |
-| Instalar/reconstruir desde cero | [Manual de instalación limpia](docs/10-manual-reconstruccion.md) |
-| Todo lo hecho desde el proyecto vacío | [Historia](docs/18-development-history.md) y [222 commits](docs/history/commits-through-2cdba36.md) |
-| Estado, tareas y prioridades | [Estado](docs/04-project-status.md), [tareas](docs/05-task-register.md), [hoja de ruta](docs/03-roadmap.md) |
-| Reanudar el trabajo | [Prompt maestro](docs/00-master-prompt.md) y [continuidad](docs/09-continuation.md) |
-| Pruebas, CI/CD y recuperación | [Operación](docs/19-operations-and-verification.md) |
-
-**Prioridad histórica (23-11-2026):** gestión documental privada, según [continuidad](docs/09-continuation.md) y [hoja de ruta](docs/03-roadmap.md). Menú autorizado por GitHub, alta por nombre y por año, y asistente de 2025 hasta F00 (registro del original PDF, metadatos, renombrado y enlace protegido). Parar para aceptación antes de continuar. No exponer contenido privado ni credenciales. Las prioridades anteriores quedan aplazadas.
-
-## Desarrollo local
-
-Usar Node.js 22 como CI. Desde un checkout del SHA deseado:
-
-```sh
-npm ci --no-audit --no-fund
-npm run check
-npm run build
-npm run test:references:rebuild
-npm run dev
-```
-
-Abrir la URL anunciada por Astro con /AstroXmind/. El laboratorio es otro paquete con lockfile propio; prepararlo después de la raíz según el manual. Su check de TypeScript aún puede alcanzar archivos raíz, limitación documentada. La wiki importa la única implementación TreeTable de examples/astro-component-lab. StackBlitz es una copia sin sincronización automática con GitHub.
-
-La [auditoría histórica](docs/audits/2026-11-22-project-audit.md) concilia estado y prioridades. Summary/Boundary aplazados; la distribución de biblioteca es el último hito. GitHub/historial y la wiki actual son públicos. Las auditorías históricas se conservan.
+| PR | Rama | Base | Propuesta |
+|---|---|---|---|
+| [#4](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/4) | [docs/architecture-locations-20261115](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/813456e715985c57be75e74e49c12ef38039627f) | main | Documentar ubicaciones, wiki operativa y diagrama de AstroXmind |
+| [#5](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/5) | [feature/ast-012-markdown-regression-tests](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/51c9b694dd16edc758d9ed39e810330817005039) | main | AST-012 · Pruebas de regresión del lenguaje Markdown/XMind |
+| [#10](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/10) | [docs/ast-035-astro-editing-survey](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/40f2fdb6192d4e0021dbd3f7e2c8fab5f5d13cd0) | main | docs: document Astro wiki editing patterns |
+| [#11](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/11) | [docs/estudio-tai](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/0bd92171e1bda8b27ae962d5d456c213313e77e3) | main | EST-H01 · Gestor de convocatorias y metadatos |
+| [#24](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/24) | [feature/idx-01-inicializar](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/c338701429bec8eb5c6d38b837b702c53eb5d046) | main | IDX-01: inicialización controlada del catálogo vacío |
+| [#74](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/74) | [feature/matrix-02a-regression](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/2e1182b670d31492a14bb18334a49389f2e5ea4a) | main | MATRIX-02A: pruebas de regresión dedicadas |
+| [#109](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/109) | [docs/chain-01-continuation](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/6b4f2e2ccadcc9a6fec1275bb87fa68bae1f7820) | main | docs: CHAIN-01 protocolo encadenado y bloqueo CI |
+| [#110](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/110) | [fix/vis02-tt-header](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/c4d1f7cb8901d1a770acb65a4a27b64f1d1eb872) | main | fix: VIS-02 contextual width and TT-HEADER-01 article 55 |
+| [#112](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/112) | [fix/obs-gate-manual-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/7a6b1894df801a28d89793b058ab5f97a5f56813) | main | fix: OBS-GATE-MANUAL-01 event-aware validation base |
+| [#134](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/134) | [fix/sem-vis-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/259d447273dca46a465c38dee97e2f7c4267ae2d) | main | SEM-VIS-01 — transformación directa y estructura Art56 |
+| [#138](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/138) | [fix/sem-storage-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/4c2e3d850a731e247d4d5871bd5e5d9bdab0a702) | main | SEM-STORAGE-01 — Persistencia semántica separada |
+| [#139](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/139) | [fix/dev-context-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/140ab3f3d71e097bda12ac9a64790dad6689ff63) | main | DEV-CONTEXT-01 — Contexto operativo compacto |
+| [#140](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/140) | [docs/audit-20261208-operational](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/110f2f9d553b9dc0ba5efe4f25965914e3ad7bd4) | main | Auditoría integral — checkpoint operativo y curso de acción |
+| [#153](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/153) | [fix/sem-prompt-numbered-content](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/e1ac8d1a18385bfc0a8725aa8057460baad6c281) | main | SEM-PROMPT-NODE-01: prohibit empty numbered PMD nodes |
+| [#168](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/168) | [feat/sem-agent-interactive](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/c071afbdde302d161005da2e658939d621d3c831) | main | SEM-AGENT-02 interactive GitHub Models generation |
+| [#169](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/169) | [feat/sem-det-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/2f37b37f6d2c63451a9e6b71489c689419a44b19) | main | SEM-DET-01: deterministic PMD baseline and corpus audit |
+| [#172](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/172) | [docs/leg-approval-01d-checkpoint](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/a2d0979d58b7626b130b71bc7fc4dad8ac1f31a0) | main | Documentar el punto de arranque de LEG-APPROVAL-01D |
+| [#185](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/185) | [feat/legislative-prompt-catalog](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/e0267b763a9cc4b176df3e1a1df6e0c52eb31994) | main | Versionar el prompt legislativo de TreeTable |
+| [#186](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/186) | [feat/laboratorio-visual-159](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/2cd4132431fa399e2c1362ff35ff85d4f40a8257) | main | Laboratorio visual aislado del artículo 159 |
+| [#189](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/189) | [docs/pmd-ai-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/10f3aa499e7602effd293b11d76ddbe67a4a428a) | main | PMD-AI-01: provider-neutral generation and evaluation protocol |
+| [#194](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/194) | [test/tt-root-01b](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/7aca0601838e428e0fd769f610c6dd9fc071384b) | main | TT-ROOT-01B — laboratorio de raíz única (NO FUSIONAR) |
+| [#195](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/195) | [test/sem-lab-13b2](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/265e4053353a2cd3313e3fc202cf47d0794b55d2) | test/tt-root-01b | SEM-LAB-13B.2 — contraste A/B (NO FUSIONAR) |
+| [#196](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/196) | [docs/hybrid-edit-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/79bb04eeebd0dd4ac872c7c5205847d42edf3a4f) | main | docs: HYBRID-EDIT-01 objetivo permanente posterior a PMD-AI |
+| [#200](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/200) | [test/pmd-ai-consumer-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/d3027171f72453248e57224514d67cc7c146b445) | main | PMD-AI-CONSUMER-01 — root profile compatibility (NO FUSIONAR) |
+| [#201](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/201) | [test/pmd-ai-consumer-02](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/4ecb3977d7d3b76e74193f9fdb830f8ff5ac50ab) | test/pmd-ai-consumer-01 | PMD-AI-CONSUMER-02 — pinned convergent API differential (NO FUSIONAR) |
+| [#202](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/202) | [test/pmd-ai-consumer-03](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/a5ce85a803a3b06c054cd14ce13b9be85601f788) | test/pmd-ai-consumer-02 | PMD-AI-CONSUMER-03 — reversible bridge experiment (NO FUSIONAR) |
+| [#203](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/203) | [test/pmd-ai-consumer-04](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/8d0db6e34e21aea5e47c98f715b7e6d5781d4587) | test/pmd-ai-consumer-03 | PMD-AI-CONSUMER-04 — native archive transport (NO FUSIONAR) |
+| [#204](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/204) | [test/pmd-ai-num-literal-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/48f4301d1ec2e5513f94e85621ac637f51e16201) | test/pmd-ai-consumer-04 | PMD-AI-NUM-LITERAL-01 — isolated original numeric titles (NO FUSIONAR) |
+| [#205](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/205) | [test/pmd-ai-num-literal-03](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/e80c78070e18ce9c1955d63a2f1141299d9da578) | test/pmd-ai-num-literal-01 | PMD-AI-NUM-LITERAL-03 — upstream 0.2.0 integration (NO FUSIONAR) |
+| [#206](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/206) | [test/pmd-ai-num-literal-04](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/26e86a2a9eb22a6f21809818adbd9d18a206cd2e) | test/pmd-ai-num-literal-03 | PMD-AI-NUM-LITERAL-04 — real Chromium integration (NO FUSIONAR) |
+| [#207](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/207) | [test/pmd-ai-num-literal-05](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/b6e8bdda7a679ccae96b050835fd26629a61f1f6) | test/pmd-ai-num-literal-04 | PMD-AI-NUM-LITERAL-05 — physical candidate Art40 archive (NO FUSIONAR) |
+| [#208](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/208) | [test/xm-native-presentation-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/8bc4a3d1f55cc3e476e49f8f021b1c15030600bf) | test/pmd-ai-num-literal-05 | XM-NATIVE presentation — metadata, style, literal (NO FUSIONAR) |
