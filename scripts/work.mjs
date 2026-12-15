@@ -64,7 +64,14 @@ function docs(){
   console.log('Documentación, índice e históricos OK');
 }
 
-function main(command){
+function explicitBase(args){
+  if(args.length!==2||args[0]!=='--base')throw Error('Usar --base <commit>');
+  const base=git('rev-parse','--verify','--end-of-options',args[1]+'^{commit}');
+  git('merge-base','--is-ancestor',base,'HEAD');
+  return base;
+}
+
+function main(command,args){
   if(command==='docs')return docs();
   if(command==='ci'){
     let mode='FULL';
@@ -75,9 +82,12 @@ function main(command){
   }
   let files=[],base=null;
   try{
-    base=git('merge-base','HEAD','origin/main');
+    base=args.length===0 ? git('merge-base','HEAD','origin/main') : explicitBase(args);
     files=changed(base);
-  }catch{base=null;}
+  }catch(error){
+    if(args.length)throw error;
+    base=null;
+  }
   const result=plan(files);
   if(command==='status'){
     const index=json('docs/work-context.json');
@@ -95,4 +105,4 @@ function main(command){
     if(run.status!==0)process.exit(run.status??1);
   }
 }
-if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2]);
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2],process.argv.slice(3));
