@@ -93,9 +93,9 @@ jobs:
         if: steps.scope.outputs.docs != 'true'
         id: build
         run: npm run build
-      - name: XMind 01G laboratory and source recovery
+      - name: XMind 01G and 01H laboratory and source recovery
         if: steps.scope.outputs.docs != 'true' && github.event_name == 'pull_request' && github.head_ref == 'lab/work-fase-01'
-        run: node --test experiments/phase1/calibration/modern.test.mjs experiments/phase1/calibration/source-recovery.test.mjs
+        run: node --test experiments/phase1/calibration/modern.test.mjs experiments/phase1/calibration/windows.test.mjs experiments/phase1/calibration/source-recovery.test.mjs
       - name: Chromium responsive geometry
         if: github.event_name == 'workflow_dispatch'
         run: |

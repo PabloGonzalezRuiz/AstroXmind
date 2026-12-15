@@ -29,7 +29,10 @@ function json(bytes){
  return value;
 }
 
-export function inspect(core,bytes){
+export const inspect=(core,bytes)=>parseDocument(core,bytes,false);
+// Diagnostic only. Never use to restore a source or accept a document.
+export const inspectCopies=(core,bytes)=>parseDocument(core,bytes,true);
+function parseDocument(core,bytes,allowCopies){
  const files=diagnosticInventory(bytes);
  const doc=core.readNativeXMind(bytes);
  const entries=Object.fromEntries(doc.entries.map(e=>[e.name,e.readBytes()]));
@@ -53,7 +56,7 @@ export function inspect(core,bytes){
     requireValid(count===0 || (count===1 && tag && typeof tag==='object'));
    }
    if(tag!==undefined){
-    requireValid([tag.tableId,tag.knowledgeId,tag.appearanceId].every(id)&&!instances.has(tag.appearanceId));
+    requireValid([tag.tableId,tag.knowledgeId,tag.appearanceId].every(id)&&(allowCopies||!instances.has(tag.appearanceId)));
     instances.add(tag.appearanceId);
    }
    nodes.set(n.id,{n,parent,kind,index,sheet:s.id,tag});

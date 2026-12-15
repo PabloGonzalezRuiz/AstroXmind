@@ -1,3 +1,5 @@
+**[WORK-FASE-01H · 15-12-2026](../experiments/phase1/reserve/work-01h.md)** · W0–W3 contrastados. DL experimental y propuestas de copia verificadas. 01I pendiente de comprobar alineación nativa en Windows y después aceptación final TCL. Reserva cerrada. Lo siguiente es histórico.
+
 **[WORK-FASE-01G · 15-12-2026](../experiments/phase1/reserve/work-01g.md)** · Laboratorio aislado. Windows primero, TCL al final. Próximo paso 01H, evaluar devoluciones sin sobrescribir. Reserva cerrada. Lo siguiente es histórico.
 
 **[WORK-FASE-01F · 15-12-2026](../experiments/phase1/reserve/work-01f.md)** · 32/32 locales. Reempaquetado distinguible por inventario en laboratorio. Siguiente propuesta 01G, validar guardado y edición en TCL. Reserva cerrada.
