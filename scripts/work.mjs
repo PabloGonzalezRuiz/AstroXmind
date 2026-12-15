@@ -53,7 +53,7 @@ function docs(){
   for(const item of required){
     const [f,term]=item.split('#');
     if(!lstatSync(f).isFile()||term&&!read(f).includes(term))throw Error(item);
-    if(maintenance.has(f))for(const [,url] of read(f).matchAll(/\]\(([^\s)]+)\)/g)){
+    if(f.endsWith('.md'))for(const [,url] of read(f).matchAll(/\]\(([^\s)]+)\)/g)){
       if(!/^(?:https?:|mailto:|#|\/)/.test(url)&&!existsSync(resolve(dirname(f),url.split('#')[0])))throw Error(f+' → '+url);
     }
   }

@@ -39,6 +39,7 @@
     "dev:status": "node scripts/work.mjs status",
     "test:phase1-public": "node --test experiments/phase1/calibration/scope-static.test.mjs experiments/phase1/calibration/scope-consumer.test.mjs experiments/phase1/calibration/e2-calibration.test.mjs experiments/phase1/calibration/calibration-packets.test.mjs experiments/phase1/calibration/e2-r1.test.mjs experiments/phase1/calibration/micro-consumer.test.mjs",
     "test:phase1-xmind": "node --test experiments/phase1/calibration/modern.test.mjs experiments/phase1/calibration/windows.test.mjs experiments/phase1/calibration/source-recovery.test.mjs",
+    "audit:architecture": "node scripts/architecture.mjs",
     "check:docs": "node scripts/work.mjs docs",
     "check:fast": "npm run check:docs && node --test tests/work.test.mjs",
     "check:affected": "node scripts/work.mjs affected",

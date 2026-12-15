@@ -1,27 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync,readdirSync} from 'node:fs';
+import {readdirSync} from 'node:fs';
 import {posix} from 'node:path';
-import ts from 'typescript';
+import {dependencies,reachable} from '../scripts/architecture.mjs';
 import {orderedCells,topicTitle,structuralMarker} from '../src/lib/xmind-cells.mjs';
 import {renderEditorMarkdown} from '../src/lib/markdown-gfm.mjs';
 import {semanticLabRows} from '../src/lib/pmd-rows.mjs';
 import {reviewRange} from '../scripts/git-review.mjs';
 
-const read=file=>readFileSync(file,'utf8');
 const entries=dir=>readdirSync(dir,{recursive:true}).map(name=>dir+'/'+name.replaceAll('\\','/'));
 const table='examples/astro-component-lab/src/components/';
 const lab='experiments/phase1/calibration/';
-const cache=new Map();
-function dependencies(file){
-  if(!cache.has(file)){
-    const refs=ts.preProcessFile(read(file),true,true).importedFiles;
-    cache.set(file,refs.map(ref=>ref.fileName).filter(name=>name.startsWith('.'))
-      .map(name=>posix.join(posix.dirname(file),name)));
-  }
-  return cache.get(file);
-}
-
 test('Los módulos compartidos no importan experimentos ni forman ciclos en src/lib',()=>{
   const done=new Set(),stack=new Set();
   function visit(file){
@@ -49,7 +38,8 @@ test('TreeTable, GFM, orden de celdas y núcleo verificado conservan una impleme
   for(const file of ['scripts/tt05-bridge.mjs','scripts/tt-native-create.mjs','src/lib/semantic-lab-xmind.mjs',lab+'modern.mjs',lab+'native-contract.mjs']){
     const deps=dependencies(file);
     assert.ok(deps.includes('src/lib/xmind-cells.mjs'),file);
-    assert.ok(!deps.includes('src/lib/wiki-editor.mjs')&&!deps.includes('src/lib/semantic-lab.mjs'),file);
+    const modules=reachable(file);
+    assert.ok(!modules.has('src/lib/wiki-editor.mjs')&&!modules.has('src/lib/semantic-lab.mjs'),file);
   }
   for(const name of ['modern-cli','modern-pack','windows-pack','modern.test','windows.test','source-recovery.test']){
     assert.ok(dependencies(lab+name+'.mjs').includes(lab+'verified-lab-core.mjs'),name);
