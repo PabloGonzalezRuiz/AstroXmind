@@ -1,5 +1,6 @@
 {
   "files": [
+    "tsconfig.json",
     "examples/astro-component-lab/package-lock.json",
     "examples/astro-component-lab/package.json",
     "examples/astro-component-lab/src/components/eco-reading.mjs",

@@ -444,31 +444,6 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
  assert.equal(await preview.locator('astro-xmind-tree-table').count(),0);
  assert.equal(await input.inputValue(),changed.replace('LOCAL PREVIEW','LOCAL REBUILT'));
  console.log('[ECO-PREVIEW-02]',JSON.stringify({unsaved:true,independentFold:true,rebuild:true,cachedReconnect:true,normalClose:true,escapeClose:true,lateCancel:true,noWrites:true,syntheticPCM:true}));
- // Misma sesión en apuntes, sin depender de voces instaladas en el agente.
- for(const path of ['apuntes-lengua','republica-y-guerra-civil']){
-  await mixed.goto('http://127.0.0.1:4329/AstroXmind/aurora/'+path+'/');
-  await mixed.waitForSelector('study-reader[data-initialized]');
-  const studyDock=mixed.locator('.tree-eco-dock:visible');
-  const start=mixed.locator('study-reader [data-all]');
-  await start.click();
-  await mixed.waitForSelector('.tree-eco-dock[data-eco-state="reading"]');
-  await studyDock.locator('[data-eco-pause]').click();
-  assert.equal(await studyDock.getAttribute('data-eco-state'),'paused');
-  assert.equal(await mixed.evaluate(()=>window.axMixed.workerCreations),1);
-  assert.ok(await studyDock.locator('[data-sleep-select]').isVisible());
-  if(path==='republica-y-guerra-civil'){
-   const audio=mixed.locator('reading-sync audio');
-   assert.equal(await mixed.locator('[data-use-recording]').isChecked(),false);
-   await mixed.waitForFunction(()=>document.querySelector('reading-sync audio').readyState>0);
-   await audio.evaluate(a=>a.play());
-   await studyDock.waitFor({state:'hidden'});
-   await start.click();
-   assert.ok(await audio.evaluate(a=>a.paused));
-  }
-  await studyDock.locator('[data-eco-stop]').click();
-  assert.ok(await mixed.locator('study-reader [data-sleep-select]').isVisible());
- }
- console.log('[ECO-AURORA] Piper con PCM sintético, temporizador, pausa y exclusión de MP3');
  await mixed.close();
  // SEM-VIS-02: actual published Art69 contextual editor, no GitHub credentials.
  const sem=await browser.newPage();

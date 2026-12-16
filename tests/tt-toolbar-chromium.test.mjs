@@ -13,9 +13,9 @@ test('TT-TOOLBAR-01 actual Art40 fullscreen geometry, contrast and Eco',{skip:!p
   browser=await chromium.launch();
   const page=await browser.newPage({viewport:{width:1049,height:535},hasTouch:true});
   await page.addInitScript(()=>{
-   const NativeWorker=window.Worker;
+   const NativeWorker=window.Worker;window.ecoWorkerCount=0;
    window.Worker=class{
-    constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);}
+    constructor(url,options){if(!String(url).includes('piper-worker'))return new NativeWorker(url,options);window.ecoWorkerCount++;}
     postMessage({id}){
      const rate=16000,samples=rate*30,buffer=new ArrayBuffer(44+samples*2),v=new DataView(buffer);
      const str=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};
@@ -83,5 +83,30 @@ test('TT-TOOLBAR-01 actual Art40 fullscreen geometry, contrast and Eco',{skip:!p
    if(await loop.isChecked())await loop.uncheck();
    console.log('TTTOOLBAR01_ECO '+JSON.stringify({mode,active:true,repeat:true,profile:true,size:true,exit:true,syntheticPCM:true}));
   }
+ // Misma sesión en apuntes, sin depender de voces instaladas en el agente.
+ for(const path of ['apuntes-lengua','republica-y-guerra-civil']){
+  await page.goto('http://127.0.0.1:4333/AstroXmind/aurora/'+path+'/');
+  await page.waitForSelector('study-reader[data-initialized]');
+  const studyDock=page.locator('.tree-eco-dock:visible');
+  const start=page.locator('study-reader [data-all]');
+  await start.click();
+  await page.waitForSelector('.tree-eco-dock[data-eco-state="reading"]');
+  await studyDock.locator('[data-eco-pause]').click();
+  assert.equal(await studyDock.getAttribute('data-eco-state'),'paused');
+  assert.equal(await page.evaluate(()=>window.ecoWorkerCount),1);
+  assert.ok(await studyDock.locator('[data-sleep-select]').isVisible());
+  if(path==='republica-y-guerra-civil'){
+   const audio=page.locator('reading-sync audio');
+   assert.equal(await page.locator('[data-use-recording]').isChecked(),false);
+   await page.waitForFunction(()=>document.querySelector('reading-sync audio').readyState>0);
+   await audio.evaluate(a=>a.play());
+   await studyDock.waitFor({state:'hidden'});
+   await start.click();
+   assert.ok(await audio.evaluate(a=>a.paused));
+  }
+  await studyDock.locator('[data-eco-stop]').click();
+  assert.ok(await page.locator('study-reader [data-sleep-select]').isVisible());
+ }
+ console.log('[ECO-AURORA] Piper con PCM sintético, temporizador, pausa y exclusión de MP3');
  }finally{await browser?.close();server.kill();}
 });
