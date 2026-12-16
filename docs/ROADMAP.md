@@ -19,6 +19,10 @@
 
 Revisión en b86ef46 de 41 ramas. Las 35 con PR abierta contienen diferencias que requieren revisión. Resolver primero las bases #194 y #200 antes de sus nueve dependientes (#195 y #201–208). Conservar main, archivo, índice CI y borradores. Las dos ramas legislativas integradas siguen referenciadas por automatismos. Revisar esas referencias antes de retirarlas.
 
+### SANEAMIENTO-PR-01 · Pendiente
+
+Auditoría del 16-12-2026: #194–195 (8 commits exclusivos, 128 de retraso, 4 archivos) y #200–208 (44 exclusivos, 120 de retraso, 24 archivos). Ambas bases presentan conflictos. No se realizaron fusiones ni cierres; la ejecución integral quedó limitada. Comparar las cadenas acumuladas con main, recuperar solo aportaciones útiles, preservar históricos, verificar CI y Wiki antes de integrar y cerrar PR redundantes. Continuar con las restantes PR. No reabrir PMD-AI ni repetir pruebas físicas sin necesidad.
+
 ## Aplazado
 
 Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.
