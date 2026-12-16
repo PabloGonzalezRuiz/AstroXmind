@@ -10,7 +10,7 @@ Desde la raíz, usar Node 24 y `npm run dev:status`. El comando no instala ni ac
 |---|---|---|
 | FAST | Sólo los seis archivos enumerados en scripts/work.mjs | npm run check:fast comprueba índice, archivos históricos y regresiones de herramientas |
 | UNIT | Solo archivos de prueba de las ocho familias de check | Ejecución de las familias afectadas sin compilar |
-| STANDARD | Contenido, componente, control de estudio o laboratorio reconocidos | Familias relacionadas sin compilar en local |
+| STANDARD | Contenido, componente, estudio, laboratorio, navegación o Eco reconocidos | Familias relacionadas sin compilar en local |
 | FULL | Rutas desconocidas, dependencias, cambios transversales, incertidumbre e integración funcional | npm run check:full ejecuta fast, check, build con regresiones renderizadas e integridad semántica |
 
 Para elegir automáticamente usar `npm run check:affected`. La comparación local incluye el ancestro común, índice, archivos sin seguimiento y bajas. Sin base válida se intenta FULL y se debe resolver cualquier fallo de Git antes de integrar. La integridad semántica de transiciones opera sobre commits. Para validar una rama completa usar OBS_BASE con el SHA de la base de la PR. En local los cambios sin commit no acreditan esas transiciones. Los modos locales no sustituyen CI ni las pruebas específicas de dispositivo. Usar npm run dev para iterar y npm run build para producir el sitio. Evitar lanzar simultáneamente procesos que escriban en public/generated o dist.
@@ -19,7 +19,7 @@ Para elegir automáticamente usar `npm run check:affected`. La comparación loca
 
 En local, `npm run check:affected` ejecuta las familias seleccionadas en paralelo, hasta cuatro archivos a la vez. STANDARD no genera dist. Comprueba los contratos relacionados, sin certificar la geometría, los estilos ni el resultado de compilar MDX. Para verificar el sitio completo en local, ejecutar `npm run check:full`. La PR sigue compilando todo cambio de producto o contenido. Los pushes de main conservan la validación completa del sitio y el laboratorio.
 
-En PR, solo FAST y UNIT omiten la construcción. Las pruebas experimentales de XMind se reservan para el motor, la tabla, el laboratorio semántico y cambios de alcance incierto. El CSS de TreeTable conserva la prueba de barra y el editor en navegador. Una modificación aislada del editor semántico conserva Chromium sin preparar los motores candidatos. Una ruta desconocida activa FULL.
+En PR, solo FAST y UNIT omiten la construcción. Las pruebas experimentales de XMind se reservan para el motor, la tabla, el laboratorio semántico y cambios de alcance incierto. El CSS de TreeTable conserva la prueba de barra y el editor en navegador. Una modificación aislada del editor semántico conserva Chromium sin preparar los motores candidatos. Los módulos reconocidos de Eco conservan navegador y laboratorio. Los scripts de navegación reconocidos conservan el sitio. Ambos evitan la suite nativa incluso si se adjuntan su prueba unitaria asociada y evidencia. Una ruta desconocida activa FULL.
 
 Medición local sobre eaac3b0f con Node 24, 250 páginas recién compiladas y dependencias instaladas. Las 355 regresiones con idénticos nombres pasaron de 55,53 a 17,75 s sobre el mismo dist. Cinco pruebas de vista previa se ejecutan en un archivo independiente. Los casos de geometría, plegado y lectura extraen una vez las tablas y barras publicadas, con ventanas aisladas. Los casos de página completa mantienen el documento completo. Las cifras son observaciones puntuales, no un límite de CI.
 

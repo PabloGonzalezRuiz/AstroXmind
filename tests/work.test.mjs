@@ -91,3 +91,17 @@ test('Los prompts del selector conservan los bytes del inventario de fase 1',()=
     assert.deepEqual([bytes.length,createHash('sha256').update(bytes).digest('hex')],inventory[key]);
   }
 });
+
+test('Eco y navegación con su prueba y evidencia mantienen la CI por impacto',()=>{
+  const evidence='docs/observability/evidence/cambio.json';
+  const eco=['src/lib/eco/piper-player.mjs','tests/component-catalog.test.mjs',evidence];
+  const nav=['tests/references.test.mjs',evidence,'scripts/document-graph.mjs'];
+  const site={docs:false,lab:false,native:false,unit:false,site:true,browser:false};
+  assert.deepEqual(ciScope(nav,true),site);
+  assert.deepEqual(ciScope(eco,true),{...site,lab:true,browser:true});
+  assert.ok(plan(nav).checks.includes('test:navigation'));
+  assert.ok(plan(eco).checks.includes('test:catalog'));
+  for(const path of ['src/lib/xmind-pmd.mjs','src/lib/eco/new.mjs','tests/tt05-bridge.test.mjs'])
+    assert.equal(ciScope([...eco,...nav,path],true).native,true);
+  assert.equal(plan([evidence]).mode,'FULL');
+});

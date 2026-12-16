@@ -21,6 +21,9 @@ function unitFiles(group){
   return cmd.slice('node --test '.length).split(' ');
 }
 
+const navigationFile=path=>/^scripts\/(navigation-integration|navigation-content|branch-export|document-graph|reference-validation)\.mjs$/.test(path);
+const ecoFile=path=>/^src\/lib\/eco\/(eco-reading|eco-rhythm|eco-selection-menu|eco-target-identity|markdown-reading|piper-player|tree-reading-core|tree-table-reading)\.mjs$/.test(path);
+
 export function plan(files){
   const areas=new Set(),checks=new Set();
   // Sólo suites ejecutables sin dist. Una ruta nueva, mixta o desconocida no entra aquí.
@@ -29,11 +32,18 @@ export function plan(files){
     for(const g of affected)checks.add('test:'+g);
     return {mode:'UNIT',areas:['general'],checks:[...checks],reason:'Sólo pruebas unitarias registradas'};
   }
+  const navigation=files.some(navigationFile),eco=files.some(ecoFile);
   let full=!files.length,standard=false;
   for(const path of files){
     if(maintenance.has(path)){areas.add('documentación');continue;}
     standard=true;
-    if(path.startsWith('src/content/docs/')&&/\.mdx?$/.test(path)){
+    if((navigation||eco)&&/^docs\/observability\/evidence\/[a-z0-9-]+\.json$/.test(path)){
+      checks.add('check:fast');
+    }else if(navigationFile(path)||(navigation&&unitFiles('navigation').includes(path))){
+      areas.add('wiki');checks.add('navigation:check');checks.add('test:navigation');
+    }else if(ecoFile(path)||(eco&&path==='tests/component-catalog.test.mjs')){
+      areas.add('Eco');areas.add('TreeTable');checks.add('test:catalog');
+    }else if(path.startsWith('src/content/docs/')&&/\.mdx?$/.test(path)){
       areas.add('wiki');checks.add('navigation:check');checks.add('test:navigation');
       checks.add('test:semantic');checks.add('semantic:check');
       if(/aurora/i.test(path))areas.add('Aurora');

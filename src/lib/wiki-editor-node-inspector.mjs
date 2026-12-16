@@ -1,5 +1,6 @@
 import catalog from '../../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
-import { buildTreeTableRows, matchTreeTableAnnotation } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {pmdRows} from './pmd-rows.mjs';
+import { matchTreeTableAnnotation } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import { splitEditorMdx, treeProperties, treeNodeRanges } from './wiki-editor-mdx.mjs';
 import { catalogComponentAliases } from './wiki-editor-transform.mjs';
 
@@ -21,7 +22,7 @@ export function nodeAt(source, path, start, end, renderMarkdown) {
   if (!range) return null;
   try {
     const props = treeProperties(part.opening), nodes = new Map();
-    buildTreeTableRows(renderMarkdown(part.markdown), props, nodes);
+    pmdRows(part.markdown,props,nodes,renderMarkdown);
     if (nodes.size !== ranges.length || !nodes.has(range.key)) throw Error('No se puede identificar el nodo inequívocamente.');
     const node = nodes.get(range.key);
     const label = source.slice(range.start, range.end);
@@ -70,7 +71,7 @@ export function planNodeEdit({ source, path, start, end, values, renderMarkdown 
     if (values.id) {
       let count = 0;
       for (const part of authorizedParts(after,path)) {
-        const nodes = new Map(); buildTreeTableRows(renderMarkdown(part.markdown),treeProperties(part.opening),nodes);
+        const nodes = new Map(); pmdRows(part.markdown,treeProperties(part.opening),nodes,renderMarkdown);
         for (const node of nodes.values()) if (node.properties.id.value === values.id) count++;
       }
       if (count > 1) throw Error(`Identificador duplicado en el documento: ${values.id}.`);

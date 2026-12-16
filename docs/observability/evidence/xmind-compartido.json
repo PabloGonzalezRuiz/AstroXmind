@@ -1,0 +1,31 @@
+{
+  "files": [
+    "scripts/tt-native-create.mjs",
+    "scripts/tt05-bridge.mjs",
+    "scripts/work.mjs",
+    "src/lib/semantic-lab-xmind.mjs",
+    "src/lib/tt05-core-pin.mjs",
+    "src/lib/tt05-workspace.mjs",
+    "src/lib/wiki-editor-inspector.mjs",
+    "src/lib/wiki-editor-node-inspector.mjs",
+    "src/lib/wiki-editor-transform.mjs",
+    "src/lib/xmind-cells.mjs",
+    "src/lib/xmind-pmd.mjs",
+    "src/pages/sem-lab.astro",
+    "src/pages/xmind.astro"
+  ],
+  "phases": [
+    "xmind.export"
+  ],
+  "codes": [
+    "TT05_ASTRO_IDENTITY"
+  ],
+  "tests": [
+    "tests/architecture.test.mjs",
+    "tests/work.test.mjs",
+    "tests/tt05-bridge.test.mjs"
+  ],
+  "inducedFailure": "Vínculo de nodo original sustituido sin editar el MDX proyectado.",
+  "sanitizedResult": "TT05_ASTRO_IDENTITY impide la escritura. El ordinal con texto se rechaza en ambas rutas.",
+  "limitations": "Pruebas automatizadas sin acreditar el guardado en un cliente físico."
+}

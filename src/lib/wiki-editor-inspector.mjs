@@ -1,5 +1,5 @@
 import catalog from '../../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
-import { buildTreeTableRows } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {pmdRows} from './pmd-rows.mjs';
 import { splitEditorMdx, treeProperties } from './wiki-editor-mdx.mjs';
 import { catalogComponentAliases } from './wiki-editor-transform.mjs';
 import { nodeAt, planNodeEdit, renderNodeInspector } from './wiki-editor-node-inspector.mjs';
@@ -35,7 +35,7 @@ export function planOpeningEdit({ source, path, start, end, values, renderMarkdo
       if (!Object.hasOwn(properties, key) || typeof value !== 'string' || /["'<>\r\n&{}]/.test(value)) throw Error('Propiedad o valor no válido.');
       attrs.push(`${key}="${value}"`);
     }
-    buildTreeTableRows(renderMarkdown(part.markdown), values);
+    pmdRows(part.markdown,values,undefined,renderMarkdown);
     const opening = `<${part.name}${attrs.length ? ' ' + attrs.join(' ') : ''}>`;
     const after = source.slice(0, part.start) + opening + source.slice(part.start + part.opening.trimEnd().length);
     return { ok: true, before: { value: source, start, end }, after: { value: after, start: part.start, end: part.start + opening.length } };

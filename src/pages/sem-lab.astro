@@ -5,8 +5,8 @@ import rules03 from '../../docs/semantic-prompt.md?raw';
 import rules05 from '../../docs/semantic-prompt-05.md?raw';
 import article157 from '../content/docs/fuentes/legislacion/000_constitucion-1978/1800-articulo-157.mdx?raw';
 import {literalReviewSource} from '../../scripts/semantic-review-sources.mjs';
-import {tt05CoreAsset} from '../lib/tt05-core-pin.mjs';
-const coreUrl=`${import.meta.env.BASE_URL.replace(/\/$/,'')}/${tt05CoreAsset}`;
+import {coreAssetUrl} from '../lib/tt05-core-pin.mjs';
+const coreUrl=coreAssetUrl(import.meta.env.BASE_URL);
 const article157Source=literalReviewSource(article157.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0].trim(),'Artículo 157');
 const source='1. El Rey es el Jefe del Estado, símbolo de su unidad y permanencia.';
 const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [numbering=none]\n    - Jefe del Estado, [numbering=none]\n    - símbolo de su [numbering=none]\n      - unidad y [numbering=arabic; numberingOrigin=editorial]\n      - permanencia. [numbering=arabic; numberingOrigin=editorial]';
@@ -57,6 +57,7 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
   </main>
 </body></html>
 <script>
+  import {loadPinnedCore} from '../lib/tt05-core-pin.mjs';
  import '../../examples/astro-component-lab/src/components/tree-table-client';
  import {installSemanticLab} from '../lib/semantic-lab.mjs';
  import {installSemanticXMind} from '../lib/semantic-lab-xmind.mjs';
@@ -77,8 +78,7 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
    root.querySelector<HTMLTextAreaElement>('[data-lab-pmd]')!.value='';
   }
   installSemanticLab(root);
-  const coreUrl=root.dataset.coreUrl!;
-  installSemanticXMind(root,()=>import(/* @vite-ignore */ coreUrl));
+  installSemanticXMind(root,loadPinnedCore);
  }
 </script>
 <style>

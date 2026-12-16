@@ -1,4 +1,4 @@
-import { projectTreeTableForAstro,restoreTreeTableFromAstro } from '../../scripts/tt05-bridge.mjs';
+import { projectTreeTableForAstro,restoreTreeTableFromAstro } from './xmind-pmd.mjs';
 import {diagnosticsFor,diagnosticCode} from './diagnostics.mjs';
 
 const structures=new Set(['org.xmind.ui.treetable.toptitle','org.xmind.ui.treetable']);

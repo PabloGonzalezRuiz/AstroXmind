@@ -14,3 +14,11 @@ export const originalPattern=/^(?:[1-9]\d*\.[ºª]|(?:\d+(?:\.\d+)*|[A-Za-zÁÉ�
 export const structuralMarker=title=>originalPattern.test(title);
 export const arabicCounter=label=>/^\d+\.$/.test(label);
 export const descriptiveCell=cell=>cell.role==='descriptor'||!cell.readable;
+
+// Los datos se derivan una vez. Cada formato decide qué numeraciones admite.
+export function describeCell(cell){
+  const html=cell.originalLabelHtml??cell.labelHtml;
+  const numbering=cell.numberingOrigin==='original'?'original-structural':
+    !cell.numberLabel?'none':arabicCounter(cell.numberLabel)?'editorial-arabic':'editorial-text';
+  return {html,title:topicTitle(html),numbering,descriptive:descriptiveCell(cell)};
+}
