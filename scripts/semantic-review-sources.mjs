@@ -1,10 +1,11 @@
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {execFileSync} from 'node:child_process';
-import {loadNavigationEntries,loadNavigation} from './navigation-content.mjs';
+import {buildNavigationIndex} from '../src/lib/navigation/index.mjs';
+import {loadNavigationEntries} from './navigation-content.mjs';
 import {hashText} from '../src/lib/semantic-core.mjs';
 export async function reviewSources(root){
- const index=loadNavigation(root),entries=loadNavigationEntries(root),out=[];
+ const entries=loadNavigationEntries(root),index=buildNavigationIndex(entries),out=[];
  let commit=null;
  try{commit=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();}catch{}
  for(const e of entries){

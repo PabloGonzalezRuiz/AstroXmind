@@ -22,7 +22,7 @@ function readableName(node) {
 }
 
 function extractPage(html) {
-  const page = parse(html);
+  const page = typeof html === 'string' ? parse(html) : html;
   const content = page.querySelector('.sl-markdown-content');
   if (!content) throw new Error('Exportación de rama: falta el contenido de una página.');
   const references = page.querySelector('[data-reference-relations]:not([hidden])');

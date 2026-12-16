@@ -31,6 +31,12 @@ Comparación local con Node 24, mismas dependencias y árbol, sin Astro ni build
 
 Recuperación previa en 1cd097f6 de #225 y abbfa208 de main. Ver [WORK-CLEAN](work-clean.md) para la comparación de módulos. Revertir la integración desde una rama temporal con git revert -m 1 sobre el commit de fusión tras revisar cambios posteriores.
 
+## Compilación de navegación
+
+Medición local frente a `10453537`, una ejecución de `astro build` por versión con dependencias preparadas. Las 250 páginas pasaron de 58,82 a 39,79 s (−32 %). En 234 documentos se redujeron de 702 a 234 los análisis de página completa para referencias, grafo y exportación. La revisión semántica lee los metadatos una vez en vez de dos. El DOM se mantiene en memoria hasta terminar las exportaciones.
+
+Coincidieron 841 de 848 archivos byte a byte, incluidos `navigation.json` y `references.json`. En los otros siete se comprobó la igualdad al normalizar el UUID aleatorio de FrameEjemplo y el orden de bloques CSS contiguos. El tiempo es una muestra local, sin estimación de facturación.
+
 ## Puntos de control históricos
 
 - A · PERF-01/02. Base 33b41d8. En #221 CI y Wiki tardaron 111 y 87 s en PR, 117 y 15 s tras fusionar. Ejecuciones concurrentes, no sumar como espera. La [auditoría previa](stability/close-00.md) documenta la duplicación.

@@ -1,0 +1,9 @@
+{
+  "files": ["scripts/navigation-integration.mjs", "scripts/reference-validation.mjs", "scripts/document-graph.mjs", "scripts/branch-export.mjs", "scripts/semantic-review-sources.mjs"],
+  "phases": ["quality.gate"],
+  "codes": ["OBS_GATE_REJECTED"],
+  "tests": ["tests/references.test.mjs"],
+  "inducedFailure": "Tras anotar referencias y construir el grafo se elimina el destino ref-detail en el DOM compartido.",
+  "sanitizedResult": "La validación rechaza la referencia por destino inexistente. Con el destino presente, las citas y grafos coinciden con la ruta de HTML en texto.",
+  "limitations": "El control usa dos documentos sintéticos. La exportación y la recompilación se validan por separado con Astro."
+}

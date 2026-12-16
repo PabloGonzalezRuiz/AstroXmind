@@ -16,9 +16,9 @@ Los módulos cliente de navegación viven en `src/lib/navigation/`. La implement
 
 ## Orden de compilación
 
-1. Astro valida el contenido. La integración de navegación construye el índice y el middleware publica el contexto de documento para Starlight.
-2. El pipeline Markdown/MDX resuelve las citas. En el render, `MarkdownContent.astro` resuelve otra vez la URL para evitar referencias obsoletas procedentes de la caché.
-3. `astro:build:done` lee los HTML finales. Valida destinos, genera IDs de cita, referencias salientes y entrantes, y entrega esos datos al grafo. Guarda HTML e índices y genera las exportaciones de rama.
+1. Astro valida el contenido. La integración de navegación construye el índice y el middleware publica el contexto de documento para Starlight. En compilación, el módulo virtual comparte un índice inmutable entre páginas y enlaces. En desarrollo vuelve a leer los metadatos en cada consulta.
+2. El procesamiento Markdown/MDX resuelve las citas. En el render, `MarkdownContent.astro` resuelve otra vez la URL para evitar referencias obsoletas procedentes de la caché.
+3. `astro:build:done` analiza cada HTML final una vez. Referencias, grafo y exportación comparten ese DOM. Valida destinos, genera IDs de cita, referencias salientes y entrantes, y entrega esos datos al grafo. Guarda HTML e índices y genera las exportaciones de rama.
 4. Los scripts del navegador gestionan el salto a los nodos plegados, el retorno de sesión y el panel de vista previa. El grafo es HTML y SVG estático con enlaces normales.
 
 ## Contratos al modificar
@@ -29,6 +29,10 @@ Los módulos cliente de navegación viven en `src/lib/navigation/`. La implement
 - El grafo solo incluye conexiones directas. Una pareja de documentos ocupa una entrada y conserva todos sus tipos de vínculo. Ignora autorreferencias. La lista contiene todos los vecinos y el SVG muestra hasta ocho. La lista es la alternativa al SVG para teclado y lectores de pantalla.
 - La rama exportada mantiene los destinos internos y usa URL en línea para los externos. Conserva Resultado en los ejemplos y las tablas desplegadas. El ZIP Windows contiene la wiki completa, mientras que `rama/<id>.html` representa una sola rama.
 - Usar `npm run build` o el ZIP para probar funciones que dependen del HTML final. `npm run dev` no ejecuta el posprocesamiento de build.
+
+## Verificación automática
+
+Ejecuta `npm run test:navigation` para comprobar jerarquía, referencias y equivalencia del DOM. Si cambia la caché, `npm run test:references:rebuild` recompila después de renombrar un destino y comprueba que se mantienen las citas. Para cambios de orden, `npm run test:navigation:ordering` comprueba la numeración en el HTML. Estas dos pruebas usan proyectos temporales con dependencias aisladas.
 
 ## Pruebas de aceptación
 
