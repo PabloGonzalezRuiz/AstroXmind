@@ -45,3 +45,11 @@ test('TT05: una referencia sustituida no permite guardar ni divulgar la identida
   assert.equal(report.events[0].code,'TT05_ASTRO_IDENTITY');
   assert.doesNotMatch(JSON.stringify(report),/ref-xm-|Texto|identidad|nodo/);
 });
+
+test('TT05 valida el vínculo original incluso si el MDX no ha cambiado',()=>{
+  const {mdx}=projectTreeTableForAstro(core,source,'s','r');
+  const original=core.exportNativeTreeTablePmd();
+  original.nodes[1].referenceId='ref-xm-foreign';
+  const invalid={...core,exportNativeTreeTablePmd:()=>original,restoreNativeTreeTablePmd:()=>assert.fail()};
+  assert.throws(()=>restoreTreeTableFromAstro(invalid,source,'s','r',mdx),/TT05_ASTRO_IDENTITY/);
+});

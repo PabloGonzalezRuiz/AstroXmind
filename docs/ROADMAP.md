@@ -13,6 +13,12 @@
 | 01I · XMind moderno | [Sesión y devolución verificadas](../experiments/phase1/reserve/work-01i.md). 17/17 identidades en H-ModernV2. | Queda por acreditar el guardado Android con procedencia de cliente inequívoca. Reutilizar evidencia. |
 | Alineación vertical | El retorno pierde 17/17 propiedades superiores. Incidencia independiente. | Contrastar solo una evidencia nueva de alineación nativa. No bloquea el laboratorio. |
 
+## Mantenimiento
+
+[Conversión XMind ↔ PMD](xmind-writer-equivalence.md) compartida en AstroXmind. El escritor alternativo sigue bloqueado por los ordinales originales.
+
+Revisión en b86ef46 de 41 ramas. Las 35 con PR abierta contienen diferencias que requieren revisión. Resolver primero las bases #194 y #200 antes de sus nueve dependientes (#195 y #201–208). Conservar main, archivo, índice CI y borradores. Las dos ramas legislativas integradas siguen referenciadas por automatismos. Revisar esas referencias antes de retirarlas.
+
 ## Aplazado
 
-[Equivalencia XMind](xmind-writer-equivalence.md), cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.
+Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.

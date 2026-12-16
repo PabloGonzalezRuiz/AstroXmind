@@ -4,7 +4,7 @@
   "wiki":["docs/24-navigation-runtime.md","docs/14-navigation-contract.md","docs/20-navigation-ordering.md"],
   "TreeTable":["docs/43-tree-table-consolidacion.md","docs/44-tree-table-roundtrip.md","docs/00-master-prompt.history-00.md#TT-WRAP"],
   "Eco":["docs/39-lectura-resaltada-piper.md","docs/47-eco-cache-audio.md","docs/09-continuation.history-00.md#TT-06.5"],
-  "XMind":["experiments/phase1/reserve/work-01i.md","docs/xmind-copy-identity-contract.md","docs/00-master-prompt.history-00.md#XM-BASELINE-01"],
+  "XMind":["docs/xmind-writer-equivalence.md","experiments/phase1/reserve/work-01i.md","docs/xmind-copy-identity-contract.md","docs/00-master-prompt.history-00.md#XM-BASELINE-01"],
   "PMD":["docs/41-matrix-pmd.md","docs/semantic-source-contract.md","docs/00-master-prompt.history-00.md#SEM-SEGMENT-01"],
   "PMD-AI":["docs/semantic-blind-regression.md","docs/semantic-prompt-05.md","docs/semantic-prompt.md"],
   "legislación":["docs/48-formateo-semantico-legislacion.md","docs/semantic-source-contract.md"],

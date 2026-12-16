@@ -3,9 +3,8 @@ import { gfmFromMarkdown } from 'mdast-util-gfm';
 import { mdxFromMarkdown } from 'mdast-util-mdx';
 import { gfm } from 'micromark-extension-gfm';
 import { mdxjs } from 'micromark-extension-mdxjs';
-import {renderEditorMarkdown} from './markdown-gfm.mjs';
 import catalog from '../../examples/astro-component-lab/src/catalog/components.json' with { type: 'json' };
-import { buildTreeTableRows } from '../../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {pmdRows} from './pmd-rows.mjs';
 
 // Repository-relative POSIX paths, independent of the browser or OS.
 function normalizePath(path) {
@@ -94,7 +93,7 @@ export function planComponentTransformation({ source, start, end, path, componen
   const followingLine = source.indexOf('\n', listEnd);
   const lineEnd = followingLine < 0 ? source.length : followingLine - (source[followingLine - 1] === '\r' ? 1 : 0);
   const content = source.slice(lineStart, lineEnd);
-  try { buildTreeTableRows(renderEditorMarkdown(content)); }
+  try { pmdRows(content); }
   catch (error) { return fail(error.message); }
   const { matching, used, targetAlreadyImported } = importInfo(tree, path, descriptor);
   if (targetAlreadyImported && !matching.length) return fail('El componente ya está importado sin una referencia por defecto; revisa ese import antes de transformar.');

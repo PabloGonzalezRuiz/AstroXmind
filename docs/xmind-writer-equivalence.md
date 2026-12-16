@@ -1,5 +1,21 @@
 # Equivalencia del escritor portátil XMind
 
+## Conversión actual
+
+[Conversión compartida](../src/lib/xmind-pmd.mjs) para crear el archivo desde PMD y proyectar o restaurar una tabla vinculada al original. El editor usa [las mismas filas](../src/lib/pmd-rows.mjs). El laboratorio moderno reutiliza las celdas del archivo. Los puntos de entrada históricos delegan en estas funciones. El generador del artículo 56 conserva su empaquetado y extensión de contador por compatibilidad. Resultado idéntico antes y después, SHA-256 `6501c7064a40282796bce931e9984d8a0f66a036cf865596b5e7712566960252`.
+
+Medianas locales en ms de cinco lotes tras calentamiento frente a b86ef46. Primer positivo de scope-cases.json y artículo 56 sin editar. Los tiempos dependen del entorno.
+
+| Operación por lote | Análisis PMD por operación | Antes | Después |
+|---|---|---:|---:|
+| 100 vinculaciones con identidad previa | 2 → 1 | 167 | 80 |
+| 20 exportaciones modernas | 2 → 1 | 62 | 51 |
+| 10 restauraciones sin edición | 3 → 1 | 457 | 394 |
+
+Con edición se analiza cada versión una vez. Siempre se comprueban identidad, jerarquía y propiedades permitidas.
+
+## Candidata externa
+
 Comparación desde 3f2ebff con el núcleo verificado 0a9b5ec5 y la candidata 1214f7a. [Prueba reproducible](../experiments/phase1/calibration/writer-equivalence.test.mjs).
 
 | Caso | Candidata original | Copia temporal con corrección de ordinales |

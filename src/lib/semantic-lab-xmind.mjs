@@ -1,5 +1,5 @@
-import {orderedCells,topicTitle,structuralMarker,arabicCounter,descriptiveCell} from './xmind-cells.mjs';
-import {semanticLabRows} from './pmd-rows.mjs';
+import {exportSemanticTreeTable} from './xmind-pmd.mjs';
+export {exportSemanticTreeTable};
 import {reportFailure} from './diagnostics.mjs';
 
 function nativeColor(cssColor){
@@ -35,72 +35,6 @@ export function previewTopicStyles(preview){
   if(cell.dataset.treeHeader==='true')styles.set('',properties);
  }
  return styles;
-}
-
-export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
- const cells=orderedCells(semanticLabRows(pmd));
- if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
-
- const heading=cells[0].role==='heading'?cells[0]:null;
- const sheetId=crypto.randomUUID();
- const root={id:crypto.randomUUID(),title,structureClass:'org.xmind.ui.treetable.toptitle'};
- const rootStyle=styles.get('')??styles.get(cells[0].key);
- if(rootStyle)root.style={id:crypto.randomUUID(),properties:rootStyle};
- const topics=new Map();
- const descriptive=new Set();
- for(const cell of cells){
-  const topic=cell===heading?root:{id:crypto.randomUUID()};
-  const html=cell.originalLabelHtml??cell.labelHtml;
-  topic.title=topicTitle(html);
-  if(!topic.title.trim())throw Error('Hay una celda sin texto que XMind no puede representar.');
-  const properties=styles.get(cell.key);
-  if(properties){
-   topic.style={id:crypto.randomUUID(),properties};
-  }else if(/^<(?:strong|b)>[\s\S]*<\/(?:strong|b)>$/.test(html)){
-   topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
-  }
-  if(cell.numberingOrigin==='original'){
-   if(!structuralMarker(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
-   topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
-  }else if(cell.numberLabel){
-   if(arabicCounter(cell.numberLabel)){
-    topic.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
-   }else{
-    topic.title=cell.numberLabel+' '+topic.title;
-   }
-  }
-  if(descriptiveCell(cell))descriptive.add(topic.id);
-  topics.set(cell.key,topic);
-  if(topic!==root){
-   const parent=topics.get(cell.parent)??root;
-   (parent.children??={attached:[]}).attached.push(topic);
-  }
- }
-
- let archive=core.zipSync({
-  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
-  'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
- });
- if(descriptive.size){
-  const saved=new Map([...topics.values()].map(topic=>[topic.id,{title:topic.title,style:topic.style}]));
-  const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
-  const markdown=projected.markdown.split('\n').map((line,i)=>
-   descriptive.has(projected.topicIds[i])?line.replace(/\]$/,'; descriptive=true]'):line
-  ).join('\n');
-  archive=core.applyNativeDescriptiveTreeTable(archive,projected,markdown);
-  // Semantic markers must not replace the selected preview appearance or line breaks.
-  const doc=core.readNativeXMind(archive);
-  for(const node of doc.sheets[0].topics){
-   const before=saved.get(node.id);
-   if(!before)throw Error('Identidad de celda perdida durante la exportación.');
-   node.raw.title=before.title;
-   if(before.style)node.raw.style=before.style;
-   else delete node.raw.style;
-  }
-  archive=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):entry.readBytes()])));
- }
- return archive;
 }
 
 export function installSemanticXMind(root,loadCore){

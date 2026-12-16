@@ -1,15 +1,14 @@
 import {createHash} from 'node:crypto';
-import {parse} from 'node-html-parser';
+import {pmdRows} from '../src/lib/pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from '../src/lib/wiki-editor-mdx.mjs';
-import {renderEditorMarkdown} from '../src/lib/markdown-gfm.mjs';
-import {orderedCells} from '../src/lib/xmind-cells.mjs';
-import {buildTreeTableRows,treeReadingSegments} from '../examples/astro-component-lab/src/components/tree-table-model.ts';
+import {orderedCells,topicTitle,arabicCounter} from '../src/lib/xmind-cells.mjs';
+import {treeReadingSegments} from '../examples/astro-component-lab/src/components/tree-table-model.ts';
 
 const digest=s=>createHash('sha256').update(s).digest('hex').slice(0,32);
 export function createNativeTreeTable(core,source,path,documentId){
  const part=splitEditorMdx(source,path).parts.filter(p=>p.tree);
  if(part.length!==1||part[0].unclosed)throw Error('TT_NATIVE_CREATE_SCOPE');
- const rows=buildTreeTableRows(renderEditorMarkdown(part[0].markdown),treeProperties(part[0].opening));
+ const rows=pmdRows(part[0].markdown,treeProperties(part[0].opening));
  const cells=orderedCells(rows);
  if(!cells.length||cells.some(c=>!c.referenceId))throw Error('TT_NATIVE_CREATE_IDENTITY');
  const ids=new Map(cells.map(c=>[c.key,digest(documentId+':'+c.referenceId)]));
@@ -22,10 +21,10 @@ export function createNativeTreeTable(core,source,path,documentId){
  for(const cell of cells){
   const original=cell.numberingOrigin==='original'&&!!cell.numberLabel;
   const descriptive=!cell.readable;
-  const title=parse(cell.labelHtml).text;
+  const title=topicTitle(cell.labelHtml);
   const node={id:ids.get(cell.key),class:'topic',title,titleUnedited:false};
   if(cell.numberLabel){
-   if(!/^\d+\.$/.test(cell.numberLabel))throw Error('TT_NATIVE_CREATE_COUNTER');
+   if(!arabicCounter(cell.numberLabel))throw Error('TT_NATIVE_CREATE_COUNTER');
    node.extensions=[{provider:'org.xmind.ui.numbering',content:{pattern:'numeral-arabic'}}];
   }
   if(original||descriptive)node.markers=[...(original?[{markerId:originalId}]:[]),...(descriptive?[{markerId:descriptorId}]:[])];

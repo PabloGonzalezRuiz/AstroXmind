@@ -28,21 +28,23 @@ test('Los módulos compartidos no importan experimentos ni forman ciclos en src/
 });
 
 test('TreeTable, GFM, orden de celdas y núcleo verificado conservan una implementación compartida',()=>{
-  for(const file of ['scripts/tt05-bridge.mjs','src/lib/wiki-editor-mdx.mjs','src/lib/semantic-lab-xmind.mjs'])
+  for(const file of ['src/lib/xmind-pmd.mjs','scripts/tt-native-create.mjs','src/lib/wiki-editor-mdx.mjs',
+    'src/lib/wiki-editor-inspector.mjs','src/lib/wiki-editor-node-inspector.mjs','src/lib/wiki-editor-transform.mjs'])
     assert.ok(dependencies(file).includes('src/lib/pmd-rows.mjs'),file);
   const files=[...entries('src'),...entries('examples/astro-component-lab/src')];
   for(const name of ['TreeTable.astro','tree-table-model.ts','tree-table.css']){
     assert.deepEqual(files.filter(f=>posix.basename(f)===name),[table+name]);
   }
-  for(const file of ['wiki-editor','wiki-editor-transform','pmd-rows']){
+  for(const file of ['wiki-editor','pmd-rows']){
     assert.ok(dependencies('src/lib/'+file+'.mjs').includes('src/lib/markdown-gfm.mjs'),file);
   }
   for(const file of ['scripts/tt05-bridge.mjs','scripts/tt-native-create.mjs','src/lib/semantic-lab-xmind.mjs',lab+'modern.mjs',lab+'native-contract.mjs']){
-    const deps=dependencies(file);
-    assert.ok(deps.includes('src/lib/xmind-cells.mjs'),file);
     const modules=reachable(file);
+    assert.ok(modules.has('src/lib/xmind-cells.mjs')&&modules.has('src/lib/pmd-rows.mjs'),file);
     assert.ok(!modules.has('src/lib/wiki-editor.mjs')&&!modules.has('src/lib/semantic-lab.mjs'),file);
   }
+  for(const file of ['scripts/tt05-bridge.mjs','src/lib/semantic-lab-xmind.mjs','src/lib/tt05-workspace.mjs',lab+'modern.mjs'])
+    assert.ok(dependencies(file).includes('src/lib/xmind-pmd.mjs'),file);
   for(const name of ['modern-cli','modern-pack','windows-pack','modern.test','windows.test','source-recovery.test']){
     assert.ok(dependencies(lab+name+'.mjs').includes(lab+'verified-lab-core.mjs'),name);
   }
@@ -62,4 +64,20 @@ test('PMD conserva orden numérico, texto, saltos y etiquetas completas',()=>{
 
 test('La revisión de cambios rechaza bases Git ambiguas antes de leer el diff',()=>{
   for(const ref of ['main','--all','HEAD~2','123abc'])assert.throws(()=>reviewRange(ref),/Base Git inválida/);
+});
+
+test('El archivo y el contrato conservan ordinales separados y saltos explícitos',async()=>{
+  const {createSemanticArchive}=await import('../src/lib/xmind-pmd.mjs');
+  const {deriveCells}=await import('../experiments/phase1/calibration/native-contract.mjs');
+  const core={zipSync:entries=>entries,strToU8:s=>s};
+  const pmd='- **Raíz** [role=heading; readable=true; numbering=none]\n  - 1.º [numberingOrigin=original; numbering=none]\n    - Uno<br />dos [numbering=none]';
+  const {archive}=createSemanticArchive(core,pmd,'Prueba');
+  const root=JSON.parse(archive['content.json'])[0].rootTopic;
+  const marker=root.children.attached[0];
+  const titles=[root.title,marker.title,marker.children.attached[0].title];
+  assert.deepEqual(titles,['Raíz','1.º','Uno\ndos']);
+  assert.deepEqual(deriveCells(pmd).map(c=>c.title),titles);
+  const invalid=pmd.replace('1.º','1.º texto');
+  assert.throws(()=>deriveCells(invalid),/BIND_MARKER/);
+  assert.throws(()=>createSemanticArchive(core,invalid,'Prueba'),/celda propia/);
 });

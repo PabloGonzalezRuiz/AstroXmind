@@ -4,9 +4,7 @@ import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {isDeepStrictEqual as same} from 'node:util';
 import {inventory,diagnosticInventory} from './zip-inventory.mjs';
-import {exportSemanticTreeTable} from '../../../src/lib/semantic-lab-xmind.mjs';
-import {orderedCells} from '../../../src/lib/xmind-cells.mjs';
-import {semanticLabRows} from '../../../src/lib/pmd-rows.mjs';
+import {createSemanticArchive} from '../../../src/lib/xmind-pmd.mjs';
 
 export const hash=b=>createHash('sha256').update(b).digest('hex');
 const provider='org.astroxmind.lab.identity';
@@ -77,9 +75,9 @@ function parseDocument(core,bytes,allowCopies){
 }
 
 export function generate(core,pmd,title,styles=new Map()){
- const bytes=exportSemanticTreeTable(core,pmd,title,undefined,styles,hash(pmd));
+ const sourceHash=hash(pmd);
+ const {archive:bytes,cells}=createSemanticArchive(core,pmd,title,undefined,styles,sourceHash);
  const {entries,sheets,nodes}=inspect(core,bytes);
- const cells=orderedCells(semanticLabRows(pmd));
  requireValid(cells.length===nodes.size && cells[0].role==='heading');
  const tableId=randomUUID();
  let i=0;
@@ -87,7 +85,7 @@ export function generate(core,pmd,title,styles=new Map()){
   const c=cells[i++];
   (n.extensions??=[]).push({provider,content:{tableId,knowledgeId:randomUUID(),
    appearanceId:randomUUID(),role:c.role,readable:c.readable,origin:c.numberingOrigin,
-   label:c.numberLabel,sourceHash:hash(pmd)}});
+   label:c.numberLabel,sourceHash}});
  }
  entries['content.json']=core.strToU8(JSON.stringify(sheets));
  return core.zipSync(entries);
