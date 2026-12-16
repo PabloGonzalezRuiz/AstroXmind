@@ -1,4 +1,4 @@
-import {defaultReading} from '../../../../config/reading-runtime.mjs';
+import {defaultReading} from '../../../config/reading-runtime.mjs';
 // Timing applies to automatic transitions only. Legacy plans preserve immediate playback.
 export function ecoTransitionMs(previous,next,settings=defaultReading.rhythm){
  if(!previous||!next)return 0;

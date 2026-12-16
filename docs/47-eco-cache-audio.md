@@ -2,7 +2,9 @@
 
 Estado: diseño aprobado para documentar, implementación pendiente. 2026-12-07. No bloquea TT-06.5 ni cambia su prioridad.
 
-## 1. Base real y objetivos
+El funcionamiento vigente se describe en [Eco compartido](39-lectura-resaltada-piper.md).
+
+## 1. Base del diseño original y objetivos
 
 Actualmente Eco sintetiza localmente con Piper DaveFX, WebAudio y un worker compartido; tiene precarga temporal del siguiente segmento, no caché persistente. Aurora conserva public/audio/republica-y-guerra-civil/narracion.mp3 y marcas temporales, con lectura a nivel de frase (docs/39-lectura-resaltada-piper.md). Reutilizar su experiencia de audio pregenerado sin sustituir el lector Aurora ni publicar sus datos adicionales. El editor estático dispone de PAT limitado Contents de GitHub (docs/27-editor-github-pages-pat.md), sin permisos Workflows. La autorización editorial no equivale automáticamente a autorización para publicar audio generado por cualquier visitante. ControlEstudio privado (docs/40-control-estudio.md) no se mezcla con metadatos públicos.
 

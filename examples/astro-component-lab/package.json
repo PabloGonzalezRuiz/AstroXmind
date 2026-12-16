@@ -4,14 +4,18 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "node ../../scripts/prepare-piper.mjs",
+    "prebuild": "node ../../scripts/prepare-piper.mjs",
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "check": "astro check"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",
+    "@diffusionstudio/piper-wasm": "1.0.0",
     "astro": "^5.16.0",
-    "node-html-parser": "^9.0.7"
+    "node-html-parser": "^9.0.7",
+    "onnxruntime-web": "1.22.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",

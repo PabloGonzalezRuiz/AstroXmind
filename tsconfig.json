@@ -1,5 +1,5 @@
 {
   "extends": "astro/tsconfigs/strict",
   "compilerOptions": { "types": ["astro/client"] },
-  "exclude": ["node_modules", "dist", "public/generated"]
+  "exclude": ["node_modules", "**/dist", "**/public/generated"]
 }

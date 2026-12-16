@@ -1,6 +1,7 @@
 import {installTreeAppearance} from './tree-appearance.mjs';
+import {piperWorkerUrl} from '../../../../src/lib/eco/piper-player.mjs';
 import {applyPageModeTemplates} from './page-mode.mjs';
-import {installTreeTableReading} from './tree-table-reading.mjs';
+import {installTreeTableReading} from '../../../../src/lib/eco/tree-table-reading.mjs';
 interface TreeReadingState { folded: string[]; x: number; y: number }
 class AstroXmindTreeTable extends HTMLElement {
   captureReadingState?: () => TreeReadingState;
@@ -19,7 +20,7 @@ class AstroXmindTreeTable extends HTMLElement {
     if (this.dataset.ready) {
       installTreeAppearance(this); this.floatingReconnect?.();
       const frame = this.querySelector<HTMLElement>('.tree-table-frame');
-      if (frame && !this.readingCleanup) this.readingCleanup = installTreeTableReading(this,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
+      if (frame && !this.readingCleanup) this.readingCleanup = installTreeTableReading(this,frame,piperWorkerUrl(import.meta.env.BASE_URL));
       return;
     }
     this.dataset.ready = 'true';
@@ -362,7 +363,7 @@ class AstroXmindTreeTable extends HTMLElement {
       this.floatingReconnect();
     }
     if (collapsed.size) redraw();
-    this.readingCleanup = installTreeTableReading(this,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
+    this.readingCleanup = installTreeTableReading(this,frame,piperWorkerUrl(import.meta.env.BASE_URL));
   }
 }
 applyPageModeTemplates(document);

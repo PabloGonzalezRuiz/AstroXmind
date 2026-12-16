@@ -1,6 +1,7 @@
 import {mkdirSync,copyFileSync,readFileSync,existsSync,renameSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import {resolve,join} from 'node:path';
 
 const destination=resolve('public/generated/piper');mkdirSync(destination,{recursive:true});
@@ -13,13 +14,15 @@ const hash=path=>createHash('sha256').update(readFileSync(path)).digest('hex');
 for(const [name,expected] of Object.entries(modelFiles)){
   const target=join(destination,name);if(existsSync(target)&&hash(target)===expected)continue;
   const pending=target+'.partial';
-  if(process.env.AX_PIPER_MODEL_DIR)copyFileSync(join(process.env.AX_PIPER_MODEL_DIR,name),pending);
+  const shared=fileURLToPath(new URL('../public/generated/piper/'+name,import.meta.url));
+  if(shared!==target && existsSync(shared) && hash(shared)===expected)copyFileSync(shared,pending);
+  else if(process.env.AX_PIPER_MODEL_DIR)copyFileSync(join(process.env.AX_PIPER_MODEL_DIR,name),pending);
   else execFileSync('curl',['--fail','--location','--silent','--show-error','--retry','2','--max-time','180',modelBase+name,'--output',pending],{stdio:'inherit'});
   if(hash(pending)!==expected)throw Error('PIPER_MODEL_HASH_INVALID');renameSync(pending,target);
 }
 for(const name of ['piper_phonemize.js','piper_phonemize.wasm','piper_phonemize.data'])syncRuntime(join('node_modules/@diffusionstudio/piper-wasm/build',name),join(destination,name));
 for(const name of ['ort.wasm.min.js','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'])syncRuntime(join('node_modules/onnxruntime-web/dist',name),join(destination,name));
-syncRuntime('scripts/piper-worker.js',join(destination,'piper-worker.js'));
+syncRuntime(new URL('./piper-worker.js',import.meta.url),join(destination,'piper-worker.js'));
 console.log('Piper DaveFX: modelo y runtime local preparados');
 
 function syncRuntime(source,target){

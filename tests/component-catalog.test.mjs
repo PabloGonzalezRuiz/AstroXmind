@@ -10,8 +10,8 @@ import { splitEditorMdx, treeProperties } from '../src/lib/wiki-editor-mdx.mjs';
 import { renderEditorMarkdown } from '../src/lib/wiki-editor.mjs';
 import {readTreeReadingPlan,treeReadingRange} from '../src/lib/tree-reading-plan.mjs';
 import {diagnosticsFor,installDiagnostics,sanitizeDiagnosticReport} from '../src/lib/diagnostics.mjs';
-import {installTreeTableReading} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
-import {piperPlayer} from '../examples/astro-component-lab/src/components/piper-player.mjs';
+import {installTreeTableReading} from '../src/lib/eco/tree-table-reading.mjs';
+import {piperPlayer} from '../src/lib/eco/piper-player.mjs';
 
 const root = new URL('../', import.meta.url);
 const tree = catalog.components['tree-table'];
@@ -320,7 +320,7 @@ test('TT05: marked native counters share sequence and preserve raw title while r
  assert.deepEqual(treeReadingSegments(cells).map(s=>s.text),['Rama','1. Primero','Segundo','3. Tercero','Observación']);
 });
 
-import {installEcoReading} from '../examples/astro-component-lab/src/components/eco-reading.mjs';
+import {installEcoReading} from '../src/lib/eco/eco-reading.mjs';
 
 test('TT-06.1 Eco accepts a non-TreeTable adapter and cancels previous sessions',async()=>{
   const dom=new JSDOM('<main><section id="a"></section><section id="b"></section></main>');
@@ -335,7 +335,7 @@ test('TT-06.1 Eco accepts a non-TreeTable adapter and cancels previous sessions'
   }finally{dom.window.close();}
 });
 
-import {markdownReadingPlan,installMarkdownReading} from '../examples/astro-component-lab/src/components/markdown-reading.mjs';
+import {markdownReadingPlan,installMarkdownReading} from '../src/lib/eco/markdown-reading.mjs';
 test('TT-06.1 Markdown: DOM order, nested lists, exact range and representation isolation',async()=>{
  const dom=new JSDOM('<main><div id="frame"></div><article><h2>Título</h2><p>Uno <em>dos</em> tres</p><ul><li>Padre<ul><li>Hijo</li></ul> Cola</li></ul><details><p>PRIVATE literal</p></details><div class="xmind-tree-table"><p>PRIVATE tabla</p></div><p data-reading-ignore>PRIVATE control</p></article></main>');
  try{const {window}=dom,root=window.document.querySelector('article'),frame=window.document.querySelector('#frame'),spoken=[];
@@ -355,7 +355,7 @@ test('TT-06.2 Eco contextual menu retains range after focus loss and starts loop
  }finally{dom.window.close();}
 });
 
-import {treeSelectionPlan} from '../examples/astro-component-lab/src/components/tree-table-reading.mjs';
+import {treeSelectionPlan} from '../src/lib/eco/tree-table-reading.mjs';
 import {installEcoSidebar} from '../src/lib/eco-sidebar.mjs';
 test('TT-06.2 exact TreeTable range excludes editorial numbers and preserves continuation',()=>{
  const dom=new JSDOM('<astro-xmind-tree-table><table><tr><td data-tree-number-for="0" data-tree-number-origin="original"><span class="tree-number">1.</span></td><td data-tree-key="0"><span class="tree-label">Uno <em>dos</em> tres</span></td></tr><tr><td data-tree-number-for="1" data-tree-number-origin="editorial">2.</td><td data-tree-key="1"><span class="tree-label">Cuatro</span></td></tr></table></astro-xmind-tree-table>');try{const d=dom.window.document,t=d.querySelector('astro-xmind-tree-table'),p=[{key:'0',text:'1. Uno dos tres'},{key:'1',text:'Cuatro'}],r=d.createRange();r.setStart(t.querySelector('em').firstChild,1);r.setEnd(t.querySelector('em').firstChild,3);assert.deepEqual(treeSelectionPlan(t,p,r).map(s=>s.text),['os']);assert.deepEqual(treeSelectionPlan(t,p,r,true).map(s=>s.text),['os tres','Cuatro']);}finally{dom.window.close();}
@@ -368,8 +368,8 @@ test('TT-06.4 Eco synchronizes active section, pause, failure and sidebar cleanu
  const dom=new JSDOM('<nav data-sync-sidebar><a aria-current="page">Actual</a></nav><eco-markdown-reader><div id="frame"></div><article class="sl-markdown-content"><h2>Uno</h2><p>Texto</p><h3>Subparte</h3><p>Otro</p><h2>Dos</h2><p>Final</p></article></eco-markdown-reader>');try{const {window}=dom,d=window.document,root=d.querySelector('article'),frame=d.querySelector('#frame'),spoken=[];const cleanSide=installEcoSidebar(d);const clean=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end,error)=>spoken.push({text,end,error})});const active=()=>d.querySelector('[data-eco-active]');frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();assert.equal(active().textContent,'Uno');spoken.at(-1).end();assert.equal(active().textContent,'Uno');spoken.at(-1).end();assert.equal(active().textContent,'Subparte');assert.equal(root.querySelector('[data-eco-markdown-active]').textContent,'Subparte');frame.querySelector('[data-eco-pause]').click();assert.equal(active().dataset.ecoActive,'paused');frame.querySelector('[data-eco-pause]').click();await Promise.resolve();assert.equal(active().dataset.ecoActive,'reading');spoken.at(-1).error('TTS_PIPER_SYNTH_FAILED');assert.equal(active(),null);assert.equal(root.querySelector('[data-eco-markdown-active]'),null);clean();cleanSide();assert.equal(d.querySelector('[data-eco-local-tree]'),null);}finally{dom.window.close();}
 });
 
-import {mixedReadingPlan} from '../examples/astro-component-lab/src/components/markdown-reading.mjs';
-import {ecoTargetIdentity} from '../examples/astro-component-lab/src/components/eco-target-identity.mjs';
+import {mixedReadingPlan} from '../src/lib/eco/markdown-reading.mjs';
+import {ecoTargetIdentity} from '../src/lib/eco/eco-target-identity.mjs';
 test('TT-06.4 mixed plan orders prose and canonical table exactly once and restores table after failure',async()=>{
  const dom=new JSDOM('<main><div id="frame"></div><article><h2 id="parte">Parte</h2><p>Antes</p><astro-xmind-tree-table><table><tr><td>Texto duplicado</td></tr></table></astro-xmind-tree-table><p>Después</p></article></main>',{url:'https://example.test/doc/'});try{const {window}=dom,d=window.document,root=d.querySelector('article'),table=root.querySelector('astro-xmind-tree-table'),frame=d.querySelector('#frame'),spoken=[];let restored=0;table.setAttribute('data-tree-reading-plan',JSON.stringify([{key:'0',text:'Tabla canónica'}]));table.captureReadingState=()=>42;table.restoreReadingState=state=>{assert.equal(state,42);restored++;};table.setReadingTarget=()=>{};table.revealNode=()=>table.querySelector('td');assert.deepEqual(mixedReadingPlan(root).map(s=>s.text),['Parte','Antes','Tabla canónica','Después']);assert.equal(ecoTargetIdentity(root,root.querySelector('h2')).persistent,false);assert.equal(ecoTargetIdentity(root,table).persistent,false);const cleanup=installMarkdownReading(root,frame,undefined,{unlock:()=>Promise.resolve(),stop(){},play:(text,end,error)=>spoken.push({text,end,error})});frame.querySelector('[data-tree-read="all"]').click();await Promise.resolve();spoken.at(-1).end();spoken.at(-1).end();assert.equal(spoken.at(-1).text,'Tabla canónica');assert.ok(table.querySelector('[data-tree-reading-active]'));spoken.at(-1).error('TTS_PIPER_SYNTH_FAILED');assert.equal(restored,1);assert.equal(table.querySelector('[data-tree-reading-active]'),null);cleanup();}finally{dom.window.close();}
 });
@@ -474,7 +474,7 @@ test('TT-06.5.15 keyboard Eco menu cycles focus, retains snapshot and activates 
  }
 });
 
-import {installEcoSelectionMenu} from '../examples/astro-component-lab/src/components/eco-selection-menu.mjs';
+import {installEcoSelectionMenu} from '../src/lib/eco/eco-selection-menu.mjs';
 
 test('R6-MD click seeks during synthesis and across mixed representations',async()=>{
  const dom=new JSDOM('<main><div id="frame"></div><article><p>Uno</p><astro-xmind-tree-table><table><tr><td data-tree-key="0">Dos</td><td data-tree-key="1">Tres</td></tr></table></astro-xmind-tree-table><p>Cuatro</p></article></main>');
@@ -509,7 +509,7 @@ test('TT-06.5.15 every Eco selection opening focuses first action before Enter',
  }
 });
 
-import {normalizeEcoSpeech} from '../examples/astro-component-lab/src/components/piper-player.mjs';
+import {normalizeEcoSpeech} from '../src/lib/eco/piper-player.mjs';
 test('NORM-01 Spanish legal references and hours are speech-only',()=>{
  for(const [a,b] of [['Art. 28.2','artículo 28, apartado 2'],['art. 55','artículo 55'],['ARTS. 17 y 18','artículos 17 y 18'],['72 H','72 horas'],['24h','24 horas'],['1 h','una hora'],['1,5 h','1,5 horas'],['smart. 55','smart. 55'],['x72h','x72h'],['72 hp','72 hp']])assert.equal(normalizeEcoSpeech(a),b);
 });
@@ -647,7 +647,7 @@ test('KEY-01 Space on focused fold controls pauses without native activation or 
 test('VIS-02 contextual hierarchy preserves complete labels and adapts options to available width',()=>{
  const dom=new JSDOM('<nav data-sync-sidebar><ul><li><ul><li><ul><li><a aria-current="page">Artículo 55</a></li></ul></li></ul></li></ul></nav><eco-markdown-reader><article class="sl-markdown-content"><h2>Documento de ensayo</h2><h3>Subapartado</h3><h4>Art. 55: SUSPENSIÓN DE LOS DERECHOS</h4><h5>Nivel cuatro</h5><h6>Nivel cinco</h6></article></eco-markdown-reader>');
  try{const d=dom.window.document;const clean=installEcoSidebar(d);const list=d.querySelector('[data-eco-local-tree]'),buttons=[...list.querySelectorAll('[data-eco-target-id]')];assert.equal(buttons.length,5);assert.ok(buttons.some(b=>b.textContent==='Art. 55: SUSPENSIÓN DE LOS DERECHOS'));assert.equal(list.querySelectorAll('.eco-sidebar-more').length,5);for(const button of buttons){const more=button.parentElement.querySelector(':scope > .eco-sidebar-more');assert.ok(more);more.click();assert.equal(list.querySelectorAll('[data-eco-sidebar-menu]:not([hidden])').length,1);}clean();}finally{dom.window.close();}
- const css=read('src/components/navigation/Sidebar.astro');assert.match(css,/ul:has\(\[data-eco-local-tree\]\).*padding-inline-start:\.25rem/);assert.match(css,/word-break:normal; overflow-wrap:normal/);assert.match(css,/@container \(max-width:14rem\)/);assert.match(css,/grid-column:1; grid-row:2; justify-self:end/);assert.match(read('src/components/navigation/TreeBranch.astro'),/padding-inline-start: \.5rem/);
+ const css=read('src/components/navigation/Sidebar.astro');assert.match(css,/ul:has\(\[data-eco-local-tree\]\).*padding-inline-start:0/);assert.match(css,/word-break:normal; overflow-wrap:normal/);assert.match(css,/@container \(max-width:14rem\)/);assert.match(css,/grid-column:1; grid-row:2; justify-self:end/);assert.match(read('src/components/navigation/TreeBranch.astro'),/padding-inline-start: \.5rem/);
 });
 
 test('VIS-03 document options preserve link, reading and accessible expanded state',()=>{
@@ -674,7 +674,7 @@ test('VIS-03 independent semantic table titles suppress duplicate fallback label
 });
 
 test('ECO-RHYTHM-01 linguistic boundaries and original enumeration take precedence',async()=>{
- const {ecoTransitionMs,pcmEdges,residualPauseMs}=await import('../examples/astro-component-lab/src/components/eco-rhythm.mjs');
+ const {ecoTransitionMs,pcmEdges,residualPauseMs}=await import('../src/lib/eco/eco-rhythm.mjs');
  const a={key:'1',treeParent:'0',text:'El Rey es el'};
  assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'1',text:'Jefe del Estado'}),0);
  assert.equal(ecoTransitionMs(a,{key:'2',treeParent:'0',text:'símbolo de su unidad'}),0);
@@ -689,7 +689,7 @@ test('ECO-RHYTHM-01 linguistic boundaries and original enumeration take preceden
  assert.equal(residualPauseMs(150,30,25,25),70);
  assert.equal(residualPauseMs(0,30,25,25),0);
  samples.fill(0);assert.equal(pcmEdges({length:1000,sampleRate:1000,numberOfChannels:1,getChannelData:()=>samples}).end,1000);
- const {parseTreeReadingPlan}=await import('../examples/astro-component-lab/src/components/tree-reading-core.mjs');
+ const {parseTreeReadingPlan}=await import('../src/lib/eco/tree-reading-core.mjs');
  assert.equal(parseTreeReadingPlan(JSON.stringify([a]))[0].treeParent,'0');
  assert.equal(parseTreeReadingPlan(JSON.stringify([{key:'0',text:'Legado'}]))[0].treeParent,undefined);
  assert.throws(()=>parseTreeReadingPlan(JSON.stringify([{...a,originalEnumeration:'true'}])));
@@ -770,8 +770,8 @@ test('CONFIG-01 dynamic profile changes reuse cadence-only prefetch and invalida
 });
 
 test('CONFIG-01 mixed reading resolves stable table identity without leaking profile to prose',async()=>{
- const {installMarkdownReading}=await import('../examples/astro-component-lab/src/components/markdown-reading.mjs');
- const {ecoTargetIdentity}=await import('../examples/astro-component-lab/src/components/eco-target-identity.mjs');
+ const {installMarkdownReading}=await import('../src/lib/eco/markdown-reading.mjs');
+ const {ecoTargetIdentity}=await import('../src/lib/eco/eco-target-identity.mjs');
  const {assignReading}=await import('../config/reading-runtime.mjs');
  const dom=new JSDOM('<main data-eco-document-id="Doc"><div class="sl-markdown-content"><p>Antes</p><astro-xmind-tree-table data-eco-native-root="ref-xm-a"></astro-xmind-tree-table><p>Después</p></div><div id="frame"></div></main>',{url:'https://example.test/'});try{
  const w=dom.window,d=w.document,root=d.querySelector('.sl-markdown-content'),table=root.querySelector('astro-xmind-tree-table'),frame=d.querySelector('#frame'),calls=[];let profile;
@@ -866,3 +866,65 @@ test('DEVICE-TCL-01 measures actual CSS geometry and excludes sensitive fields; 
 });
 
 import {literalReviewSource} from '../scripts/semantic-review-sources.mjs';
+
+test('Eco usa solo voces españolas locales como respaldo y cancela el audio pendiente',async()=>{
+ const dom=new JSDOM('');
+ try{
+  const {window}=dom;
+  const remote={lang:'es-ES',localService:false},local={lang:'es-MX',localService:true};
+  const voices=[remote];
+  let speech,cancelled=0,ended=0;
+  window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};
+  window.speechSynthesis={getVoices:()=>voices,speak:s=>speech=s,cancel:()=>cancelled++};
+  const player=piperPlayer(window,'/local-worker.js');
+  assert.throws(()=>player.unlock(),/TTS_TREE_UNAVAILABLE/);
+  voices.push(local);
+  await player.unlock();
+  await player.play('art. 2',()=>ended++,assert.fail);
+  assert.equal(speech.voice,local);
+  assert.equal(speech.text,'artículo 2');
+  player.stop();speech.onend();
+  assert.equal(cancelled,1);assert.equal(ended,0);
+ }finally{dom.window.close();}
+});
+
+test('Eco comparte el rango de Aurora, el bucle y el temporizador sin duplicar menús',async()=>{
+ const dom=new JSDOM('<div data-reading-scope><study-reader><div class="eco-sleep"><select data-sleep-select></select></div></study-reader><div id="frame"></div><article><p>Una <em>palabra</em> final.</p><p>Otra frase.</p></article></div>');
+ try{
+  const {window}=dom,d=window.document,root=d.querySelector('article'),frame=d.querySelector('#frame');
+  const calls=[];
+  const cleanup=installMarkdownReading(root,frame,'',{unlock(){},stop(){},play(text,end){calls.push({text,end});}});
+  const range=d.createRange();range.selectNodeContents(root.querySelector('em'));
+  const read=detail=>root.dispatchEvent(new window.CustomEvent('astroxmind:eco-read',{detail:{mode:'range',range,...detail}}));
+  read({repeat:true});await Promise.resolve();
+  assert.equal(calls[0].text,'palabra');calls[0].end();assert.equal(calls[1].text,'palabra');
+  assert.equal(d.querySelectorAll('.eco-selection-menu').length,0);
+  assert.ok(d.querySelector('.tree-eco-dock [data-sleep-select]'));
+  read({following:true});await Promise.resolve();
+  assert.equal(calls[2].text,'palabra final.');calls[2].end();assert.equal(calls[3].text,'Otra frase.');
+  calls[3].end();assert.ok(d.querySelector('study-reader [data-sleep-select]'));
+  cleanup();
+ }finally{dom.window.close();}
+});
+
+test('Eco conserva la cabecera prioritaria de la tabla frente a la raíz nativa',()=>{
+ const dom=new JSDOM('<nav data-sync-sidebar><a aria-current="page">Actual</a></nav><eco-markdown-reader><article class="sl-markdown-content"><astro-xmind-tree-table data-eco-native-root="old"><table><tr><td id="old" data-tree-key="0">Raíz</td><td data-tree-key="1" data-tree-header="true"><span class="tree-label">Cabecera</span></td></tr></table></astro-xmind-tree-table></article></eco-markdown-reader>');
+ try{
+  const d=dom.window.document;
+  const cleanup=installEcoSidebar(d);
+  assert.match(d.querySelector('[data-eco-local-tree]').textContent,/Cabecera/);
+  cleanup();
+ }finally{dom.window.close();}
+});
+test('VIS-02 Eco container query measures the contextual lane itself',()=>{
+ const css=read('src/components/navigation/Sidebar.astro');
+ assert.match(css,/\[data-sync-sidebar\] \[data-eco-local-tree\] \{ container-type:inline-size; inline-size:100%; max-inline-size:100%;/);
+ assert.match(css,/li:has\(\[data-eco-local-tree\]\).*min-inline-size:0/);
+});
+
+test('Eco usa las mismas versiones de voz en la wiki y el laboratorio',()=>{
+ const wiki=JSON.parse(read('package-lock.json')),lab=JSON.parse(read('examples/astro-component-lab/package-lock.json'));
+ for(const dep of ['@diffusionstudio/piper-wasm','onnxruntime-web']){
+  assert.equal(lab.packages['node_modules/'+dep].integrity,wiki.packages['node_modules/'+dep].integrity);
+ }
+});

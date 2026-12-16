@@ -1,0 +1,47 @@
+{
+  "files": [
+    "examples/astro-component-lab/package-lock.json",
+    "examples/astro-component-lab/package.json",
+    "examples/astro-component-lab/src/components/eco-reading.mjs",
+    "examples/astro-component-lab/src/components/eco-rhythm.mjs",
+    "examples/astro-component-lab/src/components/eco-selection-menu.mjs",
+    "examples/astro-component-lab/src/components/eco-target-identity.mjs",
+    "examples/astro-component-lab/src/components/markdown-reading.mjs",
+    "examples/astro-component-lab/src/components/piper-player.mjs",
+    "examples/astro-component-lab/src/components/tree-reading-core.mjs",
+    "examples/astro-component-lab/src/components/tree-table-client.ts",
+    "examples/astro-component-lab/src/components/tree-table-reading.mjs",
+    "scripts/prepare-piper.mjs",
+    "src/components/navigation/EcoMarkdownReader.astro",
+    "src/components/navigation/MarkdownContent.astro",
+    "src/components/navigation/ReadingSync.astro",
+    "src/components/navigation/Sidebar.astro",
+    "src/components/navigation/StudyReader.astro",
+    "src/lib/eco-sidebar.mjs",
+    "src/lib/eco/eco-reading.mjs",
+    "src/lib/eco/eco-rhythm.mjs",
+    "src/lib/eco/eco-selection-menu.mjs",
+    "src/lib/eco/eco-target-identity.mjs",
+    "src/lib/eco/markdown-reading.mjs",
+    "src/lib/eco/piper-player.mjs",
+    "src/lib/eco/tree-reading-core.mjs",
+    "src/lib/eco/tree-table-reading.mjs",
+    "src/lib/study-reader.mjs",
+    "src/lib/tree-reading-plan.mjs",
+    "src/pages/laboratorio-dispositivo.astro"
+  ],
+  "phases": [
+    "lectura.audio"
+  ],
+  "codes": [
+    "TTS_TREE_UNAVAILABLE",
+    "TTS_PIPER_LOAD_FAILED",
+    "TTS_PLAY_FAILED"
+  ],
+  "tests": [
+    "tests/component-catalog.test.mjs"
+  ],
+  "inducedFailure": "Sin Worker ni voz española local se ofrece únicamente una voz remota simulada.",
+  "sanitizedResult": "El reproductor rechaza la voz remota. Al añadir una voz local se verifica su uso y que una cancelación descarta la finalización tardía.",
+  "limitations": "Pruebas con voces simuladas. El navegador de CI comprueba los controles con PCM sintético. No se repite la aceptación física."
+}

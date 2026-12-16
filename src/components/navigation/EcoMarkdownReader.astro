@@ -7,8 +7,9 @@ const {documentId}=Astro.props as {documentId?:string};
   <slot />
 </eco-markdown-reader>
 <script>
-  import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
-  import {installMarkdownReading,mixedReadingPlan} from '../../../examples/astro-component-lab/src/components/markdown-reading.mjs';
+  import {piperWorkerUrl} from '../../lib/eco/piper-player.mjs';
+import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
+  import {installMarkdownReading,mixedReadingPlan} from '../../lib/eco/markdown-reading.mjs';
   class EcoMarkdownReader extends HTMLElement {
     cleanup?: () => void;
     connectedCallback(){
@@ -16,7 +17,7 @@ const {documentId}=Astro.props as {documentId?:string};
       const root=this.querySelector('.sl-markdown-content');
       const frame=this.querySelector('[data-eco-markdown-controls]');
       if(!root||!frame||!mixedReadingPlan(root).length)return;
-      this.cleanup=installMarkdownReading(root,frame,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`);
+      this.cleanup=installMarkdownReading(root,frame,piperWorkerUrl(import.meta.env.BASE_URL));
     }
     disconnectedCallback(){this.cleanup?.();this.cleanup=undefined;}
   }
