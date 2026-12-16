@@ -1,7 +1,11 @@
+---
+const {recorded=false}=Astro.props as {recorded?:boolean};
+---
 <study-reader>
   <details class="eco-tree" data-reading-ignore><summary>Eco · Árbol de apartados</summary><nav aria-label="Apartados de Eco" data-eco-tree></nav></details>
   <div class="study-controls" data-reading-ignore>
     <button type="button" class="eco-read-primary" data-all><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>Leer documento</span></button>
+    {recorded && <label><input type="checkbox" data-use-recording /> Usar narración sincronizada para las selecciones y el documento</label>}
     <small role="status" data-status>Selecciona texto para elegir desde dónde leer.</small>
   </div>
   <div class="eco-dock" data-reading-ignore role="group" aria-label="Controles de descanso de Eco">
@@ -29,8 +33,9 @@
 </study-reader>
 <script>
   import {reportFailure} from "../../lib/diagnostics.mjs";
-  import { studyRangeText, nextStudyChunk, createSleepTimer } from '../../lib/study-reader.mjs';
-  import { spokenReadingText, validateReadingCues } from '../../lib/reading-sync.mjs';
+  import {mediaState,stopEco} from '../../lib/eco/eco-reading.mjs';
+  import { studyRangeText, createSleepTimer } from '../../lib/study-reader.mjs';
+  import { validateReadingCues } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
     connectedCallback() {
       const scope = this.closest('[data-reading-scope]');
@@ -39,8 +44,7 @@
       const status = this.querySelector<HTMLElement>('[data-status]');
       if (!root || !menu || !status || this.dataset.initialized) return;
       this.dataset.initialized = 'true';
-      if (!('speechSynthesis' in window)) { status.textContent = 'Este navegador no admite lectura de selecciones.'; return; }
-      let selected = '', following = '', generation = 0;
+      let selected = '', generation = 0;
       let chosenRange: Range | null = null;
       let sectionMenu = false;
       let pendingSection: { heading: HTMLElement | null; anchor: HTMLElement } | null = null;
@@ -68,12 +72,15 @@
       }).then(value => { cues = validateReadingCues(value); if (pendingHeading !== undefined) seekHeading(pendingHeading); }).catch(error => reportFailure(window,"lectura.audio",error));
       let audioFrame = 0;
       let audioBoundary: (() => void) | null = null;
-      const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null; audio?.pause(); };
+      const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null;
+        if (this.dataset.audioPlaying || audio?.paused) mediaState(window, 'none');
+        delete this.dataset.audioPlaying;
+        audio?.pause(); };
       audio?.addEventListener('timeupdate', () => audioBoundary?.());
       audio?.addEventListener('ended', () => audioBoundary?.());
       document.addEventListener('visibilitychange', () => audioBoundary?.());
       // El bucle usa exclusivamente el gesto de usuario de su propio botón.
-      // No cancelar speechSynthesis ni cerrar el menú antes de solicitar play() en Safari.
+      // No cerrar el menú antes de solicitar play() en Safari.
       const startSelectedLoop = (start: number, end: number) => {
         if (!audio) return;
         generation++;
@@ -134,8 +141,7 @@
         const checkBoundary = () => {
           if (run !== generation) return;
           if (audio.currentTime >= end - 0.025 || audio.ended) {
-            if (loop) { audio.currentTime = start; if (audio.paused) void audio.play().catch(() => { if (run === generation) { reportFailure(window,'lectura.audio','TTS_PLAY_FAILED'); stop(); } }); }
-            else { stop(); status.textContent = 'Lectura terminada'; return; }
+            stop(); status.textContent = 'Lectura terminada';
           }
         };
         audioBoundary = checkBoundary;
@@ -146,7 +152,7 @@
         };
         audio.currentTime = start;
         this.dataset.playing = 'true';
-        status.textContent = loop ? 'Eco · DaveFX · Repetición' : 'Eco · DaveFX';
+        status.textContent = 'Eco · DaveFX';
         closeMenu();
         void audio.play().then(tick).catch(error => { reportFailure(window,"lectura.audio",error);stop(); status.textContent = 'No se pudo iniciar el audio DaveFX.'; });
       };
@@ -163,7 +169,7 @@
         if (!indexes.length || !cues.length) { if (mode === 'loop') reportLoop('Eco: espera a que se cargue la narración y vuelve a pulsar.'); return; }
         speakPiper(Math.min(...indexes), mode === 'from' ? cues.length - 1 : Math.max(...indexes), mode === 'loop');
       };
-      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); speechSynthesis.cancel(); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
+      const stop = () => { generation++; pendingHeading = undefined; stopAudio(); stopEco(window); delete this.dataset.playing; status.textContent = 'Lectura detenida'; };
       const sleepSelect = this.querySelector<HTMLSelectElement>('[data-sleep-select]');
       const sleepCustom = this.querySelector<HTMLElement>('[data-sleep-custom]');
       const sleepMinutes = this.querySelector<HTMLInputElement>('[data-sleep-minutes]');
@@ -206,35 +212,31 @@
         if (!sleepMinutes?.reportValidity()) return;
         startSleep(sleepMinutes.valueAsNumber);
       });
-      audio?.addEventListener('play', () => { this.dataset.audioPlaying = 'true'; });
-      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; });
-      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; });
+      document.addEventListener('astroxmind:eco-start', () => {
+        generation++; pendingHeading = undefined; stopAudio();
+        delete this.dataset.playing;
+        scope?.querySelectorAll('.reading-active').forEach(part => part.classList.remove('reading-active'));
+      });
+      audio?.addEventListener('play', () => { if (audio.paused) return; stopEco(window); this.dataset.audioPlaying = 'true'; mediaState(window, 'playing'); });
+      audio?.addEventListener('pause', () => {
+        if (!this.dataset.audioPlaying || !audio.paused) return;
+        delete this.dataset.audioPlaying;
+        mediaState(window, audio.ended ? 'none' : 'paused');
+      });
+      audio?.addEventListener('ended', () => { if (audio.ended && this.dataset.audioPlaying) mediaState(window, 'none'); delete this.dataset.audioPlaying; });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);
       window.addEventListener('pageshow', refreshSleep);
-      const speak = (text: string, loop = false) => {
-        if (!text.trim()) return;
-        
-        stop();
-        const run = generation;
-        const spoken: string = spokenReadingText(text);
-        const chunks = (spoken.match(/[^.!?\n]+[.!?]*|[.!?]+/g) ?? [spoken]).map(chunk => chunk.trim()).filter(Boolean);
-        const next = (index: number) => {
-          if (run !== generation) return;
-          if (index < 0 || index >= chunks.length) { delete this.dataset.playing; status.textContent = 'Lectura terminada'; return; }
-          const utterance = new SpeechSynthesisUtterance(chunks[index].trim());
-          utterance.lang = 'es-ES';
-          const voice = speechSynthesis.getVoices().find(v => v.lang === 'es-ES');
-          if (voice) utterance.voice = voice;
-          utterance.onend = () => next(nextStudyChunk(index, chunks.length, loop));
-          utterance.onerror = () => { if (run === generation) { delete this.dataset.playing; status.textContent = 'No se pudo reproducir la voz del dispositivo'; } };
-          speechSynthesis.speak(utterance);
+      const recorded = this.querySelector<HTMLInputElement>('[data-use-recording]');
+      const read = (mode: 'all' | 'from' | 'selected' | 'loop') => {
+        if (recorded?.checked && sync) { piperSelection(mode); return; }
+        if (mode !== 'all' && !chosenRange) return;
+        const detail = mode === 'all' ? {mode} : {
+          mode: 'range', range: chosenRange, following: mode === 'from', repeat: mode === 'loop'
         };
-        this.dataset.playing = 'true';
-        status.textContent = loop ? 'Repitiendo el texto seleccionado' : 'Leyendo con la voz del dispositivo';
+        root.dispatchEvent(new CustomEvent('astroxmind:eco-read', {detail}));
         closeMenu();
-        next(0);
       };
       const show = () => {
         if (sectionMenu) return;
@@ -246,9 +248,6 @@
         chosenRange = range.cloneRange();
         selected = studyRangeText(root, range);
         if (!selected) { menu.hidden = true; return; }
-        const suffix = range.cloneRange();
-        suffix.setEnd(root, root.childNodes.length);
-        following = studyRangeText(root, suffix);
         const rect = range.getBoundingClientRect();
         showActions();
         menu.hidden = false;
@@ -257,10 +256,9 @@
       };
       document.addEventListener('selectionchange', show);
       menu.addEventListener('mousedown', event => event.preventDefault());
-      this.querySelector('[data-selected]')?.addEventListener('click', () => sync ? piperSelection('selected') : speak(selected));
-      this.querySelector('[data-loop]')?.addEventListener('click', () => sync ? piperSelection('loop') : speak(selected, true));
-      this.querySelector('[data-from]')?.addEventListener('click', () => sync ? piperSelection('from') : speak(following));
-      this.querySelector('[data-all]')?.addEventListener('click', () => { if (sync) { piperSelection('all'); return; } const range = document.createRange(); range.selectNodeContents(root); speak(studyRangeText(root, range)); });
+      for (const mode of ['selected','loop','from','all'] as const) {
+        this.querySelector('[data-' + mode + ']')?.addEventListener('click', () => read(mode));
+      }
       this.querySelector('[data-stop]')?.addEventListener('click', stop);
       const tree = this.querySelector('[data-eco-tree]');
       const headings = [...root.querySelectorAll<HTMLElement>('h2,h3,h4,h5,h6')];
@@ -277,9 +275,6 @@
         sectionMenu = true;
         chosenRange = sectionRange(heading);
         selected = studyRangeText(root, chosenRange);
-        const suffix = chosenRange.cloneRange();
-        suffix.setEnd(root, root.childNodes.length);
-        following = studyRangeText(root, suffix);
         // El mismo Range que usa la selección manual, sin disparar el menú nativo de iOS.
         window.getSelection()?.removeAllRanges();
         showActions();
@@ -359,13 +354,12 @@
           if (held) { event.preventDefault(); event.stopImmediatePropagation(); held = false; return; }
           closeMenu();
           // El toque breve solo navega; mantener pulsado abre Seleccionar texto.
-          seekHeading(heading ?? null);
+          if (recorded?.checked || (audio && !audio.paused)) seekHeading(heading ?? null);
         }, true);
       });
       // El menú debe quedar por encima de los paneles fijos de Starlight.
       document.body.append(menu);
-      if (sync) status.textContent = 'Eco · DaveFX. Selecciona un apartado o texto; el audio respeta los límites de frase.';
-      else { status.textContent = 'Eco · voz del dispositivo (sin audio DaveFX disponible).'; }
+      status.textContent = 'Eco · Piper local. Selecciona un apartado o texto para leerlo.';
       document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
       document.addEventListener('pointerdown', event => {
         if (sectionMenu && event.target instanceof Element && !menu.contains(event.target) && !event.target.closest('.eco-synopsis-link, [data-eco-tree]')) { closeMenu(); }

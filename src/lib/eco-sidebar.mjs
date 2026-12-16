@@ -1,4 +1,4 @@
-import {ecoTargetIdentity} from '../../examples/astro-component-lab/src/components/eco-target-identity.mjs';
+import {ecoTargetIdentity} from './eco/eco-target-identity.mjs';
 import {ecoRepresentationCatalog,ecoRepresentationKind,attachEcoRepresentationIcon} from './eco-representation-catalog.mjs';
 /** Índice contextual de lectura de la página abierta, sin navegación ni audio automático. */
 export function installEcoSidebar(doc){

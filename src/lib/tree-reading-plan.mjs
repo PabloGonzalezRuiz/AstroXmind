@@ -1,6 +1,6 @@
 import {reportFailure} from './diagnostics.mjs';
-import {parseTreeReadingPlan} from '../../examples/astro-component-lab/src/components/tree-reading-core.mjs';
-export {treeReadingRange} from '../../examples/astro-component-lab/src/components/tree-reading-core.mjs';
+import {parseTreeReadingPlan} from './eco/tree-reading-core.mjs';
+export {treeReadingRange} from './eco/tree-reading-core.mjs';
 
 /** Read the model's semantic projection, not the visible cells (which may be
  * detached by folding). Keys are scoped to this particular table instance. */

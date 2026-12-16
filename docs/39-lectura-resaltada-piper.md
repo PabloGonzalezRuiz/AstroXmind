@@ -1,5 +1,13 @@
 # Lectura completa sincronizada con Piper
 
+## Eco compartido · 16 de diciembre de 2026
+
+El núcleo de [Eco](../src/lib/eco/eco-reading.mjs) coordina una lectura activa por ventana. Markdown, legislación, TreeTable y Aurora usan [Piper local](../src/lib/eco/piper-player.mjs) con DaveFX y los perfiles de CONFIG-01. Si no hay soporte o falla la carga o síntesis, solo se admite como respaldo una voz española marcada como local por el dispositivo. Sin ella se comunica el error. La página de preguntas y el índice de Aurora conservan su interfaz propia.
+
+La wiki y el laboratorio independiente compilan los mismos módulos de `src/lib/eco/`. Ambos usan `scripts/prepare-piper.mjs`, que comprueba el SHA del modelo y reutiliza los archivos locales disponibles. La inferencia se ejecuta en el navegador. El laboratorio requiere sus dependencias de npm y acceso inicial a los activos si no están preparados.
+
+Aurora conserva el árbol de apartados, la selección por pulsación prolongada y el temporizador personalizado. En Historia, «Usar narración sincronizada» permite aplicar a la selección el MP3 y las marcas originales por frase. El reproductor MP3 sigue disponible directamente. Al iniciar una modalidad se detiene la otra. En Android, cuando Media Session está disponible, se comunica el estado con el título genérico «Eco · AstroXmind». El texto y los identificadores editoriales no cambian.
+
 ## ECO-CACHE-01 · Diseño de audio persistente (2026-12-07)
 
 Especificación canónica: [ECO-CACHE-01](47-eco-cache-audio.md). Diseño documentado, no implementado, posterior a la estabilización TT-06.5. Tres modalidades: generación automática al revisar y al modificar contenido previamente inscrito; manual autorizada desde árbol (página/apartado/descendientes); bajo demanda durante escucha, IndexedDB y publicación compartida opcional por lotes autorizados. Estados independientes de desarrollo, revisión humana, inscripción y audio; iconos accesibles y cobertura real. Claves por texto normalizado y perfil/receta, identidad persistente para manifiesto, deduplicación y regeneración incremental, fallback dinámico sin audio obsoleto. No ampliar permisos PAT ni publicar material privado; evaluar almacenamiento y costes con piloto medido, no decidir proveedor aún. Mantener Aurora intacta. OBS-GATE transversal. Prioridad actual: NORM-01, UI-01 / TT-06.5.15 y criterios restantes de R6-MD/KEY-01/02 y mixto/síntesis; KEY-03 aceptada, no repetir.
@@ -9,7 +17,7 @@ Especificación canónica: [ECO-CACHE-01](47-eco-cache-audio.md). Diseño docume
 
 Modelo `es_ES-davefx-medium` de Piper (misma voz que Aurora), versión de origen `375a0fe641dea077c2a47b4e9a056d6da521eed3`; `scripts/prepare-piper.mjs` verifica SHA-256 y prepara activos del propio sitio. Dependencias fijadas: `@diffusionstudio/piper-wasm@1.0.0` (fuente y receta: https://github.com/diffusion-studio/piper-wasm), `onnxruntime-web@1.22.0` (fuente: https://github.com/microsoft/onnxruntime), fonemización eSpeak NG (fuente/licencia: https://github.com/espeak-ng/espeak-ng). El modelo tiene ficha pública: https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/es/es_ES/davefx/medium/MODEL_CARD. La inferencia se ejecuta en worker local con un hilo, WebAudio se desbloquea en el clic y se conserva la semántica TreeTable. Los activos se cargan bajo demanda; el modelo no se guarda en Git. No se envían textos ni se usa voz del sistema. El usuario debe aceptar voz y comportamiento físico; no cambiar el reproductor MP3 de Aurora.
 
-## Auditoría vigente · H-ASTRO-01 · 30-11-2026
+## Auditoría histórica · H-ASTRO-01 · 30-11-2026
 
 Base funcional integrada: [ad2d846](https://github.com/PabloGonzalezRuiz/AstroXmind/commit/ad2d8461d1b48b9cfa11b59da24ea08d2b6c0398), PR #67; base documental previa a esta auditoría: cebf41c. [Informe y hoja de ruta canónica](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/main/docs/audits/2026-11-30-h-astro-01.md). Los estados, cifras y prioridades fechados inferiores son históricos cuando discrepan de esta sección.
 
@@ -39,8 +47,8 @@ Versión funcional de referencia: [c1c6a17](https://github.com/PabloGonzalezRuiz
 
 - Toque en Sinopsis: desplazamiento al título y de la barra de audio, selección visible azul de todo el apartado hasta antes del siguiente encabezado de nivel igual o superior y menú contextual. Incluye todos los descendientes. Pulsación prolongada o clic secundario y árbol Eco comparten el comportamiento de selección.
 - Leer desde aquí: desde el comienzo del rango hasta el final del documento. Leer texto seleccionado: una vez, dentro del rango. Leer texto seleccionado en bucle: repetir ese intervalo hasta detener o elegir otra lectura.
-- La selección visual temporal es independiente del resaltado original y de las notas. En Historia, las selecciones de texto se ajustan a los límites de frase de las marcas Piper; no se promete precisión por palabra.
-- Componente compartido: `src/components/navigation/StudyReader.astro`. Narración sincronizada: `ReadingSync.astro`, con MP3 y marcas específicos de Historia. Si un documento carece de audio pregenerado, se identifica explícitamente la voz del dispositivo. El menú se sitúa en el body para evitar que el índice fijo lo cubra.
+- La selección visual temporal es independiente del resaltado original y de las notas. En Historia, con la narración sincronizada, las selecciones de texto se ajustan a los límites de frase de las marcas Piper; no se promete precisión por palabra.
+- Componente compartido: `src/components/navigation/StudyReader.astro`. Narración sincronizada: `ReadingSync.astro`, con MP3 y marcas específicos de Historia. El motor común identifica la voz local de respaldo cuando la usa. El menú se sitúa en el body para evitar que el índice fijo lo cubra.
 
 ### Evidencia y pendientes
 

@@ -1,3 +1,4 @@
+import {spokenReadingText} from '../reading-sync.mjs';
 import {installEcoReading} from './eco-reading.mjs';
 import {parseTreeReadingPlan} from './tree-reading-core.mjs';
 
@@ -39,24 +40,32 @@ export function mixedReadingPlan(root,range=null){
 export function installMarkdownReading(root,frame,workerUrl,playerOverride){
   const win=root.ownerDocument.defaultView;let active=null,activeTable=null;const snapshots=new Map();
   const clear=()=>{active?.removeAttribute('data-eco-markdown-active');active=null;if(activeTable){activeTable.querySelectorAll('[data-tree-reading-active]').forEach(n=>n.removeAttribute('data-tree-reading-active'));activeTable.setReadingTarget?.(null);activeTable=null;}};
+  const study=root.closest('[data-reading-scope]')?.querySelector('study-reader');
+  const prepare=plan=>study?plan.map(s=>s.table?s:{...s,text:spokenReadingText(s.text)}):plan;
+  function rangePlan(selection,following=false){
+    if(!selection||!root.contains(selection.startContainer)||!root.contains(selection.endContainer))return [];
+    const range=selection.cloneRange();
+    if(following)range.setEnd(root,root.childNodes.length);
+    return prepare(following?mixedReadingPlan(root,range):markdownReadingPlan(root,range));
+  }
   return installEcoReading({
+    study,rangePlan,
     label:'Lectura de documento',allLabel:'Leer documento',selectionRoot:root,allowResidualSelection:true,
     plan(mode){
-      if(mode==='all')return mixedReadingPlan(root);
+      if(mode==='all')return prepare(mixedReadingPlan(root));
       const selection=win.getSelection();
       if(!selection||selection.isCollapsed||!selection.rangeCount)return [];
       const range=selection.getRangeAt(0).cloneRange();
       if(!root.contains(range.startContainer)||!root.contains(range.endContainer))return [];
       if(!markdownReadingPlan(root,range).length)return [];
-      if(mode==='from'){range.setEnd(root,root.childNodes.length);return mixedReadingPlan(root,range);}
-      return markdownReadingPlan(root,range);
+      return rangePlan(range,mode==='from');
     },
     sectionPlan(target){
       if(!root.contains(target))return [];
       const level=Number(target.tagName.slice(1));if(!/^H[1-6]$/.test(target.tagName))return [];
       const range=root.ownerDocument.createRange();range.setStartBefore(target);range.setEnd(root,root.childNodes.length);
       const next=[...root.querySelectorAll('h1,h2,h3,h4,h5,h6')].find(h=>!h.closest(excluded)&&Number(h.tagName.slice(1))<=level&&(target.compareDocumentPosition(h)&4));
-      if(next)range.setEndBefore(next);return mixedReadingPlan(root,range);
+      if(next)range.setEndBefore(next);return prepare(mixedReadingPlan(root,range));
     },
     keyAt(target,plan){
       const table=target.closest?.('astro-xmind-tree-table');

@@ -24,9 +24,9 @@ const pilot=import.meta.env.BASE_URL.replace(/\/$/,'')+'/fuentes/piloto-layout-v
 </StarlightPage>
 <script>
  import {installDeviceLab} from '../lib/device-lab.mjs';
- import {piperPlayer} from '../../examples/astro-component-lab/src/components/piper-player.mjs';
+ import {piperPlayer,piperWorkerUrl} from '../lib/eco/piper-player.mjs';
  const root=document.querySelector('[data-device-lab]');
- if(root)installDeviceLab(root,window,piperPlayer(window,`${import.meta.env.BASE_URL.replace(/\/$/,'')}/generated/piper/piper-worker.js`));
+ if(root)installDeviceLab(root,window,piperPlayer(window,piperWorkerUrl(import.meta.env.BASE_URL)));
 </script>
 <style>
  .device-lab{max-width:68rem;margin:auto;padding:1rem;min-width:0}

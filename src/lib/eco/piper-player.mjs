@@ -1,6 +1,7 @@
-import {defaultReading} from '../../../../config/reading-runtime.mjs';
+import {defaultReading} from '../../../config/reading-runtime.mjs';
 import {pcmEdges,residualPauseMs} from './eco-rhythm.mjs';
 const players=new WeakMap();
+export const piperWorkerUrl=base=>base.replace(/\/$/,'')+'/generated/piper/piper-worker.js';
 
 /** Spanish speech-only expansions. Source text and semantic plans stay unchanged. */
 export function normalizeEcoSpeech(text){
@@ -15,7 +16,23 @@ export function piperPlayer(win,workerUrl){
   if(players.has(win))return players.get(win);
   let context,worker,source,sequence=0,generation=0,rate=1,settings=defaultReading,transitionTimer=0,endedAt=0,lastTail=0;
   const pending=new Map();
-  let prefetched=null;
+  let prefetched=null,utterance=null,localVoice=null;
+  // Never let the browser select a remote voice when the local model is unavailable.
+  function deviceVoice(){
+    if(!win.SpeechSynthesisUtterance)return null;
+    const voices=win.speechSynthesis?.getVoices().filter(v=>v.localService===true&&/^es(-|$)/i.test(v.lang))??[];
+    return voices.find(v=>v.lang==='es-ES')??voices[0]??null;
+  }
+  function speakLocal(text,onEnd,onError,onStage,token){
+    try{
+      const speech=new win.SpeechSynthesisUtterance(normalizeEcoSpeech(text));
+      speech.voice=localVoice;speech.lang=localVoice.lang;speech.rate=rate;
+      speech.onstart=()=>{if(token===generation){onStage?.('device-voice');onStage?.('audio-start');}};
+      speech.onend=()=>{if(token===generation){utterance=null;onEnd();}};
+      speech.onerror=()=>{if(token===generation){utterance=null;onError('TTS_PLAY_FAILED');}};
+      utterance=speech;win.speechSynthesis.speak(speech);
+    }catch{utterance=null;onError('TTS_PLAY_FAILED');}
+  }
   const clock=()=>win.performance?.now?.()??Date.now();
   function failWorker(){
     for(const entry of pending.values()){win.clearTimeout(entry.timer);entry.reject(Error('TTS_PIPER_LOAD_FAILED'));}pending.clear();
@@ -32,14 +49,18 @@ export function piperPlayer(win,workerUrl){
       try{worker.postMessage({id,text,rate:requestedRate,baseSpeed:profile.voice.baseSpeed,internalSentencePauseMs:profile.silence.internalSentencePauseMs});}catch{failWorker();}
     });
   }
-  function haltSource(){generation++;win.clearTimeout(transitionTimer);transitionTimer=0;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
-  function stop(){prefetched=null;endedAt=0;lastTail=0;haltSource();}
+  function haltSource(){generation++;if(utterance){utterance=null;win.speechSynthesis.cancel();}win.clearTimeout(transitionTimer);transitionTimer=0;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=undefined;}}
+  function stop(){localVoice=null;prefetched=null;endedAt=0;lastTail=0;haltSource();}
   async function prepare(text,onStage,requestedRate=rate,profile=settings){
     const begin=clock();onStage?.('synthesis-start');const wav=await synthesize(normalizeEcoSpeech(text),onStage,requestedRate,profile);onStage?.('synthesis-end');onStage?.('decode-start');const decoded=await context.decodeAudioData(wav);onStage?.('decode-end');return {decoded,duration:Math.max(0,Math.round(clock()-begin))};
   }
   const player={
     unlock(){
-      if(!win.Worker||!(win.AudioContext||win.webkitAudioContext))throw Error('TTS_TREE_UNAVAILABLE');
+      if(!win.Worker||!(win.AudioContext||win.webkitAudioContext)){
+        localVoice=deviceVoice();
+        if(localVoice)return Promise.resolve();
+        throw Error('TTS_TREE_UNAVAILABLE');
+      }
       context??=new (win.AudioContext||win.webkitAudioContext)();
       // Called directly from a user click (including Safari). Do not defer resume until inference.
       return context.resume();
@@ -50,6 +71,7 @@ export function piperPlayer(win,workerUrl){
     reportsPlayback:true,
     async play(text,onEnd,onError,onStage,nextText,transitionMs){
       const cached=prefetched?.text===text&&prefetched.rate===rate?prefetched:null;prefetched=null;haltSource();const token=generation;
+      if(localVoice)return speakLocal(text,onEnd,onError,onStage,token);
       const emit=(stage,ms)=>{if(token===generation)onStage?.(stage,ms);};
       try{
         let ready=cached?await cached.promise:await prepare(text,emit);if(token!==generation)return;if(cached&&ready)emit('prefetch-hit',ready.duration);if(!ready)ready=await prepare(text,emit);if(token!==generation)return;const {decoded}=ready;
@@ -64,7 +86,13 @@ export function piperPlayer(win,workerUrl){
         const begin=()=>{if(token!==generation)return;if(transitionMs!==undefined&&edges.end>edges.start&&decoded.sampleRate)current.start(0,edges.start/sampleRate,(edges.end-edges.start)/sampleRate);else current.start();onStage?.('audio-start');};
         if(delay>0){transitionTimer=win.setTimeout(begin,delay);}else begin();
         if(token===generation&&typeof nextText==='string'&&nextText.trim()&&nextText.length<=10000){const slot={text:nextText,rate,promise:null};prefetched=slot;slot.promise=prepare(nextText,undefined,slot.rate).then(value=>{if(prefetched===slot)emit('prefetch',value.duration);return value;},()=>null);}
-      }catch(error){if(token===generation)onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
+      }catch(error){
+        if(token!==generation)return;
+        if(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)){
+          localVoice=deviceVoice();
+          if(localVoice)return speakLocal(text,onEnd,onError,onStage,token);
+        }
+        onError(['TTS_PIPER_LOAD_FAILED','TTS_PIPER_SYNTH_FAILED'].includes(error?.message)?error.message:'TTS_PLAY_FAILED');}
     },
   };
   players.set(win,player);return player;

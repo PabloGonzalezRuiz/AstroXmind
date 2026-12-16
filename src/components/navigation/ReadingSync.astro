@@ -4,7 +4,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
 ---
 <reading-sync data-cues={`${directory}/marcas.json?v=puntos-hablados`} data-audio={`${directory}/narracion.mp3?v=puntos-hablados`}>
   <section class="reader" aria-label="Lectura sincronizada">
-    <div class="reader-title"><strong>Lectura completa</strong><span data-reading-status role="status">Preparando…</span></div>
+    <div class="reader-title"><strong>Narración sincronizada · MP3</strong><span data-reading-status role="status">Preparando…</span></div>
     <audio controls preload="none" aria-label="Narración de los apuntes"></audio>
     <div class="reader-options" hidden>
       <button type="button" data-previous aria-label="Frase anterior">Anterior</button>
@@ -49,7 +49,7 @@ const directory = `${base}/audio/republica-y-guerra-civil`;
         let current = -1;
         const update = (scroll = !audio.paused) => {
           const index = readingIndexAt(cues, audio.currentTime);
-          if (index === current) return;
+          if (index === current && segments[index].parts[0]?.classList.contains('reading-active')) return;
           if (current >= 0) segments[current].parts.forEach(part => part.classList.remove('reading-active'));
           current = index;
           const parts = segments[index].parts;

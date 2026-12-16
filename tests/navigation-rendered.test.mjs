@@ -6,8 +6,8 @@ import { getNavigationContext } from '../src/lib/navigation/context.mjs';
 import { matrixView, matrixTopicStyle } from '../src/lib/matrix-view.mjs';
 import { rulesMatrix, catalogMatrix, diagnosticMatrix } from '../src/examples/matrix-format-rules.mjs';
 import { JSDOM } from 'jsdom';
-import { mixedReadingPlan, installMarkdownReading } from '../examples/astro-component-lab/src/components/markdown-reading.mjs';
-import { ecoTargetIdentity } from '../examples/astro-component-lab/src/components/eco-target-identity.mjs';
+import { mixedReadingPlan, installMarkdownReading } from '../src/lib/eco/markdown-reading.mjs';
+import { ecoTargetIdentity } from '../src/lib/eco/eco-target-identity.mjs';
 import { installDiagnostics } from '../src/lib/diagnostics.mjs';
 
 const index=JSON.parse(readFileSync(new URL('../dist/navigation.json',import.meta.url),'utf8'));
