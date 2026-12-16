@@ -254,3 +254,34 @@ test('original ordinal labels keep their own topic and reject trailing text',()=
   assert.throws(()=>exportLabel(label),/numeración original debe ocupar una celda propia/);
  }
 });
+
+test('05-RC1 · integridad, ejemplo y aviso fuera de PMD',async()=>{
+ const read=name=>readFileSync(new URL('../docs/semantic-prompt-05'+name,import.meta.url),'utf8');
+ const rules=read('-rc1.md'), manifest=JSON.parse(read('-rc1.json'));
+ assert.equal(await hashText(read('.md')),manifest.stableSha256);
+ assert.equal(await hashText(rules),manifest.sha256);
+ const [title,source]=[...rules.matchAll(/^(?:Título|Literal): (.+)$/gm)].slice(0,2).map(m=>m[1]);
+ const example=rules.split('```markdown\n')[1].split('\n```')[0];
+ assert.ok(renderLab(example,source,title).faithful);
+ const notice='REQUIERE REVISION: falta el título';
+ assert.throws(()=>renderLab(notice,source,title));
+ const {generateSemantic}=await import('../src/lib/semantic-agent.mjs');
+ const result=await generateSemantic({rules,item:{source,provenance:{title:''}},request:async()=>({text:notice})});
+ assert.equal(result.error,'invalid-envelope');
+ assert.equal(result.response,notice);
+ assert.equal(result.pmd,undefined);
+});
+
+test('05-RC1 · ordinal original, herencia, corte y reanudación entre hermanos',async()=>{
+ const {semanticLabRows}=await import('../src/lib/pmd-rows.mjs');
+ for(const marker of ['1.º','1.ª']){
+  for(const spelling of [marker,marker.replace('.','\\.')]){
+   const pmd='- '+spelling+' [numberingOrigin=original; numbering=none]\n'+
+    '  - Uno [numbering=arabic; numberingOrigin=editorial]\n'+
+    '    - A\n    - inciso [numbering=none]\n      - detalle\n    - B\n  - Dos [numbering=arabic; numberingOrigin=editorial]';
+   const cells=semanticLabRows(pmd).flat();
+   assert.deepEqual(cells.map(c=>c.numberLabel),[marker,'1.','1.',undefined,undefined,'2.','2.']);
+   assert.ok(renderLab(pmd,marker+' Uno A inciso detalle B Dos').faithful);
+  }
+ }
+});

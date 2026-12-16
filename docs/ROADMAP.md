@@ -4,6 +4,10 @@
 
 **PMD-AI congelado.** Conservar [05](semantic-prompt-05.md) con sus seis documentos como selección predeterminada del laboratorio y [03](semantic-prompt.md) por compatibilidad. [Hashes](../experiments/phase1/inventory.json). Sin promover anexos, generar variantes ni abrir la reserva. Reabrir solo por defecto reproducible con entrada, salida, resultado esperado y regresión.
 
+**Mantenimiento documental · [05-RC1](semantic-prompt-05-rc1.md) inactiva** ([SHA-256](semantic-prompt-05-rc1.json), secciones según `experiments/phase1/audit.py`). SEM-FIX-01–05 y AUD-01–04 precisan entrada y error, cotejo, numeración, raíz, conectores y cantidades. No hay evidencia suficiente de equivalencia semántica para sustituir 05.
+
+Usar como referencia el contrato del laboratorio con título y `explicitHeading:false`. TreeTable reconoce el ordinal tras decodificar Markdown (`1\.º` → `1.º`, también admite el punto sin escape). RC1 prescribe el punto escapado. El aviso en texto plano queda fuera del PMD. El laboratorio rechaza su estructura y el agente conserva la respuesta como error `invalid-envelope`, sin motivo tipado. El revisor antiguo exige otra cabecera y sigue fuera del alcance de RC1.
+
 | Línea | Resultado y evidencia | Condición para avanzar |
 |---|---|---|
 | 01A–B · evaluación ciega | [Reserva cerrada, resultado inconcluso](../experiments/phase1/reserve/work-01b.md). Faltan 5 de 480 estados. E2-R1 congelada. | Conservar el protocolo. No inferir respuestas ni promover la candidata. |
