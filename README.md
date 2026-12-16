@@ -46,3 +46,7 @@ Revisar de forma aislada las pruebas de #5 y #74, la persistencia de #138 y el c
 | [#206](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/206) | [test/pmd-ai-num-literal-04](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/26e86a2a9eb22a6f21809818adbd9d18a206cd2e) | test/pmd-ai-num-literal-03 | PMD-AI-NUM-LITERAL-04 — real Chromium integration (NO FUSIONAR) |
 | [#207](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/207) | [test/pmd-ai-num-literal-05](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/b6e8bdda7a679ccae96b050835fd26629a61f1f6) | test/pmd-ai-num-literal-04 | PMD-AI-NUM-LITERAL-05 — physical candidate Art40 archive (NO FUSIONAR) |
 | [#208](https://github.com/PabloGonzalezRuiz/AstroXmind/pull/208) | [test/xm-native-presentation-01](https://github.com/PabloGonzalezRuiz/AstroXmind/tree/8bc4a3d1f55cc3e476e49f8f021b1c15030600bf) | test/pmd-ai-num-literal-05 | XM-NATIVE presentation — metadata, style, literal (NO FUSIONAR) |
+
+## Ampliación del 16 de diciembre
+
+Se incorporan #1 (dependencias), #2 (cuadernos TAI) y #217 (escritor alternativo), comparadas con cbd7aba6. El inventario acumulado conserva 145 revisiones, incluidas las 35 PR abiertas en esa base. La restauración sigue el procedimiento anterior.

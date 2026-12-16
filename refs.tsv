@@ -140,3 +140,6 @@ test/sem-lab-13b2	265e4053353a2cd3313e3fc202cf47d0794b55d2
 test/tt-align-vertical-01	6e4e9ee95c717ea4934b10f3b023c621c9e8d02c
 test/tt-root-01b	7aca0601838e428e0fd769f610c6dd9fc071384b
 test/xm-native-presentation-01	8bc4a3d1f55cc3e476e49f8f021b1c15030600bf
+feature/xm-core-03	e42bb4a346273ac0deb69142b42f57e5df7ca102
+content/tai-practicos-fusion	12e627990a08a7dc5bfd4a52bd1275ce0ba053ac
+security/ast-003-5-dependency-upgrade	9009ca94f7ef604b9c0fd2178ff84394d7642807

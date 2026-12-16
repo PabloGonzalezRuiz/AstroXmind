@@ -2197,5 +2197,88 @@
       "tests/pmd-ai-num-literal-04-chromium.test.mjs"
     ],
     "kind": "divergente"
+  },
+  "feature/xm-core-03": {
+    "sha": "e42bb4a346273ac0deb69142b42f57e5df7ca102",
+    "pr": 217,
+    "base": "main",
+    "ancestor": "4e95a88e6ee3b5a13a1faae1a6b678a93dd8c3fa",
+    "files": 11,
+    "different": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/wiki-ci.yml",
+      "docs/09-continuation.md",
+      "scripts/prepare-tt05-core.mjs",
+      "scripts/tt-native-create-candidate.mjs",
+      "src/lib/semantic-batch-review.mjs",
+      "src/lib/semantic-lab-xmind.mjs",
+      "tests/fixtures/semantic-compact-development.json",
+      "tests/semantic-lab.test.mjs",
+      "tests/tt-native-create-candidate.test.mjs",
+      "tests/tt05-workspace.test.mjs"
+    ],
+    "kind": "divergente"
+  },
+  "content/tai-practicos-fusion": {
+    "sha": "12e627990a08a7dc5bfd4a52bd1275ce0ba053ac",
+    "pr": 2,
+    "base": "main",
+    "ancestor": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+    "files": 15,
+    "different": [
+      "astro.config.mjs",
+      "docs/04-project-status.md",
+      "docs/05-task-register.md",
+      "docs/09-continuation.md",
+      "docs/audits/2026-11-15-iphone-private-site.md",
+      "docs/audits/2026-11-15-practicos-fusion.md",
+      "docs/practicos-sources.json",
+      "package.json",
+      "scripts/generate-app-assets.mjs",
+      "src/content/docs/index.mdx",
+      "src/content/docs/iphone.md",
+      "src/content/docs/practicos/cuaderno.md",
+      "src/content/docs/practicos/fuentes.md",
+      "src/content/docs/practicos/index.md",
+      "src/content/docs/practicos/soluciones.md"
+    ],
+    "kind": "divergente"
+  },
+  "security/ast-003-5-dependency-upgrade": {
+    "sha": "9009ca94f7ef604b9c0fd2178ff84394d7642807",
+    "pr": 1,
+    "base": "main",
+    "ancestor": "08860de1402fe372ed3e61720fa31eab059ee6c9",
+    "files": 27,
+    "different": [
+      ".github/workflows/ast-003-5-license-evidence.yml",
+      ".github/workflows/ast-003-6-navigation.yml",
+      ".github/workflows/security-upgrade-candidate.yml",
+      ".github/workflows/stable-candidate-acceptance.yml",
+      "LICENSE",
+      "astro.config.mjs",
+      "docs/00-master-prompt.md",
+      "docs/03-roadmap.md",
+      "docs/05-task-register.md",
+      "docs/08-decisions.md",
+      "docs/09-continuation.md",
+      "docs/audits/2026-11-14-ast-003-5-license-review.md",
+      "docs/audits/2026-11-14-ast-003-6-navigation.md",
+      "docs/audits/2026-11-14-pre-merge-final-review.md",
+      "docs/audits/2026-11-15-deep-audit-roadmap.md",
+      "docs/audits/2026-11-15-third-party-license-matrix.md",
+      "docs/audits/ast-003-5-upgrade-candidate.md",
+      "package-lock.json",
+      "package.json",
+      "public/404/index.html",
+      "public/favicon.svg",
+      "scripts/check_navigation.py",
+      "scripts/license_distribution_evidence.py",
+      "scripts/test_check_navigation.py",
+      "src/content/docs/examenes-oficiales/index.md",
+      "src/content/docs/index.mdx",
+      "src/content/docs/practicos-tai/index.md"
+    ],
+    "kind": "divergente"
   }
 }
