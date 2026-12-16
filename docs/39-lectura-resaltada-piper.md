@@ -6,7 +6,7 @@ El núcleo de [Eco](../src/lib/eco/eco-reading.mjs) coordina una lectura activa 
 
 La wiki y el laboratorio independiente compilan los mismos módulos de `src/lib/eco/`. Ambos usan `scripts/prepare-piper.mjs`, que comprueba el SHA del modelo y reutiliza los archivos locales disponibles. La inferencia se ejecuta en el navegador. El laboratorio requiere sus dependencias de npm y acceso inicial a los activos si no están preparados.
 
-Aurora conserva el árbol de apartados, la selección por pulsación prolongada y el temporizador personalizado. En Historia, «Usar narración sincronizada» permite aplicar a la selección el MP3 y las marcas originales por frase. El reproductor MP3 sigue disponible directamente. Al iniciar una modalidad se detiene la otra. El texto y los identificadores editoriales no cambian.
+Aurora conserva el árbol de apartados, la selección por pulsación prolongada y el temporizador personalizado. En Historia, «Usar narración sincronizada» permite aplicar a la selección el MP3 y las marcas originales por frase. El reproductor MP3 sigue disponible directamente. Al iniciar una modalidad se detiene la otra. En Android, cuando Media Session está disponible, se comunica el estado con el título genérico «Eco · AstroXmind». El texto y los identificadores editoriales no cambian.
 
 ## ECO-CACHE-01 · Diseño de audio persistente (2026-12-07)
 

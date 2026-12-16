@@ -928,3 +928,18 @@ test('Eco usa las mismas versiones de voz en la wiki y el laboratorio',()=>{
   assert.equal(lab.packages['node_modules/'+dep].integrity,wiki.packages['node_modules/'+dep].integrity);
  }
 });
+
+test('Eco Android comparte estado multimedia y no revela el título del documento',async()=>{
+ const {mediaState}=await import('../src/lib/eco/eco-reading.mjs');
+ const session={};
+ const win={navigator:{userAgent:'Android',mediaSession:session},MediaMetadata:class{constructor(data){Object.assign(this,data);}}};
+ mediaState(win,'playing');
+ assert.deepEqual({...session.metadata},{title:'Eco · AstroXmind'});
+ assert.equal(session.playbackState,'playing');
+ mediaState(win,'paused');assert.equal(session.playbackState,'paused');
+ mediaState(win,'none');assert.equal(session.metadata,null);
+ win.navigator.userAgent='Safari';mediaState(win,'playing');assert.equal(session.metadata,null);
+ win.navigator.userAgent='Android';
+ Object.defineProperty(win.navigator,'mediaSession',{get(){throw Error('disabled');}});
+ assert.doesNotThrow(()=>mediaState(win,'playing'));
+});

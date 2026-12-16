@@ -33,7 +33,7 @@ const {recorded=false}=Astro.props as {recorded?:boolean};
 </study-reader>
 <script>
   import {reportFailure} from "../../lib/diagnostics.mjs";
-  import {stopEco} from '../../lib/eco/eco-reading.mjs';
+  import {mediaState,stopEco} from '../../lib/eco/eco-reading.mjs';
   import { studyRangeText, createSleepTimer } from '../../lib/study-reader.mjs';
   import { validateReadingCues } from '../../lib/reading-sync.mjs';
   class StudyReader extends HTMLElement {
@@ -72,7 +72,10 @@ const {recorded=false}=Astro.props as {recorded?:boolean};
       }).then(value => { cues = validateReadingCues(value); if (pendingHeading !== undefined) seekHeading(pendingHeading); }).catch(error => reportFailure(window,"lectura.audio",error));
       let audioFrame = 0;
       let audioBoundary: (() => void) | null = null;
-      const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null; audio?.pause(); };
+      const stopAudio = () => { cancelAnimationFrame(audioFrame); audioBoundary = null;
+        if (this.dataset.audioPlaying || audio?.paused) mediaState(window, 'none');
+        delete this.dataset.audioPlaying;
+        audio?.pause(); };
       audio?.addEventListener('timeupdate', () => audioBoundary?.());
       audio?.addEventListener('ended', () => audioBoundary?.());
       document.addEventListener('visibilitychange', () => audioBoundary?.());
@@ -214,9 +217,13 @@ const {recorded=false}=Astro.props as {recorded?:boolean};
         delete this.dataset.playing;
         scope?.querySelectorAll('.reading-active').forEach(part => part.classList.remove('reading-active'));
       });
-      audio?.addEventListener('play', () => { if (audio.paused) return; stopEco(window); this.dataset.audioPlaying = 'true'; });
-      audio?.addEventListener('pause', () => { delete this.dataset.audioPlaying; });
-      audio?.addEventListener('ended', () => { delete this.dataset.audioPlaying; });
+      audio?.addEventListener('play', () => { if (audio.paused) return; stopEco(window); this.dataset.audioPlaying = 'true'; mediaState(window, 'playing'); });
+      audio?.addEventListener('pause', () => {
+        if (!this.dataset.audioPlaying || !audio.paused) return;
+        delete this.dataset.audioPlaying;
+        mediaState(window, audio.ended ? 'none' : 'paused');
+      });
+      audio?.addEventListener('ended', () => { if (audio.ended && this.dataset.audioPlaying) mediaState(window, 'none'); delete this.dataset.audioPlaying; });
       audio?.addEventListener('timeupdate', refreshSleep);
       document.addEventListener('visibilitychange', refreshSleep);
       window.addEventListener('focus', refreshSleep);

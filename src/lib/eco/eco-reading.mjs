@@ -8,6 +8,21 @@ const activeByWindow=new WeakMap();
 const sessionByWindow=new WeakMap();
 export function stopEco(win){activeByWindow.get(win)?.();}
 
+// Android recibe únicamente el estado de Eco. Nunca exponer títulos o selecciones.
+export function mediaState(win,state){
+  try{
+    if(!/Android/i.test(win.navigator.userAgent)||!win.MediaMetadata)return;
+    const session=win.navigator.mediaSession;
+    if(!session)return;
+    if(state==='playing'&&session.metadata?.title!=='Eco · AstroXmind'){
+      session.metadata=new win.MediaMetadata({title:'Eco · AstroXmind'});
+    }
+    if(session.metadata?.title!=='Eco · AstroXmind')return;
+    if(session.playbackState!==state)session.playbackState=state;
+    if(state==='none')session.metadata=null;
+  }catch{ /* La interfaz multimedia opcional no debe interrumpir el audio. */ }
+}
+
 /** Controlador compartido. El adaptador posee la semántica y el estado visual; Eco posee la sesión y el audio. */
 export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   const doc=frame.ownerDocument,win=doc.defaultView;
@@ -64,7 +79,9 @@ export function installEcoReading(adapter,frame,workerUrl,playerOverride){
   sleep.addEventListener('change',()=>{win.clearInterval(sleepInterval);deadline=Number(sleep.value)?Date.now()+Number(sleep.value)*60000:0;if(deadline){tickSleep();sleepInterval=win.setInterval(tickSleep,1000);}else clearSleep();});
   const diagnostic=(outcome,code,kind)=>win.dispatchEvent(new win.CustomEvent('astroxmind:component-diagnostic',{detail:{phase:'lectura.audio',outcome,code,kind}}));
   // Evento local de interfaz: referencias DOM efímeras, nunca texto ni telemetría.
-  const sync=(state,segment=null)=>{if(adapter.selectionRoot)doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-state',{detail:{root:adapter.selectionRoot,target:segment?adapter.syncTarget?.(segment)??adapter.selectionRoot:null,state,follow:dock.querySelector('[data-eco-follow]').checked,index:run?.index??0,length:run?.length??0}}));};
+  const sync=(state,segment=null)=>{
+    mediaState(win,state==='reading'?'playing':state==='paused'?'paused':'none');
+    if(adapter.selectionRoot)doc.dispatchEvent(new win.CustomEvent('astroxmind:eco-state',{detail:{root:adapter.selectionRoot,target:segment?adapter.syncTarget?.(segment)??adapter.selectionRoot:null,state,follow:dock.querySelector('[data-eco-follow]').checked,index:run?.index??0,length:run?.length??0}}));};
   const clock=()=>win.performance.now();
   let traceStart=0,traceId=0;const marks=new Map();
   const trace=(stage,outcome='ok',code,kind,measured)=>{const now=clock();const durationMs=Number.isSafeInteger(measured)&&measured>=0?measured:Math.max(0,Math.round(now-(marks.get(stage)??traceStart)));if(outcome==='start')marks.set(stage,now);win.dispatchEvent(new win.CustomEvent('astroxmind:eco-trace',{detail:{stage,outcome,code,kind,session:traceId,durationMs}}));};
