@@ -72,3 +72,27 @@ test('cached Markdown URLs are resolved again at render time using stable identi
  assert.equal(rendered.querySelector('a').getAttribute('href'),'/base/renamed/#ref-detail');
  assert.ok(rendered.querySelector('code').text.includes('doc:doc-999999'));
 });
+
+test('shared DOM preserves citations and graphs and still rejects broken targets',async()=>{
+ const {parse}=await import('node-html-parser');
+ const {addDocumentGraphs}=await import('../scripts/document-graph.mjs');
+ const index=makeIndex();
+ const strings=pages();
+ const roots=new Map();
+ for(const [id,body] of strings){
+  const html=body+'<aside data-reference-relations hidden></aside><aside data-document-graph hidden></aside>';
+  strings.set(id,html);
+  roots.set(id,parse(html));
+ }
+ const annotate=documents=>{
+  const result=validateRenderedReferences(index,documents,{annotate:true});
+  addDocumentGraphs(index,result.references,documents);
+  return result;
+ };
+ const original=roots.get('doc-000002');
+ assert.deepEqual(annotate(roots),annotate(strings));
+ for(const [id,page] of roots)assert.equal(page.toString(),strings.get(id));
+ assert.equal(roots.get('doc-000002'),original);
+ original.querySelector('#ref-detail').remove();
+ assert.throws(()=>validateRenderedReferences(index,roots),/destino inexistente/);
+});

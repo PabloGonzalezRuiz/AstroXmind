@@ -41,7 +41,8 @@ function diagram(neighbors) {
 export function addDocumentGraphs(index, references, pages) {
   const connections = documentConnections(index, references);
   for (const id of index.traversal) {
-    const page = parse(pages.get(id));
+    const input = pages.get(id);
+    const page = typeof input === 'string' ? parse(input) : input;
     const graph = page.querySelector('[data-document-graph]');
     if (!graph) throw new Error(`Grafo documental: falta el contenedor para ${id}.`);
     const neighbors = [...connections.get(id)];
@@ -55,6 +56,6 @@ export function addDocumentGraphs(index, references, pages) {
       ${total ? `<div data-graph-layout>${diagram(neighbors)}<ol>${items}</ol></div>` : '<p>Este documento no tiene conexiones directas.</p>'}
       ${total > visualLimit ? `<p>El dibujo muestra ${visualLimit} conexiones. La lista incluye las ${total}.</p>` : ''}`;
     graph.removeAttribute('hidden');
-    pages.set(id, page.toString());
+    if (typeof input === 'string') pages.set(id, page.toString());
   }
 }

@@ -1,5 +1,6 @@
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { parse } from 'node-html-parser';
 import { addDocumentGraphs } from './document-graph.mjs';
 import { writeBranchExports } from './branch-export.mjs';
 import { loadNavigation } from './navigation-content.mjs';
@@ -12,7 +13,7 @@ export default function navigationIntegration() {
   return {
     name: 'astroxmind-navigation',
     hooks: {
-      'astro:config:setup': ({ updateConfig }) => {
+      'astro:config:setup': ({ updateConfig, command }) => {
         const moduleId = 'virtual:astroxmind/navigation';
         const resolvedId = '\0' + moduleId;
         updateConfig({ vite: { plugins: [{
@@ -20,10 +21,15 @@ export default function navigationIntegration() {
           resolveId(id) { if (id === moduleId) return resolvedId; },
           load(id) {
             if (id !== resolvedId) return;
-            // Read on each server render, so parent/order edits also work in dev.
+            // Sólo el módulo de una compilación comparte el índice inmutable.
+            // El servidor de desarrollo vuelve a leer los cambios en cada consulta.
             const loader = fileURLToPath(new URL('./navigation-content.mjs', import.meta.url));
             const options = { base: config.base, trailingSlash: config.trailingSlash, format: config.build.format };
-            return `import { loadNavigation } from ${JSON.stringify(loader)}; export function getNavigationIndex() { return loadNavigation(${JSON.stringify(fileURLToPath(config.root))}, ${JSON.stringify(options)}); }`;
+            const read = `loadNavigation(${JSON.stringify(fileURLToPath(config.root))}, ${JSON.stringify(options)})`;
+            const getter = command === 'build'
+              ? `const index = ${read}; export function getNavigationIndex() { return index; }`
+              : `export function getNavigationIndex() { return ${read}; }`;
+            return `import { loadNavigation } from ${JSON.stringify(loader)}; ${getter}`;
           },
         }] } });
       },
@@ -42,11 +48,11 @@ export default function navigationIntegration() {
           if (!existsSync(new URL(output, dir))) throw new Error(`Navegación: falta la página generada para ${id}: ${output}.`);
           const file = new URL(output, dir);
           files.set(id, file);
-          pages.set(id, readFileSync(file, 'utf8'));
+          pages.set(id, parse(readFileSync(file, 'utf8')));
         }
         const references = validateRenderedReferences(index, pages, { annotate: true });
         addDocumentGraphs(index, references.references, pages);
-        for (const [id, html] of pages) writeFileSync(files.get(id), html);
+        for (const [id, page] of pages) writeFileSync(files.get(id), page.toString());
         writeFileSync(new URL('references.json', dir), JSON.stringify(references, null, 2) + '\n');
         logger.info(`Referencias resueltas y verificadas: ${references.references.length}`);
         writeFileSync(new URL('navigation.json', dir), JSON.stringify(index, null, 2) + '\n');

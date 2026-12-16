@@ -7,8 +7,8 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
   const pages = new Map();
   for (const id of index.traversal) {
     const html = htmlByDocument.get(id);
-    if (typeof html !== 'string') throw new Error(`Referencias: falta HTML de ${id}.`);
-    const page = parse(html);
+    if (typeof html !== 'string' && !html?.querySelectorAll) throw new Error(`Referencias: falta HTML de ${id}.`);
+    const page = typeof html === 'string' ? parse(html) : html;
     const ids = new Set();
     for (const element of page.querySelectorAll('[id]')) {
       const target = element.getAttribute('id');
@@ -65,7 +65,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
         panel.innerHTML = sections;
         panel.removeAttribute('hidden');
       }
-      htmlByDocument.set(id, page.toString());
+      if (typeof htmlByDocument.get(id) === 'string') htmlByDocument.set(id, page.toString());
     }
   }
   return { schemaVersion: annotate ? 2 : 1, references };
