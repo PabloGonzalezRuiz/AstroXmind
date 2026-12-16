@@ -1,0 +1,39 @@
+{
+  "version": "SEM-PROMPT-05-RC1",
+  "active": false,
+  "base": "742de132998aed820e06ba6e8424ec7292cca35a",
+  "stableSha256": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
+  "sha256": "e745b149230911935e42b2c96d9889dfe74e17864f93132081989efbdaef06a1",
+  "sections": [
+    [
+      "README.md",
+      1293,
+      "bed827eddcf40adefc57fb7041efe73c413b6959a1175a68a58ef86e890e22de"
+    ],
+    [
+      "pmd-treetable-implemented.md",
+      2662,
+      "325f6384b7b91cbea77c0e94b98dbb646c61d43f4b5347f5135bb2a8800fe518"
+    ],
+    [
+      "catalog.json",
+      2298,
+      "7481f9a0d5fb65a4806a562da45a1c2af9b5b9a0ee04abf8425089ecd9f3239d"
+    ],
+    [
+      "semantic-rules.md",
+      4396,
+      "2b521522d5703113c17ee278a37ff4c771135272a1340a9f053a8d7c155241c5"
+    ],
+    [
+      "examples.md",
+      1695,
+      "fb8a118dd25256eefb94cb32fdab8ee62609f50c5e205e463394b92cdcfb399b"
+    ],
+    [
+      "validation.md",
+      1061,
+      "d3d8824199bc098c92e79e71a94d45d379b088928fee642c164d56dd3d60adb1"
+    ]
+  ]
+}
