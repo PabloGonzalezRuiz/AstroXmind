@@ -1,0 +1,52 @@
+name: JSON-05 Gemini 159 once
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: ['.github/workflows/json05-once.yml']
+permissions:
+  contents: read
+jobs:
+  article:
+    if: github.event.before == '0b17bd17f0d4f6c3dc37f474bcab09202a8ac9fd' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: experiments/json05
+      - name: Verify documents
+        working-directory: experiments/json05
+        run: sha256sum -c SHA256SUMS.txt
+      - name: One generateContent request
+        working-directory: experiments/json05
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync,readdirSync,writeFileSync} from 'node:fs'
+          import {gzipSync} from 'node:zlib'
+          const names=readdirSync('documents').filter(n=>/^0[1-6]-|^07-159.txt$/.test(n)).sort()
+          if(names.length!==7||!process.env.GEMINI_API_KEY) process.exit(1)
+          const parts=names.map(n=>({text:readFileSync('documents/'+n,'utf8')}))
+          const body={contents:[{role:'user',parts}],generationConfig:{responseMimeType:'application/json',candidateCount:1}}
+          const res=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent',{
+            method:'POST',redirect:'error',signal:AbortSignal.timeout(120000),
+            headers:{'Content-Type':'application/json','x-goog-api-key':process.env.GEMINI_API_KEY},
+            body:JSON.stringify(body)
+          })
+          console.log('HTTP',res.status)
+          if(!res.ok) process.exit(1)
+          const {modelVersion,usageMetadata,candidates}=await res.json()
+          const c=candidates?.[0]
+          const answer={modelVersion,usageMetadata,candidates:[{finishReason:c?.finishReason,content:{parts:c?.content?.parts?.filter(p=>!p.thought).map(p=>({text:p.text}))}}]}
+          const json=JSON.stringify(answer)
+          if(json.includes(process.env.GEMINI_API_KEY)) process.exit(1)
+          writeFileSync('response.json',json)
+          console.log('ARTICLE159_RESULT='+gzipSync(json).toString('base64'))
+          NODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: json05-159
+          path: experiments/json05/response.json
+          retention-days: 7
