@@ -1,0 +1,72 @@
+=== 03 · Esquema ===
+{
+  "type": "object",
+  "properties": {
+    "estado": {
+      "type": "string",
+      "enum": [
+        "OK",
+        "REQUIERE REVISION"
+      ]
+    },
+    "motivo": {
+      "type": "string"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "tema": {
+      "type": "string"
+    },
+    "nodos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nodo"
+      }
+    }
+  },
+  "required": [
+    "estado",
+    "motivo",
+    "titulo",
+    "tema",
+    "nodos"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "nodo": {
+      "type": "object",
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "original",
+            "texto",
+            "editorial",
+            "descriptor"
+          ]
+        },
+        "texto": {
+          "type": "string"
+        },
+        "destacado": {
+          "type": "boolean"
+        },
+        "hijos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nodo"
+          }
+        }
+      },
+      "required": [
+        "tipo",
+        "texto",
+        "destacado",
+        "hijos"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
+

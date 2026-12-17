@@ -1,6 +1,6 @@
 # JSON-05 — Continuidad experimental
 
-Fecha: 2026-12-17. Estado: pendiente de ejecución. Este documento registra decisiones del operador; no acredita implementación ni congelación efectiva.
+17 de diciembre de 2026 · Integración parcial en rama experimental.
 
 ## Decisiones aprobadas
 
@@ -11,10 +11,10 @@ Fecha: 2026-12-17. Estado: pendiente de ejecución. Este documento registra deci
 - Integrar el validador y conversor determinista JSON → PMD en el laboratorio, reutilizando el motor existente.
 - Preparar la conexión con Gemini mediante la API existente, inicialmente desactivada.
 
-## Reanudación
+## Prueba local
 
-Consultar AGENTS.md, docs/09-continuation.md y ROADMAP.md; comprobar HEAD real y recuperar los documentos y ejemplos originales JSON-04/05 antes de congelarlos. No reconstruirlos de memoria. Implementar en el laboratorio, verificar fidelidad literal y regresiones automatizadas, y actualizar continuidad y hoja de ruta. No duplicar motores, modificar producción, repetir pruebas físicas innecesarias ni realizar llamadas reales a Gemini. Mantener la API desactivada por defecto.
+Desde la raíz, ejecutar `node --test experiments/json05/gemini.test.mjs` con Node 24 y dependencias instaladas. En experiments/json05, SHA256SUMS.txt identifica los seis TXT comunes, tres objetivos y seis pares JSON/PMD. El ZIP de continuidad conserva JSON-04 completo. convert.mjs adapta Local/validar.mjs de ese respaldo para estos pilotos.
 
-## Checkpoint
+previewGemini requiere activación expresa y transporte inyectado. Envía siete partes en un turno. El esquema recursivo viaja en 03 y la validación es local. renderLab comprueba la lectura antes de devolver una propuesta pendiente de revisión. No escribe en el editor. Solo se ha probado con respuestas archivadas y transporte simulado.
 
-Únicamente documentación de decisiones. No se han ejecutado cambios funcionales, congelaciones, pruebas ni conexiones externas. La próxima sesión debe verificar los artefactos originales y continuar desde el estado real del repositorio.
+Pendiente localizar la configuración de servidor existente y conectar la interfaz. No se han probado credenciales, modelo, servicio real, CI ni Wiki. No activar ni desplegar automáticamente.

@@ -30,3 +30,7 @@ Auditoría del 16-12-2026: #194–195 (8 commits exclusivos, 128 de retraso, 4 a
 ## Aplazado
 
 Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.
+
+## [JSON-05 experimental](JSON-05-continuation.md)
+
+Transporte simulado y lectura local comprobados en los tres pilotos. Pendientes configuración del servidor e interfaz. Gemini desactivado.

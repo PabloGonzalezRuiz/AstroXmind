@@ -1,0 +1,41 @@
+=== 05 · Ejemplos ===
+Ejemplo sintético completo
+Custodia de objetos
+1. El depósito custodiará las llaves, los sellos o las etiquetas.
+
+{"estado": "OK", "motivo": "", "titulo": "Custodia de objetos", "tema": "OBJETOS EN CUSTODIA", "nodos": [{"tipo": "original", "texto": "1.", "destacado": false, "hijos": [{"tipo": "texto", "texto": "El depósito custodiará", "destacado": false, "hijos": [{"tipo": "editorial", "texto": "las llaves,", "destacado": false, "hijos": []}, {"tipo": "editorial", "texto": "los sellos o", "destacado": false, "hijos": []}, {"tipo": "editorial", "texto": "las etiquetas.", "destacado": false, "hijos": []}]}]}]}
+
+Conserva «o» y el ámbito del marcador. En «El almacén pesará y etiquetará los paquetes antes del traslado.» el objeto y el plazo se aplican a ambas acciones. Evita subordinarlos únicamente al último verbo. La coordinación por sí sola no exige numeración.
+
+Ejemplos parciales independientes. Observa cómo las dos alternativas de cada grupo comparten padre. En el segundo ejemplo «y» enlaza la serie exterior.
+
+Literal de ejemplo → Elige entre uno, dos o tres.
+Nodo de ejemplo → {"tipo":"texto","texto":"Elige entre","destacado":false,"hijos":[{"tipo":"editorial","texto":"uno,","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"dos o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"tres.","destacado":false,"hijos":[]}]}
+
+Literal de ejemplo → Se admiten cajas rojas o azules, bolsas de papel o de tela y sobres.
+Nodo de ejemplo → {"tipo":"texto","texto":"Se admiten","destacado":false,"hijos":[{"tipo":"editorial","texto":"cajas","destacado":false,"hijos":[{"tipo":"editorial","texto":"rojas o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"azules,","destacado":false,"hijos":[]}]},{"tipo":"editorial","texto":"bolsas","destacado":false,"hijos":[{"tipo":"editorial","texto":"de papel o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"de tela","destacado":false,"hijos":[]}]},{"tipo":"editorial","texto":"y sobres.","destacado":false,"hijos":[]}]}
+
+
+
+
+Ejemplos sintéticos de alcance. Cada objeto representa un apartado completo dentro de nodos.
+
+SEM-01
+1. El taller recibe las piezas. La oficina registra la entrega.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"El taller recibe las piezas.","destacado":false,"hijos":[]},{"tipo":"texto","texto":"La oficina registra la entrega.","destacado":false,"hijos":[]}]}
+La segunda acción tiene sujeto propio. Ambas acciones pertenecen al apartado.
+
+SEM-02
+1. Si el aviso permanece sin respuesta durante cinco días, la oficina cerrará el expediente.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"Si el aviso permanece sin respuesta durante","destacado":false,"hijos":[{"tipo":"texto","texto":"cinco días,","destacado":true,"hijos":[]}]},{"tipo":"texto","texto":"la oficina cerrará el expediente.","destacado":false,"hijos":[]}]}
+La condición incluye el plazo. Al terminar la condición se cierra esa rama y la consecuencia continúa en el mismo apartado.
+
+SEM-03
+1. El almacén acepta cajas y sobres durante el turno de mañana.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"El almacén acepta","destacado":false,"hijos":[{"tipo":"editorial","texto":"cajas y","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"sobres","destacado":false,"hijos":[]},{"tipo":"texto","texto":"durante el turno de mañana.","destacado":false,"hijos":[]}]}]}
+El verbo y el horario se aplican a ambos objetos. El horario va después de la serie como continuación sin numerar.
+
+SEM-04
+1. Tras la inspección o en caso de avería, el equipo revisará el motor.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"editorial","texto":"Tras la inspección o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"en caso de avería,","destacado":false,"hijos":[]},{"tipo":"texto","texto":"el equipo revisará el motor.","destacado":false,"hijos":[]}]}
+«Tras» solo rige «la inspección». La lectura «Tras en caso de avería» revela que esa preposición pertenece a la primera opción.
