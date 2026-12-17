@@ -40,7 +40,12 @@ export function geminiTransport({apiKey,fetcher}){
       headers:{'Content-Type':'application/json','x-goog-api-key':apiKey},
       body:JSON.stringify(body)
     })
-    if(!result.ok) throw Error('provider-http-error')
+    if(!result.ok) {
+      const error = Error('provider-http-error')
+      error.status = result.status
+      error.retryAfter = result.headers?.get?.('retry-after')
+      throw error
+    }
     return result.json()
   }
 }
