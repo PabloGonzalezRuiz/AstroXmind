@@ -14,6 +14,10 @@ const result=await pilotGroq({objective:read('documents/07-'+id+'.txt'),strict:f
     body:JSON.stringify(body),signal:AbortSignal.timeout(240000)
   })
   if(!response.ok) throw Error('Groq HTTP '+response.status)
-  return response.json()
+  const reply=await response.json()
+  const reason=reply.choices?.[0]?.finish_reason
+  const usage=reply.usage
+  console.error(JSON.stringify({http:response.status,finish_reason:["length","stop","content_filter","tool_calls"].includes(reason)?reason:"other",input:usage?.prompt_tokens,output:usage?.completion_tokens,reasoning:usage?.completion_tokens_details?.reasoning_tokens}))
+  return reply
 }})
 process.stdout.write(result.pmd)

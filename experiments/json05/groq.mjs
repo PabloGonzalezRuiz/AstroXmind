@@ -4,6 +4,7 @@ export function groqBody(parts,strict=false){
   const schema=JSON.parse(parts[2].text.split('\n').slice(1).join('\n'))
   return {
     model:'openai/gpt-oss-120b',
+    max_completion_tokens:8192,reasoning_effort:'low',temperature:0.1,
     messages:[
       {role:'system',content:'Procesa los siete bloques en orden según el protocolo 01. Devuelve únicamente el objeto JSON de 02 y 03.'},
       {role:'user',content:parts.map(({text})=>({type:'text',text}))}
