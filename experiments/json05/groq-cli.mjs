@@ -1,0 +1,19 @@
+import {readFileSync} from 'node:fs'
+import {pilotGroq} from './groq.mjs'
+const [id,...flags]=process.argv.slice(2)
+if(!['040','099','159'].includes(id)||flags.some(f=>!['--strict','--send'].includes(f))) throw Error('040 | 099 | 159 [--strict] [--send]')
+const read=p=>readFileSync(new URL(p,import.meta.url),'utf8')
+const live=flags.includes('--send')
+const result=await pilotGroq({objective:read('documents/07-'+id+'.txt'),strict:flags.includes('--strict'),send:async body=>{
+  console.error(live?'GROQ API':'SIMULACIÓN LOCAL',body.model,body.response_format.type,body.messages[1].content.length)
+  if(!live) return {choices:[{finish_reason:'stop',message:{content:read('resultados/'+id+'-JSON-05.json')}}]}
+  const key=process.env.GROQ_API_KEY
+  if(!key) throw Error('missing GROQ_API_KEY')
+  const response=await fetch('https://api.groq.com/openai/v1/chat/completions',{
+    method:'POST',redirect:'error',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},
+    body:JSON.stringify(body),signal:AbortSignal.timeout(240000)
+  })
+  if(!response.ok) throw Error('Groq HTTP '+response.status)
+  return response.json()
+}})
+process.stdout.write(result.pmd)
