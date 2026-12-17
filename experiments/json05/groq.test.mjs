@@ -15,3 +15,9 @@ for(const id of ['040','099','159']) for(const strict of [false,true]) test('Gro
   assert.equal(result.pmd,read('resultados/'+id+'-JSON-05.md'))
 })
 test('salida truncada',async()=>assert.rejects(pilotGroq({objective:read('documents/07-040.txt'),send:async()=>({choices:[{finish_reason:'length'}]})}),/incomplete/))
+test('conserva salida rechazada sin credenciales',async()=>{
+  const {groqFailure}=await import('./groq.mjs')
+  const s=groqFailure(400,{error:{message:'dummyKey',failed_generation:'{truncado',code:'json_validate_failed'},key:'private'},'dummyKey')
+  assert.equal(JSON.parse(s).failed_generation,'{truncado')
+  assert.doesNotMatch(s,/dummyKey|private/)
+})

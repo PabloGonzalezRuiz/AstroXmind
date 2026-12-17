@@ -21,3 +21,9 @@ export async function pilotGroq({objective,strict=false,send}){
      typeof choice.message?.content!=='string') throw Error('groq-incomplete')
   return validateProposal(choice.message.content,target)
 }
+
+export function groqFailure(http,data,key){
+  const {type,code,message,failed_generation}=data?.error??{}
+  const json=JSON.stringify({http,type,code,message,failed_generation},null,2)
+  return (key?json.replaceAll(key,'[redacted]'):json).replace(/gsk_[\w-]+/g,'[redacted]')
+}
