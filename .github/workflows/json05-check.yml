@@ -1,0 +1,30 @@
+name: Gemini connection check
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: ['.github/workflows/json05-check.yml']
+permissions: {}
+jobs:
+  check:
+    if: github.event.before == '2a4ba69183f0c5b7250fb9dde38076d923968626'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check Gemini models list
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          node <<'NODE'
+          const key = process.env.GEMINI_API_KEY
+          if (!key) { console.error('Secret unavailable'); process.exit(1) }
+          fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=1', {
+            headers: {'x-goog-api-key': key},
+            redirect: 'error', signal: AbortSignal.timeout(20000)
+          }).then(async response => {
+            console.log('HTTP',response.status)
+            if (response.status !== 200) { process.exitCode = 1; return }
+            const data = await response.json()
+            if (!data.models?.[0]?.name?.startsWith('models/')) { process.exitCode = 1; return }
+            console.log('Model list confirmed')
+          }).catch(() => { console.error('Connection or response error'); process.exitCode = 1 })
+          NODE
