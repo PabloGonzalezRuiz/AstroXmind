@@ -1,0 +1,77 @@
+name: JSON-05 HTTP pilot 040
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: ['.github/workflows/json05-once.yml']
+permissions:
+  contents: read
+jobs:
+  article:
+    if: github.event.before == '53dea6bc55cbc85ed3e65b538d1e4798926d7367' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            experiments/json05
+            src/lib
+            examples/astro-component-lab/src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check HTTP before generation
+        run: |
+          npm ci --no-audit --ignore-scripts --no-fund
+          cd experiments/json05
+          sha256sum -c SHA256SUMS.txt
+          node --test service.test.mjs
+      - name: Article 040
+        working-directory: experiments/json05
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {startPilot} from './service.mjs'
+          import {geminiTransport} from './gemini.mjs'
+          import {readFileSync,writeFileSync} from 'node:fs'
+          import {gzipSync} from 'node:zlib'
+          const key=process.env.GEMINI_API_KEY
+          if(!key) process.exit(1)
+          const [,titulo,...lines]=readFileSync('documents/07-040.txt','utf8').split('\n')
+          const start=Date.now()
+          const record={}
+          const request=geminiTransport({apiKey:key,fetcher:async(url,init)=>{
+            record.parts=JSON.parse(init.body).contents[0].parts.length
+            const res=await fetch(url,{...init,signal:AbortSignal.timeout(240000)})
+            record.http=res.status
+            const data=await res.clone().json()
+            record.model=data.modelVersion
+            record.usage=data.usageMetadata
+            record.error=data.error
+            record.finish=data.candidates?.[0]?.finishReason
+            record.text=data.candidates?.[0]?.content?.parts?.filter(p=>!p.thought).map(p=>p.text).join('')
+            return res
+          }})
+          const api=await startPilot({model:'gemini-3.5-flash',request,enabled:true})
+          try{
+            const res=await fetch(api.url,{method:'POST',headers:{authorization:'Bearer '+api.token,'content-type':'application/json'},body:JSON.stringify({titulo,cuerpo:lines.join('\n')})})
+            record.status=res.status
+            record.result=await res.json()
+            record.ms=Date.now()-start
+            const json=JSON.stringify(record)
+            if(json.includes(key)||json.includes(api.token)) process.exitCode=1
+            else{
+              writeFileSync('pilot.json',json)
+              console.log('PILOT040='+gzipSync(json).toString('base64'))
+              if(!res.ok) process.exitCode=1
+            }
+          }finally{await api.close()}
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: json05-040
+          path: experiments/json05/pilot.json
+          retention-days: 7
