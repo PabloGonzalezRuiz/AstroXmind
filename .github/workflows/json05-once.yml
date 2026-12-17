@@ -1,0 +1,139 @@
+name: Groq 040 split
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: ['.github/workflows/json05-once.yml']
+permissions:
+  contents: read
+jobs:
+  article:
+    if: github.event.before == '95bfbe2d00974579867818b6215fa993f67a905b' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            experiments/json05
+            docs
+            src/lib
+            examples/astro-component-lab/src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check HTTP before generation
+        run: |
+          npm ci --no-audit --ignore-scripts --no-fund
+          cd experiments/json05
+          sha256sum -c SHA256SUMS.txt
+          node --test groq.test.mjs
+      - name: Article 040
+        working-directory: experiments/json05
+        env:
+          GROQ_API_KEY: ${{ secrets.API_GROQ }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {parseObjective,validateProposal} from './proposal.mjs'
+          import {createHash} from 'node:crypto'
+          export function article(objective){
+            const target=parseObjective(objective)
+            const parts=target.source.split(/\n+(?=\d+\. )/).map((s,i)=>{
+              const [marker,...words]=s.trim().split(/\s+/)
+              if(marker!==i+1+'.'||!words.length)throw Error('numbering')
+              return {marker,words}
+            })
+            return {...target,parts,hash:createHash('sha256').update(objective).digest('hex')}
+          }
+          export const segmentation=`Separa el texto legislativo en unidades de estudio. Cada palabra lleva un índice local. Devuelve SOLO los índices donde EMPIEZA cada fragmento, en orden, incluyendo 1. El fragmento acaba antes del próximo inicio. No cortes expresiones indivisibles.
+          1. Localiza oraciones independientes, incisos y complementos comunes posteriores.
+          2. Si varios predicados comparten sujeto, separa el sujeto y cada predicado.
+          3. En cada serie separa la introducción común y TODOS los elementos, también el primero. Conserva preposiciones repetidas con su miembro.
+          4. Repite dentro de CADA elemento hasta separar coordinaciones internas, incluidos adjetivos. Si varios términos comparten modificador final, sepáralo como continuación cuando resulte legible.
+          5. Cada conjunción pertenece al final del miembro anterior. No aísles conectores ni preposiciones. Respeta las locuciones.
+          Ejemplo: 1:La 2:oficina 3:recibe 4:cartas 5:y 6:mapas 7:antiguos; 8:emite 9:copias 10:y 11:certificados. Inicios: 1,3,4,6,7,8,9 si antiguos modifica a ambos sustantivos.`
+          export const hierarchy=`Organiza los fragmentos como árbol de estudio. Devuelve una fila por fragmento en preorden. Cada fila lleva el índice inicial i, el índice inicial de su padre p (0 para raíz de apartado) y e (booleano, true solo si es miembro de una enumeración editorial). Cada apartado reinicia los índices.
+          1. Una oración independiente después de un punto vuelve a la raíz. Cada padre gobierna todos sus descendientes.
+          2. Los miembros de una coordinación son hermanos editoriales, mínimo dos por padre, bajo el fragmento común. También los predicados coordinados bajo su sujeto. Aplica recursivamente.
+          3. Un cierre común posterior se coloca después de los miembros bajo el mismo padre, como continuación sin numerar. No lo cuelgues del último elemento.
+          4. Cada fila tiene como padre la raíz o un antecesor activo. Comprueba el orden y los ámbitos sin mostrar la comprobación. Propón un tema común breve en mayúsculas.`
+          const integer={type:'integer'}
+          const array=items=>({type:'array',items})
+          const object=properties=>({type:'object',properties,required:Object.keys(properties),additionalProperties:false})
+          const tree=object({tema:{type:'string'},apartados:array(array(object({i:integer,p:integer,e:{type:'boolean'}})))})
+          export function task(a,mode,idx=0,cuts=[]){
+            const split=mode==='split'
+            const schema=split?object({inicios:array(integer)}):tree
+            const prompt=split?segmentation:mode==='link'?hierarchy+' No modifiques los cortes de los fragmentos.':segmentation+'\nPara esta tarea aplica los cortes internamente y devuelve directamente el árbol con los índices de inicio.\n'+hierarchy
+            const input=(split?[a.parts[idx]]:a.parts).map(({words,marker},k)=>'Apartado '+marker+'\n'+(mode==='link'?segments(words,cuts[k]).map(x=>x.i+': '+x.text).join('\n'):words.map((w,j)=>(j+1)+':'+w).join(' '))).join('\n\n')
+            return {model:'openai/gpt-oss-120b',temperature:0.1,reasoning_effort:'medium',max_completion_tokens:8192,messages:[{role:'system',content:prompt},{role:'user',content:a.title+'\n'+input}],response_format:{type:'json_schema',json_schema:{name:'paso',strict:true,schema}}}
+          }
+          export function segments(words,starts){
+            if(starts?.[0]!==1)throw Error('first')
+            return starts.map((i,k)=>{
+              if(!Number.isInteger(i)||i<1||i>words.length||k&&i<=starts[k-1])throw Error('order')
+              return {i,text:words.slice(i-1,(starts[k+1]??words.length+1)-1).join(' ')}
+            })
+          }
+          export function assemble(a,plan,cuts){
+            if(plan.apartados.length!==a.parts.length)throw Error('parts')
+            const nodos=a.parts.map(({words,marker},k)=>{
+              const rows=plan.apartados[k],starts=rows.map(r=>r.i)
+              if(cuts&&JSON.stringify(starts)!==JSON.stringify(cuts[k]))throw Error('changed-cuts')
+              const root={texto:marker,tipo:'original',destacado:false,hijos:[]}
+              const stack=[{id:0,node:root}]
+              for(const [j,{i,text}] of segments(words,starts).entries()){
+                const {p,e}=rows[j]
+                while(stack.length&&stack.at(-1).id!==p)stack.pop()
+                if(!stack.length||typeof e!=='boolean')throw Error('parent '+k+' '+i)
+                const node={tipo:e?'editorial':'texto',texto:text,destacado:false,hijos:[]}
+                stack.at(-1).node.hijos.push(node)
+                stack.push({id:i,node})
+              }
+              return root
+            })
+            const data={estado:'OK',motivo:'',titulo:a.title,tema:plan.tema,nodos}
+            return {data,...validateProposal(JSON.stringify(data),a)}
+          }
+          
+          import {readFileSync,writeFileSync} from 'node:fs'
+          import {gzipSync} from 'node:zlib'
+          const key=process.env.GROQ_API_KEY
+          const a=article(readFileSync('documents/07-040.txt','utf8'))
+          const record={phase:'split',hash:a.hash,calls:[]}
+          async function call(mode,k=0,cuts=[]){
+            if(!key)throw Error('missing key')
+            const body=task(a,mode,k,cuts)
+            if(record.calls.length)await new Promise(r=>setTimeout(r,10000))
+            const tick=Date.now()
+            const res=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},redirect:'error',signal:AbortSignal.timeout(120000),body:JSON.stringify(body)})
+            const out=await res.json()
+            const choice=out.choices?.[0]
+            const detail={mode,k,http:res.status,ms:Date.now()-tick,usage:out.usage,error:out.error?.message,finish:choice?.finish_reason}
+            record.calls.push(detail)
+            if(!res.ok||choice?.finish_reason!=='stop') throw Error('provider')
+            detail.answer=JSON.parse(choice.message.content)
+            return detail.answer
+          }
+          try{
+            record.cuts=[]
+            for(let k=0;k<a.parts.length;k++){
+              const {inicios}=await call('split',k)
+              segments(a.parts[k].words,inicios)
+              record.cuts.push(inicios)
+            }
+            record.plan=await call('link',0,record.cuts)
+            const result=assemble(a,record.plan,record.cuts)
+            record.pmd=result.pmd
+          }catch(e){record.issue=e.message;process.exitCode=1}
+          const json=JSON.stringify(record)
+          if(json.includes(key)||json.includes('gsk_'))throw Error('redacted')
+          writeFileSync('pilot.json',json)
+          console.log('PILOT040='+gzipSync(json).toString('base64'))
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: groq-steps
+          path: experiments/json05/pilot.json
+          retention-days: 7
