@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   article:
-    if: github.event.before == '53dea6bc55cbc85ed3e65b538d1e4798926d7367' && github.run_attempt == 1
+    if: github.event.before == '2302386e3288c4afa95269f08b0283191ddf368f' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -54,7 +54,14 @@ jobs:
             record.text=data.candidates?.[0]?.content?.parts?.filter(p=>!p.thought).map(p=>p.text).join('')
             return res
           }})
-          const api=await startPilot({model:'gemini-3.5-flash',request,enabled:true})
+          const catalog=await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=150',{headers:{'x-goog-api-key':key},redirect:'error',signal:AbortSignal.timeout(20000)})
+          if(!catalog.ok) throw Error('catalog '+catalog.status)
+          const ids=(await catalog.json()).models.filter(m=>m.supportedGenerationMethods?.includes('generateContent')).map(m=>m.name.slice(7)).filter(id=>/^gemini-[0-9.]+-flash(-lite)?$/.test(id))
+          console.log('AVAILABLE',ids.join(','))
+          const model=['gemini-3.5-flash-lite','gemini-3.6-flash','gemini-3.1-flash-lite','gemini-2.5-flash','gemini-2.5-flash-lite','gemini-3.8-flash'].find(id=>ids.includes(id))
+          if(!model) throw Error('no alternative')
+          record.selected=model
+          const api=await startPilot({model,request,enabled:true})
           try{
             const res=await fetch(api.url,{method:'POST',headers:{authorization:'Bearer '+api.token,'content-type':'application/json'},body:JSON.stringify({titulo,cuerpo:lines.join('\n')})})
             record.status=res.status
