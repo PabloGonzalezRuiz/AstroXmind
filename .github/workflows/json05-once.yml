@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   article:
-    if: github.event.before == '2302386e3288c4afa95269f08b0283191ddf368f' && github.run_attempt == 1
+    if: github.event.before == '339200fc75e52801ae4d171ca6097b6c2ca5e4c8' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -41,11 +41,31 @@ jobs:
           if(!key) process.exit(1)
           const [,titulo,...lines]=readFileSync('documents/07-040.txt','utf8').split('\n')
           const start=Date.now()
-          const record={}
+          const record={selected:'gemini-3.8-flash'}
           const request=geminiTransport({apiKey:key,fetcher:async(url,init)=>{
             record.parts=JSON.parse(init.body).contents[0].parts.length
-            const res=await fetch(url,{...init,signal:AbortSignal.timeout(240000)})
+            const res=await fetch(url.replace(":generateContent",":streamGenerateContent?alt=sse"),{...init,signal:AbortSignal.timeout(240000)})
             record.http=res.status
+            if(res.ok){
+              const events=[]
+              let pending=''
+              for await(const chunk of res.body.pipeThrough(new TextDecoderStream())){
+                pending+=chunk
+                const lines=pending.split('\n')
+                pending=lines.pop()
+                for(const line of lines) if(line.startsWith('data:')){
+                  record.firstMs??=Date.now()-start
+                  events.push(JSON.parse(line.slice(5)))
+                }
+              }
+              if(pending.startsWith('data:')) events.push(JSON.parse(pending.slice(5)))
+              record.events=events.length
+              record.model=events[0]?.modelVersion
+              record.usage=events.findLast(x=>x.usageMetadata)?.usageMetadata
+              record.finish=events.findLast(x=>x.candidates?.[0]?.finishReason)?.candidates[0].finishReason
+              record.text=events.flatMap(x=>x.candidates?.[0]?.content?.parts||[]).filter(p=>!p.thought).map(p=>p.text).join('')
+              return Response.json({candidates:[{finishReason:record.finish,content:{parts:[{text:record.text}]}}]})
+            }
             const data=await res.clone().json()
             record.model=data.modelVersion
             record.usage=data.usageMetadata
@@ -54,14 +74,7 @@ jobs:
             record.text=data.candidates?.[0]?.content?.parts?.filter(p=>!p.thought).map(p=>p.text).join('')
             return res
           }})
-          const catalog=await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=150',{headers:{'x-goog-api-key':key},redirect:'error',signal:AbortSignal.timeout(20000)})
-          if(!catalog.ok) throw Error('catalog '+catalog.status)
-          const ids=(await catalog.json()).models.filter(m=>m.supportedGenerationMethods?.includes('generateContent')).map(m=>m.name.slice(7)).filter(id=>/^gemini-[0-9.]+-flash(-lite)?$/.test(id))
-          console.log('AVAILABLE',ids.join(','))
-          const model=['gemini-3.5-flash-lite','gemini-3.6-flash','gemini-3.1-flash-lite','gemini-2.5-flash','gemini-2.5-flash-lite','gemini-3.8-flash'].find(id=>ids.includes(id))
-          if(!model) throw Error('no alternative')
-          record.selected=model
-          const api=await startPilot({model,request,enabled:true})
+          const api=await startPilot({model:record.selected,request,enabled:true})
           try{
             const res=await fetch(api.url,{method:'POST',headers:{authorization:'Bearer '+api.token,'content-type':'application/json'},body:JSON.stringify({titulo,cuerpo:lines.join('\n')})})
             record.status=res.status
