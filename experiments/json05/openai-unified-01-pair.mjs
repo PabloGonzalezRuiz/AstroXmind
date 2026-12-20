@@ -1,5 +1,6 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
+import {buildUnifiedJsonRequest} from './openai-unified-01.mjs';
 import {renderLab} from '../../src/lib/semantic-lab.mjs';
 import {json05ToPmd} from './json05-to-pmd.mjs';
 const read=p=>readFile(new URL(p,import.meta.url),'utf8');
@@ -19,7 +20,7 @@ const stats=j=>{let count=0,depth=0,types={};function walk(nodes,d){for(const n 
 const cases=[];
 for(const id of ['040','099']){
  const source=await frozen('documents/07-'+id+'.txt'), reference=JSON.parse(await frozen('resultados/'+id+'-JSON-05.json'));
- const body={model:'gpt-6.1-terra',prompt_cache_options:{mode:'explicit',ttl:'30m'},input:[{role:'developer',content:[{type:'input_text',text:prompt,prompt_cache_breakpoint:{mode:'explicit'}}]},{role:'user',content:[{type:'input_text',text:source}]}],text:{format:{type:'json_schema',name:'astroxmind_json05',strict:true,schema}},max_output_tokens:3800,store:false};
+ const body=buildUnifiedJsonRequest(prompt,schema,source);
  const upper=(Buffer.byteLength(JSON.stringify(body))+1000)*2.25/1e6+body.max_output_tokens*5/1e6;
  if(upper>reserve.maxPerArticleUsd)throw Error('Insufficient reserve '+id+' '+upper);
  if(json05ToPmd(reference,source).pmd!==await frozen('resultados/'+id+'-JSON-05.md'))throw Error('Reference regression '+id);
