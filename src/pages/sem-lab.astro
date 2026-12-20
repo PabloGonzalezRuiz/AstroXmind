@@ -5,7 +5,10 @@ import rules03 from '../../docs/semantic-prompt.md?raw';
 import rules05 from '../../docs/semantic-prompt-05.md?raw';
 import article157 from '../content/docs/fuentes/legislacion/000_constitucion-1978/1800-articulo-157.mdx?raw';
 import {literalReviewSource} from '../../scripts/semantic-review-sources.mjs';
+import {buildLegalArticleCatalog} from '../lib/legal-article-catalog.mjs';
 import {coreAssetUrl} from '../lib/tt05-core-pin.mjs';
+const legalEntries=import.meta.glob('../content/docs/fuentes/legislacion/000_constitucion-1978/*-articulo-*.{md,mdx}',{eager:true,query:'?raw',import:'default'});
+const legalCatalog=buildLegalArticleCatalog(legalEntries);
 const coreUrl=coreAssetUrl(import.meta.env.BASE_URL);
 const article157Source=literalReviewSource(article157.split('## Texto legal consolidado (BOE)')[1].split('## Elaboración de estudio')[0].trim(),'Artículo 157');
 const source='1. El Rey es el Jefe del Estado, símbolo de su unidad y permanencia.';
@@ -14,24 +17,73 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>SEM-LAB-01 · Laboratorio semántico</title></head>
 <body>
-  <header><h1>Laboratorio semántico</h1><p>Texto original → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
+  <header><h1>Laboratorio semántico</h1><p>Texto original → JSON → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
   <main data-sem-lab data-copy-format="complete" data-core-url={coreUrl}>
     <p><a href="?pilot=40">Piloto de edición: artículo 40</a> · <a href="?pilot=157">Literal del artículo 157</a> · <a href="?">Ejemplo inicial</a></p>
     <template data-lab-article-157>{article157Source}</template>
     <p data-lab-pilot hidden role="status"></p>
+    <label>Artículo / resultado de referencia
+      <select data-lab-json-article>
+        <option value="">Entrada manual / piloto anterior</option>
+        <optgroup label="Constitución · texto original">
+          {Object.entries(legalCatalog).map(([id,f])=><option value={id}>{f.label}</option>)}
+        </optgroup>
+        <optgroup label="Resultados archivados">
+        <option value="040">Artículo 40 · OpenAI JSON-05</option>
+        <option value="040-unified02">Artículo 40 · OpenAI UNIFIED-02 experimental</option>
+        <option value="040-ref">Artículo 40 · referencia</option>
+        <option value="099">Artículo 99 · OpenAI JSON-05</option>
+        <option value="099-unified02">Artículo 99 · OpenAI UNIFIED-02 experimental</option>
+        <option value="099-ref">Artículo 99 · referencia</option>
+        <option value="159">Artículo 159 · OpenAI JSON-05</option>
+        <option value="159-unified02">Artículo 159 · UNIFIED-02</option>
+        <option value="103-unified02">Artículo 103 · UNIFIED-02</option>
+        <option value="103-json05">Artículo 103 · JSON-05</option>
+        <option value="S01-unified02">Caso sintético S01 · UNIFIED-02</option>
+        <option value="S01-json05">Caso sintético S01 · JSON-05</option>
+        </optgroup>
+      </select>
+    </label>
+    <template data-lab-legal-catalog>{JSON.stringify(legalCatalog)}</template>
     <label for="sem-lab-title">Título del artículo</label>
     <input id="sem-lab-title" data-lab-title value="Artículo 56" />
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
-      <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
+      <section><h2>2. JSON estructurado</h2>
+        <fieldset class="openai-controls">
+          <legend>UNIFIED-02 · Generación JSON</legend>
+          <label for="sem-openai-provider">Proveedor</label>
+          <select id="sem-openai-provider" data-lab-openai-provider><option value="openai">OpenAI · GPT-6.1 Terra</option><option value="gemini">Gemini · Helium (experimental)</option></select>
+          <p data-lab-openai-mode role="status"></p>
+          <button data-lab-openai-cache type="button" disabled>Recuperar JSON sin coste</button>
+          <label for="sem-openai-key">Clave API del proveedor seleccionado (desde Bitwarden, solo esta petición)</label>
+          <input id="sem-openai-key" data-lab-openai-key type="password" autocomplete="off" spellcheck="false" autocapitalize="off" disabled />
+          <label><input data-lab-openai-consent type="checkbox" disabled /> Acepto el riesgo de la llamada directa y el límite local experimental. Usaré una clave limitada al proyecto, no administrativa.</label>
+          <label><input data-lab-openai-force type="checkbox" disabled /> Solicitar una respuesta nueva aunque exista una en caché (puede consumir saldo).</label>
+          <p>Si necesitas una clave: <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">OpenAI</a> · <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Gemini</a>. No se guarda en AstroXmind.</p>
+          <button data-lab-openai-generate type="button" disabled>Generar JSON con OpenAI</button>
+          <p data-lab-openai-budget role="status"></p>
+          <p data-lab-openai-last></p>
+          <p data-lab-openai-status role="status"></p>
+          <p><a href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener noreferrer">Saldo oficial de OpenAI</a> · <a href="https://aistudio.google.com/usage" target="_blank" rel="noopener noreferrer">Uso de Gemini</a> · Registro estimado conjunto, no saldo de créditos.</p>
+        </fieldset>
+        <button data-lab-json-load type="button" disabled>Cargar JSON archivado</button>
+        <p>También puedes cargar una respuesta archivada o pegar un JSON sin consumo.</p>
+        <textarea data-lab-json aria-label="JSON estructurado" spellcheck="false"></textarea>
+        <button data-lab-json-convert type="button" disabled>Validar y convertir a PMD</button>
+        <p data-lab-json-status role="status"></p>
+      </section>
+      <section><h2>3. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section>
-        <h2>3. TreeTable real</h2>
+        <h2>4. TreeTable real</h2>
         <div data-lab-preview></div>
         <p data-lab-status role="status"></p>
         <p>La exportación a XMind usa el perfil visual y la tipografía de esta previsualización.</p>
         <p><label>Versión usada para generar el PMD pegado
           <select data-lab-pmd-version>
             <option value="">Sin indicar</option>
+            <option value="JSON-05">JSON-05</option>
+            <option value="UNIFIED-02">UNIFIED-02 (experimental)</option>
             <option value="SEM-PROMPT-05">SEM-PROMPT-05</option>
             <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
           </select>
@@ -62,6 +114,27 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
  import {installSemanticLab} from '../lib/semantic-lab.mjs';
  import {installSemanticXMind} from '../lib/semantic-lab-xmind.mjs';
  import pilot from '../lib/fixtures/pmd-editor-art40.json';
+ import {installJson05Lab} from '../lib/json05-lab.mjs';
+ import {installOpenAiLab} from '../lib/openai-lab-controller.mjs';
+ import unifiedPrompt from '../../experiments/json05/semantic-json-unified-02.txt?raw';
+ import schemaDoc from '../../experiments/json05/documents/03-Esquema.txt?raw';
+ import source040 from '../../experiments/json05/documents/07-040.txt?raw';
+ import source099 from '../../experiments/json05/documents/07-099.txt?raw';
+ import source159 from '../../experiments/json05/documents/07-159.txt?raw';
+ import json040 from '../../experiments/json05/resultados/040-JSON-05.json?raw';
+ import json099 from '../../experiments/json05/resultados/099-JSON-05.json?raw';
+ import real040 from '../../experiments/json05/resultados/040-OpenAI-Terra-cache-JSON-05.json?raw';
+ import real099 from '../../experiments/json05/resultados/099-OpenAI-Terra-cache-JSON-05.json?raw';
+ import unified040 from '../../experiments/json05/resultados/040-UNIFIED-02-OpenAI.json?raw';
+ import unified099 from '../../experiments/json05/resultados/099-UNIFIED-02-OpenAI.json?raw';
+ import certSource103 from '../../experiments/json05/certification/07-103.txt?raw';
+ import certSourceS01 from '../../experiments/json05/certification/07-S01.txt?raw';
+ import cert159 from '../../experiments/json05/certification/results/159-UNIFIED-02.json?raw';
+ import cert103 from '../../experiments/json05/certification/results/103-UNIFIED-02.json?raw';
+ import cert103Control from '../../experiments/json05/certification/results/103-JSON-05.json?raw';
+ import certS01 from '../../experiments/json05/certification/results/S01-UNIFIED-02.json?raw';
+ import certS01Control from '../../experiments/json05/certification/results/S01-JSON-05.json?raw';
+ import json159 from '../../experiments/json05/resultados/159-OpenAI-Terra-JSON-05.json?raw';
  const root=document.querySelector<HTMLElement>('[data-sem-lab]');
  if(root){
   const selected=new URLSearchParams(location.search).get('pilot');
@@ -78,6 +151,13 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
    root.querySelector<HTMLTextAreaElement>('[data-lab-pmd]')!.value='';
   }
   installSemanticLab(root);
+  const catalog=JSON.parse(root.querySelector<HTMLTemplateElement>('[data-lab-legal-catalog]')!.content.textContent??'{}');
+  const fixtures={...catalog,"159-unified02":{source:source159,json:cert159,label:"OpenAI UNIFIED-02 · cualificación",version:"UNIFIED-02"},"103-unified02":{source:certSource103,json:cert103,label:"OpenAI UNIFIED-02 · cualificación",version:"UNIFIED-02"},"103-json05":{source:certSource103,json:cert103Control,label:"OpenAI JSON-05 · control"},"S01-unified02":{source:certSourceS01,json:certS01,label:"Texto sintético · OpenAI UNIFIED-02",version:"UNIFIED-02"},"S01-json05":{source:certSourceS01,json:certS01Control,label:"Texto sintético · OpenAI JSON-05"},"040-unified02":{source:source040,json:unified040,label:"OpenAI UNIFIED-02 experimental",version:"UNIFIED-02"},"099-unified02":{source:source099,json:unified099,label:"OpenAI UNIFIED-02 experimental cacheado",version:"UNIFIED-02"},"040":{source:source040,json:real040,label:"OpenAI GPT-6.1 Terra, respuesta real"},"040-ref":{source:source040,json:json040,label:"Referencia JSON-05"},"099":{source:source099,json:real099,label:"OpenAI GPT-6.1 Terra, respuesta real cacheada"},"099-ref":{source:source099,json:json099,label:"Referencia JSON-05"},"159":{source:source159,json:json159,label:"OpenAI GPT-6.1 Terra, respuesta real"}};
+  const jsonApi=installJson05Lab(root,fixtures);
+  const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+  const wiki=location.origin==='https://pablogonzalezruiz.github.io'&&location.pathname.startsWith('/AstroXmind/sem-lab');
+  const enabled=window.isSecureContext&&(local||wiki||import.meta.env.PUBLIC_ASTROXMIND_OPENAI_DIRECT==='1');
+  installOpenAiLab(root,jsonApi,{prompt:unifiedPrompt,schema:JSON.parse(schemaDoc.slice(schemaDoc.indexOf('\n')+1)),fixtures,enabled});
   installSemanticXMind(root,loadPinnedCore);
  }
 </script>
@@ -94,5 +174,9 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
  [data-lab-title]{box-sizing:border-box;font:inherit;max-width:100%;margin:0 0 12px}
  details{margin:12px 0;min-width:0;max-width:100%;overflow-wrap:anywhere}
  button{font:inherit;padding:8px 14px}
+ .openai-controls{min-width:0;margin:0 0 12px;padding:10px;border:1px solid #bbb}
+ .openai-controls label{display:block;margin:8px 0}
+ [data-lab-openai-key]{box-sizing:border-box;width:100%;font:inherit;padding:6px}
+ .openai-controls p{font-size:0.9rem;margin:8px 0}
  @media(max-width:760px){.columns{grid-template-columns:minmax(0,1fr)} body{margin:10px}}
 </style>
