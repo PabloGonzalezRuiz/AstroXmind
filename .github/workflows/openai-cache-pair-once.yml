@@ -8,7 +8,7 @@ permissions:
 jobs:
   pilot:
     if: >-
-      github.run_attempt == 1 && github.event.head_commit.message == 'Run bounded OpenAI cache pair once'
+      github.run_attempt == 1 && github.event.head_commit.message == 'Run bounded OpenAI cache pair after zero-call preflight'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
