@@ -1,0 +1,27 @@
+name: OpenAI experimental smoke
+on:
+  push:
+    branches:
+      - lab/json05-gemini
+    paths:
+      - .github/workflows/openai-smoke-once.yml
+permissions:
+  contents: read
+concurrency:
+  group: openai-smoke-once
+  cancel-in-progress: false
+jobs:
+  smoke:
+    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'test: ejecutar smoke OpenAI una sola vez en rama experimental' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify local calculation
+        run: node experiments/json05/openai-smoke.mjs
+      - name: Request once (experimental, reserve USD 0.01)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node experiments/json05/openai-smoke.mjs --live
