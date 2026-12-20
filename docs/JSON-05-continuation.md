@@ -28,3 +28,13 @@ OpenAI: empezar por una petición mínima de texto, luego Structured Outputs con
 Control de gasto: máximo acumulado experimental 2,50 USD y máximo piloto 0,10 USD; reservar costes preventivamente, limitar salida y reintentos, llevar registro persistente por petición (modelo, tokens de entrada/caché/salida, tarifa, importe estimado, reserva y estado), bloquear si se supera el disponible, conciliar posteriormente con Costs API. El saldo local experimental no equivale al saldo de créditos de OpenAI. Usage/Costs API requiere clave administrativa con autorización de lectura; no exponer secretos al navegador, repositorio ni logs. El panel oficial puede presentar retrasos; los límites duros de OpenAI también tienen retraso de aplicación. Referencias: https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs y https://developers.openai.com/api/docs/guides/spend-limits.
 
 Entorno actual: no se dispone de OPENAI_API_KEY ni clave administrativa en el proceso local; no se ha verificado la existencia del secreto remoto ni ejecutado ninguna llamada real. Preparar prueba mínima explícitamente activada antes de conectar el laboratorio; mantener proveedor desactivado por defecto.
+
+Prueba mínima preparada: `node experiments/json05/openai-smoke.mjs` (simulación sin red, PASS); con `--live` requiere OPENAI_API_KEY y reserva única local de 0,01 USD antes del envío. La falta de la variable se comprobó sin efectuar llamadas. Esta reserva local no sustituye el monedero persistente común ni acredita facturación.
+
+### Doble transporte propuesto
+
+Un mismo contrato de petición/respuesta y contador compartido, con dos adaptadores:
+1. Remoto: GitHub Actions bajo activación explícita, secreto OPENAI_API_KEY, sin mostrarlo en logs. Apropiado para lotes y tareas en segundo plano.
+2. Interactivo local: servicio local/backend con la clave en variable de entorno o almacén de credenciales del sistema. Interfaz del laboratorio sin acceso directo a la credencial. No persistir claves de API en localStorage del navegador; ese almacenamiento queda para preferencias, selección de perfil y caché de datos no sensibles, nunca como autoridad de presupuesto.
+
+Ambas vías deben compartir un monedero de autoridad única con reservas atómicas, reconciliación y deduplicación. Sin coordinación del saldo, no habilitar llamadas simultáneas. Configuración de secretos remoto y local, disparo Actions y prueba real aún pendientes; no activar en producción.
