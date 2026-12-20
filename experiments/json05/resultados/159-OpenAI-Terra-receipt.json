@@ -1,0 +1,28 @@
+{
+  "state": "completed",
+  "model": "gpt-6.1-terra",
+  "maxReservedUsd": 0.09,
+  "upperEstimateUsd": 0.080095,
+  "time": "2026-12-20T13:06:35.991Z",
+  "responseId": "resp_097f92acb399f330016b27d2dc571887d1b27ade4f906a23c2",
+  "requestId": "req_16a3b3c8b405465ca3b72d1440fe5a16",
+  "usage": {
+    "input_tokens": 3647,
+    "input_tokens_details": {
+      "cache_write_tokens": 3644,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3644
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1596,
+    "output_tokens_details": {
+      "reasoning_tokens": 403
+    },
+    "total_tokens": 5243
+  },
+  "estimatedUsd": 0.011627,
+  "validation": "pass",
+  "sourceVerified": true
+}
