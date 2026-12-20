@@ -8,7 +8,7 @@ export function installJson05Lab(root,fixtures){
  const fire=(el,event='input')=>el.dispatchEvent(new win.Event(event,{bubbles:true}));
  const clearPmd=()=>{pmd.value='';version.value='';fire(version,'change');fire(pmd);};
  const ready=()=>{button.disabled=!(title.value.trim()&&source.value.trim()&&json.value.trim());};
- const invalidate=()=>{if(select.value||json.value||version.value==='JSON-05'){clearPmd();status.textContent='Valida el JSON para esta entrada.';}ready();};
+ const invalidate=()=>{if(select.value||json.value||['JSON-05','UNIFIED-02'].includes(version.value)){clearPmd();status.textContent='Valida el JSON para esta entrada.';}ready();};
  select.addEventListener('change',()=>{
   const f=fixtures[select.value];
   json.value='';clearPmd();load.disabled=!f;
@@ -35,7 +35,8 @@ export function installJson05Lab(root,fixtures){
   try{
    const r=json05ToPmd(json.value,title.value.trim()+'\n'+source.value.trim());
    if(!r.sourceVerified||!renderLab(r.pmd,source.value,title.value.trim()).faithful)throw Error('El literal de TreeTable no coincide');
-   pmd.value=r.pmd;version.value='JSON-05';fire(version,'change');fire(pmd);
+   const fixture=fixtures[select.value];
+   pmd.value=r.pmd;version.value=fixture?.json===json.value?(fixture.version??'JSON-05'):'JSON-05';fire(version,'change');fire(pmd);
    status.textContent='JSON validado y PMD convertido sin IA. Literal verificado.';
   }catch(e){status.textContent='Conversión bloqueada: '+e.message;}
   ready();
