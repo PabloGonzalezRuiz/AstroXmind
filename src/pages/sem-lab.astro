@@ -14,24 +14,40 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>SEM-LAB-01 · Laboratorio semántico</title></head>
 <body>
-  <header><h1>Laboratorio semántico</h1><p>Texto original → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
+  <header><h1>Laboratorio semántico</h1><p>Texto original → JSON → PMD → TreeTable. Sin guardar. El ejemplo inicial está elaborado manualmente, no por una IA.</p></header>
   <main data-sem-lab data-copy-format="complete" data-core-url={coreUrl}>
     <p><a href="?pilot=40">Piloto de edición: artículo 40</a> · <a href="?pilot=157">Literal del artículo 157</a> · <a href="?">Ejemplo inicial</a></p>
     <template data-lab-article-157>{article157Source}</template>
     <p data-lab-pilot hidden role="status"></p>
+    <label>Artículo JSON-05 (pilotos congelados)
+      <select data-lab-json-article>
+        <option value="">Entrada manual / piloto anterior</option>
+        <option value="040">Artículo 40</option>
+        <option value="099">Artículo 99</option>
+        <option value="159">Artículo 159</option>
+      </select>
+    </label>
     <label for="sem-lab-title">Título del artículo</label>
     <input id="sem-lab-title" data-lab-title value="Artículo 56" />
     <div class="columns">
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
-      <section><h2>2. PMD editable</h2><PmdEditor value={pmd}/></section>
+      <section><h2>2. JSON-05</h2>
+        <button data-lab-json-load type="button" disabled>Cargar JSON archivado</button>
+        <p>También puedes pegar una respuesta JSON. Sin llamadas de pago desde esta página.</p>
+        <textarea data-lab-json aria-label="JSON estructurado" spellcheck="false"></textarea>
+        <button data-lab-json-convert type="button" disabled>Validar y convertir a PMD</button>
+        <p data-lab-json-status role="status"></p>
+      </section>
+      <section><h2>3. PMD editable</h2><PmdEditor value={pmd}/></section>
       <section>
-        <h2>3. TreeTable real</h2>
+        <h2>4. TreeTable real</h2>
         <div data-lab-preview></div>
         <p data-lab-status role="status"></p>
         <p>La exportación a XMind usa el perfil visual y la tipografía de esta previsualización.</p>
         <p><label>Versión usada para generar el PMD pegado
           <select data-lab-pmd-version>
             <option value="">Sin indicar</option>
+            <option value="JSON-05">JSON-05</option>
             <option value="SEM-PROMPT-05">SEM-PROMPT-05</option>
             <option value="SEM-PROMPT-03">SEM-PROMPT-03</option>
           </select>
@@ -62,6 +78,13 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
  import {installSemanticLab} from '../lib/semantic-lab.mjs';
  import {installSemanticXMind} from '../lib/semantic-lab-xmind.mjs';
  import pilot from '../lib/fixtures/pmd-editor-art40.json';
+ import {installJson05Lab} from '../lib/json05-lab.mjs';
+ import source040 from '../../experiments/json05/documents/07-040.txt?raw';
+ import source099 from '../../experiments/json05/documents/07-099.txt?raw';
+ import source159 from '../../experiments/json05/documents/07-159.txt?raw';
+ import json040 from '../../experiments/json05/resultados/040-JSON-05.json?raw';
+ import json099 from '../../experiments/json05/resultados/099-JSON-05.json?raw';
+ import json159 from '../../experiments/json05/resultados/159-OpenAI-Terra-JSON-05.json?raw';
  const root=document.querySelector<HTMLElement>('[data-sem-lab]');
  if(root){
   const selected=new URLSearchParams(location.search).get('pilot');
@@ -78,6 +101,7 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
    root.querySelector<HTMLTextAreaElement>('[data-lab-pmd]')!.value='';
   }
   installSemanticLab(root);
+  installJson05Lab(root,{"040":{source:source040,json:json040,label:"Referencia JSON-05"},"099":{source:source099,json:json099,label:"Referencia JSON-05"},"159":{source:source159,json:json159,label:"OpenAI GPT-6.1 Terra, respuesta real"}});
   installSemanticXMind(root,loadPinnedCore);
  }
 </script>
