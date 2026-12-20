@@ -23,6 +23,7 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - run: node --test scripts/constitution-batch-converter.test.mjs
       - run: node experiments/json05/run-unified.mjs verify
       - run: node scripts/constitution-batch.mjs
       - uses: actions/upload-artifact@v4

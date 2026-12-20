@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {json05ToPmd} from '../src/lib/json05-to-pmd.mjs';
+import {renderLab} from '../src/lib/semantic-lab.mjs';
+const node=(tipo,texto,hijos=[])=>({tipo,texto,destacado:false,hijos});
+const check=(literal,nodos)=>{const src='=== 07 · Objetivo ===\nArtículo 1\n\n'+literal+'\n';
+ const pmd=json05ToPmd({estado:'OK',motivo:'',titulo:'Artículo 1',tema:'ENSAYO',nodos},src).pmd;
+ assert.equal(renderLab(pmd,literal,'Artículo 1').faithful,true);return pmd;};
+test('unnumbered literal',()=>check('La caja es roja.',[node('texto','La caja es roja.')]));
+test('nested literal letter markers',()=>check('1. Se admiten:\na) Cajas.\nb) Bolsas.',[node('original','1.',[node('texto','Se admiten:'),node('original','a)',[node('texto','Cajas.')]),node('original','b)',[node('texto','Bolsas.')])])]));
+test('rejects marker silently treated as text',()=>assert.throws(()=>check('1. Se admiten:\na) Cajas.',[node('original','1.',[node('texto','Se admiten:'),node('texto','a) Cajas.')])])));
+test('rejects altered words',()=>assert.throws(()=>check('La caja es roja.',[node('texto','La caja es azul.')])));

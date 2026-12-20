@@ -37,7 +37,10 @@ for(const [id,{source:objective,label:title}] of Object.entries(catalog)){
  const archive=archives[n];
  if(archive){try{
   const [src,json]=archive.map(p=>read('experiments/json05/'+p,'utf8'));
-  if(norm(src)===norm(objective)){const pmd=validated(json,objective);write(out+'/'+id+'.pmd',pmd);write(out+'/'+id+'.json',json);rows.push({n,status:'reuse',reason});continue;}
+  const [,archiveTitle,...archiveBody]=src.trim().split('\n');
+  if(/^Artículo \d+$/u.test(archiveTitle)&&Number(archiveTitle.split(' ')[1])===n&&norm(archiveBody.join('\n'))===norm(literal)){
+   const data=JSON.parse(json);if(data.titulo!==archiveTitle)throw Error('Archive title mismatch');
+   data.titulo=title;const normalized=JSON.stringify(data,null,2);const pmd=validated(normalized,objective);write(out+'/'+id+'.pmd',pmd);write(out+'/'+id+'.json',normalized);rows.push({n,status:'reuse',reason});continue;}
  }catch(e){console.log('Archive not reusable '+n+': '+e.message);}}
  const body=buildUnifiedJsonRequest(prompt,schema,objective);
  // Implicit caching: only the changing article follows the frozen prefix.
@@ -47,7 +50,8 @@ for(const [id,{source:objective,label:title}] of Object.entries(catalog)){
  const inputBound=Buffer.byteLength(JSON.stringify(body),'utf8')+1024;
  const reserveMicros=Math.ceil(inputBound*0.5+body.max_output_tokens*2.5);
  const shape=/^1\. /u.test(literal)?(/^\s*[a-z]\)\s/m.test(literal)?'nested-markers':'numbered'):'unnumbered';
- rows.push({n,status:'candidate',reason,shape,reserveMicros,sourceHash:hash(objective)});
+ rows.push({n,path,status:'candidate',reason,shape,reserveMicros,sourceHash:hash(objective)});
+ if(requests.length<3)console.log('AUDIT SAMPLE '+n+' '+JSON.stringify({literal,table:table[0]?.[1]}));
  requests.push({custom_id:id,method:'POST',url:'/v1/responses',body});
 }
 const jsonl=requests.map(r=>JSON.stringify(r)).join('\n')+(requests.length?'\n':'');
