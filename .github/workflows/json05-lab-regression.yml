@@ -1,0 +1,21 @@
+name: JSON-05 lab regression
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: [.github/workflows/json05-lab-regression.yml,src/lib/json05-lab.mjs,src/pages/sem-lab.astro,tests/json05-lab.test.mjs]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node --experimental-strip-types --test tests/json05-lab.test.mjs
+      - run: npm run build
