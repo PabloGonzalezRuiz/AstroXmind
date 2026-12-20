@@ -8,7 +8,7 @@ permissions:
 jobs:
   pilot:
     if: >-
-      github.run_attempt == 1 && github.event.head_commit.message == 'Run original SEM-PROMPT-05 comparison after zero-call preflight'
+      github.run_attempt == 1 && github.event.head_commit.message == 'Complete truncated original prompt JSON once'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -19,13 +19,13 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --ignore-scripts
-      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs
-      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs --live
+      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs --dry-retry-json
+      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs --retry-json
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: original05-159-output
-          path: original05-159-output
+          name: original05-159-json-completion-output
+          path: original05-159-json-completion-output
           if-no-files-found: ignore
