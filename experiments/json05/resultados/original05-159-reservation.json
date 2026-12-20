@@ -1,0 +1,17 @@
+{
+  "state": "reserved",
+  "id": "original05-159-pair",
+  "globalLimitUsd": 2.5,
+  "previousEstimatedUsd": 0.0336362,
+  "reservedUsd": 0.1,
+  "maxPerCallUsd": 0.05,
+  "maxCalls": 2,
+  "reruns": 0,
+  "article": "159",
+  "modes": [
+    "pmd-original",
+    "json-original-adapter"
+  ],
+  "promptSha256": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
+  "packetSha256": "54f8bed3a198d6d74b0bb5319bee52979a86c388a2efe7f044ad5cbd12c0eeda"
+}
