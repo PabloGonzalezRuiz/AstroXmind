@@ -49,3 +49,7 @@ Solicitud del operador del 20-12-2026: adaptar el laboratorio existente, no crea
 5. Previsualizar PMD y su TreeTable existente. No guardar en producción ni modificar el artículo fuente automáticamente.
 
 Usar componentes, selectores y motor existentes, mantener resultados separados y trazables. La repetición de validación, conversión y previsualización no consume tokens. Pruebas iniciales con 159 archivado, transporte simulado y entradas inválidas; real solo tras disponibilidad de credenciales y control de presupuesto. Conservar acceso anterior mientras es experimental. Pendiente implementación de interfaz y ejecución CI.
+
+### Orden de puesta en marcha
+
+Primero probar conectividad vía GitHub Actions con el secreto existente. Workflow experimental `.github/workflows/openai-smoke-once.yml`, commit e0bbedd6c3e4ea60a692ab8292d84fefdfc66c98: disparo restringido a la rama, archivo y mensaje exactos; ignora reejecuciones, no despliega, permisos de lectura, reserva local de 0,01 USD y una sola petición. En la primera consulta todavía no aparecía ejecución asociada al commit: resultado real no confirmado. No repetir automáticamente. Después conectar el laboratorio al transporte interactivo del servidor, y finalmente Batch cuando se haya validado el circuito y monedero común.
