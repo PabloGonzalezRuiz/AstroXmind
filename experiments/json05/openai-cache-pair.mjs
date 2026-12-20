@@ -16,7 +16,7 @@ const stats=j=>{let count=0,depth=0,types={};function walk(nodes,d){for(const n 
 const cases=[];
 for(const id of ['040','099']){
  const source=await frozen('documents/07-'+id+'.txt'), reference=JSON.parse(await frozen('resultados/'+id+'-JSON-05.json'));
- const body=buildCachedJson05Request([...common,source],{maxOutputTokens:4000});
+ const body=buildCachedJson05Request([...common,source],{maxOutputTokens:3800});
  const upper=(Buffer.byteLength(JSON.stringify(body))+1000)*2.25/1e6+body.max_output_tokens*5/1e6;
  if(upper>reserve.maxPerArticleUsd)throw Error('Insufficient reserve '+id+' '+upper);
  if(json05ToPmd(reference,source).pmd!==await frozen('resultados/'+id+'-JSON-05.md'))throw Error('Reference regression '+id);
