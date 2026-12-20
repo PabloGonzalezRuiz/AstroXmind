@@ -37,7 +37,11 @@ if(process.argv.length===2){
  }
  const usage=data.usage;
  const cached=usage?.input_tokens_details?.cached_tokens??0;
- const estimatedUsd=usage?((usage.input_tokens-cached)*1+cached*.05+usage.output_tokens*5)/1e6:null;
+ const writes=usage?.input_tokens_details?.cache_write_tokens_details;
+ const totalWrites=usage?.input_tokens_details?.cache_write_tokens??0;
+ const w30=writes?.ttl_30m_tokens??totalWrites;
+ const w12=writes?.ttl_12h_tokens??0;
+ const estimatedUsd=usage?((usage.input_tokens-cached-w30-w12)*1+cached*.05+w30*1.25+w12*2.50+usage.output_tokens*5)/1e6:null;
  Object.assign(ledger,{state:data.status,responseId:data.id,requestId:response.headers.get('x-request-id'),usage,estimatedUsd});
  await writeFile(dir+'/receipt.json',JSON.stringify(ledger,null,2));
  await writeFile(dir+'/response.json',JSON.stringify(data,null,2));
