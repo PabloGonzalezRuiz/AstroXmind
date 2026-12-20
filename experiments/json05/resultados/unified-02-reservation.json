@@ -1,0 +1,15 @@
+{
+  "state": "reserved",
+  "id": "semantic-json-unified-02-pair",
+  "globalLimitUsd": 2.5,
+  "previousEstimatedUsd": 0.0942914,
+  "reservedUsd": 0.13,
+  "maxPerArticleUsd": 0.065,
+  "maxCalls": 2,
+  "reruns": 0,
+  "articles": [
+    "040",
+    "099"
+  ],
+  "promptHash": "409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f"
+}
