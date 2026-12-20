@@ -1,0 +1,31 @@
+name: OpenAI original 05 pair once
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: [.github/workflows/openai-original05-once.yml]
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: >-
+      github.run_attempt == 1 && github.event.head_commit.message == 'Run original SEM-PROMPT-05 comparison once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs
+      - run: node --experimental-strip-types experiments/json05/openai-original05-pair.mjs --live
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original05-159-output
+          path: original05-159-output
+          if-no-files-found: ignore
