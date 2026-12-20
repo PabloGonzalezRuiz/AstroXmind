@@ -12,7 +12,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   smoke:
-    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'test: ejecutar smoke OpenAI una sola vez en rama experimental' }}
+    if: >-
+      ${{ github.run_attempt == 1 && github.event.head_commit.message == 'Fix OpenAI smoke workflow syntax for one connectivity attempt' }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
