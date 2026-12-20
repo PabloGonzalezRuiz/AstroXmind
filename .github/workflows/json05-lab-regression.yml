@@ -21,3 +21,22 @@ jobs:
       - run: node --experimental-strip-types experiments/json05/run-unified.mjs verify
       - run: npm run build
       - run: test -f dist/sem-lab/index.html && grep -q 'data-lab-openai-provider' dist/sem-lab/index.html
+      - name: Package local laboratory preview
+        run: |
+          mkdir -p preview/AstroXmind/generated
+          cp -a dist/sem-lab dist/_astro preview/AstroXmind/
+          cp dist/generated/tt05-core-*.mjs preview/AstroXmind/generated/
+          printf '%s\n' 'Open a terminal in this folder.' 'Run: python -m http.server 8765 --bind 127.0.0.1' 'Open http://127.0.0.1:8765/AstroXmind/sem-lab/' 'No API key is included. Paste your own from Bitwarden only for an authorized request.' > preview/README.txt
+      - name: Check packaged preview in Chrome
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory preview > /tmp/ax-preview.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/AstroXmind/sem-lab/ -o /dev/null && break; sleep 1; done
+          google-chrome --headless --no-sandbox --disable-dev-shm-usage --virtual-time-budget=8000 --dump-dom http://127.0.0.1:8765/AstroXmind/sem-lab/ > /tmp/ax-lab-dom.html
+          grep -q 'Modo directo experimental habilitado' /tmp/ax-lab-dom.html
+          google-chrome --headless --no-sandbox --disable-dev-shm-usage --window-size=1280,1600 --virtual-time-budget=5000 --screenshot=preview/laboratorio.png http://127.0.0.1:8765/AstroXmind/sem-lab/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AstroXmind-laboratorio-preview
+          path: preview/
+          retention-days: 14
