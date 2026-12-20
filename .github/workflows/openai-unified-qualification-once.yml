@@ -1,0 +1,31 @@
+name: UNIFIED-02 qualification once
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: [.github/workflows/openai-unified-qualification-once.yml]
+permissions:
+  contents: read
+jobs:
+  qualification:
+    if: >-
+      github.run_attempt == 1 && github.event.head_commit.message == 'Run bounded unified qualification once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node --experimental-strip-types experiments/json05/certification/run.mjs
+      - run: node --experimental-strip-types experiments/json05/certification/run.mjs --live
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unified-02-qualification-output
+          path: unified-02-qualification-output
+          if-no-files-found: ignore
