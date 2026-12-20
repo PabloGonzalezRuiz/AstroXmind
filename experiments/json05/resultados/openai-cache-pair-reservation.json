@@ -1,0 +1,14 @@
+{
+  "id": "cache-pair-040-099-20261220",
+  "state": "reserved",
+  "globalLimitUsd": 2.5,
+  "previousEstimatedUsd": 0.0125476,
+  "reservedUsd": 0.12,
+  "maxPerArticleUsd": 0.06,
+  "articles": [
+    "040",
+    "099"
+  ],
+  "maxCalls": 2,
+  "reruns": 0
+}
