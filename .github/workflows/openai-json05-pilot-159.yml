@@ -1,0 +1,36 @@
+name: OpenAI JSON-05 article 159 pilot
+on:
+  push:
+    branches:
+      - lab/json05-gemini
+    paths:
+      - .github/workflows/openai-json05-pilot-159.yml
+permissions:
+  contents: read
+concurrency:
+  group: openai-json05-pilot-159
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: >-
+      ${{ github.run_attempt == 1 && github.event.head_commit.message == 'Run article 159 structured OpenAI pilot once' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check frozen documents and deterministic reference
+        run: node experiments/json05/openai-pilot-159.mjs
+      - name: Request structured JSON once
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node experiments/json05/openai-pilot-159.mjs --live
+      - name: Preserve receipt and response
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: openai-pilot-159
+          path: openai-pilot-159-output/
+          if-no-files-found: warn
+          retention-days: 7
