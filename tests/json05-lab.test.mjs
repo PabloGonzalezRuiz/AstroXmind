@@ -31,3 +31,14 @@ for(const id of ['040','099']){
   }
  });
 }
+
+for(const [id,version] of [['159','UNIFIED-02'],['103','UNIFIED-02'],['103','JSON-05'],['S01','UNIFIED-02'],['S01','JSON-05']]){
+ test('qualification '+id+' '+version+' deterministic and faithful',()=>{
+  const objective=read(id==='159'?'documents/07-159.txt':'certification/07-'+id+'.txt'),[,title,...body]=objective.trim().split(/\r?\n/),source=body.join('\n');
+  const path='certification/results/'+id+'-'+version;
+  const r=json05ToPmd(read(path+'.json'),objective);
+  assert.ok(r.sourceVerified);
+  assert.equal(r.pmd,read(path+'.md'));
+  assert.ok(renderLab(r.pmd,source,title).faithful);
+ });
+}

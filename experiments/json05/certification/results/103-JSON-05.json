@@ -1,0 +1,186 @@
+{
+  "estado": "OK",
+  "motivo": "",
+  "titulo": "Artículo 103",
+  "tema": "ADMINISTRACIÓN PÚBLICA",
+  "nodos": [
+    {
+      "tipo": "original",
+      "texto": "1.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "La Administración Pública",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "sirve con objetividad los intereses generales y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "actúa de acuerdo con los principios de",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "eficacia,",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "jerarquía,",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "descentralización,",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "desconcentración y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "coordinación,",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "con sometimiento pleno",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "a la ley y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "al Derecho.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "2.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Los órganos de la Administración del Estado son",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "creados,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "regidos y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "coordinados",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "de acuerdo con la ley.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "3.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "La ley regulará",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "el estatuto de los funcionarios públicos,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "el acceso a la función pública de acuerdo con los principios de",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "mérito y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "capacidad,",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "las peculiaridades del ejercicio de su derecho a sindicación,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "el sistema de incompatibilidades y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "las garantías",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "para la imparcialidad en el ejercicio de sus funciones.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

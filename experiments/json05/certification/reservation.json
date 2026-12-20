@@ -1,5 +1,5 @@
 {
-  "state": "reserved",
+  "state": "settled-estimated",
   "id": "unified-02-certification-pilot",
   "globalLimitUsd": 2.5,
   "previousEstimatedUsd": 0.112942,
@@ -35,5 +35,243 @@
       "JSON-05",
       "S01"
     ]
+  ],
+  "liveRun": 50665716796,
+  "estimatedSpentUsd": 0.0404118,
+  "cumulativeEstimatedUsd": 0.1533538,
+  "remainingEstimatedUsd": 2.3466462,
+  "receipts": [
+    {
+      "id": "159",
+      "version": "UNIFIED-02",
+      "state": "completed",
+      "upper": 0.05826025,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0f1f30046b75ba16016b2823cdab2c87d185cee27e20c2b3af",
+      "requestId": "req_3ab091432f8c4355aa647678bd9ef33b",
+      "usage": {
+        "input_tokens": 3541,
+        "input_tokens_details": {
+          "cache_write_tokens": 3272,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3272
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1663,
+        "output_tokens_details": {
+          "reasoning_tokens": 479
+        },
+        "total_tokens": 5204
+      },
+      "estimatedUsd": 0.012674,
+      "cached": 0,
+      "w30": 3272,
+      "w12": 0,
+      "sourceVerified": true,
+      "generated": {
+        "count": 52,
+        "depth": 5,
+        "types": {
+          "original": 5,
+          "texto": 22,
+          "editorial": 25
+        },
+        "highlight": [
+          "12 miembros",
+          "cuatro",
+          "tres quintos de sus miembros;",
+          "cuatro",
+          "dos",
+          "dos",
+          "más de quince años de ejercicio profesional.",
+          "nueve años",
+          "terceras partes",
+          "cada tres."
+        ]
+      },
+      "validation": "pass"
+    },
+    {
+      "id": "103",
+      "version": "UNIFIED-02",
+      "state": "completed",
+      "upper": 0.056755,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_072e057acbd328c2016b2823e11fcc87d1a3562ec784bca117",
+      "requestId": "req_ee9b6c917ca84fe7832637c006f8590d",
+      "usage": {
+        "input_tokens": 3426,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 3272
+        },
+        "output_tokens": 993,
+        "output_tokens_details": {
+          "reasoning_tokens": 346
+        },
+        "total_tokens": 4419
+      },
+      "estimatedUsd": 0.0052826,
+      "cached": 3272,
+      "w30": 0,
+      "w12": 0,
+      "sourceVerified": true,
+      "generated": {
+        "count": 27,
+        "depth": 4,
+        "types": {
+          "original": 3,
+          "texto": 7,
+          "editorial": 17
+        },
+        "highlight": []
+      },
+      "validation": "pass"
+    },
+    {
+      "id": "S01",
+      "version": "UNIFIED-02",
+      "state": "completed",
+      "upper": 0.056467,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0aed2f5a3b09529a016b2823ed55d487d1b3a51523fd2946b4",
+      "requestId": "req_c253f16013424de2b4f9a055e600b319",
+      "usage": {
+        "input_tokens": 3405,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 3272
+        },
+        "output_tokens": 1116,
+        "output_tokens_details": {
+          "reasoning_tokens": 458
+        },
+        "total_tokens": 4521
+      },
+      "estimatedUsd": 0.0058766,
+      "cached": 3272,
+      "w30": 0,
+      "w12": 0,
+      "sourceVerified": true,
+      "generated": {
+        "count": 29,
+        "depth": 4,
+        "types": {
+          "original": 3,
+          "texto": 14,
+          "editorial": 11,
+          "descriptor": 1
+        },
+        "highlight": [
+          "diez días",
+          "seis miembros,",
+          "tres",
+          "tres",
+          "dos tercios de sus miembros",
+          "cada dos años."
+        ]
+      },
+      "validation": "pass"
+    },
+    {
+      "id": "103",
+      "version": "JSON-05",
+      "state": "completed",
+      "upper": 0.057891250000000005,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_02e792fb7365e65f016b2823fb06c887d1bfd08cf0e009c3d2",
+      "requestId": "req_ef8cd35cd6e044ca9741ffc2222c4811",
+      "usage": {
+        "input_tokens": 3536,
+        "input_tokens_details": {
+          "cache_write_tokens": 3382,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3382
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1173,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 4709
+      },
+      "estimatedUsd": 0.0102465,
+      "cached": 0,
+      "w30": 3382,
+      "w12": 0,
+      "sourceVerified": true,
+      "generated": {
+        "count": 28,
+        "depth": 4,
+        "types": {
+          "original": 3,
+          "texto": 8,
+          "editorial": 17
+        },
+        "highlight": []
+      },
+      "validation": "pass"
+    },
+    {
+      "id": "S01",
+      "version": "JSON-05",
+      "state": "completed",
+      "upper": 0.057603249999999995,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_050169a0cb2d09f9016b282408e28887d1b9729db72f292fc8",
+      "requestId": "req_e294c7b5c51549198cf86aaa6962d2bc",
+      "usage": {
+        "input_tokens": 3515,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 3382
+        },
+        "output_tokens": 1206,
+        "output_tokens_details": {
+          "reasoning_tokens": 554
+        },
+        "total_tokens": 4721
+      },
+      "estimatedUsd": 0.0063321,
+      "cached": 3382,
+      "w30": 0,
+      "w12": 0,
+      "sourceVerified": true,
+      "generated": {
+        "count": 29,
+        "depth": 4,
+        "types": {
+          "original": 3,
+          "texto": 18,
+          "editorial": 7,
+          "descriptor": 1
+        },
+        "highlight": [
+          "diez días",
+          "seis miembros,",
+          "tres",
+          "tres",
+          "dos tercios de sus miembros",
+          "cada dos años."
+        ]
+      },
+      "validation": "pass"
+    }
   ]
 }
