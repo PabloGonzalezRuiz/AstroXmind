@@ -18,8 +18,10 @@ const adapter='Aplica exactamente las reglas semánticas y los ejemplos del prom
 const common={model:'gpt-6.1-terra',max_output_tokens:2500,store:false};
 const cases=[
  {mode:'pmd-original',body:{...common,input:packet}},
- {mode:'json-original-adapter',body:{...common,input:[{role:'developer',content:adapter},{role:'user',content:packet}],text:{format:{type:'json_schema',name:'astroxmind_json05',strict:true,schema}}}}
+ {mode:'json-original-adapter',body:{...common,prompt_cache_options:{mode:'explicit',ttl:'30m'},input:[{role:'developer',content:[{type:'input_text',text:adapter},{type:'input_text',text:rules,prompt_cache_breakpoint:{mode:'explicit'}}]},{role:'user',content:[{type:'input_text',text:packet.slice(rules.length)}]}],text:{format:{type:'json_schema',name:'astroxmind_json05',strict:true,schema}}}}
 ];
+cases[1].body.max_output_tokens=2300;
+if(cases[1].body.input[0].content[1].text+cases[1].body.input[1].content[0].text!==packet)throw Error('Cached prompt reconstruction differs');
 for(const c of cases){c.upper=(Buffer.byteLength(JSON.stringify(c.body))+1000)*2.25/1e6+c.body.max_output_tokens*5/1e6;if(c.upper>reserve.maxPerCallUsd)throw Error('Insufficient reserve '+c.mode+' '+c.upper);}
 const countPmd=pmd=>{const lines=pmd.trim().split('\n');return {nodes:lines.length-1,depth:Math.max(...lines.map(l=>(l.match(/^ */)[0].length/2))),editorial:lines.filter(l=>l.includes('numberingOrigin=editorial')).length};};
 const baseline=await read('resultados/159-OpenAI-Terra-JSON-05.md');
