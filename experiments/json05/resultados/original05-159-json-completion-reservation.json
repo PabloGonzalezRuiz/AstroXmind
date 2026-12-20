@@ -1,5 +1,5 @@
 {
-  "state": "reserved",
+  "state": "settled-estimated",
   "id": "original05-159-json-completion",
   "globalLimitUsd": 2.5,
   "previousEstimatedUsd": 0.0603697,
@@ -13,5 +13,42 @@
   ],
   "promptSha256": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
   "packetSha256": "54f8bed3a198d6d74b0bb5319bee52979a86c388a2efe7f044ad5cbd12c0eeda",
-  "priorRun": 50664098483
+  "priorRun": 50664098483,
+  "liveRun": 50664338627,
+  "estimatedSpentUsd": 0.017723,
+  "cumulativeEstimatedUsd": 0.0780927,
+  "remainingEstimatedUsd": 2.4219073,
+  "receipts": [
+    {
+      "mode": "json-original-adapter",
+      "state": "completed",
+      "upper": 0.05763575,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0f18860e338d8141016b2820b2d84887d28a036e036aea781f",
+      "requestId": "req_a674172810884e41a81969c607c9c5c2",
+      "usage": {
+        "input_tokens": 3397,
+        "input_tokens_details": {
+          "cache_write_tokens": 3104,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3104
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2710,
+        "output_tokens_details": {
+          "reasoning_tokens": 1148
+        },
+        "total_tokens": 6107
+      },
+      "estimatedUsd": 0.017723,
+      "validation": "pass",
+      "stats": {
+        "nodes": 40,
+        "depth": 5,
+        "editorial": 15
+      }
+    }
+  ]
 }
