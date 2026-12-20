@@ -1,0 +1,31 @@
+name: OpenAI cache pair once
+on:
+  push:
+    branches: [lab/json05-gemini]
+    paths: [.github/workflows/openai-cache-pair-once.yml]
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: >-
+      github.run_attempt == 1 && github.event.head_commit.message == 'Run bounded OpenAI cache pair once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test experiments/json05/openai-json05-cache.test.mjs
+      - run: node experiments/json05/openai-cache-pair.mjs
+      - run: node experiments/json05/openai-cache-pair.mjs --live
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: openai-cache-pair-output
+          path: openai-cache-pair-output
+          if-no-files-found: ignore
