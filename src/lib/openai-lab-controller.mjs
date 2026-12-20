@@ -1,5 +1,5 @@
 import {createOpenAiLabService,makeObjective} from './openai-lab-service.mjs';
-export function installOpenAiLab(root,jsonApi,{prompt,schema,fixtures,enabled,dependencies}){
+export function installOpenAiLab(root,jsonApi,{prompt,schema,fixtures,enabled,dependencies=undefined}){
  const q=s=>root.querySelector('[data-lab-'+s+']'),win=root.ownerDocument.defaultView;
  const title=q('title'),source=q('source'),key=q('openai-key'),consent=q('openai-consent'),generate=q('openai-generate'),cached=q('openai-cache'),status=q('openai-status'),budget=q('openai-budget'),last=q('openai-last'),mode=q('openai-mode');
  const provider=q('openai-provider'),force=q('openai-force');
