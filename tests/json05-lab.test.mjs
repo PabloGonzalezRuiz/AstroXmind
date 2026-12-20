@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+import {installJson05Lab} from '../src/lib/json05-lab.mjs';
+import {renderLab} from '../src/lib/semantic-lab.mjs';
+const read=p=>readFileSync(new URL('../experiments/json05/'+p,import.meta.url),'utf8');
+test('JSON pilot 159 through existing lab, invalidation and literal guard',()=>{
+ const {window}=new JSDOM('<main><select data-lab-json-article><option value=""></option><option value="159">159</option></select><button data-lab-json-load></button><button data-lab-json-convert></button><textarea data-lab-json></textarea><p data-lab-json-status></p><input data-lab-title><textarea data-lab-source></textarea><textarea data-lab-pmd></textarea><select data-lab-pmd-version><option value=""></option><option value="JSON-05">JSON-05</option></select></main>');
+ const root=window.document.querySelector('main'),q=x=>root.querySelector('[data-lab-'+x+']'),fire=(x,e)=>q(x).dispatchEvent(new window.Event(e));
+ const fixture={source:read('documents/07-159.txt'),json:read('resultados/159-OpenAI-Terra-JSON-05.json'),label:'OpenAI'};
+ installJson05Lab(root,{'159':fixture});
+ assert.ok(q('json-convert').disabled);
+ q('json-article').value='159';fire('json-article','change');assert.equal(q('title').value,'Artículo 159');assert.equal(q('json-article').value,'159');assert.equal(q('json-load').disabled,false);
+ q('json-load').click();assert.equal(q('json-convert').disabled,false);
+ q('json-convert').click();assert.match(q('json-status').textContent,/Literal verificado/);assert.equal(q('pmd-version').value,'JSON-05');
+ assert.ok(renderLab(q('pmd').value,q('source').value,q('title').value).faithful);
+ q('source').value+=' cambio';fire('source','input');assert.equal(q('pmd').value,'');q('json-convert').click();assert.match(q('json-status').textContent,/bloqueada/);assert.equal(q('pmd').value,'');
+ window.close();
+});
