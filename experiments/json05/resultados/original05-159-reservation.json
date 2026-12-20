@@ -1,5 +1,5 @@
 {
-  "state": "reserved",
+  "state": "settled-estimated",
   "id": "original05-159-pair",
   "globalLimitUsd": 2.5,
   "previousEstimatedUsd": 0.0336362,
@@ -13,5 +13,70 @@
     "json-original-adapter"
   ],
   "promptSha256": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
-  "packetSha256": "54f8bed3a198d6d74b0bb5319bee52979a86c388a2efe7f044ad5cbd12c0eeda"
+  "packetSha256": "54f8bed3a198d6d74b0bb5319bee52979a86c388a2efe7f044ad5cbd12c0eeda",
+  "zeroCallPreflightRun": 50664002457,
+  "liveRun": 50664098483,
+  "estimatedSpentUsd": 0.0267335,
+  "cumulativeEstimatedUsd": 0.0603697,
+  "remainingEstimatedUsd": 2.4396303,
+  "receipts": [
+    {
+      "mode": "pmd-original",
+      "state": "completed",
+      "upper": 0.0459755,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_07c21a8ae16305ed016b2820310c8487d1a116fe0eee392703",
+      "requestId": "req_f976fa7a27bf4fc88dec7c7504482ac9",
+      "usage": {
+        "input_tokens": 3057,
+        "input_tokens_details": {
+          "cache_write_tokens": 3054,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3054
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1448,
+        "output_tokens_details": {
+          "reasoning_tokens": 721
+        },
+        "total_tokens": 4505
+      },
+      "estimatedUsd": 0.0110605,
+      "validation": "pass",
+      "stats": {
+        "nodes": 38,
+        "depth": 5,
+        "editorial": 11
+      }
+    },
+    {
+      "mode": "json-original-adapter",
+      "state": "incomplete",
+      "upper": 0.049135750000000006,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_08e411df2924eddf016b282043bde887d1ae6e0523c8208512",
+      "requestId": "req_d997eb4250a347f4b9e53c1a4b4c0f15",
+      "usage": {
+        "input_tokens": 3397,
+        "input_tokens_details": {
+          "cache_write_tokens": 3104,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3104
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2300,
+        "output_tokens_details": {
+          "reasoning_tokens": 856
+        },
+        "total_tokens": 5697
+      },
+      "estimatedUsd": 0.015673,
+      "validation": "fail",
+      "validationError": "Incomplete output"
+    }
+  ]
 }
