@@ -1,6 +1,6 @@
 {
   "id": "cache-pair-040-099-20261220",
-  "state": "reserved",
+  "state": "settled-estimated",
   "globalLimitUsd": 2.5,
   "previousEstimatedUsd": 0.0125476,
   "reservedUsd": 0.12,
@@ -10,5 +10,111 @@
     "099"
   ],
   "maxCalls": 2,
-  "reruns": 0
+  "reruns": 0,
+  "zeroCallPreflightRun": 50663193478,
+  "liveRun": 50663250009,
+  "estimatedSpentUsd": 0.0210886,
+  "cumulativeEstimatedUsd": 0.0336362,
+  "remainingEstimatedUsd": 2.4663638,
+  "reservationReleasedUsd": 0.0989114,
+  "receipts": [
+    {
+      "id": "040",
+      "state": "completed",
+      "upper": 0.0578125,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0acd714fc0adba79016b281e54a26087d2a42a8128b1525106",
+      "requestId": "req_51d395c6b74144bd9604b62a11dc2ef7",
+      "usage": {
+        "input_tokens": 3518,
+        "input_tokens_details": {
+          "cache_write_tokens": 3382,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3382
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1247,
+        "output_tokens_details": {
+          "reasoning_tokens": 639
+        },
+        "total_tokens": 4765
+      },
+      "estimatedUsd": 0.0105985,
+      "cached": 0,
+      "w30": 3382,
+      "w12": 0,
+      "reference": {
+        "count": 23,
+        "depth": 4,
+        "types": {
+          "original": 2,
+          "texto": 5,
+          "editorial": 16
+        }
+      },
+      "validation": "pass",
+      "sourceVerified": true,
+      "generated": {
+        "count": 26,
+        "depth": 4,
+        "types": {
+          "original": 2,
+          "texto": 11,
+          "editorial": 13
+        }
+      },
+      "sameJson": false
+    },
+    {
+      "id": "099",
+      "state": "completed",
+      "upper": 0.05945275,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0bcd545c3b89be8e016b281e64b6cc87d282f104060e6f9f25",
+      "requestId": "req_b6aa1217c76045eb9f901485c99317ec",
+      "usage": {
+        "input_tokens": 3683,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 3382
+        },
+        "output_tokens": 2004,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 5687
+      },
+      "estimatedUsd": 0.0104901,
+      "cached": 3382,
+      "w30": 0,
+      "w12": 0,
+      "reference": {
+        "count": 36,
+        "depth": 4,
+        "types": {
+          "original": 5,
+          "editorial": 6,
+          "texto": 25
+        }
+      },
+      "validation": "pass",
+      "sourceVerified": true,
+      "generated": {
+        "count": 37,
+        "depth": 4,
+        "types": {
+          "original": 5,
+          "editorial": 2,
+          "texto": 30
+        }
+      },
+      "sameJson": false
+    }
+  ]
 }
