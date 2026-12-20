@@ -4,6 +4,7 @@ export function installJson05Lab(root,fixtures){
  const q=s=>root.querySelector('[data-lab-'+s+']');
  const win=root.ownerDocument.defaultView;
  const select=q('json-article'),json=q('json'),load=q('json-load'),button=q('json-convert'),status=q('json-status'),source=q('source'),title=q('title'),pmd=q('pmd'),version=q('pmd-version');
+ let settingFixture=false;
  const fire=(el,event='input')=>el.dispatchEvent(new win.Event(event,{bubbles:true}));
  const clearPmd=()=>{pmd.value='';version.value='';fire(version,'change');fire(pmd);};
  const ready=()=>{button.disabled=!(title.value.trim()&&source.value.trim()&&json.value.trim());};
@@ -14,7 +15,8 @@ export function installJson05Lab(root,fixtures){
   if(f){
    const [header,t,...body]=f.source.replace(/\r\n/g,'\n').trim().split('\n');
    if(header!=='=== 07 · Objetivo ===')throw Error('Invalid fixture header');
-   title.value=t;source.value=body.join('\n').trim();fire(title);fire(source);
+   settingFixture=true;
+   try{title.value=t;source.value=body.join('\n').trim();fire(title);fire(source);}finally{settingFixture=false;}
   }
   status.textContent=f?'Literal cargado. Puedes cargar o pegar el JSON.':'';ready();
  });
@@ -24,6 +26,7 @@ export function installJson05Lab(root,fixtures){
  });
  json.addEventListener('input',invalidate);
  for(const field of [source,title])field.addEventListener('input',()=>{
+  if(settingFixture)return;
   if(select.value){select.value='';load.disabled=true;}
   invalidate();
  });
