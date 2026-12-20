@@ -1,6 +1,6 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {buildUnifiedJsonRequest} from './openai-unified-01.mjs';
+import {buildUnifiedJsonRequest,assertNoIsolatedFunctionWords} from './openai-unified-01.mjs';
 import {renderLab} from '../../src/lib/semantic-lab.mjs';
 import {json05ToPmd} from './json05-to-pmd.mjs';
 const read=p=>readFile(new URL(p,import.meta.url),'utf8');
@@ -10,9 +10,11 @@ async function frozen(path){
  if(!manifest.includes(createHash('sha256').update(v).digest('hex')+'  '+path)) throw Error('Frozen mismatch '+path);
  return v;
 }
-const reserve=JSON.parse(await read('resultados/unified-01-reservation.json'));
+const version=process.argv.includes('--candidate02')?'02':'01';
+const args=process.argv.slice(2).filter(a=>a!=='--candidate02');
+const reserve=JSON.parse(await read('resultados/unified-'+version+'-reservation.json'));
 if(reserve.state!=='reserved'||reserve.maxCalls!==2||reserve.previousEstimatedUsd+reserve.reservedUsd>reserve.globalLimitUsd||reserve.maxPerArticleUsd*2>reserve.reservedUsd)throw Error('Invalid reservation');
-const prompt=await read('semantic-json-unified-01.txt');
+const prompt=await read('semantic-json-unified-'+version+'.txt');
 if(createHash('sha256').update(prompt).digest('hex')!==reserve.promptHash)throw Error('Unified prompt hash mismatch');
 const schemaDoc=await frozen('documents/03-Esquema.txt');
 const schema=JSON.parse(schemaDoc.slice(schemaDoc.indexOf('\n')+1));
@@ -27,10 +29,10 @@ for(const id of ['040','099']){
  cases.push({id,source,body,reference,upper});
 }
 if(JSON.stringify(cases[0].body.input[0])!==JSON.stringify(cases[1].body.input[0]))throw Error('Prefix mismatch');
-if(process.argv.length===2){console.log('DRY_RUN '+JSON.stringify(cases.map(c=>({id:c.id,upper:c.upper,reference:stats(c.reference)}))));}
-else if(process.argv.length===3&&process.argv[2]==='--live'){
+if(args.length===0){console.log('DRY_RUN '+JSON.stringify(cases.map(c=>({id:c.id,upper:c.upper,reference:stats(c.reference)}))));}
+else if(args.length===1&&args[0]==='--live'){
  const key=process.env.OPENAI_API_KEY;if(!key)throw Error('Missing API key');
- const dir='openai-unified-01-output';await mkdir(dir);
+ const dir='openai-unified-'+version+'-output';await mkdir(dir);
  let spent=0;let failed=false;
  for(const {id,source,body,reference,upper} of cases){
   const receipt={id,state:'reserved',upper,model:body.model};
@@ -52,11 +54,12 @@ else if(process.argv.length===3&&process.argv[2]==='--live'){
    if(data.status!=='completed'||!output)throw Error('Incomplete output');
    const parsed=JSON.parse(output);
    await writeFile(dir+'/'+id+'.json',JSON.stringify(parsed,null,2)+'\n');
+   console.log('RESULT_JSON_'+id+' '+JSON.stringify(parsed));
+   if(version==='02')assertNoIsolatedFunctionWords(parsed);
    const result=json05ToPmd(parsed,source);
    const [,title,...literal]=source.trim().split(/\r?\n/);if(!renderLab(result.pmd,literal.join('\n').trim(),title).faithful)throw Error('TreeTable literal mismatch');
    await writeFile(dir+'/'+id+'.md',result.pmd);
    Object.assign(receipt,{validation:'pass',sourceVerified:result.sourceVerified,generated:stats(parsed),sameJson:JSON.stringify(parsed)===JSON.stringify(reference)});
-   console.log('RESULT_JSON_'+id+' '+JSON.stringify(parsed));
   }catch(e){receipt.validation='fail';receipt.validationError=e.message;failed=true;}
   await save();console.log('RECEIPT '+JSON.stringify(receipt));
  }
