@@ -15,7 +15,7 @@ if(sha(rules)!==reserve.promptSha256||sha(packet)!==reserve.packetSha256||sha(so
 const schemaDoc=await read('documents/03-Esquema.txt');
 const schema=JSON.parse(schemaDoc.slice(schemaDoc.indexOf('\n')+1));
 const adapter='Aplica exactamente las reglas semánticas y los ejemplos del prompt siguiente. Solo sustituye el formato de salida PMD por el esquema JSON estructurado adjunto; no cambies el análisis. La raíz es titulo exacto y tema editorial en mayúsculas; nodos son sus hijos directos. Marcadores originales literales sin escapes: tipo original; miembros con numbering=arabic y numberingOrigin=editorial: tipo editorial; descriptor: tipo descriptor, texto mayúsculo sin negrita; demás nodos: tipo texto. Los énfasis de cantidades pasan a destacado true. No incluyas metadatos PMD, negritas, escapes ni saltos visuales; conserva palabras y puntuación. El conversor aplica presentación. Si requiere revisión: estado REQUIERE REVISION, motivo concreto, titulo y tema vacíos, nodos vacíos. Si correcto: estado OK, motivo vacío. Devuelve únicamente JSON conforme al esquema.';
-const common={model:'gpt-6.1-terra',max_output_tokens:2600,store:false};
+const common={model:'gpt-6.1-terra',max_output_tokens:2500,store:false};
 const cases=[
  {mode:'pmd-original',body:{...common,input:packet}},
  {mode:'json-original-adapter',body:{...common,input:[{role:'developer',content:adapter},{role:'user',content:packet}],text:{format:{type:'json_schema',name:'astroxmind_json05',strict:true,schema}}}}
