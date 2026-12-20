@@ -1,5 +1,5 @@
-import {json05ToPmd} from '../../experiments/json05/json05-to-pmd.mjs';
-import {assertNoIsolatedFunctionWords} from '../../experiments/json05/openai-unified-01.mjs';
+import {json05ToPmd} from './json05-to-pmd.mjs';
+import {assertNoIsolatedFunctionWords} from './unified-json-request.mjs';
 import {renderLab} from './semantic-lab.mjs';
 export function installJson05Lab(root,fixtures){
  const q=s=>root.querySelector('[data-lab-'+s+']');

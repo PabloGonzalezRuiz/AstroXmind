@@ -1,5 +1,5 @@
-import {buildUnifiedJsonRequest,assertNoIsolatedFunctionWords} from '../../experiments/json05/openai-unified-01.mjs';
-import {json05ToPmd} from '../../experiments/json05/json05-to-pmd.mjs';
+import {buildUnifiedJsonRequest,assertNoIsolatedFunctionWords} from './unified-json-request.mjs';
+import {json05ToPmd} from './json05-to-pmd.mjs';
 import {renderLab} from './semantic-lab.mjs';
 
 export const LEDGER_KEY='astroxmind:openai-lab:ledger:v1';
