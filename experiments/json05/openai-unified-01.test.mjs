@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {buildUnifiedJsonRequest} from './openai-unified-01.mjs';
+import {buildUnifiedJsonRequest,assertNoIsolatedFunctionWords} from './openai-unified-01.mjs';
 const read=p=>readFileSync(new URL(p,import.meta.url),'utf8');
 test('whole prompt is frozen, identical across articles, objective outside breakpoint',()=>{
  const prompt=read('semantic-json-unified-01.txt');
@@ -20,4 +20,12 @@ test('whole prompt is frozen, identical across articles, objective outside break
   assert.equal(r.store,false);
  }
  assert.throws(()=>buildUnifiedJsonRequest(prompt,schema,''));
+});
+
+test('unified 02 candidate is frozen and rejects isolated prepositions in actual 01 result',()=>{
+ const prompt=read('semantic-json-unified-02.txt');
+ assert.equal(createHash('sha256').update(prompt).digest('hex'),'409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f');
+ assert.throws(()=>assertNoIsolatedFunctionWords(JSON.parse(read('resultados/040-UNIFIED-01-OpenAI.json'))),/mediante/);
+ assert.doesNotThrow(()=>assertNoIsolatedFunctionWords(JSON.parse(read('resultados/099-UNIFIED-01-OpenAI.json'))));
+ assert.doesNotThrow(()=>assertNoIsolatedFunctionWords({nodos:[{tipo:'texto',texto:'Se informará al equipo mediante',hijos:[]}]}));
 });
