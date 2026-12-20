@@ -18,3 +18,13 @@ Desde la raíz, ejecutar `node --test experiments/json05/gemini.test.mjs` con No
 previewGemini requiere activación expresa y transporte inyectado. Envía siete partes en un turno. El esquema recursivo viaja en 03 y la validación es local. renderLab comprueba la lectura antes de devolver una propuesta pendiente de revisión. No escribe en el editor. Solo se ha probado con respuestas archivadas y transporte simulado.
 
 Pendiente localizar la configuración de servidor existente y conectar la interfaz. No se han probado credenciales, modelo, servicio real, CI ni Wiki. No activar ni desplegar automáticamente.
+
+## 20-12-2026 · Evolución arquitectónica y prueba OpenAI
+
+Decisión del operador: separar interpretación semántica, conversión determinista y presentación. La IA devuelve JSON según un contrato versionado y un perfil de análisis; AstroXmind valida, conserva el texto y construye el PMD apropiado, sin delegar su sintaxis ni presentación al modelo. JSON-05 conserva sus siete documentos congelados y el árbol recursivo como primer perfil legislativo. Futuras representaciones (mapa conceptual, comparativa, flujo, cronología, análisis sintáctico) se incorporarán mediante perfiles y adaptadores deterministas, sin cambiar el contrato legislativo por anticipado. No promover a producción.
+
+OpenAI: empezar por una petición mínima de texto, luego Structured Outputs con JSON Schema, luego piloto 159 con los documentos congelados y el mismo validador/conversor. Verificar soporte del subconjunto recursivo y del modelo/endpoint Batch antes de modificar el esquema. No confundir conformidad estructural con fidelidad literal.
+
+Control de gasto: máximo acumulado experimental 2,50 USD y máximo piloto 0,10 USD; reservar costes preventivamente, limitar salida y reintentos, llevar registro persistente por petición (modelo, tokens de entrada/caché/salida, tarifa, importe estimado, reserva y estado), bloquear si se supera el disponible, conciliar posteriormente con Costs API. El saldo local experimental no equivale al saldo de créditos de OpenAI. Usage/Costs API requiere clave administrativa con autorización de lectura; no exponer secretos al navegador, repositorio ni logs. El panel oficial puede presentar retrasos; los límites duros de OpenAI también tienen retraso de aplicación. Referencias: https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs y https://developers.openai.com/api/docs/guides/spend-limits.
+
+Entorno actual: no se dispone de OPENAI_API_KEY ni clave administrativa en el proceso local; no se ha verificado la existencia del secreto remoto ni ejecutado ninguna llamada real. Preparar prueba mínima explícitamente activada antes de conectar el laboratorio; mantener proveedor desactivado por defecto.
