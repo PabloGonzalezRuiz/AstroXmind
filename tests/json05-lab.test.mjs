@@ -18,3 +18,16 @@ test('JSON pilot 159 through existing lab, invalidation and literal guard',()=>{
  q('source').value+=' cambio';fire('source','input');assert.equal(q('pmd').value,'');q('json-convert').click();assert.match(q('json-status').textContent,/bloqueada/);assert.equal(q('pmd').value,'');
  window.close();
 });
+
+import {json05ToPmd} from '../experiments/json05/json05-to-pmd.mjs';
+for(const id of ['040','099']){
+ test('OpenAI cached '+id+' and archived reference both render faithful TreeTables',()=>{
+  const objective=read('documents/07-'+id+'.txt'),[,title,...body]=objective.trim().split(/\r?\n/),source=body.join('\n');
+  for(const name of [id+'-OpenAI-Terra-cache-JSON-05',id+'-JSON-05']){
+   const r=json05ToPmd(read('resultados/'+name+'.json'),objective);
+   assert.ok(r.sourceVerified);
+   assert.equal(r.pmd,read('resultados/'+name+'.md'));
+   assert.ok(renderLab(r.pmd,source,title).faithful);
+  }
+ });
+}
