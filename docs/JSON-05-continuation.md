@@ -38,3 +38,14 @@ Un mismo contrato de petición/respuesta y contador compartido, con dos adaptado
 2. Interactivo local: servicio local/backend con la clave en variable de entorno o almacén de credenciales del sistema. Interfaz del laboratorio sin acceso directo a la credencial. No persistir claves de API en localStorage del navegador; ese almacenamiento queda para preferencias, selección de perfil y caché de datos no sensibles, nunca como autoridad de presupuesto.
 
 Ambas vías deben compartir un monedero de autoridad única con reservas atómicas, reconciliación y deduplicación. Sin coordinación del saldo, no habilitar llamadas simultáneas. Configuración de secretos remoto y local, disparo Actions y prueba real aún pendientes; no activar en producción.
+
+### Laboratorio · flujo interactivo JSON intermedio
+
+Solicitud del operador del 20-12-2026: adaptar el laboratorio existente, no crear un laboratorio paralelo. El selector de artículos carga automáticamente título y literal original (fuente de verdad), invalidando cualquier resultado anterior cuando cambie la entrada. Flujo:
+1. Seleccionar artículo y comprobar literal cargado.
+2. Botón «Generar JSON» (proveedor y modelo seleccionados; GitHub Actions o local según disponibilidad). Mostrar estado, reserva preventiva y coste acumulado; nunca llamar por el mero cambio de selector. Conservar respuesta original y asociarla a versión del contrato, artículo, proveedor, modelo y petición.
+3. Mostrar JSON recibido y resultado de validación estructural y fidelidad literal; si falla, conservarlo para diagnóstico y bloquear conversión/publicación. Permitir pegar/importar una respuesta JSON para pruebas sin consumo.
+4. Botón «Convertir a PMD» usa el conversor común, determinista y local, sin otra llamada a IA. Opción de conversión automática solo tras validación satisfactoria, inicialmente manual para depuración.
+5. Previsualizar PMD y su TreeTable existente. No guardar en producción ni modificar el artículo fuente automáticamente.
+
+Usar componentes, selectores y motor existentes, mantener resultados separados y trazables. La repetición de validación, conversión y previsualización no consume tokens. Pruebas iniciales con 159 archivado, transporte simulado y entradas inválidas; real solo tras disponibilidad de credenciales y control de presupuesto. Conservar acceso anterior mientras es experimental. Pendiente implementación de interfaz y ejecución CI.
