@@ -1,0 +1,174 @@
+{
+  "estado": "OK",
+  "motivo": "",
+  "titulo": "Artículo 040",
+  "tema": "PROGRESO SOCIAL Y POLÍTICAS LABORALES",
+  "nodos": [
+    {
+      "tipo": "original",
+      "texto": "1.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Los poderes públicos promoverán las condiciones favorables",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "para el progreso",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "social y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "económico",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "y para una distribución de la renta",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "regional y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "personal",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "texto",
+                  "texto": "más equitativa,",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "en el marco de una política de estabilidad económica.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "De manera especial realizarán una política orientada",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "al pleno empleo.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "2.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Asimismo, los poderes públicos",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "fomentarán una política que garantice la",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "formación y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "readaptación",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "texto",
+                  "texto": "profesionales;",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "velarán por la",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "seguridad e",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "higiene",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "texto",
+                  "texto": "en el trabajo y",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "garantizarán el descanso necesario, mediante",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "la limitación de la jornada laboral,",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "las vacaciones periódicas retribuidas y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "la promoción de centros adecuados.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
