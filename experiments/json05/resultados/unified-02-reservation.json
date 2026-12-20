@@ -1,5 +1,5 @@
 {
-  "state": "reserved",
+  "state": "settled-estimated",
   "id": "semantic-json-unified-02-pair",
   "globalLimitUsd": 2.5,
   "previousEstimatedUsd": 0.0942914,
@@ -11,5 +11,109 @@
     "040",
     "099"
   ],
-  "promptHash": "409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f"
+  "promptHash": "409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f",
+  "liveRun": 50665038965,
+  "estimatedSpentUsd": 0.0186506,
+  "cumulativeEstimatedUsd": 0.112942,
+  "remainingEstimatedUsd": 2.387058,
+  "receipts": [
+    {
+      "id": "040",
+      "state": "completed",
+      "upper": 0.05667625,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_0700b8a12ca28d03016b282243277c87d0b30bf753336d6cf9",
+      "requestId": "req_ef9443bf699840bab3154934d1e675ed",
+      "usage": {
+        "input_tokens": 3408,
+        "input_tokens_details": {
+          "cache_write_tokens": 3272,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3272
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1013,
+        "output_tokens_details": {
+          "reasoning_tokens": 446
+        },
+        "total_tokens": 4421
+      },
+      "estimatedUsd": 0.009291,
+      "cached": 0,
+      "w30": 3272,
+      "w12": 0,
+      "reference": {
+        "count": 23,
+        "depth": 4,
+        "types": {
+          "original": 2,
+          "texto": 5,
+          "editorial": 16
+        }
+      },
+      "validation": "pass",
+      "sourceVerified": true,
+      "generated": {
+        "count": 24,
+        "depth": 4,
+        "types": {
+          "original": 2,
+          "texto": 9,
+          "editorial": 13
+        }
+      },
+      "sameJson": false
+    },
+    {
+      "id": "099",
+      "state": "completed",
+      "upper": 0.05831649999999999,
+      "model": "gpt-6.1-terra",
+      "responseId": "resp_018782027761a5a0016b2822500f6c87d0a97c753005f35876",
+      "requestId": "req_a62867cfd79d4b0085d6b6a5f84a31a4",
+      "usage": {
+        "input_tokens": 3573,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 3272
+        },
+        "output_tokens": 1779,
+        "output_tokens_details": {
+          "reasoning_tokens": 849
+        },
+        "total_tokens": 5352
+      },
+      "estimatedUsd": 0.009359600000000001,
+      "cached": 3272,
+      "w30": 0,
+      "w12": 0,
+      "reference": {
+        "count": 36,
+        "depth": 4,
+        "types": {
+          "original": 5,
+          "editorial": 6,
+          "texto": 25
+        }
+      },
+      "validation": "pass",
+      "sourceVerified": true,
+      "generated": {
+        "count": 36,
+        "depth": 4,
+        "types": {
+          "original": 5,
+          "editorial": 6,
+          "texto": 25
+        }
+      },
+      "sameJson": false
+    }
+  ]
 }
