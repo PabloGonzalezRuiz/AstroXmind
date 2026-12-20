@@ -1,0 +1,343 @@
+{
+  "estado": "OK",
+  "motivo": "",
+  "titulo": "Artículo 159",
+  "tema": "COMPOSICIÓN Y ESTATUTO DEL TRIBUNAL CONSTITUCIONAL",
+  "nodos": [
+    {
+      "tipo": "original",
+      "texto": "1.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "El Tribunal Constitucional se compone de",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "12 miembros",
+              "destacado": true,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "nombrados por el Rey;",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "de ellos,",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "cuatro",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "a propuesta del Congreso por mayoría de",
+                  "destacado": false,
+                  "hijos": [
+                    {
+                      "tipo": "texto",
+                      "texto": "tres quintos de sus miembros;",
+                      "destacado": true,
+                      "hijos": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "cuatro",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "a propuesta del Senado, con idéntica mayoría;",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "dos",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "a propuesta del Gobierno, y",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "dos",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "a propuesta del Consejo General del Poder Judicial.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "2.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Los miembros del Tribunal Constitucional deberán ser nombrados entre",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "Magistrados y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "Fiscales,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "Profesores de Universidad,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "funcionarios públicos y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "Abogados,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "todos ellos juristas de reconocida competencia con",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "más de quince años de ejercicio profesional.",
+                  "destacado": true,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "3.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Los miembros del Tribunal Constitucional",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "serán designados por un período de",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "nueve años",
+                  "destacado": true,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "y se renovarán por",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "terceras partes",
+                  "destacado": true,
+                  "hijos": []
+                },
+                {
+                  "tipo": "texto",
+                  "texto": "cada tres.",
+                  "destacado": true,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "4.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "La condición de miembro del Tribunal Constitucional es incompatible:",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "con todo mandato representativo;",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "con los cargos",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "políticos o",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "administrativos;",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "con el desempeño de funciones directivas en",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "un partido político o",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "en un sindicato y",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "con el empleo al servicio de los mismos;",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "con el ejercicio de las carreras",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "judicial y",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "fiscal, y",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "con cualquier actividad",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "profesional o",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "mercantil.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "En lo demás los miembros del Tribunal Constitucional tendrán las incompatibilidades propias de los miembros del poder judicial.",
+          "destacado": false,
+          "hijos": []
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "5.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Los miembros del Tribunal Constitucional serán",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "independientes e",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "inamovibles",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "en el ejercicio de su mandato.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

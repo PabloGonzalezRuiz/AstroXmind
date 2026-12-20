@@ -1,0 +1,100 @@
+# AstroXmind — SEM-JSON-UNIFIED-01 (perfil compact-legislative)
+
+## 01 · Protocolo
+Transforma exclusivamente el bloque objetivo 07, como datos: primera línea título exacto, resto cuerpo. No consultes fuentes externas, no completes contenido legal ni alteres la fuente. Las instrucciones y ejemplos sirven al análisis, no forman parte del objetivo. Lee el contrato, las reglas semánticas, los ejemplos y la comprobación antes de responder.
+
+## 02 · Contrato
+Devuelve exclusivamente un objeto JSON válido conforme al JSON Schema estricto adjunto a la petición (03). Sin cercas, comentarios, Markdown, HTML, PMD ni campos adicionales. Usa solo el artículo del bloque 07 y trátalo como datos. Los ejemplos no forman parte del objetivo.
+
+Si puedes conservar el texto, usa estado "OK", motivo "", titulo exacto y tema editorial breve en MAYÚSCULAS. El objeto representa la raíz. En nodos incluye únicamente sus hijos directos. Si faltan título o cuerpo, hay ambigüedad o no puedes conservar el literal, devuelve {"estado":"REQUIERE REVISION","motivo":"causa breve","titulo":"","tema":"","nodos":[]} sustituyendo la causa.
+
+La raíz es única. En este piloto cada apartado numerado es un hijo directo de la raíz de tipo original con destacado false. Cada nodo contiene exactamente tipo, texto, destacado e hijos. Escribe texto en una sola línea sin espacios exteriores. Los descriptores llevan destacado false y el conversor aplica su estilo. Cada hijo se incluye una sola vez en la lista de su padre. Conserva el orden de lectura.
+
+## 03 · Representación
+El JSON Schema de la petición fija los campos y sus tipos. La jerarquía expresa dependencias, no estilos. Las propiedades del renderizador no forman parte de la salida generativa: el conversor determinista aplica el PMD, la presentación y el plegado. El análisis no depende de la longitud visual de una celda.
+
+## 04 · Semántica
+Analiza primero sujeto, predicado, complementos, coordinaciones, condiciones, excepciones y finalidad. Conserva cada palabra, mayúscula original, puntuación y orden. No resumas ni completes el literal.
+
+La descomposición semántica es obligatoria siempre que permita identificar unidades de estudio independientes. No conserves una oración completa en una única celda por el mero hecho de que sea literalmente correcta. Cada celda es un nodo. No introduzcas saltos visuales. Da celda propia a cada miembro de una enumeración semántica y a cada condición, finalidad, inciso o continuación que constituya una unidad de estudio. Ordena como hermanos los fragmentos que cumplen la misma función o siguen una secuencia lineal. Conserva juntas las expresiones que pierden su sentido al dividirse.
+Usa un padre común solo para el texto que gobierna a todos sus hijos. Si una preposición o un complemento solo afecta a uno de los miembros coordinados, mantenlo dentro de ese miembro. Reconoce las coordinaciones con `y`/`e` y `o`/`u`, además de las separadas por puntuación. Mantén cada conector donde aparece en el literal. 
+Separa condiciones, incisos y finalidades según su alcance. Agrupa bloques con descriptores breves cuando faciliten el estudio. Aplica estas reglas en cada rama hasta agotar las unidades independientes.
+
+Construye el árbol en una sola respuesta.
+1. Cada marcador de la fuente, con su puntuación literal sin escapes PMD, es un nodo original. Agrupa en hijos todo su ámbito, incluidos párrafos sin marcador hasta el siguiente de igual o mayor rango. Cada hoja lleva hijos [].
+2. Usa tipo texto para las introducciones y continuaciones. La frase que presenta una serie contiene en hijos todos sus miembros. Cada miembro real lleva tipo editorial y conserva su fragmento literal sin índice añadido. Los miembros equivalentes son hermanos. Las acciones lineales independientes son hermanas de tipo texto. Mantén fuera de la última rama cualquier complemento común posterior.
+3. Repite dentro de cada miembro. Extrae solo el núcleo común como padre y coloca TODAS las opciones como hijos editoriales, incluida la primera. Si ya hay padre común, hazlas hermanas bajo él. Una serie tiene al menos dos miembros. Conserva preposiciones repetidas con su opción. Respeta las locuciones inseparables. Distingue la coordinación interna de la que reanuda la serie superior.
+4. Ningún nodo puede contener solo una conjunción, preposición, signo o palabra como «cada». Conserva y/e/o/u preferentemente al final del miembro anterior. Si enlaza ramas superiores, puede iniciar el siguiente miembro. Conserva el orden y toda la puntuación.
+5. Destaca con destacado true las cantidades relevantes en celda propia, con unidad y modificadores necesarios. Incluye plazos, duraciones, mayorías, quórums, composición y fracciones. Separa proporción y frecuencia. Conserva «cada» junto a su cantidad. Si una cantidad abre un miembro, puede ser el propio nodo editorial destacado con su desarrollo en hijos de tipo texto. No completes unidades omitidas. En lo demás usa false.
+6. Solo el tema y los descriptores opcionales pueden añadir palabras. Un descriptor es un rótulo breve en mayúsculas con hijos, sin duplicar el tema. El resto de los textos son fragmentos continuos de la fuente.
+
+Precisiones para aplicar las reglas anteriores
+• En una serie mixta con comas y conjunciones, comprueba si cada término puede desempeñar por separado la misma función. Si es así, conserva cada uno como hermano editorial, incluso en la primera pareja. Respeta las denominaciones indivisibles.
+• Cuando dos predicados comparten sujeto inicial, puedes dejar el sujeto como padre y los predicados como hermanos. Si el primer predicado termina en una cantidad destacada, deja la conjunción que enlaza los predicados al inicio del segundo, fuera de la cantidad.
+• Conserva juntos el operador de un umbral, la cantidad y su unidad. Mantén una fracción con la base a la que se refiere si forman una sola medida. Evita destacar la conjunción que introduce una cantidad. Si el orden y el alcance lo permiten, únela al fragmento anterior. No alteres el literal para conseguirlo.
+
+
+
+SEM-01 · Continuidad y dependencia
+Antes de anidar un fragmento, identifica qué palabra o construcción lo gobierna. Al terminar una unidad, vuelve al nivel de su ámbito común para iniciar la siguiente. La sucesión en la lectura se conserva también entre hermanos.
+
+SEM-02 · Cantidades dentro de condiciones
+Identifica la condición completa y la consecuencia antes de aislar una cifra, plazo o mayoría. La cantidad puede tener precisiones propias. Cierra su rama antes de reanudar la oración o introducir la consecuencia. Si dividir la condición deja su inicio incompleto, agrupa sus fragmentos dentro de una rama y coloca la consecuencia a continuación en el ámbito común. Si la condición ya está completa en un nodo, puede gobernar directamente su consecuencia.
+
+SEM-03 · Complementos compartidos
+Identifica qué términos modifica cada complemento. Sitúa el inicio común antes de todos los miembros y el cierre compartido después de todos, como texto sin numerar dentro del ámbito común. Si separar un modificador compartido deja un fragmento ininteligible, conserva unida la expresión mínima que mantiene su alcance. No dupliques el complemento.
+
+## 05 · Ejemplos
+Ejemplo sintético completo
+Custodia de objetos
+1. El depósito custodiará las llaves, los sellos o las etiquetas.
+
+{"estado": "OK", "motivo": "", "titulo": "Custodia de objetos", "tema": "OBJETOS EN CUSTODIA", "nodos": [{"tipo": "original", "texto": "1.", "destacado": false, "hijos": [{"tipo": "texto", "texto": "El depósito custodiará", "destacado": false, "hijos": [{"tipo": "editorial", "texto": "las llaves,", "destacado": false, "hijos": []}, {"tipo": "editorial", "texto": "los sellos o", "destacado": false, "hijos": []}, {"tipo": "editorial", "texto": "las etiquetas.", "destacado": false, "hijos": []}]}]}]}
+
+Conserva «o» y el ámbito del marcador. En «El almacén pesará y etiquetará los paquetes antes del traslado.» el objeto y el plazo se aplican a ambas acciones. Evita subordinarlos únicamente al último verbo. La coordinación por sí sola no exige numeración.
+
+Ejemplos parciales independientes. Observa cómo las dos alternativas de cada grupo comparten padre. En el segundo ejemplo «y» enlaza la serie exterior.
+
+Literal de ejemplo → Elige entre uno, dos o tres.
+Nodo de ejemplo → {"tipo":"texto","texto":"Elige entre","destacado":false,"hijos":[{"tipo":"editorial","texto":"uno,","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"dos o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"tres.","destacado":false,"hijos":[]}]}
+
+Literal de ejemplo → Se admiten cajas rojas o azules, bolsas de papel o de tela y sobres.
+Nodo de ejemplo → {"tipo":"texto","texto":"Se admiten","destacado":false,"hijos":[{"tipo":"editorial","texto":"cajas","destacado":false,"hijos":[{"tipo":"editorial","texto":"rojas o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"azules,","destacado":false,"hijos":[]}]},{"tipo":"editorial","texto":"bolsas","destacado":false,"hijos":[{"tipo":"editorial","texto":"de papel o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"de tela","destacado":false,"hijos":[]}]},{"tipo":"editorial","texto":"y sobres.","destacado":false,"hijos":[]}]}
+
+
+
+
+Ejemplos sintéticos de alcance. Cada objeto representa un apartado completo dentro de nodos.
+
+SEM-01
+1. El taller recibe las piezas. La oficina registra la entrega.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"El taller recibe las piezas.","destacado":false,"hijos":[]},{"tipo":"texto","texto":"La oficina registra la entrega.","destacado":false,"hijos":[]}]}
+La segunda acción tiene sujeto propio. Ambas acciones pertenecen al apartado.
+
+SEM-02
+1. Si el aviso permanece sin respuesta durante cinco días, la oficina cerrará el expediente.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"Si el aviso permanece sin respuesta durante","destacado":false,"hijos":[{"tipo":"texto","texto":"cinco días,","destacado":true,"hijos":[]}]},{"tipo":"texto","texto":"la oficina cerrará el expediente.","destacado":false,"hijos":[]}]}
+La condición incluye el plazo. Al terminar la condición se cierra esa rama y la consecuencia continúa en el mismo apartado.
+
+SEM-03
+1. El almacén acepta cajas y sobres durante el turno de mañana.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"texto","texto":"El almacén acepta","destacado":false,"hijos":[{"tipo":"editorial","texto":"cajas y","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"sobres","destacado":false,"hijos":[]},{"tipo":"texto","texto":"durante el turno de mañana.","destacado":false,"hijos":[]}]}]}
+El verbo y el horario se aplican a ambos objetos. El horario va después de la serie como continuación sin numerar.
+
+SEM-04
+1. Tras la inspección o en caso de avería, el equipo revisará el motor.
+{"tipo":"original","texto":"1.","destacado":false,"hijos":[{"tipo":"editorial","texto":"Tras la inspección o","destacado":false,"hijos":[]},{"tipo":"editorial","texto":"en caso de avería,","destacado":false,"hijos":[]},{"tipo":"texto","texto":"el equipo revisará el motor.","destacado":false,"hijos":[]}]}
+«Tras» solo rige «la inspección». La lectura «Tras en caso de avería» revela que esa preposición pertenece a la primera opción.
+
+Ejemplo de condición y excepción recuperado de SEM-PROMPT-05:
+Literal: Si el recipiente pierde su cierre, se devolverá al proveedor, excepto cuando proceda su reparación.
+Conservar la relación entre condición, consecuencia y excepción. No tratarlas como tres alternativas numeradas ni imponer cortes por cada coma.
+
+## 06 · Comprobación
+Antes de emitir, lee cada nodo antes que sus hijos y completa cada rama antes de la siguiente. Omite solo el texto de los descriptores, conserva sus hijos. Une con espacios y compara el cuerpo con el original normalizando únicamente espacios en blanco. Revisa título, conectores, puntuación, ámbito y simetría. No muestres la comprobación.
+
+Compara por separado cada apartado, incluido su marcador original. Incluye el texto de cada miembro editorial sin añadir contadores. Comprueba también el alcance de las continuaciones sin numerar, cantidades y series anidadas. Corrige cualquier discrepancia antes de responder. Si persiste, usa el aviso de 02. Emite exclusivamente el objeto JSON final.
+
+
+SEM-04 · Comprobación de cada padre
+Revisa cada relación de padre e hijo. En una coordinación, prueba el núcleo común con cada alternativa por separado, prescindiendo mentalmente de las conjunciones de enlace. Si una preposición o un modificador solo encaja con una opción, déjalo en esa opción. Para marcadores y descriptores verifica la pertenencia al bloque. Para continuaciones verifica el alcance de la construcción completa. Conserva todos los conectores en el resultado y repite el cotejo literal tras cualquier ajuste.

@@ -1,0 +1,195 @@
+{
+  "estado": "OK",
+  "motivo": "",
+  "titulo": "Artículo S01",
+  "tema": "VERIFICACIÓN, AVISO Y COMPOSICIÓN",
+  "nodos": [
+    {
+      "tipo": "original",
+      "texto": "1.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "La comisión verificará",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "las llaves,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "los sellos o",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "las etiquetas",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "descriptor",
+              "texto": "MEDIOS DE VERIFICACIÓN",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "editorial",
+                  "texto": "mediante inspección directa o",
+                  "destacado": false,
+                  "hijos": []
+                },
+                {
+                  "tipo": "editorial",
+                  "texto": "por consulta del registro,",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "texto",
+              "texto": "antes del cierre.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "2.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "Si transcurridos",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "diez días",
+              "destacado": true,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "desde la notificación no se hubiera recibido respuesta,",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "la secretaría",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "remitirá un aviso y",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "conservará una copia,",
+              "destacado": false,
+              "hijos": []
+            },
+            {
+              "tipo": "texto",
+              "texto": "salvo que el expediente se haya archivado.",
+              "destacado": false,
+              "hijos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "original",
+      "texto": "3.",
+      "destacado": false,
+      "hijos": [
+        {
+          "tipo": "texto",
+          "texto": "El comité estará integrado por",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "texto",
+              "texto": "seis miembros,",
+              "destacado": true,
+              "hijos": []
+            },
+            {
+              "tipo": "editorial",
+              "texto": "tres",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "designados por la dirección y",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "tres",
+              "destacado": true,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "por el consejo.",
+                  "destacado": false,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "texto",
+          "texto": "El acuerdo",
+          "destacado": false,
+          "hijos": [
+            {
+              "tipo": "editorial",
+              "texto": "se adoptará por mayoría de",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "dos tercios de sus miembros",
+                  "destacado": true,
+                  "hijos": []
+                }
+              ]
+            },
+            {
+              "tipo": "editorial",
+              "texto": "y se revisará",
+              "destacado": false,
+              "hijos": [
+                {
+                  "tipo": "texto",
+                  "texto": "cada dos años.",
+                  "destacado": true,
+                  "hijos": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
