@@ -51,17 +51,19 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
       <section><h2>1. Texto plano original</h2><textarea data-lab-source aria-label="Texto original" spellcheck="false">{source}</textarea></section>
       <section><h2>2. JSON estructurado</h2>
         <fieldset class="openai-controls">
-          <legend>UNIFIED-02 · OpenAI</legend>
+          <legend>UNIFIED-02 · Generación JSON</legend>
+          <label for="sem-openai-provider">Proveedor</label>
+          <select id="sem-openai-provider" data-lab-openai-provider><option value="openai">OpenAI · GPT-6.1 Terra</option><option value="gemini">Gemini · Helium (experimental)</option></select>
           <p data-lab-openai-mode role="status"></p>
           <button data-lab-openai-cache type="button" disabled>Recuperar JSON sin coste</button>
-          <label for="sem-openai-key">Clave de proyecto (desde Bitwarden, solo esta petición)</label>
+          <label for="sem-openai-key">Clave API del proveedor seleccionado (desde Bitwarden, solo esta petición)</label>
           <input id="sem-openai-key" data-lab-openai-key type="password" autocomplete="off" spellcheck="false" autocapitalize="off" disabled />
-          <label><input data-lab-openai-consent type="checkbox" disabled /> Acepto el riesgo de la llamada directa y el límite local experimental. Usaré una clave de proyecto restringida, no administrativa.</label>
+          <label><input data-lab-openai-consent type="checkbox" disabled /> Acepto el riesgo de la llamada directa y el límite local experimental. Usaré una clave limitada al proyecto, no administrativa.</label>
           <button data-lab-openai-generate type="button" disabled>Generar JSON con OpenAI</button>
           <p data-lab-openai-budget role="status"></p>
           <p data-lab-openai-last></p>
           <p data-lab-openai-status role="status"></p>
-          <p><a href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener noreferrer">Saldo oficial de OpenAI</a> · El registro local no es el saldo de créditos.</p>
+          <p><a href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener noreferrer">Saldo oficial de OpenAI</a> · <a href="https://aistudio.google.com/usage" target="_blank" rel="noopener noreferrer">Uso de Gemini</a> · Registro estimado conjunto, no saldo de créditos.</p>
         </fieldset>
         <button data-lab-json-load type="button" disabled>Cargar JSON archivado</button>
         <p>También puedes cargar una respuesta archivada o pegar un JSON sin consumo.</p>
@@ -151,7 +153,7 @@ const pmd='- 1\\. El Rey [numberingOrigin=original; numbering=none]\n  - es el [
   const fixtures={...catalog,"159-unified02":{source:source159,json:cert159,label:"OpenAI UNIFIED-02 · cualificación",version:"UNIFIED-02"},"103-unified02":{source:certSource103,json:cert103,label:"OpenAI UNIFIED-02 · cualificación",version:"UNIFIED-02"},"103-json05":{source:certSource103,json:cert103Control,label:"OpenAI JSON-05 · control"},"S01-unified02":{source:certSourceS01,json:certS01,label:"Texto sintético · OpenAI UNIFIED-02",version:"UNIFIED-02"},"S01-json05":{source:certSourceS01,json:certS01Control,label:"Texto sintético · OpenAI JSON-05"},"040-unified02":{source:source040,json:unified040,label:"OpenAI UNIFIED-02 experimental",version:"UNIFIED-02"},"099-unified02":{source:source099,json:unified099,label:"OpenAI UNIFIED-02 experimental cacheado",version:"UNIFIED-02"},"040":{source:source040,json:real040,label:"OpenAI GPT-6.1 Terra, respuesta real"},"040-ref":{source:source040,json:json040,label:"Referencia JSON-05"},"099":{source:source099,json:real099,label:"OpenAI GPT-6.1 Terra, respuesta real cacheada"},"099-ref":{source:source099,json:json099,label:"Referencia JSON-05"},"159":{source:source159,json:json159,label:"OpenAI GPT-6.1 Terra, respuesta real"}};
   const jsonApi=installJson05Lab(root,fixtures);
   const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
-  const enabled=window.isSecureContext&&local&&import.meta.env.PUBLIC_ASTROXMIND_OPENAI_DIRECT==='1';
+  const enabled=window.isSecureContext&&(local||import.meta.env.PUBLIC_ASTROXMIND_OPENAI_DIRECT==='1');
   installOpenAiLab(root,jsonApi,{prompt:unifiedPrompt,schema:JSON.parse(schemaDoc.slice(schemaDoc.indexOf('\n')+1)),fixtures,enabled});
   installSemanticXMind(root,loadPinnedCore);
  }

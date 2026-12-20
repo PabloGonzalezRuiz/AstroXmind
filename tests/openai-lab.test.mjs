@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
 import {webcrypto} from 'node:crypto';
 import {JSDOM} from 'jsdom';
-import {createOpenAiLabService,makeObjective,estimateUsageNano,LEDGER_KEY,CACHE_PREFIX,BASE_NANO} from '../src/lib/openai-lab-service.mjs';
+import {createOpenAiLabService,makeObjective,estimateUsageNano,estimateGeminiUsageNano,LEDGER_KEY,CACHE_PREFIX,BASE_NANO} from '../src/lib/openai-lab-service.mjs';
 import {installOpenAiLab} from '../src/lib/openai-lab-controller.mjs';
 import {installJson05Lab} from '../src/lib/json05-lab.mjs';
 import {buildLegalArticleCatalog} from '../src/lib/legal-article-catalog.mjs';
@@ -86,4 +86,29 @@ test('controller requires consent and ephemeral key, validated JSON reaches actu
  assert.ok(!JSON.stringify(storage.dump()).includes('sk-test-ui-not-real'));
  q('source').value+=' cambio';fire('source','input');assert.equal(q('json').value,'');assert.equal(q('pmd').value,'');
  window.close();
+});
+
+test('Gemini sends identical frozen instructions and objective with separate cache, no credential persistence',async()=>{
+ const storage=store(),calls=[];
+ const {service:openai}=setup({storage,archives:[{source,version:'UNIFIED-02',json:raw}]});
+ const usageMetadata={promptTokenCount:3541,cachedContentTokenCount:3272,candidatesTokenCount:1500,thoughtsTokenCount:200};
+ const {service}=setup({storage,provider:'gemini',archives:[{source,version:'UNIFIED-02',json:raw}],fetchFn:async(url,opts)=>{
+  calls.push({url,opts});return {ok:true,json:async()=>({usageMetadata,candidates:[{finishReason:'STOP',content:{parts:[{thought:true,text:'not part of JSON'},{text:raw}]}}]})};
+ }});
+ assert.equal((await openai.lookup(title,literal)).kind,'cache');
+ assert.equal(await service.lookup(title,literal),null);
+ assert.notEqual((await service.prepare(title,literal)).hash,(await openai.prepare(title,literal)).hash);
+ const r=await service.generate({title,source:literal,key:'gemini-fixture-not-real'});
+ assert.equal(r.kind,'generated');assert.equal(r.provider,'gemini');assert.equal(r.usage.costNano,estimateGeminiUsageNano(usageMetadata).costNano);
+ assert.equal(calls.length,1);const call=calls[0],sent=JSON.parse(call.opts.body);
+ assert.match(call.url,/generativelanguage\.googleapis\.com\/v1beta\/models\/gemini-helium:generateContent$/);
+ assert.equal(call.opts.headers['x-goog-api-key'],'gemini-fixture-not-real');assert.equal(call.opts.headers.Authorization,undefined);
+ assert.equal(sent.systemInstruction.parts[0].text,prompt);assert.equal(sent.contents[0].parts[0].text,source.trim()+'\n');assert.deepEqual(sent.generationConfig.responseJsonSchema,schema);
+ assert.equal((await service.generate({title,source:literal,key:''})).kind,'cache');
+ assert.equal(calls.length,1);assert.ok(!JSON.stringify(storage.dump()).includes('gemini-fixture-not-real'));
+});
+test('Gemini truncated or semantically invalid result cannot enter the cache',async()=>{
+ const {service,storage}=setup({provider:'gemini',fetchFn:async()=>({ok:true,json:async()=>({usageMetadata:{promptTokenCount:3541,candidatesTokenCount:20},candidates:[{finishReason:'MAX_TOKENS',content:{parts:[{text:raw}]}}]})})});
+ assert.equal((await service.generate({title,source:literal,key:'gemini-fixture-not-real'})).kind,'invalid');
+ assert.equal(await service.lookup(title,literal),null);assert.ok(service.budget().spentNano>0);
 });

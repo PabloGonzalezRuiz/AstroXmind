@@ -2,7 +2,7 @@ name: JSON-05 lab regression
 on:
   push:
     branches: [lab/json05-gemini]
-    paths: [.github/workflows/json05-lab-regression.yml,src/lib/json05-lab.mjs,src/pages/sem-lab.astro,tests/json05-lab.test.mjs,src/lib/openai-lab-service.mjs,src/lib/openai-lab-controller.mjs,src/lib/legal-article-catalog.mjs,tests/openai-lab.test.mjs]
+    paths: [.github/workflows/json05-lab-regression.yml,src/lib/json05-lab.mjs,src/pages/sem-lab.astro,tests/json05-lab.test.mjs,src/lib/openai-lab-service.mjs,src/lib/openai-lab-controller.mjs,src/lib/legal-article-catalog.mjs,tests/openai-lab.test.mjs,experiments/json05/run-unified.mjs]
 permissions:
   contents: read
 jobs:
@@ -18,4 +18,6 @@ jobs:
           node-version: '22'
       - run: npm ci --ignore-scripts
       - run: node --experimental-strip-types --test tests/json05-lab.test.mjs tests/openai-lab.test.mjs experiments/json05/openai-unified-01.test.mjs
+      - run: node --experimental-strip-types experiments/json05/run-unified.mjs verify
       - run: npm run build
+      - run: test -f dist/sem-lab/index.html && grep -q 'data-lab-openai-provider' dist/sem-lab/index.html

@@ -9,6 +9,19 @@ export const PILOT_NANO=100000000;
 export const GLOBAL_NANO=2500000000;
 const MAX_CALL_NANO=70000000;
 const ENDPOINT='https://api.openai.com/v1/responses';
+const GEMINI_ENDPOINT='https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent';
+export function buildGeminiRequest(prompt,schema,objective){
+ return {systemInstruction:{parts:[{text:prompt}]},contents:[{role:'user',parts:[{text:objective}]}],
+ generationConfig:{responseMimeType:'application/json',responseJsonSchema:schema,maxOutputTokens:3800,candidateCount:1}};
+}
+export function estimateGeminiUsageNano(usage){
+ const input=usage?.promptTokenCount,cached=usage?.cachedContentTokenCount??0,answer=usage?.candidatesTokenCount??0,thinking=usage?.thoughtsTokenCount??0;
+ check([input,cached,answer,thinking].every(integer)&&cached<=input&&(usage.toolUsePromptTokenCount??0)===0,'Uso Gemini no verificable.');
+ const output=answer+thinking;
+ // Conservative paid standard rate, even for free-tier or cache hits.
+ const costNano=input*1500+output*7500;
+ check(integer(costNano),'Coste Gemini no verificable.');return {costNano,input,output,cached,thinking};
+}
 const integer=x=>Number.isSafeInteger(x)&&x>=0;
 const check=(v,m)=>{if(!v)throw Error(m);};
 export function makeObjective(title,source){
@@ -46,11 +59,13 @@ function validated(data,title,source){
  check(r.sourceVerified&&renderLab(r.pmd,source,title).faithful,'Literal de TreeTable no coincide.');
  return r;
 }
-export function createOpenAiLabService({storage,locks,crypto,fetchFn,prompt,schema,enabled=false,archives=[]}){
+export function createOpenAiLabService({storage,locks,crypto,fetchFn,prompt,schema,enabled=false,archives=[],provider='openai'}){
+ check(['openai','gemini'].includes(provider),'Proveedor no admitido.');
+ const gemini=provider==='gemini',name=gemini?'Gemini':'OpenAI';
  function quote(title,source){
-  const objective=makeObjective(title,source),body=buildUnifiedJsonRequest(prompt,schema,objective);
+  const objective=makeObjective(title,source),body=gemini?buildGeminiRequest(prompt,schema,objective):buildUnifiedJsonRequest(prompt,schema,objective);
   const bytes=new TextEncoder().encode(JSON.stringify(body));
-  const reserveNano=(bytes.length+1000)*2250+body.max_output_tokens*5000;
+  const reserveNano=gemini?(bytes.length+1000)*1500+body.generationConfig.maxOutputTokens*7500:(bytes.length+1000)*2250+body.max_output_tokens*5000;
   check(reserveNano<=MAX_CALL_NANO,'El artículo supera el máximo preventivo de esta prueba.');
   return {title:title.trim(),source:source.trim().replace(/\r\n/g,'\n'),objective,body,reserveNano};
  }
@@ -58,17 +73,17 @@ export function createOpenAiLabService({storage,locks,crypto,fetchFn,prompt,sche
   const quoted=quote(title,source);
   const promptHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(prompt))),b=>b.toString(16).padStart(2,'0')).join('');
   check(promptHash==='409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f','El prompt congelado ha cambiado.');
-  const bytes=new TextEncoder().encode(JSON.stringify(quoted.body));
+  const bytes=new TextEncoder().encode(JSON.stringify(gemini?{endpoint:GEMINI_ENDPOINT,body:quoted.body}:quoted.body));
   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
   return {...quoted,hash};
  }
  function cacheResult(p){
   let stored;
   try{stored=JSON.parse(storage.getItem(CACHE_PREFIX+p.hash)??'null');}catch{}
-  const archive=archives.find(f=>f.version==='UNIFIED-02'&&f.source.trim()===p.objective.trim()&&typeof f.json==='string');
+  const archive=!gemini&&archives.find(f=>f.version==='UNIFIED-02'&&f.source.trim()===p.objective.trim()&&typeof f.json==='string');
   for(const entry of [stored,archive&&{hash:p.hash,version:'UNIFIED-02',json:archive.json,archive:true}]){
    if(!entry||entry.hash!==p.hash||entry.version!=='UNIFIED-02'||typeof entry.json!=='string')continue;
-   try{validated(JSON.parse(entry.json),p.title,p.source);return {kind:'cache',raw:entry.json,version:'UNIFIED-02',archive:!!entry.archive};}catch{}
+   try{validated(JSON.parse(entry.json),p.title,p.source);return {kind:'cache',raw:entry.json,version:'UNIFIED-02',archive:!!entry.archive,provider};}catch{}
   }
   return null;
  }
@@ -87,27 +102,28 @@ export function createOpenAiLabService({storage,locks,crypto,fetchFn,prompt,sche
    ledger.entries.push(entry);saveLedger(storage,ledger);
    let data;
    try{
-    const response=await fetchFn(ENDPOINT,{method:'POST',headers:{Authorization:'Bearer '+key.trim(),'Content-Type':'application/json'},body:JSON.stringify(p.body),redirect:'error',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(180000)});
+    const response=await fetchFn(gemini?GEMINI_ENDPOINT:ENDPOINT,{method:'POST',headers:{...(gemini?{'x-goog-api-key':key.trim()}:{Authorization:'Bearer '+key.trim()}),'Content-Type':'application/json'},body:JSON.stringify(p.body),redirect:'error',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(180000)});
     if(!response.ok)throw Error('HTTP '+response.status);
     data=await response.json();
-   }catch{
+   }catch(e){
+    const detail=/^HTTP [1-5]\d\d$/.test(e?.message)?' ('+e.message+')':'';
     entry.state='unknown';saveLedger(storage,ledger);
-    throw Error('OpenAI no ha devuelto uso verificable. Reserva retenida; no se reintentará automáticamente.');
+    throw Error(name+' no ha devuelto uso verificable'+detail+'. Reserva retenida; no se reintentará automáticamente.');
    }
    let usage;
-   try{usage=estimateUsageNano(data.usage);}
+   try{usage=gemini?estimateGeminiUsageNano(data.usageMetadata):estimateUsageNano(data.usage);}
    catch{entry.state='unknown';saveLedger(storage,ledger);throw Error('Respuesta sin uso verificable. Reserva retenida.');}
-   entry.state='settled';entry.costNano=usage.costNano;entry.usage=usage;
-   if(typeof data.id==='string')entry.responseId=data.id;
+   entry.state='settled';entry.costNano=usage.costNano;entry.usage=usage;entry.provider=provider;
+   if(typeof (gemini?data.responseId:data.id)==='string')entry.responseId=gemini?data.responseId:data.id;
    saveLedger(storage,ledger);
-   const raw=(data.output??[]).flatMap(x=>x.content??[]).filter(x=>x.type==='output_text'&&typeof x.text==='string').map(x=>x.text).join('');
+   const raw=gemini?(data.candidates?.[0]?.content?.parts??[]).filter(x=>!x.thought&&typeof x.text==='string').map(x=>x.text).join(''):(data.output??[]).flatMap(x=>x.content??[]).filter(x=>x.type==='output_text'&&typeof x.text==='string').map(x=>x.text).join('');
    if(usage.costNano>p.reserveNano)return {kind:'invalid',raw,usage,reason:'Coste superior a la reserva. Se ha registrado el importe; no se utiliza la respuesta.'};
    try{
-    check(data.status==='completed'&&raw,'Respuesta incompleta.');
+    check((gemini?data.candidates?.length===1&&data.candidates[0].finishReason==='STOP':data.status==='completed')&&raw,'Respuesta incompleta.');
     const parsed=JSON.parse(raw);validated(parsed,p.title,p.source);
     const pretty=JSON.stringify(parsed,null,2);
     try{storage.setItem(CACHE_PREFIX+p.hash,JSON.stringify({hash:p.hash,version:'UNIFIED-02',json:pretty}));}catch{}
-    return {kind:'generated',raw:pretty,version:'UNIFIED-02',usage};
+    return {kind:'generated',raw:pretty,version:'UNIFIED-02',usage,provider};
    }catch{return {kind:'invalid',raw,usage,reason:'JSON incompleto o validación literal/estructural fallida.'};}
   });
  }
