@@ -15,7 +15,8 @@ test('JSON pilot 159 through existing lab, invalidation and literal guard',()=>{
  q('json-load').click();assert.equal(q('json-convert').disabled,false);
  q('json-convert').click();assert.match(q('json-status').textContent,/Literal verificado/);assert.equal(q('pmd-version').value,'JSON-05');
  assert.ok(renderLab(q('pmd').value,q('source').value,q('title').value).faithful);
- q('source').value+=' cambio';fire('source','input');assert.equal(q('pmd').value,'');q('json-convert').click();assert.match(q('json-status').textContent,/bloqueada/);assert.equal(q('pmd').value,'');
+ q('source').value+=' cambio';fire('source','input');assert.equal(q('pmd').value,'');assert.equal(q('json').value,'');assert.ok(q('json-convert').disabled);assert.match(q('json-status').textContent,/descartado/);
+ q('json').value=fixture.json;fire('json','input');q('json-convert').click();assert.match(q('json-status').textContent,/bloqueada/);assert.equal(q('pmd').value,'');
  window.close();
 });
 
