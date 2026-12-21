@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-21",
+  "status": "completed",
+  "baseMain": "cea1a769642f966ac6a7024cb75333d32d1bdd09",
+  "main": "7a54e47ef549e2bbd3558092e6213cc0c167c420",
+  "inventorySnapshot": "5536ff51c1c0df514cce4f662958f09e6033b4f0",
+  "before": {
+    "branches": 54,
+    "openPullRequests": 36
+  },
+  "after": {
+    "branches": 12,
+    "openPullRequests": [
+      1,
+      2,
+      245
+    ],
+    "refs": [
+      {
+        "sha": "c9a65d40c1a9e1b47764ea4db26962fe10fec0b1",
+        "branch": "automation/ci-run-index"
+      },
+      {
+        "sha": "e8cee5200f24ce1b1ea0e32b5eb148f5bb0b8864",
+        "branch": "backup/archivo-2026-12-15"
+      },
+      {
+        "sha": "12e627990a08a7dc5bfd4a52bd1275ce0ba053ac",
+        "branch": "content/tai-practicos-fusion"
+      },
+      {
+        "sha": "2bcd6b1d7b1b02217e85e7070b8e6dc884e6f135",
+        "branch": "dev/nav-reconcile-01"
+      },
+      {
+        "sha": "63001b396c3e1ee21ca7303f26e3e774f721c5da",
+        "branch": "editor/drafts"
+      },
+      {
+        "sha": "73d4b68ebd77f4e61dae71b1985d3f9ec1bbb644",
+        "branch": "feat/leg-mirror-01"
+      },
+      {
+        "sha": "48e9dc073a5ac99665c0e62c2de603ff725e60da",
+        "branch": "feat/leg-mirror-03"
+      },
+      {
+        "sha": "a47d0943c6d8599e7481f4c8588408eb11b853d9",
+        "branch": "lab/constitution-batch"
+      },
+      {
+        "sha": "d44d68a877763375f7e6d28d7e9a808b056fd819",
+        "branch": "lab/json05-gemini"
+      },
+      {
+        "sha": "7a54e47ef549e2bbd3558092e6213cc0c167c420",
+        "branch": "main"
+      },
+      {
+        "sha": "a6276d0fea544cb3078599a276b2466afdd0b1a3",
+        "branch": "publish/json-lab"
+      },
+      {
+        "sha": "9009ca94f7ef604b9c0fd2178ff84394d7642807",
+        "branch": "security/ast-003-5-dependency-upgrade"
+      }
+    ]
+  },
+  "retiredOriginal": 42,
+  "retiredTemporaryAudit": 1,
+  "closedWithoutMerge": [
+    217,
+    208,
+    207,
+    206,
+    205,
+    204,
+    203,
+    202,
+    201,
+    200,
+    196,
+    195,
+    194,
+    189,
+    186,
+    185,
+    172,
+    169,
+    168,
+    153,
+    140,
+    139,
+    138,
+    134,
+    112,
+    110,
+    109,
+    24,
+    11,
+    10,
+    4,
+    5,
+    74
+  ],
+  "alreadyMergedBranches": [
+    231,
+    239,
+    242,
+    234,
+    237,
+    238,
+    236,
+    235,
+    241
+  ],
+  "recoveredTests": 11,
+  "archiveReachability": "42/42 + #246 HEAD comprobados",
+  "validation": {
+    "local": "94/94 catálogo, 8/8 check:fast",
+    "pr246": {
+      "ci": 50885403401,
+      "wiki": 50885403414
+    },
+    "main": {
+      "ci": 50886167163,
+      "dependencyAudit": 50886167101
+    }
+  },
+  "publication": "[skip pages] en titular de squash, condición de Pages impide despliegue",
+  "notes": "#245 y editor/drafts HEAD intactos; PR antiguas archivadas no son funcionalidad aceptada."
+}
