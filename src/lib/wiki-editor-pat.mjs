@@ -1,7 +1,7 @@
 import {assertMirrorTransition} from './leg-approval.mjs';
 import {assertSemanticRecords} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
-import { parseDocument } from 'yaml';
+import {splitDocumentSource} from './navigation/document-source.mjs';
 import { validateNavigation } from './navigation/index.mjs';
 import { repository, branch, api, readToken, forgetToken, watchToken, githubRequest } from './github-connection.mjs';
 
@@ -16,11 +16,7 @@ function decode(window, base64) {
 }
 
 export function validatePageSource(source, documentId) {
-  const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source);
-  if (!match) throw Error('La página requiere un bloque YAML inicial.');
-  const doc = parseDocument(match[1]);
-  if (doc.errors.length) throw Error('El YAML contiene errores de sintaxis.');
-  const data = doc.toJS();
+  const {data}=splitDocumentSource(source);
   if (typeof data?.title !== 'string' || !data.title.trim()) throw Error('La página requiere un título.');
   const nav = validateNavigation(data.navigation);
   if (nav.id !== documentId) throw Error('El identificador navigation.id de la página debe conservarse.');

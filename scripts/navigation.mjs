@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readIssuedIds, loadNavigation } from './navigation-content.mjs';
 
-import { createNavigationIdAllocator } from '../src/lib/navigation/identity.mjs';
+import { createNavigationIdAllocator, serializeNavigationLedger } from '../src/lib/navigation/identity.mjs';
 
 export function reserveNavigationId(ledgerPath) {
   const lock = ledgerPath + '.lock';
@@ -12,7 +12,7 @@ export function reserveNavigationId(ledgerPath) {
   try {
     const issued = readIssuedIds(ledgerPath);
     const id = createNavigationIdAllocator(issued)();
-    writeFileSync(temporary, JSON.stringify({ version: 1, issued: [...issued, id] }, null, 2) + '\n');
+    writeFileSync(temporary, serializeNavigationLedger([...issued,id]));
     renameSync(temporary, ledgerPath);
     return id;
   } finally {

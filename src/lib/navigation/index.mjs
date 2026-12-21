@@ -32,7 +32,7 @@ function compareNodes(a, b) {
 export function validateNavigation(value, context = 'documento') {
   if (!value || typeof value !== 'object' || Array.isArray(value)) fail(`${context}: falta el bloque navigation.`);
   if (Object.keys(value).some(key => !['id', 'parent', 'order', 'created', 'modified'].includes(key))) fail(`${context}: propiedad navigation desconocida.`);
-  if (!NAVIGATION_ID_PATTERN.test(value.id ?? '')) fail(`${context}: id debe ser hexadecimal de 12 cifras, doc-000001 o identificador semántico con puntos.`);
+  if (typeof value.id !== 'string' || !NAVIGATION_ID_PATTERN.test(value.id)) fail(`${context}: formato de id inválido; debe ser hexadecimal de 12 cifras, doc-000001 o identificador semántico con puntos.`);
   if (value.parent !== null && (typeof value.parent !== 'string' || !NAVIGATION_ID_PATTERN.test(value.parent))) fail(`${value.id}: parent debe ser otro ID o null.`);
   if (value.order !== undefined && (!Number.isSafeInteger(value.order) || value.order < 0)) fail(`${value.id}: order debe ser entero no negativo.`);
   return { id: value.id, parent: value.parent, order: value.order ?? null, created: value.created === undefined ? null : normalizeNavigationDate(value.created, value.id + '.created'), modified: value.modified === undefined ? null : normalizeNavigationDate(value.modified, value.id + '.modified') };

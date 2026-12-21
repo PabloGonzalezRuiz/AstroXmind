@@ -1,13 +1,12 @@
 import { reconcileNavigation } from './reconcile.mjs';
-import { NAVIGATION_ID_PATTERN } from './index.mjs';
-import { createNavigationIdAllocator } from './identity.mjs';
+import { createNavigationIdAllocator, validateIssuedIds } from './identity.mjs';
 
 /** Plan only: no files, network or ledger writes. The caller must commit
  * the complete plan against the same revision using an atomic CAS operation.
  */
 export function planNavigationTransaction({ entries, issued, revision }, changes) {
   if (typeof revision !== 'string' || !revision.trim()) throw new Error('Transacción: revisión base requerida.');
-  if (!Array.isArray(issued) || issued.some(id => typeof id !== 'string' || !NAVIGATION_ID_PATTERN.test(id)) || new Set(issued).size !== issued.length) throw new Error('Transacción: registro inválido.');
+  validateIssuedIds(issued);
   const known = new Set(issued);
   for (const entry of entries) if (!known.has(entry.navigation.id)) throw new Error('Transacción: documento sin reserva.');
   const allocate = createNavigationIdAllocator(issued);
