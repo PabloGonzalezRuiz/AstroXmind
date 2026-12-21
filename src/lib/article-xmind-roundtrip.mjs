@@ -93,15 +93,17 @@ export function readArticleXmindIdentity(core,bytes){
  if(bytes.length<22||bytes.length>maxBytes)invalid('El archivo XMind debe ocupar menos de 32 MiB.');
  return readBinding(nativeRoot(core,bytes).root);
 }
-export async function importArticleXmind(core,bytes,source,path,id){
+export async function importArticleXmind(core,bytes,source,path,id,{allowValidatedUnchanged=false}={}){
  if(bytes.length<22||bytes.length>maxBytes)invalid('El archivo XMind debe ocupar menos de 32 MiB.');
  const {article,identity}=await current(source,path,id);
- if(article.state==='validated')invalid('La elaboración está validada y protegida.');
+ if(article.state==='validated'&&!allowValidatedUnchanged)invalid('La elaboración está validada y protegida.');
  const {root,body}=project(core,bytes);
  const binding=readBinding(root);
  if(Object.entries(identity).some(([k,v])=>binding[k]!==v))invalid('El archivo pertenece a otro artículo o a una revisión anterior. Descarga una copia nueva.');
  await check(article,body);
  const unchanged=await hashText(body)===binding.projectionHash;
+ if(article.state==='validated'&&!unchanged)invalid('La elaboración está validada y protegida.');
  return {body:unchanged?article.item.body:body,unchanged};
 }
+
 
