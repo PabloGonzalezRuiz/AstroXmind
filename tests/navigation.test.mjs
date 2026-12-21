@@ -164,3 +164,28 @@ test('hex allocator advances across gaps and hexadecimal boundaries',()=>{
  assert.equal(getParent(buildNavigationIndex(entries),id(3)).id,hex(16));
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
+
+test('reconciliation preserves omitted descendants and content while moving and reordering', async()=>{
+ const {reconcileNavigation}=await import('../src/lib/navigation/reconcile.mjs');
+ const entries=flatTree();entries[1].body='literal';
+ const before=JSON.stringify(entries);
+ const result=reconcileNavigation(entries,[{id:id(2),parent:id(4),order:20},{id:id(4),parent:id(1),order:5}]);
+ assert.equal(JSON.stringify(entries),before);
+ assert.equal(result.entries.find(e=>e.navigation.id===id(2)).body,'literal');
+ assert.deepEqual(getAncestors(result.index,id(5)).map(n=>n.id),[id(1),id(4),id(2),id(3)]);
+ assert.equal(result.entries.length,entries.length);
+ assert.equal(result.operations.length,2);
+});
+test('reconciliation validates reserved additions, forward parents and conflicts',async()=>{
+ const {reconcileNavigation}=await import('../src/lib/navigation/reconcile.mjs');
+ const entries=flatTree();
+ const a={id:hex(1),parent:hex(2),order:10,create:{title:'Nuevo hijo',url:'/nuevo-hijo/'}};
+ const b={id:hex(2),parent:id(1),order:30,create:{title:'Nuevo padre',url:'/nuevo-padre/'}};
+ const options={reservedIds:[hex(1),hex(2)]};
+ assert.equal(getParent(reconcileNavigation(entries,[a,b],options).index,hex(1)).id,hex(2));
+ assert.throws(()=>reconcileNavigation(entries,[a,b]),/no reservado/);
+ assert.throws(()=>reconcileNavigation(entries,[a,a,b],options),/duplicado/);
+ assert.throws(()=>reconcileNavigation(entries,[{id:id(2),parent:id(5),order:10}]),/ciclo/);
+ assert.throws(()=>reconcileNavigation(entries,[{id:hex(3),parent:id(1),order:10}]),/desconocido/);
+ assert.deepEqual(reconcileNavigation(entries,[]).operations,[]);
+});
