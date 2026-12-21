@@ -16,7 +16,7 @@ const context = Astro.locals.documentNavigation;
   import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
   import {installEcoSidebar} from '../../lib/eco-sidebar.mjs';
   import {installBranchXmind} from '../../lib/branch-xmind-ui.mjs';
-  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); installBranchXmind(document); };
+  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); installBranchXmind(document); if(import.meta.env.PUBLIC_AX_NAV_EXPERIMENT==='1')void import('../../lib/navigation/xmind-navigation-ui.mjs').then(m=>m.installNavigationXmind(document)); };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEcoSidebar,{once:true});else initEcoSidebar();
   const revealCurrentDocument = () => {
     const current = document.querySelector<HTMLElement>('[data-sync-sidebar] a[aria-current="page"]');

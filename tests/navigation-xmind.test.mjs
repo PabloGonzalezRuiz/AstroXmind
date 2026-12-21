@@ -49,3 +49,32 @@ test('selected scope cannot delete, impersonate, lose identity or include anothe
  const plan=planNavigationXmindImport(core,changed,snapshot,'A').plan;
  assert.equal(plan.index.nodes.C.parent,'Root');assert.equal(plan.index.nodes[plan.reserved[0]].parent,'A');
 });
+
+test('experimental UI: explicit sandbox only, review before one commit, no main write',async()=>{
+ const {JSDOM}=await import('jsdom');
+ const {installNavigationXmind}=await import('../src/lib/navigation/xmind-navigation-ui.mjs');
+ const dom=new JSDOM('<details data-branch-id="Root"><button data-nav-xmind-experiment>Editar</button></details>',{url:'https://test.example'});
+ const {window}=dom,{document}=window;
+ let reads=0,saves=0;
+ try{
+  installNavigationXmind(document,{loadCore:async()=>core,readSnapshot:async(_w,target)=>{
+   reads++;assert.equal(target,'dev/nav-sandbox-test');return snapshot;
+  },saveTransaction:async(_w,target,s,changes,plan)=>{
+   saves++;assert.equal(target,'dev/nav-sandbox-test');assert.equal(s,snapshot);assert.equal(changes.length,1);assert.equal(plan.reserved.length,1);
+   return {url:'https://example.test/commit',commit:'c'.repeat(40)};
+  }});
+  document.querySelector('[data-nav-xmind-experiment]').click();
+  const dialog=document.querySelector('[data-nav-xmind-dialog]'),target=dialog.querySelector('input[type=text]'),save=dialog.querySelector('[data-nav-xmind=save]'),picker=dialog.querySelector('[data-nav-xmind=file]'),status=dialog.querySelector('[role=status]');
+  assert.ok(dialog.open);assert.ok(save.disabled);
+  target.value='main';dialog.querySelector('[data-nav-xmind=import]').click();assert.match(status.textContent,/ensayo/);assert.equal(reads,0);
+  target.value='dev/nav-sandbox-test';target.dispatchEvent(new window.Event('input'));
+  const {bytes}=exportNavigationXmind(core,snapshot,'Root'),edited=edit(bytes,r=>r.children.attached.push({id:'extra',title:'Extra'}));
+  Object.defineProperty(picker,'files',{value:[{name:'map.xmind',size:edited.length,arrayBuffer:async()=>Uint8Array.from(edited).buffer}]});
+  picker.dispatchEvent(new window.Event('change'));
+  const until=async predicate=>{for(let i=0;i<200&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate());};
+  await until(()=>!save.disabled);
+  assert.equal(saves,0);assert.match(status.textContent,/Nada guardado/);
+  save.click();await until(()=>saves===1&&status.textContent.includes('Commit confirmado'));assert.equal(reads,1);
+  assert.equal(save.hidden,true);
+ }finally{window.close();}
+});

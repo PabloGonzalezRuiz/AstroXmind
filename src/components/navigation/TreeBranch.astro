@@ -17,6 +17,7 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
     <summary aria-label="Opciones XMind de rama">⋯ Opciones de rama</summary>
     <button type="button" data-branch-xmind-download>Descargar rama XMind</button>
     <button type="button" data-branch-xmind-upload>Importar rama XMind</button>
+    {import.meta.env.PUBLIC_AX_NAV_EXPERIMENT === '1' && <button type="button" data-nav-xmind-experiment>Editar jerarquía XMind (experimental)</button>}
   </details>}
   {showChildren && node.children.length > 0 && <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>}
 </li>
