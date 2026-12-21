@@ -1,0 +1,177 @@
+{
+  "n": 51,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 51",
+    "tema": "DEFENSA DE LOS CONSUMIDORES Y USUARIOS",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los poderes públicos garantizarán la defensa de los",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "consumidores y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "usuarios,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "protegiendo,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "mediante procedimientos eficaces,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "la seguridad,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "la salud y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "los legítimos intereses económicos",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "de los mismos.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los poderes públicos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "promoverán",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "la información y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "la educación",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "de los",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "consumidores y",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "usuarios,",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tipo": "texto",
+                "texto": "fomentarán sus organizaciones y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "oirán a éstas en las cuestiones que puedan afectar a aquéllos,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "en los términos que la ley establezca.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "En el marco de lo dispuesto por los apartados anteriores,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "la ley regulará",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "el comercio interior y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el régimen de autorización de productos comerciales.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

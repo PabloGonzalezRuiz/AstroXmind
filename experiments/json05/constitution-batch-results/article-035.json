@@ -1,0 +1,114 @@
+{
+  "n": 35,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 35",
+    "tema": "TRABAJO Y DERECHOS LABORALES",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Todos los españoles tienen",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "el deber de trabajar y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el derecho",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "al trabajo,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "a la libre elección de",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "profesión u",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "oficio,",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "a la promoción a través del trabajo y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "a una remuneración suficiente",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "para satisfacer",
+                        "destacado": false,
+                        "hijos": [
+                          {
+                            "tipo": "editorial",
+                            "texto": "sus necesidades y",
+                            "destacado": false,
+                            "hijos": []
+                          },
+                          {
+                            "tipo": "editorial",
+                            "texto": "las de su familia,",
+                            "destacado": false,
+                            "hijos": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tipo": "texto",
+                "texto": "sin que en ningún caso pueda hacerse discriminación por razón de sexo.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La ley regulará un estatuto de los trabajadores.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

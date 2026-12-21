@@ -1,0 +1,138 @@
+{
+  "n": 32,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 32",
+    "tema": "MATRIMONIO",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "El hombre y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "la mujer",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "tienen derecho a contraer matrimonio",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "con plena igualdad jurídica.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La ley regulará",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "las formas de matrimonio,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "EDAD Y CAPACIDAD",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "la edad y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "capacidad",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "para contraerlo,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "DERECHOS Y DEBERES",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "los derechos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "deberes",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "de los cónyuges,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "editorial",
+                "texto": "las causas de",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "separación y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "disolución",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "editorial",
+                "texto": "y sus efectos.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

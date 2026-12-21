@@ -1,0 +1,108 @@
+{
+  "n": 65,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 65",
+    "tema": "RECURSOS Y PERSONAL DE LA CASA DEL REY",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El Rey",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "recibe de los Presupuestos del Estado una cantidad global",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "para el sostenimiento de su",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "Familia y",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "Casa,",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tipo": "texto",
+                "texto": "y distribuye libremente la misma.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El Rey",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "nombra y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "releva",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "libremente a los miembros",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "civiles y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "militares",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "de su Casa.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

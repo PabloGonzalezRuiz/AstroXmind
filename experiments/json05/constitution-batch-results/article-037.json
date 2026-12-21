@@ -1,0 +1,107 @@
+{
+  "n": 37,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 37",
+    "tema": "NEGOCIACIÓN Y CONFLICTO COLECTIVO",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La ley garantizará",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "el derecho a la negociación colectiva laboral entre los representantes de",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "los trabajadores y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "empresarios,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "editorial",
+                "texto": "así como la fuerza vinculante de los convenios.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Se reconoce el derecho de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "los trabajadores y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "empresarios",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "a adoptar medidas de conflicto colectivo.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "La ley que regule el ejercicio de este derecho,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "sin perjuicio de las limitaciones que puedan establecer,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "incluirá las garantías precisas",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "para asegurar el funcionamiento de los servicios esenciales de la comunidad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

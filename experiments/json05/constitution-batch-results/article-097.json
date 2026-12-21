@@ -1,0 +1,87 @@
+{
+  "n": 97,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 97",
+    "tema": "FUNCIONES DEL GOBIERNO",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "El Gobierno dirige",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "la política",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "interior y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "exterior,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "editorial",
+            "texto": "la Administración",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "civil y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "militar",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "editorial",
+            "texto": "y la defensa del Estado.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Ejerce",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "la función ejecutiva y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "la potestad reglamentaria",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "de acuerdo con la Constitución y las leyes.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,8 +1,13 @@
 import {semanticBody,encodeRecord,hashText,review,assertSemanticRecords} from './semantic-core.mjs';
 import {inspectProposal} from './semantic-batch-review.mjs';
 export const isMirrorPath=p=>/^src\/content\/docs\/fuentes\/legislacion\/000_constitucion-1978\/\d+-articulo-\d+\.mdx$/.test(p);
+const importedStates=Object.freeze({
+ '🟢':'🟢 **Elaboración importada · tabla árbol de origen.** Pendiente de revisión de completitud.',
+ '🟡':'🟡 **Elaboración importada · árbol de origen.** Proyección preliminar a TreeTable, pendiente de revisión.'
+});
+const unifiedVersion='SEM-JSON-UNIFIED-02';
 const states={draft:['🟡','Elaboración generada · pendiente de revisión humana.'],review:['🟡','Elaboración generada · pendiente de revisión humana.'],validated:['🟢','Elaboración validada.'],rejected:['🔴','Elaboración rechazada.']};
-export function mirrorArticle(source,path,id){
+export function mirrorArticle(source,path,id,{allowLegacy=false}={}){
  if(!isMirrorPath(path))return null;
  const titles=[...source.matchAll(/^title: "([🟡🟢🔴]) (Artículo \d+)"$/gmu)];
  if(titles.length!==1)return null;
@@ -13,14 +18,17 @@ export function mirrorArticle(source,path,id){
  const tables=[...source.matchAll(/^(<TreeTable[^>\n]*>)\r?\n([\s\S]*?)^<\/TreeTable>$/gm)];
  if(tables.length!==1||!legal)return null;
  const t=tables[0],item=semanticBody(t[2]);
- if(item.record?.agent!=='LEG-MIRROR'&&!source.includes('🟡 **'+states.draft[1]+'**'))return null;
+ const legacy=allowLegacy&&!item.record&&Boolean(importedStates[color]&&source.split('\n').includes(importedStates[color]));
+ if(!legacy&&item.record?.agent!=='LEG-MIRROR'&&!source.includes('🟡 **'+states.draft[1]+'**'))return null;
  const literal=legal.trim();
  const prefix=title+'\n\n';
- if(!literal.startsWith(prefix))throw Error('SEM_SOURCE_UNVERIFIED');
- const text=literal.slice(prefix.length);
+ const withoutEditorialTitle=legacy||item.record?.provenance?.sourceFormat==='legacy-boe-section-no-title';
+ if(!literal.startsWith(prefix)&&!withoutEditorialTitle)throw Error('SEM_SOURCE_UNVERIFIED');
+ if(!literal.startsWith(prefix)&&/^Artículo \d+/u.test(literal))throw Error('SEM_SOURCE_UNVERIFIED');
+ const text=literal.startsWith(prefix)?literal.slice(prefix.length):literal;
  const state=item.record?.review??'draft';
- if(!states[state]||states[state][0]!==color||!source.includes(color+' **'+states[state][1]+'**'))throw Error('SEM_STATE');
- return {title,color,legal,text,table:t,item,state,id,path};
+ if(!legacy&&(!states[state]||states[state][0]!==color||!source.includes(color+' **'+states[state][1]+'**')))throw Error('SEM_STATE');
+ return {title,color,legal,text,table:t,item,state,id,path,legacy};
 }
 export async function transitionMirror(source,{path,id,state,body,expectedSource,date=new Date().toISOString()}){
  if(source!==expectedSource)throw Error('SEM_STALE');
@@ -44,11 +52,12 @@ export async function transitionMirror(source,{path,id,state,body,expectedSource
 }
 export async function assertMirrorTransition(next,previous,path,id){
  if(!isMirrorPath(path))return;
- const a=mirrorArticle(previous,path,id),b=mirrorArticle(next,path,id);
- if(!a&&!b)return;
+ const a=mirrorArticle(previous,path,id,{allowLegacy:true}),b=mirrorArticle(next,path,id);
+ if(!a&&!b||a?.legacy&&!b)return;
  if(!a||!b||a.legal!==b.legal||a.id!==b.id)throw Error('SEM_PROTECTED');
  if(a.state==='validated'&&next!==previous)throw Error('SEM_PROTECTED');
  if(!b.item.record){if(next!==previous)throw Error('SEM_RECORD_REQUIRED');return;}
+ if(a.legacy&&(b.state!=='draft'||b.item.record.agentVersion!==unifiedVersion||b.item.record.provenance?.sourceFormat!=='legacy-boe-section-no-title'||b.item.record.history?.[0]?.body!==a.item.body))throw Error('SEM_LEGACY_TRANSITION');
  const r=b.item.record;
  if(r.agent!=='LEG-MIRROR'||r.id!==id+':leg-mirror'||r.source!==b.text||r.body!==b.item.body||r.bodyHash!==await hashText(b.item.body)||r.sourceHash!==await hashText(b.text))throw Error('SEM_INVALID');
  if(r.review==='validated'&&(r.approval?.sourceHash!==r.sourceHash||!r.approval?.date))throw Error('SEM_INVALID');

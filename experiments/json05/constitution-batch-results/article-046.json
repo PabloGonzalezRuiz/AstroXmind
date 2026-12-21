@@ -1,0 +1,92 @@
+{
+  "n": 46,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 46",
+    "tema": "PROTECCIÓN DEL PATRIMONIO",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "garantizarán la conservación y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "promoverán el enriquecimiento",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "del patrimonio",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "histórico,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "cultural y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "artístico",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "de los pueblos de España y",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "editorial",
+            "texto": "de los bienes que lo integran,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "cualquiera que sea",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "su régimen jurídico y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "su titularidad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "La ley penal sancionará los atentados contra este patrimonio.",
+        "destacado": false,
+        "hijos": []
+      }
+    ]
+  }
+}

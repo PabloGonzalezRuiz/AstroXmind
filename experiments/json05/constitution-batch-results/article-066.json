@@ -1,0 +1,101 @@
+{
+  "n": 66,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 66",
+    "tema": "CORTES GENERALES",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las Cortes Generales",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "representan al pueblo español y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "están formadas por",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "el Congreso de los Diputados y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "el Senado.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las Cortes Generales",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "ejercen la potestad legislativa del Estado,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "aprueban sus Presupuestos,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "controlan la acción del Gobierno y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "tienen las demás competencias que les atribuya la Constitución.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las Cortes Generales son inviolables.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "n": 5,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 5",
+    "tema": "CAPITAL DEL ESTADO",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "La capital del Estado es la villa de Madrid.",
+        "destacado": false,
+        "hijos": []
+      }
+    ]
+  }
+}

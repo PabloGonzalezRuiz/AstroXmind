@@ -1,0 +1,93 @@
+{
+  "n": 50,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 50",
+    "tema": "BIENESTAR EN LA TERCERA EDAD",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos garantizarán,",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "mediante pensiones",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "adecuadas y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "periódicamente actualizadas,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "la suficiencia económica a los ciudadanos",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "durante la tercera edad.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Asimismo, y con independencia de las obligaciones familiares,",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "promoverán su bienestar mediante un sistema de servicios sociales",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "que atenderán sus problemas específicos de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "salud,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "vivienda,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "cultura y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "ocio.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "n": 2,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 2",
+    "tema": "FUNDAMENTO DE LA CONSTITUCIÓN",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "La Constitución",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "se fundamenta en la indisoluble unidad de la Nación española,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "patria común e indivisible de todos los españoles,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "descriptor",
+            "texto": "RECONOCIMIENTO Y GARANTÍA",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "y reconoce y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "garantiza",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "OBJETO",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "el derecho a la autonomía de",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "las nacionalidades y",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "regiones",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "texto",
+                        "texto": "que la integran",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "y la solidaridad entre todas ellas.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

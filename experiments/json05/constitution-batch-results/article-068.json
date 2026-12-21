@@ -1,0 +1,312 @@
+{
+  "n": 68,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 68",
+    "tema": "COMPOSICIÓN Y ELECCIÓN DEL CONGRESO",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El Congreso se compone de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "un mínimo de 300 y",
+                "destacado": true,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "un máximo de 400",
+                "destacado": true,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "Diputados, elegidos por sufragio",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "universal,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "libre,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "igual,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "directo y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "secreto,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "en los términos que establezca la ley.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La circunscripción electoral es la provincia.",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "Las poblaciones de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Ceuta y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "Melilla",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "estarán representadas cada una de ellas por",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "un Diputado.",
+                    "destacado": true,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "La ley distribuirá el número total de Diputados,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "asignando una representación mínima inicial a cada circunscripción y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "distribuyendo los demás en proporción a la población.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La elección se verificará en cada circunscripción",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "atendiendo a criterios de representación proporcional.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "4.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El Congreso es elegido por",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "cuatro años.",
+                "destacado": true,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "El mandato de los Diputados termina",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "cuatro años",
+                "destacado": true,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "después de su elección o",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el día de la disolución de la Cámara.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "5.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Son",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "electores y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "elegibles",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "todos los españoles que estén en pleno uso de sus derechos políticos.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "La ley reconocerá y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "el Estado facilitará",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "el ejercicio del derecho de sufragio a los españoles que se encuentren fuera del territorio de España.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "6.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las elecciones tendrán lugar entre los",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "treinta días y",
+                "destacado": true,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "sesenta días",
+                "destacado": true,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "desde la terminación del mandato.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "El Congreso electo deberá ser convocado dentro de los",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "veinticinco días",
+                "destacado": true,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "siguientes a la celebración de las elecciones.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

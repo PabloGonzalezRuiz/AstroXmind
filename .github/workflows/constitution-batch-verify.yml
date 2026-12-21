@@ -1,0 +1,35 @@
+name: Constitution Batch · verify archive
+on:
+  pull_request:
+    paths:
+      - experiments/json05/constitution-batch-results/**
+      - scripts/constitution-batch-verify.mjs
+      - src/lib/json05-convert.mjs
+      - src/lib/leg-approval.mjs
+      - src/lib/semantic-batch-review.mjs
+  push:
+    branches: [lab/constitution-batch]
+    paths:
+      - experiments/json05/constitution-batch-results/**
+      - scripts/constitution-batch-verify.mjs
+      - src/lib/leg-approval.mjs
+      - src/lib/semantic-batch-review.mjs
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: node --test scripts/constitution-batch-converter.test.mjs tests/semantic-persist.test.mjs
+      - run: node experiments/json05/run-unified.mjs verify
+      - run: node scripts/constitution-batch-verify.mjs --integration
+      - run: OBS_BASE=7359fc204a962298824984312c4a74a769259380 npm run semantic:check

@@ -61,6 +61,7 @@ const plan={model:'gpt-6.1-terra',promptHash:hash(prompt),inputHash:hash(jsonl),
 write(out+'/plan.json',JSON.stringify(plan,null,2));write(out+'/requests.jsonl',jsonl);
 console.log(JSON.stringify(plan));
 if(process.argv[2]==='submit'){
+ if(existsSync('experiments/json05/constitution-batch-receipt.json'))throw Error('Historical batch already submitted; new reservation required');
  const approved=JSON.parse(read('experiments/json05/constitution-batch-reservation.json','utf8'));
  if(approved.inputHash!==plan.inputHash||approved.reserveMicros!==plan.reserveMicros||!plan.withinBudget||!requests.length)throw Error('Reservation mismatch or budget exceeded');
  const key=process.env.OPENAI_API_KEY;if(!key)throw Error('Missing configured secret');

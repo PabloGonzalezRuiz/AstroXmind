@@ -1,0 +1,243 @@
+{
+  "n": 15,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 15",
+    "tema": "VIDA E INTEGRIDAD",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Todos tienen derecho",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "a la vida y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "a la integridad",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "física y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "moral,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "PROHIBICIÓN",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "sin que,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en ningún caso,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "puedan ser sometidos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a tortura ni",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "PENAS Y TRATOS",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "a penas o",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "tratos",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "descriptor",
+                    "texto": "CALIFICACIÓN",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "inhumanos o",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "degradantes.",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Queda abolida la pena de muerte,",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "salvo lo que puedan disponer las leyes penales militares",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "para tiempos de guerra.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "reviewed": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 15",
+    "tema": "VIDA E INTEGRIDAD",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Todos tienen derecho",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "a la vida y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "a la integridad",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "física y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "moral,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "PROHIBICIÓN",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "sin que,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en ningún caso,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "puedan ser sometidos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a tortura ni",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a penas o tratos",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "inhumanos o",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "degradantes.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Queda abolida la pena de muerte,",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "salvo lo que puedan disponer las leyes penales militares",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "para tiempos de guerra.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "change": "Se mantienen las dos alternativas externas; los calificativos inhumanos/degradantes son comunes a penas y tratos."
+}

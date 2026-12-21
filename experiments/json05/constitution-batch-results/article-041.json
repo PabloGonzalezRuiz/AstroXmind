@@ -1,0 +1,87 @@
+{
+  "n": 41,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 41",
+    "tema": "SEGURIDAD SOCIAL",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos mantendrán un régimen público de Seguridad Social",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "para todos los ciudadanos,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "que garantice",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "la asistencia y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "prestaciones",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "sociales suficientes",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "ante situaciones de necesidad,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "especialmente en caso de desempleo.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "ASISTENCIA Y PRESTACIONES COMPLEMENTARIAS",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "La asistencia y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "prestaciones",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "complementarias serán libres.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

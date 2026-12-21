@@ -1,0 +1,50 @@
+{
+  "n": 54,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 54",
+    "tema": "DEFENSOR DEL PUEBLO",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Una ley orgánica regulará la institución del Defensor del Pueblo,",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "como alto comisionado de las Cortes Generales,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "designado por éstas",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "para la defensa de los derechos comprendidos en este Título,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "a cuyo efecto podrá supervisar la actividad de la Administración,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "dando cuenta a las Cortes Generales.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
