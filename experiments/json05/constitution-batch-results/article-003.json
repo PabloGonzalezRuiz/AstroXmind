@@ -1,0 +1,95 @@
+{
+  "n": 3,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 3",
+    "tema": "LENGUAS ESPAÑOLAS",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El castellano es la lengua española oficial del Estado.",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "Todos los españoles tienen",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "el deber de conocerla y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el derecho a usarla.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "de acuerdo con sus Estatutos.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que será objeto de especial",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "respeto y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "protección.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

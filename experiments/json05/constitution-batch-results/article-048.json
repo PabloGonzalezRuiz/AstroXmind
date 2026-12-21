@@ -1,0 +1,61 @@
+{
+  "n": 48,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 48",
+    "tema": "PARTICIPACIÓN DE LA JUVENTUD",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos promoverán las condiciones para la participación",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "libre y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "eficaz",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "de la juventud en el desarrollo",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "político,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "social,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "económico y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "cultural.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

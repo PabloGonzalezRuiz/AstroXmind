@@ -1,0 +1,89 @@
+{
+  "n": 23,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 23",
+    "tema": "PARTICIPACIÓN Y ACCESO A CARGOS PÚBLICOS",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los ciudadanos tienen el derecho a participar en los asuntos públicos,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "directamente o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "por medio de representantes,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "libremente elegidos en elecciones periódicas",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "por sufragio universal.",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Asimismo, tienen derecho a acceder en condiciones de igualdad a las",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "funciones y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "cargos",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "públicos,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "con los requisitos que señalen las leyes.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

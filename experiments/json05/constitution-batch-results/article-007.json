@@ -1,0 +1,137 @@
+{
+  "n": 7,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 7",
+    "tema": "SINDICATOS Y ASOCIACIONES EMPRESARIALES",
+    "nodos": [
+      {
+        "tipo": "descriptor",
+        "texto": "FUNCIÓN",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Los sindicatos de trabajadores y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "las asociaciones empresariales",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "contribuyen a la",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "defensa y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "promoción",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "de los intereses",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "económicos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "sociales",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "que les son propios.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "CREACIÓN Y ACTIVIDAD",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Su creación y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "el ejercicio de su actividad",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "son libres dentro del respeto",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a la Constitución y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a la ley.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "ESTRUCTURA Y FUNCIONAMIENTO",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Su estructura interna y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "funcionamiento",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "deberán ser democráticos.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "n": 25,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 25",
+    "tema": "GARANTÍAS PENALES Y DERECHOS DE LOS CONDENADOS",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Nadie puede ser",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "condenado o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "sancionado",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "por acciones u omisiones que en el momento de producirse no constituyan",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "delito,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "falta o",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "infracción administrativa,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "según la legislación vigente en aquel momento.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "descriptor",
+            "texto": "PENAS Y MEDIDAS DE SEGURIDAD",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Las penas privativas de libertad y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "las medidas de seguridad",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "estarán orientadas hacia la",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "reeducación y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "reinserción social",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "texto",
+                "texto": "y no podrán consistir en trabajos forzados.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "El condenado a pena de prisión que estuviere cumpliendo la misma gozará de los derechos fundamentales de este Capítulo,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "a excepción de los que se vean expresamente limitados por",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "el contenido del fallo condenatorio,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el sentido de la pena y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "la ley penitenciaria.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "En todo caso, tendrá derecho",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a un trabajo remunerado y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a los beneficios correspondientes de la Seguridad Social, así como",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "al acceso a la cultura y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "al desarrollo integral de su personalidad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La Administración civil no podrá imponer sanciones que,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "directa o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "subsidiariamente,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "impliquen privación de libertad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

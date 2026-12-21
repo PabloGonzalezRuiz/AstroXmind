@@ -1,0 +1,88 @@
+{
+  "n": 38,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 38",
+    "tema": "LIBERTAD DE EMPRESA",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Se reconoce la libertad de empresa",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "en el marco de la economía de mercado.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "descriptor",
+            "texto": "ACTUACIONES",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "garantizan y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "protegen",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "descriptor",
+            "texto": "OBJETO",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "su ejercicio y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "la defensa de la productividad,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "de acuerdo con las exigencias",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "de la economía general y,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "en su caso, de la planificación.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

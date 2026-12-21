@@ -1,0 +1,49 @@
+{
+  "n": 42,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 42",
+    "tema": "TRABAJADORES ESPAÑOLES EN EL EXTRANJERO",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "El Estado",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "velará especialmente por la salvaguardia de los derechos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "económicos y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "sociales",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "de los trabajadores españoles en el extranjero",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "y orientará su política hacia su retorno.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

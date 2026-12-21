@@ -1,0 +1,578 @@
+{
+  "schema": 1,
+  "batchId": "batch_6b28572695a48190a4941de362d83d18",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 224162,
+    "output_tokens": 70442,
+    "total_tokens": 294604,
+    "input_tokens_details": {
+      "cached_tokens": 212680
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 37422
+    }
+  },
+  "base": "7359fc204a962298824984312c4a74a769259380",
+  "promptHash": "409db4736a154b6ed4f738ade4984755d52b2219725a2ebe2bea48cc50375a1f",
+  "inputHash": "adc16feb875b45f3673e5a8b044f401ca2b126686de985f3e79bd64323724c1a",
+  "review": "draft",
+  "articles": [
+    {
+      "n": 1,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0030-articulo-001.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo001",
+      "sourceHash": "8091eed8a85d996fc0f7edf3ddb789c390183b63a9e44f095fd42b64c5db92bb",
+      "bodyHash": "11535a7192b12183852ed5d0e454964d91f6fdf817d339824da602e5f36d450d",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 2,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0040-articulo-002.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo002",
+      "sourceHash": "a11ccc362967b1da4e95adc6ffb3d9f48610cb5b6638845025684bce557fe2ae",
+      "bodyHash": "66ef0f8738b7f0a4f557bece39e45980507861599fd1cddd2df33c513cce4502",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 3,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0050-articulo-003.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo003",
+      "sourceHash": "fb00efda43d8fe5ddcf81797d12481b9a2bd4ff149ec8f0ceca36a16436a8a7b",
+      "bodyHash": "29e056b9e0feea67ef400bfe3a3ffca459f6c6bf33b629a7d7ccfe3281000816",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 4,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0060-articulo-004.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo004",
+      "sourceHash": "e23a72927f60b367843c92ae13eec0355fa714dc9575bbddc860852208eb05f1",
+      "bodyHash": "d72a7e1f3f03e563593663ff88e5ca34e248e2dd10083a67ae6353fe6dfbf2bb",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 5,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0070-articulo-005.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo005",
+      "sourceHash": "6a5a856b5f45f4e54db246e2d3e49d5fe09b2fee4a1371ec1662fcadfceef77c",
+      "bodyHash": "df0edbf3974b095c3517ef0b34934b7ca06d43154e6892c3c4d5408d54e7140f",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 6,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0080-articulo-006.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo006",
+      "sourceHash": "f8c8104a2e49a5f629aecb02af182a45ba4239c39fc42e143995c6c6628af803",
+      "bodyHash": "522d4984dbcc2fb52f78dd26ded48cbcf79521097c5012eced28ac7902576e71",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 7,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0090-articulo-007.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo007",
+      "sourceHash": "a955e668a009c7282f1be938366b5d50ad624808792462638d14729e5fec09fa",
+      "bodyHash": "272711ed68f48295162bab74876ff54d4073231393284634e9c5f1ab421c2b3f",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 8,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0100-articulo-008.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo008",
+      "sourceHash": "3366f497669c31fbf99b6fd76fd92dddeacc2a9db8d506e8ae2e854fd26d826f",
+      "bodyHash": "ab7c74164dfaf527d0f7b568ba71b2a5e0dff0ef3bef450812f5058c7ce5d38c",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 9,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0110-articulo-009.mdx",
+      "document": "Constitucion1978.TituloPreliminar.Articulo009",
+      "sourceHash": "b637d51cce22537158a4ec634824aa0639a3c8fc2db722da72584a687e220549",
+      "bodyHash": "828a55aefb4999961cd0af2d43f1670dafce2ffc5a50087796cb4c7470a8a150",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 14,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0190-articulo-014.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Articulo014",
+      "sourceHash": "17445d8b62ed1ad6933f37fde6feadd75c155743bc770f0befe92254718d10df",
+      "bodyHash": "88d017e974948d43678456c2ef8fc73ffa0b45d48243c4ceabdbcad14481a402",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 15,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0210-articulo-015.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo015",
+      "sourceHash": "1a248d31bb5c8bf7ae2724d1a470796a2bf133e6047e0256b8081f104496157a",
+      "bodyHash": "d4985c5307fa3cea9426c2cdb424ff520b890a99c54dabf8054e4666ae7b2c60",
+      "origin": "openai-batch",
+      "change": "Se mantienen las dos alternativas externas; los calificativos inhumanos/degradantes son comunes a penas y tratos."
+    },
+    {
+      "n": 16,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0220-articulo-016.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo016",
+      "sourceHash": "8f5692209cab6815948dffdbd05bfb68860e6f9d83058a0764c9d13fbb17c1dc",
+      "bodyHash": "7dd82d6b79696332678a726cafe4925765554fb26060decde4dbb5f032d399f6",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 17,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0230-articulo-017.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo017",
+      "sourceHash": "a7eb5310cb11f75cc87f96e72d5819d6c80024536ec0c88b933f8a9e2015d875",
+      "bodyHash": "0689839cc4d68abd2ab71ae63edd18cf9101518b0512c4edafec63f2cf349254",
+      "origin": "openai-batch",
+      "change": "Se elimina el ordinal editorial solitario, conservando el grupo interior casos/forma."
+    },
+    {
+      "n": 18,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0240-articulo-018.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo018",
+      "sourceHash": "9d82319926092d486ca6e90da6064d8e76668d46587ba81df0219e78c4d7eb5c",
+      "bodyHash": "4d778cabae9d3c3a490a2245550dffc20cda5ab710796dda36c7f86d75cf2443",
+      "origin": "openai-batch",
+      "change": "El complemento de los ciudadanos afecta al honor y la intimidad; el pleno ejercicio es otra finalidad."
+    },
+    {
+      "n": 19,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0250-articulo-019.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019",
+      "sourceHash": "de3a8a99afaff2b4d93fb3268d882d399f6074a3f6271172dd1a2160c6af4ce3",
+      "bodyHash": "e6655e587ead31b188c84813c764453f173cbd456c31a086728c912931588442",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 20,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0260-articulo-020.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020",
+      "sourceHash": "f72ea1bdf677eb6c50305aeb801487d8c65fcab16952bfd5e46732335fe9b474",
+      "bodyHash": "b497284c39024482a973f5b0568dc425b6ed1c8bdcaa1337a93a6257e8a75b49",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 21,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0270-articulo-021.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo021",
+      "sourceHash": "872fbd10d37d87e485c31123d938bd6f951677de28f6e0b7a8165f2ba22c5efe",
+      "bodyHash": "17e09cc29bcaa5ca1f3b02e39611a0e6987c635b8ca0789384d4b90438c41e55",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 22,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0280-articulo-022.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo022",
+      "sourceHash": "99c6f2431fb9e677eabf2916f93193459b2cc760ea5c4edeca75ebf0991f42eb",
+      "bodyHash": "5b3ec6b28a7cf68f8cfbcf659f5a132a98c2e3b467992d18d5fd91404f043752",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 23,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0290-articulo-023.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo023",
+      "sourceHash": "2907ba58874c9d43d3528cef6116892b5132a02fb89720024d96740850742fb8",
+      "bodyHash": "5a59c6a6202054796b61aa404c010bff8866f1beb7d23ab593e0f7c48b2c0d89",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 24,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0300-articulo-024.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo024",
+      "sourceHash": "b6d1a95a9e18859d372f92530cb292cabc71b54a1e59b6f3820a925c8e26045d",
+      "bodyHash": "f78cf6f52d9bd8ad08e1fa597433f5c11e9c701d4e98dee1195d9c7b4077560c",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 25,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0310-articulo-025.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo025",
+      "sourceHash": "c003cc0f92102797f90e145deaf8f2fcb37fd7b8b7f215e1bbd1112ec2f73a85",
+      "bodyHash": "cd8b04a542db4d2550cd2d69ce202b81d0049cecf745aaf60d3824fe66dace93",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 26,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0320-articulo-026.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo026",
+      "sourceHash": "dc7ebc4b41c8ef8ab83b1815b4a8950e56d28540428363a8cf494638ce7cbf4e",
+      "bodyHash": "439910dc48adb390ec79cffeac1bb08e81049684221e577f046c6cb29cfc5431",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 27,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0330-articulo-027.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo027",
+      "sourceHash": "830d40b7e8a89666b798aed403f4ef8ea2978cedb9eadca5971ebd5b12f01b94",
+      "bodyHash": "36237acc9acec378c4cd0023e69d3f39fdbdce9333e987eacd5808f1a85872fb",
+      "origin": "openai-batch",
+      "change": "Evita nodo funcional «a los» aislado, conservando como unidad la expresión derechos y libertades fundamentales."
+    },
+    {
+      "n": 28,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0340-articulo-028.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028",
+      "sourceHash": "b653490206ec0b41196fad0231b7a2529fe051ca7fd78f443a102c18d0f5ffbc",
+      "bodyHash": "6f8073228915f7f9fd6390d4c5c59a67ab9a4bcda58bf9906b54f1faf9536f82",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 29,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0350-articulo-029.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo029",
+      "sourceHash": "9b425ce01c5564680af961bc0f72dd3b228d6e76fb90e60296ecb6facc5f06d1",
+      "bodyHash": "09006d0be87a2bb52ec72bc92f3ef38a3651e690b44df32d6821c327b5f42db8",
+      "origin": "openai-batch",
+      "change": "Separa dos series editoriales de naturaleza distinta y mantiene la continuación común."
+    },
+    {
+      "n": 30,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0370-articulo-030.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo030",
+      "sourceHash": "dbf901e33dde131b4181a64fa86a8f7e3c7d7617d56f56371e70fee42e09c24e",
+      "bodyHash": "4a3b866966a2423cba2fd0b3e6658b1f48850b63d7bdead974affc974d8eb5c8",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 31,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0380-articulo-031.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo031",
+      "sourceHash": "b6edb044d318edb2564b09f905ba82fe03e472e4e20c8be4506cbcb4b6670e38",
+      "bodyHash": "a4fc7b562d4f07b4b6fc3894b43b3437e6479023893d1c1bee66639650e822ab",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 32,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0390-articulo-032.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo032",
+      "sourceHash": "05e876220d6f0d64d0217df1dfec91b568d791ef59a94adb30b80ece8d726bc1",
+      "bodyHash": "5bc4f7c60af006be1c41efd318de0364c448032d8e34da6858300b4e247528bb",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 33,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0400-articulo-033.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+      "sourceHash": "449a31835b0308f2fa9e1d0905df752e201430176b3dbe24d2d5e30f969ffd09",
+      "bodyHash": "b11e7a0adb6e1b83f88471b9cebde729d23b63f116b0ff743f202807e9c93033",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 34,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0410-articulo-034.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo034",
+      "sourceHash": "63d8289407da2248f0c919d70d1a22386a4a25733e990548f02fd8af0957e93e",
+      "bodyHash": "ab6bec29c3b47e81ffa34a843f5bee7b184f323b60c6179451a118e1ae59615a",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 35,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0420-articulo-035.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo035",
+      "sourceHash": "6d4d44e0652af95803114ab5f5f32b27b33ba0c6fb572352fb0946d69213a392",
+      "bodyHash": "ae9e5f441f613eb55d761fa22bca0f930226c89971d3e30557f8af94e5bce502",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 36,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0430-articulo-036.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo036",
+      "sourceHash": "4528c06a918efaaf2c482ec19da0eb4794ed9350916353394cd5936f8e3dd2f7",
+      "bodyHash": "05f0c3d871dc87aaceb78e173248ec772f28111c3e19aef10aae442fb47112bc",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 37,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0440-articulo-037.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo037",
+      "sourceHash": "e09b77c1bf9de9f056253a6fbcc0e0effc495e184e66e740951e0af09bf759f7",
+      "bodyHash": "8ebe4e1274a855b97cae0cb82e863a147c2776c791cbe6318e3353e3c3022960",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 38,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0450-articulo-038.mdx",
+      "document": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo038",
+      "sourceHash": "73f9318adab22105b3796b124dfdc06ad0533e17d6c4685f992afeacb966797c",
+      "bodyHash": "403432b2235ce844568bb606185858aa97f5decf2169f5d30e1a901f896721a7",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 39,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0470-articulo-039.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo039",
+      "sourceHash": "355dc7a58830d1e8fcf3f0803202170a12d0a7f8604e69877dbe76d1bcb29e53",
+      "bodyHash": "62b476abc588d4276acb8881ff11e8dd9c14ccb3895dd6f528143fd2b8078e6b",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 40,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0480-articulo-040.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo040",
+      "sourceHash": "25968183a0c7ccd7c0ff06b643b45d8add81b2cc3c88da8b3f6fee53c56c391f",
+      "bodyHash": "494f948ef26e2944177b995213157ca0e281c9ac9c8cecc46467a80b725f7c0a",
+      "origin": "archived-openai"
+    },
+    {
+      "n": 41,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0490-articulo-041.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo041",
+      "sourceHash": "11c664719db42bdfbd89b98cf717d01adda75457259219b1478302c7bcd825c6",
+      "bodyHash": "e07b9bd2ebd2177af99b98a8a5e4a226e396ecdf5348bbd86547ea8ab5945853",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 42,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0500-articulo-042.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo042",
+      "sourceHash": "3a7834b65c1467aa259fe922326a3055eba2a2f83dc209a54b8beb437c07c5f0",
+      "bodyHash": "d45fc94d1b1314866b7dbe18a18ed077b08aaab065681ef152380c84601daa80",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 43,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0510-articulo-043.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo043",
+      "sourceHash": "6cd22e7b60b00fabf5acb50f382a456082d40eb29fd27b070eec1975366a5ca2",
+      "bodyHash": "b510116b0189484ff2ee1b621970a27a638435be95c52a0bb8245c0e5c6cde76",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 44,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0520-articulo-044.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo044",
+      "sourceHash": "4ecb54a5daf1c54adff0df1bdf1925b928f2654acd8f5e4fd99e992c893eb027",
+      "bodyHash": "5c683ee694df76c8e1e61471920e9c061a68039c225e029cec8537147d5ccc66",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 45,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0530-articulo-045.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo045",
+      "sourceHash": "cb24a65205ba908afe3be1e324a61f14ec198628d070d9f5225bd15196eaf50a",
+      "bodyHash": "2387b3f37295846398c300d538624e0c6e20eafe00284fff183d4331702dc35c",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 46,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0540-articulo-046.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo046",
+      "sourceHash": "565b3608c11c3833fd84b57cd1443b33a9695e8eaf9d38060c2311efd0db685c",
+      "bodyHash": "2894f1a5e716378d2fff818f87106359f4776361148c21bb40f65561f6015aa0",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 47,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0550-articulo-047.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo047",
+      "sourceHash": "acdba45ef0557027011c7d0b92a0b0263ee0b5acf653ad111108f7ec8c16937b",
+      "bodyHash": "ba12a1a39ef38975132aefc5ccad1b76e2d1b8c2f36bc6594f23354c6a7dd31d",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 48,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0560-articulo-048.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo048",
+      "sourceHash": "3e10969a0bd3326200c20fa0bd122484af6378e7b80f2136e37fdc089fdf653c",
+      "bodyHash": "a0398d85d9890f4a5ac9463dc3dbb34af6b906e25c1b50c8307bca57f9f6b11e",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 49,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0570-articulo-049.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo049",
+      "sourceHash": "6202b3f4a3fd32a065f08f8ab610af25746a9d217336e61fce67d62ce8bc443d",
+      "bodyHash": "deb2c09c3eae453454e693dd42743b01a30b216adb235ab84955638e8209094b",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 50,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0580-articulo-050.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo050",
+      "sourceHash": "e9aed3a7eb8cd227bffb0290ac3d374729dcd3b89532d7c5608b421d3628a2a8",
+      "bodyHash": "59c5d463fa3f5bc4362b1fb5cd0295d817fc92247c4abe8599adf0312d925720",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 51,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0590-articulo-051.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo051",
+      "sourceHash": "a16d0247a5abc2396164a89b8762ca0637e30dc802a49bd5ad8fe519253459c7",
+      "bodyHash": "854d7f7f9c124f838d304e6beba8a03d6dfc807d5bd85542d625f409449a2f45",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 52,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0600-articulo-052.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIII.Articulo052",
+      "sourceHash": "2be61a26d4882229fa2b6a207a2ab8d89f8688e7cef857fb1471163096af13ca",
+      "bodyHash": "88579dbe555a7a05f6f7da8fb3a2e0a3a852ccb68e9dfe9e364cc90eac29ac6f",
+      "origin": "openai-batch",
+      "change": "Descompone coordinación explícita y conserva predicado común."
+    },
+    {
+      "n": 53,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0620-articulo-053.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIV.Articulo053",
+      "sourceHash": "b540336ffa7248e6f0c5b1abf28239c5d4a30242b39a949b421be67a3bdda776",
+      "bodyHash": "22f610e7e44d70c87f9ea8aa7e5be3d050a85ac97627b50c59ba5406a8cf4be7",
+      "origin": "openai-batch",
+      "change": "Separa el objeto tutelado de los mecanismos de tutela judicial y amparo."
+    },
+    {
+      "n": 54,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+      "document": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+      "sourceHash": "9cdf45cea736199638550d0a0df72422b3f2aa32e71b477907ed8651225ae512",
+      "bodyHash": "a1764102715c103a8f8a74c43113122b8e7000396531330d64760b1068b08238",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 55,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+      "document": "Constitucion1978.TituloI.CapituloV.Articulo055",
+      "sourceHash": "0ae039db15e36bcb082cc4d1e06a59b6d077a3805d75ca58f4dfc154a1ca4523",
+      "bodyHash": "afee7400ac7507d7b669b761ae6b1f52388398eded6a4d8207c399d1ed37dd4f",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 56,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0670-articulo-056.mdx",
+      "document": "Constitucion1978.TituloII.Articulo056",
+      "sourceHash": "d842e5e3ef7ad6521036582f38da28da95a76a5d2da5cbdf98f1d97047b04610",
+      "bodyHash": "74cf6a8c2ea0e46367a641877a7447da416f7baf497c9fbd9964fd5673d9987d",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 57,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0680-articulo-057.mdx",
+      "document": "Constitucion1978.TituloII.Articulo057",
+      "sourceHash": "810c82a389d786a36f4814551631e76b93eed64ec34ae586ec81499b271ea27a",
+      "bodyHash": "86c4f191d9cda9de45517138ff18f442f86c1504cef13220522932fe237834f2",
+      "origin": "openai-batch",
+      "change": "Agrupa los cuatro criterios sucesivos de prioridad de sucesión, mantiene cada condición con su preferencia."
+    },
+    {
+      "n": 58,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0690-articulo-058.mdx",
+      "document": "Constitucion1978.TituloII.Articulo058",
+      "sourceHash": "987b61bbfb8c70a2bec84d11341ff1ba7e5bb1176a47c6a8c10de9471bd7b719",
+      "bodyHash": "9b8e4119536a43a1e1b6b53dd824eeaa403ca577b754bf9f989eacd9ad058787",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 59,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0700-articulo-059.mdx",
+      "document": "Constitucion1978.TituloII.Articulo059",
+      "sourceHash": "0abf236973e186f88fc027455352db6559626c46a0605d6bfc5b801720604773",
+      "bodyHash": "7452946bfb3618f93d4e6e710f25613893b5a247e9b84e77f586febb26a5d40d",
+      "origin": "openai-batch",
+      "change": "Alternativa subsidiaria sin ordinal solitario; progenitores siguen como serie interna."
+    },
+    {
+      "n": 60,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0710-articulo-060.mdx",
+      "document": "Constitucion1978.TituloII.Articulo060",
+      "sourceHash": "fef80e736f87de62369aeb9dac2546e6490b95577b1945510da6be6d9b77720f",
+      "bodyHash": "a487369b1dfca356ccd31b8f41621cf16387be5fd85e04e712e358105a8ebd50",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 61,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0720-articulo-061.mdx",
+      "document": "Constitucion1978.TituloII.Articulo061",
+      "sourceHash": "de94e5fbdc1c288cf20ff9c8dc637c235bb78f2d191353977b88af4e7b0fd3bc",
+      "bodyHash": "61f20e61152d156e1c0fd556b887f7f0819d8e19a030b77ec09e0a1daa7b43c0",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 62,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0730-articulo-062.mdx",
+      "document": "Constitucion1978.TituloII.Articulo062",
+      "sourceHash": "841467af5f8c9d85ce7a48e3898eb86e34ccf2f35eb51a4465875ad22f183ec5",
+      "bodyHash": "ac40629874cb6622d9da181b1d1d209bc62d9afdd62b85dce15176bea4c0beed",
+      "origin": "openai-batch",
+      "change": "Los diez apartados alfabéticos dependen del encabezado literal «Corresponde al Rey:»."
+    },
+    {
+      "n": 63,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0740-articulo-063.mdx",
+      "document": "Constitucion1978.TituloII.Articulo063",
+      "sourceHash": "be6ac007a9a66ef8be91756e1f9b3d151f6d0a420522854c0b6d44d7d54c52f4",
+      "bodyHash": "f0793e847279f737f855051f60fbd33cb02e6e2a342da5112d6a78d4c31edc07",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 64,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0750-articulo-064.mdx",
+      "document": "Constitucion1978.TituloII.Articulo064",
+      "sourceHash": "6a93ed73cd01cd60031328ba7b91ec32a1edfeb23457d9cc3414c9c13960277e",
+      "bodyHash": "5143f909742f07472848be77f16131fbf301985db50b21a9e967405e079e70ce",
+      "origin": "openai-batch",
+      "change": "La disolución continúa como sujeto coordinado sin ordinal solitario; propuesta y nombramiento siguen agrupados."
+    },
+    {
+      "n": 65,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0760-articulo-065.mdx",
+      "document": "Constitucion1978.TituloII.Articulo065",
+      "sourceHash": "ed47e22cc880e6c0748e6012154bc9409c44b77a986aa413ab1c0acf43b4d607",
+      "bodyHash": "ca3d35a73f3c56b35b89e4d60c7a57603a433f8274dedc632a2e572074286425",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 66,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx",
+      "document": "Constitucion1978.TituloIII.CapituloI.Articulo066",
+      "sourceHash": "623927d5c8e299ab1bd434f45b3bf55beb11f0be874209162ba26c48bf95bb4d",
+      "bodyHash": "85ca8321f06d34f9f44c1a493a50e6408e9fbd2d712ed72290cb602f263af953",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 67,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0800-articulo-067.mdx",
+      "document": "Constitucion1978.TituloIII.CapituloI.Articulo067",
+      "sourceHash": "8b4e8d7a66d510bc16db79b9fd2052ec3bb3f732bd326f05517b50f341b8ed85",
+      "bodyHash": "cb81ec5ef9cb617c8c67c5348834c4a1f47b2f7656cb12ac9c3e7e2bcc3d5b70",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 68,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx",
+      "document": "Constitucion1978.TituloIII.CapituloI.Articulo068",
+      "sourceHash": "4811512c23a61c80fd7c0b32e3272ec6c363d315d4462d9605a5ef10240c6c32",
+      "bodyHash": "18778e41d8fa47bce665d0174079aa7bc8cf835a3b592501b41e64ac96b4209a",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 78,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx",
+      "document": "Constitucion1978.TituloIII.CapituloI.Articulo078",
+      "sourceHash": "05693ed169299348182f212516d43a4f61c0be856e0ed253cae68e47a37457c4",
+      "bodyHash": "d415044780c2091d82eb5213a4ad3ff020999fc04f0f76bc14eb1c033c0f3c12",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 97,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1130-articulo-097.mdx",
+      "document": "Constitucion1978.TituloIV.Articulo097",
+      "sourceHash": "60980262ddba1ee5e38362b8f45d588a03af6abdb9201bf5a1f8c38188698abf",
+      "bodyHash": "6bbd2dd939766e1d9ac9d2828821ca7e47b54678c4358c362be95e0e73ed9815",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 98,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1140-articulo-098.mdx",
+      "document": "Constitucion1978.TituloIV.Articulo098",
+      "sourceHash": "317db68b70d2530e9e8fa3e9447d67d836ab730e53037711cb49ab4293f4ac26",
+      "bodyHash": "2c429cc3df32e90597e9e17cdc2cf81c288bf703c5713566b9bc6c428a5e2646",
+      "origin": "openai-batch"
+    },
+    {
+      "n": 99,
+      "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1150-articulo-099.mdx",
+      "document": "Constitucion1978.TituloIV.Articulo099",
+      "sourceHash": "9ead9b1f61a69b91f05b5b049f31d2059d01c27062f96ec476b7fd188097f58f",
+      "bodyHash": "0622cc61aa1e20e8fece10256a56885186256ebb5b31f455f4cd02d22072a5df",
+      "origin": "archived-openai"
+    }
+  ]
+}

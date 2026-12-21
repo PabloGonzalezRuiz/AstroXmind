@@ -1,0 +1,35 @@
+{
+  "n": 58,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 58",
+    "tema": "FUNCIONES DE LOS CONSORTES",
+    "nodos": [
+      {
+        "tipo": "editorial",
+        "texto": "La Reina consorte o",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "editorial",
+        "texto": "el consorte de la Reina",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "no podrán asumir funciones constitucionales,",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "salvo lo dispuesto para la Regencia.",
+        "destacado": false,
+        "hijos": []
+      }
+    ]
+  }
+}

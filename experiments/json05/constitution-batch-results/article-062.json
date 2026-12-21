@@ -1,0 +1,637 @@
+{
+  "n": 62,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 62",
+    "tema": "FUNCIONES DEL REY",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Corresponde al Rey:",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "original",
+        "texto": "a)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Sancionar y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "promulgar",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "las leyes.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "b)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Convocar y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "disolver",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "las Cortes Generales y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "convocar elecciones",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en los términos previstos en la Constitución.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "c)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Convocar a referéndum",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en los casos previstos en la Constitución.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "d)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Proponer el candidato a Presidente del Gobierno y,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en su caso,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "nombrarlo, así como",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "poner fin a sus funciones",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en los términos previstos en la Constitución.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "e)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Nombrar y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "separar",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "a los miembros del Gobierno,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "a propuesta de su Presidente.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "f)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Expedir los decretos acordados en el Consejo de Ministros,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "conferir los empleos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "civiles y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "militares y",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "editorial",
+            "texto": "conceder",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "honores y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "distinciones",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "con arreglo a las leyes.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "g)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Ser informado de los asuntos de Estado y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "presidir,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "a estos efectos,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "las sesiones del Consejo de Ministros,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "cuando lo estime oportuno,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "a petición del Presidente del Gobierno.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "h)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El mando supremo de las Fuerzas Armadas.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "i)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Ejercer el derecho de gracia",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "con arreglo a la ley,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que no podrá autorizar indultos generales.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "j)",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "El Alto Patronazgo de las Reales Academias.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "reviewed": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 62",
+    "tema": "FUNCIONES DEL REY",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Corresponde al Rey:",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "original",
+            "texto": "a)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Sancionar y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "promulgar",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "las leyes.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "b)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Convocar y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "disolver",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "las Cortes Generales y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "convocar elecciones",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en los términos previstos en la Constitución.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "c)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "Convocar a referéndum",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en los casos previstos en la Constitución.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "d)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "Proponer el candidato a Presidente del Gobierno y,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en su caso,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "nombrarlo, así como",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "poner fin a sus funciones",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en los términos previstos en la Constitución.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "e)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Nombrar y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "separar",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "a los miembros del Gobierno,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "a propuesta de su Presidente.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "f)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "Expedir los decretos acordados en el Consejo de Ministros,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "conferir los empleos",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "civiles y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "militares y",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "editorial",
+                "texto": "conceder",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "honores y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "distinciones",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "con arreglo a las leyes.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "g)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "Ser informado de los asuntos de Estado y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "presidir,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "a estos efectos,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "las sesiones del Consejo de Ministros,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "cuando lo estime oportuno,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "a petición del Presidente del Gobierno.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "h)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "El mando supremo de las Fuerzas Armadas.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "i)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "Ejercer el derecho de gracia",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "con arreglo a la ley,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "que no podrá autorizar indultos generales.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "original",
+            "texto": "j)",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "El Alto Patronazgo de las Reales Academias.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "change": "Los diez apartados alfabéticos dependen del encabezado literal «Corresponde al Rey:»."
+}

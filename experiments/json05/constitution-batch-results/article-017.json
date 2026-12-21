@@ -1,0 +1,484 @@
+{
+  "n": 17,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 17",
+    "tema": "LIBERTAD Y SEGURIDAD PERSONAL",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Toda persona tiene derecho",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a la libertad y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a la seguridad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Nadie puede ser privado de su libertad, sino",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "con la observancia de lo establecido en este artículo y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "CASOS Y FORMA",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "en los casos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "en la forma",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "previstos en la ley.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La detención preventiva no podrá durar",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "más del tiempo estrictamente necesario",
+                "destacado": true,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "en todo caso, en el plazo máximo de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "setenta y dos horas,",
+                "destacado": true,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "el detenido deberá ser puesto",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "en libertad o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a disposición de la autoridad judicial.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Toda persona detenida debe ser informada",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "descriptor",
+                "texto": "MODO DE INFORMACIÓN",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "de forma inmediata, y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "de modo que le sea comprensible,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "CONTENIDO DE LA INFORMACIÓN",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "de sus derechos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "de las razones de su detención,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "no pudiendo ser obligada a declarar.",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "Se garantiza la asistencia de abogado al detenido en las diligencias",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "policiales y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "judiciales,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en los términos que la ley establezca.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "4.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La ley regulará un procedimiento de «habeas corpus»",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "para producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Asimismo, por ley se determinará el plazo máximo de duración de la prisión provisional.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "reviewed": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 17",
+    "tema": "LIBERTAD Y SEGURIDAD PERSONAL",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Toda persona tiene derecho",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "a la libertad y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a la seguridad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Nadie puede ser privado de su libertad, sino",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "con la observancia de lo establecido en este artículo y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "CASOS Y FORMA",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "en los casos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "en la forma",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "texto",
+                    "texto": "previstos en la ley.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La detención preventiva no podrá durar",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "más del tiempo estrictamente necesario",
+                "destacado": true,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "en todo caso, en el plazo máximo de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "setenta y dos horas,",
+                "destacado": true,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "el detenido deberá ser puesto",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "en libertad o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "a disposición de la autoridad judicial.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Toda persona detenida debe ser informada",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "descriptor",
+                "texto": "MODO DE INFORMACIÓN",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "de forma inmediata, y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "de modo que le sea comprensible,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "CONTENIDO DE LA INFORMACIÓN",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "de sus derechos y",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "de las razones de su detención,",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "no pudiendo ser obligada a declarar.",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "Se garantiza la asistencia de abogado al detenido en las diligencias",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "policiales y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "judiciales,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en los términos que la ley establezca.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "4.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "La ley regulará un procedimiento de «habeas corpus»",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "para producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Asimismo, por ley se determinará el plazo máximo de duración de la prisión provisional.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "change": "Se elimina el ordinal editorial solitario, conservando el grupo interior casos/forma."
+}

@@ -1,0 +1,152 @@
+{
+  "n": 49,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 49",
+    "tema": "DERECHOS DE LAS PERSONAS CON DISCAPACIDAD",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las personas con discapacidad ejercen los derechos previstos en este Título",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "en condiciones de",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "libertad e",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "igualdad",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "descriptor",
+                    "texto": "CARÁCTER DE LAS CONDICIONES",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "editorial",
+                        "texto": "reales y",
+                        "destacado": false,
+                        "hijos": []
+                      },
+                      {
+                        "tipo": "editorial",
+                        "texto": "efectivas.",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Se regulará por ley la protección especial",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que sea necesaria para dicho ejercicio.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los poderes públicos impulsarán las políticas que garanticen",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "la plena autonomía personal y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "la inclusión social",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "de las personas con discapacidad,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "en entornos universalmente accesibles.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Asimismo, fomentarán la participación de sus organizaciones,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "en los términos que la ley establezca.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "Se atenderán particularmente las necesidades específicas de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "las mujeres y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "los menores",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "con discapacidad.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

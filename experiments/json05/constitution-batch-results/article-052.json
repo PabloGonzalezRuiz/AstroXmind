@@ -1,0 +1,91 @@
+{
+  "n": 52,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 52",
+    "tema": "ORGANIZACIONES PROFESIONALES",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "La ley regulará las organizaciones profesionales",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "que contribuyan a la defensa de los intereses económicos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que les sean propios.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Su estructura interna y funcionamiento deberán ser democráticos.",
+        "destacado": false,
+        "hijos": []
+      }
+    ]
+  },
+  "reviewed": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 52",
+    "tema": "ORGANIZACIONES PROFESIONALES",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "La ley regulará las organizaciones profesionales",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "que contribuyan a la defensa de los intereses económicos",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que les sean propios.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "descriptor",
+        "texto": "ESTRUCTURA Y FUNCIONAMIENTO",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Su estructura interna y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "funcionamiento",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "deberán ser democráticos.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "change": "Descompone coordinación explícita y conserva predicado común."
+}

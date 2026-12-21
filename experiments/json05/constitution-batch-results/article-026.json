@@ -1,0 +1,30 @@
+{
+  "n": 26,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 26",
+    "tema": "PROHIBICIÓN DE TRIBUNALES DE HONOR",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Se prohíben los Tribunales de Honor en el ámbito",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "de la Administración civil y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "de las organizaciones profesionales.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "n": 34,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 34",
+    "tema": "DERECHO DE FUNDACIÓN",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Se reconoce el derecho de fundación",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "para fines de interés general,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "con arreglo a la ley.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Regirá también para las fundaciones lo dispuesto en los apartados",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "2 y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "4",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "del artículo 22.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

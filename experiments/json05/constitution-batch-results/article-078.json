@@ -1,0 +1,200 @@
+{
+  "n": 78,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 78",
+    "tema": "DIPUTACIONES PERMANENTES",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "En cada Cámara habrá una Diputación Permanente compuesta por",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "un mínimo de veintiún miembros,",
+                "destacado": true,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "que representarán a los grupos parlamentarios,",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "en proporción a su importancia numérica.",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Las Diputaciones Permanentes",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "estarán presididas por el Presidente de la Cámara respectiva y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "tendrán como funciones",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "la prevista en el artículo 73,",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "la de asumir las facultades que correspondan a las Cámaras,",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "de acuerdo con los artículos",
+                        "destacado": false,
+                        "hijos": [
+                          {
+                            "tipo": "editorial",
+                            "texto": "86 y",
+                            "destacado": false,
+                            "hijos": []
+                          },
+                          {
+                            "tipo": "editorial",
+                            "texto": "116,",
+                            "destacado": false,
+                            "hijos": []
+                          }
+                        ]
+                      },
+                      {
+                        "tipo": "texto",
+                        "texto": "en caso de que",
+                        "destacado": false,
+                        "hijos": [
+                          {
+                            "tipo": "editorial",
+                            "texto": "éstas hubieren sido disueltas o",
+                            "destacado": false,
+                            "hijos": []
+                          },
+                          {
+                            "tipo": "editorial",
+                            "texto": "hubiere expirado su mandato",
+                            "destacado": false,
+                            "hijos": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "y la de velar por los poderes de las Cámaras",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "cuando éstas no estén reunidas.",
+                        "destacado": false,
+                        "hijos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "3.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "Expirado el mandato o",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "en caso de disolución,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "las Diputaciones Permanentes seguirán ejerciendo sus funciones",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "hasta la constitución de las nuevas Cortes Generales.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "4.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Reunida la Cámara correspondiente,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "la Diputación Permanente dará cuenta",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "de los asuntos tratados y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "de sus decisiones.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

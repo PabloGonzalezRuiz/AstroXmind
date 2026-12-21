@@ -1,0 +1,186 @@
+{
+  "n": 64,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 64",
+    "tema": "REFRENDO DE LOS ACTOS DEL REY",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los actos del Rey serán refrendados",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "por el Presidente del Gobierno y,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "en su caso,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "por los Ministros competentes.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "descriptor",
+            "texto": "PRESIDENCIA DEL GOBIERNO",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "La propuesta y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el nombramiento",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "del Presidente del Gobierno,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "editorial",
+            "texto": "y la disolución prevista en el artículo 99,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "serán refrendados por el Presidente del Congreso.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "De los actos del Rey serán responsables las personas que los refrenden.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "reviewed": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 64",
+    "tema": "REFRENDO DE LOS ACTOS DEL REY",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Los actos del Rey serán refrendados",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "por el Presidente del Gobierno y,",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "en su caso,",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "por los Ministros competentes.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tipo": "descriptor",
+            "texto": "PRESIDENCIA DEL GOBIERNO",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "La propuesta y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "el nombramiento",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "del Presidente del Gobierno,",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "y la disolución prevista en el artículo 99,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "serán refrendados por el Presidente del Congreso.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "De los actos del Rey serán responsables las personas que los refrenden.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  },
+  "change": "La disolución continúa como sujeto coordinado sin ordinal solitario; propuesta y nombramiento siguen agrupados."
+}

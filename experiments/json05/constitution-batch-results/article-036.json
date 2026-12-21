@@ -1,0 +1,48 @@
+{
+  "n": 36,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 36",
+    "tema": "COLEGIOS Y PROFESIONES",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "La ley regulará",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "las peculiaridades propias del régimen jurídico de los Colegios Profesionales y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "el ejercicio de las profesiones tituladas.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "editorial",
+        "texto": "La estructura interna y",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "editorial",
+        "texto": "el funcionamiento",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "de los Colegios deberán ser democráticos.",
+        "destacado": false,
+        "hijos": []
+      }
+    ]
+  }
+}

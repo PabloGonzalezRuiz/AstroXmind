@@ -1,0 +1,87 @@
+{
+  "n": 47,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 47",
+    "tema": "DERECHO A LA VIVIENDA",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Todos los españoles tienen derecho a disfrutar de una vivienda",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "digna y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "adecuada.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Los poderes públicos",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "promoverán las condiciones necesarias y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "establecerán las normas pertinentes",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "para hacer efectivo este derecho,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "regulando la utilización del suelo",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "de acuerdo con el interés general",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "texto",
+                "texto": "para impedir la especulación.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "La comunidad participará en las plusvalías",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "que genere la acción urbanística de los entes públicos.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

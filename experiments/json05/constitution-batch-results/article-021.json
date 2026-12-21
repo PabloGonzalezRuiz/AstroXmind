@@ -1,0 +1,109 @@
+{
+  "n": 21,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 21",
+    "tema": "DERECHO DE REUNIÓN",
+    "nodos": [
+      {
+        "tipo": "original",
+        "texto": "1.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "Se reconoce el derecho de reunión",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "pacífica y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "sin armas.",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "El ejercicio de este derecho no necesitará autorización previa.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "original",
+        "texto": "2.",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "texto",
+            "texto": "En los casos de",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "reuniones en lugares de tránsito público y",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "manifestaciones",
+                "destacado": false,
+                "hijos": []
+              }
+            ]
+          },
+          {
+            "tipo": "texto",
+            "texto": "se dará comunicación previa a la autoridad,",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "texto",
+                "texto": "que sólo podrá prohibirlas",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "texto",
+                    "texto": "cuando existan razones fundadas de alteración del orden público,",
+                    "destacado": false,
+                    "hijos": [
+                      {
+                        "tipo": "texto",
+                        "texto": "con peligro para",
+                        "destacado": false,
+                        "hijos": [
+                          {
+                            "tipo": "editorial",
+                            "texto": "personas o",
+                            "destacado": false,
+                            "hijos": []
+                          },
+                          {
+                            "tipo": "editorial",
+                            "texto": "bienes.",
+                            "destacado": false,
+                            "hijos": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

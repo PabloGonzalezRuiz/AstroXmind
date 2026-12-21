@@ -1,0 +1,80 @@
+{
+  "n": 19,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 19",
+    "tema": "LIBERTAD DE RESIDENCIA Y CIRCULACIÓN",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los españoles tienen derecho",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "a elegir libremente su residencia y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "a circular por el territorio nacional.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Asimismo, tienen derecho a",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "entrar y",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "salir",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "libremente de España",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "texto",
+            "texto": "en los términos que la ley establezca.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "texto": "Este derecho no podrá ser limitado por motivos",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "políticos o",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "ideológicos.",
+            "destacado": false,
+            "hijos": []
+          }
+        ]
+      }
+    ]
+  }
+}

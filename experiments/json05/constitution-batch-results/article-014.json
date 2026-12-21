@@ -1,0 +1,92 @@
+{
+  "n": 14,
+  "raw": {
+    "estado": "OK",
+    "motivo": "",
+    "titulo": "Artículo 14",
+    "tema": "IGUALDAD Y NO DISCRIMINACIÓN",
+    "nodos": [
+      {
+        "tipo": "texto",
+        "texto": "Los españoles son iguales ante la ley,",
+        "destacado": false,
+        "hijos": []
+      },
+      {
+        "tipo": "texto",
+        "texto": "sin que pueda prevalecer discriminación alguna por razón de",
+        "destacado": false,
+        "hijos": [
+          {
+            "tipo": "editorial",
+            "texto": "nacimiento,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "raza,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "sexo,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "religión,",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "opinión o",
+            "destacado": false,
+            "hijos": []
+          },
+          {
+            "tipo": "editorial",
+            "texto": "cualquier otra",
+            "destacado": false,
+            "hijos": [
+              {
+                "tipo": "editorial",
+                "texto": "condición o",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "editorial",
+                "texto": "circunstancia",
+                "destacado": false,
+                "hijos": []
+              },
+              {
+                "tipo": "descriptor",
+                "texto": "CARÁCTER",
+                "destacado": false,
+                "hijos": [
+                  {
+                    "tipo": "editorial",
+                    "texto": "personal o",
+                    "destacado": false,
+                    "hijos": []
+                  },
+                  {
+                    "tipo": "editorial",
+                    "texto": "social.",
+                    "destacado": false,
+                    "hijos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
