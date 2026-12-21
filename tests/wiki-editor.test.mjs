@@ -828,6 +828,8 @@ test('OBS-EDITOR-01: actual MDX editor save remains eligible for publication', a
     let remote = original;
     let conflict = false;
     const requests = [];
+    // Published article 56 now has a semantic record; hashing and rendering are asynchronous.
+    const waitFor=async(predicate)=>{for(let i=0;i<200;i++){if(predicate())return;await new Promise(resolve=>setTimeout(resolve,10));}assert.fail(status.textContent);};
     window.confirm = () => true;
     window.fetch = async (url, options) => {
       if (new URL(url).origin === window.location.origin) return { ok: true, text: async () => renderPage(route) };
@@ -866,7 +868,7 @@ test('OBS-EDITOR-01: actual MDX editor save remains eligible for publication', a
     input.value += '\n\n## Cambio de prueba ñ\n';
     input.dispatchEvent(new window.Event('input'));
     save.click();
-    await settle();
+    await waitFor(()=>requests.some(r=>r.options.method==='PUT')&&/Guardado confirmado/.test(status.textContent));
     const sent = requests.findLast(request => request.options.method === 'PUT');
     const body = JSON.parse(sent.options.body);
     assert.equal(body.branch, 'main');
@@ -885,7 +887,7 @@ test('OBS-EDITOR-01: actual MDX editor save remains eligible for publication', a
     input.value=remote+'\nOtro cambio editorial';
     conflict=true;
     save.click();
-    await settle();
+    await waitFor(()=>/Recupera la revisión/.test(status.textContent));
     assert.match(status.textContent,/Recupera la revisión/);
     assert.equal(input.value,remote+'\nOtro cambio editorial');
     assert.equal(save.disabled,true);
@@ -900,7 +902,7 @@ test('VIS-03.2 actual built article 56 exposes title and nested navigation', asy
  const d=dom.window.document;
  const root=d.querySelector('eco-markdown-reader .sl-markdown-content')??d.querySelector('.sl-markdown-content');
  const table=root.querySelector('astro-xmind-tree-table');
- const expected='Art. 56: FIGURA DEL REY Y FUNCIONES';
+ const expected='Artículo 56 — EL REY Y SUS FUNCIONES';
  assert.equal(table.getAttribute('data-eco-representation-title'),expected);
  const link=d.querySelector('[data-sync-sidebar] a[aria-current="page"]');
  const href=link.getAttribute('href');
