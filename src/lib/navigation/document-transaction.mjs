@@ -1,0 +1,161 @@
+// Experimental document-level operations. No deletion, implicit import or
+// modification of PMD/semantic representations. The repository head is the
+// concurrency token: a reviewed plan is never rebased silently.
+import {stringify} from 'yaml';
+import {fromMarkdown} from 'mdast-util-from-markdown';
+import {gfm} from 'micromark-extension-gfm';
+import {gfmFromMarkdown} from 'mdast-util-gfm';
+import {buildNavigationIndex,getDescendants} from './index.mjs';
+import {parseNavigationLedger,serializeNavigationLedger} from './identity.mjs';
+import {parseDocumentReference} from './references.mjs';
+import {planNavigationTransaction} from './transaction.mjs';
+import {sourceEntry,splitDocumentSource,contentDirectory} from './document-source.mjs';
+
+const fail=m=>{throw Error('Transacción documental: '+m);};
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const sha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
+export const ledgerPath='navigation-ids.json';
+const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=300&&!/[\u0000-\u001f]/u.test(t);
+const mapRoot=contentDirectory+'estudio-documentos/';
+
+export function documentSnapshot(snapshot){
+ if(!sha(snapshot?.revision)||typeof snapshot.ledgerSource!=='string'||!Array.isArray(snapshot.documents))fail('instantánea inválida.');
+ const issued=parseNavigationLedger(snapshot.ledgerSource);
+ const files=new Map(),entries=[],paths=new Set(),routes=new Set(),known=new Set(issued);
+ for(const d of snapshot.documents){
+  if(!sha(d.sha)||paths.has(d.path))fail('archivo duplicado o revisión inválida.');
+  const entry=sourceEntry(d.path,d.source),id=entry.navigation.id;
+  if(!known.has(id)||files.has(id)||routes.has(entry.url))fail('identidad no reservada, ruta o ID duplicado.');
+  paths.add(d.path);routes.add(entry.url);files.set(id,d);entries.push(entry);
+ }
+ return {issued,files,entries,index:buildNavigationIndex(entries),paths};
+}
+
+// Copy/import accepts plain Markdown, not MDX modules, semantic records,
+// relative resource paths or rich HTML. Unsupported documents are rejected,
+// never silently flattened or rewritten. Existing documents are not rewritten.
+function visit(node,fn){fn(node);for(const child of node.children??[])visit(child,fn);}
+function parsePlain(body){
+ if(typeof body!=='string'||body.length>120000||/\u0000/.test(body))fail('cuerpo Markdown inválido.');
+ const tree=fromMarkdown(body,{extensions:[gfm()],mdastExtensions:[gfmFromMarkdown()]});
+ visit(tree,node=>{
+  if(node.type==='html'||node.type==='image'||node.type==='imageReference')fail('la copia/importación simple no admite HTML, MDX ni recursos incrustados.');
+  if((node.type==='link'||node.type==='definition')&&!node.url.startsWith('doc:')&&!/^(?:https?:\/\/|mailto:)/i.test(node.url))fail('enlace relativo o no compatible en documento nuevo.');
+ });
+ return tree;
+}
+function remapPlain(body,mapping,index){
+ const edits=[];
+ visit(parsePlain(body),node=>{
+  if(!['link','definition'].includes(node.type)||!node.url.startsWith('doc:'))return;
+  const source=node.url;
+  const draft=/^doc:(@[A-Za-z0-9_-]+)(#ref-[a-z][a-z0-9-]*)?$/.exec(source);
+  const old=draft?draft[1]:parseDocumentReference(source).documentId;
+  const fragment=draft?draft[2]??'':source.slice(('doc:'+old).length);
+  const id=mapping.get(old)??old;
+  if(!index.nodes[id])fail('referencia no publicada o desconocida: '+source);
+  // Plain Markdown creates no ref-* targets. Existing rich/fragment references
+  // require a separate validated content/fragment-aware import.
+  if(fragment)fail('referencia a fragmento requiere importación con validación de destinos: '+source);
+  const next='doc:'+id;
+  if(next===source)return;
+  const start=node.position.start.offset,end=node.position.end.offset;
+  const raw=body.slice(start,end),at=raw.lastIndexOf(source);
+  if(at<0||raw.indexOf(source)!==at)fail('referencia no reversible: '+source);
+  edits.push({start:start+at,end:start+at+source.length,next});
+ });
+ for(const e of edits.sort((a,b)=>b.start-a.start))body=body.slice(0,e.start)+e.next+body.slice(e.end);
+ return body;
+}
+
+function patchExisting(source,after,title){
+ const {yaml,data,header,body}=splitDocumentSource(source);
+ // Preserve body byte for byte and YAML comments/order. Only nav parent/order
+ // and explicit title change; never emit historical semantic records anew.
+ yaml.setIn(['navigation','parent'],after.parent);
+ if(after.order===undefined)yaml.deleteIn(['navigation','order']);
+ else yaml.setIn(['navigation','order'],after.order);
+ if(title!==undefined&&title!==data.title)yaml.set('title',title);
+ const newline=header.includes('\r\n')?'\r\n':'\n';
+ let yamlText=yaml.toString({lineWidth:0}).trimEnd().replace(/\n/g,newline);
+ // Decimal-only hex IDs must be quoted; YAML's string emitter handles this.
+ return (header.startsWith('\uFEFF')?'\uFEFF':'')+'---'+newline+yamlText+newline+'---'+newline+body;
+}
+
+// New documents can have aliases and mutually refer to each other. A copy
+// supplies a namespace map (old ID -> temporary alias) for all documents in
+// its subtree. Cross-document references to outside the copy remain unchanged.
+export function planDocumentTransaction(snapshot,changes){
+ const base=documentSnapshot(snapshot);
+ if(!Array.isArray(changes))fail('cambios inválidos.');
+ const usedUrls=new Set(base.entries.map(e=>e.url));
+ let provisional=0;
+ const prepared=changes.map(change=>{
+  if(change.create){
+   if(!titleOk(change.create.title))fail('título nuevo inválido.');
+   if(Object.keys(change.create).some(k=>!['title','body','copyNamespace'].includes(k)))fail('metadatos de alta no soportados.');
+   let url;do{url='/__astroxmind-provisional-'+(++provisional)+'/';}while(usedUrls.has(url));usedUrls.add(url);
+   return {...change,create:{title:change.create.title,url}};
+  }
+  if(change.title!==undefined&&!titleOk(change.title))fail('título inválido.');
+  return change;
+ });
+ const result=planNavigationTransaction({entries:base.entries,issued:base.issued,revision:snapshot.revision},prepared);
+ let reservedIndex=0;
+ const byId=new Map(changes.map(c=>[c.create?result.reserved[reservedIndex++]:c.id,c]));
+ const newEntries=result.entries.map(entry=>{
+  const c=byId.get(entry.navigation.id);
+  if(c?.create){const path=mapRoot+entry.navigation.id+'.md';return {...entry,source:path.slice(contentDirectory.length),url:'/estudio-documentos/'+entry.navigation.id+'/'};}
+  return c?.title===undefined?entry:{...entry,title:c.title};
+ });
+ if(new Set(newEntries.map(e=>e.url)).size!==newEntries.length)fail('ruta duplicada.');
+ const index=buildNavigationIndex(newEntries),files=[];
+ for(const entry of newEntries){
+  const id=entry.navigation.id,c=byId.get(id);
+  if(!c)continue;
+  const old=base.files.get(id);
+  let next,path;
+  if(c.create){
+   path=mapRoot+id+'.md';
+   if(base.paths.has(path))fail('la ruta de alta ya existe.');
+   const mapping=new Map(Object.entries(result.aliases));
+   for(const [oldId,alias] of Object.entries(c.create.copyNamespace??{})){
+    if(!mapping.has(alias))fail('alias de copia desconocido.');
+    mapping.set(oldId,mapping.get(alias));
+   }
+   const body=remapPlain(c.create.body??'',mapping,index);
+   next='---\n'+stringify({title:entry.title,navigation:entry.navigation},{lineWidth:0})+'---\n'+(body?'\n'+body:'');
+  }else{
+   path=old.path;
+   const before=sourceEntry(path,old.source);
+   if(same(before.navigation,entry.navigation)&&entry.title===before.title)continue;
+   next=patchExisting(old.source,entry.navigation,c.title);
+  }
+  if(old){
+   const before=splitDocumentSource(old.source),after=splitDocumentSource(next);
+   const nonNavigation=({navigation,title,...rest})=>rest;
+   if(before.body!==after.body||!same(nonNavigation(before.data),nonNavigation(after.data)))fail('metadatos o contenido ajenos modificados.');
+  }
+  const verify=sourceEntry(path,next);
+  if(!same(Object.entries(verify.navigation).sort(),Object.entries(entry.navigation).sort())||verify.title!==entry.title||verify.url!==entry.url)fail('el documento generado no coincide con el modelo.');
+  files.push({path,markdown:next,id,previousSha:old?.sha??null});
+ }
+ if(result.reserved.length)files.push({path:ledgerPath,markdown:serializeNavigationLedger(result.issued),previousSha:null});
+ return {baseRevision:snapshot.revision,files,issued:result.issued,reserved:result.reserved,aliases:result.aliases,index};
+}
+
+// A logical copy always forks all document identities. The content model
+// deliberately preserves only simple Markdown, not semantic/official metadata.
+export function copyDocumentBranch(snapshot,id,parent,order,{namespace='copy'}={}){
+ const base=documentSnapshot(snapshot),nodes=getDescendants(base.index,id,{includeSelf:true});
+ if(!base.index.nodes[parent]||id===base.index.rootId||!/^[A-Za-z0-9_-]+$/.test(namespace)||!Number.isSafeInteger(order)||order<0)fail('destino o rama de copia inválidos.');
+ const allDescendants=base.entries.filter(e=>e.navigation.parent!==null&&!base.index.nodes[e.navigation.id]);
+ if(allDescendants.some(e=>nodes.some(n=>n.id===e.navigation.parent)))fail('rama con borradores no copiable.');
+ const alias=Object.fromEntries(nodes.map((n,i)=>[n.id,'@'+namespace+'-'+i]));
+ return nodes.map((n,i)=>{
+  const d=base.files.get(n.id),{data,body}=splitDocumentSource(d.source);
+  if(!d.path.endsWith('.md')||Object.keys(data).some(k=>!['title','navigation'].includes(k))||d.path.includes('/fuentes/')||/<!--\s*astroxmind/i.test(body))fail('copia requiere formato Markdown simple, sin metadatos especiales.');
+  parsePlain(body);
+  return {tempId:alias[n.id],parent:i?alias[n.parent]:parent,order:i?(n.order??i*10):order,create:{title:n.title,body,copyNamespace:alias}};
+ });
+}

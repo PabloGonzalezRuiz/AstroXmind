@@ -9,7 +9,7 @@
     "predev": "npm run prepare:tt05 && npm run prepare:piper",
     "prebuild": "npm run prepare:tt05 && npm run prepare:piper && npm run prepare:art56",
     "dev": "astro dev",
-    "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/wiki-preview.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs tests/tt05-workspace.test.mjs tests/branch-xmind.test.mjs",
+    "build": "astro build && node --test tests/navigation-rendered.test.mjs tests/reference-client.test.mjs tests/wiki-editor.test.mjs tests/wiki-preview.test.mjs tests/oposiciones.test.mjs tests/editor-ed03.test.mjs tests/laboratorio-indice.test.mjs tests/reading-sync.test.mjs tests/tt05-workspace.test.mjs tests/branch-xmind.test.mjs tests/navigation-xmind.test.mjs",
     "preview": "astro preview",
     "package:wiki": "npm run build && node scripts/package-local-wiki.mjs",
     "check": "node scripts/navigation.mjs check && node scripts/work.mjs unit && astro check",
@@ -19,7 +19,7 @@
     "diagnostics:run": "node scripts/run-with-diagnostics.mjs",
     "navigation:check": "node scripts/navigation.mjs check",
     "navigation:id": "node scripts/navigation.mjs id",
-    "test:navigation": "node --test tests/navigation.test.mjs tests/references.test.mjs tests/navigation-order.test.mjs",
+    "test:navigation": "node --test tests/navigation.test.mjs tests/references.test.mjs tests/navigation-order.test.mjs tests/navigation-transaction.test.mjs",
     "test:catalog": "node --test tests/component-catalog.test.mjs tests/tt05-bridge.test.mjs tests/architecture.test.mjs",
     "test:transform": "node --test tests/component-transform.test.mjs",
     "test:references:rebuild": "node --test tests/reference-rebuild.test.mjs",
@@ -69,4 +69,3 @@
     "typescript": "^5.8.0"
   }
 }
-

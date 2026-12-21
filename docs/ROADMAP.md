@@ -37,3 +37,9 @@ Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendie
 [Contrato de intercambio documental](44-tree-table-roundtrip.md#xmind-universal-01--intercambio-documental-21-12-2026): ramas anidadas, puntos de entrada por tabla, documentos con varias tablas y actualización atómica de tablas existentes. Mantener el índice como control de identidad y el BOE inalterado. Validación automática y aceptación física separadas.
 
 **Siguiente: XMIND-RAMA-CREACION-01.** Diseñar la edición del árbol de navegación desde XMind, creación de nuevos documentos/hojas e inserción ordenada entre hermanos. Probar primero en datos sintéticos, con reserva de IDs, vista previa y commit atómico; no inventar artículos legales ni eliminar documentos implícitamente.
+
+### NAV-TRANSACTION-02 / XMIND-RAMA-CREACION-01 · PR #245 (experimental)
+
+[Contrato y puntos de entrada](14-navigation-contract.md#nav-transaction-02--xmind-rama-creacion-01-experimental-21-12-2026). Asignador/ledger compartidos, instantánea Git completa, altas y traslados por identidad, copia de ramas documentales Markdown simples, referencias provisionales entre altas, transporte atómico reutilizado y formato XMind monohoja editable separado de RAMA v1/v2. CLI de revisión local habilitada; persistencia experimental solo dev/*, sin activación en UI. Pruebas contra fixture y Git simulado, sin alterar fuentes reales.
+
+**Siguiente:** CI/Wiki de la rama; prueba física con el fixture, conectar la vista previa y el transporte experimental a un punto de entrada UI. Completar referencias con fragmentos y transferencia de ramas/celdas entre documentos PMD preservando sus ámbitos, representaciones e historial. No fusionar, publicar ni cambiar pin sin autorización.

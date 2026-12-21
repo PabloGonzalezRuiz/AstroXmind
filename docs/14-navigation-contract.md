@@ -103,3 +103,41 @@ Las nuevas reservas usan 12 caracteres hexadecimales, empezando en `000000000001
 ## NAV-RECONCILE-01 (experimental)
 
 `src/lib/navigation/reconcile.mjs` expone `reconcileNavigation(entries, changes, { reservedIds })`. Valida el árbol inicial y el candidato con el mismo buildNavigationIndex. Cada cambio declara id, parent y order; las altas requieren create con title y url, y una identidad reservada. Los cambios se aplican en memoria, admitiendo padres nuevos declarados posteriormente. Devuelve entries, index y operations ordenadas por identidad. No modifica la entrada ni persiste archivos. Las omisiones no implican borrado; los documentos existentes conservan contenido y URL. Rechaza duplicados, altas sobre IDs existentes, IDs desconocidos sin reserva y árboles inválidos. La reserva debe corresponder a altas nuevas, no a IDs históricos retirados; esta comprobación corresponde a la futura transacción. La adaptación XMind, asignación de rutas planas, control de concurrencia y persistencia atómica siguen pendientes. Pruebas sintéticas añadidas, ejecución CI aún no certificada.
+
+## NAV-TRANSACTION-02 / XMIND-RAMA-CREACION-01 (experimental, 21-12-2026)
+
+Ámbito: **identidad documental**, no identidad local de celdas TreeTable ni identidad de representaciones semánticas. No migrar ni editar documentos reales durante estas pruebas. La rama de desarrollo continúa PR #245 sobre main cea1a769. Las secciones anteriores de este contrato se conservan; se amplía la reconciliación, no el protocolo publicado v2.
+
+- `identity.mjs`: el mismo validador de registro, serialización y asignador hexadecimal para CLI y transacción. Los IDs YAML están obligatoriamente tipados como cadenas; los históricos se conservan. Se rechazan agotamiento, duplicados y reservas desconocidas. El registro no reutiliza IDs retirados.
+- `document-source.mjs`: parser YAML, metadatos de navegación y resolución de ruta compartidos con scripts de construcción y editor. Las rutas no codifican la jerarquía.
+- `document-transaction.mjs`: instantánea completa de documentos y registro; candidato puro y determinista con `files`, `index`, `reserved` y `aliases`. Altas en `src/content/docs/estudio-documentos/<id>.md`; título y ruta independientes. Se reserva primero y se resuelven todos los padres y enlaces Markdown `doc:@alias` antes de construir archivos. `order:null` explícito en una actualización elimina el orden editorial (no el documento); el alta exige entero no negativo. Nunca se borran páginas por omisión. Mover una rama cambia solo el padre de su raíz, manteniendo rutas, descendencia, IDs de documento y contenido. Renombrar cambia el título sin alterar ruta. Se conserva metadata ajena y cuerpo literal, aunque la serialización YAML puede normalizar espacios o comillas.
+- Copia lógica `copyDocumentBranch`: FORK de todos los documentos y referencias internas, conservando referencias externas, con IDs nuevos reservados en el mismo lote. Admite Markdown simple, sin recursos, enlaces relativos, HTML, registros semánticos ni fragmentos `ref-*`; se rechazan MDX complejos, borradores y fuentes protegidas. La copia no pretende trasladar una celda TreeTable entre representaciones. No se pierde silenciosamente material no compatible.
+- `github-atomic.mjs`: servicio único de árbol/commit/ref para el intercambio masivo existente y la nueva transacción documental. Verifica cada archivo del commit antes de publicar; head comprobado antes de preparar y antes de PATCH no forzado. Si se pierde la respuesta, consulta el head: solo confirma si coincide exactamente con candidato; en otro caso devuelve `GIT_PUBLICATION_UNCONFIRMED` con SHA candidato, sin repetir la mutación. Objetos Git sin ref pueden quedar huérfanos temporalmente tras fallo, pero ningún documento se publica parcialmente. El PATCH no forzado impide pisar un avance concurrente; **no** es CAS estricto contra un force-push/rebobinado concurrente externo. La rama debe impedir esos movimientos para garantía absoluta.
+- `document-persist.mjs`: restringe persistencia experimental a `dev/*` explícito, nunca main. Lee árbol Git completo sin truncar, SHA de blobs y ledger de una única revisión; antes del guardado revalida inventario y hashes SHA-1 Git de todos los bytes, recalcula el plan y exige coincidencia con el revisado. Un único árbol incluye todos los cambios más el registro; commit común, anotación de revisión para ficheros existentes y verificación previa. Revisión obsoleta bloquea el lote, no hay rebase automático. La instantánea completa cuesta una lectura por página (234 publicadas en esta base más los borradores si existen), agrupadas de ocho en ocho; la verificación no vuelve a descargar el contenido. No hay guardado automático.
+
+### Índice XMind editable, separado del intercambio de contenido
+
+`xmind-navigation.mjs`: una hoja de gráfico de árbol nativo (lógica derecha), perfil Alto contraste, versión DL. La raíz contiene el manifiesto `AstroXmind:navigation-roundtrip:1` con revisión base, identidad de raíz y vínculo entre cada identidad documental y su ID nativo; las notas de cada tópico existente contienen `AstroXmind:navigation-node:1`. Reordenar o mover nodos existentes dentro de la rama genera cambios de parent/order; cambiar su etiqueta cambia el título. Los nodos nuevos sin notas se convierten en altas Markdown vacías con título y reserva transaccional. En grupos alterados se reasignan los órdenes a 10,20,30…; los grupos intactos conservan su numeración exacta. La raíz exportada mantiene su padre externo. Un tópico preexistente perdido o copiado, nota incoherente, hoja extra, revisión anterior, destino ajeno o borrador invisible impide el lote. No se interpretan estilos o enlaces del índice como contenido, ni se borra nada por omisión. Importación de índices v1/v2 de RAMA sigue siendo solo de contenido; no se les concede nueva autoridad.
+
+Punto de entrada local, de solo lectura (usar el núcleo fijado de `npm run prepare:tt05`):
+
+```sh
+node scripts/navigation-xmind.mjs export doc-000010 mapa.xmind
+node scripts/navigation-xmind.mjs review doc-000010 mapa-editado.xmind
+node scripts/navigation-xmind.mjs --fixture export Root prueba.xmind
+node scripts/navigation-xmind.mjs --fixture review Root prueba-editada.xmind
+```
+
+El primero usa HEAD Git, no el árbol de trabajo; el segundo emite propuesta sin publicar. El fixture no contiene datos de estudio. Prueba física Windows primero y Android después: abrir original sin avisos, guardar una copia sin cambios (debe dar cero); mover B bajo C, cambiar A por «A revisado», añadir hijo Nuevo y guardar copia (deben conservarse IDs existentes, asignarse solo uno nuevo y cambiar el padre de B); duplicar A con nota copiada o eliminar B (debe rechazarse). Reutilizar la misma entrada sin datos privados. El guardado real en Desktop/Android no está certificado por las pruebas ZIP.
+
+### Puntos de entrada y continuación
+
+| Entrada | Estado |
+|---|---|
+| Editor PAT (página y HYBRID-EDIT-01) | parser/identidad común; CAS por blob de una página, no se sustituye por transacción masiva aún. |
+| Editor/Laboratorio semántico y TreeTable | conversor fijado, perfiles y validadores existentes; identidades locales no se confunden con navigation.id. |
+| Menú lateral ramo, RAMA-01–06 / BRANCH-EXPORT-01 / XMIND-UNIVERSAL-01 | exportación v1/v2 y revisión de tablas conservadas; guardado usa el servicio Git atómico compartido. |
+| CLI nuevo | índice editable con alta/traslado/reordenación y revisión local; no persiste. |
+| Servicio transaccional documental | disponible en código y pruebas con Git simulado; falta integrar UI explícita y comprobar operación deliberada en una rama de ensayo. |
+
+Siguiente checkpoint: habilitar selector de rama experimental y revisión de diferencias en el menú lateral, sin usar main; validar CI/Wiki del HEAD y físico Windows/Android. Después, diseñar traslado/copia de subárboles PMD entre representaciones con remapeo de fragmentos y enlaces entrantes y garantía LEG-MIRROR; no mezclar scopes ni aplanar recursos/estilos opacos. No tratar esta intervención como certificación de reimportación diferencial de cualquier XMind externo ni como fusión/despliegue autorizado.
