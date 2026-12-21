@@ -4,6 +4,9 @@ import {relativeComponentImport,catalogComponentAliases} from './wiki-editor-tra
 import {propose,review,encodeRecord,semanticBody,reviseSemanticPmd} from './semantic-core.mjs';
 import {renderLab} from './semantic-lab.mjs';
 import {reportFailure} from './diagnostics.mjs';
+import {exportArticleXmind,importArticleXmind} from './article-xmind-roundtrip.mjs';
+import {loadPinnedCore} from './tt05-core-pin.mjs';
+import {previewTopicStyles} from './semantic-lab-xmind.mjs';
 function extractPart(part){return semanticBody(part.markdown);}
 function writeBody(record,body){return '{/* ax-semantic:'+encodeRecord(record)+' */}\n\n'+body;}
 function literal(source){
@@ -111,6 +114,47 @@ export function installSemanticEditor(root,input,preview,history){
     });
    }
    actions.append(feedback);
+  }
+  // Article-local native editing. The same canonical source feeds the sidebar and table actions.
+  if(isPublished&&mirror?.item.record&&mirror.state!=='validated'&&mirror.item.body.startsWith('- **'+mirror.title+' — ')){
+   const download=doc.createElement('button'),upload=doc.createElement('button'),file=doc.createElement('input'),feedback=doc.createElement('span'),link=doc.createElement('a');
+   download.type=upload.type='button';download.textContent='Descargar XMind';upload.textContent='Subir XMind';
+   download.dataset.semanticXmindDownload='';upload.dataset.semanticXmindUpload='';file.type='file';file.accept='.xmind';file.hidden=true;link.hidden=true;
+   link.textContent='Descargar archivo preparado';feedback.setAttribute('role','status');
+   actions.append(download,upload,file,link,feedback);
+   let url=null,busy=false;
+   const lock=active=>{busy=active;download.disabled=upload.disabled=active;};
+   const report=e=>{feedback.textContent=e.message;status.textContent=e.message;};
+   win.addEventListener('pagehide',()=>{if(url)win.URL.revokeObjectURL(url);},{once:true});
+   download.addEventListener('click',async()=>{
+    if(busy)return;lock(true);feedback.textContent='Preparando XMind…';link.hidden=true;
+    if(url){win.URL.revokeObjectURL(url);url=null;}
+    try{
+     const styles=previewTopicStyles(table);
+     const result=await exportArticleXmind(await loadPinnedCore(),source,root.dataset.sourcePath,root.dataset.documentId,styles);
+     url=win.URL.createObjectURL(new win.Blob([result.bytes],{type:'application/zip'}));
+     link.href=url;link.download=result.filename;link.hidden=false;link.click();feedback.textContent='XMind preparado. Conserva las notas de la raíz.';
+    }catch(e){report(e);}finally{lock(false);}
+   });
+   upload.addEventListener('click',()=>{if(!busy){file.value='';file.click();}});
+   file.addEventListener('change',async()=>{
+    const chosen=file.files?.[0];if(!chosen||busy)return;
+    if(!/\.xmind$/i.test(chosen.name)||chosen.size<22||chosen.size>32*1024*1024){report(Error('Selecciona un archivo .xmind de hasta 32 MiB.'));return;}
+    if(!root.semanticCanClose())return;
+    lock(true);feedback.textContent='Comprobando identidad y literal…';
+    try{
+     const result=await importArticleXmind(await loadPinnedCore(),new Uint8Array(await chosen.arrayBuffer()),source,root.dataset.sourcePath,root.dataset.documentId);
+     if(result.unchanged){feedback.textContent='Sin cambios en la elaboración.';return;}
+     const ok=await root.semanticOpenEditor?.();
+     if(!ok||input.value!==source||input.readOnly)throw Error('La revisión actual no coincide. Actualiza la wiki o conecta GitHub.');
+     const current=parts().find(p=>extractPart(p).record?.id===mirror.item.record.id);
+     if(!current)throw Error('No se encuentra la elaboración original.');
+     open(current);
+     if(!target)throw Error('No se pudo abrir la elaboración.');
+     q('pmd').value=result.body;drawLab();q('pmd').focus();
+     status.textContent='XMind importado. Revisa la tabla y pulsa Guardar PMD para sustituir únicamente la elaboración.';
+    }catch(e){report(e);}finally{lock(false);}
+   });
   }
   btn.addEventListener('click',async()=>{
    if(!isPublished){if(input.value!==source)return error(Error('SEM_STALE'));open(part);return;}
