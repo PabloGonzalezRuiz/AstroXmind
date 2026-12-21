@@ -265,6 +265,15 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  assert.equal(identity.revision,article.item.record.revision);
  assert.ok((await importArticleXmind(core,bytes,source,path,id)).unchanged);
  const native=core.readNativeXMind(bytes),root=native.sheets[0].topics[0].raw;
+ for(const category of ['mainTopic','subTopic','level3'])
+  assert.equal(native.sheets[0].raw.theme[category].properties['fo:text-align'],'left',category);
+ assert.equal(native.sheets[0].raw.theme.map.properties['svg:fill'],'#000000');
+ const {semanticLabRows}=await import('../src/lib/pmd-rows.mjs');
+ const cell=semanticLabRows(article.item.body).flat().find(c=>c.labelHtml.includes('es preciso ser'));
+ assert.ok(cell);
+ const styled=await exportArticleXmind(core,source,path,id,new Map([[cell.key,{'fo:text-align':'right'}]]));
+ const styledNative=core.readNativeXMind(styled.bytes);
+ assert.equal(styledNative.sheets[0].topics.find(p=>p.title==='es preciso ser').raw.style.properties['fo:text-align'],'right');
  const zip=()=>core.zipSync(Object.fromEntries(native.entries.map(e=>[e.name,e.name==='content.json'?core.strToU8(JSON.stringify(native.content)):e.readBytes()])));
  // Remove one editorial group, lifting its children in the same legal order.
  const first=root.children.attached[0].children.attached;
