@@ -283,7 +283,18 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  const index=first.findIndex(t=>t.title==='PERSONAS LLAMADAS');
  assert.ok(index>=0);
  const group=first[index];first.splice(index,1,...group.children.attached);
+ // Desktop 27 writes a disabled counter even on descriptor and plain nodes.
+ const descriptor=native.sheets[0].topics.find(t=>t.title==='PROGENITORES').raw;
+ const plain=first[0];
+ for(const topic of [descriptor,plain]){
+  assert.ok(!(topic.extensions??[]).some(e=>e.provider==='org.xmind.ui.numbering'));
+  (topic.extensions??=[]).push({provider:'org.xmind.ui.numbering',content:{tiered:false}});
+ }
  const edited=zip();
+ const invalidCounter=descriptor.extensions.at(-1);
+ invalidCounter.content.pattern='unsupported';
+ await assert.rejects(importArticleXmind(core,zip(),source,path,id),/Numeración XMind no compatible/);
+ delete invalidCounter.content.pattern;
  const result=await importArticleXmind(core,edited,source,path,id);
  assert.equal(result.unchanged,false);assert.doesNotMatch(result.body,/PERSONAS LLAMADAS/);
  const next=await transitionMirror(source,{path,id,state:'draft',body:result.body,expectedSource:source});
@@ -291,9 +302,48 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  assert.equal(updated.legal,article.legal);assert.equal(updated.item.record.revision,article.item.record.revision+1);
  assert.equal(updated.item.record.history.at(-1).body,article.item.body);
  await assert.rejects(importArticleXmind(core,edited,next,path,id),/revisión anterior/);
+ // Browser event path: sidebar delegates to this upload button. A hidden table
+ // must not hide import status. No persistence until the explicit save click.
+ const {installSemanticEditor}=await import('../src/lib/semantic-editor.mjs');
+ const dom=new JSDOM(`<eco-markdown-reader><div class="sl-markdown-content"><astro-xmind-tree-table><div class="tree-table-frame"></div></astro-xmind-tree-table></div></eco-markdown-reader>
+ <div data-root><textarea></textarea><div data-preview></div><button data-pat-save></button>
+ <section data-semantic-panel hidden><span data-semantic-status></span><select data-semantic-review><option>draft</option></select><span data-semantic-revision></span><pre data-semantic-comparison></pre><div data-semantic-lab><textarea data-semantic-original></textarea><textarea data-semantic-pmd></textarea><div data-semantic-live></div><span data-semantic-fidelity></span></div>
+ ${['save-pmd','close','apply','copy','generate','mark','restore'].map(s=>'<button data-semantic-'+s+'></button>').join('')}</section></div>`);
+ try{
+  const {window}=dom,doc=window.document,editor=doc.querySelector('[data-root]'),input=editor.querySelector('textarea');
+  editor.dataset.sourcePath=path;editor.dataset.documentId=id;input.defaultValue=source;window.confirm=()=>true;
+  let applied=0,writes=0;
+  editor.semanticOpenEditor=async()=>{input.value=source;return true;};
+  editor.querySelector('[data-pat-save]').addEventListener('click',()=>writes++);
+  installSemanticEditor(editor,input,editor.querySelector('[data-preview]'),{apply(p){applied++;input.value=p.after.value;return true;}},{loadCore:async()=>core});
+  const picker=doc.querySelector('input[type=file]'),upload=doc.querySelector('[data-semantic-xmind-upload]');
+  const select=chosen=>{Object.defineProperty(picker,'files',{configurable:true,value:[chosen]});picker.dispatchEvent(new window.Event('change'));};
+  const until=async predicate=>{for(let i=0;i<200&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate(),'async operation completed');};
+  // Invalid selection produces a persistent, viewport-level error.
+  select({name:'invalid.txt',size:1});
+  const notice=doc.querySelector('[data-semantic-xmind-notice]');
+  assert.equal(notice.parentNode,doc.body);
+  assert.equal(notice.dataset.state,'error');assert.match(notice.textContent,/Importación no aplicada/);
+  assert.equal(notice.querySelector('progress').hidden,true);
+  let deliver;const reading=new Promise(resolve=>{deliver=resolve;});
+  select({name:'edited.xmind',size:edited.length,arrayBuffer:()=>reading});
+  assert.equal(notice.dataset.state,'progress');assert.equal(notice.querySelector('progress').hidden,false);assert.equal(upload.disabled,true);
+  deliver(Uint8Array.from(edited).buffer);await until(()=>!upload.disabled);
+  assert.equal(notice.dataset.state,'done');assert.match(notice.textContent,/Todavía no se ha guardado/);
+  assert.equal(editor.querySelector('[data-semantic-fidelity]').textContent,'Literal coincide');
+  assert.equal(editor.querySelector('[data-semantic-pmd]').value,result.body);
+  assert.equal(applied,0);assert.equal(writes,0);assert.equal(input.value,source);
+  editor.querySelector('[data-semantic-save-pmd]').click();await until(()=>writes===1);
+  assert.equal(applied,1);
+  const saved=mirrorArticle(input.value,path,id);
+  assert.equal(saved.legal,article.legal);assert.equal(saved.item.record.revision,article.item.record.revision+1);
+  assert.equal(saved.item.record.history.at(-1).body,article.item.body);
+ }finally{dom.window.close();}
+
  const previous=root.notes;delete root.notes;
  await assert.rejects(importArticleXmind(core,zip(),source,path,id),/identidad AstroXmind/);
  root.notes=previous;
  first[0].title='Texto alterado.';
  await assert.rejects(importArticleXmind(core,zip(),source,path,id),/literal/);
 });
+

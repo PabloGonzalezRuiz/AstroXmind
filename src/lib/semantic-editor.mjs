@@ -14,7 +14,7 @@ function literal(source){
  if(!a||!b||b.index<=a.index)throw Error('SEM_SOURCE_UNVERIFIED');
  return source.slice(a.index+a[0].length,b.index).split(/^## Notas de consolidación BOE\s*$/m)[0].trim();
 }
-export function installSemanticEditor(root,input,preview,history){
+export function installSemanticEditor(root,input,preview,history,{loadCore=loadPinnedCore}={}){
  const doc=root.ownerDocument,win=doc.defaultView,panel=root.querySelector('[data-semantic-panel]');
  if(!panel)return;
  const q=s=>panel.querySelector('[data-semantic-'+s+']'),status=q('status'),apply=q('apply');
@@ -131,29 +131,58 @@ export function installSemanticEditor(root,input,preview,history){
     if(url){win.URL.revokeObjectURL(url);url=null;}
     try{
      const styles=previewTopicStyles(table);
-     const result=await exportArticleXmind(await loadPinnedCore(),source,root.dataset.sourcePath,root.dataset.documentId,styles);
+     const result=await exportArticleXmind(await loadCore(),source,root.dataset.sourcePath,root.dataset.documentId,styles);
      url=win.URL.createObjectURL(new win.Blob([result.bytes],{type:'application/zip'}));
      link.href=url;link.download=result.filename;link.hidden=false;link.click();feedback.textContent='XMind preparado. Conserva las notas de la raíz.';
     }catch(e){report(e);}finally{lock(false);}
    });
+   // Feedback must be visible even when the action originated in the sidebar.
+   let notice=null;
+   function notifyImport(message,active=false,failed=false){
+    if(!notice){
+     const box=doc.createElement('div'),label=doc.createElement('div'),bar=doc.createElement('progress'),dismiss=doc.createElement('button');
+     box.dataset.semanticXmindNotice='';box.dataset.readingIgnore='';
+     box.style.cssText='position:fixed;bottom:1rem;right:1rem;z-index:10000;width:min(28rem,calc(100vw - 2rem));padding:1rem;border:1px solid var(--sl-color-gray-3,#888);border-radius:.5rem;background:var(--sl-color-bg,#222);color:var(--sl-color-text,#fff);box-shadow:0 4px 20px #0005';
+     label.setAttribute('role','status');label.setAttribute('aria-live','polite');label.setAttribute('aria-atomic','true');
+     bar.setAttribute('aria-label','Importando XMind');bar.style.width='100%';
+     dismiss.type='button';dismiss.textContent='Cerrar';dismiss.addEventListener('click',()=>{box.hidden=true;});
+     box.append(label,bar,dismiss);notice={box,label,bar,dismiss};
+    }
+    const {box,label,bar,dismiss}=notice;
+    const host=workspace?.open?workspace:doc.body;
+    if(box.parentNode!==host)host.append(box);
+    box.hidden=false;box.dataset.state=active?'progress':failed?'error':'done';
+    label.textContent=message;bar.hidden=!active;dismiss.hidden=active;
+    feedback.textContent=message;
+   }
    upload.addEventListener('click',()=>{if(!busy){file.value='';file.click();}});
    file.addEventListener('change',async()=>{
     const chosen=file.files?.[0];if(!chosen||busy)return;
-    if(!/\.xmind$/i.test(chosen.name)||chosen.size<22||chosen.size>32*1024*1024){report(Error('Selecciona un archivo .xmind de hasta 32 MiB.'));return;}
-    if(!root.semanticCanClose())return;
-    lock(true);feedback.textContent='Comprobando identidad y literal…';
+    lock(true);notifyImport('Leyendo XMind: '+chosen.name,true);
     try{
-     const result=await importArticleXmind(await loadPinnedCore(),new Uint8Array(await chosen.arrayBuffer()),source,root.dataset.sourcePath,root.dataset.documentId);
-     if(result.unchanged){feedback.textContent='Sin cambios en la elaboración.';return;}
-     const ok=await root.semanticOpenEditor?.();
+     if(!/\.xmind$/i.test(chosen.name)||chosen.size<22||chosen.size>32*1024*1024)throw Error('Selecciona un archivo .xmind de hasta 32 MiB.');
+     if(!root.semanticCanClose()){notifyImport('Importación cancelada. Se conservan tus cambios.');return;}
+     const bytes=new Uint8Array(await chosen.arrayBuffer());
+     notifyImport('Cargando motor y comprobando identidad, numeración y literal…',true);
+     const core=await loadCore();
+     const result=await importArticleXmind(core,bytes,source,root.dataset.sourcePath,root.dataset.documentId);
+     if(result.unchanged){notifyImport('Sin cambios en la elaboración. No se ha guardado nada.');return;}
+     notifyImport('XMind verificado. Abriendo el editor…',true);
+     const opening=root.semanticOpenEditor?.();
+     // The native editor dialog may enter the top layer before GitHub responds.
+     notifyImport('XMind verificado. Cargando la revisión de GitHub…',true);
+     const ok=await opening;
      if(!ok||input.value!==source||input.readOnly)throw Error('La revisión actual no coincide. Actualiza la wiki o conecta GitHub.');
      const current=parts().find(p=>extractPart(p).record?.id===mirror.item.record.id);
      if(!current)throw Error('No se encuentra la elaboración original.');
      open(current);
      if(!target)throw Error('No se pudo abrir la elaboración.');
-     q('pmd').value=result.body;drawLab();q('pmd').focus();
-     status.textContent='XMind importado. Revisa la tabla y pulsa Guardar PMD para sustituir únicamente la elaboración.';
-    }catch(e){report(e);}finally{lock(false);}
+     q('pmd').value=result.body;
+     if(!drawLab())throw Error('La vista previa no conserva el literal. No se ha guardado nada.');
+     q('pmd').focus();
+     const message='XMind importado. Revisa la tabla y pulsa Guardar PMD para sustituir únicamente la elaboración. Todavía no se ha guardado.';
+     status.textContent=message;notifyImport(message);
+    }catch(e){const message='Importación no aplicada: '+(e?.message??String(e));report(Error(message));notifyImport(message,false,true);}finally{lock(false);}
    });
   }
   btn.addEventListener('click',async()=>{
@@ -182,3 +211,4 @@ export function installSemanticEditor(root,input,preview,history){
  }});
  observer.observe(preview,{childList:true,subtree:true});
 }
+
