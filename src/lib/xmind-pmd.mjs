@@ -2,6 +2,7 @@
 import {pmdRows,semanticLabRows} from './pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from './wiki-editor-mdx.mjs';
 import {orderedCells,topicTitle,structuralMarker,describeCell} from './xmind-cells.mjs';
+import {xmindCellStyles,xmindExportTheme,xmindTopicStyle} from './xmind-appearance.mjs';
 
 // Version fields established by the D/L/DL native compatibility experiment.
 export function declareXmindFormatVersion(metadata,mode='DL'){
@@ -10,32 +11,28 @@ export function declareXmindFormatVersion(metadata,mode='DL'){
   ...(mode.includes('L')?{layoutEngineVersion:'5'}:{})};
 }
 
-export function exportSemanticTreeTable(...args){
-  return createSemanticArchive(...args).archive;
+export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles,sourceHash){
+  return createSemanticArchive(core,pmd,title,promptVersion,styles,sourceHash,{formatVersion:'DL'}).archive;
 }
 
-export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
+export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion}={}){
  const cells=orderedCells(semanticLabRows(pmd));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
+ styles=xmindCellStyles(cells,styles);
  const heading=cells[0].role==='heading'?cells[0]:null;
  const sheetId=crypto.randomUUID();
  const root={id:crypto.randomUUID(),title,structureClass:'org.xmind.ui.treetable.toptitle'};
- const rootStyle=styles.get('')??styles.get(cells[0].key);
- if(rootStyle)root.style={id:crypto.randomUUID(),properties:rootStyle};
+ root.style=heading?{id:crypto.randomUUID(),properties:styles.get(heading.key)}:xmindTopicStyle(0,{structural:true,bold:true});
  const topics=new Map();
  const descriptive=new Set();
  for(const cell of cells){
   const topic=cell===heading?root:{id:crypto.randomUUID()};
-  const {html,title:label,numbering,descriptive:isDescription}=describeCell(cell);
+  const {title:label,numbering,descriptive:isDescription}=describeCell(cell);
   topic.title=label;
   if(!topic.title.trim())throw Error('Hay una celda sin texto que XMind no puede representar.');
   const properties=styles.get(cell.key);
-  if(properties){
-   topic.style={id:crypto.randomUUID(),properties};
-  }else if(/^<(?:strong|b)>[\s\S]*<\/(?:strong|b)>$/.test(html)){
-   topic.style={id:crypto.randomUUID(),properties:{'fo:font-weight':'700'}};
-  }
+  topic.style={id:crypto.randomUUID(),properties};
   if(numbering==='original-structural'){
    if(!structuralMarker(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
    topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
@@ -54,13 +51,15 @@ export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Ma
   }
  }
 
+ const metadata={creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})};
+ // Keep the unversioned archive constructor for the A/D/L/DL factorial controls.
  let archive=core.zipSync({
-  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:{map:{id:crypto.randomUUID(),properties:{'svg:fill':'#000000'}}}}])),
-  'metadata.json':core.strToU8(JSON.stringify({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})})),
+  'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:xmindExportTheme(cells,styles)}])),
+  'metadata.json':core.strToU8(JSON.stringify(formatVersion?declareXmindFormatVersion(metadata,formatVersion):metadata)),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
  if(descriptive.size){
-  const saved=new Map([...topics.values()].map(topic=>[topic.id,{title:topic.title,style:topic.style}]));
+  const saved=new Map([root,...topics.values()].map(topic=>[topic.id,{title:topic.title,style:topic.style}]));
   const projected=core.projectNativeDescriptiveTreeTable(archive,sheetId,root.id);
   const markdown=projected.markdown.split('\n').map((line,i)=>
    descriptive.has(projected.topicIds[i])?line.replace(/\]$/,'; descriptive=true]'):line
@@ -152,3 +151,4 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
   const pmd=core.editNativeTreeTablePmd(original.pmd,edits);
   return {bytes:core.restoreNativeTreeTablePmd(bytes,pmd),pmd,edits};
 }
+

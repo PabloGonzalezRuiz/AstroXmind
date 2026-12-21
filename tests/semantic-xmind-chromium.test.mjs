@@ -20,6 +20,7 @@ test('XM-NATIVE-STYLE-03 actual Chromium selected appearance survives XMind down
   await page.locator('[data-lab-pmd]').fill(pmd);
   const select=page.locator('[data-lab-preview] select[data-ax-tree-appearance]').first();
   await select.waitFor();
+  assert.equal(await select.inputValue(),'contrast');
   const profiles=await select.locator('option').evaluateAll(options=>options.map(o=>o.value));
   assert.ok(profiles.includes('contrast')&&profiles.includes('color'));
   const color=s=>'#'+s.match(/\d+/g).slice(0,3).map(n=>Number(n).toString(16).padStart(2,'0')).join('').toUpperCase()+'FF';
@@ -55,3 +56,4 @@ test('XM-NATIVE-STYLE-03 actual Chromium selected appearance survives XMind down
   }
  }finally{await browser?.close();server.kill();}
 });
+

@@ -57,8 +57,23 @@ for(const [name,pmd,ordinal] of [
   }
   const bytes=candidate.createNativeTreeTable(request);
   const actual=core.readNativeXMind(bytes);
-  assert.deepEqual(content(actual),content(baseline));
-  assert.deepEqual(actual.metadata,baseline.metadata);
+  // The pinned candidate only accepts mapStyle and cell styles. The official
+  // exporter now additionally sets theme defaults for newly created nodes
+  // and modern format fields. Prove these differences, compare every other
+  // field exactly, and keep the candidate ineligible for promotion.
+  const official=content(baseline);
+  const external=content(actual);
+  for(const category of ['centralTopic','mainTopic','subTopic','level3']){
+   assert.equal(official[0].theme[category].properties['fo:text-align'],'left');
+   assert.ok(official[0].theme[category].properties['fo:color']);
+   assert.ok(official[0].theme[category].properties['svg:fill']);
+   assert.equal(external[0].theme[category],undefined);
+   delete official[0].theme[category];
+  }
+  assert.deepEqual(external,official);
+  const {dataStructureVersion,layoutEngineVersion,...metadata}=baseline.metadata;
+  assert.equal(dataStructureVersion,'3');assert.equal(layoutEngineVersion,'5');
+  assert.deepEqual(actual.metadata,metadata);
   assert.deepEqual(actual.manifest,baseline.manifest);
   const resources=doc=>doc.entries.filter(e=>e.name.startsWith('resources/')).map(e=>[e.name,e.sha256]);
   assert.deepEqual(resources(actual),resources(baseline));
@@ -69,3 +84,4 @@ for(const [name,pmd,ordinal] of [
   }
  });
 }
+
