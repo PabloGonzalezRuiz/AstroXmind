@@ -265,6 +265,9 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  assert.equal(identity.revision,article.item.record.revision);
  assert.ok((await importArticleXmind(core,bytes,source,path,id)).unchanged);
  const native=core.readNativeXMind(bytes),root=native.sheets[0].topics[0].raw;
+ assert.equal(native.metadata.dataStructureVersion,'3');
+ assert.equal(native.metadata.layoutEngineVersion,'5');
+ assert.equal(native.metadata.creator.name,'AstroXmind');
  for(const category of ['mainTopic','subTopic','level3'])
   assert.equal(native.sheets[0].raw.theme[category].properties['fo:text-align'],'left',category);
  assert.equal(native.sheets[0].raw.theme.map.properties['svg:fill'],'#000000');
