@@ -20,7 +20,7 @@ El ejemplo ilustra el formato: para usar un ID real hay que reservarlo primero y
 
 | Campo | Contrato |
 |---|---|
-| id | Cadena doc- seguida de seis dígitos. Única dentro del proyecto e identidad editorial inmutable. No codifica título, carpeta, padre ni profundidad. |
+| id | Cadena hexadecimal de 12 caracteres en minúsculas para nuevas reservas (entre comillas en YAML); se conservan los formatos históricos doc- seguido de seis dígitos y los IDs semánticos. Única dentro del proyecto e identidad editorial inmutable. No codifica título, carpeta, padre ni profundidad. |
 | parent | ID del padre directo o null explícito para la única raíz. No se deduce de directorios. |
 | order | Opcional, entero seguro no negativo. Los omitidos van al final; duplicados comparten número. Desempate por fecha YAML y después ID. |
 | created / modified | Fechas ISO con tres decimales y zona; created tiene prioridad, modified es fallback. Opcionales, no heredables. |
@@ -34,7 +34,7 @@ navigation-ids.json conserva todos los IDs emitidos, incluidos los que no tienen
 npm run --silent navigation:id
 ```
 
-La salida es el nuevo ID reservado. Copiarlo al YAML del documento y guardar ambos archivos en el mismo cambio. El validador rechaza IDs no reservados o duplicados; si dos ramas de Git asignan el mismo ID de forma independiente, resolver la colisión antes de integrar. Unicidad es dentro del proyecto, no entre proyectos ajenos. No hace falta que los IDs sean consecutivos en documentos activos. El formato se debe ampliar deliberadamente al agotar seis dígitos.
+La salida es el nuevo ID reservado. Copiarlo al YAML del documento y guardar ambos archivos en el mismo cambio. El validador rechaza IDs no reservados o duplicados; si dos ramas de Git asignan el mismo ID de forma independiente, resolver la colisión antes de integrar. Unicidad es dentro del proyecto, no entre proyectos ajenos. No hace falta que los IDs sean consecutivos en documentos activos. El nuevo espacio hexadecimal se agota en ffffffffffff; las reservas históricas permanecen intactas. El bloqueo es local al registro, no distribuido entre ramas.
 
 ## Árbol actual
 
@@ -95,3 +95,7 @@ La ausencia de UI descrita arriba corresponde al alcance original de NAV-01. NAV
 ## Evolución NAV-03
 
 La rama añade doc-000010 (Navegación), padre doc-000001 y order 30. La serie doc-000005 cambia su parent a doc-000010; el resto de sus relaciones se conserva. Diez documentos de contenido en rama. Identidad y árbol no cambian por añadir referencias: las citas no crean parentesco. [Contrato de referencias](16-document-references.md).
+
+## NAV-MODEL-01 (experimental, pendiente de CI)
+
+Las nuevas reservas usan 12 caracteres hexadecimales, empezando en `000000000001` y avanzando desde el máximo hexadecimal emitido. Escribir siempre los IDs y referencias hexadecimales entre comillas en YAML para evitar coerción numérica. El registro conserva su versión y todos los IDs previos. No se migran documentos existentes. El almacenamiento plano por colección es el objetivo para altas futuras, no una migración de archivos actuales. La reconciliación y la reserva transaccional entre ramas quedan pendientes.
