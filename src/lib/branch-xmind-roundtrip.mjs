@@ -3,9 +3,11 @@ import {exportArticleXmind,importArticleXmind,readArticleXmindIdentity} from './
 import {mirrorArticle,transitionMirror,assertMirrorTransition} from './leg-approval.mjs';
 import {hashText} from './semantic-core.mjs';
 import {declareXmindFormatVersion} from './xmind-pmd.mjs';
+import {xmindExportTheme,xmindTopicStyle} from './xmind-appearance.mjs';
 
 const directory='src/content/docs/fuentes/legislacion/000_constitucion-1978/';
 const branchId='Constitucion1978.TituloIX';
+const navigation=Object.freeze({engine:'document-navigation',schemaVersion:2,parentId:'Constitucion1978'});
 export const branchPilot=Object.freeze({
  id:branchId,title:'Título IX — Del Tribunal Constitucional',
  documents:Object.freeze(Array.from({length:7},(_,i)=>Object.freeze({
@@ -70,22 +72,25 @@ async function bindings(snapshots){
 }
 export async function exportBranchXmind(core,snapshots){
  assertSnapshots(snapshots);
- const manifest={branchId:branchPilot.id,documents:await bindings(snapshots)};
- const sheets=[{id:crypto.randomUUID(),title:'Índice de la rama',rootTopic:{id:crypto.randomUUID(),title:branchPilot.title,
+ const manifest={branchId:branchPilot.id,navigation,documents:await bindings(snapshots)};
+ const sheets=[{id:crypto.randomUUID(),title:'Índice de la rama',theme:xmindExportTheme(),rootTopic:{id:crypto.randomUUID(),title:branchPilot.title,style:xmindTopicStyle(0,{structural:true,bold:true}),
   structureClass:'org.xmind.ui.map.unbalanced',notes:{plain:{content:prefix+JSON.stringify(manifest)}},
-  children:{attached:branchPilot.documents.map(d=>({id:crypto.randomUUID(),title:d.title}))}}}];
+  children:{attached:[]}}}];
  const entries=new Map();
  for(const s of snapshots){
   const {bytes}=await exportArticleXmind(core,await prepared(s),s.path,s.id);
   const doc=readArchive(core,bytes);
-  sheets.push(doc.sheets[0].raw);
+  const sheet=doc.sheets[0].raw;
+  sheets.push(sheet);
+  sheets[0].rootTopic.children.attached.push({id:crypto.randomUUID(),title:branchPilot.documents.find(d=>d.id===s.id).title,
+   href:'xmind:#'+sheet.rootTopic.id,style:xmindTopicStyle(1)});
   for(const entry of resources(doc)){
    const data=entry.readBytes(),old=entries.get(entry.name);
    if(old&&!sameBytes(old,data))fail('Recursos XMind incompatibles en la rama.');
    entries.set(entry.name,data);
   }
  }
- return {bytes:archive(core,sheets,entries,{creator:{name:'AstroXmind'}}),filename:'Constitucion-Titulo-IX.xmind'};
+ return {bytes:archive(core,sheets,entries,{creator:{name:'AstroXmind'},activeSheetId:sheets[0].id}),filename:'Constitucion-Titulo-IX.xmind'};
 }
 function unpack(core,bytes){
  const doc=readArchive(core,bytes);
@@ -96,6 +101,8 @@ function unpack(core,bytes){
  if(note.length>16000)fail('Índice de rama inválido.');
  let manifest;try{manifest=JSON.parse(note.slice(prefix.length));}catch{fail('Índice de rama inválido.');}
  if(manifest?.branchId!==branchPilot.id||!Array.isArray(manifest.documents)||manifest.documents.length!==branchPilot.documents.length)fail('El XMind pertenece a otra rama.');
+ // Earlier exports predate the explicit engine binding. Their existing branch/document identities remain valid.
+ if(manifest.navigation!==undefined&&Object.entries(navigation).some(([k,v])=>manifest.navigation?.[k]!==v))fail('El XMind pertenece a otro motor de navegación o padre.');
  const entries=resources(doc).map(e=>[e.name,e.readBytes()]);
  const maps=new Map();
  for(const sheet of doc.sheets.filter(s=>s!==indexes[0])){
@@ -125,3 +132,4 @@ export async function planBranchImport(core,bytes,snapshots){
  }
  return {branchId:branchPilot.id,documents};
 }
+

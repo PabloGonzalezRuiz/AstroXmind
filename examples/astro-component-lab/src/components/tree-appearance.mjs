@@ -1,7 +1,7 @@
 import config from '../../../../config/profiles/device-tcl.json';
 const storage='astroxmind:tree-appearance:v1';
 export function normalizeAppearance(value){
- const profile=['contrast','color'].includes(value?.profile)?value.profile:'default';
+ const profile=['default','contrast','color'].includes(value?.profile)?value.profile:'contrast';
  const size=Number(value?.size);
  return {profile,size:Number.isFinite(size)&&size>=14&&size<=28?Math.round(size):18};
 }
@@ -14,6 +14,7 @@ function appearanceStore(doc){
  const paint=()=>{
   root.dataset.axTreeAppearance=state.profile;
   const type=config.typography;
+  root.style.setProperty('--ax-tree-structural-background',config.structuralBackground);
   root.style.setProperty('--ax-tree-size',state.size===18?type.sizeRem+'rem':state.size/16+'rem');
   root.style.setProperty('--ax-tree-line-height',String(type.lineHeight));
   root.style.setProperty('--ax-tree-normal',String(type.normalWeight));
@@ -48,3 +49,4 @@ export function installTreeAppearance(table){
  select.addEventListener('change',update);size.addEventListener('change',update);size.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();update();}});
  frame.insertBefore(bar,frame.querySelector(':scope > .tree-table-scroll'));store.paint();
 }
+

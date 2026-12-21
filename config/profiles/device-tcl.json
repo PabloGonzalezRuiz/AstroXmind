@@ -65,5 +65,7 @@
     "boldWeight": 700,
     "lineHeight": 1.5
   },
+  "structuralBackground": "#536274",
   "overflowDepth": "clamp"
 }
+

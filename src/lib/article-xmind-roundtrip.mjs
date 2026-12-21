@@ -70,12 +70,6 @@ export async function exportArticleXmind(core,source,path,id,styles=new Map()){
  await check(article,body);
  const note={...identity,projectionHash:await hashText(body)};
  root.raw.notes={plain:{content:prefix+JSON.stringify(note)}};
- // Only the editable entry-point copy: topic defaults must not override explicit styles.
- const theme=doc.sheets[0].raw.theme??={};
- for(const category of ['mainTopic','subTopic','level3']){
-  const style=theme[category]??={id:crypto.randomUUID(),properties:{}};
-  (style.properties??={})['fo:text-align']='left';
- }
  const metadata=declareXmindFormatVersion(doc.metadata);
  const bytes=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):
    entry.name==='metadata.json'?core.strToU8(JSON.stringify(metadata)):entry.readBytes()])));
@@ -105,5 +99,6 @@ export async function importArticleXmind(core,bytes,source,path,id,{allowValidat
  if(article.state==='validated'&&!unchanged)invalid('La elaboración está validada y protegida.');
  return {body:unchanged?article.item.body:body,unchanged};
 }
+
 
 

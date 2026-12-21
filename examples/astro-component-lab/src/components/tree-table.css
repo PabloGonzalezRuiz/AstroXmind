@@ -196,7 +196,7 @@ html:has(.tree-table-frame.is-fullscreen) starlight-menu-button { display: none 
 .tree-table-frame.is-fullscreen .tree-toggle-all { display: none; }
 
 /* TT-GRAY-01: structural labels share the original-number neutral palette in study mode. */
-astro-xmind-tree-table[data-tree-profile="study"] { --ax-tree-structural-gray: #536274; }
+astro-xmind-tree-table[data-tree-profile="study"] { --ax-tree-structural-gray: var(--ax-tree-structural-background,#536274); }
 astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]),
 html:is([data-ax-tree-appearance="contrast"],[data-ax-tree-appearance="color"]) astro-xmind-tree-table[data-tree-profile="study"] .xmind-tree-table td:is([data-tree-role="heading"],[data-tree-role="descriptor"],.tree-number-cell[data-tree-number-origin="original"]) { background:var(--ax-tree-structural-gray); color:#fff; }
 
@@ -279,3 +279,4 @@ astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-
   astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .ax-tree-appearance-controls {grid-column:1/-1;grid-row:2;flex-wrap:wrap;}
   astro-xmind-tree-table .tree-table-frame:is(:fullscreen,.is-fullscreen) > .tree-table-scroll {grid-row:3;}
 }
+

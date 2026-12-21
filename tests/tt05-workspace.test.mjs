@@ -277,7 +277,10 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  assert.ok(cell);
  const styled=await exportArticleXmind(core,source,path,id,new Map([[cell.key,{'fo:text-align':'right'}]]));
  const styledNative=core.readNativeXMind(styled.bytes);
- assert.equal(styledNative.sheets[0].topics.find(p=>p.title==='es preciso ser').raw.style.properties['fo:text-align'],'right');
+ const partial=styledNative.sheets[0].topics.find(p=>p.title==='es preciso ser').raw.style.properties;
+ assert.equal(partial['fo:text-align'],'right');
+ assert.equal(partial['fo:color'],'#FFFFFFFF');
+ assert.match(partial['svg:fill'],/^#[0-9A-F]{8}$/);
  const zip=()=>core.zipSync(Object.fromEntries(native.entries.map(e=>[e.name,e.name==='content.json'?core.strToU8(JSON.stringify(native.content)):e.readBytes()])));
  // Remove one editorial group, lifting its children in the same legal order.
  const first=root.children.attached[0].children.attached;
@@ -347,4 +350,5 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  first[0].title='Texto alterado.';
  await assert.rejects(importArticleXmind(core,zip(),source,path,id),/literal/);
 });
+
 

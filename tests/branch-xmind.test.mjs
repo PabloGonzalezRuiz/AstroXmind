@@ -29,6 +29,41 @@ test('RAMA-01–05: seven sheets, unchanged, two changes, stale and identity che
  assert.ok(branchAvailable(index,branchPilot.id));assert.equal(branchAvailable(index,'another'),false);
  const doc=core.readNativeXMind(bytes);assert.equal(doc.sheets.length,8);assert.deepEqual(doc.diagnostics,[]);
  assert.equal(doc.metadata.dataStructureVersion,'3');assert.equal(doc.metadata.layoutEngineVersion,'5');
+ // Every sheet is legible with no DOM, even the navigation-only index.
+ assert.equal(doc.metadata.activeSheetId,doc.sheets[0].id);
+ for(const sheet of doc.sheets){
+  assert.equal(sheet.raw.theme.map.properties['svg:fill'],'#000000');
+  for(const node of sheet.topics){
+   const style=node.raw.style.properties;
+   assert.equal(style['fo:color'],'#FFFFFFFF');
+   assert.match(style['svg:fill'],/^#[0-9A-F]{8}$/);
+   assert.notEqual(style['svg:fill'],'#FFFFFFFF');
+   assert.equal(style['fill-pattern'],'solid');
+  }
+  for(const category of ['mainTopic','subTopic','level3']){
+   assert.equal(sheet.raw.theme[category].properties['fo:text-align'],'left');
+   assert.equal(sheet.raw.theme[category].properties['fo:color'],'#FFFFFFFF');
+  }
+ }
+ const indexRoot=doc.sheets[0].topics[0].raw;
+ for(const [i,link] of indexRoot.children.attached.entries()){
+  assert.equal(link.title,branchPilot.documents[i].title);
+  assert.equal(link.href,'xmind:#'+doc.sheets[i+1].topics[0].id);
+ }
+ const manifest=JSON.parse(indexRoot.notes.plain.content.split('\n')[1]);
+ assert.deepEqual(manifest.navigation,{engine:'document-navigation',schemaVersion:2,parentId:'Constitucion1978'});
+ const indexEdit=alter(core,bytes,doc=>{
+  const root=doc.sheets[0].topics[0].raw;
+  root.title='Índice modificado';root.children.attached=[];
+ });
+ assert.ok((await planBranchImport(core,indexEdit,snapshots)).documents.every(d=>d.unchanged));
+ const rewriteNavigation=(doc,edit)=>{
+  const notes=doc.sheets[0].topics[0].raw.notes.plain;
+  const [prefix,json]=notes.content.split('\n');const manifest=JSON.parse(json);edit(manifest);
+  notes.content=prefix+'\n'+JSON.stringify(manifest);
+ };
+ await assert.rejects(planBranchImport(core,alter(core,bytes,doc=>rewriteNavigation(doc,m=>{m.navigation.engine='other';})),snapshots),/motor de navegación/);
+ assert.ok((await planBranchImport(core,alter(core,bytes,doc=>rewriteNavigation(doc,m=>{delete m.navigation;})),snapshots)).documents.every(d=>d.unchanged));
  const unchanged=await planBranchImport(core,bytes,snapshots);assert.ok(unchanged.documents.every(d=>d.unchanged&&d.next===d.source));
  const result=await planBranchImport(core,edited,snapshots);assert.equal(result.documents.filter(d=>!d.unchanged).length,2);
  for(const d of result.documents){
@@ -137,3 +172,4 @@ test('RAMA-UI rendered pilot entry in the navigation tree',()=>{
   assert.ok(menus[0].querySelector('[data-branch-xmind-upload]'));
  }finally{page.window.close();}
 });
+
