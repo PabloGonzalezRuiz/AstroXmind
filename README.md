@@ -50,3 +50,7 @@ Revisar de forma aislada las pruebas de #5 y #74, la persistencia de #138 y el c
 ## Ampliación del 16 de diciembre
 
 Se incorporan #1 (dependencias), #2 (cuadernos TAI) y #217 (escritor alternativo), comparadas con cbd7aba6. El inventario acumulado conserva 145 revisiones, incluidas las 35 PR abiertas en esa base. La restauración sigue el procedimiento anterior.
+
+## Ampliación del 21 de diciembre · SANEAMIENTO-PR-02
+
+Inventario de 54 ramas y 36 PR abiertas sobre main `cea1a769`. [Auditoría y decisiones](auditoria-2026-12-21.json) · [SHA a retirar](refs-2026-12-21.tsv). Se conservan 42 HEAD exactos (33 PR antiguas y nueve ya integradas); los nueve SHA de squash originales se añaden como padres. La retirada está condicionada a comprobar ascendencia y HEAD vigentes; las propuestas divergentes no quedan certificadas ni integradas. Recuperar cambios selectivamente desde una rama nueva de main, nunca fusionar el archivo. #245, #1, #2 y ramas operativas quedan fuera de la retirada.
