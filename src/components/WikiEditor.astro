@@ -129,14 +129,15 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   });
 </script>
 <style>
+  .editor-workspace[data-semantic-active]{overflow:hidden;}
   .editor-workspace[data-semantic-active] > :is(.workspace-tools,.editor-panels,.workspace-footer){display:none;}
   .editor-workspace[data-semantic-active] > :is(.workspace-head,[data-pat-status],[data-publication-state]){flex:none;}
   [data-semantic-panel]:not([hidden]){display:flex;flex:1 1 0;flex-direction:column;min-height:0;min-width:0;padding:.6rem;overflow:auto;gap:.4rem;box-sizing:border-box;}
   .semantic-heading{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;flex:none;}
   .semantic-heading button{margin-inline-start:auto;}
   [data-semantic-status]{margin:0;flex:none;overflow-wrap:anywhere;}
-  [data-semantic-lab]:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0;gap:.4rem;overflow:auto;}
-  .semantic-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:.6rem;min-height:0;flex:1 1 0;}
+  [data-semantic-lab]:not([hidden]){display:flex;flex-direction:column;flex:1 0 auto;min-height:0;gap:.4rem;overflow:visible;}
+  .semantic-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:.6rem;min-height:22rem;height:22rem;flex:1 0 22rem;grid-template-rows:minmax(0,1fr);}
   .semantic-columns > *{display:flex;flex-direction:column;min-width:0;min-height:0;padding:0;gap:.3rem;overflow:hidden;font-weight:400;}
   .semantic-columns textarea{flex:1 1 0;min-height:0;min-width:0;box-sizing:border-box;resize:none;font-size:.88rem;font-weight:400;}
   [data-semantic-live]{flex:1 1 0;min-height:0;min-width:0;overflow:auto;position:relative;}
@@ -144,7 +145,7 @@ const historyUrl = `https://github.com/PabloGonzalezRuiz/AstroXmind/commits/main
   [data-semantic-lab] > label{padding:0;border:0;}
   [data-semantic-panel]:has([data-semantic-lab]:not([hidden])) > :is(label,button,details){display:none;}
   [data-semantic-panel] [data-semantic-revision]{font-size:.85rem;color:var(--sl-color-gray-2);}
-  @media(max-width:800px){.semantic-columns{grid-template-columns:repeat(3,minmax(230px,1fr));min-height:24rem;overflow:auto;}.semantic-columns > *{min-height:24rem;}}
+  @media(max-width:800px){.semantic-columns{grid-template-columns:repeat(3,minmax(230px,1fr));min-height:24rem;height:24rem;flex-basis:24rem;overflow:auto;}.semantic-columns > *{min-height:24rem;}}
   :global([data-semantic-table-actions]){display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;}
   :global([data-semantic-table-state]){font-size:.85rem;color:var(--sl-color-gray-2);}
   [data-semantic-panel] button,[data-semantic-panel] select {font:inherit;margin:.15rem;}

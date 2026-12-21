@@ -455,6 +455,21 @@ test('VIS-LAYOUT-02 Chromium geometry across widths and profiles',{skip:!process
   assert.equal(await panel.locator('[data-semantic-fidelity]').textContent(),'Literal coincide');
   const boxes=await panel.evaluate(p=>{const b=e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height};};return {panel:b(p),head:b(p.querySelector('.semantic-heading')),columns:[...p.querySelector('.semantic-columns').children].map(b),preview:b(p.querySelector('[data-semantic-live]'))};});
   assert.ok(boxes.columns.every(c=>c.y>=boxes.head.bottom-1&&c.height>200&&c.right<=width+1&&c.bottom<=900+1),JSON.stringify(boxes));assert.ok(boxes.preview.height>200);assert.equal(await panel.locator('[data-semantic-original]').getAttribute('readonly'),'');
+  if(width===1280){
+   // A reduced CSS viewport reproduces a zoomed browser: header/control rows
+   // consume most of the height. The outer panel and the preview must both scroll.
+   await sem.setViewportSize({width,height:570});
+   const geometry=await panel.evaluate(p=>{
+    const live=p.querySelector('[data-semantic-live]'),lab=p.querySelector('[data-semantic-lab]');
+    p.scrollTop=p.scrollHeight;
+    const bottom=p.scrollTop,footer=lab.lastElementChild.getBoundingClientRect(),bounds=p.getBoundingClientRect();
+    live.scrollTop=live.scrollHeight;
+    return {outer:bottom,footer:footer.bottom,bottom:bounds.bottom,previewHeight:live.clientHeight,previewScroll:live.scrollTop,previewMax:live.scrollHeight-live.clientHeight,labOverflow:getComputedStyle(lab).overflowY};
+   });
+   assert.ok(geometry.outer>0&&geometry.footer<=geometry.bottom+2,JSON.stringify(geometry));
+   assert.ok(geometry.previewHeight>=240&&geometry.previewScroll>0&&Math.abs(geometry.previewScroll-geometry.previewMax)<=2,JSON.stringify(geometry));
+   assert.equal(geometry.labOverflow,'visible');
+  }
   await panel.locator('[data-semantic-close]').click();assert.equal(await panel.isVisible(),false);assert.equal(await ws.locator('.editor-panels').isVisible(),true);await ws.locator('[data-editor-close]').click();await ws.waitFor({state:'hidden'});
  }
  console.log('[SEM-VIS-02] exclusive workspace, literal, geometry and restored editor OK');await sem.close();

@@ -253,7 +253,8 @@ test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas 
  const {mirrorArticle,transitionMirror}=await import('../src/lib/leg-approval.mjs');
  const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
  const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0700-articulo-059.mdx';
- const source=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+ // Frozen public pre-edit article; this regression must not constrain the live wiki.
+ const source=readFileSync(new URL('./fixtures/hybrid-edit-art59.mdx',import.meta.url),'utf8');
  const id='Constitucion1978.TituloII.Articulo059';
  const article=mirrorArticle(source,path,id);
  assert.ok(article?.item.record);
