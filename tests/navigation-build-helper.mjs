@@ -9,7 +9,8 @@ export function navigationBuild(t){
  const root=fileURLToPath(new URL('../',import.meta.url));
  const fixture=mkdtempSync(join(tmpdir(),'astroxmind-nav-'));
  t.after(()=>rmSync(fixture,{recursive:true,force:true}));
- for(const name of ['src','scripts','examples','config','docs','semantic','astro.config.mjs','package.json','tsconfig.json','navigation-ids.json']){
+ // El laboratorio semántico importa fixtures de experiments/ durante el build real.
+ for(const name of ['src','scripts','examples','config','docs','semantic','experiments','astro.config.mjs','package.json','tsconfig.json','navigation-ids.json']){
   cpSync(join(root,name),join(fixture,name),{recursive:true,filter:path=>!path.split(/[\\/]/).some(part=>['node_modules','dist','.astro'].includes(part))});
  }
  // Astro necesita resolver los componentes y sus estilos dentro de la misma raíz.

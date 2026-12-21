@@ -96,11 +96,15 @@ La ausencia de UI descrita arriba corresponde al alcance original de NAV-01. NAV
 
 La rama añade doc-000010 (Navegación), padre doc-000001 y order 30. La serie doc-000005 cambia su parent a doc-000010; el resto de sus relaciones se conserva. Diez documentos de contenido en rama. Identidad y árbol no cambian por añadir referencias: las citas no crean parentesco. [Contrato de referencias](16-document-references.md).
 
-## NAV-MODEL-01 (experimental, pendiente de CI)
+## NAV-MODEL-01 (alcance histórico inicial)
+
+La reserva transaccional se amplía en NAV-TRANSACTION-02.
 
 Las nuevas reservas usan 12 caracteres hexadecimales, empezando en `000000000001` y avanzando desde el máximo hexadecimal emitido. Escribir siempre los IDs y referencias hexadecimales entre comillas en YAML para evitar coerción numérica. El registro conserva su versión y todos los IDs previos. No se migran documentos existentes. El almacenamiento plano por colección es el objetivo para altas futuras, no una migración de archivos actuales. La reconciliación y la reserva transaccional entre ramas quedan pendientes.
 
-## NAV-RECONCILE-01 (experimental)
+## NAV-RECONCILE-01 (alcance histórico inicial)
+
+Los pendientes de esta sección describen el punto de partida; consultar NAV-TRANSACTION-02 y NAV-RECONCILE-02 para el estado actual.
 
 `src/lib/navigation/reconcile.mjs` expone `reconcileNavigation(entries, changes, { reservedIds })`. Valida el árbol inicial y el candidato con el mismo buildNavigationIndex. Cada cambio declara id, parent y order; las altas requieren create con title y url, y una identidad reservada. Los cambios se aplican en memoria, admitiendo padres nuevos declarados posteriormente. Devuelve entries, index y operations ordenadas por identidad. No modifica la entrada ni persiste archivos. Las omisiones no implican borrado; los documentos existentes conservan contenido y URL. Rechaza duplicados, altas sobre IDs existentes, IDs desconocidos sin reserva y árboles inválidos. La reserva debe corresponder a altas nuevas, no a IDs históricos retirados; esta comprobación corresponde a la futura transacción. La adaptación XMind, asignación de rutas planas, control de concurrencia y persistencia atómica siguen pendientes. Pruebas sintéticas añadidas, ejecución CI aún no certificada.
 
@@ -159,3 +163,7 @@ node scripts/navigation-xmind.mjs restore SHA_COMPLETO ID [ID…]
 ```
 
 **Límite:** no es una restauración de contenido ni una fusión a tres bandas de celdas/representaciones. La edición XMind heterogénea de contenido existente (#243/#244), remapeo de fragmentos durante traslados entre representaciones y aceptación física Desktop/TCL permanecen en la hoja de ruta. No se ha modificado contenido real.
+
+### Evidencia automatizada del checkpoint de reconciliación
+
+En la rama #245 sincronizada con main saneado (`7a54e47e`): 8 controles rápidos, 315 pruebas unitarias (67 de navegación), Astro check sin errores ni avisos, build de 250 páginas y 368 pruebas renderizadas; comprobación semántica correcta. Compilaciones normal y opt-in verificadas: los asistentes y recuperación histórica solo aparecen con la activación experimental. Las regresiones aisladas `test:references:rebuild` y `test:navigation:ordering` pasan sobre compilaciones Astro reales: renombrado físico del destino conservando ID y enlaces tras reconstrucción con caché persistente, y orden/etiquetas coherentes con el índice. El auxiliar incorpora `experiments/` para reproducir los imports del laboratorio durante el build; no se modifica contenido real (solo copias sintéticas en directorios temporales). Las acciones CI/Wiki vinculadas al SHA de entrega y la aceptación física se registran en PR #245.
