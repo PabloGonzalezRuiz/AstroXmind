@@ -160,7 +160,11 @@ test('TT-WRAP semantic validator allows only safe break tokens',async()=>{
  const {readFile}=await import('node:fs/promises');
  const css=await readFile('examples/astro-component-lab/src/components/tree-table.css','utf8');
  const rule=css.slice(css.indexOf('/* TT-GRAY-01:'));
- assert.match(rule,/--ax-tree-structural-gray: #536274/);
+ const config=JSON.parse(await readFile('config/profiles/device-tcl.json','utf8'));
+ assert.equal(config.structuralBackground,'#536274');
+ assert.ok(rule.includes('--ax-tree-structural-gray: var(--ax-tree-structural-background,'+config.structuralBackground+')'));
+ const appearance=await readFile('examples/astro-component-lab/src/components/tree-appearance.mjs','utf8');
+ assert.match(appearance,/setProperty\('--ax-tree-structural-background',config\.structuralBackground\)/);
  assert.match(rule,/td:is\(\[data-tree-role="heading"\],\[data-tree-role="descriptor"\],\.tree-number-cell\[data-tree-number-origin="original"\]\)/);
  assert.match(rule,/background:var\(--ax-tree-structural-gray\); color:#fff/);
  assert.doesNotMatch(rule,/number-origin="editorial"/);
@@ -285,3 +289,4 @@ test('05-RC1 · ordinal original, herencia, corte y reanudación entre hermanos'
   }
  }
 });
+
