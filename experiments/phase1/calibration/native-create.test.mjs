@@ -7,6 +7,7 @@ import {join} from 'node:path';
 import {parse} from 'node-html-parser';
 import {semanticLabRows} from '../../../src/lib/semantic-lab.mjs';
 import {exportSemanticTreeTable} from '../../../src/lib/semantic-lab-xmind.mjs';
+import {xmindCellStyles} from '../../../src/lib/xmind-appearance.mjs';
 import {treeReadingSegments} from '../../../examples/astro-component-lab/src/components/tree-table-model.ts';
 import {literalMetrics} from './rubric.mjs';
 assert.ok(process.env.XMIND_MD_TS_CHECKOUT&&process.env.AX_CREATOR);
@@ -17,13 +18,14 @@ const cases=JSON.parse(readFileSync(new URL('scope-cases.json',import.meta.url))
 const digest=s=>createHash('sha256').update(s).digest('hex');
 function request(pmd){
  const rows=semanticLabRows(pmd).flat().sort((a,b)=>Number(a.key)-Number(b.key));
+ const styles=xmindCellStyles(rows);
  const cells=rows.map(c=>{
   const html=c.originalLabelHtml??c.labelHtml;
   const title=html.split(/<br\s*\/?>\r?\n?/gi).map(x=>parse(x).text).join('\n');
   return {id:'node-'+c.key,parentId:c.parent===''?null:'node-'+c.parent,title,
    numbering:c.numberingOrigin==='original'?'original-structural':c.numberLabel?'editorial-arabic':'none',
    descriptive:c.role==='descriptor'||!c.readable,
-   ...(/^<(?:strong|b)>[\s\S]*<\/(?:strong|b)>$/.test(html)?{style:{id:'style-'+c.key,properties:{'fo:font-weight':'700'}}}:{})};
+   style:{id:'style-'+c.key,properties:styles.get(c.key)}};
  });
  return {sheetId:'sheet-test',title:'Prueba',pmd,promptVersion:'public-fixture',mapStyle:{id:'map-test',properties:{'svg:fill':'#000000'}},cells};
 }
@@ -67,3 +69,4 @@ test('candidate does not claim verification of caller PMD-to-cell association',(
  assert.equal(d.metadata.pmdSha256,digest(r.pmd));
  assert.equal(d.sheets[0].topics[2].title,'Texto distinto.');
 });
+
