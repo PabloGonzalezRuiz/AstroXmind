@@ -23,7 +23,23 @@ function nativeRoot(core,bytes){
 }
 function project(core,bytes){
  const {doc,sheet,root}=nativeRoot(core,bytes);
- const projected=core.projectNativeEnumerationTreeTable(bytes,sheet.id,root.id);
+ // Desktop writes an explicit disabled counter even on unnumbered cells.
+ // Only this exact inactive representation is equivalent to no extension.
+ // Never suppress an active, ambiguous or unknown numbering configuration.
+ let normalized=false;
+ for(const {raw} of sheet.topics){
+  if(!Array.isArray(raw.extensions))continue;
+  const counters=raw.extensions.filter(e=>e?.provider==='org.xmind.ui.numbering');
+  if(counters.length!==1)continue;
+  const counter=counters[0],content=counter.content;
+  if(content&&typeof content==='object'&&!Array.isArray(content)&&Object.keys(content).length===1&&content.tiered===false){
+   raw.extensions=raw.extensions.filter(e=>e!==counter);
+   if(!raw.extensions.length)delete raw.extensions;
+   normalized=true;
+  }
+ }
+ const projectionBytes=normalized?core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):entry.readBytes()]))):bytes;
+ const projected=core.projectNativeEnumerationTreeTable(projectionBytes,sheet.id,root.id);
  if(projected.topics.length!==sheet.topics.length)invalid('El archivo contiene ramas fuera de la tabla.');
  if(projected.diagnostics.some(d=>d.code!=='ENUM_AMBIGUOUS_PREFIX'||!structuralMarker(projected.topics.find(t=>t.id===d.id)?.title??'')))invalid('Numeración XMind no compatible.');
  const raw=new Map(sheet.topics.map(t=>[t.id,t.raw]));
@@ -88,3 +104,4 @@ export async function importArticleXmind(core,bytes,source,path,id){
  const unchanged=await hashText(body)===binding.projectionHash;
  return {body:unchanged?article.item.body:body,unchanged};
 }
+
