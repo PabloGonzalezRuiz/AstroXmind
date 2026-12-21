@@ -1,0 +1,62 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+import {prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
+import {planDocumentImport} from '../src/lib/navigation/document-import.mjs';
+import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
+import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
+
+const created='2026-12-21T19:00:00.000Z',bytes=text=>new TextEncoder().encode(text);
+const doc=(path,id,parent,order)=>({path:'src/content/docs/'+path+'.md',sha:'a'.repeat(40),source:'---\ntitle: '+id+'\nnavigation:\n  id: '+id+'\n  parent: '+(parent??'null')+'\n  order: '+order+'\n---\n\n'});
+const snapshot={revision:'a'.repeat(40),ledgerSource:serializeNavigationLedger(['Root','A','B','Aurora']),documents:[doc('index','Root',null,0),doc('a','A','Root',1),doc('b','B','A',1),doc('aurora/index','Aurora','Root',20)]};
+const draft=(data,parent='A',position=null)=>({...data,tempId:'@new',parent,position});
+test('original exact incl BOM and CRLF, heading spans, opaque and PDF fallback',async()=>{
+ const raw=bytes('\uFEFF---\r\ntitle: External\r\n---\r\n# T\r\n\r\n## S\r\n\r\n- x\r\n  - y\r\n');
+ const file=await prepareImportFile('test.md',raw);
+ assert.deepEqual(file.headings.map(h=>h.level),[1,2]);assert.equal(file.blocks.at(-1).kind,'treetable');
+ const receipt=await sealImportRecord({...file,created});
+ assert.deepEqual(await recoverImportOriginal(receipt),raw);
+ const opaque=await prepareImportFile('test.docx',new Uint8Array([0,255,1]));
+ assert.equal(opaque.method,'manual');assert.match(opaque.warning,/conversor/);
+ const pdf=await prepareImportFile('test.pdf',bytes('pdf'),{readPdf:async()=>({paginas:['p 1','p 2']})});
+ assert.equal(pdf.method,'pdf-text');assert.deepEqual(pdf.headings.map(h=>h.level),[2,2]);
+ assert.equal((await prepareImportFile('test.pdf',bytes('pdf'),{readPdf:async()=>{throw Error('invalid');}})).method,'manual');
+ assert.equal(splitImportMarkdown('a\n\n- x\n\n| A | B |\n| - | - |\n| 1 | 2 |').blocks.map(b=>b.kind).join(','),'markdown,tree,matrix');
+});
+test('invalid representations, unsafe links, MDX, cycles, protected scope and fragments fail closed',async()=>{
+ const good=await prepareImportFile('a.md',bytes('- X\n  - Y'));
+ const scenarios=[
+  {...good,blocks:[{id:'b1',kind:'matrix',markdown:'- a'}]},
+  {...good,blocks:[{id:'b1',kind:'matrix',markdown:'| A | B |\n| --- | --- |\n| one |'}]},
+  {...good,blocks:[{id:'b1',kind:'markdown',markdown:'[x](javascript:alert%281%29)'}]},
+  {...good,blocks:[{id:'b1',kind:'tree',markdown:'- {alert(1)}'}]},
+  {...good,blocks:[{id:'b1',kind:'markdown',markdown:'[x](doc:@new#ref-missing)'}]},
+  {...good,blocks:[{id:'b1',kind:'treetable',markdown:'- x [id=ref-x]'},{id:'b2',kind:'treetable',markdown:'- y [id=ref-x]'}]}
+ ];
+ for(const item of scenarios)await assert.rejects(planDocumentImport(snapshot,[draft(item)],{created}));
+ await assert.rejects(planDocumentImport(snapshot,[draft(good,'Aurora')],{created}),/protegido/);
+ await assert.rejects(planDocumentImport(snapshot,[draft(good,'@new')],{created}),/ciclo/);
+ await assert.rejects(planDocumentImport(snapshot,[draft(good,'A',10)],{created}),/posición/);
+ assert.equal(snapshot.documents.length,4);
+});
+test('UI: selection, representation correction, review invalidation, one save in sandbox',async()=>{
+ const dom=new JSDOM('<details data-branch-id="A"><button data-doc-import>Importar</button></details>',{url:'https://test.example'});
+ const {window}=dom,{document}=window;let reads=0,saves=0;
+ const until=async predicate=>{for(let i=0;i<100&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate());};
+ try{
+  installDocumentImport(document,{readSnapshot:async(_w,target)=>{reads++;assert.equal(target,'dev/nav-sandbox-test');return snapshot;},
+   saveTransaction:async(_w,target,s,changes,plan)=>{saves++;assert.equal(target,'dev/nav-sandbox-test');assert.equal(s,snapshot);assert.equal(plan.reserved.length,1);assert.equal(changes[0].create.imported.blocks[0].kind,'tree');return {commit:'d'.repeat(40),url:'https://example.test/commit'};}});
+  document.querySelector('[data-doc-import]').click();
+  const dialog=document.querySelector('[data-doc-import-dialog]'),target=dialog.querySelector('input[type=text]'),action=k=>dialog.querySelector('[data-doc-import-action='+k+']'),status=dialog.querySelector('[role=status]'),picker=dialog.querySelector('[data-doc-import-files]');
+  target.value='main';action('load').click();await until(()=>status.textContent.includes('ensayo'));assert.equal(reads,0);
+  target.value='dev/nav-sandbox-test';target.dispatchEvent(new window.Event('input'));action('load').click();await until(()=>!picker.disabled);
+  const input=bytes('- Padre\n  - Hijo');
+  Object.defineProperty(picker,'files',{value:[{name:'a.md',size:input.length,arrayBuffer:async()=>input.buffer}]});
+  picker.dispatchEvent(new window.Event('change'));await until(()=>!!dialog.querySelector('[data-doc-import-block]'));
+  assert.ok(action('save').disabled);action('review').click();await until(()=>!action('save').disabled);
+  dialog.querySelector('[data-kind=tree]').click();assert.ok(action('save').disabled);
+  action('review').click();await until(()=>!action('save').disabled);assert.equal(saves,0);
+  action('save').click();await until(()=>saves===1&&status.textContent.includes('Commit confirmado'));
+  assert.ok(action('save').disabled);
+ }finally{window.close();}
+});

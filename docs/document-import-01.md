@@ -1,0 +1,37 @@
+# DOC-IMPORT-01 · Importación de documentos nuevos (experimental)
+
+Base verificada de #245: `84d428342c3121d2b71dbc3ffad4be708c877a4e`; main `cea1a769642f966ac6a7024cb75333d32d1bdd09`. Complementa #243 y #244, no los cierra: edición de la hoja XMind heterogénea de documentos existentes sigue fuera de este alcance.
+
+## Acceso y recorrido
+
+1. Compilar la wiki experimental con `PUBLIC_AX_NAV_EXPERIMENT=1`. Desde las opciones de cualquier documento seleccionar «Importar documentos nuevos». No aparece en un build normal.
+2. Cargar una rama GitHub **existente** `dev/nav-sandbox-*`. Se usa la conexión GitHub ya configurada. La selección de destino se reconstruye desde el inventario de esa revisión, no desde el árbol publicado. No enviar documentos privados a GitHub.
+3. Elegir uno o varios archivos (600 KiB por original, 4 MiB por lote, 25 altas contando ramas, máximo 100 bloques y 120 000 caracteres derivados por documento). Crear ramas vacías, elegir padre y posición antes de un hermano o al final, incluidos padres provisionales del lote. La vista lista encabezados detectados e indentación; no convierte encabezados en documentos sin decisión editorial.
+4. Cada bloque propone tipo según el AST Markdown/GFM: texto, lista simple (árbol), lista anidada compatible (TreeTable), tabla rectangular (matriz GFM). Los iconos son los de Eco. Cambiar tipo, texto o posición, añadir, quitar y reordenar bloques. Para texto simple puede proponerse una lista con el traductor local `AI.SEM` ya existente; si no es compatible, se mantiene el original. No se usa un prompt externo ni se modifica SEM-PROMPT-05 / JSON-05.
+5. Revisar altas, IDs reservados, posición, cambios de orden necesarios y representación renderizada; comparar con la extracción inicial. El TreeTable se representa con el renderizador y catálogo existentes y se guarda como MDX con identidad de intercambio `documentId:bN`. Árbol = lista Markdown dentro de contenedor Eco; matriz = tabla GFM de filas/columnas explícitas (no se afirma reversibilidad con Matrix nativa). No se transforma automáticamente una tabla en árbol.
+6. Cualquier edición invalida la revisión. Guardar exige la misma revisión de Git y el mismo plan determinista. No se guarda ni publica en main. No hay eliminación ni sustitución implícita de documentos. Fuentes y Aurora excluidas como destinos (incluyendo renumeración de hermanos protegidos).
+
+## Formatos
+
+- MD/Markdown UTF-8: AST real; conserva BOM, YAML y bytes en el original; no importa identidad ajena. TXT UTF-8: texto literal escapado. PDF: extracción local con el lector existente, no OCR; requiere revisión de distribución y páginas sin texto.
+- XMind de una hoja TreeTable: proyección PMD con el núcleo fijado y conversor compartido. Se conserva archivo nativo exacto, incluidos recursos, no se afirma equivalencia visual del derivado.
+- DOCX, imágenes, XMind no compatible y demás formatos sin conversor general certificado: originales opacos con transcripción editable opcional y advertencia visible. No ejecutar MDX externo, código, HTML, cargar recursos remotos ni inferir estructura no comprobada.
+- La modificación de bloque es explícita. Si su estructura no encaja en el destino se rechaza; no se aplana ni se persiste un resultado ambiguo.
+
+## Identidad, integridad, trazabilidad
+
+El plan usa `planNavigationTransaction` y `planDocumentTransaction`, el registro hexadecimal único y `saveDocumentTransaction` / `commitGitFiles`. No hay segundo asignador, almacenamiento local divergente ni transporte nuevo. Fechas ISO explícitas de alta, ID y ruta no repetidos, padre y orden; no se modifican cuerpos existentes. El plan mantiene órdenes existentes si hay hueco y presenta renumeraciones si resulta imprescindible. Un lote es una única transacción Git con verificación de blobs y avance no forzado del ref.
+
+Cada documento importado incorpora en comentario YAML la ruta `imports/documents/<id>.json` y SHA-256. Recibo v1: bytes originales en Base64, nombre, tamaño, SHA-256, método, avisos, fecha, revisión base, documento, aliases del lote y bloques ordenados con identidad estable local, tipo, Markdown revisado y hash. El archivo queda fuera de las colecciones Astro; no se incorpora al sitio generado. Los originales se recuperan sin sobrescribir archivos:
+
+```sh
+node scripts/document-import-original.mjs imports/documents/000000000001.json original.md
+```
+
+Antes de persistir, recalcular huellas de original y bloques, verificar instantánea completa y colisiones con recibos previos. La integridad posterior se apoya en Git e historial; la identidad de un documento nuevo no sustituye la original del archivo externo. El formato de recibo registra la elaboración inicial, no es un segundo editor de contenido. Las referencias Markdown `doc:ID` y `doc:@alias` se resuelven tras reservar todos los IDs, aunque haya referencias hacia delante o recíprocas. Fragmentos `#ref-...` se admiten para destinos TreeTable explícitos comprobables con el modelo compartido; otros fragmentos no certificados y enlaces relativos se rechazan. El build sigue validando los destinos renderizados.
+
+## Pruebas y aceptación
+
+Fixtures sin documentos reales: lote con rama provisional y orden entre hermanos, dos documentos con referencias cruzadas y fragmentos, múltiples representaciones, bytes originales y huellas, cambio de tipo y rechazo de MDX/URLs inválidas, protección de ámbitos, ausencia de mutaciones previas, conflicto de revisión, un único avance no forzado en Git simulado y UI con revisión invalidada por edición. Proyección XMind sintetizada y fallback opaco. `npm run test:navigation` y `npm run build` las incluyen. No llamar a proveedores de pago, publicar ni fusionar.
+
+Pendiente de aceptación física: verificar el diálogo con token en una rama de ensayo exclusivamente sintética, descarga/recuperación del original y aspecto de representaciones en Windows y TCL. Pendiente funcional no físico de #243/#244: importar/exportar nativamente una hoja XMind que mezcle bloques de documentos existentes, edición por identidad de bloque/celda, matriz nativa reversible, conversores generales DOCX/OCR, división automática en documentos por encabezados y otros fragmentos. No declararlos implementados.

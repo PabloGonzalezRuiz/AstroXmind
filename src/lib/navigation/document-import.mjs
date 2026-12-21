@@ -1,0 +1,56 @@
+import {documentSnapshot,planDocumentTransaction} from './document-transaction.mjs';
+import {maxImportDocuments,sealImportRecord} from './document-import-format.mjs';
+
+// Each position is an insertion index in the destination's current visible
+// children plus previous insertions in this batch. The final candidate is
+// reviewed, not written. New branches may be selected before IDs exist.
+export async function planDocumentImport(snapshot,items,{created}={}){
+ const base=documentSnapshot(snapshot);
+ if(!Array.isArray(items)||!items.length||items.length>maxImportDocuments)throw Error('Importación: selecciona entre 1 y '+maxImportDocuments+' documentos o ramas.');
+ if(items.reduce((sum,item)=>sum+(item.original?.bytes??0),0)>4*1024*1024)throw Error('Importación: máximo de 4 MiB de originales por lote.');
+ const aliases=new Set(),groups=new Map(),changes=[];
+ for(const item of items){
+  if(!/^@[A-Za-z0-9_-]+$/.test(item.tempId)||aliases.has(item.tempId))throw Error('Importación: alias inválido o duplicado.');
+  aliases.add(item.tempId);
+ }
+ for(const item of items){
+  if(!base.index.nodes[item.parent]&&!aliases.has(item.parent))throw Error('Importación: destino no disponible.');
+  if(base.entries.some(e=>e.draft&&e.navigation.parent===item.parent))throw Error('Importación: destino con borradores; orden no verificable.');
+  if(!groups.has(item.parent))groups.set(item.parent,[...(base.index.nodes[item.parent]?.children??[])]);
+  const children=groups.get(item.parent);
+  const position=item.position===null?children.length:item.position;
+  if(!Number.isSafeInteger(position)||position<0||position>children.length)throw Error('Importación: posición fuera del destino.');
+  children.splice(position,0,item.tempId);
+  const imported=item.original?await sealImportRecord({original:item.original,method:item.method,blocks:item.blocks,warning:item.warning,created}):null;
+  changes.push({tempId:item.tempId,parent:item.parent,order:0,create:{title:item.title,created,...(imported?{imported}:{})}});
+ }
+ const byAlias=new Map(changes.map(c=>[c.tempId,c]));
+ for(const [parent,children] of groups){
+  // If all former sibling ranks are strictly increasing and there is room,
+  // keep their order metadata. Otherwise the review lists renumbering.
+  let previous=-1,canKeep=true;
+  const planned=new Map();
+  for(let i=0;i<children.length;i++){
+   const id=children[i],old=base.index.nodes[id];
+   if(old){if(old.order===null||old.order<=previous){canKeep=false;break;}previous=old.order;continue;}
+   const next=children.slice(i+1).map(k=>base.index.nodes[k]).find(Boolean);
+   const order=previous+1;
+   if(next&&(next.order===null||order>=next.order)){canKeep=false;break;}
+   if(!Number.isSafeInteger(order)){canKeep=false;break;}
+   previous=order;planned.set(id,order);
+  }
+  children.forEach((id,i)=>{
+   const old=base.index.nodes[id];
+   if(old){if(!canKeep&&old.order!==(i+1)*10)changes.push({id,parent,order:(i+1)*10});}
+   else byAlias.get(id).order=canKeep?planned.get(id):(i+1)*10;
+  });
+ }
+ // Imported material is always new editorial content. Existing authorities
+ // and Aurora are never valid destinations, including for empty branches.
+ const plan=planDocumentTransaction(snapshot,changes);
+ for(const c of changes){
+  const node=plan.index.nodes[c.id??plan.aliases[c.tempId]];
+  if([node.id,...node.ancestors].some(id=>/(?:^|\/)(?:aurora|fuentes)(?:\/|$)/i.test(plan.index.nodes[id].url)))throw Error('Importación: destino protegido (fuentes/Aurora).');
+ }
+ return {changes,plan};
+}

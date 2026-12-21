@@ -161,3 +161,31 @@ test('atomic transport rejects unsafe duplicate paths before network writes',asy
  await assert.rejects(commitGitFiles(win,mock.request,{commit:revision,tree},[{path:'x',markdown:'a'},{path:'x',markdown:'b'}],{target:'dev/test',message:'test'}),/duplicado/);
  assert.equal(mock.calls.length,0);
 });
+
+test('DOC-IMPORT-01: batch source evidence, aliases, placements, Git atomicity and rejection of altered receipts',async()=>{
+ const {prepareImportFile,recoverImportOriginal}=await import('../src/lib/navigation/document-import-format.mjs');
+ const {planDocumentImport}=await import('../src/lib/navigation/document-import.mjs');
+ const date='2026-12-21T19:00:00.000Z',snapshot=fixture();
+ const input=new TextEncoder().encode('# Tema\n\n- Raíz [id=ref-raiz]\n  - Nodo\n\n| A | B |\n| --- | --- |\n| x | y |\n\n[Otro](doc:@dos)\n');
+ const one=await prepareImportFile('uno.md',input),two=await prepareImportFile('dos.md',new TextEncoder().encode('[Primero](doc:@uno#ref-raiz)'));
+ const items=[{...one,tempId:'@uno',parent:'@rama',position:null},{...two,tempId:'@dos',parent:'@rama',position:null},{tempId:'@rama',title:'Rama sintética',parent:'Root',position:1}];
+ const {changes,plan}=await planDocumentImport(snapshot,items,{created:date});
+ const [id1,id2,parent]=plan.reserved;
+ assert.deepEqual(plan.index.nodes.Root.children,['A',parent,'C']);
+ assert.deepEqual(plan.index.nodes[parent].children,[id1,id2]);
+ const source=plan.files.find(f=>f.id===id1).markdown;
+ assert.match(source,/<TreeTable>/);assert.match(source,/data-eco-representation="matrix"/);assert.match(source,new RegExp('doc:'+id2));assert.match(source,new RegExp('ax-xmind-table:'+id1+':b2'));
+ assert.match(plan.files.find(f=>f.id===id2).markdown,new RegExp('doc:'+id1+'#ref-raiz'));
+ const record=JSON.parse(plan.files.find(f=>f.path==='imports/documents/'+id1+'.json').markdown);
+ assert.deepEqual(await recoverImportOriginal(record),input);assert.equal(record.documentId,id1);assert.equal(record.baseRevision,snapshot.revision);
+ assert.equal(splitDocumentSource(source).data.navigation.created,date);
+ assert.equal(plan.files.length,6);
+ const mock=mockGit(snapshot),read=await readDocumentSnapshot(win,'dev/test',{request:mock.request});
+ const bad=structuredClone(changes);bad[0].create.imported.original.sha256='f'.repeat(64);
+ await assert.rejects(saveDocumentTransaction(win,'dev/test',read,bad,plan,{request:mock.request}),/huella/);
+ assert.ok(mock.calls.every(c=>c.method==='GET'));
+ const result=await saveDocumentTransaction(win,'dev/test',read,changes,plan,{request:mock.request});
+ assert.equal(result.count,6);assert.equal(mock.patches,1);assert.equal(mock.written.size,6);
+ await assert.rejects(saveDocumentTransaction(win,'dev/test',read,changes,plan,{request:mock.request}));
+ assert.equal(mock.patches,1);
+});

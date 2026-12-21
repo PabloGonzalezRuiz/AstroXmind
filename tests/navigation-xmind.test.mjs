@@ -78,3 +78,16 @@ test('experimental UI: explicit sandbox only, review before one commit, no main 
   assert.equal(save.hidden,true);
  }finally{window.close();}
 });
+
+test('DOC-IMPORT-01: native TreeTable uses shared PMD projection; unsupported map is retained opaque',async()=>{
+ const {prepareImportFile,recoverImportOriginal,sealImportRecord}=await import('../src/lib/navigation/document-import-format.mjs');
+ const {createSemanticArchive}=await import('../src/lib/xmind-pmd.mjs');
+ const archive=createSemanticArchive(core,'- Tema\n  - Hijo','Tema',null,new Map(),null,{formatVersion:'DL'}).archive;
+ const loaded=await prepareImportFile('map.xmind',archive,{loadCore:async()=>core});
+ assert.equal(loaded.method,'xmind-treetable');assert.equal(loaded.blocks[0].kind,'treetable');
+ assert.match(loaded.blocks[0].markdown,/Hijo/);
+ assert.deepEqual(await recoverImportOriginal(await sealImportRecord({...loaded,created:'2026-12-21T19:00:00.000Z'})),archive);
+ const navigation=exportNavigationXmind(core,snapshot,'Root').bytes;
+ const opaque=await prepareImportFile('nav.xmind',navigation,{loadCore:async()=>core});
+ assert.equal(opaque.method,'manual');assert.match(opaque.warning,/sin proyección/);
+});

@@ -5,6 +5,7 @@ import type { NavigationIndex } from '../../lib/navigation/types';
 interface Props { index: NavigationIndex; id: string; currentId: string; }
 const { index, id, currentId } = Astro.props;
 const node = index.nodes[id];
+const available = branchAvailable(index,id);
 // Las fuentes extensas no saturan el árbol de otras secciones de la wiki.
 // Al abrir Fuentes, se despliega su jerarquía íntegra.
 const current = index.nodes[currentId];
@@ -13,18 +14,23 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
 ---
 <li>
   <a href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a>
-  {branchAvailable(index,id) && <details data-branch-xmind-menu data-branch-id={id} data-settings-url={import.meta.env.BASE_URL.replace(/\/$/,'')+'/configuracion/'}>
+  {(available || import.meta.env.PUBLIC_AX_NAV_EXPERIMENT === '1') && <details data-branch-xmind-menu={available ? "" : undefined} data-doc-import-menu data-branch-id={id} data-settings-url={import.meta.env.BASE_URL.replace(/\/$/,'')+'/configuracion/'}>
     <summary aria-label="Opciones XMind de rama">⋯ Opciones de rama</summary>
-    <button type="button" data-branch-xmind-download>Descargar rama XMind</button>
-    <button type="button" data-branch-xmind-upload>Importar rama XMind</button>
-    {import.meta.env.PUBLIC_AX_NAV_EXPERIMENT === '1' && <button type="button" data-nav-xmind-experiment>Editar jerarquía XMind (experimental)</button>}
+    {available && <>
+      <button type="button" data-branch-xmind-download>Descargar rama XMind</button>
+      <button type="button" data-branch-xmind-upload>Importar rama XMind</button>
+    </>}
+    {import.meta.env.PUBLIC_AX_NAV_EXPERIMENT === '1' && <>
+      <button type="button" data-doc-import>Importar documentos nuevos</button>
+      {available && <button type="button" data-nav-xmind-experiment>Editar jerarquía XMind (experimental)</button>}
+    </>}
   </details>}
   {showChildren && node.children.length > 0 && <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>}
 </li>
 <style>
-  [data-branch-xmind-menu] { margin-inline-start:.5rem; }
-  [data-branch-xmind-menu] summary { cursor:pointer; font-size:.8rem; }
-  [data-branch-xmind-menu] button { display:block; width:100%; text-align:start; padding:.35rem; margin:.2rem 0; border:1px solid var(--sl-color-gray-4); border-radius:.3rem; background:var(--sl-color-bg); color:inherit; cursor:pointer; }
+  :is([data-branch-xmind-menu],[data-doc-import-menu]) { margin-inline-start:.5rem; }
+  :is([data-branch-xmind-menu],[data-doc-import-menu]) summary { cursor:pointer; font-size:.8rem; }
+  :is([data-branch-xmind-menu],[data-doc-import-menu]) button { display:block; width:100%; text-align:start; padding:.35rem; margin:.2rem 0; border:1px solid var(--sl-color-gray-4); border-radius:.3rem; background:var(--sl-color-bg); color:inherit; cursor:pointer; }
   li { list-style: none; margin-block: .25rem; }
   ul { padding-inline-start: .5rem; margin-inline-start: .1rem; border-inline-start: 1px solid var(--sl-color-hairline); }
   a { display: block; padding: .3rem .5rem; border-radius: .25rem; text-decoration: none; color: var(--sl-color-gray-2); word-break: normal; overflow-wrap: break-word; hyphens: none; }
