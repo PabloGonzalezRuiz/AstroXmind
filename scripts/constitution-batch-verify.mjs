@@ -16,7 +16,7 @@ const digest=s=>createHash('sha256').update(s).digest('hex');
 const norm=s=>s.trim().replace(/\s+/gu,' ');
 const schema=JSON.parse(read('experiments/json05/documents/03-Esquema.txt','utf8').split('\n').slice(1).join('\n'));
 const valid=new Ajv({strict:true}).compile(schema);
-const flatten=ns=>ns.flatMap(n=>[...(n.tipo==='descriptor'?[]:[n.texto]),...flatten(n.hijos)]).join(' ');
+const flatten=ns=>ns.flatMap(n=>[...(n.tipo==='descriptor'?[]:[n.texto]),...flatten(n.hijos)]);
 const plan=JSON.parse(read('experiments/json05/constitution-batch-reservation.json','utf8'));
 assert.equal(manifest.status,'completed');
 assert.equal(manifest.promptHash,digest(read('experiments/json05/semantic-json-unified-02.txt','utf8')));
@@ -34,7 +34,7 @@ for(const item of manifest.articles){
  assert.equal(digest(a.text),item.sourceHash);
  assert.equal(renderLab(a.item.body,a.text,a.title).faithful,false,'prior table already faithful '+n);
  assert(valid(raw),'raw schema '+n);
- assert.equal(norm(flatten(raw.nodos)),norm(a.text),'raw literal mismatch '+n);
+ assert.equal(norm(flatten(raw.nodos).join(' ')),norm(a.text),'raw literal mismatch '+n);
  if(reviewed){assert(change&&valid(reviewed),'review schema '+n);repaired++;}
  const value=reviewed??raw;
  assertNoIsolatedFunctionWords(value);
