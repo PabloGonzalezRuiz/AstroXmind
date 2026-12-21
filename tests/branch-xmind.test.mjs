@@ -25,7 +25,7 @@ async function testMap(core){
 }
 test('RAMA-01–05: seven sheets, unchanged, two changes, stale and identity checks',async()=>{
  const core=await getCore(),{bytes,edited}=await testMap(core);
- const index={nodes:{[branchPilot.id]:{children:branchPilot.documents.map(d=>d.id)},...Object.fromEntries(branchPilot.documents.map(d=>[d.id,{children:[]}]))}};
+ const index={schemaVersion:2,traversal:[branchPilot.id,...branchPilot.documents.map(d=>d.id)],nodes:{[branchPilot.id]:{id:branchPilot.id,sourcePath:'src/content/docs/title-ix.mdx',children:branchPilot.documents.map(d=>d.id),ancestors:[]},...Object.fromEntries(branchPilot.documents.map(d=>[d.id,{id:d.id,sourcePath:d.path,children:[],ancestors:[branchPilot.id]}]))}};
  assert.ok(branchAvailable(index,branchPilot.id));assert.equal(branchAvailable(index,'another'),false);
  const doc=core.readNativeXMind(bytes);assert.equal(doc.sheets.length,8);assert.deepEqual(doc.diagnostics,[]);
  assert.equal(doc.metadata.dataStructureVersion,'3');assert.equal(doc.metadata.layoutEngineVersion,'5');
@@ -160,16 +160,81 @@ test('RAMA-UI: sidebar upload, review, explicit commit only',async()=>{
  }finally{dom.window.close();}
 });
 
-test('RAMA-UI rendered pilot entry in the navigation tree',()=>{
+test('XMIND-UNIVERSAL-01 rendered every branch in the navigation tree',()=>{
  const page=new JSDOM(readFileSync(new URL('../dist/fuentes/legislacion/000_constitucion-1978/1820-titulo-ix-del-tribunal-constitucional/index.html',import.meta.url),'utf8'));
  try{
   const sidebar=page.window.document.querySelector('[data-sync-sidebar]');
   assert.ok(sidebar);
   const menus=sidebar.querySelectorAll('[data-branch-xmind-menu]');
-  assert.equal(menus.length,1);
-  assert.match(menus[0].closest('li').querySelector('a').textContent,/Tribunal Constitucional/i);
-  assert.ok(menus[0].querySelector('[data-branch-xmind-download]'));
-  assert.ok(menus[0].querySelector('[data-branch-xmind-upload]'));
+  const index=JSON.parse(sidebar.dataset.xmindNavigation);
+  const ids=[...menus].map(m=>m.dataset.branchId);
+  assert.ok(ids.includes(branchPilot.id));
+  assert.ok(ids.includes('Constitucion1978'));
+  assert.ok(menus.length>10);
+  for(const menu of menus){
+   assert.ok(index.nodes[menu.dataset.branchId].children.length);
+   assert.ok(menu.querySelector('[data-branch-xmind-download]'));
+   assert.ok(menu.querySelector('[data-branch-xmind-upload]'));
+  }
  }finally{page.window.close();}
 });
 
+
+
+test('XMIND-UNIVERSAL-01: nested branches, two tables in one document, index-only parent, identities and edits',async()=>{
+ const {buildNavigationIndex}=await import('../src/lib/navigation/index.mjs');
+ const {branchDefinition}=await import('../src/lib/branch-xmind-roundtrip.mjs');
+ const {documentTables,exportTableXmind,planTableImport}=await import('../src/lib/table-xmind-roundtrip.mjs');
+ const core=await getCore();
+ const entries=[
+  {id:'Root',parent:null,title:'Root'},
+  {id:'Root.Title',parent:'Root',title:'Title'},
+  {id:'Root.Title.Child',parent:'Root.Title',title:'Child'},
+  {id:'Root.Other',parent:'Root',title:'Other'}
+ ].map((n,i)=>({title:n.title,source:n.id+'.mdx',url:'/'+i+'/',navigation:{id:n.id,parent:n.parent,order:i}}));
+ const index=buildNavigationIndex(entries),definition=branchDefinition(index,'Root.Title');
+ assert.ok(branchAvailable(index,'Root'));assert.ok(branchAvailable(index,'Root.Title'));assert.equal(branchAvailable(index,'Root.Other'),false);
+ const first='<TreeTable numbering="siblings">\n\n- Primero\n  - Segundo\n\n</TreeTable>';
+ const second='<TreeTable numbering="siblings">\n\n- Otro\n\n</TreeTable>';
+ const snaps=definition.documents.map((d,i)=>({...d,sha:String(i+1).repeat(40),source:'---\ntitle: '+d.title+'\nnavigation:\n  id: '+d.id+'\n  parent: '+d.parent+'\n---\n\n'+(i?'Antes\n\n'+first+'\n\nTexto intermedio\n\n'+second+'\n\nDespués\n':'Índice sin tablas\n')}));
+ const {bytes,tableCount}=await exportBranchXmind(core,snaps,definition);
+ assert.equal(tableCount,2);
+ const native=core.readNativeXMind(bytes);assert.equal(native.sheets.length,3);
+ assert.equal(native.sheets[0].topics.filter(t=>t.raw.href).length,2);
+ assert.ok((await planBranchImport(core,bytes,snaps,definition)).documents.every(d=>d.unchanged));
+ const changed=alter(core,bytes,doc=>{
+  doc.sheets[1].topics[1].raw.title='Primero corregido';
+  doc.sheets[2].topics[1].raw.title='Otro corregido';
+  doc.sheets[1].topics[1].raw.children.attached.push({id:'new-topic',title:'Nuevo'});
+ });
+ const result=await planBranchImport(core,changed,snaps,definition);
+ assert.equal(result.documents[0].next,snaps[0].source);
+ const modified=result.documents[1].next;
+ for(const text of ['Primero corregido','Otro corregido','Nuevo','Texto intermedio','Antes','Después'])assert.ok(modified.includes(text));
+ assert.deepEqual(documentTables(modified,snaps[1].path,snaps[1].id).map(t=>t.tableId),documentTables(snaps[1].source,snaps[1].path,snaps[1].id).map(t=>t.tableId));
+ await assert.rejects(planBranchImport(core,bytes,[snaps[0],{...snaps[1],source:snaps[1].source+'\n'}],definition),/revisiones anteriores/);
+ await assert.rejects(planBranchImport(core,alter(core,bytes,doc=>doc.content.pop()),snaps,definition),/Faltan hojas/);
+ const ts=documentTables(snaps[1].source,snaps[1].path,snaps[1].id);
+ const single=await exportTableXmind(core,snaps[1].source,snaps[1].path,snaps[1].id,ts[0].tableId);
+ await assert.rejects(planTableImport(core,single.bytes,snaps[1].source,snaps[1].path,snaps[1].id,ts[1].tableId),/otra tabla/);
+ assert.equal((await planTableImport(core,single.bytes,snaps[1].source,snaps[1].path,snaps[1].id,ts[0].tableId)).next,snaps[1].source);
+});
+
+test('XMIND-UNIVERSAL-01: independent published entry controls for two canonical tables',async()=>{
+ const {installSemanticEditor}=await import('../src/lib/semantic-editor.mjs');
+ const core=await getCore();
+ const source='---\ntitle: Dos tablas\nnavigation:\n  id: Root.Child\n  parent: Root\n---\n\n<TreeTable>\n\n- Primera\n\n</TreeTable>\n\n<TreeTable>\n\n- Segunda\n\n</TreeTable>\n';
+ const dom=new JSDOM('<eco-markdown-reader><div class="sl-markdown-content">'+
+  '<astro-xmind-tree-table><div class="tree-table-frame"></div></astro-xmind-tree-table>'.repeat(2)+
+  '<div data-frame-ejemplo><astro-xmind-tree-table><div class="tree-table-frame"></div></astro-xmind-tree-table></div></div></eco-markdown-reader>'+
+  '<div data-root><textarea></textarea><div data-preview></div><section data-semantic-panel hidden><span data-semantic-status></span><select data-semantic-review><option>draft</option></select><span data-semantic-revision></span><pre data-semantic-comparison></pre><div data-semantic-lab><textarea data-semantic-original></textarea><textarea data-semantic-pmd></textarea><div data-semantic-live></div><span data-semantic-fidelity></span></div>'+
+  ['save-pmd','close','apply','copy','generate','mark','restore'].map(s=>'<button data-semantic-'+s+'></button>').join('')+'</section></div>');
+ try{
+  const {window}=dom,doc=window.document,editor=doc.querySelector('[data-root]'),input=editor.querySelector('textarea');
+  editor.dataset.documentId='Root.Child';editor.dataset.sourcePath='src/content/docs/child.mdx';input.defaultValue=source;
+  installSemanticEditor(editor,input,editor.querySelector('[data-preview]'),{apply(){throw Error('No save expected');}},{loadCore:async()=>core});
+  assert.equal(doc.querySelectorAll('[data-semantic-xmind-download]').length,2);
+  assert.equal(doc.querySelectorAll('[data-semantic-xmind-upload]').length,2);
+  assert.equal(doc.querySelector('[data-frame-ejemplo] [data-semantic-xmind-upload]'),null);
+ }finally{dom.window.close();}
+});

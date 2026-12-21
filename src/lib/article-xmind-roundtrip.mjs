@@ -1,7 +1,8 @@
+import {parseDocument} from 'yaml';
 import {createSemanticArchive,declareXmindFormatVersion} from './xmind-pmd.mjs';
 import {structuralMarker} from './xmind-cells.mjs';
 import {hashText} from './semantic-core.mjs';
-import {mirrorArticle} from './leg-approval.mjs';
+import {mirrorArticle,transitionMirror} from './leg-approval.mjs';
 import {inspectProposal} from './semantic-batch-review.mjs';
 
 const prefix='AstroXmind:article-roundtrip:1\n';
@@ -68,7 +69,8 @@ export async function exportArticleXmind(core,source,path,id,styles=new Map()){
  const {archive}=createSemanticArchive(core,article.item.body,article.title,article.item.record.agentVersion,styles,identity.bodyHash);
  const {doc,root,body}=project(core,archive);
  await check(article,body);
- const note={...identity,projectionHash:await hashText(body)};
+ const nav=parseDocument(source.match(/^---\n([\s\S]*?)\n---(?:\n|$)/)?.[1]??'').toJS()?.navigation;
+ const note={...identity,navigation:{engine:'document-navigation',schemaVersion:2,parentId:nav?.parent??null},projectionHash:await hashText(body)};
  root.raw.notes={plain:{content:prefix+JSON.stringify(note)}};
  const metadata=declareXmindFormatVersion(doc.metadata);
  const bytes=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):
@@ -94,6 +96,10 @@ export async function importArticleXmind(core,bytes,source,path,id,{allowValidat
  const {root,body}=project(core,bytes);
  const binding=readBinding(root);
  if(Object.entries(identity).some(([k,v])=>binding[k]!==v))invalid('El archivo pertenece a otro artículo o a una revisión anterior. Descarga una copia nueva.');
+ if(binding.navigation!==undefined){
+  const nav=parseDocument(source.match(/^---\n([\s\S]*?)\n---(?:\n|$)/)?.[1]??'').toJS()?.navigation;
+  if(binding.navigation?.engine!=='document-navigation'||binding.navigation?.schemaVersion!==2||binding.navigation?.parentId!==(nav?.parent??null))invalid('El XMind pertenece a otro motor de navegación o padre.');
+ }
  await check(article,body);
  const unchanged=await hashText(body)===binding.projectionHash;
  if(article.state==='validated'&&!unchanged)invalid('La elaboración está validada y protegida.');
@@ -102,3 +108,15 @@ export async function importArticleXmind(core,bytes,source,path,id,{allowValidat
 
 
 
+
+
+export async function prepareArticleExchange(s){
+ const a=mirrorArticle(s.source,s.path,s.id);
+ if(!a)invalid('No hay elaboración verificable en '+s.id);
+ if(a.item.record&&a.item.body.startsWith('- **'+a.title+' — '))return s.source;
+ if(a.state==='validated')invalid('La elaboración validada no tiene un formato de intercambio compatible.');
+ const lines=a.item.body.split('\n'),m=lines[1]?.match(/^  - \*\*(.+)\*\* \[role=descriptor; readable=false; numbering=none\]$/);
+ if(lines[0]!=='- **'+a.title+'** [role=heading; readable=true; numbering=none]'||!m||lines.length<3||!lines[2].startsWith('- '))invalid('Cabecera antigua no compatible: '+a.title);
+ const body=['- **'+a.title+' — '+m[1]+'** [role=heading; readable=true; numbering=none]',...lines.slice(2).map(l=>'  '+l)].join('\n');
+ return transitionMirror(s.source,{path:s.path,id:s.id,state:'draft',body,expectedSource:s.source,date:'1970-01-01T00:00:00.000Z'});
+}

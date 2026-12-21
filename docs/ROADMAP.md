@@ -30,3 +30,10 @@ Auditoría del 16-12-2026: #194–195 (8 commits exclusivos, 128 de retraso, 4 a
 ## Aplazado
 
 Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendientes. La [propuesta de fases 2–6](https://github.com/PabloGonzalezRuiz/AstroXmind/blob/9b3799a6d791480aaa029708b102193c12111e2d/docs/ROADMAP.md) se conserva como histórico.
+
+
+### XMIND-UNIVERSAL-01 · Generalización de RAMA-01–06
+
+[Contrato de intercambio documental](44-tree-table-roundtrip.md#xmind-universal-01--intercambio-documental-21-12-2026): ramas anidadas, puntos de entrada por tabla, documentos con varias tablas y actualización atómica de tablas existentes. Mantener el índice como control de identidad y el BOE inalterado. Validación automática y aceptación física separadas.
+
+**Siguiente: XMIND-RAMA-CREACION-01.** Diseñar la edición del árbol de navegación desde XMind, creación de nuevos documentos/hojas e inserción ordenada entre hermanos. Probar primero en datos sintéticos, con reserva de IDs, vista previa y commit atómico; no inventar artículos legales ni eliminar documentos implícitamente.

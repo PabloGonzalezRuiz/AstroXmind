@@ -47,7 +47,8 @@ export function buildNavigationIndex(entries) {
     if (typeof entry.title !== 'string' || !entry.title.trim()) fail(`${nav.id}: título vacío.`);
     if (typeof entry.url !== 'string' || !entry.url.startsWith('/')) fail(`${nav.id}: URL interna inválida.`);
     if (entry.draft !== undefined && typeof entry.draft !== 'boolean') fail(`${nav.id}: draft debe ser booleano.`);
-    all.set(nav.id, { ...nav, sortDate: nav.created ?? nav.modified, title: entry.title, url: entry.url, draft: entry.draft === true });
+    const sourcePath=typeof entry.source==='string'&&!/[\\\u0000-\u001f]/u.test(entry.source)&&entry.source.split('/').every(p=>p&&p!=='.'&&p!=='..')&&/\.(?:md|mdx)$/.test(entry.source)?'src/content/docs/'+entry.source:undefined;
+    all.set(nav.id, { ...nav, ...(sourcePath?{sourcePath}:{}), sortDate: nav.created ?? nav.modified, title: entry.title, url: entry.url, draft: entry.draft === true });
   }
   if (!all.size) fail('no hay documentos.');
   for (const node of all.values()) {
@@ -133,3 +134,4 @@ export function getDescendants(index, id, { includeSelf = false } = {}) {
   }
   return result;
 }
+

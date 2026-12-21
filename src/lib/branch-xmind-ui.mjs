@@ -1,11 +1,14 @@
-import {branchPilot,exportBranchXmind,planBranchImport} from './branch-xmind-roundtrip.mjs';
+import {branchPilot,branchDefinition,exportBranchXmind,planBranchImport} from './branch-xmind-roundtrip.mjs';
 import {readBranchSnapshot,saveBranchPlan} from './branch-xmind-persist.mjs';
 import {loadPinnedCore} from './tt05-core-pin.mjs';
 
 export function installBranchXmind(doc,{loadCore=loadPinnedCore,readSnapshot=readBranchSnapshot,savePlan=saveBranchPlan}={}){
- const menu=doc.querySelector('[data-branch-xmind-menu]');
- if(!menu||menu.dataset.installed)return;
- menu.dataset.installed='true';
+ const menus=[...doc.querySelectorAll('[data-branch-xmind-menu]')];
+ if(!menus.length||menus[0].dataset.installed)return;
+ let menu=menus[0],definition=branchPilot;
+ menus.forEach(m=>m.dataset.installed='true');
+ const index=JSON.parse(doc.querySelector('[data-xmind-navigation]')?.dataset.xmindNavigation??'null');
+ function activate(m){menu=m;definition=m.dataset.branchId?branchDefinition(index,m.dataset.branchId):branchPilot;if(!definition)return false;title.textContent=definition.title;settings.href=m.dataset.settingsUrl;return true;}
  const win=doc.defaultView;
  const el=(tag,text)=>{const e=doc.createElement(tag);if(text)e.textContent=text;return e;};
  const button=text=>{const b=el('button',text);b.type='button';return b;};
@@ -32,33 +35,33 @@ export function installBranchXmind(doc,{loadCore=loadPinnedCore,readSnapshot=rea
  async function download(){
   if(busy)return;open();select.hidden=true;lock(true);
   try{
-   message('Leyendo los siete artículos de GitHub…');
-   const {documents}=await readSnapshot(win);
+   message('Leyendo los documentos de GitHub…');
+   const {documents}=await readSnapshot(win,definition);
    message('Preparando XMind de la rama…');
-   const result=await exportBranchXmind(await loadCore(),documents);
+   const result=await exportBranchXmind(await loadCore(),documents,definition);
    url=win.URL.createObjectURL(new win.Blob([result.bytes],{type:'application/zip'}));
    link.href=url;link.download=result.filename;link.hidden=false;link.click();
-   message('XMind preparado: índice y siete hojas. Conserva las notas de las raíces.','success');
+   message('XMind preparado: índice y '+(result.tableCount??7)+' hojas. Conserva las notas de las raíces.','success');
   }catch(e){error(e);}finally{lock(false);}
  }
  function choose(){if(!busy){file.value='';file.click();}}
  select.addEventListener('click',choose);
- menu.querySelector('[data-branch-xmind-download]').addEventListener('click',()=>void download());
- menu.querySelector('[data-branch-xmind-upload]').addEventListener('click',()=>{
-  if(busy)return;open();select.hidden=false;message('Selecciona el XMind editado de la rama.');choose();
- });
+ for(const m of menus){
+  m.querySelector('[data-branch-xmind-download]').addEventListener('click',()=>{if(!busy&&activate(m))void download();});
+  m.querySelector('[data-branch-xmind-upload]').addEventListener('click',()=>{if(busy||!activate(m))return;open();select.hidden=false;message('Selecciona el XMind editado de la rama.');choose();});
+ }
  function review(result){
   list.replaceChildren();plan=result;
   const count=plan.documents.filter(d=>!d.unchanged).length;
   message(count+' modificados · '+(plan.documents.length-count)+' sin cambios. '+(count?'Revisa las elaboraciones. No se ha guardado nada.':'No hay nada que guardar.'),'success');
   for(const d of plan.documents){
-   const row=el('section');row.append(el('strong',d.title+' — '+(d.unchanged?'Sin cambios':'Modificado · literal verificado')));
+   const row=el('section');row.append(el('strong',d.title+' — '+(d.unchanged?'Sin cambios':d.literalVerified===false?'Modificado':'Modificado · literal verificado')));
    if(!d.unchanged){
     const details=el('details');details.append(el('summary','Comparar PMD anterior y propuesto'),el('h3','Anterior'),el('pre',d.beforeBody),el('h3','Propuesto'),el('pre',d.afterBody));row.append(details);
    }
    list.append(row);
   }
-  save.hidden=!count;save.textContent='Guardar '+count+' artículos en un commit';
+  save.hidden=!count;save.textContent='Guardar '+count+(definition===branchPilot?' artículos':' documentos')+' en un commit';
  }
  file.addEventListener('change',async()=>{
   const selected=file.files?.[0];if(!selected||busy)return;
@@ -67,20 +70,21 @@ export function installBranchXmind(doc,{loadCore=loadPinnedCore,readSnapshot=rea
    if(!/\.xmind$/i.test(selected.name)||selected.size<22||selected.size>32*1024*1024)throw Error('Selecciona un archivo .xmind de hasta 32 MiB.');
    message('Leyendo XMind: '+selected.name+'…');
    const bytes=new Uint8Array(await selected.arrayBuffer());
-   message('Comprobando identidad y revisión de todos los artículos…');
-   const {documents}=await readSnapshot(win);
-   review(await planBranchImport(await loadCore(),bytes,documents));
+   message('Comprobando identidad y revisión de todos los documentos…');
+   const {documents}=await readSnapshot(win,definition);
+   review(await planBranchImport(await loadCore(),bytes,documents,definition));
   }catch(e){error(e);}finally{lock(false);}
  });
  save.addEventListener('click',async()=>{
   if(busy||!plan||save.disabled)return;
   lock(true);
   try{
-   const result=await savePlan(win,plan,text=>message(text));
+   const result=await savePlan(win,plan,text=>message(text),definition);
    plan=null;save.hidden=true;select.hidden=true;
    if(result.unchanged){message('No hay cambios que guardar.','success');return;}
    commitLink.href=result.url;commitLink.hidden=false;
-   message('Guardados '+result.count+' artículos en un commit. Publicación de la wiki pendiente de GitHub Actions.','success');
+   message('Guardados '+result.count+(definition===branchPilot?' artículos':' documentos')+' en un commit. Publicación de la wiki pendiente de GitHub Actions.','success');
   }catch(e){error(e);}finally{lock(false);}
  });
 }
+

@@ -55,12 +55,17 @@ export function splitEditorMdx(source, path) {
       parts.push({ frame: frame[1] ?? frame[2], start: offsets[i], end: offsets[i] + line.length });
       continue;
     }
+    // Exchange identity is an invisible MDX comment, never evaluated by the preview.
+    if (!fence && /^\{\/\* ax-xmind-table:[\w.:-]+ \*\/\}$/.test(line) &&
+        treeNames.has(lines[i+1]?.match(/^<([A-Z][\w$]*)(?=\s|>)/)?.[1])) {
+      flush(); continue;
+    }
     const tag = !fence && line.match(/^<([A-Z][\w$]*)(?=\s|>)/)?.[1];
     if (tag && treeNames.has(tag)) {
       const end = lines.findIndex((candidate, index) => index > i && candidate.trimEnd() === `</${tag}>`);
       if (end !== -1) {
         flush();
-        parts.push({ tree: true, opening: line, markdown: lines.slice(i + 1, end).join('\n'), start: offsets[i], bodyStart: offsets[i + 1], end: offsets[end] + lines[end].length });
+        parts.push({ tree: true, exchangeId: lines[i-1]?.match(/^\{\/\* ax-xmind-table:([\w.:-]+) \*\/\}$/)?.[1], opening: line, markdown: lines.slice(i + 1, end).join('\n'), start: offsets[i], bodyStart: offsets[i + 1], end: offsets[end] + lines[end].length });
         i = end;
         continue;
       }
@@ -208,3 +213,4 @@ export function createMdxPreview(root, original, renderMarkdown) {
     target.replaceChildren(fragment);
   };
 }
+

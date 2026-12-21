@@ -4,7 +4,7 @@ import {relativeComponentImport,catalogComponentAliases} from './wiki-editor-tra
 import {propose,review,encodeRecord,semanticBody,reviseSemanticPmd} from './semantic-core.mjs';
 import {renderLab} from './semantic-lab.mjs';
 import {reportFailure} from './diagnostics.mjs';
-import {exportArticleXmind,importArticleXmind} from './article-xmind-roundtrip.mjs';
+import {documentTables,exportTableXmind,planTableImport} from './table-xmind-roundtrip.mjs';
 import {loadPinnedCore} from './tt05-core-pin.mjs';
 import {previewTopicStyles} from './semantic-lab-xmind.mjs';
 function extractPart(part){return semanticBody(part.markdown);}
@@ -116,7 +116,8 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
    actions.append(feedback);
   }
   // Article-local native editing. The same canonical source feeds the sidebar and table actions.
-  if(isPublished&&mirror?.item.record&&mirror.state!=='validated'&&mirror.item.body.startsWith('- **'+mirror.title+' — ')){
+  if(isPublished){
+   let tableId;try{tableId=documentTables(source,root.dataset.sourcePath,root.dataset.documentId).find(t=>t.part.start===part.start)?.tableId;}catch{}
    const download=doc.createElement('button'),upload=doc.createElement('button'),file=doc.createElement('input'),feedback=doc.createElement('span'),link=doc.createElement('a');
    download.type=upload.type='button';download.textContent='Descargar XMind';upload.textContent='Subir XMind';
    download.dataset.semanticXmindDownload='';upload.dataset.semanticXmindUpload='';file.type='file';file.accept='.xmind';file.hidden=true;link.hidden=true;
@@ -131,7 +132,8 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
     if(url){win.URL.revokeObjectURL(url);url=null;}
     try{
      const styles=previewTopicStyles(table);
-     const result=await exportArticleXmind(await loadCore(),source,root.dataset.sourcePath,root.dataset.documentId,styles);
+     if(!tableId)throw Error('No se pudo identificar la tabla de origen.');
+     const result=await exportTableXmind(await loadCore(),source,root.dataset.sourcePath,root.dataset.documentId,tableId,styles);
      url=win.URL.createObjectURL(new win.Blob([result.bytes],{type:'application/zip'}));
      link.href=url;link.download=result.filename;link.hidden=false;link.click();feedback.textContent='XMind preparado. Conserva las notas de la raíz.';
     }catch(e){report(e);}finally{lock(false);}
@@ -165,7 +167,8 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
      const bytes=new Uint8Array(await chosen.arrayBuffer());
      notifyImport('Cargando motor y comprobando identidad, numeración y literal…',true);
      const core=await loadCore();
-     const result=await importArticleXmind(core,bytes,source,root.dataset.sourcePath,root.dataset.documentId);
+     if(!tableId)throw Error('No se pudo identificar la tabla de origen.');
+     const result=await planTableImport(core,bytes,source,root.dataset.sourcePath,root.dataset.documentId,tableId);
      if(result.unchanged){notifyImport('Sin cambios en la elaboración. No se ha guardado nada.');return;}
      notifyImport('XMind verificado. Abriendo el editor…',true);
      const opening=root.semanticOpenEditor?.();
@@ -173,6 +176,11 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
      notifyImport('XMind verificado. Cargando la revisión de GitHub…',true);
      const ok=await opening;
      if(!ok||input.value!==source||input.readOnly)throw Error('La revisión actual no coincide. Actualiza la wiki o conecta GitHub.');
+     if(result.kind!=='article'||!mirror?.item.record){
+      closePanel(true);
+      if(!history.apply({ok:true,before:{value:source,start:0,end:0},after:{value:result.next,start:0,end:0}}))throw Error('No se pudo preparar la edición.');
+      notifyImport('XMind importado. Revisa la vista previa y pulsa Guardar. Todavía no se ha guardado.');return;
+     }
      const current=parts().find(p=>extractPart(p).record?.id===mirror.item.record.id);
      if(!current)throw Error('No se encuentra la elaboración original.');
      open(current);
@@ -198,12 +206,12 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
   });
   table.querySelector('.tree-table-frame')?.prepend(actions);
  }
- // Only bind the published table when exactly one canonical table exists.
- // Multiple / ambiguous instances fail closed; no title guessing.
+ // Canonical source order, excluding generated example components.
+ // Count mismatch fails closed rather than binding to another table.
  function bindPublished(){
   const source=input.defaultValue,ps=splitEditorMdx(source,root.dataset.sourcePath).parts.filter(p=>p.tree&&!p.unclosed);
-  const ts=[...doc.querySelectorAll('eco-markdown-reader .sl-markdown-content astro-xmind-tree-table')].filter(t=>!t.closest('template'));
-  if(ps.length===1&&ts.length===1)addButton(ts[0],ps[0],source,true);
+  const ts=[...doc.querySelectorAll('.sl-markdown-content astro-xmind-tree-table')].filter(t=>!t.closest('template,[data-example-file],[data-frame-ejemplo],[data-editor-workspace]'));
+  if(ps.length===ts.length)ts.forEach((t,i)=>addButton(t,ps[i],source,true));
  }
  bindPublished();doc.addEventListener('astroxmind:page-mode-change',bindPublished);
  const observer=new win.MutationObserver(()=>{for(const table of preview.querySelectorAll('astro-xmind-tree-table[data-source-start]')){
@@ -211,4 +219,5 @@ export function installSemanticEditor(root,input,preview,history,{loadCore=loadP
  }});
  observer.observe(preview,{childList:true,subtree:true});
 }
+
 

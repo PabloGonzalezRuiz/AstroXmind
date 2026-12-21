@@ -5,11 +5,12 @@ export function installEcoSidebar(doc){
  const sidebar=doc.querySelector('[data-sync-sidebar]'),current=sidebar?.querySelector('a[aria-current="page"]');
  if(!current||sidebar.querySelector('[data-eco-local-tree]'))return;
  const root=doc.querySelector('eco-markdown-reader .sl-markdown-content')??doc.querySelector('.sl-markdown-content');
- if(!root||root.closest('[data-reading-scope]'))return;
- const markdown=root.closest('eco-markdown-reader');
+ if(!root)return;
+ const isolated=Boolean(root.closest('[data-reading-scope]'));
+ const markdown=isolated?null:root.closest('eco-markdown-reader');
  const visible=el=>{for(let n=el;n;n=n.parentElement){const s=doc.defaultView.getComputedStyle(n);if(n.hidden||n.getAttribute('aria-hidden')==='true'||s.display==='none'||s.visibility==='hidden')return false;}return el.isConnected;};
  const representationSelector=Object.entries(ecoRepresentationCatalog).filter(([kind])=>kind!=='markdown').map(([,entry])=>entry.selector).join(',');
- const targets=[...root.querySelectorAll('h2,h3,h4,h5,h6,'+representationSelector)].filter(el=>visible(el)&&!el.closest('details,[hidden],[data-reading-ignore]')&&(!el.closest(representationSelector)||el.matches(representationSelector)));
+ const targets=[...root.querySelectorAll(isolated?ecoRepresentationCatalog.treetable.selector:'h2,h3,h4,h5,h6,'+representationSelector)].filter(el=>visible(el)&&!el.closest('details,[hidden],[data-reading-ignore]')&&(!el.closest(representationSelector)||el.matches(representationSelector)));
  if(!targets.length&&!markdown)return;
  const list=doc.createElement('ul');list.dataset.ecoLocalTree='';list.setAttribute('aria-label','Lectura de la página actual');
  const entries=[],generatedTitles=[],iconCleanups=[];let closeMenu=()=>{};
@@ -99,3 +100,4 @@ export function installEcoSidebar(doc){
  doc.addEventListener('astroxmind:eco-state',listener);
  return ()=>{closeMenu();doc.removeEventListener('pointerdown',outside);doc.removeEventListener('keydown',escape);doc.removeEventListener('astroxmind:eco-menu-open',other);doc.removeEventListener('astroxmind:eco-state',listener);clear();for(const cleanup of iconCleanups)cleanup?.();list.remove();if(documentEntry){documentEntry.before(current);documentEntry.remove();current.removeAttribute('data-eco-target-id');current.removeAttribute('data-eco-identity');current.removeAttribute('aria-expanded');}for(const title of generatedTitles)title.remove();};
 }
+

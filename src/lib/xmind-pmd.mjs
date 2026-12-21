@@ -15,25 +15,25 @@ export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles,sour
   return createSemanticArchive(core,pmd,title,promptVersion,styles,sourceHash,{formatVersion:'DL'}).archive;
 }
 
-export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion}={}){
- const cells=orderedCells(semanticLabRows(pmd));
+export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion,rows,syntheticRoot=false,rootId,topicIds,generic=false}={}){
+ const cells=orderedCells(rows??semanticLabRows(pmd));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
  styles=xmindCellStyles(cells,styles);
- const heading=cells[0].role==='heading'?cells[0]:null;
+ const heading=!syntheticRoot&&cells[0].role==='heading'?cells[0]:null;
  const sheetId=crypto.randomUUID();
- const root={id:crypto.randomUUID(),title,structureClass:'org.xmind.ui.treetable.toptitle'};
+ const root={id:rootId??crypto.randomUUID(),title,structureClass:'org.xmind.ui.treetable.toptitle'};
  root.style=heading?{id:crypto.randomUUID(),properties:styles.get(heading.key)}:xmindTopicStyle(0,{structural:true,bold:true});
  const topics=new Map();
  const descriptive=new Set();
  for(const cell of cells){
-  const topic=cell===heading?root:{id:crypto.randomUUID()};
+  const topic=cell===heading?root:{id:topicIds?.get(cell.key)??crypto.randomUUID()};
   const {title:label,numbering,descriptive:isDescription}=describeCell(cell);
   topic.title=label;
   if(!topic.title.trim())throw Error('Hay una celda sin texto que XMind no puede representar.');
   const properties=styles.get(cell.key);
   topic.style={id:crypto.randomUUID(),properties};
-  if(numbering==='original-structural'){
+  if(numbering==='original-structural'&&(!generic||structuralMarker(topic.title.trim()))){
    if(!structuralMarker(topic.title.trim()))throw Error('La numeración original debe ocupar una celda propia: '+topic.title);
    topic.extensions=[{provider:'org.astroxmind.pmd.numbering',content:{origin:'original',layout:'structural'}}];
   }else if(cell.numberLabel){
@@ -43,7 +43,7 @@ export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Ma
     topic.title=cell.numberLabel+' '+topic.title;
    }
   }
-  if(isDescription)descriptive.add(topic.id);
+  if(isDescription&&(!generic||!cell.numberLabel))descriptive.add(topic.id);
   topics.set(cell.key,topic);
   if(topic!==root){
    const parent=topics.get(cell.parent)??root;
@@ -151,4 +151,5 @@ export function restoreTreeTableFromAstro(core,bytes,sheetId,rootId,mdx){
   const pmd=core.editNativeTreeTablePmd(original.pmd,edits);
   return {bytes:core.restoreNativeTreeTablePmd(bytes,pmd),pmd,edits};
 }
+
 

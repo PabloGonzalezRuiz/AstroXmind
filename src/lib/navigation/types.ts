@@ -10,6 +10,7 @@ export interface NavigationNode {
   pendingOrder: boolean;
   title: string;
   url: string;
+  sourcePath?: string;
   children: readonly string[];
   ancestors: readonly string[];
 }
@@ -28,3 +29,4 @@ export interface NavigationContext {
   previous: NavigationNode | null;
   next: NavigationNode | null;
 }
+
