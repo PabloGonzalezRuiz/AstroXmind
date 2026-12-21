@@ -4,8 +4,8 @@ import {createHash} from 'node:crypto';
 import {planNavigationTransaction} from '../src/lib/navigation/transaction.mjs';
 import {validateNavigation} from '../src/lib/navigation/index.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
-import {documentSnapshot,planDocumentTransaction,copyDocumentBranch,ledgerPath} from '../src/lib/navigation/document-transaction.mjs';
-import {readDocumentSnapshot,saveDocumentTransaction} from '../src/lib/navigation/document-persist.mjs';
+import {documentSnapshot,planDocumentTransaction,copyDocumentBranch,planDocumentNavigationRestore,ledgerPath} from '../src/lib/navigation/document-transaction.mjs';
+import {readDocumentSnapshot,saveDocumentTransaction,readHistoricalDocumentSnapshot} from '../src/lib/navigation/document-persist.mjs';
 import {splitDocumentSource} from '../src/lib/navigation/document-source.mjs';
 import {commitGitFiles} from '../src/lib/github-atomic.mjs';
 import {api} from '../src/lib/github-connection.mjs';
@@ -23,7 +23,7 @@ function fixture(){
   doc('c.md',nav('C','Root',20)+'Contenido.\n')
  ];
  const ledgerSource=serializeNavigationLedger(['Root','A','B','C','00000000000f']);
- return {revision,tree,documents,ledgerSource,ledgerSha:gitSha(ledgerSource)};
+ return {target:'dev/nav-sandbox-test',revision,tree,documents,ledgerSource,ledgerSha:gitSha(ledgerSource)};
 }
 function materialize(snapshot,plan){
  const docs=new Map(snapshot.documents.map(d=>[d.path,d]));
@@ -86,19 +86,26 @@ test('copy forks whole branch, rewires only internal references, preserves origi
  assert.throws(()=>copyDocumentBranch(unsupported,'A','C',10),/Markdown simple/);
 });
 
-function mockGit(snapshot,{failAt,raceAt,patchLoss=false,recoveryFailure=false}={}){
+function mockGit(snapshot,{failAt,raceAt,patchLoss=false,recoveryFailure=false,extraEntries=[],alterRead=false,raceAtPatch=false,historical=null,badCompare=false}={}){
  let head=revision,reads=0,patches=0;
  const calls=[],written=new Map(),initial=new Map(snapshot.documents.map(d=>[d.path,d]));
  initial.set(ledgerPath,{source:snapshot.ledgerSource,sha:snapshot.ledgerSha});
+ const prior=new Map(historical?.documents.map(d=>[d.path,d])??[]);
+ if(historical)prior.set(ledgerPath,{source:historical.ledgerSource,sha:historical.ledgerSha});
  const request=async(url,method='GET',body)=>{
   calls.push({url,method,body});
-  if(url===api+'/git/ref/heads/dev/test'){
+  if(url===api+'/git/ref/heads/dev/nav-sandbox-test'){
    if(recoveryFailure&&patches)throw Error('offline');
    if(++reads===raceAt)head='e'.repeat(40);
    return {object:{sha:head}};
   }
+  if(historical){
+   if(url===api+'/compare/'+historical.revision+'...'+revision+'?per_page=1')return {status:badCompare?'diverged':'ahead',base_commit:{sha:historical.revision},merge_base_commit:{sha:historical.revision}};
+   if(url===api+'/git/commits/'+historical.revision)return {sha:historical.revision,tree:{sha:historical.tree}};
+   if(url===api+'/git/trees/'+historical.tree+'?recursive=1')return {sha:historical.tree,truncated:false,tree:[...prior].map(([path,d])=>({path,sha:d.sha,type:'blob',mode:'100644'}))};
+  }
   if(url===api+'/git/commits/'+revision)return {sha:revision,tree:{sha:tree}};
-  if(url===api+'/git/trees/'+tree+'?recursive=1')return {sha:tree,truncated:false,tree:[...initial].map(([path,d])=>({path,sha:d.sha,type:'blob',mode:'100644'}))};
+  if(url===api+'/git/trees/'+tree+'?recursive=1')return {sha:tree,truncated:false,tree:[...[...initial].map(([path,d])=>({path,sha:d.sha,type:'blob',mode:'100644'})),...extraEntries]};
   if(url===api+'/git/trees'&&method==='POST'){
    if(failAt==='tree')throw Error('tree failed');
    assert.equal(body.base_tree,tree);for(const d of body.tree)written.set(d.path,d.content);
@@ -108,16 +115,17 @@ function mockGit(snapshot,{failAt,raceAt,patchLoss=false,recoveryFailure=false}=
    if(failAt==='commit')throw Error('commit failed');
    assert.deepEqual(body.parents,[revision]);return {sha:nextCommit,tree:{sha:nextTree},parents:[{sha:revision}]};
   }
-  if(url===api+'/git/refs/heads/dev/test'&&method==='PATCH'){
+  if(url===api+'/git/refs/heads/dev/nav-sandbox-test'&&method==='PATCH'){
    patches++;assert.deepEqual(body,{sha:nextCommit,force:false});
+   if(raceAtPatch){head='e'.repeat(40);throw Error('not fast-forward');}
    if(failAt==='patch')throw Error('conflict');
    head=nextCommit;if(patchLoss)throw Error('lost response');return {object:{sha:nextCommit}};
   }
   if(url.startsWith(api+'/contents/')){
    const [path,ref]=url.slice((api+'/contents/').length).split('?ref=');
-   const source=ref===revision?initial.get(path)?.source:(failAt==='verify'?'wrong':written.get(path));
+   const source=ref===revision?initial.get(path)?.source:ref===historical?.revision?prior.get(path)?.source:(failAt==='verify'?'wrong':written.get(path));
    assert.equal(typeof source,'string');
-   return {type:'file',encoding:'base64',sha:gitSha(source),content:Buffer.from(source).toString('base64')};
+   return {type:'file',encoding:'base64',sha:gitSha(source),content:Buffer.from(alterRead&&ref===revision?source+'!':source).toString('base64')};
   }
   throw Error('Unexpected mocked endpoint '+url);
  };
@@ -127,17 +135,17 @@ const win={atob};
 test('snapshot + atomic move/create + ledger, no mutations before review, concurrency and recovery',async()=>{
  const snapshot=fixture();
  const changes=[{id:'A',parent:'C',order:10},{tempId:'@new',parent:'A',order:20,create:{title:'Nuevo'}}];
- for(const scenario of [{},{failAt:'tree'},{failAt:'commit'},{failAt:'verify'},{raceAt:5},{failAt:'patch'},{patchLoss:true},{patchLoss:true,recoveryFailure:true}]){
-  const mock=mockGit(snapshot,scenario),read=await readDocumentSnapshot(win,'dev/test',{request:mock.request});
+ for(const scenario of [{},{failAt:'tree'},{failAt:'commit'},{failAt:'verify'},{raceAt:5},{failAt:'patch'},{raceAtPatch:true},{patchLoss:true},{patchLoss:true,recoveryFailure:true}]){
+  const mock=mockGit(snapshot,scenario),read=await readDocumentSnapshot(win,'dev/nav-sandbox-test',{request:mock.request});
   const p=planDocumentTransaction(read,changes);
   assert.ok(mock.calls.every(c=>c.method==='GET'));
-  if(scenario.failAt||scenario.raceAt||scenario.recoveryFailure){
-   await assert.rejects(saveDocumentTransaction(win,'dev/test',read,changes,p,{request:mock.request}));
-   if(scenario.failAt!=='patch'&&!scenario.recoveryFailure)assert.equal(mock.patches,0);
+  if(scenario.failAt||scenario.raceAt||scenario.raceAtPatch||scenario.recoveryFailure){
+   await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,p,{request:mock.request}));
+   if(scenario.failAt!=='patch'&&!scenario.raceAtPatch&&!scenario.recoveryFailure)assert.equal(mock.patches,0);
    if(scenario.recoveryFailure)assert.equal(mock.head,nextCommit);
    else assert.notEqual(mock.head,nextCommit);
   }else{
-   const result=await saveDocumentTransaction(win,'dev/test',read,changes,p,{request:mock.request});
+   const result=await saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,p,{request:mock.request});
    assert.equal(result.commit,nextCommit);assert.equal(mock.patches,1);
    assert.equal(mock.written.size,3);assert.ok(mock.written.has(ledgerPath));assert.ok(mock.written.has(dir+'a.md'));
   }
@@ -147,18 +155,18 @@ test('stale or tampered snapshots, changed plan, wrong branch and simultaneous p
  const snapshot=fixture(),mock=mockGit(snapshot);
  const changes=[{parent:'Root',order:10,create:{title:'Nuevo'}}],p=planDocumentTransaction(snapshot,changes);
  await assert.rejects(saveDocumentTransaction(win,'main',snapshot,changes,p,{request:mock.request}),/experimental/);
- await assert.rejects(saveDocumentTransaction(win,'dev/test',{...snapshot,documents:snapshot.documents.slice(1)},changes,p,{request:mock.request}),/incompleto/);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',{...snapshot,documents:snapshot.documents.slice(1)},changes,p,{request:mock.request}),/incompleto/);
  const bad=structuredClone(snapshot);bad.documents[0].source+='corrupto';
- await assert.rejects(saveDocumentTransaction(win,'dev/test',bad,changes,p,{request:mock.request}),/alterada/);
- await assert.rejects(saveDocumentTransaction(win,'dev/test',snapshot,changes,{...p,files:[]},{request:mock.request}),/plan revisado/);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',bad,changes,p,{request:mock.request}),/alterada/);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',snapshot,changes,{...p,files:[]},{request:mock.request}),/plan revisado/);
  assert.ok(mock.calls.every(c=>c.method==='GET'));
- await saveDocumentTransaction(win,'dev/test',snapshot,changes,p,{request:mock.request});
- await assert.rejects(saveDocumentTransaction(win,'dev/test',snapshot,changes,p,{request:mock.request}));
+ await saveDocumentTransaction(win,'dev/nav-sandbox-test',snapshot,changes,p,{request:mock.request});
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',snapshot,changes,p,{request:mock.request}));
  assert.equal(mock.patches,1);
 });
 test('atomic transport rejects unsafe duplicate paths before network writes',async()=>{
  const mock=mockGit(fixture());
- await assert.rejects(commitGitFiles(win,mock.request,{commit:revision,tree},[{path:'x',markdown:'a'},{path:'x',markdown:'b'}],{target:'dev/test',message:'test'}),/duplicado/);
+ await assert.rejects(commitGitFiles(win,mock.request,{commit:revision,tree},[{path:'x',markdown:'a'},{path:'x',markdown:'b'}],{target:'dev/nav-sandbox-test',message:'test'}),/duplicado/);
  assert.equal(mock.calls.length,0);
 });
 
@@ -180,12 +188,125 @@ test('DOC-IMPORT-01: batch source evidence, aliases, placements, Git atomicity a
  assert.deepEqual(await recoverImportOriginal(record),input);assert.equal(record.documentId,id1);assert.equal(record.baseRevision,snapshot.revision);
  assert.equal(splitDocumentSource(source).data.navigation.created,date);
  assert.equal(plan.files.length,6);
- const mock=mockGit(snapshot),read=await readDocumentSnapshot(win,'dev/test',{request:mock.request});
+ const mock=mockGit(snapshot),read=await readDocumentSnapshot(win,'dev/nav-sandbox-test',{request:mock.request});
  const bad=structuredClone(changes);bad[0].create.imported.original.sha256='f'.repeat(64);
- await assert.rejects(saveDocumentTransaction(win,'dev/test',read,bad,plan,{request:mock.request}),/huella/);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',read,bad,plan,{request:mock.request}),/huella/);
  assert.ok(mock.calls.every(c=>c.method==='GET'));
- const result=await saveDocumentTransaction(win,'dev/test',read,changes,plan,{request:mock.request});
+ const result=await saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,plan,{request:mock.request});
  assert.equal(result.count,6);assert.equal(mock.patches,1);assert.equal(mock.written.size,6);
- await assert.rejects(saveDocumentTransaction(win,'dev/test',read,changes,plan,{request:mock.request}));
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,plan,{request:mock.request}));
  assert.equal(mock.patches,1);
+});
+
+test('scope is protected by physical source and ancestry for move, rename, copy, high-level creation and order',()=>{
+ const snapshot=fixture();
+ snapshot.documents[2]=doc('Aurora.md',nav('B','A',10).replace('title: B','title: B\nslug: visible')+'Texto privado sintético.');
+ for(const changes of [
+  [{id:'B',parent:'C',order:10}],
+  [{id:'B',parent:'A',order:10,title:'Otro nombre'}],
+  [{id:'A',parent:'C',order:10}],
+  [{id:'A',parent:'Root',order:30}],
+  [{id:'C',parent:'B',order:10}],
+  [{parent:'B',order:10,create:{title:'Alta'}}]
+ ])assert.throws(()=>planDocumentTransaction(snapshot,changes),/protegido/);
+ assert.throws(()=>copyDocumentBranch(snapshot,'A','C',10),/protegido/);
+ assert.throws(()=>copyDocumentBranch(snapshot,'C','B',10),/protegido/);
+ assert.equal(planDocumentTransaction(snapshot,[]).files.length,0);
+ const safe=planDocumentTransaction(snapshot,[{id:'C',parent:'Root',order:20,title:'Inofensivo'}]);
+ assert.deepEqual(safe.files.map(f=>f.id),['C']);
+});
+
+test('hidden draft and unknown operation cannot bypass the document planner',()=>{
+ const snapshot=fixture();
+ snapshot.documents[2]=doc('b.md',nav('B','A',10).replace('title: B','title: B\ndraft: true')+'Borrador.');
+ assert.throws(()=>planDocumentTransaction(snapshot,[{id:'B',parent:'A',order:10,title:'X'}]),/borrador/);
+ assert.throws(()=>planDocumentTransaction(snapshot,[{parent:'A',order:10,create:{title:'X'}}]),/borradores/);
+ assert.throws(()=>planDocumentTransaction(snapshot,[{id:'C',parent:'A',order:20}]),/borradores/);
+ assert.throws(()=>planDocumentTransaction(snapshot,[{id:'A',parent:'Root',order:10,delete:true}]),/no admitida/);
+ assert.throws(()=>planDocumentTransaction(snapshot,[{id:'A',parent:'Root',order:10,path:'other'}]),/no admitida/);
+ assert.equal(planDocumentTransaction(snapshot,[{id:'A',parent:'Root',order:10,title:'Título'}]).files.length,1);
+});
+
+test('restoring selected historical topology is forward-only and preserves later bodies and issued IDs',()=>{
+ const old=fixture();
+ const changed=planDocumentTransaction(old,[{id:'A',parent:'C',order:30,title:'A nuevo'},{id:'B',parent:'A',order:10},{tempId:'@new',parent:'C',order:40,create:{title:'Nuevo',body:'[A](doc:A)'}}]);
+ const current=materialize(old,changed);current.revision=nextCommit;
+ current.documents=current.documents.map(d=>d.path===dir+'a.md'?doc('a.md',d.source+'\nEdición posterior.\n'):d);
+ const before=JSON.stringify(current),{plan,changes,historicalRevision}=planDocumentNavigationRestore(current,old,['A','B']);
+ assert.equal(historicalRevision,old.revision);assert.equal(plan.baseRevision,current.revision);
+ assert.equal(JSON.stringify(current),before);assert.equal(changes.length,2);
+ assert.equal(plan.index.nodes.A.parent,'Root');assert.equal(plan.index.nodes.A.title,'A');assert.equal(plan.index.nodes.B.order,null);
+ assert.equal(plan.index.nodes[changed.reserved[0]].parent,'C');
+ assert.deepEqual(plan.issued,changed.issued);assert.deepEqual(plan.reserved,[]);
+ assert.equal(plan.files.length,2);assert.ok(plan.files[0].markdown.includes('Edición posterior.'));
+ assert.ok(!plan.files.some(f=>f.path===ledgerPath));
+ assert.throws(()=>planDocumentNavigationRestore(current,old,['A','A']),/duplicada/);
+ assert.throws(()=>planDocumentNavigationRestore(current,old,[changed.reserved[0]]),/histórica/);
+ assert.throws(()=>planDocumentNavigationRestore(old,current,['A']),/incompatible/);
+});
+
+test('a verified existing TreeTable fragment remains valid through cross references and logical movement',async()=>{
+ const snapshot=fixture();
+ snapshot.documents[3]=doc('c.mdx',nav('C','Root',20)+'import TreeTable from "../components/TreeTable.astro";\n\n<TreeTable>\n\n- Raíz [id=ref-raiz]\n  - Hijo [id=ref-hijo]\n\n</TreeTable>\n');
+ const p=planDocumentTransaction(snapshot,[{id:'C',parent:'A',order:30,title:'C revisado'},{parent:'Root',order:30,create:{title:'Nuevo',body:'[Detalle](doc:C#ref-hijo)'}}]);
+ assert.equal(p.index.nodes.C.url,'/c/');assert.equal(p.index.nodes.C.parent,'A');
+ assert.equal(splitDocumentSource(p.files.find(f=>f.id==='C').markdown).body,splitDocumentSource(snapshot.documents[3].source).body);
+ assert.match(p.files.find(f=>f.id===p.reserved[0]).markdown,/doc:C#ref-hijo/);
+ assert.throws(()=>planDocumentTransaction(snapshot,[{parent:'Root',order:30,create:{title:'Falla',body:'[Detalle](doc:C#ref-no)'}}]),/fragmento/);
+ const copy=planDocumentTransaction(materialize(snapshot,p),copyDocumentBranch(materialize(snapshot,p),p.reserved[0],'A',90));
+ assert.match(copy.files.find(f=>f.id===copy.reserved[0]).markdown,/doc:C#ref-hijo/);
+ const {resolveDocumentReference}=await import('../src/lib/navigation/references.mjs');
+ assert.equal(resolveDocumentReference(p.index,'doc:C#ref-hijo').href,'/c/#ref-hijo');
+});
+
+test('snapshot rejects cross-sandbox use, altered bytes, collisions with directories and blob ancestors',async()=>{
+ const snapshot=fixture(),changes=[{parent:'Root',order:30,create:{title:'Nuevo'}}],p=planDocumentTransaction(snapshot,changes);
+ const mock=mockGit(snapshot);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-reconcile-01',snapshot,changes,p,{request:mock.request}),/ensayo/);
+ await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-other',snapshot,changes,p,{request:mock.request}),/otra rama/);
+ assert.equal(mock.calls.length,0);
+ const altered=mockGit(snapshot,{alterRead:true});
+ await assert.rejects(readDocumentSnapshot(win,'dev/nav-sandbox-test',{request:altered.request}),/bytes/);
+ const path=p.files.find(f=>f.id).path;
+ for(const entry of [{path,type:'tree',mode:'040000',sha:tree},{path:path+'/ignored.txt',type:'blob',mode:'100644',sha:tree},{path:dir+'estudio-documentos',type:'blob',mode:'100644',sha:tree}]){
+  const scenario=mockGit(snapshot,{extraEntries:[entry]});
+  await assert.rejects(saveDocumentTransaction(win,'dev/nav-sandbox-test',snapshot,changes,p,{request:scenario.request}),/ocupada|Entrada de navegación/);
+  assert.ok(scenario.calls.every(c=>c.method==='GET'));
+ }
+ await assert.rejects(commitGitFiles(win,mock.request,{commit:revision,tree},[{path:'a',markdown:'a'},{path:'a/b',markdown:'b'}],{target:'dev/nav-sandbox-test',message:'test'}),/superpuestas/);
+ assert.equal(mock.calls.length,0);
+});
+
+test('atomic history annotation keeps BOM, CRLF and original body byte-for-byte',async()=>{
+ const snapshot=fixture();snapshot.documents[1]=doc('a.md','\uFEFF'+snapshot.documents[1].source.replace(/\n/g,'\r\n'));
+ const mock=mockGit(snapshot),read=await readDocumentSnapshot(win,'dev/nav-sandbox-test',{request:mock.request});
+ const changes=[{id:'A',parent:'C',order:30}],plan=planDocumentTransaction(read,changes);
+ await saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,plan,{request:mock.request});
+ const written=mock.written.get(dir+'a.md');
+ assert.ok(written.startsWith('\uFEFF---\r\n# astroxmind-revision: '));
+ assert.match(written,/previous-blob: [a-f0-9]{40} \| saved-at: [^\r]+\r\n/);
+ assert.equal(splitDocumentSource(written).body,splitDocumentSource(snapshot.documents[1].source).body);
+ assert.equal(splitDocumentSource(written).data.navigation.id,'A');
+ assert.equal(mock.patches,1);
+});
+
+test('historical recovery verifies ancestry, old blobs and reviewed delta; commits once with source revision',async()=>{
+ const historical={...fixture(),revision:'1'.repeat(40),tree:'2'.repeat(40)};
+ const current=materialize(historical,planDocumentTransaction(historical,[{id:'A',parent:'C',order:30,title:'A nuevo'}]));
+ current.revision=revision;current.tree=tree;
+ const mock=mockGit(current,{historical}),read=await readDocumentSnapshot(win,current.target,{request:mock.request});
+ const old=await readHistoricalDocumentSnapshot(win,current.target,read,historical.revision,{request:mock.request});
+ assert.equal(old.revision,historical.revision);
+ const {changes,plan}=planDocumentNavigationRestore(read,old,['A']);
+ assert.ok(mock.calls.every(c=>c.method==='GET'));
+ const bad=structuredClone(old);bad.documents[1].source+='alterado';
+ await assert.rejects(saveDocumentTransaction(win,current.target,read,changes,plan,{request:mock.request,history:{snapshot:bad,ids:['A']}}),/alterada/);
+ await assert.rejects(saveDocumentTransaction(win,current.target,read,changes,plan,{request:mock.request,history:{snapshot:old,ids:['C']}}),/restauración histórica cambió/);
+ assert.equal(mock.patches,0);
+ const result=await saveDocumentTransaction(win,current.target,read,changes,plan,{request:mock.request,history:{snapshot:old,ids:['A']}});
+ assert.equal(result.commit,nextCommit);assert.equal(mock.patches,1);assert.equal(mock.written.size,1);
+ assert.ok(mock.calls.find(c=>c.method==='POST'&&c.url.endsWith('/git/commits')).body.message.includes(historical.revision));
+ const divergent=mockGit(current,{historical,badCompare:true});
+ await assert.rejects(readHistoricalDocumentSnapshot(win,current.target,current,historical.revision,{request:divergent.request}),/no es ancestro/);
+ assert.ok(divergent.calls.every(c=>c.method==='GET'));
 });

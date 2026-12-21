@@ -45,6 +45,10 @@ export async function commitGitFiles(win,request,snapshot,files,{message,progres
   if(!safeGitPath(f.path)||paths.has(f.path)||typeof f.markdown!=='string')throw Error('Ruta o contenido duplicado/inválido en el plan Git.');
   paths.add(f.path);
  }
+ for(const path of paths){
+  const segments=path.split('/');
+  if(segments.slice(0,-1).some((_,i)=>paths.has(segments.slice(0,i+1).join('/'))))throw Error('Rutas Git superpuestas en el plan.');
+ }
  if(!files.length)return {unchanged:true,count:0};
  if(await readGitHead(request,target)!==snapshot.commit)throw Error('GitHub cambió durante la preparación. No se ha guardado nada.');
  progress('Preparando un único commit para '+files.length+' archivos…');

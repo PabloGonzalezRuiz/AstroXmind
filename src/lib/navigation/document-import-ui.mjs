@@ -1,4 +1,4 @@
-import {readDocumentSnapshot,saveDocumentTransaction} from './document-persist.mjs';
+import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox} from './document-persist.mjs';
 import {documentSnapshot} from './document-transaction.mjs';
 import {planDocumentImport} from './document-import.mjs';
 import {prepareImportFile,importKinds,maxOriginalBytes,maxImportDocuments} from './document-import-format.mjs';
@@ -41,7 +41,7 @@ export function installDocumentImport(doc,{readSnapshot=readDocumentSnapshot,sav
  function reset(){snapshot=null;index=null;items=[];itemsPanel.replaceChildren();created=null;activeTarget=null;nextId=0;picker.value='';invalidate();lock(false);}
  function checkedTarget(){
   const value=target.value.trim();
-  if(!/^dev\/nav-sandbox-[A-Za-z0-9][A-Za-z0-9_-]*$/.test(value))throw Error('Indica una rama de ensayo existente dev/nav-sandbox-…');
+  assertNavigationSandbox(value);
   return value;
  }
  async function run(action){if(busy)return;lock(true);try{await action();}catch(e){invalidate();message(e.message||'Operación no confirmada.','error');}finally{lock(false);}}

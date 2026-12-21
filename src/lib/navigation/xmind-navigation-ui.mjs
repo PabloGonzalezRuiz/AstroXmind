@@ -1,9 +1,11 @@
 import {loadPinnedCore} from '../tt05-core-pin.mjs';
-import {readDocumentSnapshot,saveDocumentTransaction} from './document-persist.mjs';
+import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox,readHistoricalDocumentSnapshot} from './document-persist.mjs';
 import {exportNavigationXmind,planNavigationXmindImport} from './xmind-navigation.mjs';
+import {documentSnapshot,planDocumentNavigationRestore} from './document-transaction.mjs';
+import {getDescendants} from './index.mjs';
 
 // Explicit opt-in developer surface; default production sidebar has no button.
-export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot=readDocumentSnapshot,saveTransaction=saveDocumentTransaction}={}){
+export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot=readDocumentSnapshot,saveTransaction=saveDocumentTransaction,readHistorical=readHistoricalDocumentSnapshot}={}){
  const buttons=[...doc.querySelectorAll('[data-nav-xmind-experiment]')].filter(b=>!b.dataset.installed);
  if(!buttons.length)return;
  const win=doc.defaultView;
@@ -17,17 +19,20 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
  const status=el('p');status.dataset.branchXmindStatus='';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
  const progress=el('progress');progress.hidden=true;progress.setAttribute('aria-label','Procesando');
  const exportButton=button('Descargar índice editable','export'),importButton=button('Revisar XMind editado','import');
+ const history=el('input');history.type='text';history.placeholder='SHA completo (40 caracteres)';history.autocomplete='off';history.dataset.navXmind='history';
+ const historyLabel=el('label','Revisión histórica del nodo y sus descendientes actuales');historyLabel.append(history);
+ const historyButton=button('Revisar restauración de jerarquía','restore');
  const picker=el('input');picker.type='file';picker.accept='.xmind';picker.hidden=true;picker.dataset.navXmind='file';
  const download=el('a','Descargar archivo preparado');download.hidden=true;
  const review=el('div');review.dataset.branchXmindReview='';
  const save=button('Guardar transacción en rama de ensayo','save');save.hidden=true;save.disabled=true;
  const receipt=el('a','Ver commit de ensayo');receipt.hidden=true;receipt.target='_blank';receipt.rel='noopener';
- dialog.append(header,label,status,progress,exportButton,importButton,picker,download,review,save,receipt);doc.body.append(dialog);
+ dialog.append(header,label,status,progress,exportButton,importButton,picker,download,historyLabel,historyButton,review,save,receipt);doc.body.append(dialog);
  let scope=null,busy=false,snapshot=null,proposal=null,activeTarget=null,url=null;
  function message(text,state='idle'){status.textContent=text;status.dataset.state=state;}
  function lock(value){
   busy=value;progress.hidden=!value;
-  close.disabled=target.disabled=exportButton.disabled=importButton.disabled=value;
+  close.disabled=target.disabled=exportButton.disabled=importButton.disabled=history.disabled=historyButton.disabled=value;
   save.disabled=value||!proposal?.plan.files.length;
  }
  function reset(){
@@ -36,7 +41,7 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
  }
  function checkedTarget(){
   const value=target.value.trim();
-  if(!/^dev\/nav-sandbox-[A-Za-z0-9][A-Za-z0-9_-]*$/.test(value))throw Error('Indica una rama de ensayo existente dev/nav-sandbox-…; main y las ramas de desarrollo activas no se admiten.');
+  assertNavigationSandbox(value);
   return value;
  }
  async function run(action){
@@ -65,6 +70,7 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
  function shut(){if(busy)return;reset();if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');}
  close.addEventListener('click',shut);dialog.addEventListener('cancel',e=>{e.preventDefault();shut();});
  target.addEventListener('input',()=>{reset();message('Rama cambiada. Descarga o revisa el mapa de nuevo.');});
+ history.addEventListener('input',()=>{proposal=null;review.replaceChildren();save.hidden=true;save.disabled=true;receipt.hidden=true;message('Revisión histórica cambiada. Vuelve a revisar.');});
  win.addEventListener('pagehide',()=>{if(url)win.URL.revokeObjectURL(url);},{once:true});
  exportButton.addEventListener('click',()=>void run(async()=>{
   reset();const s=await getSnapshot();
@@ -83,23 +89,39 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
    if(!/\.xmind$/i.test(file.name)||file.size<22||file.size>32*1024*1024)throw Error('Selecciona un XMind de hasta 32 MiB.');
    const s=await getSnapshot();
    proposal=planNavigationXmindImport(await loadCore(),new Uint8Array(await file.arrayBuffer()),s,scope);
-   for(const c of proposal.changes){
-    const row=el('section'),id=c.create?proposal.plan.aliases[c.tempId]:c.id;
-    const final=proposal.plan.index.nodes[id];
-    const previous=s.documents.find(d=>d.path===proposal.plan.files.find(f=>f.id===id)?.path);
-    row.append(el('strong',(c.create?'Alta: ':'Cambio: ')+final.title),el('p',id+' · Padre: '+(final.parent??'raíz')+' · Orden: '+(final.order??'sin orden')));
-    if(previous)row.append(el('p','Documento existente · se mantiene contenido y ruta'));
-    review.append(row);
-   }
-   message(proposal.changes.length+' cambios documentales · '+proposal.plan.files.length+' archivos · '+proposal.plan.reserved.length+' IDs nuevos. Nada guardado.','success');
-   save.hidden=!proposal.plan.files.length;
+   showProposal(s);
   });
  });
+ function showProposal(s,historical){
+  const before=documentSnapshot(s).index;
+  for(const c of proposal.changes){
+    const row=el('section'),id=c.create?proposal.plan.aliases[c.tempId]:c.id;
+    const final=proposal.plan.index.nodes[id];
+    const previous=before.nodes[id];
+    row.append(el('strong',(c.create?'Alta: ':'Cambio: ')+final.title),el('p',id+' · Padre: '+(final.parent??'raíz')+' · Orden: '+(final.order??'sin orden')));
+    if(previous)row.append(el('p','Antes: '+previous.title+' · Padre: '+(previous.parent??'raíz')+' · Orden: '+(previous.order??'sin orden')),el('p','Se mantiene contenido y ruta'));
+    review.append(row);
+   }
+   message((historical?'Restauración desde '+historical.slice(0,7)+' · los documentos nuevos se conservan. ':'')+proposal.changes.length+' cambios documentales · '+proposal.plan.files.length+' archivos · '+proposal.plan.reserved.length+' IDs nuevos. Nada guardado.','success');
+   save.hidden=!proposal.plan.files.length;
+ }
+ historyButton.addEventListener('click',()=>void run(async()=>{
+  const ref=history.value.trim();
+  if(!/^[a-f0-9]{40}$/.test(ref))throw Error('Indica el SHA completo del commit histórico.');
+  reset();const s=await getSnapshot();
+  message('Verificando el ancestro y su inventario documental…');
+  const previous=await readHistorical(win,activeTarget,s,ref);
+  const old=documentSnapshot(previous),current=documentSnapshot(s);
+  if(!old.index.nodes[scope])throw Error('El nodo seleccionado no existía en esa revisión.');
+  const ids=getDescendants(current.index,scope,{includeSelf:true}).map(n=>n.id).filter(id=>old.index.nodes[id]);
+  proposal={...planDocumentNavigationRestore(s,previous,ids),history:{snapshot:previous,ids}};
+  showProposal(s,ref);
+ }));
  save.addEventListener('click',()=>void run(async()=>{
   if(!proposal?.plan.files.length)return;
   const branch=checkedTarget();
   if(branch!==activeTarget)throw Error('La rama cambió. Vuelve a revisar.');
-  const result=await saveTransaction(win,branch,snapshot,proposal.changes,proposal.plan,{progress:text=>message(text)});
+  const result=await saveTransaction(win,branch,snapshot,proposal.changes,proposal.plan,{progress:text=>message(text),history:proposal.history});
   reset();receipt.href=result.url;receipt.hidden=false;message('Commit confirmado en '+branch+': '+result.commit.slice(0,7)+'. No se ha modificado main.','success');
  }));
 }

@@ -45,12 +45,7 @@ export async function planDocumentImport(snapshot,items,{created}={}){
    else byAlias.get(id).order=canKeep?planned.get(id):(i+1)*10;
   });
  }
- // Imported material is always new editorial content. Existing authorities
- // and Aurora are never valid destinations, including for empty branches.
- const plan=planDocumentTransaction(snapshot,changes);
- for(const c of changes){
-  const node=plan.index.nodes[c.id??plan.aliases[c.tempId]];
-  if([node.id,...node.ancestors].some(id=>/(?:^|\/)(?:aurora|fuentes)(?:\/|$)/i.test(plan.index.nodes[id].url)))throw Error('Importación: destino protegido (fuentes/Aurora).');
- }
- return {changes,plan};
+ // The same domain planner protects source authorities, hidden drafts,
+ // aliases, references and all existing/new paths for every entry point.
+ return {changes,plan:planDocumentTransaction(snapshot,changes)};
 }

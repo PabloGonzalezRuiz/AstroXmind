@@ -5,6 +5,7 @@ import {writeFileSync,readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
 import {isDocumentPath} from '../src/lib/navigation/document-source.mjs';
+import {planDocumentNavigationRestore} from '../src/lib/navigation/document-transaction.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {exportNavigationXmind,planNavigationXmindImport} from '../src/lib/navigation/xmind-navigation.mjs';
 
@@ -17,9 +18,9 @@ function fixture(){
  });
  return {revision:'a'.repeat(40),ledgerSource:serializeNavigationLedger(pages.map(p=>p[0])),documents};
 }
-function fromHead(){
+function fromCommit(ref='HEAD'){
  const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024});
- const revision=git('rev-parse','HEAD').trim();
+ const revision=git('rev-parse','--verify',ref+'^{commit}').trim();
  const entries=git('ls-tree','-r','-z',revision).split('\0').filter(Boolean).map(line=>{
   const [header,path]=line.split('\t'),[mode,type,sha]=header.split(' ');return {mode,type,sha,path};
  });
@@ -31,10 +32,19 @@ try{
  let args=process.argv.slice(2);
  const synthetic=args[0]==='--fixture';
  if(synthetic)args=args.slice(1);
+ if(args[0]==='restore'){
+  const [,ref,...ids]=args;
+  if(synthetic||!(/^[a-f0-9]{40}$/.test(ref??''))||!ids.length)throw Error('Uso: node scripts/navigation-xmind.mjs restore SHA ID [ID…]');
+  const current=fromCommit(),historical=fromCommit(ref);
+  execFileSync('git',['merge-base','--is-ancestor',historical.revision,current.revision]);
+  const result=planDocumentNavigationRestore(current,historical,ids);
+  console.log(JSON.stringify({baseRevision:result.plan.baseRevision,historicalRevision:result.historicalRevision,changes:result.changes,files:result.plan.files.map(f=>f.path)},null,2));
+  process.exit(0);
+ }
  const [action,id,path]=args;
- if(!['export','review'].includes(action)||!id||!path||args.length!==3)throw Error('Uso: node scripts/navigation-xmind.mjs [--fixture] export|review ID archivo.xmind');
+ if(!['export','review'].includes(action)||!id||!path||args.length!==3)throw Error('Uso: node scripts/navigation-xmind.mjs [--fixture] export|review ID archivo.xmind; restore SHA ID [ID…]');
  const core=await import(new URL('../public/'+tt05CoreAsset,import.meta.url));
- const snapshot=synthetic?fixture():fromHead();
+ const snapshot=synthetic?fixture():fromCommit();
  if(action==='export'){
   const result=exportNavigationXmind(core,snapshot,id);
   writeFileSync(path,result.bytes,{flag:'wx'});

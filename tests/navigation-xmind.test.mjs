@@ -91,3 +91,42 @@ test('DOC-IMPORT-01: native TreeTable uses shared PMD projection; unsupported ma
  const opaque=await prepareImportFile('nav.xmind',navigation,{loadCore:async()=>core});
  assert.equal(opaque.method,'manual');assert.match(opaque.warning,/sin proyección/);
 });
+
+test('edited XMind cannot move a protected descendant or hide it through a parent move',()=>{
+ const protectedSnapshot=structuredClone(snapshot);
+ protectedSnapshot.documents[2].path='src/content/docs/Aurora.md';
+ const {bytes}=exportNavigationXmind(core,protectedSnapshot,'Root');
+ const edited=edit(bytes,root=>{
+  const [a,c]=root.children.attached;
+  c.children.attached.push(a);
+  root.children.attached=[c];
+ });
+ assert.throws(()=>planNavigationXmindImport(core,edited,protectedSnapshot,'Root'),/protegido/);
+ assert.equal(planNavigationXmindImport(core,bytes,protectedSnapshot,'Root').plan.files.length,0);
+});
+test('historical UI reviews prior topology, invalidates on change and saves only explicitly',async()=>{
+ const {JSDOM}=await import('jsdom');
+ const {installNavigationXmind}=await import('../src/lib/navigation/xmind-navigation-ui.mjs');
+ const dom=new JSDOM('<details data-branch-id="A"><button data-nav-xmind-experiment>Editar</button></details>',{url:'https://test.example'});
+ const {window}=dom,{document}=window;
+ const historical=structuredClone(snapshot);historical.revision='b'.repeat(40);
+ historical.documents[1].source=historical.documents[1].source.replace('title: A','title: A histórico');
+ let saves=0;
+ try{
+  installNavigationXmind(document,{readSnapshot:async()=>snapshot,readHistorical:async(_w,target,s,ref)=>{
+   assert.equal(target,'dev/nav-sandbox-test');assert.equal(s,snapshot);assert.equal(ref,historical.revision);return historical;
+  },saveTransaction:async(_w,target,s,changes,plan,options)=>{
+   saves++;assert.equal(target,'dev/nav-sandbox-test');assert.equal(s,snapshot);assert.equal(changes[0].title,'A histórico');
+   assert.equal(plan.files.length,1);assert.deepEqual(options.history.ids,['A','B']);assert.equal(options.history.snapshot,historical);
+   return {url:'https://example.test/commit',commit:'c'.repeat(40)};
+  }});
+  document.querySelector('[data-nav-xmind-experiment]').click();
+  const dialog=document.querySelector('[data-nav-xmind-dialog]'),target=dialog.querySelector('input[type=text]'),history=dialog.querySelector('[data-nav-xmind=history]'),save=dialog.querySelector('[data-nav-xmind=save]'),restore=dialog.querySelector('[data-nav-xmind=restore]'),status=dialog.querySelector('[role=status]');
+  target.value='dev/nav-sandbox-test';target.dispatchEvent(new window.Event('input'));
+  history.value=historical.revision;restore.click();
+  const until=async predicate=>{for(let i=0;i<200&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate());};
+  await until(()=>!save.disabled);assert.equal(saves,0);assert.match(status.textContent,/Restauración/);
+  history.dispatchEvent(new window.Event('input'));assert.equal(save.disabled,true);restore.click();await until(()=>!save.disabled);
+  save.click();await until(()=>saves===1&&status.textContent.includes('Commit confirmado'));
+ }finally{window.close();}
+});

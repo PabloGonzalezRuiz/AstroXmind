@@ -36,6 +36,44 @@ export function documentSnapshot(snapshot){
  return {issued,files,entries,index:buildNavigationIndex(entries),paths};
 }
 
+// Authority is derived from the committed navigation AND source path. A slug
+// cannot hide a protected source, and moving an ancestor cannot bypass it.
+const protectedPath=entry=>/(?:^|\/)(?:fuentes|aurora)(?:\/|$)/i.test(entry.source.replace(/\.[^.\/]+$/,''))||/(?:^|\/)(?:fuentes|aurora)(?:\/|$)/i.test(entry.url);
+function protectedIds(entries){
+ const byId=new Map(entries.map(e=>[e.navigation.id,e]));
+ const protectedSet=new Set();
+ for(const entry of entries){
+  let node=entry;
+  while(node){
+   if(protectedPath(node)){protectedSet.add(entry.navigation.id);break;}
+   node=byId.get(node.navigation.parent);
+  }
+ }
+ return protectedSet;
+}
+function assertDocumentScope(base,entries,changes){
+ const prior=new Map(base.entries.map(e=>[e.navigation.id,e]));
+ const oldProtected=protectedIds(base.entries),newProtected=protectedIds(entries);
+ // Reparenting or reordering a branch also changes the position of every
+ // descendant. Refuse protected descendants, including invisible drafts.
+ const protectedAncestors=new Set();
+ for(const id of oldProtected){
+  let parent=prior.get(id).navigation.parent;
+  while(parent!==null){protectedAncestors.add(parent);parent=prior.get(parent).navigation.parent;}
+ }
+ const draftParents=new Set(base.entries.filter(e=>e.draft).map(e=>e.navigation.parent));
+ for(const entry of entries){
+  const nav=entry.navigation,c=changes.get(nav.id);
+  if(!c)continue;
+  const before=prior.get(nav.id);
+  const structural=!before||before.navigation.parent!==nav.parent||(before.navigation.order??null)!==(nav.order??null);
+  const renamed=before&&before.title!==entry.title;
+  if(!structural&&!renamed)continue;
+  if(before?.draft)fail('documento borrador no editable por este circuito.');
+  if(oldProtected.has(nav.id)||newProtected.has(nav.id)||(structural&&protectedAncestors.has(nav.id)))fail('ámbito protegido (fuentes/Aurora).');
+  if(structural&&(draftParents.has(nav.parent)||before&&draftParents.has(before.navigation.parent)))fail('orden no verificable: hermanos borradores no visibles.');
+ }
+}
 // Copy/import accepts plain Markdown, not MDX modules, semantic records,
 // relative resource paths or rich HTML. Unsupported documents are rejected,
 // never silently flattened or rewritten. Existing documents are not rewritten.
@@ -59,8 +97,8 @@ function remapPlain(body,mapping,index,hasFragment=()=>false){
   const fragment=draft?draft[2]??'':source.slice(('doc:'+old).length);
   const id=mapping.get(old)??old;
   if(!index.nodes[id])fail('referencia no publicada o desconocida: '+source);
-  // Plain Markdown creates no ref-* targets. Existing rich/fragment references
-  // require a separate validated content/fragment-aware import.
+  // Plain Markdown creates no ref-* targets. Destinations require explicit
+  // verified TreeTable anchors (including other documents in the batch).
   if(fragment&&!hasFragment(id,fragment.slice(1)))fail('referencia a fragmento requiere destino explícito y verificado: '+source);
   const next='doc:'+id+fragment;
   if(next===source)return;
@@ -96,6 +134,8 @@ export function planDocumentTransaction(snapshot,changes){
  const usedUrls=new Set(base.entries.map(e=>e.url));
  let provisional=0;
  const prepared=changes.map(change=>{
+  if(!change||typeof change!=='object'||Array.isArray(change)||Object.keys(change).some(k=>!['id','tempId','parent','order','title','create'].includes(k)))fail('operación documental no admitida.');
+  if(Object.hasOwn(change,'create')&&(!change.create||typeof change.create!=='object'||Array.isArray(change.create)||change.title!==undefined))fail('alta documental ambigua.');
   if(change.create){
    if(!titleOk(change.create.title))fail('título nuevo inválido.');
    if(Object.keys(change.create).some(k=>!['title','body','copyNamespace','imported','created'].includes(k)))fail('metadatos de alta no soportados.');
@@ -116,6 +156,7 @@ export function planDocumentTransaction(snapshot,changes){
  });
  if(new Set(newEntries.map(e=>e.url)).size!==newEntries.length)fail('ruta duplicada.');
  const index=buildNavigationIndex(newEntries),files=[];
+ assertDocumentScope(base,newEntries,byId);
  const targets=new Map();
  function collectTargets(id,blocks){
   const found=new Set();
@@ -136,14 +177,6 @@ export function planDocumentTransaction(snapshot,changes){
   }
   return targets.get(id)?.has(fragment)??false;
  }
- const isProtected=id=>{const n=base.index.nodes[id];return n&&/(?:^|\/)(?:fuentes|aurora)(?:\/|$)/i.test(n.url);};
- if(changes.some(c=>c.create?.created)){
-  for(const entry of newEntries){
-   const id=entry.navigation.id,c=byId.get(id);
-   if(!c)continue;
-   if([id,...index.nodes[id].ancestors].some(isProtected))fail('destino protegido (fuentes/Aurora).');
-  }
- }
  for(const entry of newEntries){
   const id=entry.navigation.id,c=byId.get(id);
   if(!c)continue;
@@ -158,7 +191,7 @@ export function planDocumentTransaction(snapshot,changes){
     mapping.set(oldId,mapping.get(alias));
    }
    const imported=c.create.imported;
-   const body=imported?renderImportBody(imported,path,text=>remapPlain(text,mapping,index,hasFragment)):remapPlain(c.create.body??'',mapping,index);
+   const body=imported?renderImportBody(imported,path,text=>remapPlain(text,mapping,index,hasFragment)):remapPlain(c.create.body??'',mapping,index,hasFragment);
    const archivePath=importArchiveDirectory+id+'.json';
    const marker=imported?'# astroxmind-import: '+archivePath+' | original-sha256: '+imported.original.sha256+'\n':'';
    if(imported){
@@ -191,6 +224,8 @@ export function planDocumentTransaction(snapshot,changes){
 export function copyDocumentBranch(snapshot,id,parent,order,{namespace='copy'}={}){
  const base=documentSnapshot(snapshot),nodes=getDescendants(base.index,id,{includeSelf:true});
  if(!base.index.nodes[parent]||id===base.index.rootId||!/^[A-Za-z0-9_-]+$/.test(namespace)||!Number.isSafeInteger(order)||order<0)fail('destino o rama de copia inválidos.');
+ const restricted=protectedIds(base.entries);
+ if(restricted.has(parent)||nodes.some(n=>restricted.has(n.id)))fail('ámbito protegido (fuentes/Aurora).');
  const allDescendants=base.entries.filter(e=>e.navigation.parent!==null&&!base.index.nodes[e.navigation.id]);
  if(allDescendants.some(e=>nodes.some(n=>n.id===e.navigation.parent)))fail('rama con borradores no copiable.');
  const alias=Object.fromEntries(nodes.map((n,i)=>[n.id,'@'+namespace+'-'+i]));
@@ -200,4 +235,22 @@ export function copyDocumentBranch(snapshot,id,parent,order,{namespace='copy'}={
   parsePlain(body);
   return {tempId:alias[n.id],parent:i?alias[n.parent]:parent,order:i?(n.order??i*10):order,create:{title:n.title,body,copyNamespace:alias}};
  });
+}
+
+
+// Recovery is a forward transaction on today's revision, never a Git rewind.
+// Only the selected extant identities are restored. Bodies, URLs, receipts,
+// newer documents and the current issued ledger are retained.
+export function planDocumentNavigationRestore(current,historical,ids){
+ const base=documentSnapshot(current),old=documentSnapshot(historical);
+ if(base.index.rootId!==old.index.rootId||old.issued.some(id=>!base.issued.includes(id)))fail('histórico incompatible con el registro actual.');
+ if(!Array.isArray(ids)||!ids.length||new Set(ids).size!==ids.length)fail('selección histórica vacía o duplicada.');
+ const changes=ids.map(id=>{
+  const before=old.index.nodes[id],now=base.index.nodes[id];
+  if(!before||!now)fail('identidad histórica no publicada o inexistente: '+id);
+  if(before.parent!==now.parent||before.order!==now.order||before.title!==now.title)return {id,parent:before.parent,order:before.order,...(before.title!==now.title?{title:before.title}:{})};
+  return null;
+ }).filter(Boolean);
+ const plan=planDocumentTransaction(current,changes);
+ return {historicalRevision:historical.revision,changes,plan};
 }
