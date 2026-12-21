@@ -28,25 +28,26 @@ async function head(request){
  if(!validSha(ref.object?.sha))throw Error('Revisión de GitHub no válida.');
  return ref.object.sha;
 }
-async function snapshot(win,request){
+async function snapshot(win,request,definition){
  const commit=await head(request);
  const data=await request(api+'/git/commits/'+commit);
  if(data.sha!==commit||!validSha(data.tree?.sha))throw Error('Árbol de GitHub no válido.');
- const documents=await Promise.all(branchPilot.documents.map(async d=>{
+ const documents=[];
+ for(let i=0;i<definition.documents.length;i+=8)documents.push(...await Promise.all(definition.documents.slice(i,i+8).map(async d=>{
   const file=await request(contents(d.path)+'?ref='+commit);
   return {...d,sha:file.sha,source:decode(win,file).replace(/\r\n/g,'\n')};
- }));
+ })));
  return {commit,tree:data.tree.sha,documents};
 }
-export function readBranchSnapshot(win){return snapshot(win,client(win));}
+export function readBranchSnapshot(win,definition=branchPilot){return snapshot(win,client(win),definition);}
 
 // All touched blobs are built in one tree/commit; only the last, non-forced
 // ref update publishes it. A concurrent change is not overwritten.
-export async function saveBranchPlan(win,plan,progress=()=>{}){
- if(plan?.branchId!==branchPilot.id||plan.documents?.length!==branchPilot.documents.length)throw Error('Plan de rama no válido.');
+export async function saveBranchPlan(win,plan,progress=()=>{},definition=branchPilot){
+ if(plan?.branchId!==definition.id||plan.documents?.length!==definition.documents.length)throw Error('Plan de rama no válido.');
  const request=client(win);
  progress('Revalidando todos los documentos frente a GitHub…');
- const current=await snapshot(win,request);
+ const current=await snapshot(win,request,definition);
  const changed=[];
  const revision=win.crypto.randomUUID(),date=new Date().toISOString();
  for(const [i,s] of current.documents.entries()){
@@ -65,10 +66,10 @@ export async function saveBranchPlan(win,plan,progress=()=>{}){
   changed.push({path:s.path,markdown});
  }
  if(!changed.length)return {unchanged:true,count:0};
- progress('Preparando un único commit para '+changed.length+' artículos…');
+ progress('Preparando un único commit para '+changed.length+' documentos…');
  const tree=await request(api+'/git/trees','POST',{base_tree:current.tree,tree:changed.map(d=>({path:d.path,mode:'100644',type:'blob',content:d.markdown}))});
  if(!validSha(tree.sha))throw Error('No se pudo comprobar el árbol preparado.');
- const commit=await request(api+'/git/commits','POST',{tree:tree.sha,parents:[current.commit],message:'Editar rama Título IX desde AstroXmind ['+revision+']'});
+ const commit=await request(api+'/git/commits','POST',{tree:tree.sha,parents:[current.commit],message:'Editar rama '+definition.id+' desde AstroXmind ['+revision+']'});
  if(!validSha(commit.sha)||commit.tree?.sha!==tree.sha||commit.parents?.length!==1||commit.parents[0].sha!==current.commit)throw Error('No se pudo verificar el commit preparado.');
  // Verify the exact data before moving the ref, not after publication.
  for(const d of changed){
@@ -81,3 +82,4 @@ export async function saveBranchPlan(win,plan,progress=()=>{}){
  if(ref.object?.sha!==commit.sha)throw Error('No se pudo confirmar la actualización de la rama. Comprueba GitHub antes de repetir.');
  return {unchanged:false,count:changed.length,commit:commit.sha,url:'https://github.com/'+repository+'/commit/'+commit.sha};
 }
+

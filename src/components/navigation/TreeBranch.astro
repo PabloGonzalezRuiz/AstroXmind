@@ -13,7 +13,7 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
 ---
 <li>
   <a href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a>
-  {branchAvailable(index,id) && <details data-branch-xmind-menu data-settings-url={import.meta.env.BASE_URL.replace(/\/$/,'')+'/configuracion/'}>
+  {branchAvailable(index,id) && <details data-branch-xmind-menu data-branch-id={id} data-settings-url={import.meta.env.BASE_URL.replace(/\/$/,'')+'/configuracion/'}>
     <summary aria-label="Opciones XMind de rama">⋯ Opciones de rama</summary>
     <button type="button" data-branch-xmind-download>Descargar rama XMind</button>
     <button type="button" data-branch-xmind-upload>Importar rama XMind</button>
@@ -31,4 +31,5 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
   a[aria-current] { background: var(--sl-color-text-accent); color: var(--sl-color-text-invert); font-weight: 600; }
   a:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 2px; }
 </style>
+
 

@@ -6,7 +6,7 @@ import TreeBranch from './TreeBranch.astro';
 const context = Astro.locals.documentNavigation;
 ---
 {context ? <>
-  <nav aria-label="Árbol de documentos" data-pagefind-ignore data-sync-sidebar>
+  <nav aria-label="Árbol de documentos" data-pagefind-ignore data-sync-sidebar data-xmind-navigation={JSON.stringify(context.index)}>
     <p>Documentos</p>
     <ul><TreeBranch index={context.index} id={context.index.rootId} currentId={context.current.id} /></ul>
   </nav>
@@ -102,3 +102,4 @@ const context = Astro.locals.documentNavigation;
 [data-branch-xmind-review] pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:14rem; overflow:auto; padding:.5rem; }
 [data-branch-xmind-dialog] a:not([hidden]) { display:block; margin:.5rem 0; }
 </style>
+
