@@ -165,13 +165,26 @@ test('native topic without provenance can only be staged for review',()=>{
  assert.notEqual(p.branch.id,'local');
 });
 test('legacy export stays readable without adding version fields or topic styles',()=>{
- const b=generate(core,destination,'Destino'),d=read(b);
+ // Reproduce an old archive with a map-only theme and an unstyled child.
+ // New exports are intentionally styled; old bound files must remain intact.
+ const generated=generate(core,destination,'Destino');
+ const b=change((children,sheet)=>{
+  delete children[0].style;
+  sheet.theme={map:sheet.theme.map};
+ },generated),d=read(b);
  assert.equal(d.meta.dataStructureVersion,undefined);
  assert.equal([...d.nodes.values()][1].n.style,undefined);
- assert.equal(read(variant(core,b,'DL')).sheets[0].rootTopic.children.attached[0].style,undefined);
+ const modern=variant(core,b,'DL');
+ assert.equal(read(modern).sheets[0].rootTopic.children.attached[0].style,undefined);
+ for(const archive of [b,modern]){
+  const sheet=read(archive).sheets[0],args=[core,archive,sheet.id,sheet.rootTopic.id];
+  const p=projectTreeTableForAstro(...args);
+  assert.deepEqual(Buffer.from(restoreTreeTableFromAstro(...args,p.mdx).bytes),Buffer.from(archive));
+ }
 });
 test('loss of one extension among several and missing lab payload',()=>{
  const loss=change(a=>a[0].extensions.shift());
  assert.ok(compare(core,base,loss).changes.includes('loss'));
  assert.throws(()=>read(change(a=>delete a[0].extensions.at(-1).content)));
 });
+

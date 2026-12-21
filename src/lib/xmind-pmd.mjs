@@ -11,11 +11,11 @@ export function declareXmindFormatVersion(metadata,mode='DL'){
   ...(mode.includes('L')?{layoutEngineVersion:'5'}:{})};
 }
 
-export function exportSemanticTreeTable(...args){
-  return createSemanticArchive(...args).archive;
+export function exportSemanticTreeTable(core,pmd,title,promptVersion,styles,sourceHash){
+  return createSemanticArchive(core,pmd,title,promptVersion,styles,sourceHash,{formatVersion:'DL'}).archive;
 }
 
-export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash){
+export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion}={}){
  const cells=orderedCells(semanticLabRows(pmd));
  if(!cells.length)throw Error('Pega primero una lista PMD en el editor.');
 
@@ -51,9 +51,11 @@ export function createSemanticArchive(core,pmd,title,promptVersion,styles=new Ma
   }
  }
 
+ const metadata={creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})};
+ // Keep the unversioned archive constructor for the A/D/L/DL factorial controls.
  let archive=core.zipSync({
   'content.json':core.strToU8(JSON.stringify([{id:sheetId,title,rootTopic:root,theme:xmindExportTheme(cells,styles)}])),
-  'metadata.json':core.strToU8(JSON.stringify(declareXmindFormatVersion({creator:{name:'AstroXmind'},...(promptVersion?{promptVersion}:{}),...(sourceHash?{pmdSha256:sourceHash}:{})}))),
+  'metadata.json':core.strToU8(JSON.stringify(formatVersion?declareXmindFormatVersion(metadata,formatVersion):metadata)),
   'manifest.json':core.strToU8(JSON.stringify({'file-entries':{'content.json':{},'metadata.json':{}}})),
  });
  if(descriptive.size){
