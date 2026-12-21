@@ -3,6 +3,13 @@ import {pmdRows,semanticLabRows} from './pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from './wiki-editor-mdx.mjs';
 import {orderedCells,topicTitle,structuralMarker,describeCell} from './xmind-cells.mjs';
 
+// Version fields established by the D/L/DL native compatibility experiment.
+export function declareXmindFormatVersion(metadata,mode='DL'){
+ if(!['D','L','DL'].includes(mode))throw Error('Versión XMind no admitida.');
+ return {...metadata,...(mode.includes('D')?{dataStructureVersion:'3'}:{}),
+  ...(mode.includes('L')?{layoutEngineVersion:'5'}:{})};
+}
+
 export function exportSemanticTreeTable(...args){
   return createSemanticArchive(...args).archive;
 }

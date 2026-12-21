@@ -1,4 +1,4 @@
-import {createSemanticArchive} from './xmind-pmd.mjs';
+import {createSemanticArchive,declareXmindFormatVersion} from './xmind-pmd.mjs';
 import {structuralMarker} from './xmind-cells.mjs';
 import {hashText} from './semantic-core.mjs';
 import {mirrorArticle} from './leg-approval.mjs';
@@ -60,7 +60,9 @@ export async function exportArticleXmind(core,source,path,id,styles=new Map()){
   const style=theme[category]??={id:crypto.randomUUID(),properties:{}};
   (style.properties??={})['fo:text-align']='left';
  }
- const bytes=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):entry.readBytes()])));
+ const metadata=declareXmindFormatVersion(doc.metadata);
+ const bytes=core.zipSync(Object.fromEntries(doc.entries.map(entry=>[entry.name,entry.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):
+   entry.name==='metadata.json'?core.strToU8(JSON.stringify(metadata)):entry.readBytes()])));
  return {bytes,filename:article.title+'.xmind'};
 }
 function readBinding(root){

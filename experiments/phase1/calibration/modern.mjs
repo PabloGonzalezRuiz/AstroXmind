@@ -4,7 +4,7 @@ import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {isDeepStrictEqual as same} from 'node:util';
 import {inventory,diagnosticInventory} from './zip-inventory.mjs';
-import {createSemanticArchive} from '../../../src/lib/xmind-pmd.mjs';
+import {createSemanticArchive,declareXmindFormatVersion} from '../../../src/lib/xmind-pmd.mjs';
 
 export const hash=b=>createHash('sha256').update(b).digest('hex');
 const provider='org.astroxmind.lab.identity';
@@ -97,9 +97,7 @@ export function variant(core,base,mode){
  requireValid(meta.creator?.name==='AstroXmind' && [...nodes.values()].every(t=>t.tag)
   && !('dataStructureVersion' in meta || 'layoutEngineVersion' in meta));
  requireValid(['D','L','DL'].includes(mode));
- if(mode.includes('D'))meta.dataStructureVersion='3';
- if(mode.includes('L'))meta.layoutEngineVersion='5';
- entries['metadata.json']=core.strToU8(JSON.stringify(meta));
+ entries['metadata.json']=core.strToU8(JSON.stringify(declareXmindFormatVersion(meta,mode)));
  return core.zipSync(entries);
 }
 
