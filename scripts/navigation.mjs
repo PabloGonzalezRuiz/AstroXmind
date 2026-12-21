@@ -3,15 +3,15 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readIssuedIds, loadNavigation } from './navigation-content.mjs';
 
+import { createNavigationIdAllocator } from '../src/lib/navigation/identity.mjs';
+
 export function reserveNavigationId(ledgerPath) {
   const lock = ledgerPath + '.lock';
   const temporary = ledgerPath + '.tmp';
   const fd = openSync(lock, 'wx');
   try {
     const issued = readIssuedIds(ledgerPath);
-    const next = issued.filter(id => /^[0-9a-f]{12}$/.test(id)).reduce((max, id) => Math.max(max, Number.parseInt(id, 16)), 0) + 1;
-    if (next > 0xffffffffffff) throw new Error('Navegación: espacio hexadecimal de IDs agotado.');
-    const id = next.toString(16).padStart(12, '0');
+    const id = createNavigationIdAllocator(issued)();
     writeFileSync(temporary, JSON.stringify({ version: 1, issued: [...issued, id] }, null, 2) + '\n');
     renameSync(temporary, ledgerPath);
     return id;
