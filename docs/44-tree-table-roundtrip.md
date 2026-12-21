@@ -87,3 +87,10 @@ Pablo acepta los cinco casos del simulador V2. Plegado selectivo por presencia d
 ## Continuidad TT-05 · 2026-12-06 (16:55 CET)
 
 El contrato histórico anterior queda sustituido en lo relativo a columnas artificiales: ambas procedencias usan numeración nativa XMind, original marcada, editorial sin marcador; contador compartido y proyección de celda en wiki. Banco real arábigo reexportado: comparación previa satisfactoria (27 nodos, 5 originales, 6 editoriales, dos PATATA). Desktop final y formatos restantes no certificados.
+
+
+## HYBRID-EDIT-01 · Punto de entrada XMind de la elaboración constitucional
+
+En el menú lateral (…) de la tabla árbol de una elaboración con raíz única y registro LEG-MIRROR no validado: **Descargar XMind (punto de entrada)** y **Subir XMind**. También se ofrecen desde la propia tabla. Las notas nativas de la raíz contienen `AstroXmind:article-roundtrip:1` y JSON con documentId (navegación), representationId, path, revision, review, sourceHash, bodyHash y projectionHash. El archivo puede renombrarse. La identidad permite localizar el destino sin interpretar títulos ni nombres de archivo. No contiene credenciales. Conservar las notas, marcadores de descripción, numeración original y una hoja con una única raíz TreeTable.
+
+La importación usa el lector y proyección nativos del núcleo fijado, no el escritor vinculado TT-05 que impide cambiar topología. Admite edición de ramas; comprueba identidad y revisión, literal y numeración; abre el editor semántico con vista previa y exige Guardar PMD usando la conexión GitHub existente. La transición LEG-MIRROR mantiene el BOE y el historial; una elaboración validada queda protegida. Si la proyección no cambia, no crea revisión. No se envía el archivo a servicios externos. La persistencia real de las propiedades al guardar con XMind Desktop queda pendiente de aceptación física.

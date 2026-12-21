@@ -247,3 +247,41 @@ test('XM-NATIVE-STYLE-03 preserves descriptor and original number appearance thr
   }
  }finally{dom.window.close();}
 });
+
+test('HYBRID-EDIT-01: artículo 59 XMind con identidad raíz, edición de ramas y sustitución localizada',async()=>{
+ const {exportArticleXmind,importArticleXmind,readArticleXmindIdentity}=await import('../src/lib/article-xmind-roundtrip.mjs');
+ const {mirrorArticle,transitionMirror}=await import('../src/lib/leg-approval.mjs');
+ const core=await import(new URL('../dist/'+tt05CoreAsset,import.meta.url));
+ const path='src/content/docs/fuentes/legislacion/000_constitucion-1978/0700-articulo-059.mdx';
+ const source=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+ const id='Constitucion1978.TituloII.Articulo059';
+ const article=mirrorArticle(source,path,id);
+ assert.ok(article?.item.record);
+ const {bytes,filename}=await exportArticleXmind(core,source,path,id);
+ assert.equal(filename,'Artículo 59.xmind');
+ const identity=readArticleXmindIdentity(core,bytes);
+ assert.equal(identity.documentId,id);
+ assert.equal(identity.path,path);
+ assert.equal(identity.revision,article.item.record.revision);
+ assert.ok((await importArticleXmind(core,bytes,source,path,id)).unchanged);
+ const native=core.readNativeXMind(bytes),root=native.sheets[0].topics[0].raw;
+ const zip=()=>core.zipSync(Object.fromEntries(native.entries.map(e=>[e.name,e.name==='content.json'?core.strToU8(JSON.stringify(native.content)):e.readBytes()])));
+ // Remove one editorial group, lifting its children in the same legal order.
+ const first=root.children.attached[0].children.attached;
+ const index=first.findIndex(t=>t.title==='PERSONAS LLAMADAS');
+ assert.ok(index>=0);
+ const group=first[index];first.splice(index,1,...group.children.attached);
+ const edited=zip();
+ const result=await importArticleXmind(core,edited,source,path,id);
+ assert.equal(result.unchanged,false);assert.doesNotMatch(result.body,/PERSONAS LLAMADAS/);
+ const next=await transitionMirror(source,{path,id,state:'draft',body:result.body,expectedSource:source});
+ const updated=mirrorArticle(next,path,id);
+ assert.equal(updated.legal,article.legal);assert.equal(updated.item.record.revision,article.item.record.revision+1);
+ assert.equal(updated.item.record.history.at(-1).body,article.item.body);
+ await assert.rejects(importArticleXmind(core,edited,next,path,id),/revisión anterior/);
+ const previous=root.notes;delete root.notes;
+ await assert.rejects(importArticleXmind(core,zip(),source,path,id),/identidad AstroXmind/);
+ root.notes=previous;
+ first[0].title='Texto alterado.';
+ await assert.rejects(importArticleXmind(core,zip(),source,path,id),/literal/);
+});

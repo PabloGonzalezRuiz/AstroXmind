@@ -943,3 +943,21 @@ test('Eco Android comparte estado multimedia y no revela el título del document
  Object.defineProperty(win.navigator,'mediaSession',{get(){throw Error('disabled');}});
  assert.doesNotThrow(()=>mediaState(win,'playing'));
 });
+
+test('HYBRID-EDIT-01: las opciones XMind del menú lateral se vinculan a la tabla concreta',()=>{
+ const dom=new JSDOM('<nav data-sync-sidebar><a aria-current="page">Actual</a></nav><eco-markdown-reader><article class="sl-markdown-content"><astro-xmind-tree-table></astro-xmind-tree-table><astro-xmind-tree-table></astro-xmind-tree-table></article></eco-markdown-reader>');
+ try{
+  const d=dom.window.document,tables=d.querySelectorAll('astro-xmind-tree-table'),calls=[];
+  installEcoSidebar(d);
+  // The canonical editor may register actions after the sidebar has initialized.
+  for(const name of ['download','upload']){
+   const b=d.createElement('button');b.setAttribute('data-semantic-xmind-'+name,'');b.addEventListener('click',()=>calls.push(name));tables[0].append(b);
+  }
+  const button=n=>[...d.querySelectorAll('[data-eco-local-tree] button')].find(b=>b.textContent==='Tabla '+n);
+  button(1).parentElement.querySelector('.eco-sidebar-more').click();
+  const options=button(1).parentElement.querySelectorAll('[data-eco-xmind-action]');
+  assert.equal(options.length,2);options[0].click();options[1].click();assert.deepEqual(calls,['download','upload']);
+  button(2).parentElement.querySelector('.eco-sidebar-more').click();
+  assert.equal(button(2).parentElement.querySelectorAll('[data-eco-xmind-action]').length,0);
+ }finally{dom.window.close();}
+});
