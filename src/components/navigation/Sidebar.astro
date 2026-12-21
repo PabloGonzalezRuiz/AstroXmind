@@ -15,7 +15,8 @@ const context = Astro.locals.documentNavigation;
 <script>
   import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
   import {installEcoSidebar} from '../../lib/eco-sidebar.mjs';
-  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); };
+  import {installBranchXmind} from '../../lib/branch-xmind-ui.mjs';
+  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); installBranchXmind(document); };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEcoSidebar,{once:true});else initEcoSidebar();
   const revealCurrentDocument = () => {
     const current = document.querySelector<HTMLElement>('[data-sync-sidebar] a[aria-current="page"]');
@@ -85,4 +86,19 @@ const context = Astro.locals.documentNavigation;
 
 <style is:global>
 [data-eco-representation-icon] { display:inline-block; inline-size:.85em; block-size:.85em; margin-inline-end:.25em; vertical-align:-.05em; color:inherit; opacity:.8; pointer-events:none; }
+</style>
+
+
+<style is:global>
+[data-branch-xmind-dialog] { width:min(48rem,calc(100vw - 2rem)); max-height:90dvh; overflow:auto; padding:1rem; border:1px solid var(--sl-color-gray-4); border-radius:.5rem; background:var(--sl-color-bg); color:var(--sl-color-text); }
+[data-branch-xmind-dialog]::backdrop { background:#0009; }
+[data-branch-xmind-dialog] header { display:flex; justify-content:space-between; align-items:start; gap:1rem; }
+[data-branch-xmind-dialog] h2 { margin:0; font-size:1.15rem; }
+[data-branch-xmind-dialog] button { background:var(--sl-color-bg);color:inherit;border:1px solid var(--sl-color-gray-3);border-radius:.4rem;padding:.5rem .75rem;margin:.5rem .25rem .5rem 0;cursor:pointer; }
+[data-branch-xmind-dialog] [data-branch-xmind-save] { background:var(--sl-color-text-accent);color:var(--sl-color-text-invert); }
+[data-branch-xmind-dialog] button:disabled { opacity:.5;cursor:default; }
+[data-branch-xmind-status][data-state="error"] { color:var(--sl-color-red-high); }
+[data-branch-xmind-review] section { border-top:1px solid var(--sl-color-gray-5); padding:.5rem 0; }
+[data-branch-xmind-review] pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:14rem; overflow:auto; padding:.5rem; }
+[data-branch-xmind-dialog] a:not([hidden]) { display:block; margin:.5rem 0; }
 </style>
