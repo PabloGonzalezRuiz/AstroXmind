@@ -1,6 +1,6 @@
 import {loadPinnedCore} from '../tt05-core-pin.mjs';
 import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox,readHistoricalDocumentSnapshot} from './document-persist.mjs';
-import {exportContentXmind,reviewNavigationExchange} from './xmind-content.mjs';
+import {exportContentXmind,reviewNavigationExchange,OrphanContentError} from './xmind-content.mjs';
 import {readContentBlocks} from './document-blocks.mjs';
 import {splitDocumentSource} from './document-source.mjs';
 import {documentSnapshot,planDocumentNavigationRestore,copyDocumentBranch,planDocumentTransaction} from './document-transaction.mjs';
@@ -100,10 +100,44 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
    if(!/\.xmind$/i.test(file.name)||file.size<22||file.size>32*1024*1024)throw Error('Selecciona un XMind de hasta 32 MiB.');
    const s=await getSnapshot();
    const core=await loadCore(),bytes=new Uint8Array(await file.arrayBuffer());
-   proposal=await reviewNavigationExchange(core,bytes,s,scope);
-   showProposal(s);
+   try{
+    proposal=await reviewNavigationExchange(core,bytes,s,scope);showProposal(s);
+   }catch(error){
+    if(!(error instanceof OrphanContentError))throw error;
+    showOrphans(error,core,bytes,s);
+   }
   });
  });
+ function showOrphans(error,core,bytes,s){
+  message(error.message,'error');
+  const choices=[];
+  for(const orphan of error.orphans){
+   const label=el('label',orphan.path.join(' / ')+' — '+orphan.title);
+   const select=el('select');select.dataset.navXmind='orphan-destination';
+   const empty=el('option','Seleccionar destino…');empty.value='';select.append(empty);
+   for(const destination of error.destinations){
+    const option=el('option',destination.path.join(' / ')+' · '+destination.id);
+    option.value=destination.id;select.append(option);
+   }
+   label.append(select);review.append(label);choices.push({orphan,select});
+  }
+  if(!error.destinations.length){
+   review.append(el('p','No hay bloques nuevos vacíos compatibles. Corrige el mapa y vuelve a revisarlo.'));return;
+  }
+  const confirm=button('Confirmar destinos y revisar cambios','orphan-review');review.append(confirm);
+  const check=()=>{
+   const selected=choices.map(c=>c.select.value);
+   confirm.disabled=selected.some(v=>!v)||new Set(selected).size!==selected.length;
+  };
+  choices.forEach(c=>c.select.addEventListener('change',check));check();
+  confirm.addEventListener('click',()=>void run(async()=>{
+   if(!review.contains(confirm)||snapshot!==s||confirm.disabled)return;
+   const relocations=choices.map(c=>({source:c.orphan.id,target:c.select.value}));
+   proposal=null;save.hidden=true;
+   proposal=await reviewNavigationExchange(core,bytes,s,scope,{relocations});
+   review.replaceChildren();showProposal(s);
+  }));
+ }
  function showProposal(s,historical){
   const base=documentSnapshot(s),before=base.index;
   for(const c of proposal.changes){
@@ -159,3 +193,4 @@ export function installNavigationXmind(doc,{loadCore=loadPinnedCore,readSnapshot
   reset();receipt.href=result.url;receipt.hidden=false;message('Commit confirmado en '+branch+': '+result.commit.slice(0,7)+'. No se ha modificado main.','success');
  }));
 }
+

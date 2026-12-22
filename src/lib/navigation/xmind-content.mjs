@@ -123,12 +123,57 @@ export async function exportContentXmind(core,snapshot,id){
  const output=zip(core,doc);inspect(core,output);
  return {bytes:output,filename:id+'-rama-editable.xmind'};
 }
-export async function reviewNavigationExchange(core,bytes,snapshot,id){
- const inspected=inspect(core,bytes);
- return notes(inspected.root).startsWith(root2)?planContentTree(inspected,snapshot,id):planNavigationXmindImport(core,bytes,snapshot,id);
+// A detached source line is not a new document. Only explicitly chosen empty,
+// new Markdown blocks can receive it; the ordinary planner still validates the
+// resulting tree, identities, references, protected paths and snapshot.
+export class OrphanContentError extends Error{
+ constructor(orphans,destinations){
+  super('Rama XMind: contenido huérfano. Selecciona un bloque Markdown nuevo y vacío para cada línea.');
+  this.orphans=orphans;this.destinations=destinations;
+ }
 }
-export async function planContentXmindImport(core,bytes,snapshot,id){return planContentTree(inspect(core,bytes),snapshot,id);}
-async function planContentTree(inspected,snapshot,id){
+function resolveOrphanLines(root,docIds,native,relocations){
+ const orphans=[],destinations=[],pending=[{t:root,path:[]}];
+ while(pending.length){
+  const {t,path}=pending.pop(),here=[...path,t.title];
+  for(const c of attached(t)){
+   const bound=docIds.has(c.id)||native.has(c.id);
+   if(!bound&&!notes(c)&&c.title.startsWith('│ ')){
+    if(attached(c).length||extra(c))fail('contenido huérfano con adjuntos o descendientes; corrige el XMind.');
+    orphans.push({node:c,parent:t,path:here});
+   }else if(!bound&&!notes(c)&&/^Nuevo bloque: (markdown|tree|treetable|matrix)$/.test(c.title)){
+    if(c.title==='Nuevo bloque: markdown'&&!attached(c).length&&!extra(c))
+     destinations.push({node:c,path:[...here,c.title]});
+   }else if(!notes(c).startsWith(blockPrefix)&&!native.has(c.id)){
+    pending.push({t:c,path:here});
+   }
+  }
+ }
+ if(!Array.isArray(relocations))fail('reubicación inválida.');
+ if(!orphans.length){if(relocations.length)fail('reubicación obsoleta.');return;}
+ if(!relocations.length)throw new OrphanContentError(
+  orphans.map(o=>({id:o.node.id,title:o.node.title,path:o.path})),
+  destinations.map(d=>({id:d.node.id,path:d.path})));
+ if(relocations.length!==orphans.length)fail('confirma el destino de cada contenido huérfano.');
+ const source=new Map(orphans.map(o=>[o.node.id,o])),target=new Map(destinations.map(d=>[d.node.id,d]));
+ const used=new Set(),moves=[];
+ for(const choice of relocations){
+  const o=source.get(choice?.source),d=target.get(choice?.target);
+  if(!o||!d||used.has(d.node.id))fail('reubicación inválida, repetida o no disponible.');
+  source.delete(o.node.id);used.add(d.node.id);moves.push([o,d]);
+ }
+ for(const [o,d] of moves){
+  o.parent.children.attached=attached(o.parent).filter(c=>c!==o.node);
+  d.node.children={attached:[o.node]};
+ }
+}
+
+export async function reviewNavigationExchange(core,bytes,snapshot,id,options={}){
+ const inspected=inspect(core,bytes);
+ return notes(inspected.root).startsWith(root2)?planContentTree(inspected,snapshot,id,options):planNavigationXmindImport(core,bytes,snapshot,id);
+}
+export async function planContentXmindImport(core,bytes,snapshot,id,options={}){return planContentTree(inspect(core,bytes),snapshot,id,options);}
+async function planContentTree(inspected,snapshot,id,{relocations=[]}={}){
  const {root}=inspected,manifest=jsonNote(root,root2),created=new Date().toISOString();
  const base=documentSnapshot(snapshot),nav=manifest.navigation;
  if(nav?.revision!==snapshot.revision||nav.rootId!==id||!Array.isArray(nav.bindings)||!Array.isArray(manifest.bindings))fail('origen o revisión obsoleta.');
@@ -144,6 +189,7 @@ async function planContentTree(inspected,snapshot,id){
   if(!e||e.meta||m.owner!==e.owner||m.kind!==e.block.kind||m.revision!==e.revision||m.hash!==await hashText(e.block.markdown)||m.mode!==projection(e.block,false).mode||typeof m.topic!=='string'||native.has(m.topic)||docIds.has(m.topic))fail('vinculación de bloque inválida.');
   e.meta=m;native.set(m.topic,m.id);
  }
+ resolveOrphanLines(root,docIds,native,relocations);
  const blocksByDoc=new Map(),seen=new Set(),pending=[root];
  while(pending.length){
   const t=pending.pop(),owner=t===root?id:notes(t).startsWith(docPrefix)?jsonNote(t,docPrefix).id:null;
@@ -201,3 +247,4 @@ async function planContentTree(inspected,snapshot,id){
  const result=[...changes.values(),...newByAlias.values()];
  return {changes:result,plan:planDocumentTransaction(snapshot,result)};
 }
+

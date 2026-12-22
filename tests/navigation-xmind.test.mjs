@@ -242,3 +242,78 @@ test('v2 experimental UI reviews heterogeneous content and copies a compatible b
   save.click();await until(()=>saves===1&&dialog.querySelector('[role=status]').textContent.includes('Commit confirmado'));
  }finally{window.close();}
 });
+
+
+test('P08-FIX: detached copied source line is recovered only with explicit destination',async()=>{
+ const {exportContentXmind,reviewNavigationExchange,OrphanContentError}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture,applyContentPlan}=await import('./navigation-content-fixture.mjs');
+ const {mockGit,nextCommit}=await import('./navigation-git-helper.mjs');
+ const {readDocumentSnapshot,saveDocumentTransaction}=await import('../src/lib/navigation/document-persist.mjs');
+ const fixture=contentFixture(),mock=mockGit(fixture);
+ const base=await readDocumentSnapshot({atob},fixture.target,{request:mock.request});
+ const {bytes}=await exportContentXmind(core,base,'Root');
+ const edited=edit(bytes,r=>{
+  r.children.attached[2].children.attached.push({id:'empty-block',title:'Nuevo bloque: markdown'});
+  r.children.attached.push({id:'copied-line',title:'│ Copia independiente.'});
+ });
+ const before=Buffer.from(edited);
+ await assert.rejects(reviewNavigationExchange(core,edited,base,'Root'),e=>{
+  assert.ok(e instanceof OrphanContentError);
+  assert.deepEqual(e.orphans,[{id:'copied-line',title:'│ Copia independiente.',path:['Root']}]);
+  assert.deepEqual(e.destinations,[{id:'empty-block',path:['Root','C','Nuevo bloque: markdown']}]);
+  return true;
+ });
+ for(const relocations of [[{source:'copied-line',target:'missing'}],[{source:'wrong',target:'empty-block'}],[{source:'copied-line',target:'empty-block'},{source:'copied-line',target:'empty-block'}]])
+  await assert.rejects(reviewNavigationExchange(core,edited,base,'Root',{relocations}),/reubicación|confirma/);
+ assert.equal(mock.patches,0);
+ const relocations=[{source:'copied-line',target:'empty-block'}];
+ const {changes,plan}=await reviewNavigationExchange(core,edited,base,'Root',{relocations});
+ assert.deepEqual(Buffer.from(edited),before);
+ assert.deepEqual(plan.reserved,[]);
+ assert.equal(changes.length,1);assert.equal(changes[0].id,'C');
+ assert.deepEqual(changes[0].blocks[1],{id:'nuevo:empty-block',kind:'markdown',markdown:'Copia independiente.'});
+ assert.equal(plan.files.length,1);
+ const result=await saveDocumentTransaction({atob},fixture.target,base,changes,plan,{request:mock.request});
+ assert.equal(result.commit,nextCommit);assert.equal(mock.patches,1);
+ const next=applyContentPlan(base,plan,nextCommit),roundtrip=await exportContentXmind(core,next,'Root');
+ assert.equal((await reviewNavigationExchange(core,roundtrip.bytes,next,'Root')).plan.files.length,0);
+ await assert.rejects(reviewNavigationExchange(core,edited,next,'Root',{relocations}),/obsoleta/);
+ const unsafe=edit(bytes,r=>r.children.attached.push({id:'bad-line',title:'│ Copia',href:'https://example.org'}));
+ await assert.rejects(reviewNavigationExchange(core,unsafe,base,'Root'),/huérfano con adjuntos/);
+ const noTarget=edit(bytes,r=>r.children.attached.push({id:'lonely',title:'│ Sin destino'}));
+ await assert.rejects(reviewNavigationExchange(core,noTarget,base,'Root'),e=>e instanceof OrphanContentError&&e.destinations.length===0);
+});
+
+test('P08-FIX UI: no preselected destination or save until relocation and separate final review',async()=>{
+ const {JSDOM}=await import('jsdom');
+ const {installNavigationXmind}=await import('../src/lib/navigation/xmind-navigation-ui.mjs');
+ const {contentFixture}=await import('./navigation-content-fixture.mjs');
+ const {exportContentXmind}=await import('../src/lib/navigation/xmind-content.mjs');
+ const fixture=contentFixture(),dom=new JSDOM('<details data-branch-id="Root"><button data-nav-xmind-experiment>Editar</button></details>',{url:'https://test.example'});
+ const {window}=dom,{document}=window;
+ let saves=0;
+ const until=async predicate=>{for(let i=0;i<200&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate());};
+ try{
+  installNavigationXmind(document,{loadCore:async()=>core,readSnapshot:async()=>fixture,saveTransaction:async(_w,target,s,changes,plan)=>{
+   assert.equal(target,fixture.target);assert.equal(s,fixture);assert.equal(saves++,0);
+   assert.equal(changes[0].id,'C');assert.equal(plan.reserved.length,0);
+   return {commit:'d'.repeat(40),url:'https://example.test/commit'};
+  }});
+  document.querySelector('[data-nav-xmind-experiment]').click();
+  const dialog=document.querySelector('[data-nav-xmind-dialog]'),select=k=>dialog.querySelector('[data-nav-xmind='+k+']'),target=dialog.querySelector('input[type=text]'),save=select('save');
+  target.value=fixture.target;target.dispatchEvent(new window.Event('input'));
+  const {bytes}=await exportContentXmind(core,fixture,'Root');
+  const edited=edit(bytes,r=>{
+   r.children.attached[2].children.attached.push({id:'empty-block',title:'Nuevo bloque: markdown'});
+   r.children.attached.push({id:'copied-line',title:'│ Copia independiente.'});
+  });
+  const picker=select('file');Object.defineProperty(picker,'files',{value:[{name:'rama.xmind',size:edited.length,arrayBuffer:async()=>Uint8Array.from(edited).buffer}]});
+  picker.dispatchEvent(new window.Event('change'));await until(()=>!!select('orphan-review'));
+  assert.ok(save.hidden&&save.disabled);assert.ok(select('orphan-review').disabled);
+  const destination=select('orphan-destination');assert.equal(destination.value,'');
+  destination.value='empty-block';destination.dispatchEvent(new window.Event('change'));
+  select('orphan-review').click();await until(()=>!save.disabled);
+  assert.equal(saves,0);assert.match(dialog.querySelector('[data-branch-xmind-review]').textContent,/Copia independiente/);
+  save.click();await until(()=>saves===1&&dialog.querySelector('[role=status]').textContent.includes('Commit confirmado'));
+ }finally{window.close();}
+});
