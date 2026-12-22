@@ -1,23 +1,16 @@
 // DOC-IMPORT-01: parsing and representation adapters. No evaluation of user MDX,
 // network, provider calls, or document identities allocated here.
-import {fromMarkdown} from 'mdast-util-from-markdown';
-import {gfmFromMarkdown} from 'mdast-util-gfm';
-import {gfm} from 'micromark-extension-gfm';
-import {mdxFromMarkdown} from 'mdast-util-mdx';
-import {mdxjs} from 'micromark-extension-mdxjs';
 import {hashText} from '../semantic-core.mjs';
-import {planComponentTransformation} from '../wiki-editor-transform.mjs';
-import {pmdRows} from '../pmd-rows.mjs';
 import {projectTreeTableForAstro} from '../xmind-pmd.mjs';
 import {normalizeNavigationDate} from './index.mjs';
 
 export const maxOriginalBytes=600*1024;
 export const maxImportDocuments=25;
 export const importArchiveDirectory='imports/documents/';
-export const importKinds=['markdown','tree','treetable','matrix'];
+import {importKinds,splitImportMarkdown} from './document-block-format.mjs';
+export {importKinds,splitImportMarkdown,parseImportMarkdown,validateImportBlock} from './document-block-format.mjs';
+import {renderContentBlocks} from './document-blocks.mjs';
 const fail=m=>{throw Error('Importación: '+m);};
-const parse=(text,mdx=false)=>fromMarkdown(text,{extensions:[gfm(),...(mdx?[mdxjs()]:[])],mdastExtensions:[gfmFromMarkdown(),...(mdx?[mdxFromMarkdown()]:[])]});
-function walk(node,fn){fn(node);for(const child of node.children??[])walk(child,fn);}
 export function encodeOriginal(bytes){
  let text='';for(let i=0;i<bytes.length;i+=8192)text+=String.fromCharCode(...bytes.subarray(i,i+8192));
  return btoa(text);
@@ -44,25 +37,6 @@ export async function verifyImportEvidence(record){
  const bytes=validateOriginal(record.original);
  if(await shaBytes(bytes)!==record.original.sha256)fail('huella del original alterada.');
  for(const block of record.blocks)if(await hashText(block.markdown)!==block.sha256)fail('huella de bloque alterada.');
-}
-export function splitImportMarkdown(markdown){
- if(typeof markdown!=='string'||markdown.length>120000||markdown.includes('\0'))fail('texto demasiado grande o inválido.');
- const tree=parse(markdown);
- const headings=[],blocks=[];
- // Keep each corresponding exact source span (including inter-block whitespace)
- // until reviewed; grouping avoids breaking lists or GFM tables.
- for(const node of tree.children){
-  if(node.type==='heading')headings.push({level:node.depth,title:markdown.slice(node.position.start.offset,node.position.end.offset)});
-  let kind=node.type==='table'?'matrix':node.type==='list'?'tree':'markdown';
-  if(kind==='tree'&&node.children.some(item=>item.children.some(child=>child.type==='list'))){
-   try{pmdRows(markdown.slice(node.position.start.offset,node.position.end.offset));kind='treetable';}catch{/* Retain a generic list. */}
-  }
-  const prev=blocks.at(-1),start=node.position.start.offset,end=node.position.end.offset;
-  if(kind==='markdown'&&prev?.kind==='markdown'){prev.end=end;continue;}
-  blocks.push({kind,start,end});
- }
- if(!blocks.length)return {headings,blocks:[{id:'b1',kind:'markdown',markdown}]};
- return {headings,blocks:blocks.map((b,i)=>({id:'b'+(i+1),kind:b.kind,markdown:markdown.slice(i===0?0:b.start,blocks[i+1]?.start??markdown.length)}))};
 }
 export function literalMarkdown(text){
  // Keep plain text literal rather than interpreting it as HTML or Markdown.
@@ -117,71 +91,8 @@ export function validateImportRecord(record){
 export function importDocumentExtension(record){
  return record.blocks.some(b=>b.kind!=='markdown')?'mdx':'md';
 }
-export function validateImportBlock(block,mdx){
- const ast=parse(block.markdown);
- if(block.kind==='tree'||block.kind==='treetable'){
-  if(ast.children.length!==1||ast.children[0].type!=='list')fail('el árbol requiere una lista Markdown completa; corrige el bloque o elige texto.');
- }
- if(block.kind==='matrix'){
-  if(ast.children.length!==1||ast.children[0].type!=='table')fail('la matriz requiere una tabla GFM con cabecera explícita.');
-  const rows=ast.children[0].children,width=rows[0].children.length;
-  if(!width||rows.some(r=>r.children.length!==width))fail('la matriz contiene filas no rectangulares.');
- }
- if(mdx){
-  // Parse user data in isolation; reject *all* user executable syntax, including
-  // ESM and JS expressions. Only the adapter below can introduce MDX constructs.
-  walk(parse(block.markdown,true),node=>{if(node.type.startsWith('mdx'))fail('MDX ejecutable no admitido; escapa el contenido o elige texto.');});
- }
-}
 export function renderImportBody(record,path,remap){
  validateImportRecord(record);
- const mdx=importDocumentExtension(record)==='mdx';
  const documentId=path.split('/').at(-1).split('.')[0];
- let source='',ranges=[];
- for(const b of record.blocks){
-  validateImportBlock(b,mdx);
-  const text=remap(b.markdown);
-  if(b.kind==='treetable'){
-   const start=source.length;source+=text.trim();ranges.push({start,end:source.length,blockId:b.id});source+='\n\n';
-  }else if(b.kind==='tree'||b.kind==='matrix'){
-   source+='<div data-eco-representation="'+b.kind+'" data-import-block="'+b.id+'">\n\n'+text.trim()+'\n\n</div>\n\n';
-  }else source+=text+'\n\n';
- }
- // Apply the shared catalog transformation from the end, using selection
- // offsets after any import insertion. For each pass, recompute its offset
- // relative to the inserted import (the preceding ranges are otherwise intact).
- let shift=0;
- for(const r of ranges.reverse()){
-  const start=r.start+shift,end=r.end+shift;
-  const result=planComponentTransformation({source,start,end,path});
-  if(!result.ok)fail(result.reason);
-  const delta=result.addedImport?result.after.value.indexOf('\n\n')+2:0;
-  source=result.after.value;
-  const opening=source.lastIndexOf('<'+result.name+'>',result.after.start);
-  if(opening<0)fail('no se pudo asociar la identidad de la tabla.');
-  source=source.slice(0,opening)+'{/* ax-xmind-table:'+documentId+':'+r.blockId+' */}\n'+source.slice(opening);
-  shift+=delta;
- }
- if(!mdx)return remap(source);
- const expected=record.blocks.filter(b=>b.kind!=='markdown');
- const actual=[];
- // Reject constructs introduced by an accidental cross-block interaction.
- for(const node of parse(source,true).children){
-  if(node.type==='mdxjsEsm'){
-   if(!/^import TreeTable from "[.\/]+examples\/astro-component-lab\/src\/components\/TreeTable\.astro";$/.test(node.value))fail('importación MDX no autorizada.');
-  }else if(node.type==='mdxFlowExpression'){
-   if(!/^\/\* ax-xmind-table:[0-9a-f]{12}:b[1-9][0-9]* \*\/$/.test(node.value))fail('expresión MDX no autorizada.');
-  }else if(node.type==='mdxJsxFlowElement'){
-   let kind;
-   if(node.name==='TreeTable'&&node.attributes.length===0)kind='treetable';
-   else if(node.name==='div'&&node.attributes.length===2&&node.attributes.every(a=>a.type==='mdxJsxAttribute'&&typeof a.value==='string')){
-    kind=node.attributes.find(a=>a.name==='data-eco-representation')?.value;
-    if(!['matrix','tree'].includes(kind)||!node.attributes.some(a=>a.name==='data-import-block'&&/^b[1-9][0-9]*$/.test(a.value)))fail('envoltura MDX inválida.');
-   }else fail('componente MDX no autorizado.');
-   actual.push(kind);
-   for(const child of node.children)walk(child,n=>{if(n.type.startsWith('mdx'))fail('MDX anidado no autorizado.');});
-  }else walk(node,n=>{if(n.type.startsWith('mdx'))fail('MDX no autorizado.');});
- }
- if(JSON.stringify(actual)!==JSON.stringify(expected.map(b=>b.kind)))fail('la combinación altera la estructura; revisa delimitadores y bloques.');
- return source;
+ return renderContentBlocks(record.blocks.map(b=>({id:documentId+':'+b.id,kind:b.kind,markdown:remap(b.markdown)})),path);
 }

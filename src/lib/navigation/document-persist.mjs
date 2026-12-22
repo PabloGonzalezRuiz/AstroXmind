@@ -1,5 +1,7 @@
 import {api} from '../github-connection.mjs';
 import {validSha,safeGitPath,contentsUrl,decodeGithubFile,githubAtomicClient,readGitSnapshot,readGitHead,commitGitFiles} from '../github-atomic.mjs';
+import {assertSemanticRecords} from '../semantic-core.mjs';
+import {assertMirrorTransition} from '../leg-approval.mjs';
 import {isDocumentPath,contentDirectory} from './document-source.mjs';
 import {documentSnapshot,planDocumentTransaction,planDocumentNavigationRestore,ledgerPath} from './document-transaction.mjs';
 import {verifyImportEvidence} from './document-import-format.mjs';
@@ -96,7 +98,7 @@ export async function saveDocumentTransaction(win,target,snapshot,changes,review
   await assertHistoricalAncestor(request,target,snapshot,historical);
   if(await historicalTree(request,historical)!==old.tree)throw Error('Árbol histórico alterado.');
   await verifySnapshotBytes(old,(await inventory(request,old.tree)).files);
-  const restored=planDocumentNavigationRestore(snapshot,old,history.ids);
+  const restored=planDocumentNavigationRestore(snapshot,old,history.ids,{includeBlocks:history.includeBlocks===true});
   if(JSON.stringify(restored.changes)!==JSON.stringify(changes)||JSON.stringify(restored.plan.files)!==JSON.stringify(fresh.files))throw Error('La restauración histórica cambió; vuelve a revisar.');
  }
  // Include every Git entry, not only pages. Never replace a directory, an
@@ -109,6 +111,12 @@ export async function saveDocumentTransaction(win,target,snapshot,changes,review
    throw Error('Ruta de alta u original ocupada: '+f.path);
  }
  if(reviewed?.baseRevision!==fresh.baseRevision||JSON.stringify(reviewed.files)!==JSON.stringify(fresh.files))throw Error('El plan revisado no coincide con el candidato; volver a revisar.');
+ const originals=new Map(snapshot.documents.map(d=>[d.path,d.source]));
+ for(const file of fresh.files)if(file.id){
+  const previous=originals.get(file.path)??'';
+  await assertSemanticRecords(file.markdown,previous);
+  await assertMirrorTransition(file.markdown,previous,file.path,file.id);
+ }
  const revision=crypto.randomUUID(),date=new Date().toISOString();
  const files=fresh.files.map(f=>({...f,markdown:f.previousSha?stampPageRevision(f.markdown,f.previousSha,revision,date):f.markdown}));
  if(await readGitHead(request,target)!==current.commit)throw Error('Transacción documental: revisión obsoleta; recalcular propuesta.');

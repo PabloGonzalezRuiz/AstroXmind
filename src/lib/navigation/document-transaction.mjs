@@ -1,10 +1,8 @@
 // Experimental document-level operations. No deletion, implicit import or
-// modification of PMD/semantic representations. The repository head is the
+// unvalidated modification of PMD/semantic representations. The repository head is the
 // concurrency token: a reviewed plan is never rebased silently.
 import {stringify} from 'yaml';
-import {fromMarkdown} from 'mdast-util-from-markdown';
-import {gfm} from 'micromark-extension-gfm';
-import {gfmFromMarkdown} from 'mdast-util-gfm';
+import {parseSafeMarkdown as parsePlain} from './document-block-format.mjs';
 import {buildNavigationIndex,getDescendants} from './index.mjs';
 import {parseNavigationLedger,serializeNavigationLedger} from './identity.mjs';
 import {parseDocumentReference} from './references.mjs';
@@ -13,6 +11,7 @@ import {pmdRows} from '../pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from '../wiki-editor-mdx.mjs';
 import {semanticBody} from '../semantic-core.mjs';
 import {validateImportRecord,importDocumentExtension,renderImportBody,importArchiveDirectory} from './document-import-format.mjs';
+import {readContentBlocks,renderContentBlocks,validateContentBlocks,contentAnchors} from './document-blocks.mjs';
 import {sourceEntry,splitDocumentSource,contentDirectory} from './document-source.mjs';
 
 const fail=m=>{throw Error('Transacción documental: '+m);};
@@ -21,7 +20,7 @@ const sha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
 export const ledgerPath='navigation-ids.json';
 const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=300&&!/[\u0000-\u001f]/u.test(t);
 const mapRoot=contentDirectory+'estudio-documentos/';
-const newPath=(id,change)=>mapRoot+id+'.'+(change.create.imported?importDocumentExtension(change.create.imported):'md');
+const newPath=(id,change)=>mapRoot+id+'.'+(change.create.imported?importDocumentExtension(change.create.imported):change.create.blocks?.some(b=>b.kind!=='markdown')?'mdx':'md');
 
 export function documentSnapshot(snapshot){
  if(!sha(snapshot?.revision)||typeof snapshot.ledgerSource!=='string'||!Array.isArray(snapshot.documents))fail('instantánea inválida.');
@@ -68,7 +67,7 @@ function assertDocumentScope(base,entries,changes){
   const before=prior.get(nav.id);
   const structural=!before||before.navigation.parent!==nav.parent||(before.navigation.order??null)!==(nav.order??null);
   const renamed=before&&before.title!==entry.title;
-  if(!structural&&!renamed)continue;
+  if(!structural&&!renamed&&!c.blocks)continue;
   if(before?.draft)fail('documento borrador no editable por este circuito.');
   if(oldProtected.has(nav.id)||newProtected.has(nav.id)||(structural&&protectedAncestors.has(nav.id)))fail('ámbito protegido (fuentes/Aurora).');
   if(structural&&(draftParents.has(nav.parent)||before&&draftParents.has(before.navigation.parent)))fail('orden no verificable: hermanos borradores no visibles.');
@@ -78,15 +77,6 @@ function assertDocumentScope(base,entries,changes){
 // relative resource paths or rich HTML. Unsupported documents are rejected,
 // never silently flattened or rewritten. Existing documents are not rewritten.
 function visit(node,fn){fn(node);for(const child of node.children??[])visit(child,fn);}
-function parsePlain(body){
- if(typeof body!=='string'||body.length>120000||/\u0000/.test(body))fail('cuerpo Markdown inválido.');
- const tree=fromMarkdown(body,{extensions:[gfm()],mdastExtensions:[gfmFromMarkdown()]});
- visit(tree,node=>{
-  if(node.type==='html'||node.type==='image'||node.type==='imageReference')fail('la copia/importación simple no admite HTML, MDX ni recursos incrustados.');
-  if((node.type==='link'||node.type==='definition')&&!node.url.startsWith('doc:')&&!/^(?:https?:\/\/|mailto:)/i.test(node.url))fail('enlace relativo o no compatible en documento nuevo.');
- });
- return tree;
-}
 function remapPlain(body,mapping,index,hasFragment=()=>false){
  const edits=[];
  visit(parsePlain(body),node=>{
@@ -134,11 +124,12 @@ export function planDocumentTransaction(snapshot,changes){
  const usedUrls=new Set(base.entries.map(e=>e.url));
  let provisional=0;
  const prepared=changes.map(change=>{
-  if(!change||typeof change!=='object'||Array.isArray(change)||Object.keys(change).some(k=>!['id','tempId','parent','order','title','create'].includes(k)))fail('operación documental no admitida.');
-  if(Object.hasOwn(change,'create')&&(!change.create||typeof change.create!=='object'||Array.isArray(change.create)||change.title!==undefined))fail('alta documental ambigua.');
+  if(!change||typeof change!=='object'||Array.isArray(change)||Object.keys(change).some(k=>!['id','tempId','parent','order','title','create','blocks'].includes(k)))fail('operación documental no admitida.');
+  if(Object.hasOwn(change,'create')&&(!change.create||typeof change.create!=='object'||Array.isArray(change.create)||(change.title!==undefined||change.blocks!==undefined)))fail('alta documental ambigua.');
   if(change.create){
    if(!titleOk(change.create.title))fail('título nuevo inválido.');
-   if(Object.keys(change.create).some(k=>!['title','body','copyNamespace','imported','created'].includes(k)))fail('metadatos de alta no soportados.');
+   if(Object.keys(change.create).some(k=>!['title','body','copyNamespace','imported','created','blocks'].includes(k)))fail('metadatos de alta no soportados.');
+   if(change.create.blocks&&(change.create.body!==undefined||change.create.imported!==undefined))fail('alta de bloques ambigua.');
    if(change.create.imported){validateImportRecord(change.create.imported);if(change.create.body!==undefined||change.create.copyNamespace!==undefined||change.create.created!==change.create.imported.created)fail('alta importada ambigua.');}
    let url;do{url='/__astroxmind-provisional-'+(++provisional)+'/';}while(usedUrls.has(url));usedUrls.add(url);
    return {...change,create:{title:change.create.title,url}};
@@ -157,6 +148,36 @@ export function planDocumentTransaction(snapshot,changes){
  if(new Set(newEntries.map(e=>e.url)).size!==newEntries.length)fail('ruta duplicada.');
  const index=buildNavigationIndex(newEntries),files=[];
  assertDocumentScope(base,newEntries,byId);
+ // The block plan is a batch: every previous identity from a changed
+ // document must occur once in its destination. Copy = a fresh identity.
+ const oldBlocks=new Map(),newBlocks=new Map(),unaffected=new Set();
+ const affected=new Map([...byId].filter(([,c])=>c.blocks!==undefined||c.create?.blocks!==undefined));
+ if(affected.size){
+  for(const [id,d] of base.files){
+   const blocks=readContentBlocks(splitDocumentSource(d.source).body,d.path,id);
+   if(affected.has(id)){
+    if(blocks.some(b=>b.kind==='opaque'))fail('documento con bloques opacos no editable.');
+    for(const b of blocks){if(oldBlocks.has(b.id))fail('identidad previa duplicada.');oldBlocks.set(b.id,b);}
+   }else for(const b of blocks)unaffected.add(b.id);
+  }
+  for(const [id,c] of affected){
+   const path=base.files.get(id)?.path??newPath(id,c),blocks=c.blocks??c.create?.blocks;
+   validateContentBlocks(blocks,path);
+   for(const b of blocks){
+    if(newBlocks.has(b.id)||unaffected.has(b.id))fail('identidad de bloque duplicada o ajena.');
+    if(!oldBlocks.has(b.id)&&!/^nuevo:[A-Za-z0-9_-]+$/.test(b.id))fail('identidad nueva de bloque inválida.');
+    const previous=oldBlocks.get(b.id);
+    if(previous&&previous.kind!==b.kind&&previous.markdown!==b.markdown)fail('conversión con cambio de texto no certificada; conserva el contenido y elige un tipo compatible.');
+    newBlocks.set(b.id,b);
+   }
+   if(!c.create){
+    const d=base.files.get(id),before=readContentBlocks(splitDocumentSource(d.source).body,d.path,id);
+    const after=contentAnchors(blocks);
+    for(const a of contentAnchors(before))if(!after.has(a))fail('traslado o pérdida de ancla existente: '+a);
+   }
+  }
+  for(const id of oldBlocks.keys())if(!newBlocks.has(id))fail('falta bloque existente; no se elimina por omisión.');
+ }
  const targets=new Map();
  function collectTargets(id,blocks){
   const found=new Set();
@@ -166,7 +187,10 @@ export function planDocumentTransaction(snapshot,changes){
   }
   targets.set(id,found);return found;
  }
- for(const [id,c] of byId)if(c.create?.imported)collectTargets(id,c.create.imported.blocks.filter(b=>b.kind==='treetable'));
+ for(const [id,c] of byId){
+  const blocks=c.blocks??c.create?.blocks??c.create?.imported?.blocks;
+  if(blocks)collectTargets(id,blocks.filter(b=>b.kind==='treetable'));
+ }
  function hasFragment(id,fragment){
   if(!targets.has(id)){
    const old=base.files.get(id);
@@ -191,7 +215,7 @@ export function planDocumentTransaction(snapshot,changes){
     mapping.set(oldId,mapping.get(alias));
    }
    const imported=c.create.imported;
-   const body=imported?renderImportBody(imported,path,text=>remapPlain(text,mapping,index,hasFragment)):remapPlain(c.create.body??'',mapping,index,hasFragment);
+   const body=imported?renderImportBody(imported,path,text=>remapPlain(text,mapping,index,hasFragment)):c.create.blocks?renderContentBlocks(c.create.blocks.map(b=>({...b,markdown:remapPlain(b.markdown,mapping,index,hasFragment)})),path):remapPlain(c.create.body??'',mapping,index,hasFragment);
    const archivePath=importArchiveDirectory+id+'.json';
    const marker=imported?'# astroxmind-import: '+archivePath+' | original-sha256: '+imported.original.sha256+'\n':'';
    if(imported){
@@ -199,17 +223,22 @@ export function planDocumentTransaction(snapshot,changes){
     if(new TextEncoder().encode(markdown).length>950000)fail('recibo de importación demasiado grande para GitHub.');
     files.push({path:archivePath,markdown,previousSha:null});
    }
-   next='---\n'+marker+stringify({title:entry.title,navigation:entry.navigation},{lineWidth:0})+'---\n'+(body?'\n'+body:'');
+   next='---\n'+marker+stringify({title:entry.title,navigation:entry.navigation},{lineWidth:0})+'---\n'+(body?(c.create.blocks||imported?body:'\n'+body):'');
   }else{
    path=old.path;
    const before=sourceEntry(path,old.source);
-   if(same(before.navigation,entry.navigation)&&entry.title===before.title)continue;
-   next=patchExisting(old.source,entry.navigation,c.title);
+   const structural=!same(before.navigation,entry.navigation)||entry.title!==before.title;
+   if(!structural&&c.blocks===undefined)continue;
+   next=structural?patchExisting(old.source,entry.navigation,c.title):old.source;
+   if(c.blocks!==undefined){
+    const {header}=splitDocumentSource(next);
+    next=header+renderContentBlocks(c.blocks.map(b=>({...b,markdown:remapPlain(b.markdown,new Map(Object.entries(result.aliases)),index,hasFragment)})),path);
+   }
   }
   if(old){
    const before=splitDocumentSource(old.source),after=splitDocumentSource(next);
    const nonNavigation=({navigation,title,...rest})=>rest;
-   if(before.body!==after.body||!same(nonNavigation(before.data),nonNavigation(after.data)))fail('metadatos o contenido ajenos modificados.');
+   if((c.blocks===undefined&&before.body!==after.body)||!same(nonNavigation(before.data),nonNavigation(after.data)))fail('metadatos o contenido ajenos modificados.');
   }
   const verify=sourceEntry(path,next);
   if(!same(Object.entries(verify.navigation).sort(),Object.entries(entry.navigation).sort())||verify.title!==entry.title||verify.url!==entry.url)fail('el documento generado no coincide con el modelo.');
@@ -219,8 +248,8 @@ export function planDocumentTransaction(snapshot,changes){
  return {baseRevision:snapshot.revision,files,issued:result.issued,reserved:result.reserved,aliases:result.aliases,index};
 }
 
-// A logical copy always forks all document identities. The content model
-// deliberately preserves only simple Markdown, not semantic/official metadata.
+// Logical copies fork both document and supported block identities; opaque
+// components, official sources and semantic approval records are excluded.
 export function copyDocumentBranch(snapshot,id,parent,order,{namespace='copy'}={}){
  const base=documentSnapshot(snapshot),nodes=getDescendants(base.index,id,{includeSelf:true});
  if(!base.index.nodes[parent]||id===base.index.rootId||!/^[A-Za-z0-9_-]+$/.test(namespace)||!Number.isSafeInteger(order)||order<0)fail('destino o rama de copia inválidos.');
@@ -231,25 +260,41 @@ export function copyDocumentBranch(snapshot,id,parent,order,{namespace='copy'}={
  const alias=Object.fromEntries(nodes.map((n,i)=>[n.id,'@'+namespace+'-'+i]));
  return nodes.map((n,i)=>{
   const d=base.files.get(n.id),{data,body}=splitDocumentSource(d.source);
-  if(!d.path.endsWith('.md')||Object.keys(data).some(k=>!['title','navigation'].includes(k))||d.path.includes('/fuentes/')||/<!--\s*astroxmind/i.test(body))fail('copia requiere formato Markdown simple, sin metadatos especiales.');
-  parsePlain(body);
-  return {tempId:alias[n.id],parent:i?alias[n.parent]:parent,order:i?(n.order??i*10):order,create:{title:n.title,body,copyNamespace:alias}};
+  if(Object.keys(data).some(k=>!['title','navigation'].includes(k))||d.path.includes('/fuentes/')||/<!--\s*astroxmind/i.test(body))fail('copia requiere formato Markdown simple o bloques compatibles, sin metadatos especiales.');
+  const placement={tempId:alias[n.id],parent:i?alias[n.parent]:parent,order:i?(n.order??i*10):order};
+  if(d.path.endsWith('.md')&&!body.includes('ax-block:')&&!body.includes('ax-blocks:1')){
+   parsePlain(body);return {...placement,create:{title:n.title,body,copyNamespace:alias}};
+  }
+  const blocks=readContentBlocks(body,d.path,n.id);
+  if(blocks.some(b=>b.kind==='opaque')||(!body.includes('ax-block:')&&!body.includes('ax-blocks:1')&&blocks.every(b=>b.kind==='markdown')))fail('copia requiere formato Markdown simple o bloques compatibles.');
+  return {...placement,create:{title:n.title,copyNamespace:alias,blocks:blocks.map((b,j)=>({...b,id:'nuevo:copy-'+snapshot.revision.slice(0,12)+'-'+namespace+'-'+i+'-'+j}))}};
  });
 }
 
 
 // Recovery is a forward transaction on today's revision, never a Git rewind.
-// Only the selected extant identities are restored. Bodies, URLs, receipts,
-// newer documents and the current issued ledger are retained.
-export function planDocumentNavigationRestore(current,historical,ids){
+// Only selected extant identities are restored. Bodies are retained by
+// default; explicit compatible block recovery preserves URLs, receipts,
+// newer documents and the current issued ledger.
+export function planDocumentNavigationRestore(current,historical,ids,{includeBlocks=false}={}){
  const base=documentSnapshot(current),old=documentSnapshot(historical);
  if(base.index.rootId!==old.index.rootId||old.issued.some(id=>!base.issued.includes(id)))fail('histórico incompatible con el registro actual.');
  if(!Array.isArray(ids)||!ids.length||new Set(ids).size!==ids.length)fail('selección histórica vacía o duplicada.');
  const changes=ids.map(id=>{
   const before=old.index.nodes[id],now=base.index.nodes[id];
   if(!before||!now)fail('identidad histórica no publicada o inexistente: '+id);
-  if(before.parent!==now.parent||before.order!==now.order||before.title!==now.title)return {id,parent:before.parent,order:before.order,...(before.title!==now.title?{title:before.title}:{})};
-  return null;
+  const change={id,parent:before.parent,order:before.order,...(before.title!==now.title?{title:before.title}:{})};
+  if(includeBlocks){
+   const currentFile=base.files.get(id),oldFile=old.files.get(id);
+   const currentBody=splitDocumentSource(currentFile.source).body,oldBody=splitDocumentSource(oldFile.source).body;
+   if(currentBody!==oldBody){
+    if(currentFile.path!==oldFile.path)fail('ruta histórica distinta; no se restaura contenido.');
+    const currentBlocks=readContentBlocks(currentBody,currentFile.path,id),oldBlocks=readContentBlocks(oldBody,oldFile.path,id);
+    if([...currentBlocks,...oldBlocks].some(b=>b.kind==='opaque')||!same(currentBlocks.map(b=>b.id).sort(),oldBlocks.map(b=>b.id).sort()))fail('restauración de bloques requiere las mismas identidades y formato reversible; no elimina ni recupera bloques por omisión.');
+    if(!same(currentBlocks,oldBlocks))change.blocks=oldBlocks;
+   }
+  }
+  return before.parent!==now.parent||before.order!==now.order||before.title!==now.title||change.blocks!==undefined?change:null;
  }).filter(Boolean);
  const plan=planDocumentTransaction(current,changes);
  return {historicalRevision:historical.revision,changes,plan};

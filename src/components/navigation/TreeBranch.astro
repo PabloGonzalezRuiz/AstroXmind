@@ -22,7 +22,7 @@ const showChildren = !isSources || current.id === id || current.ancestors.includ
     </>}
     {import.meta.env.PUBLIC_AX_NAV_EXPERIMENT === '1' && <>
       <button type="button" data-doc-import>Importar documentos nuevos</button>
-      {available && <button type="button" data-nav-xmind-experiment>Editar jerarquía XMind (experimental)</button>}
+      <button type="button" data-nav-xmind-experiment>Editar rama XMind (experimental)</button>
     </>}
   </details>}
   {showChildren && node.children.length > 0 && <ul>{node.children.map(child => <Astro.self {index} id={child} {currentId} />)}</ul>}

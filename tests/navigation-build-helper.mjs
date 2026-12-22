@@ -15,8 +15,8 @@ export function navigationBuild(t){
  }
  // Astro necesita resolver los componentes y sus estilos dentro de la misma raíz.
  cpSync(join(root,'node_modules'),join(fixture,'node_modules'),{recursive:true,verbatimSymlinks:true,filter:path=>!['.astro','.vite'].includes(path.split(/[\\/]/).at(-1))});
- function build(){
-  const result=spawnSync(process.execPath,[join(fixture,'node_modules/astro/astro.js'),'build'],{cwd:fixture,encoding:'utf8',maxBuffer:10*1024*1024,env:{...process.env,ASTRO_TELEMETRY_DISABLED:'1'}});
+ function build(env={}){
+  const result=spawnSync(process.execPath,[join(fixture,'node_modules/astro/astro.js'),'build'],{cwd:fixture,encoding:'utf8',maxBuffer:10*1024*1024,env:{...process.env,ASTRO_TELEMETRY_DISABLED:'1',...env}});
   assert.ifError(result.error);
   assert.equal(result.status,0,((result.stdout??'')+(result.stderr??'')).slice(-3000));
  }

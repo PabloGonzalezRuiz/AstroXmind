@@ -23,6 +23,7 @@
     "test:catalog": "node --test tests/component-catalog.test.mjs tests/tt05-bridge.test.mjs tests/architecture.test.mjs tests/matrix-view.test.mjs tests/remark-semantic.test.mjs",
     "test:transform": "node --test tests/component-transform.test.mjs",
     "test:references:rebuild": "node --test tests/reference-rebuild.test.mjs",
+    "test:navigation:content-build": "node --test tests/navigation-content-build.test.mjs",
     "test:navigation:ordering": "node --test tests/navigation-order-rebuild.test.mjs",
     "test:programa": "node --test tests/programa-oficial.test.mjs tests/programa-generacion.test.mjs",
     "test:editor-programa": "node --test tests/editor-programa.test.mjs tests/editor-estructura.test.mjs tests/editor-v2.test.mjs tests/editor-identidad.test.mjs tests/editor-persistencia.test.mjs tests/arbol-convocatoria.test.mjs tests/editor-apertura.test.mjs tests/indice-conocimiento.test.mjs tests/cache-conocimiento.test.mjs",

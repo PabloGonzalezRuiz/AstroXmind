@@ -45,9 +45,13 @@ export function exportNavigationXmind(core,snapshot,id){
 }
 export function readNavigationChanges(core,bytes,snapshot,id){
  if(bytes.length<22||bytes.length>limit)fail('archivo inválido o demasiado grande.');
- const {base,nodes}=scope(snapshot,id);
  const doc=core.readNativeXMind(bytes),root=doc.sheets[0]?.raw.rootTopic;
  if(doc.sheets.length!==1||!root||doc.diagnostics.some(d=>['XMIND_TOPIC_ID','XMIND_SHEET_ID'].includes(d.code)))fail('se requiere una única hoja con identidades válidas.');
+ return readNavigationTree(root,doc.sheets[0].topics.length,snapshot,id);
+}
+// Shared topology reader for v1 and the already validated/stripped v2 tree.
+export function readNavigationTree(root,topicCount,snapshot,id){
+ const {base,nodes}=scope(snapshot,id);
  const m=parseNote(root,rootPrefix);
  const all=new Set(nodes.map(n=>n.id));
  if(m?.revision!==snapshot.revision||m.rootId!==id||!Array.isArray(m.bindings)||m.bindings.length!==all.size)fail('origen o revisión obsoleta; descarga otra copia.');
@@ -79,7 +83,7 @@ export function readNavigationChanges(core,bytes,snapshot,id){
   for(let i=attached.length-1;i>=0;i--)stack.push({raw:attached[i],parent:key});
  }
  if(seen.size!==expected.size)fail('faltan documentos existentes; eliminar temas no elimina documentos.');
- if(topics.size!==doc.sheets[0].topics.length)fail('hay temas de estructura no admitida.');
+ if(topics.size!==topicCount)fail('hay temas de estructura no admitida.');
  for(const row of rows)if(row.parent!==null)children.get(row.parent).push(row.key);
  const orders=new Map();
  for(const [parent,kids] of children){

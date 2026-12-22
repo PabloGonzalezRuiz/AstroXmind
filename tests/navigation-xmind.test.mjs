@@ -130,3 +130,115 @@ test('historical UI reviews prior topology, invalidates on change and saves only
   save.click();await until(()=>saves===1&&status.textContent.includes('Commit confirmado'));
  }finally{window.close();}
 });
+
+test('heterogeneous one-sheet exchange: text, tree, TreeTable, matrix, movement, conversion, create, atomic roundtrip',async()=>{
+ const {exportContentXmind,planContentXmindImport}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture,applyContentPlan}=await import('./navigation-content-fixture.mjs');
+ const {mockGit,nextCommit}=await import('./navigation-git-helper.mjs');
+ const {readDocumentSnapshot,saveDocumentTransaction}=await import('../src/lib/navigation/document-persist.mjs');
+ const {documentSnapshot,copyDocumentBranch,planDocumentTransaction}=await import('../src/lib/navigation/document-transaction.mjs');
+ const {splitDocumentSource}=await import('../src/lib/navigation/document-source.mjs');
+ const {readContentBlocks}=await import('../src/lib/navigation/document-blocks.mjs');
+ const fixture=contentFixture(),mock=mockGit(fixture),base=await readDocumentSnapshot({atob},fixture.target,{request:mock.request});
+ const {bytes}=await exportContentXmind(core,base,'Root');
+ const xmind=core.readNativeXMind(bytes);
+ assert.equal(xmind.sheets.length,1);assert.deepEqual(xmind.diagnostics,[]);
+ assert.equal((await planContentXmindImport(core,bytes,base,'Root')).plan.files.length,0);
+ const updated=edit(bytes,root=>{
+  const [a,b,c,rootBlock]=root.children.attached;
+  const [opaque,text,table,tree]=b.children.attached;
+  assert.equal(opaque.title,'O');
+  a.children.attached[0].children.attached[0].title='│ Texto revisado [enlace](doc:B#ref-raiz).';
+  text.title='Bloque: treetable'; // same literal, explicit compatible conversion
+  table.children.attached[0].children.attached[0].title='- Celda revisada';
+  c.children.attached[0].children.attached[1].children.attached[1].title='Celda 2: dato \\| nuevo';
+  b.children.attached.pop();c.children.attached.push(tree); // move entire unanchored block
+  const newDoc={id:'nuevo-documento',title:'D',children:{attached:[{id:'nuevo-bloque',title:'Nuevo bloque: markdown',children:{attached:[{id:'nueva-linea',title:'│ Texto de D'}]}}]}};
+  root.children.attached=[c,a,newDoc,b,rootBlock];
+ });
+ const {changes,plan}=await planContentXmindImport(core,updated,base,'Root');
+ const [d]=plan.reserved;
+ assert.deepEqual(plan.index.nodes.Root.children,['C','A',d,'B']);
+ assert.equal(plan.index.nodes.O.parent,'B');
+ assert.equal(plan.index.nodes[d].created!==null,true);
+ assert.equal(plan.files.filter(f=>f.id).length,4);
+ assert.ok(mock.calls.every(c=>c.method==='GET'));
+ const read=(id,s)=>{const f=documentSnapshot(s).files.get(id);return readContentBlocks(splitDocumentSource(f.source).body,f.path,id);};
+ const next=applyContentPlan(base,plan,nextCommit),bb=read('B',next),cc=read('C',next);
+ assert.deepEqual(bb.map(b=>[b.id,b.kind]),[['B:b1','treetable'],['B:b2','treetable']]);
+ assert.match(bb[1].markdown,/Celda revisada/);assert.match(cc[0].markdown,/dato \\\| nuevo/);
+ assert.equal(cc[1].id,'B:b3');assert.equal(read(d,next)[0].id,'nuevo:nuevo-bloque');
+ assert.match(read('A',next)[0].markdown,/doc:B#ref-raiz/);
+ assert.equal(documentSnapshot(next).files.get('O').source,documentSnapshot(base).files.get('O').source);
+ const result=await saveDocumentTransaction({atob},fixture.target,base,changes,plan,{request:mock.request});
+ assert.equal(result.commit,nextCommit);assert.equal(mock.patches,1);
+ assert.equal(mock.written.size,5);assert.ok(mock.written.has('navigation-ids.json'));
+ assert.ok(mock.written.get('src/content/docs/B.mdx').includes('previous-blob:'));
+ await assert.rejects(saveDocumentTransaction({atob},fixture.target,base,changes,plan,{request:mock.request}),/obsoleta/);
+ assert.equal(mock.patches,1);
+ const repeat=await exportContentXmind(core,next,'Root');
+ assert.equal((await planContentXmindImport(core,repeat.bytes,next,'Root')).plan.files.length,0);
+ await assert.rejects(planContentXmindImport(core,bytes,next,'Root'),/obsoleta/);
+ const copy=planDocumentTransaction(next,copyDocumentBranch(next,'C','Root',100));
+ const cloned=applyContentPlan(next,copy,'e'.repeat(40)),fork=read(copy.reserved[0],cloned);
+ assert.deepEqual(fork.map(b=>b.kind),cc.map(b=>b.kind));assert.ok(fork.every(b=>!cc.some(c=>c.id===b.id)));
+});
+
+test('heterogeneous exchange fails closed: ambiguous conversion, loss, forged binding, matrix and concurrency',async()=>{
+ const {exportContentXmind,planContentXmindImport}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture}=await import('./navigation-content-fixture.mjs');
+ const {mockGit}=await import('./navigation-git-helper.mjs');
+ const {saveDocumentTransaction}=await import('../src/lib/navigation/document-persist.mjs');
+ const fixture=contentFixture(),{bytes}=await exportContentXmind(core,fixture,'Root');
+ const verify=(fn,pattern)=>assert.rejects(planContentXmindImport(core,edit(bytes,fn),fixture,'Root'),pattern);
+ const b=r=>r.children.attached[1],table=r=>b(r).children.attached[2],matrix=r=>r.children.attached[2].children.attached[0];
+ await verify(r=>b(r).children.attached.pop(),/faltan bloques/);
+ await verify(r=>{const t=table(r);b(r).children.attached.push({...t,id:'clonado',children:{attached:[]}});},/copiada/);
+ await verify(r=>{table(r).title='Bloque: matrix';},/matriz/);
+ await verify(r=>{table(r).children.attached[0].title='- Raíz sin ancla';},/ancla/);
+ await verify(r=>{matrix(r).children.attached[1].children.attached.pop();},/columnas/);
+ await verify(r=>{matrix(r).children.attached[1].children.attached[1].title='Celda 2: dato | extra';},/ambigua/);
+ await verify(r=>{b(r).children.attached[0].children.attached[0].title='Bloque: markdown';},/opaco/);
+ await verify(r=>{const t=table(r);b(r).children.attached.splice(2,1);r.children.attached[2].children.attached.push(t);},/ancla/);
+ const changed=edit(bytes,r=>{r.children.attached[0].children.attached[0].children.attached[0].title='│ nuevo texto';});
+ const {changes,plan}=await planContentXmindImport(core,changed,fixture,'Root');
+ for(const scenario of [{raceAt:4},{failAt:'verify'},{raceAtPatch:true}]){
+  const mock=mockGit(fixture,scenario);
+  await assert.rejects(saveDocumentTransaction({atob},fixture.target,fixture,changes,plan,{request:mock.request}));
+  assert.notEqual(mock.head,'d'.repeat(40));
+ }
+ const protectedFixture=contentFixture();protectedFixture.documents[1].path='src/content/docs/Aurora.md';
+ const protectedBytes=(await exportContentXmind(core,protectedFixture,'Root')).bytes;
+ await assert.rejects(planContentXmindImport(core,edit(protectedBytes,r=>{r.children.attached[0].children.attached[0].children.attached[0].title='│ No';}),protectedFixture,'Root'));
+});
+
+test('v2 experimental UI reviews heterogeneous content and copies a compatible branch with fresh identities',async()=>{
+ const {JSDOM}=await import('jsdom');
+ const {installNavigationXmind}=await import('../src/lib/navigation/xmind-navigation-ui.mjs');
+ const {contentFixture}=await import('./navigation-content-fixture.mjs');
+ const {exportContentXmind}=await import('../src/lib/navigation/xmind-content.mjs');
+ const fixture=contentFixture(),dom=new JSDOM('<details data-branch-id="C"><button data-nav-xmind-experiment>Editar</button></details>',{url:'https://test.example'});
+ const {window}=dom,{document}=window;
+ let saves=0;
+ const until=async predicate=>{for(let i=0;i<200&&!predicate();i++)await new Promise(r=>setTimeout(r,10));assert.ok(predicate());};
+ try{
+  installNavigationXmind(document,{loadCore:async()=>core,readSnapshot:async()=>fixture,saveTransaction:async(_w,target,s,changes,plan)=>{
+   assert.equal(target,fixture.target);assert.equal(s,fixture);assert.equal(saves++,0);
+   assert.equal(changes[0].id,'C');assert.match(changes[0].blocks[0].markdown,/celda revisada/);assert.equal(plan.files.length,1);
+   return {commit:'d'.repeat(40),url:'https://example.test/commit'};
+  }});
+  document.querySelector('[data-nav-xmind-experiment]').click();
+  const dialog=document.querySelector('[data-nav-xmind-dialog]'),select=k=>dialog.querySelector('[data-nav-xmind='+k+']'),target=dialog.querySelector('input[type=text]'),save=select('save');
+  target.value=fixture.target;target.dispatchEvent(new window.Event('input'));
+  select('copy-load').click();await until(()=>!select('copy-review').disabled);
+  select('copy-review').click();await until(()=>!save.disabled);
+  assert.match(dialog.querySelector('[role=status]').textContent,/1 IDs nuevos/);
+  assert.equal(saves,0);select('copy-order').dispatchEvent(new window.Event('input'));assert.equal(save.disabled,true);
+  const {bytes}=await exportContentXmind(core,fixture,'C');
+  const edited=edit(bytes,r=>{r.children.attached[0].children.attached[1].children.attached[1].title='Celda 2: celda revisada';});
+  const picker=select('file');Object.defineProperty(picker,'files',{value:[{name:'rama.xmind',size:edited.length,arrayBuffer:async()=>Uint8Array.from(edited).buffer}]});
+  picker.dispatchEvent(new window.Event('change'));await until(()=>!save.disabled);
+  assert.match(dialog.querySelector('[data-branch-xmind-review]').textContent,/celda revisada/);assert.equal(saves,0);
+  save.click();await until(()=>saves===1&&dialog.querySelector('[role=status]').textContent.includes('Commit confirmado'));
+ }finally{window.close();}
+});

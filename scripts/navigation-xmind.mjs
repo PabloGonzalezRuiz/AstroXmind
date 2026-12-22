@@ -6,8 +6,10 @@ import {createHash} from 'node:crypto';
 import {tt05CoreAsset} from '../src/lib/tt05-core-pin.mjs';
 import {isDocumentPath} from '../src/lib/navigation/document-source.mjs';
 import {planDocumentNavigationRestore} from '../src/lib/navigation/document-transaction.mjs';
+import {contentFixture} from '../tests/navigation-content-fixture.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
-import {exportNavigationXmind,planNavigationXmindImport} from '../src/lib/navigation/xmind-navigation.mjs';
+import {exportContentXmind,reviewNavigationExchange} from '../src/lib/navigation/xmind-content.mjs';
+import {exportNavigationXmind} from '../src/lib/navigation/xmind-navigation.mjs';
 
 const sha=text=>createHash('sha1').update('blob '+Buffer.byteLength(text)+'\0').update(text).digest('hex');
 function fixture(){
@@ -30,27 +32,29 @@ function fromCommit(ref='HEAD'){
 }
 try{
  let args=process.argv.slice(2);
- const synthetic=args[0]==='--fixture';
+ const heterogeneous=args[0]==='--fixture-content';
+ const synthetic=args[0]==='--fixture'||heterogeneous;
  if(synthetic)args=args.slice(1);
- if(args[0]==='restore'){
-  const [,ref,...ids]=args;
-  if(synthetic||!(/^[a-f0-9]{40}$/.test(ref??''))||!ids.length)throw Error('Uso: node scripts/navigation-xmind.mjs restore SHA ID [ID…]');
+ if(['restore','restore-content'].includes(args[0])){
+  const [mode,ref,...ids]=args;
+  if(synthetic||!(/^[a-f0-9]{40}$/.test(ref??''))||!ids.length)throw Error('Uso: node scripts/navigation-xmind.mjs restore|restore-content SHA ID [ID…]');
   const current=fromCommit(),historical=fromCommit(ref);
   execFileSync('git',['merge-base','--is-ancestor',historical.revision,current.revision]);
-  const result=planDocumentNavigationRestore(current,historical,ids);
+  const result=planDocumentNavigationRestore(current,historical,ids,{includeBlocks:mode==='restore-content'});
   console.log(JSON.stringify({baseRevision:result.plan.baseRevision,historicalRevision:result.historicalRevision,changes:result.changes,files:result.plan.files.map(f=>f.path)},null,2));
   process.exit(0);
  }
  const [action,id,path]=args;
- if(!['export','review'].includes(action)||!id||!path||args.length!==3)throw Error('Uso: node scripts/navigation-xmind.mjs [--fixture] export|review ID archivo.xmind; restore SHA ID [ID…]');
+ if(!['export','export-content','review'].includes(action)||!id||!path||args.length!==3)throw Error('Uso: node scripts/navigation-xmind.mjs [--fixture|--fixture-content] export|export-content|review ID archivo.xmind; restore|restore-content SHA ID [ID…]');
  const core=await import(new URL('../public/'+tt05CoreAsset,import.meta.url));
- const snapshot=synthetic?fixture():fromCommit();
- if(action==='export'){
-  const result=exportNavigationXmind(core,snapshot,id);
+ const snapshot=heterogeneous?contentFixture():synthetic?fixture():fromCommit();
+ if(action==='export'||action==='export-content'){
+  const result=action==='export-content'?await exportContentXmind(core,snapshot,id):exportNavigationXmind(core,snapshot,id);
   writeFileSync(path,result.bytes,{flag:'wx'});
   console.log('XMind preparado; revisión '+snapshot.revision+'. No se modifica Git.');
  }else{
-  const result=planNavigationXmindImport(core,readFileSync(path),snapshot,id);
+  const bytes=readFileSync(path);
+  const result=await reviewNavigationExchange(core,bytes,snapshot,id);
   console.log(JSON.stringify({baseRevision:result.plan.baseRevision,changes:result.changes,reserved:result.plan.reserved,files:result.plan.files.map(f=>f.path)},null,2));
  }
 }catch(error){console.error(error.message);process.exitCode=1;}

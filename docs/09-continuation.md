@@ -1,7 +1,9 @@
 # Continuidad
 
-Crea una rama temporal desde origin/main actualizado. Ejecuta `npm run dev:status` y consulta la [hoja de ruta](ROADMAP.md). Antes de integrar verifica base, HEAD, CI y Wiki de la PR y [publicación automática](19-operations-and-verification.md). Registra en la PR solo evidencia nueva, bloqueos y próxima acción.
+Antes de crear una rama temporal desde origin/main actualizado, comprobar si existe una PR activa del mismo objetivo. Para navegación/importación continuar #245, dev/nav-reconcile-01, con main y HEAD remotos verificados; no abrir otra línea. Ejecuta `npm run dev:status` y consulta la [hoja de ruta](ROADMAP.md). Antes de integrar verifica base, HEAD, CI y Wiki de la PR y [publicación automática](19-operations-and-verification.md). Registra en la PR solo evidencia nueva, bloqueos y próxima acción.
 
 **Cierre de rama:** aplicar [SANEAMIENTO-PR-02](ROADMAP.md#saneamiento-pr-02--inventario-21-12-2026-y-disciplina-de-ramas). Antes de crear otra rama, comprobar PR activas y ramas fusionadas/archivadas. Al cerrar, conservar el SHA exacto y comprobar dependencias; eliminar solo la referencia temporal prescindible. No cerrar propuestas activas ni borrar borradores o ramas de automatización.
+
+Checkpoint 22-12-2026: [NAV-CONTENT-01](navigation-content-exchange.md) y [control de ramas](stability/branches-2026-12-22.md). Evidencia exacta del HEAD y CI/Wiki en #245; mantener borrador y opt-in. Pruebas físicas desde el fixture heterogéneo sin alterar documentos reales.
 
 [Historial](09-continuation.history-00.md).
