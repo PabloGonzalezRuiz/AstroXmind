@@ -55,6 +55,25 @@ function projection(block,create=true){
  // visible prefix distinguishes a content line from a document/topic.
  return {mode:'lines',children:create?block.markdown.split('\n').map(line=>topic('│ '+line,2)):[]};
 }
+// Explicit root structures only. Inherited/missing and unrelated geometries
+// are appearance changes, not a document representation.
+const nativeListStructures=new Map([
+ ['org.xmind.ui.logic.right','tree'],['org.xmind.ui.logic.left','tree'],
+ ['org.xmind.ui.tree.right','tree'],['org.xmind.ui.tree.left','tree'],
+ ['org.xmind.ui.treetable.toptitle','treetable'],['org.xmind.ui.treetable','treetable']
+]);
+function resolveBlockKind(topic,original,mode){
+ const titleKind=/^Bloque: (markdown|tree|treetable|matrix|opaque)(?: \(solo lectura\))?$/.exec(topic.title)?.[1];
+ if(!blockTypes.includes(titleKind))fail('tipo de bloque ambiguo; usa Bloque: tipo.');
+ // The verified original projection determines the interpretation of source
+ // nodes. Only simple nested lists have a reversible native structure.
+ if(mode!=='tree')return titleKind;
+ const nativeKind=nativeListStructures.get(topic.structureClass);
+ if(!nativeKind||nativeKind===original.kind)return titleKind;
+ if(titleKind!==original.kind&&titleKind!==nativeKind)
+  fail('conversión contradictoria entre el título y la estructura nativa del bloque.');
+ return nativeKind;
+}
 function readProjection(t,mode,original){
  if(mode==='opaque'){if(t.title!=='Bloque: opaque (solo lectura)'||attached(t).length||extra(t))fail('bloque opaco alterado.');return original.markdown;}
  if(mode==='tree'){
@@ -205,8 +224,7 @@ async function planContentTree(inspected,snapshot,id,{relocations=[]}={}){
     const meta=jsonNote(c,blockPrefix),e=expected.get(meta.id);
     if(!e||seen.has(meta.id)||native.get(c.id)!==meta.id||!same(Object.fromEntries(Object.entries(meta).filter(([k])=>k!=='source')),e.meta))fail('identidad de bloque copiada, sustituida o ajena.');
     seen.add(meta.id);
-    const kind=/^Bloque: (markdown|tree|treetable|matrix|opaque)(?: \(solo lectura\))?$/.exec(c.title)?.[1];
-    if(!blockTypes.includes(kind))fail('tipo de bloque ambiguo; usa Bloque: tipo.');
+    const kind=resolveBlockKind(c,e.block,meta.mode);
     if(e.block.kind==='opaque'&&(kind!=='opaque'||owner!==e.owner||meta.source!==e.block.markdown))fail('bloque opaco no se mueve ni transforma.');
     if(e.block.kind!=='opaque'&&kind==='opaque')fail('conversión opaca no autorizada.');
     const markdown=readProjection(c,meta.mode,e.block);

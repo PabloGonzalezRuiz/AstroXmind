@@ -317,3 +317,51 @@ test('P08-FIX UI: no preselected destination or save until relocation and separa
   save.click();await until(()=>saves===1&&dialog.querySelector('[role=status]').textContent.includes('Commit confirmado'));
  }finally{window.close();}
 });
+
+test('P09-FIX: native tree ⇄ TreeTable conversion preserves block identity and exact source across roundtrips',async()=>{
+ const {exportContentXmind,reviewNavigationExchange}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture,applyContentPlan}=await import('./navigation-content-fixture.mjs');
+ const fixture=contentFixture(),base=await exportContentXmind(core,fixture,'Root');
+ const block=r=>r.children.attached[1].children.attached[3];
+ const convert=(bytes,structure,title)=>edit(bytes,r=>{
+  const b=block(r);b.structureClass=structure;if(title)b.title=title;
+ });
+ for(const structure of ['org.xmind.ui.treetable','org.xmind.ui.treetable.toptitle']){
+  const edited=convert(base.bytes,structure);
+  const {changes,plan}=await reviewNavigationExchange(core,edited,fixture,'Root');
+  const b=changes[0].blocks.find(b=>b.id==='B:b3');
+  assert.deepEqual(b,{id:'B:b3',kind:'treetable',markdown:'- Nodo\n  - Subnodo'});
+  assert.equal(plan.files.length,1);assert.deepEqual(plan.reserved,[]);
+  const next=applyContentPlan(fixture,plan,'b'.repeat(40)),round=await exportContentXmind(core,next,'Root');
+  const raw=block(core.readNativeXMind(round.bytes).sheets[0].raw.rootTopic);
+  assert.equal(raw.title,'Bloque: treetable');assert.equal(raw.structureClass,'org.xmind.ui.treetable.toptitle');
+  assert.equal((await reviewNavigationExchange(core,round.bytes,next,'Root')).plan.files.length,0);
+  for(const tree of ['org.xmind.ui.logic.right','org.xmind.ui.logic.left','org.xmind.ui.tree.right','org.xmind.ui.tree.left']){
+   const reverse=await reviewNavigationExchange(core,convert(round.bytes,tree),next,'Root');
+   assert.deepEqual(reverse.changes[0].blocks.find(b=>b.id==='B:b3'),{...b,kind:'tree'});
+   const last=applyContentPlan(next,reverse.plan,'c'.repeat(40)),exported=await exportContentXmind(core,last,'Root');
+   const rawBack=block(core.readNativeXMind(exported.bytes).sheets[0].raw.rootTopic);
+   assert.equal(rawBack.title,'Bloque: tree');assert.equal(rawBack.structureClass,'org.xmind.ui.logic.right');
+   assert.equal((await reviewNavigationExchange(core,exported.bytes,last,'Root')).plan.files.length,0);
+  }
+ }
+ // The physical Windows P09 file changed only the title. Preserve that route.
+ const legacy=await reviewNavigationExchange(core,convert(base.bytes,'org.xmind.ui.logic.right','Bloque: treetable'),fixture,'Root');
+ assert.equal(legacy.changes[0].blocks.find(b=>b.id==='B:b3').kind,'treetable');
+});
+
+test('P09-FIX: native conversion conflict, content change and anchor loss are rejected, visual-only layout stays unchanged',async()=>{
+ const {exportContentXmind,reviewNavigationExchange}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture}=await import('./navigation-content-fixture.mjs');
+ const fixture=contentFixture(),{bytes}=await exportContentXmind(core,fixture,'Root');
+ const block=r=>r.children.attached[1].children.attached[3];
+ const review=fn=>reviewNavigationExchange(core,edit(bytes,fn),fixture,'Root');
+ for(const structure of [undefined,'org.xmind.ui.logic.left','org.xmind.ui.tree.right','org.xmind.ui.map.unbalanced','org.xmind.ui.spreadsheet']){
+  assert.equal((await review(r=>{block(r).structureClass=structure;})).plan.files.length,0);
+ }
+ await assert.rejects(review(r=>{block(r).structureClass='org.xmind.ui.treetable';block(r).title='Bloque: markdown';}),/contradictoria/);
+ await assert.rejects(review(r=>{block(r).structureClass='org.xmind.ui.treetable';block(r).children.attached[0].title='- Edición';}),/conversión con cambio de texto/);
+ await assert.rejects(review(r=>{r.children.attached[1].children.attached[2].structureClass='org.xmind.ui.logic.right';}),/ancla/);
+ // Changing appearance of a source-lines projection cannot produce a native list conversion.
+ assert.equal((await review(r=>{r.children.attached[1].children.attached[1].structureClass='org.xmind.ui.treetable';})).plan.files.length,0);
+});
