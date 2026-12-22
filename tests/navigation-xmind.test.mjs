@@ -150,7 +150,7 @@ test('heterogeneous one-sheet exchange: text, tree, TreeTable, matrix, movement,
   assert.equal(opaque.title,'O');
   a.children.attached[0].children.attached[0].title='│ Texto revisado [enlace](doc:B#ref-raiz).';
   text.title='Bloque: treetable'; // same literal, explicit compatible conversion
-  table.children.attached[0].children.attached[0].title='- Celda revisada';
+  table.children.attached[0].children.attached[0].title='Celda revisada';
   c.children.attached[0].children.attached[1].children.attached[1].title='Celda 2: dato \\| nuevo';
   b.children.attached.pop();c.children.attached.push(tree); // move entire unanchored block
   const newDoc={id:'nuevo-documento',title:'D',children:{attached:[{id:'nuevo-bloque',title:'Nuevo bloque: markdown',children:{attached:[{id:'nueva-linea',title:'│ Texto de D'}]}}]}};
@@ -195,7 +195,7 @@ test('heterogeneous exchange fails closed: ambiguous conversion, loss, forged bi
  await verify(r=>b(r).children.attached.pop(),/faltan bloques/);
  await verify(r=>{const t=table(r);b(r).children.attached.push({...t,id:'clonado',children:{attached:[]}});},/copiada/);
  await verify(r=>{table(r).title='Bloque: matrix';},/matriz/);
- await verify(r=>{table(r).children.attached[0].title='- Raíz sin ancla';},/ancla/);
+ await verify(r=>{table(r).children.attached[0].title='Raíz sin ancla';},/ancla/);
  await verify(r=>{matrix(r).children.attached[1].children.attached.pop();},/columnas/);
  await verify(r=>{matrix(r).children.attached[1].children.attached[1].title='Celda 2: dato | extra';},/ambigua/);
  await verify(r=>{b(r).children.attached[0].children.attached[0].title='Bloque: markdown';},/opaco/);
@@ -360,8 +360,73 @@ test('P09-FIX: native conversion conflict, content change and anchor loss are re
   assert.equal((await review(r=>{block(r).structureClass=structure;})).plan.files.length,0);
  }
  await assert.rejects(review(r=>{block(r).structureClass='org.xmind.ui.treetable';block(r).title='Bloque: markdown';}),/contradictoria/);
- await assert.rejects(review(r=>{block(r).structureClass='org.xmind.ui.treetable';block(r).children.attached[0].title='- Edición';}),/conversión con cambio de texto/);
+ await assert.rejects(review(r=>{block(r).structureClass='org.xmind.ui.treetable';block(r).children.attached[0].title='Edición';}),/conversión con cambio de texto/);
  await assert.rejects(review(r=>{r.children.attached[1].children.attached[2].structureClass='org.xmind.ui.logic.right';}),/ancla/);
  // Changing appearance of a source-lines projection cannot produce a native list conversion.
  assert.equal((await review(r=>{r.children.attached[1].children.attached[1].structureClass='org.xmind.ui.treetable';})).plan.files.length,0);
+});
+
+test('P10-FIX: old v2 physical fixture accepts mixed prefixed and natural cell titles without changing identities',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {exportContentXmind,reviewNavigationExchange}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture,applyContentPlan}=await import('./navigation-content-fixture.mjs');
+ const fixture=contentFixture(),bytes=readFileSync(new URL('./fixtures/nav-heterogeneous-v2.xmind',import.meta.url));
+ const table=r=>r.children.attached[1].children.attached[2];
+ assert.equal((await reviewNavigationExchange(core,bytes,fixture,'Root')).plan.files.length,0);
+ const updated=edit(bytes,r=>{
+  const root=table(r).children.attached[0];assert.equal(root.title,'- Raíz [id=ref-raiz]');
+  root.children.attached=[{id:'p10-beta',title:'Beta'},{id:'p10-alfa',title:'Alfa'}];
+ });
+ const {changes,plan}=await reviewNavigationExchange(core,updated,fixture,'Root');
+ assert.equal(changes.length,1);assert.equal(changes[0].id,'B');assert.deepEqual(plan.reserved,[]);
+ assert.deepEqual(changes[0].blocks.find(b=>b.id==='B:b2'),{id:'B:b2',kind:'treetable',markdown:'- Raíz [id=ref-raiz]\n  - Beta\n  - Alfa'});
+ const next=applyContentPlan(fixture,plan,'b'.repeat(40)),round=await exportContentXmind(core,next,'Root');
+ const raw=table(core.readNativeXMind(round.bytes).sheets[0].raw.rootTopic);
+ assert.equal(raw.children.attached[0].title,'Raíz [id=ref-raiz]');
+ assert.deepEqual(raw.children.attached[0].children.attached.map(n=>n.title),['Beta','Alfa']);
+ assert.equal((await reviewNavigationExchange(core,round.bytes,next,'Root')).plan.files.length,0);
+});
+
+test('P10-FIX: natural list titles, insert/delete/reorder/reparent and new native block retain source and references',async()=>{
+ const {exportContentXmind,reviewNavigationExchange}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture,applyContentPlan}=await import('./navigation-content-fixture.mjs');
+ const {mockGit,nextCommit}=await import('./navigation-git-helper.mjs');
+ const {readDocumentSnapshot,saveDocumentTransaction}=await import('../src/lib/navigation/document-persist.mjs');
+ const fixture=contentFixture(),mock=mockGit(fixture);
+ const base=await readDocumentSnapshot({atob},fixture.target,{request:mock.request});
+ const {bytes}=await exportContentXmind(core,base,'Root');
+ const table=r=>r.children.attached[1].children.attached[2];
+ const edited=edit(bytes,r=>{
+  const b=r.children.attached[1],root=table(r).children.attached[0];
+  assert.equal(root.title,'Raíz [id=ref-raiz]');assert.equal(root.children.attached[0].title,'Celda');
+  const existing=root.children.attached[0];existing.title='Texto **literal** - dato';
+  const beta={id:'p10-beta',title:'Beta',children:{attached:[existing]}};
+  const alfa={id:'p10-alfa',title:'Alfa [enlace](doc:B#ref-raiz)'};
+  root.children.attached=[beta,alfa];
+  b.children.attached.push({id:'p10-new-block',title:'Nuevo bloque: tree',children:{attached:[{id:'p10-parent',title:'Padre',children:{attached:[{id:'p10-child',title:'Hijo'}]}}]}});
+ });
+ const {changes,plan}=await reviewNavigationExchange(core,edited,base,'Root');
+ assert.equal(changes.length,1);assert.equal(changes[0].id,'B');assert.deepEqual(plan.reserved,[]);
+ assert.equal(changes[0].blocks.find(b=>b.id==='B:b2').markdown,'- Raíz [id=ref-raiz]\n  - Beta\n    - Texto **literal** - dato\n  - Alfa [enlace](doc:B#ref-raiz)');
+ assert.deepEqual(changes[0].blocks.at(-1),{id:'nuevo:p10-new-block',kind:'tree',markdown:'- Padre\n  - Hijo'});
+ assert.equal(plan.files.length,1);assert.equal(mock.patches,0);
+ const result=await saveDocumentTransaction({atob},fixture.target,base,changes,plan,{request:mock.request});
+ assert.equal(result.commit,nextCommit);assert.equal(mock.patches,1);
+ const next=applyContentPlan(base,plan,nextCommit),round=await exportContentXmind(core,next,'Root');
+ assert.equal((await reviewNavigationExchange(core,round.bytes,next,'Root')).plan.files.length,0);
+ const removed=edit(round.bytes,r=>{table(r).children.attached[0].children.attached.shift();});
+ const deleted=await reviewNavigationExchange(core,removed,next,'Root');
+ assert.equal(deleted.changes[0].blocks.find(b=>b.id==='B:b2').markdown,'- Raíz [id=ref-raiz]\n  - Alfa [enlace](doc:B#ref-raiz)');
+});
+
+test('P10-FIX: natural mode rejects ambiguous structural Markdown, newlines and lost anchors',async()=>{
+ const {exportContentXmind,reviewNavigationExchange}=await import('../src/lib/navigation/xmind-content.mjs');
+ const {contentFixture}=await import('./navigation-content-fixture.mjs');
+ const fixture=contentFixture(),{bytes}=await exportContentXmind(core,fixture,'Root'),table=r=>r.children.attached[1].children.attached[2];
+ for(const title of ['- lista adicional','1. lista adicional','# Encabezado','---','Texto\notro',' ']){
+  await assert.rejects(reviewNavigationExchange(core,edit(bytes,r=>{table(r).children.attached[0].children.attached[0].title=title;}),fixture,'Root'),/ambiguo|nodo de lista/);
+ }
+ await assert.rejects(reviewNavigationExchange(core,edit(bytes,r=>{table(r).children.attached[0].title='Raíz sin ancla';}),fixture,'Root'),/ancla/);
+ await assert.rejects(reviewNavigationExchange(core,edit(bytes,r=>{const cell=table(r).children.attached[0].children.attached[0];cell.href='https://example.org';}),fixture,'Root'),/nodo de lista/);
+ await assert.rejects(reviewNavigationExchange(core,edit(bytes,r=>{const cell=table(r).children.attached[0].children.attached[0];table(r).children.attached[0].children.attached.push({...cell});}),fixture,'Root'),/identidades|duplicado/);
 });

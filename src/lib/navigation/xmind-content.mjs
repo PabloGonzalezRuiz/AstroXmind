@@ -35,13 +35,35 @@ function matrix(source){
 function simpleTree(source,create=true){
  const lines=source.split('\n'),stack=[],roots=[];
  for(const line of lines){
-  const m=line.match(/^( *)(- .+)$/);if(!m||m[1].length%2)return null;
+  const m=line.match(/^( *)- (.+)$/);if(!m||m[1].length%2)return null;
   const depth=m[1].length/2;if(depth>stack.length)return null;
   const t=create?topic(m[2],depth+2):{children:{attached:[]}};
   if(depth)stack[depth-1].children.attached.push(t);else roots.push(t);
   stack.length=depth;stack.push(t);
  }
  return roots.length?roots:null;
+}
+const isNativeListMode=mode=>mode==='tree'||mode==='tree-natural';
+// Check that Markdown interprets the same hierarchy as the native topics.
+// A title that starts another Markdown block (e.g. "- texto" or "# título")
+// must not silently introduce a nested list or remove a cell.
+function matchingListShape(markdown,topics){
+ const ast=parseImportMarkdown(markdown);
+ function matches(list,nodes){
+  if(list?.type!=='list'||list.ordered||list.children.length!==nodes.length)return false;
+  return list.children.every((item,i)=>{
+   const children=attached(nodes[i]),[paragraph,sublist]=item.children;
+   return item.type==='listItem'&&paragraph?.type==='paragraph'&&
+    item.children.length===(children.length?2:1)&&(!children.length||matches(sublist,children));
+  });
+ }
+ return ast.children.length===1&&matches(ast.children[0],topics);
+}
+function compatibleProjection(block,mode){
+ // v2 exports before P10 used a visible list marker. Retain the old
+ // eligibility rule for those files, even if a new export uses source lines.
+ if(mode==='tree')return ['tree','treetable'].includes(block.kind)&&Boolean(simpleTree(block.markdown,false));
+ return projection(block,false).mode===mode;
 }
 function projection(block,create=true){
  if(block.kind==='opaque')return {mode:'opaque',children:[]};
@@ -50,7 +72,7 @@ function projection(block,create=true){
   return {mode:'matrix',children:create?m.rows.map((r,i)=>topic(i?'Fila':'Cabecera',2,r.map((v,j)=>topic('Celda '+(j+1)+': '+v,3)))):[]};
  }
  const tree=['tree','treetable'].includes(block.kind)&&simpleTree(block.markdown,create);
- if(tree)return {mode:'tree',children:tree};
+ if(tree&&matchingListShape(block.markdown,tree))return {mode:'tree-natural',children:tree};
  // Exact source lines, including blank lines and leading indentation. The
  // visible prefix distinguishes a content line from a document/topic.
  return {mode:'lines',children:create?block.markdown.split('\n').map(line=>topic('│ '+line,2)):[]};
@@ -67,7 +89,7 @@ function resolveBlockKind(topic,original,mode){
  if(!blockTypes.includes(titleKind))fail('tipo de bloque ambiguo; usa Bloque: tipo.');
  // The verified original projection determines the interpretation of source
  // nodes. Only simple nested lists have a reversible native structure.
- if(mode!=='tree')return titleKind;
+ if(!isNativeListMode(mode))return titleKind;
  const nativeKind=nativeListStructures.get(topic.structureClass);
  if(!nativeKind||nativeKind===original.kind)return titleKind;
  if(titleKind!==original.kind&&titleKind!==nativeKind)
@@ -76,10 +98,19 @@ function resolveBlockKind(topic,original,mode){
 }
 function readProjection(t,mode,original){
  if(mode==='opaque'){if(t.title!=='Bloque: opaque (solo lectura)'||attached(t).length||extra(t))fail('bloque opaco alterado.');return original.markdown;}
- if(mode==='tree'){
+ if(isNativeListMode(mode)){
   const lines=[];
-  function visit(n,depth){if(depth>100||!/^- .+$/u.test(n.title)||notes(n)||extra(n))fail('nodo de lista no compatible.');lines.push('  '.repeat(depth)+n.title);for(const c of attached(n))visit(c,depth+1);}
-  for(const n of attached(t))visit(n,0);return lines.join('\n');
+  function visit(n,depth){
+   const label=mode==='tree'&&n.title.startsWith('- ')?n.title.slice(2):n.title;
+   if(depth>100||!label.trim()||/[\r\n]/u.test(label)||notes(n)||extra(n))fail('nodo de lista no compatible; usa un título de una sola línea sin adjuntos.');
+   lines.push('  '.repeat(depth)+'- '+label);
+   for(const c of attached(n))visit(c,depth+1);
+  }
+  for(const n of attached(t))visit(n,0);
+  const markdown=lines.join('\n');
+  if(mode==='tree'&&markdown===original.markdown)return markdown;
+  if(!matchingListShape(markdown,attached(t)))fail('título de lista ambiguo; el Markdown interpretaría otra jerarquía.');
+  return markdown;
  }
  if(mode==='lines')return attached(t).map(n=>{
   if(attached(n).length||notes(n)||extra(n)||!n.title.startsWith('│ '))fail('línea inválida; conserva el prefijo │ y no introduzcas documentos en un bloque.');
@@ -132,7 +163,7 @@ export async function exportContentXmind(core,snapshot,id){
   const blocks=readContentBlocks(splitDocumentSource(d.source).body,d.path,key);
   for(const b of blocks){
    const p=projection(b),node=topic('Bloque: '+b.kind+(b.kind==='opaque'?' (solo lectura)':''),1,p.children);
-   if(p.mode==='tree')node.structureClass=b.kind==='treetable'?'org.xmind.ui.treetable.toptitle':'org.xmind.ui.logic.right';
+   if(isNativeListMode(p.mode))node.structureClass=b.kind==='treetable'?'org.xmind.ui.treetable.toptitle':'org.xmind.ui.logic.right';
    const meta={schema:1,id:b.id,owner:key,revision:d.sha,kind:b.kind,hash:await hashText(b.markdown),mode:p.mode,topic:node.id};
    node.notes=note(blockPrefix,{...meta,...(b.kind==='opaque'?{source:b.markdown}:{})});
    bindings.push(meta);t.children.attached.push(node);
@@ -205,7 +236,7 @@ async function planContentTree(inspected,snapshot,id,{relocations=[]}={}){
  if(manifest.bindings.length!==expected.size)fail('inventario de bloques incompleto.');
  for(const m of manifest.bindings){
   const e=expected.get(m.id);
-  if(!e||e.meta||m.owner!==e.owner||m.kind!==e.block.kind||m.revision!==e.revision||m.hash!==await hashText(e.block.markdown)||m.mode!==projection(e.block,false).mode||typeof m.topic!=='string'||native.has(m.topic)||docIds.has(m.topic))fail('vinculación de bloque inválida.');
+  if(!e||e.meta||m.owner!==e.owner||m.kind!==e.block.kind||m.revision!==e.revision||m.hash!==await hashText(e.block.markdown)||!compatibleProjection(e.block,m.mode)||typeof m.topic!=='string'||native.has(m.topic)||docIds.has(m.topic))fail('vinculación de bloque inválida.');
   e.meta=m;native.set(m.topic,m.id);
  }
  resolveOrphanLines(root,docIds,native,relocations);
@@ -231,8 +262,10 @@ async function planContentTree(inspected,snapshot,id,{relocations=[]}={}){
     blocks.push({id:meta.id,kind,markdown});
    }else{
     if(notes(c)||!/^[A-Za-z0-9_-]+$/.test(c.id))fail('bloque nuevo inválido.');
-    // New blocks explicitly supply Markdown lines, even for list/matrix.
-    blocks.push({id:'nuevo:'+c.id,kind:newBlock[1],markdown:readProjection(c,'lines',{})});
+    // New tree blocks can use nested native titles or the original
+    // explicit source-line contract. Mixed modes fail validation.
+    const mode=['tree','treetable'].includes(newBlock[1])&&!attached(c).some(n=>n.title.startsWith('│ '))?'tree-natural':'lines';
+    blocks.push({id:'nuevo:'+c.id,kind:newBlock[1],markdown:readProjection(c,mode,{})});
    }
   }
   blocksByDoc.set(t,{owner,blocks});t.children={attached:children};
