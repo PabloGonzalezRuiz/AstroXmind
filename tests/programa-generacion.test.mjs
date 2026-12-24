@@ -95,3 +95,16 @@ test('DEV-02 vincula por evidencia literal sin mutar identidades ni confirmar co
  dev.blocks[0].topics[0].title='Otro literal.';
  assert.deepEqual(vincularCandidatos(modelo,versionId,dev).unmatched,['I.1']);
 });
+
+test('DEV-02 integrado en generación y reapertura sin modificar el modelo oficial',()=>{
+ const catalogoCandidatos={schema:1,id:'TAI.LBR.2025',blocks:[{id:'I',topics:[{id:'I.2',title:'Datos. Redes.',references:['02']}]}],catalog:{'02':{source_ref:'MVP-01:02',source_sha256:'b'.repeat(64),title:'Fuente ficticia'}}};
+ const a=generarPrograma(fuente(),{...opciones,catalogoCandidatos});
+ assert.equal(a.candidatos.links.length,1);
+ assert.equal(a.candidatos.links[0].status,'pending_review');
+ assert.equal(a.candidatos.confirmedCoverage,null);
+ const b=generarPrograma(fuente(),{...opciones,anterior:a.modelo,catalogoCandidatos});
+ assert.deepEqual(b,a);
+ const c=generarPrograma(fuente(),{...opciones,anterior:a.modelo});
+ assert.equal(c.candidatos,undefined);
+ assert.deepEqual(c.modelo,a.modelo);
+});
