@@ -43,3 +43,15 @@ test('vinculación explícita conserva banco y rechaza reasignaciones y convocat
  assert.throws(()=>vincularExamenConvocatoria(next,eid,'call-b',modelo),/otra convocatoria/);
  assert.throws(()=>vincularExamenConvocatoria(db,eid,'missing',modelo),/inexistente/);
 });
+
+import {clasificarBanco} from '../src/lib/examenes-clasificacion.mjs';
+test('DEV-04 clasifica ocurrencias sin alterar banco ni inventar cobertura',()=>{
+ const bank={questions:{q:{stem:'Según la Ley 39/2015, artículo 14.',content_hash:'h'}},groups:{g:['q']}};
+ const syllabus={blocks:[{topics:[{id:'I.8',references:['16']}]}]};
+ const inventory={documents:[{id:'16'}],units:[{key:'16:a14',document:'16',kind:'article',title:'Artículo 14. Derecho'}]};
+ const rules={rules:{'I.8':'ley 39/2015'},laws:{'16':'ley 39/2015'}};
+ const before=structuredClone(bank),rows=clasificarBanco(bank,syllabus,inventory,rules);
+ assert.deepEqual(rows.q.topics,['I.8']);assert.deepEqual(rows.q.articles,['16:a14']);
+ assert.equal(rows.q.status,'candidate');assert.equal(rows.q.content_hash,'h');assert.deepEqual(bank,before);
+ assert.throws(()=>clasificarBanco({...bank,groups:{g:['q','q']}},syllabus,inventory,rules),/Partición/);
+});
