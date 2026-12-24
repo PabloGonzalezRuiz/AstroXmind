@@ -1,5 +1,5 @@
 import {documentSnapshot,planDocumentTransaction} from './document-transaction.mjs';
-import {maxImportDocuments,sealImportRecord,splitImportMarkdown} from './document-import-format.mjs';
+import {maxImportDocuments,sealImportRecord,splitImportMarkdown,makeOriginal} from './document-import-format.mjs';
 
 // Each position is an insertion index in the destination's current visible
 // children plus previous insertions in this batch. The final candidate is
@@ -73,3 +73,29 @@ export function importOriginalBytes(items){
  const unique=new Map();for(const {original} of items)if(original)unique.set(JSON.stringify(original),original.bytes);
  return [...unique.values()].reduce((sum,n)=>sum+n,0);
 }
+
+ // MVP-01 adapter: exact fragment coverage, parent-first tree, no persistent IDs.
+ export async function adaptMvpCorpus({source,output,fragments,name,bytes,parent,namespace,title}){
+  const fail=()=>{throw Error('MVP-01: corpus o jerarquía inválidos.');};
+  if(typeof source!=='string'||!Array.isArray(fragments)||!Array.isArray(output?.nodes)||!/^[-A-Za-z0-9_]+$/.test(namespace)||!title)fail();
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(source))),b=>b.toString(16).padStart(2,'0')).join('');
+  if(hash!==output.source_sha256)fail();
+  const map=new Map(),used=new Set(),nodes=new Map(),items=[];
+  let offset=0;
+  // Python offsets count Unicode code points, not UTF-16 code units.
+  for(const f of fragments){
+   if(map.has(f.id)||typeof f.text!=='string'||f.start!==offset||f.end!==offset+Array.from(f.text).length)fail();
+   offset=f.end;map.set(f.id,f.text);
+  }
+  if(fragments.map(f=>f.text).join('')!==source)fail();
+  const original=await makeOriginal(name,bytes);
+  for(const [i,n] of output.nodes.entries()){
+   if(nodes.has(n.id)||!Array.isArray(n.fragments)||(i===0?n.parent!==null:!nodes.has(n.parent)))fail();
+   const tempId='@'+namespace+'-'+i;
+   const text=n.fragments.map(id=>{if(!map.has(id)||used.has(id))fail();used.add(id);return map.get(id);}).join('');
+   nodes.set(n.id,tempId);
+   items.push({tempId,parent:i===0?parent:nodes.get(n.parent),position:null,title:i===0?title:n.title,original,method:text.trim()?'pdf-text':'manual',warning:'MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.',blocks:splitImportMarkdown(text).blocks});
+  }
+  if(used.size!==map.size||!items.length||items.length>maxImportDocuments)fail();
+  return items;
+ }

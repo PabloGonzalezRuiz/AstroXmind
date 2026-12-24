@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
-import {planDocumentImport,splitDocumentDraft} from '../src/lib/navigation/document-import.mjs';
+import {planDocumentImport,splitDocumentDraft,adaptMvpCorpus} from '../src/lib/navigation/document-import.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
 
@@ -118,4 +118,14 @@ test('MVP-INT-01: large heading batch stores one original payload',async()=>{
  const owner=receipts.find(r=>r.original.base64);
  for(const r of receipts.filter(r=>r.original.receipt)){assert.equal(r.original.receipt,owner.documentId+'.json');assert.equal(r.original.sha256,owner.original.sha256);}
  assert.deepEqual(await recoverImportOriginal(owner),bytes(source));
+});
+
+test('MVP-01 adapter rejects duplicate fragments and plans a shared original',async()=>{
+ const source='# Norma\n\nTexto.\n';
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes(source))),b=>b.toString(16).padStart(2,'0')).join('');
+ const input={source,output:{source_sha256:hash,nodes:[{id:'root',parent:null,fragments:[]},{id:'a',parent:'root',title:'Norma',fragments:['f1']}]},fragments:[{id:'f1',start:0,end:source.length,text:source}],name:'norma.pdf',bytes:bytes('synthetic pdf'),parent:'A',namespace:'pilot',title:'Piloto'};
+ const items=await adaptMvpCorpus(input);
+ const {plan}=await planDocumentImport(snapshot,items,{created});
+ assert.equal(plan.reserved.length,2);
+ await assert.rejects(adaptMvpCorpus({...input,output:{...input.output,nodes:[...input.output.nodes,{id:'b',parent:'root',title:'Duplicado',fragments:['f1']}]}}),/corpus/);
 });
