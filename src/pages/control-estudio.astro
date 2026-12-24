@@ -9,6 +9,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <button id="ce-load" type="button">Abrir control privado</button>
     <p id="ce-status" role="status" aria-live="polite">Pendiente de conectar.</p>
     <div id="ce-panel" hidden>
+      <section aria-label="Test y simulacros">
+        <h2>Test y simulacros</h2>
+        <label>Banco DEV-03 original <input id="ce-bank" type="file" accept=".json,application/json" /></label>
+        <label>Modelo <select id="ce-exam"></select></label>
+        <label>Supuesto <select id="ce-practical"><option value="supuesto i">I</option><option value="supuesto ii">II</option></select></label>
+        <button id="ce-start" type="button">Iniciar simulacro</button>
+        <label>Sesiones guardadas <select id="ce-saved"></select></label>
+        <button id="ce-resume" type="button">Recuperar</button>
+        <div id="ce-quiz" aria-live="polite"></div>
+        <button id="ce-finish" type="button" hidden>Finalizar</button>
+      </section>
       <div class="ce-filtros">
         <label>Buscar por título, código o pregunta <input id="ce-search" type="search" /></label>
         <label>Mostrar <select id="ce-filter"><option value="all">Todo</option><option value="pending">Sin repasos nuevos</option><option value="frequency">Con preguntas históricas u oficiales</option><option value="fail">Con fallos de test</option><option value="linked">Nodos del catálogo</option></select></label>
@@ -25,19 +36,22 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   import {reportFailure} from "../lib/diagnostics.mjs";
   import { readToken, tokenChangedEvent, watchToken } from '../lib/github-connection.mjs';
   import { abrirControlEstudio } from '../lib/oposiciones.mjs';
-  import { construirGuia, registrarEvento, vincular } from '../lib/control-estudio.mjs';
+  import { construirGuia, registrarEvento, vincular, guardarSesionTest, recuperarSesionTest } from '../lib/control-estudio.mjs';
+  import { importarBancoExamenes } from '../lib/examenes-banco.mjs';
+  import { prepararSimulacro, crearSesion, vistaSesion, responderSesion, finalizarSesion } from '../lib/examenes-test.mjs';
   const $ = (id: string) => document.getElementById(`ce-${id}`)!;
   const panel=$('panel'), status=$('status'), rows=$('rows'), load=$('load') as HTMLButtonElement;
   const search=$('search') as HTMLInputElement, filter=$('filter') as HTMLSelectElement, sort=$('sort') as HTMLSelectElement;
   let session: any=null, docs: any[]=[], busy=false, limit=60, generation=0;
   const say=(s: string)=>{status.textContent=s;};
-  function clear(){generation++;session=null;docs=[];rows.replaceChildren();panel.hidden=true;say('Sesión cerrada. Vuelve a conectar.');}
+  let bank:any=null, activeId:string|null=null;
+  function clear(){bank=null;activeId=null;$('quiz').replaceChildren();$('exam').replaceChildren();$('saved').replaceChildren();($('bank') as HTMLInputElement).value='';$('finish').hidden=true;generation++;session=null;docs=[];rows.replaceChildren();panel.hidden=true;say('Sesión cerrada. Vuelve a conectar.');}
   window.addEventListener(tokenChangedEvent,clear);watchToken(window,clear);
   window.addEventListener('astroxmind:private-access-revoked',clear);
   window.addEventListener('pagehide',clear);
   function button(text: string, click: ()=>void){const b=document.createElement('button');b.type='button';b.textContent=text;b.disabled=busy;b.addEventListener('click',click);return b;}
   async function run(work: (g:number)=>Promise<void>){if(busy)return;busy=true;load.disabled=true;const g=generation;try{await work(g);}catch(e){reportFailure(window,"estudio.operation",e);if(g===generation)say(e instanceof Error?e.message:'No se pudo completar la operación.');}finally{busy=false;load.disabled=false;if(session)render();}}
-  function render(){if(!session)return;const q=search.value.trim().toLowerCase();let list=construirGuia(session.historico,session.seguimiento,docs).filter((r:any)=>{
+  function render(){if(!session)return;renderQuiz();const q=search.value.trim().toLowerCase();let list=construirGuia(session.historico,session.seguimiento,docs).filter((r:any)=>{
     const matches=[r.titulo,r.codigo,...r.ruta,...r.preguntas.map((p:any)=>p.id),...r.historial.flatMap((h:any)=>h.preguntas.map((p:any)=>p.literal))].join(' ').toLowerCase().includes(q);
     return matches&&(filter.value==='all'||filter.value==='pending'&&!r.repasos||filter.value==='frequency'&&r.frecuencia>0||filter.value==='fail'&&r.fallos>0||filter.value==='linked'&&r.estadoEditorial==='catalogado');});
     const priority:Record<string,number>={ALTA:3,MEDIA:2,BAJA:1};
@@ -63,6 +77,22 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   async function save(change:(s:any)=>any,message:string){await run(async g=>{if(!session)return;const old=session;const next=change(old.seguimiento);say('Guardando en el repositorio privado…');await old.guardar(next);if(g!==generation)return;session=await abrirControlEstudio(window,readToken(window));if(g!==generation){clear();return;}say(message);});}
   load.addEventListener('click',()=>void run(async g=>{say('Abriendo el almacén privado…');const next=await abrirControlEstudio(window,readToken(window));if(g!==generation)return;session=next;panel.hidden=false;say('Conexión privada verificada.');}));
   $('catalog').addEventListener('click',()=>void run(async g=>{if(!session)return;say('Leyendo catálogo privado…');const next=await session.documentos();if(g!==generation)return;docs=next;say(`${docs.length} nodos del catálogo cargados.`);}));
+  function renderQuiz(){
+    const saved=$('saved') as HTMLSelectElement,selected=saved.value;
+    saved.replaceChildren();for(const id of Object.keys(session.seguimiento.sesionesTest??{}))saved.add(new Option(id,id));saved.value=selected||activeId||'';
+    const target=$('quiz');target.replaceChildren();const entry=activeId?recuperarSesionTest(session.seguimiento,activeId):null;
+    $('finish').hidden=!entry||entry.sesion.finished!==null;
+    if(!entry)return;
+    const s=entry.sesion,v=vistaSesion(s,Date.now());
+    if(s.result){target.textContent=`Aciertos: ${s.result.correct} · Fallos: ${s.result.wrong} · Blancos: ${s.result.blank} · Puntuación: ${s.result.score.toFixed(2)}`;return;}
+    const timer=document.createElement('p');timer.textContent=`Fin: ${new Date(s.deadline).toLocaleTimeString('es-ES')}`;target.append(timer);
+    for(const q of v.questions){const field=document.createElement('fieldset'),legend=document.createElement('legend');legend.textContent=q.stem;field.append(legend);
+      for(const [letter,txt] of Object.entries(q.options)){const label=document.createElement('label'),radio=document.createElement('input');radio.type='radio';radio.name=q.uid;radio.checked=v.answers[q.uid]===letter;radio.disabled=busy||v.finished;radio.addEventListener('change',()=>void save((state:any)=>guardarSesionTest(state,responderSesion(s,q.uid,letter,Date.now()),entry.revision),'Respuesta guardada.'));label.append(radio,document.createTextNode(' '+letter+') '+String(txt)));field.append(label,document.createElement('br'));}target.append(field);}
+  }
+  $('bank').addEventListener('change',()=>void run(async g=>{bank=null;const file=($('bank') as HTMLInputElement).files?.[0];if(!file)return;if(file.size>20*1024*1024)throw Error('Banco demasiado grande.');const next=await importarBancoExamenes(JSON.parse(await file.text()));if(g!==generation)return;bank=next;const sel=$('exam') as HTMLSelectElement;sel.replaceChildren();for(const id of Object.keys(bank.exams))sel.add(new Option(id,id));say('Banco cargado en memoria.');}));
+  $('start').addEventListener('click',()=>{if(!bank||!session||busy)return;const id=crypto.randomUUID();void save((state:any)=>{const ids=prepararSimulacro(bank,($('exam') as HTMLSelectElement).value,($('practical') as HTMLSelectElement).value);const next=guardarSesionTest(state,crearSesion(bank,ids,{id,start:Date.now(),durationMs:120*60*1000}));activeId=id;return next;},'Simulacro guardado.');});
+  $('resume').addEventListener('click',()=>{if(!session||busy)return;activeId=($('saved') as HTMLSelectElement).value;renderQuiz();});
+  $('finish').addEventListener('click',()=>{if(!activeId||!session||busy)return;void save((state:any)=>{const e=recuperarSesionTest(state,activeId!);return guardarSesionTest(state,finalizarSesion(e.sesion,Date.now()),e.revision);},'Simulacro finalizado.');});
   for(const c of [search,filter,sort])c.addEventListener('input',()=>{limit=60;render();});$('more').addEventListener('click',()=>{limit+=60;render();});
 </script>
 <style>
