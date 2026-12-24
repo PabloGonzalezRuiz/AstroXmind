@@ -24,6 +24,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <p id="ce-progress" aria-live="polite"></p><button id="ce-review-errors" type="button">Repasar errores pendientes</button><div id="ce-quiz" aria-live="polite"></div>
         <button id="ce-finish" type="button" hidden>Finalizar</button>
       </section>
+      <section aria-label="Fichas de estudio">
+        <h2>Fichas de estudio</h2>
+        <button id="ce-cards-generate" type="button">Generar fichas de preguntas</button>
+        <label>Artículos (JSON con id, title, literal y sha256) <input id="ce-articles" type="file" accept=".json,application/json" /></label>
+        <p id="ce-cards-count"></p><div id="ce-card"></div>
+      </section>
       <div class="ce-filtros">
         <label>Buscar por título, código o pregunta <input id="ce-search" type="search" /></label>
         <label>Mostrar <select id="ce-filter"><option value="all">Todo</option><option value="pending">Sin repasos nuevos</option><option value="frequency">Con preguntas históricas u oficiales</option><option value="fail">Con fallos de test</option><option value="linked">Nodos del catálogo</option></select></label>
@@ -40,7 +46,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   import {reportFailure} from "../lib/diagnostics.mjs";
   import { readToken, tokenChangedEvent, watchToken } from '../lib/github-connection.mjs';
   import { abrirControlEstudio } from '../lib/oposiciones.mjs';
-  import { construirGuia, registrarEvento, vincular, guardarSesionTest, recuperarSesionTest, calcularProgresoTest, preguntasPendientesTest } from '../lib/control-estudio.mjs';
+  import { construirGuia, registrarEvento, vincular, guardarSesionTest, recuperarSesionTest, calcularProgresoTest, preguntasPendientesTest, generarFichasPreguntas, generarFichasArticulos, fichasPendientes, valorarFicha } from '../lib/control-estudio.mjs';
   import { importarBancoExamenes } from '../lib/examenes-banco.mjs';
   import { seleccionarPreguntas, prepararSimulacro, crearSesion, vistaSesion, responderSesion, finalizarSesion } from '../lib/examenes-test.mjs';
   const $ = (id: string) => document.getElementById(`ce-${id}`)!;
@@ -50,7 +56,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const say=(s: string)=>{status.textContent=s;};
   let topicData:any=null;
   let bank:any=null, activeId:string|null=null;
-  function clear(){topicData=null;($('topics-file') as HTMLInputElement).value='';$('topic').replaceChildren();bank=null;activeId=null;$('quiz').replaceChildren();$('exam').replaceChildren();$('saved').replaceChildren();($('bank') as HTMLInputElement).value='';$('finish').hidden=true;generation++;session=null;docs=[];rows.replaceChildren();panel.hidden=true;say('Sesión cerrada. Vuelve a conectar.');}
+  function clear(){revealed=null;$('card').replaceChildren();$('cards-count').textContent='';($('articles') as HTMLInputElement).value='';topicData=null;($('topics-file') as HTMLInputElement).value='';$('topic').replaceChildren();bank=null;activeId=null;$('quiz').replaceChildren();$('exam').replaceChildren();$('saved').replaceChildren();($('bank') as HTMLInputElement).value='';$('finish').hidden=true;generation++;session=null;docs=[];rows.replaceChildren();panel.hidden=true;say('Sesión cerrada. Vuelve a conectar.');}
   window.addEventListener(tokenChangedEvent,clear);watchToken(window,clear);
   window.addEventListener('astroxmind:private-access-revoked',clear);
   window.addEventListener('pagehide',clear);
@@ -83,6 +89,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   load.addEventListener('click',()=>void run(async g=>{say('Abriendo el almacén privado…');const next=await abrirControlEstudio(window,readToken(window));if(g!==generation)return;session=next;panel.hidden=false;say('Conexión privada verificada.');}));
   $('catalog').addEventListener('click',()=>void run(async g=>{if(!session)return;say('Leyendo catálogo privado…');const next=await session.documentos();if(g!==generation)return;docs=next;say(`${docs.length} nodos del catálogo cargados.`);}));
   function renderQuiz(){
+    renderCards();
     const p=calcularProgresoTest(session.seguimiento);$('progress').textContent=`Sesiones: ${p.sessions} · Únicas: ${p.unique} · Aciertos: ${p.correct} · Fallos: ${p.wrong} · Blancos: ${p.blank} · Pendientes: ${p.pending.length}`;
     const saved=$('saved') as HTMLSelectElement,selected=saved.value;
     saved.replaceChildren();for(const id of Object.keys(session.seguimiento.sesionesTest??{}))saved.add(new Option(id,id));saved.value=selected||activeId||'';
@@ -102,6 +109,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const ticker=window.setInterval(()=>{if(!session||!activeId)return;const e=recuperarSesionTest(session.seguimiento,activeId),timer=document.getElementById('ce-countdown');if(!e||!timer)return;const seconds=Math.ceil(Math.max(0,e.sesion.deadline-Date.now())/1000);timer.textContent=`Tiempo restante: ${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;if(seconds===0)for(const input of $('quiz').querySelectorAll('input'))input.disabled=true;},1000);
   window.addEventListener('pagehide',()=>window.clearInterval(ticker),{once:true});
   $('review-errors').addEventListener('click',()=>{if(!session||!bank||busy)return;void save((state:any)=>{const ids=preguntasPendientesTest(state,bank);if(!ids.length)throw Error('No hay preguntas pendientes disponibles en el banco cargado.');const id=crypto.randomUUID();const next=guardarSesionTest(state,crearSesion(bank,ids,{id,start:Date.now(),durationMs:ids.length*90000}));activeId=id;return next;},'Repaso guardado.');});
+  let revealed:string|null=null;
+  function renderCards(){
+    const pending=fichasPendientes(session.seguimiento,Date.now()),target=$('card');target.replaceChildren();$('cards-count').textContent=`${pending.length} fichas pendientes`;
+    const f=pending[0];if(!f)return;
+    const front=document.createElement('p');front.textContent=f.card.front;target.append(front);
+    if(revealed!==f.card.id){target.append(button('Mostrar respuesta',()=>{revealed=f.card.id;renderCards();}));return;}
+    const back=document.createElement('p');back.textContent=f.card.back;back.style.whiteSpace='pre-wrap';target.append(back);
+    for(const [rating,label] of [['again','Repetir'],['hard','Difícil'],['good','Bien'],['easy','Fácil']])target.append(button(label,()=>void save((state:any)=>{revealed=null;return valorarFicha(state,f.card.id,rating,Date.now());},'Valoración guardada.')));
+  }
+  $('cards-generate').addEventListener('click',()=>{if(!bank||!session||busy)return;void save((state:any)=>generarFichasPreguntas(state,bank,Date.now()),'Fichas de preguntas guardadas.');});
+  $('articles').addEventListener('change',()=>void run(async g=>{if(!session)return;const file=($('articles') as HTMLInputElement).files?.[0];if(!file)return;if(file.size>20*1024*1024)throw Error('Archivo demasiado grande.');const articles=JSON.parse(await file.text());if(!Array.isArray(articles))throw Error('Se requiere una lista de artículos.');for(const a of articles){if(typeof a.literal!=='string')throw Error('Literal inválido.');const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(a.literal));const hash=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');if(hash!==a.sha256)throw Error('Huella de artículo incorrecta.');}if(g!==generation)return;const next=generarFichasArticulos(session.seguimiento,articles,Date.now());await session.guardar(next);if(g!==generation)return;const loaded=await abrirControlEstudio(window,readToken(window));if(g!==generation)return;session=loaded;say('Fichas de artículos guardadas.');}));
   $('resume').addEventListener('click',()=>{if(!session||busy)return;activeId=($('saved') as HTMLSelectElement).value;renderQuiz();});
   $('finish').addEventListener('click',()=>{if(!activeId||!session||busy)return;void save((state:any)=>{const e=recuperarSesionTest(state,activeId!);return guardarSesionTest(state,finalizarSesion(e.sesion,Date.now()),e.revision);},'Simulacro finalizado.');});
   for(const c of [search,filter,sort])c.addEventListener('input',()=>{limit=60;render();});$('more').addEventListener('click',()=>{limit+=60;render();});
