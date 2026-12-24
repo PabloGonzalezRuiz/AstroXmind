@@ -108,3 +108,15 @@ test('DEV-02 integrado en generación y reapertura sin modificar el modelo ofici
  assert.equal(c.candidatos,undefined);
  assert.deepEqual(c.modelo,a.modelo);
 });
+
+test('catálogo contextual rechaza convocatoria ajena, referencia inválida y tema duplicado',()=>{
+ const {modelo,versionId}=crear();
+ const dev={schema:1,id:'TAI.LBR.2025',blocks:[{id:'I',topics:[{id:'I.2',title:'Datos. Redes.',references:['02','02']}]}],catalog:{'02':{source_ref:'MVP-01:02',source_sha256:'b'.repeat(64),title:'Fuente ficticia'}}};
+ const antes=structuredClone(modelo);
+ assert.equal(vincularCandidatos(modelo,versionId,dev).links.length,1);
+ assert.throws(()=>vincularCandidatos(modelo,versionId,{...dev,id:'TAI.PI.2025'}),/Convocatoria distinta/);
+ assert.throws(()=>vincularCandidatos(modelo,versionId,{...dev,catalog:{}}),/Referencia candidata inválida/);
+ dev.blocks[0].topics.push(dev.blocks[0].topics[0]);
+ assert.throws(()=>vincularCandidatos(modelo,versionId,dev),/Tema candidato inválido/);
+ assert.deepEqual(modelo,antes);
+});
