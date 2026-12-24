@@ -1,5 +1,6 @@
 // DEV-05 selection: stable seeded ordering, explicit filters, no answer propagation.
-export function seleccionarPreguntas(syllabus,bank,classification,{count,seed=0,conv=null,block=null,topic=null,law=null,provisional=false}={}){
+/** @param {any} syllabus @param {any} bank @param {any} classification @param {{count:number,seed?:number,conv?:string|null,block?:string|null,topic?:string|null,law?:string|null,provisional?:boolean}} options */
+export function seleccionarPreguntas(syllabus,bank,classification,{count,seed=0,conv=null,block=null,topic=null,law=null,provisional=false}){
  const topics=new Set(syllabus.blocks.flatMap(b=>b.topics.map(t=>t.id))),blocks=new Set(syllabus.blocks.map(b=>b.id));
  if(!Number.isInteger(count)||count<1||!Number.isSafeInteger(seed)||conv!==null&&conv!==syllabus.id||block!==null&&!blocks.has(block)||topic!==null&&!topics.has(topic)||law!==null&&!Object.hasOwn(syllabus.catalog,law))throw Error('Configuración o filtro inválido.');
  const rows=classification.rows,ids=Object.keys(bank.questions).sort();
