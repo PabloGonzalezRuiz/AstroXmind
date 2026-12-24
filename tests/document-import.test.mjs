@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
-import {planDocumentImport} from '../src/lib/navigation/document-import.mjs';
+import {planDocumentImport,splitDocumentDraft} from '../src/lib/navigation/document-import.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
 
@@ -93,4 +93,16 @@ test('MVP-INT-01: STABLE-02 legislative heading labels, ancestry and exact spans
  for(const h of result.headings)assert.equal(source.slice(h.start,h.end),h.title);
  assert.equal(result.blocks.map(b=>b.markdown).join(''),source);
  assert.equal(splitImportMarkdown('Artículo primero.\n---\n').headings[0].kind,'article');
+});
+
+test('MVP-INT-01: optional heading split preserves exact spans and uses transaction aliases',async()=>{
+ const source='# Norma\n\nIntroducción.\n\n## TÍTULO I\n\n### Artículo 1.\n\nTexto.\n\n## ANEXO I\n\nFinal.\n';
+ const item=draft(await prepareImportFile('norma.md',bytes(source)));
+ let n=0;const parts=splitDocumentDraft(item,()=> '@part-'+(++n));
+ assert.equal(parts.map(p=>p.blocks.map(b=>b.markdown).join('')).join(''),source);
+ assert.deepEqual(parts.map(p=>p.parent),['A','@new','@part-1','@new']);
+ const result=await planDocumentImport(snapshot,parts,{created});
+ assert.equal(result.plan.reserved.length,4);
+ for(const c of result.changes.filter(c=>c.create))assert.deepEqual(await recoverImportOriginal(c.create.imported),bytes(source));
+ assert.equal(snapshot.documents.length,4);
 });

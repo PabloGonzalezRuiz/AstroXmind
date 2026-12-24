@@ -1,6 +1,6 @@
 import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox} from './document-persist.mjs';
 import {documentSnapshot} from './document-transaction.mjs';
-import {planDocumentImport} from './document-import.mjs';
+import {planDocumentImport,splitDocumentDraft} from './document-import.mjs';
 import {prepareImportFile,importKinds,maxOriginalBytes,maxImportDocuments} from './document-import-format.mjs';
 import {ecoRepresentationCatalog,attachEcoRepresentationIcon} from '../eco-representation-catalog.mjs';
 import {loadPinnedCore} from '../tt05-core-pin.mjs';
@@ -80,6 +80,16 @@ export function installDocumentImport(doc,{readSnapshot=readDocumentSnapshot,sav
    position.addEventListener('change',()=>{item.position=position.value===''?null:Number(position.value);invalidate();renderItems();});
    section.append(field('Destino (árbol)',destination),field('Posición',position));
    if(item.headings?.length){const details=el('details');details.append(el('summary','Jerarquía de encabezados detectada'));const list=el('ul');const labels={title:'Título',chapter:'Capítulo',section:'Sección',subsection:'Subsección',article:'Artículo',annex:'Anexo',part:'Parte',disposition:'Disposición',heading:'Encabezado'};for(const h of item.headings)list.append(el('li','　'.repeat(h.level-1)+(labels[h.kind]??'Encabezado')+' · '+h.title));details.append(list);section.append(details);}
+   if(item.headings?.length>1&&['markdown','text'].includes(item.method)){
+    const split=button('Dividir por encabezados','split-headings');
+    split.addEventListener('click',()=>{if(busy)return;try{
+     const parts=splitDocumentDraft(item,()=> '@import-'+(++nextId));
+     const candidate=items.flatMap(x=>x===item?parts:[x]);
+     if(candidate.length>maxImportDocuments||candidate.reduce((sum,x)=>sum+(x.original?.bytes??0),0)>4*1024*1024)throw Error('División: supera el límite del lote.');
+     items=candidate;invalidate();renderItems();message('División propuesta. Revisa destinos y contenido antes de guardar.');
+    }catch(e){message(e.message,'error');}});
+    section.append(split);
+   }
    for(const block of item.blocks??[]){
     const panel=el('section');panel.dataset.docImportBlock=block.id;
     const icons=el('div');icons.setAttribute('role','group');icons.setAttribute('aria-label','Representación de '+block.id);

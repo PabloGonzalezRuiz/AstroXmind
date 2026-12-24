@@ -1,5 +1,5 @@
 import {documentSnapshot,planDocumentTransaction} from './document-transaction.mjs';
-import {maxImportDocuments,sealImportRecord} from './document-import-format.mjs';
+import {maxImportDocuments,sealImportRecord,splitImportMarkdown} from './document-import-format.mjs';
 
 // Each position is an insertion index in the destination's current visible
 // children plus previous insertions in this batch. The final candidate is
@@ -49,3 +49,21 @@ export async function planDocumentImport(snapshot,items,{created}={}){
  // aliases, references and all existing/new paths for every entry point.
  return {changes,plan:planDocumentTransaction(snapshot,changes)};
 }
+
+ // Optional split of an unedited extraction. Each derived receipt retains
+ // the exact original; the existing batch size gate counts every copy.
+ export function splitDocumentDraft(item,allocate){
+  if(!item.original||!['markdown','text'].includes(item.method))throw Error('División: solo Markdown o TXT extraído.');
+  const source=item.blocks.map(b=>b.markdown).join('');
+  if(item.initialBlocks&&JSON.stringify(item.blocks)!==JSON.stringify(item.initialBlocks))throw Error('División: realiza la división antes de editar los bloques.');
+  const {headings}=splitImportMarkdown(source);
+  if(headings.length<2)throw Error('División: se necesitan al menos dos encabezados.');
+  if(headings.length>maxImportDocuments)throw Error('División: demasiados encabezados para un lote.');
+  const ids=headings.map((h,i)=>i===0?item.tempId:allocate());
+  return headings.map((h,i)=>{
+   const text=source.slice(i===0?0:h.start,headings[i+1]?.start??source.length);
+   const blocks=splitImportMarkdown(text).blocks;
+   const title=i===0?item.title:h.title.replace(/^#{1,6}\s+/,'').split(/\r?\n/)[0].trim();
+   return {...item,title,tempId:ids[i],parent:i===0?item.parent:h.parent===null?item.tempId:ids[h.parent],position:i===0?item.position:null,headings:[],blocks,initialBlocks:blocks.map(b=>({...b})),warning:'División revisable; cada derivado conserva el original completo.'};
+  });
+ }
