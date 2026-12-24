@@ -15,3 +15,7 @@ MVP-INT-01: cierre de desarrollo autorizado, aceptación integral pendiente. Bas
 MVP-INT-02: desarrollo cerrado con aceptación pendiente. HEAD certificado 614c836de830769755d1c79d815bf03eb79b1060; CI 51556971925 y Wiki 51556971988 correctos. Selector DEV-02 contextual, asociación por ID oficial y presentación agrupada en borradores. Pendientes prueba física con catálogo real, convocatorias aceptadas y correspondencias editoriales en línea. No equivale a cobertura confirmada. Reutilizar generarPrograma, analizarPaginasTAI y validarCobertura; integrar DEV-02 como catálogo de enlaces candidatos, no como generador paralelo. Verificar convocatoria oficial, preservar IDs y literal, distinguir cobertura candidata de verificada. Sin fusiones ni publicación.
 
 MVP-INT-03: activo. Integrar banco DEV-03, conservar ocurrencias, originales, estados y plantillas; reutilizar persistencia y motores existentes. No importar contenidos reales ni fusionar/publicar durante pruebas.
+
+
+### INT-03 — cierre de desarrollo, aceptación pendiente
+CI y Wiki correctos en 66c88b6. Importador, identidades, grupos candidatos, estados, historial, plantillas estructuradas y vinculación explícita implementados. Pendientes: ejecución integral del módulo con el corpus real, equivalencia exacta de hashes, lector de plantillas originales, interfaz y persistencia real. No se certifica aceptación ni se autoriza publicación. INT-04 activo: catálogo DEV-04 y clasificación por ocurrencia conectada a DEV-02/03; correcciones y estadísticas pendientes.
