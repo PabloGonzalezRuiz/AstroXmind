@@ -76,3 +76,28 @@ export function preguntasPendientesTest(s,bank){
  return id?[id]:[];
  });
 }
+
+/** DEV-07 scheduling profile; card identity is independent of content revision. */
+export function registrarFicha(s,card,now){
+ validarSeguimiento(s);assert(card&&typeof card.id==='string'&&card.id&&typeof card.content_hash==='string'&&card.content_hash&&typeof card.front==='string'&&typeof card.back==='string'&&Number.isSafeInteger(now),'Ficha inválida.');
+ const old=Object.hasOwn(s.fichas??{},card.id)?s.fichas[card.id]:null;
+ if(old?.card.content_hash===card.content_hash)return s;
+ return {...s,fichas:{...s.fichas,[card.id]:{card:structuredClone(card),due:now,intervalDays:0,history:old?.history??[]}}};
+}
+export function valorarFicha(s,id,rating,now){
+ validarSeguimiento(s);const f=Object.hasOwn(s.fichas??{},id)?s.fichas[id]:null;
+ assert(f&&['again','hard','good','easy'].includes(rating)&&Number.isSafeInteger(now)&&now>=(f.history.at(-1)?.at??0),'Valoración inválida.');
+ const days=rating==='again'?0:Math.min(365,rating==='hard'?Math.max(1,f.intervalDays*1.2):rating==='good'?Math.max(3,f.intervalDays*2):Math.max(4,f.intervalDays*3));
+ const due=now+(rating==='again'?600000:Math.round(days*86400000));
+ return {...s,fichas:{...s.fichas,[id]:{...f,due,intervalDays:days,history:[...f.history,{at:now,rating,content_hash:f.card.content_hash,due}]}}};
+}
+export function fichasPendientes(s,now){
+ validarSeguimiento(s);return Object.values(s.fichas??{}).filter(f=>f.due<=now).sort((a,b)=>a.due-b.due||a.card.id.localeCompare(b.card.id));
+}
+export function generarFichasPreguntas(s,bank,now){
+ for(const [group,ids] of Object.entries(bank.groups)){
+ const q=ids.map(id=>bank.questions[id]).find(q=>q?.answer_status==='definitive'&&!q.reserve);
+ if(q)s=registrarFicha(s,{id:'question:'+group,content_hash:q.content_hash+':'+q.answer,front:q.stem,back:q.options[q.answer],source:q.uid},now);
+ }
+ return s;
+}
