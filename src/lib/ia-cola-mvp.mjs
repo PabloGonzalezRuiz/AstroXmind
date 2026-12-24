@@ -27,3 +27,19 @@ export function liquidarIA(s,rev,id,{actual,result,validate}){
 export function marcarInciertoIA(s,rev,id){const n=edit(s,rev);check(Object.hasOwn(n.jobs,id)&&n.jobs[id].status==='reserved','Trabajo inválido');n.jobs[id].status='uncertain';return n;}
 export function cancelarReservaIA(s,rev,id){const n=edit(s,rev);check(Object.hasOwn(n.jobs,id)&&n.jobs[id].status==='reserved','Reserva no cancelable');n.jobs[id].status='cancelled';return n;}
 export function exigirProveedorIA(){throw Error('Proveedor desactivado: no se permite transporte real en MVP');}
+
+/** Reuse the private snapshot store. Never dispatch from this adapter. */
+export async function persistirColaIA(abrir,revision,transition){
+ const session=await abrir();
+ const current=session.seguimiento.colaIA??nuevaColaIA();
+ check(current.revision===revision,'Conflicto de revisión');
+ const result=transition(structuredClone(current));
+ const next=result.state??result;
+ if(next.revision===current.revision)return result;
+ check(next.revision===revision+1&&next.enabled===false,'Transición inválida');
+ await session.guardar({...session.seguimiento,colaIA:next});
+ return result;
+}
+export async function recuperarColaIA(abrir){
+ const session=await abrir();return structuredClone(session.seguimiento.colaIA??nuevaColaIA());
+}
