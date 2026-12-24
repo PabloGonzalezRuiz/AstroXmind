@@ -134,3 +134,20 @@ test('DEV-07 conserva historial y reinicia plazo al cambiar contenido',()=>{
  assert.equal(c.fichas[card.id].intervalDays,0);
  assert.equal(fichasPendientes(c,700000).length,1);
 });
+
+import {generarFichasArticulos,generarFichasPreguntas} from '../src/lib/control-estudio.mjs';
+test('fichas de artículos conservan literal e identidad y rechazan duplicados',()=>{
+ const a={id:'a1',title:'Artículo 1',literal:'Texto íntegro.\nSegundo párrafo.',sha256:'a'.repeat(64)};
+ const s=generarFichasArticulos(nuevoSeguimiento(),[a],1000);
+ assert.equal(s.fichas['article:a1'].card.back,a.literal);
+ assert.equal(generarFichasArticulos(s,[a],2000),s);
+ assert.throws(()=>generarFichasArticulos(s,[a,a],2000));
+ const restored=JSON.parse(JSON.stringify(s));
+ assert.equal(fichasPendientes(restored,1000)[0].card.id,'article:a1');
+});
+test('fichas de preguntas excluyen reservas y respuestas provisionales',()=>{
+ const q={uid:'q',stem:'Pregunta',options:{a:'Respuesta'},answer:'a',answer_status:'definitive',content_hash:'h'};
+ const bank={groups:{g:['r','p','q'],h:['p']},questions:{q,r:{...q,reserve:true},p:{...q,answer_status:'provisional'}}};
+ const s=generarFichasPreguntas(nuevoSeguimiento(),bank,1000);
+ assert.deepEqual(Object.keys(s.fichas),['question:g']);
+});
