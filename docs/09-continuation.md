@@ -27,3 +27,7 @@ CI y Wiki correctos en 3259566. Clasificación candidata, reglas, referencias, c
 
 ### INT-05 — desarrollo cerrado, aceptación pendiente
 Interfaz en control-estudio.astro conectada a abrirControlEstudio/guardar privado. Simulacros, tests temáticos, plazo y recuperación implementados. CI/Wiki correctos en fe47ab2; CI de 47d4091 pendiente al cierre. Duraciones provisionales, aceptación física y prueba remota de recuperación pendientes. INT-06 activo: progreso derivado de sesiones definitivas, deduplicación y prioridad de repaso. Sin publicación.
+
+
+### INT-06 — desarrollo cerrado, aceptación pendiente
+CI y Wiki correctos en 7c1096f. Progreso deduplicado y repaso de errores integrado en control-estudio; selector común y regresión añadidos en 7e719c6. CI de cambios posteriores pendiente. INT-07 activo: fichas de preguntas y planificación heurística en el mismo estado privado; pendientes fichas de artículos, interfaz, equivalencia DEV-07 y aceptación física. No publicar.
