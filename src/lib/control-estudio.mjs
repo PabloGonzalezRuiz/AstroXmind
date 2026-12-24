@@ -53,3 +53,19 @@ export function guardarSesionTest(s,sesion,revisionEsperada=0){
 export function recuperarSesionTest(s,id){
  validarSeguimiento(s);return Object.hasOwn(s.sesionesTest??{},id)?structuredClone(s.sesionesTest[id]):null;
 }
+
+/** DEV-06: derive progress from finalized snapshots, not mutable counters. */
+export function calcularProgresoTest(s){
+ validarSeguimiento(s);
+ const sessions=Object.values(s.sesionesTest??{}).map(e=>e.sesion).filter(q=>q.finished!==null).sort((a,b)=>a.finished-b.finished||a.id.localeCompare(b.id));
+ const groups=new Map();let correct=0,wrong=0,blank=0,attempts=0;
+ for(const session of sessions)for(const q of session.questions){
+  if(q.answer_status!=='definitive')continue;
+  const id=q.candidate_group??q.uid,a=session.answers[q.uid],outcome=a==null?'blank':a===q.answer?'correct':'wrong';
+  const g=groups.get(id)??{id,correct:0,wrong:0,blank:0,attempts:0,last:null};
+  g[outcome]++;g.attempts++;g.last=outcome;g.lastAt=session.finished;groups.set(id,g);
+  attempts++;if(outcome==='correct')correct++;else if(outcome==='wrong')wrong++;else blank++;
+ }
+ const pending=[...groups.values()].filter(g=>g.last!=='correct').map(g=>({...g,priority:2*g.wrong+g.blank})).sort((a,b)=>b.priority-a.priority||a.lastAt-b.lastAt||a.id.localeCompare(b.id));
+ return {sessions:sessions.length,attempts,unique:groups.size,repetitions:attempts-groups.size,correct,wrong,blank,pending};
+}
