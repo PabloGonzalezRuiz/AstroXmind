@@ -84,3 +84,13 @@ test('DEV-05 reserva definitiva, plazo y puntuación sin revelar plantilla',()=>
  assert.throws(()=>responderSesion(next,'p','a',1100),/cerrada/);
  const done=finalizarSesion(next,1200);assert.equal(done.finished,1100);assert.equal(done.result.correct,1);assert.equal(done.result.wrong,1);assert.equal(done.result.score,1-1/3);
 });
+
+import {guardarSesionTest,recuperarSesionTest} from '../src/lib/control-estudio.mjs';
+test('sesión recuperable con revisión y protección del contrato',()=>{
+ const s=nuevoSeguimiento(),q={id:'s',start:1,deadline:100,penalty:1/3,questions:[],answers:{},finished:null};
+ const next=guardarSesionTest(s,q);
+ assert.equal(recuperarSesionTest(next,'s').revision,1);
+ assert.equal(recuperarSesionTest(s,'s'),null);
+ assert.throws(()=>guardarSesionTest(next,q,0),/Conflicto/);
+ assert.throws(()=>guardarSesionTest(next,{...q,deadline:200},1),/alterado/);
+});
