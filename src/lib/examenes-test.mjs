@@ -4,7 +4,7 @@ export function seleccionarPreguntas(syllabus,bank,classification,{count,seed=0,
  const topics=new Set(syllabus.blocks.flatMap(b=>b.topics.map(t=>t.id))),blocks=new Set(syllabus.blocks.map(b=>b.id));
  if(!Number.isInteger(count)||count<1||!Number.isSafeInteger(seed)||conv!==null&&conv!==syllabus.id||block!==null&&!blocks.has(block)||topic!==null&&!topics.has(topic)||law!==null&&!Object.hasOwn(syllabus.catalog,law))throw Error('Configuración o filtro inválido.');
  const rows=classification.rows,ids=Object.keys(bank.questions).sort();
- if(Object.keys(rows).length!==ids.length||ids.some(i=>!Object.hasOwn(rows,i)))throw Error('Clasificación incompatible.');
+ if(Object.keys(rows).length!==ids.length||ids.some(i=>!Object.hasOwn(rows,i)||rows[i].content_hash!==bank.questions[i].content_hash))throw Error('Clasificación incompatible.');
  const eligible=ids.filter(i=>{const q=bank.questions[i],c=rows[i];return !q.reserve&&q.section==='primera parte'&&(q.answer_status==='definitive'||provisional&&q.answer_status==='provisional')&&(!conv||bank.exams[q.exam_id].convocatoria===conv)&&(!block||c.blocks.includes(block))&&(!topic||c.topics.includes(topic))&&(!law||c.laws.includes(law));});
  let state=seed>>>0;for(let i=eligible.length-1;i>0;i--){state=(Math.imul(state,1664525)+1013904223)>>>0;const j=state%(i+1);[eligible[i],eligible[j]]=[eligible[j],eligible[i]];}
  const seen=new Set(),out=[];for(const i of eligible){const g=bank.questions[i].candidate_group;if(!seen.has(g)){seen.add(g);out.push(i);}}
@@ -21,6 +21,7 @@ export function prepararSimulacro(bank,exam,practical){
  const ids=seleccionarSimulacro(bank,exam,practical),out=[];
  for(const section of ['primera parte',practical]){
   const qs=ids.filter(id=>bank.questions[id].section===section).sort((a,b)=>bank.questions[a].number-bank.questions[b].number);
+  if(!qs.some(id=>!bank.questions[id].reserve))throw Error('Sección obligatoria ausente.');
   const reserves=qs.filter(id=>bank.questions[id].reserve&&bank.questions[id].answer_status==='definitive');
   for(const id of qs.filter(id=>!bank.questions[id].reserve)){
    const q=bank.questions[id];
@@ -37,7 +38,7 @@ export function crearSesion(bank,ids,{id,start,durationMs,penalty=1/3}){
  return {id,start,deadline:start+durationMs,penalty,questions,answers:{},finished:null};
 }
 export function vistaSesion(s,now){
- return {id:s.id,remainingMs:Math.max(0,s.deadline-now),finished:s.finished!==null||now>=s.deadline,questions:s.questions.map(q=>({uid:q.uid,stem:q.stem,options:structuredClone(q.options)})),answers:structuredClone(s.answers)};
+ return {id:s.id,remainingMs:Math.max(0,s.deadline-now),finished:s.finished!==null||now>=s.deadline,questions:s.questions.map(q=>({uid:q.uid,stem:q.stem,context:q.context??[],options:structuredClone(q.options)})),answers:structuredClone(s.answers)};
 }
 export function responderSesion(s,uid,answer,now){
  if(!Number.isFinite(now)||now<s.start||now>=s.deadline||s.finished!==null)throw Error('Sesión cerrada.');
