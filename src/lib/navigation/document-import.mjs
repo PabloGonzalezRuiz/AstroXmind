@@ -7,7 +7,7 @@ import {maxImportDocuments,sealImportRecord,splitImportMarkdown} from './documen
 export async function planDocumentImport(snapshot,items,{created}={}){
  const base=documentSnapshot(snapshot);
  if(!Array.isArray(items)||!items.length||items.length>maxImportDocuments)throw Error('Importación: selecciona entre 1 y '+maxImportDocuments+' documentos o ramas.');
- if(items.reduce((sum,item)=>sum+(item.original?.bytes??0),0)>4*1024*1024)throw Error('Importación: máximo de 4 MiB de originales por lote.');
+ if(importOriginalBytes(items)>4*1024*1024)throw Error('Importación: máximo de 4 MiB de originales por lote.');
  const aliases=new Set(),groups=new Map(),changes=[];
  for(const item of items){
   if(!/^@[A-Za-z0-9_-]+$/.test(item.tempId)||aliases.has(item.tempId))throw Error('Importación: alias inválido o duplicado.');
@@ -67,3 +67,9 @@ export async function planDocumentImport(snapshot,items,{created}={}){
    return {...item,title,tempId:ids[i],parent:i===0?item.parent:h.parent===null?item.tempId:ids[h.parent],position:i===0?item.position:null,headings:[],blocks,initialBlocks:blocks.map(b=>({...b})),warning:'División revisable; cada derivado conserva el original completo.'};
   });
  }
+
+// Count exact original payloads once per batch, including filename metadata.
+export function importOriginalBytes(items){
+ const unique=new Map();for(const {original} of items)if(original)unique.set(JSON.stringify(original),original.bytes);
+ return [...unique.values()].reduce((sum,n)=>sum+n,0);
+}

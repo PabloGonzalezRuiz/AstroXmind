@@ -106,3 +106,16 @@ test('MVP-INT-01: optional heading split preserves exact spans and uses transact
  for(const c of result.changes.filter(c=>c.create))assert.deepEqual(await recoverImportOriginal(c.create.imported),bytes(source));
  assert.equal(snapshot.documents.length,4);
 });
+
+test('MVP-INT-01: large heading batch stores one original payload',async()=>{
+ const source='# Norma\n\n'+Array.from({length:133},(_,i)=>'## Artículo '+(i+1)+'.\n\nTexto.\n\n').join('');
+ const item=draft(await prepareImportFile('norma.md',bytes(source)));let n=0;
+ const parts=splitDocumentDraft(item,()=> '@part-'+(++n));
+ const {plan}=await planDocumentImport(snapshot,parts,{created});
+ assert.equal(plan.reserved.length,134);
+ const receipts=plan.files.filter(f=>f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ assert.equal(receipts.length,134);assert.equal(receipts.filter(r=>r.original.base64).length,1);
+ const owner=receipts.find(r=>r.original.base64);
+ for(const r of receipts.filter(r=>r.original.receipt)){assert.equal(r.original.receipt,owner.documentId+'.json');assert.equal(r.original.sha256,owner.original.sha256);}
+ assert.deepEqual(await recoverImportOriginal(owner),bytes(source));
+});

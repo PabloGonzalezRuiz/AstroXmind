@@ -201,6 +201,7 @@ export function planDocumentTransaction(snapshot,changes){
   }
   return targets.get(id)?.has(fragment)??false;
  }
+ const originalOwners=new Map();
  for(const entry of newEntries){
   const id=entry.navigation.id,c=byId.get(id);
   if(!c)continue;
@@ -219,7 +220,11 @@ export function planDocumentTransaction(snapshot,changes){
    const archivePath=importArchiveDirectory+id+'.json';
    const marker=imported?'# astroxmind-import: '+archivePath+' | original-sha256: '+imported.original.sha256+'\n':'';
    if(imported){
-    const markdown=JSON.stringify({...imported,documentId:id,baseRevision:snapshot.revision,aliases:result.aliases},null,2)+'\n';
+    const key=JSON.stringify(imported.original);
+    const owner=originalOwners.get(key);
+    if(!owner)originalOwners.set(key,id);
+    const stored=owner?{...imported,original:{name:imported.original.name,bytes:imported.original.bytes,sha256:imported.original.sha256,receipt:owner+'.json'}}:imported;
+    const markdown=JSON.stringify({...stored,documentId:id,baseRevision:snapshot.revision,aliases:result.aliases},null,2)+'\n';
     if(new TextEncoder().encode(markdown).length>950000)fail('recibo de importación demasiado grande para GitHub.');
     files.push({path:archivePath,markdown,previousSha:null});
    }

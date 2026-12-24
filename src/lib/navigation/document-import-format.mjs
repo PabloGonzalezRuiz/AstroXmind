@@ -5,7 +5,7 @@ import {projectTreeTableForAstro} from '../xmind-pmd.mjs';
 import {normalizeNavigationDate} from './index.mjs';
 
 export const maxOriginalBytes=600*1024;
-export const maxImportDocuments=25;
+export const maxImportDocuments=512;
 export const importArchiveDirectory='imports/documents/';
 import {importKinds,splitImportMarkdown} from './document-block-format.mjs';
 export {importKinds,splitImportMarkdown,parseImportMarkdown,validateImportBlock} from './document-block-format.mjs';

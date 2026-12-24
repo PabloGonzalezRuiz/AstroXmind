@@ -39,3 +39,7 @@ Pendiente de aceptación física: verificar el diálogo con token en una rama de
 ## Evolución NAV-CONTENT-01 (22-12-2026)
 
 El renderer de altas pasa a ser el mismo códec fuente que la [edición bidireccional de rama v2](navigation-content-exchange.md). Todos los tipos compatibles fijan su identidad en comentarios `ax-block`, no solo las tablas. El recibo de extracción conserva todas las huellas originales y no se modifica al editar más tarde la wiki. El tipo y bloque se pueden corregir, mover y volver a revisar sin cambiar el original; la selección por encabezados sigue siendo propuesta visual/editorial, no una división automática en documentos. No se añade ni modifica ningún proveedor.
+
+## MVP-INT-01 · Lotes extensos
+
+Hasta 512 altas por lote, manteniendo 600 KiB por original y 4 MiB de originales distintos. Los recibos de un mismo original exacto (nombre, tamaño, hash y bytes) comparten el primer recibo del lote: los restantes guardan `original.receipt` relativo al mismo directorio. El CLI de recuperación resuelve una sola referencia y verifica metadatos y SHA-256. Los recibos antiguos siguen siendo autónomos. No se reutilizan recibos de transacciones anteriores ni se habilita producción. La revisión y el commit atómico siguen siendo obligatorios.
