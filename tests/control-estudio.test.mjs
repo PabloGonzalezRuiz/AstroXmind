@@ -55,3 +55,19 @@ test('DEV-04 clasifica ocurrencias sin alterar banco ni inventar cobertura',()=>
  assert.equal(rows.q.status,'candidate');assert.equal(rows.q.content_hash,'h');assert.deepEqual(bank,before);
  assert.throws(()=>clasificarBanco({...bank,groups:{g:['q','q']}},syllabus,inventory,rules),/Partición/);
 });
+
+import {corregirClasificacion,ejecutarClasificacion} from '../src/lib/examenes-clasificacion.mjs';
+test('DEV-04 correcciones por hash y frecuencia por grupo elegible',()=>{
+ const q={stem:'SQL',content_hash:'h',reserve:false,answer_status:'definitive'};
+ const bank={questions:{a:q,b:{...q},c:{...q,reserve:true},d:{...q,answer_status:'provisional'}},groups:{g:['a','b'],r:['c'],p:['d']}};
+ const syllabus={blocks:[{topics:[{id:'III.3',references:[]},{id:'III.2',references:[]}]}]},inventory={documents:[],units:[]},rules={rules:{'III.3':'sql'},laws:{}};
+ const base=ejecutarClasificacion(bank,syllabus,inventory,rules);
+ assert.deepEqual(base.statistics.group_states,{classified:1,excluded:2});
+ assert.deepEqual(base.statistics.topic_frequency,{'III.3':1});
+ const correction={topics:['III.2'],laws:[],articles:[],reason:'Revisión',content_hash:'h'};
+ const overrides=corregirClasificacion(bank,syllabus,inventory,{},'a',correction);
+ const result=ejecutarClasificacion(bank,syllabus,inventory,rules,overrides);
+ assert.equal(result.rows.a.status,'manual');assert.equal(result.statistics.group_states.unresolved,1);
+ assert.throws(()=>corregirClasificacion(bank,syllabus,inventory,{},'a',{...correction,content_hash:'old'}),/obsoleta/);
+ assert.throws(()=>ejecutarClasificacion(bank,syllabus,inventory,rules,{a:{...correction,articles:['unknown']}}),/inválida/);
+});
