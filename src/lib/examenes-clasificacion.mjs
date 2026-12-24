@@ -10,7 +10,7 @@ export function crearClasificador(syllabus,inventory,rules){
   for(const [k,p] of Object.entries(rules.rules)){const h=hits(p,s);if(h.length)evidence[k]=h;}
   for(const [k,t] of topics)if(t.references.some(d=>laws.includes(d)))(evidence[k]??=[]).push('referencia normativa');
   const max=Math.max(0,...Object.values(evidence).map(v=>v.length)),best=Object.keys(evidence).filter(k=>evidence[k].length===max).sort();
-  const articles=laws.length===1?inventory.units.filter(u=>u.document===laws[0]&&u.kind==='article'&&hits('articulo\\s+\\d+(?:\\s+(?:bis|ter|quater|quinquies|sexies))?',s).some(a=>norm(u.title).startsWith(a+'.')||norm(u.title)===a||norm(u.title).startsWith(a+':')||norm(u.title).startsWith(a+' -')||norm(u.title).startsWith(a+'-'))).map(u=>u.key).sort():[];
+  const articles=laws.length===1?inventory.units.filter(u=>u.document===laws[0]&&u.kind==='article'&&hits('articulo\\s+\\d+(?:\\s+(?:bis|ter|quater|quinquies|sexies))?',s).some(a=>norm(u.title).startsWith(a)&&/^(?:\.|\s*[-:]|$)/u.test(norm(u.title).slice(a.length)))).map(u=>u.key).sort():[];
   return {topics:best,blocks:[...new Set(best.map(k=>k.split('.')[0]))].sort(),laws,articles,evidence,confidence:!best.length?'none':best.length>1?'ambiguous':max>1?'multiple_signals':'single_signal',status:best.length?'candidate':'unclassified'};
  };
 }
