@@ -6,3 +6,17 @@ const doc={id:'doc-1',titulo:'Tema actual',pertenencias:[{codigo:'B1'}]};
 test('conserva estudio antiguo y deduplica preguntas sin declararlas verificadas',()=>{const [r]=construirGuia(h,nuevoSeguimiento());assert.equal(r.frecuencia,1);assert.equal(r.oficiales,0);assert.equal(r.repasos,0);assert.equal(r.historial[0].estudio1,0);assert.equal(r.historial[0].estudio2,null);});
 test('vínculo explícito conserva historial y agrega estadísticas por identidad estable',()=>{let s=registrarEvento(nuevoSeguimiento(),{id:'e1',tipo:'repaso',nodoId:'hist:2018:1',fecha:'2026-11-30T12:00:00Z'});s=vincular(s,'hist:2018:1','doc-1',['doc-1']);s=registrarPreguntaOficial(s,{id:'Q1',nodoId:'doc-1',anio:2025});s=registrarEvento(s,{id:'e2',tipo:'test',nodoId:'doc-1',preguntaId:'Q1',acierto:false,fecha:'2026-11-30T12:00:00Z'});const [r]=construirGuia(h,s,[doc]);assert.equal(r.id,'doc-1');assert.equal(r.repasos,1);assert.equal(r.frecuencia,1);assert.equal(r.oficiales,1);assert.equal(r.fallos,1);assert.equal(r.exito,0);assert.throws(()=>registrarEvento(s,s.eventos[0]));});
 test('no se mezclan dos filas con igual código sin decisión',()=>{const h2={registros:[h.registros[0],{...h.registros[0],id:'hist:2018:2'}]};assert.equal(construirGuia(h2,nuevoSeguimiento()).length,2);});
+
+import {importarBancoExamenes} from '../src/lib/examenes-banco.mjs';
+test('DEV-03 conserva ocurrencias y agrupa opciones reordenadas sin fusionar respuestas',async()=>{
+ const q={section:'teoria',number:1,reserve:false,stem:'Pregunta ficticia',options:{a:'Uno',b:'Dos',c:'Tres',d:'Cuatro'},answer:'a'};
+ const b={exams:[{id:'2026-libre-A',questions:[q]},{id:'2026-libre-B',questions:[{...q,options:{a:'Dos',b:'Uno',c:'Tres',d:'Cuatro'},answer:'b'}]}]};
+ const before=structuredClone(b),a=await importarBancoExamenes(b);
+ assert.equal(Object.keys(a.questions).length,2);
+ assert.equal(Object.keys(a.groups).length,1);
+ assert.deepEqual(Object.values(a.questions).map(x=>x.answer),['a','b']);
+ const reversed=await importarBancoExamenes({exams:[...b.exams].reverse()});
+ assert.deepEqual(Object.keys(a.questions).sort(),Object.keys(reversed.questions).sort());
+ assert.deepEqual(b,before);
+ await assert.rejects(importarBancoExamenes({exams:[{id:'2026-libre-A',questions:[q,q]}]}),/Ocurrencia duplicada/);
+});
