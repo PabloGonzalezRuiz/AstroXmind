@@ -109,3 +109,12 @@ test('DEV-06 deduplica intentos definitivos tras recuperar estado serializado',(
  const p=calcularProgresoTest(s);
  assert.equal(p.unique,1);assert.equal(p.repetitions,1);assert.equal(p.correct,1);assert.equal(p.wrong,1);assert.equal(p.pending.length,0);
 });
+
+import {preguntasPendientesTest} from '../src/lib/control-estudio.mjs';
+test('repaso selecciona una ocurrencia definitiva ordinaria por grupo pendiente',()=>{
+ const q={uid:'q',candidate_group:'g',answer_status:'definitive',answer:'a',options:{a:'A',b:'B'}};
+ const s=guardarSesionTest(nuevoSeguimiento(),finalizarSesion(crearSesion({questions:{q}},['q'],{id:'s',start:1,durationMs:100}),2));
+ const bank={groups:{g:['r','p','q','copy']},questions:{r:{...q,reserve:true},p:{...q,answer_status:'provisional'},q,copy:{...q,uid:'copy'}}};
+ assert.deepEqual(preguntasPendientesTest(s,bank),['q']);
+ assert.deepEqual(preguntasPendientesTest(s,{groups:{},questions:{}}),[]);
+});
