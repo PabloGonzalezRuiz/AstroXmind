@@ -19,3 +19,7 @@ MVP-INT-03: activo. Integrar banco DEV-03, conservar ocurrencias, originales, es
 
 ### INT-03 — cierre de desarrollo, aceptación pendiente
 CI y Wiki correctos en 66c88b6. Importador, identidades, grupos candidatos, estados, historial, plantillas estructuradas y vinculación explícita implementados. Pendientes: ejecución integral del módulo con el corpus real, equivalencia exacta de hashes, lector de plantillas originales, interfaz y persistencia real. No se certifica aceptación ni se autoriza publicación. INT-04 activo: catálogo DEV-04 y clasificación por ocurrencia conectada a DEV-02/03; correcciones y estadísticas pendientes.
+
+
+### INT-04 — desarrollo cerrado, aceptación pendiente
+CI y Wiki correctos en 3259566. Clasificación candidata, reglas, referencias, correcciones por hash y estadísticas por grupo implementadas. Pendiente cotejo integral DEV-04 real, persistencia e interfaz. INT-05 activo: selección, reservas definitivas, sesiones temporizadas y puntuación configurable; pendiente integración de almacenamiento y aceptación de reglas oficiales. Sin autorización de publicación.
