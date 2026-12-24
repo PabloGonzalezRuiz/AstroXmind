@@ -23,3 +23,7 @@ CI y Wiki correctos en 66c88b6. Importador, identidades, grupos candidatos, esta
 
 ### INT-04 — desarrollo cerrado, aceptación pendiente
 CI y Wiki correctos en 3259566. Clasificación candidata, reglas, referencias, correcciones por hash y estadísticas por grupo implementadas. Pendiente cotejo integral DEV-04 real, persistencia e interfaz. INT-05 activo: selección, reservas definitivas, sesiones temporizadas y puntuación configurable; pendiente integración de almacenamiento y aceptación de reglas oficiales. Sin autorización de publicación.
+
+
+### INT-05 — desarrollo cerrado, aceptación pendiente
+Interfaz en control-estudio.astro conectada a abrirControlEstudio/guardar privado. Simulacros, tests temáticos, plazo y recuperación implementados. CI/Wiki correctos en fe47ab2; CI de 47d4091 pendiente al cierre. Duraciones provisionales, aceptación física y prueba remota de recuperación pendientes. INT-06 activo: progreso derivado de sesiones definitivas, deduplicación y prioridad de repaso. Sin publicación.
