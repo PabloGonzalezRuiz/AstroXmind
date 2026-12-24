@@ -94,3 +94,18 @@ test('sesión recuperable con revisión y protección del contrato',()=>{
  assert.throws(()=>guardarSesionTest(next,q,0),/Conflicto/);
  assert.throws(()=>guardarSesionTest(next,{...q,deadline:200},1),/alterado/);
 });
+
+import {calcularProgresoTest} from '../src/lib/control-estudio.mjs';
+test('DEV-06 deduplica intentos definitivos tras recuperar estado serializado',()=>{
+ const q={uid:'q',candidate_group:'g',answer_status:'definitive',answer:'a',options:{a:'A',b:'B'}};
+ const a=crearSesion({questions:{q}},['q'],{id:'a',start:1,durationMs:100});
+ const first=finalizarSesion(responderSesion(a,'q','b',2),3);
+ let s=guardarSesionTest(nuevoSeguimiento(),first);
+ s=JSON.parse(JSON.stringify(s));
+ assert.equal(recuperarSesionTest(s,'a').sesion.result.wrong,1);
+ assert.equal(calcularProgresoTest(s).pending[0].priority,2);
+ const b=crearSesion({questions:{q}},['q'],{id:'b',start:4,durationMs:100});
+ s=guardarSesionTest(s,finalizarSesion(responderSesion(b,'q','a',5),6));
+ const p=calcularProgresoTest(s);
+ assert.equal(p.unique,1);assert.equal(p.repetitions,1);assert.equal(p.correct,1);assert.equal(p.wrong,1);assert.equal(p.pending.length,0);
+});
