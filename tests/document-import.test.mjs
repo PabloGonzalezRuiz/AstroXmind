@@ -60,3 +60,15 @@ test('UI: selection, representation correction, review invalidation, one save in
   assert.ok(action('save').disabled);
  }finally{window.close();}
 });
+
+test('MVP-INT-01: malformed and non-text PDF extraction stays manual, original preserved',async()=>{
+ const raw=bytes('synthetic pdf');
+ for(const paginas of [null,{},[null],[],['   ','---']]){
+  const file=await prepareImportFile('scan.pdf',raw,{readPdf:async()=>({paginas})});
+  assert.equal(file.method,'manual');
+  assert.match(file.warning,/PDF/);
+  assert.deepEqual(await recoverImportOriginal(await sealImportRecord({...file,created})),raw);
+ }
+ const mixed=await prepareImportFile('mixed.pdf',raw,{readPdf:async()=>({paginas:['','Artículo 1']})});
+ assert.equal(mixed.method,'pdf-text');assert.match(mixed.warning,/páginas sin texto/);
+});

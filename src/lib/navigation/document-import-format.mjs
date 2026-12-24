@@ -55,11 +55,11 @@ export async function prepareImportFile(name,bytes,{readPdf,loadCore}={}){
   }
  }else if(/\.pdf$/i.test(name)&&readPdf){
   let paginas;
-  try{({paginas}=await readPdf(bytes));}catch{return {title:name.replace(/\.[^.]+$/,''),original,method:'manual',warning:'PDF no extraíble; conserva el original y corrige con transcripción manual.',...splitImportMarkdown('')};}
+  try{({paginas}=await readPdf(bytes));if(!Array.isArray(paginas)||!paginas.every(p=>typeof p==='string'))throw Error('Extracción PDF inválida');}catch{return {title:name.replace(/\.[^.]+$/,''),original,method:'manual',warning:'PDF no extraíble; conserva el original y corrige con transcripción manual.',...splitImportMarkdown('')};}
   method='pdf-text';
   text=paginas.map((p,i)=>'## Página '+(i+1)+'\n\n'+literalMarkdown(p)).join('\n\n');
   warning='Extracción de texto, no OCR. Revisa el orden y las páginas sin texto frente al original.';
-  if(!paginas.some(p=>p.trim())){text='';method='manual';warning='PDF sin texto extraíble. Introduce una transcripción o conserva solo el original.';}
+  if(!paginas.some(p=>/[\p{L}\p{N}]/u.test(p))){text='';method='manual';warning='PDF sin texto extraíble. Introduce una transcripción o conserva solo el original.';}
  }else if(/\.xmind$/i.test(name)&&loadCore){
   try{
    const core=await loadCore(),doc=core.readNativeXMind(bytes),sheet=doc.sheets[0],root=sheet?.raw.rootTopic;
