@@ -7,3 +7,9 @@ Antes de crear una rama temporal desde origin/main actualizado, comprobar si exi
 Checkpoint 22-12-2026: [NAV-CONTENT-01](navigation-content-exchange.md) y [control de ramas](stability/branches-2026-12-22.md). Evidencia exacta del HEAD y CI/Wiki en #245; mantener borrador y opt-in. Pruebas físicas desde el fixture heterogéneo sin alterar documentos reales.
 
 [Historial](09-continuation.history-00.md).
+
+## MVP enero — checkpoint 24-12-2026
+
+MVP-INT-01: cierre de desarrollo autorizado, aceptación integral pendiente. Base 7ac28b73 con CI/Wiki correctos; sandbox dev/nav-sandbox-mvp-int-01. Pendientes corpus real, reconciliación, persistencia remota y recuperación histórica. No habilitar sustituciones reales hasta certificarlas.
+
+MVP-INT-02: activo. Reutilizar generarPrograma, analizarPaginasTAI y validarCobertura; integrar DEV-02 como catálogo de enlaces candidatos, no como generador paralelo. Verificar convocatoria oficial, preservar IDs y literal, distinguir cobertura candidata de verificada. Sin fusiones ni publicación.
