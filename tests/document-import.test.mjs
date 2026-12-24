@@ -72,3 +72,15 @@ test('MVP-INT-01: malformed and non-text PDF extraction stays manual, original p
  const mixed=await prepareImportFile('mixed.pdf',raw,{readPdf:async()=>({paginas:['','Artículo 1']})});
  assert.equal(mixed.method,'pdf-text');assert.match(mixed.warning,/páginas sin texto/);
 });
+
+test('MVP-INT-01: conservative TXT opening heading and original evidence',async()=>{
+ const raw=bytes('MANUAL DE ESTUDIO\r\n\r\nEste es el contenido.\r\n');
+ const file=await prepareImportFile('manual.txt',raw);
+ assert.equal(file.method,'text');assert.equal(file.headings.length,1);
+ assert.equal(file.headings[0].title,'# MANUAL DE ESTUDIO');
+ assert.deepEqual(await recoverImportOriginal(await sealImportRecord({...file,created})),raw);
+ for(const source of ['AVISO\\nTexto sin separación','Texto normal\\n\\nOtro párrafo','12345\\n\\nTexto normal']){
+  const plain=await prepareImportFile('plain.txt',bytes(source.replaceAll('\\\\n','\\n')));
+  assert.equal(plain.headings.length,0);
+ }
+});

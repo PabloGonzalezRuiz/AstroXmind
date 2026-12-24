@@ -47,7 +47,17 @@ export async function prepareImportFile(name,bytes,{readPdf,loadCore}={}){
  let text='',method='manual',warning='';
  if(/\.(md|markdown|txt)$/i.test(name)){
   text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(bytes).replace(/^\uFEFF/,'');
-  if(/\.txt$/i.test(name)){method='text';text=literalMarkdown(text);}
+  if(/\.txt$/i.test(name)){
+   method='text';
+   // Conservative STABLE-02 profile: only an isolated uppercase opening
+   // title followed by prose. Preserve all original bytes in the receipt.
+   const lines=text.split(/\r?\n/);
+   const first=lines.findIndex(line=>line.trim());
+   const title=lines[first]?.trim()??'';
+   const following=lines.slice(first+1).find(line=>line.trim())??'';
+   const heading=first>=0&&title.length>=5&&title.length<=100&&/\p{Lu}/u.test(title)&&! /\p{Ll}/u.test(title)&&/^\p{L}/u.test(title)&&lines[first+1]?.trim()===''&&/\p{Ll}/u.test(following);
+   text=lines.map((line,i)=>(heading&&i===first?'# ':'')+literalMarkdown(line)).join('\n');
+  }
   else{
    method='markdown';
    const header=text.match(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/);
