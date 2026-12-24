@@ -39,3 +39,17 @@ export function construirGuia(historico,s,documentos=[]){
     return {...g,preguntas,frecuencia,oficiales:preguntas.filter(p=>p.validada).length,repasos:repasos.length,ultimo,tests:tests.length,aciertos,fallos:tests.length-aciertos,exito:tests.length?Math.round(aciertos/tests.length*100):null,importancia,estado:repasos.length===0?'Sin repasos registrados':tests.length>=3&&aciertos/tests.length>=.8?'Consolidado':'En estudio'};
   }).sort((a,b)=>b.frecuencia-a.frecuencia||a.repasos-b.repasos||a.titulo.localeCompare(b.titulo,'es'));
 }
+
+/** Session snapshots share the existing study state; callers persist through its existing adapter. */
+export function guardarSesionTest(s,sesion,revisionEsperada=0){
+ validarSeguimiento(s);
+ assert(sesion&&typeof sesion.id==='string'&&sesion.id&&Array.isArray(sesion.questions)&&Number.isFinite(sesion.deadline)&&sesion.answers,'Sesión inválida.');
+ const sesiones=s.sesionesTest??{},prev=Object.hasOwn(sesiones,sesion.id)?sesiones[sesion.id]:null;
+ assert((prev?.revision??0)===revisionEsperada,'Conflicto de revisión de sesión.');
+ assert(!prev||prev.sesion.finished===null,'Sesión finalizada.');
+ assert(!prev||JSON.stringify(prev.sesion.questions)===JSON.stringify(sesion.questions)&&prev.sesion.deadline===sesion.deadline&&prev.sesion.start===sesion.start&&prev.sesion.penalty===sesion.penalty,'Contrato de sesión alterado.');
+ return {...s,sesionesTest:{...sesiones,[sesion.id]:{revision:revisionEsperada+1,sesion:structuredClone(sesion)}}};
+}
+export function recuperarSesionTest(s,id){
+ validarSeguimiento(s);return Object.hasOwn(s.sesionesTest??{},id)?structuredClone(s.sesionesTest[id]):null;
+}
