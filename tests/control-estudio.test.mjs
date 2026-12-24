@@ -7,7 +7,7 @@ test('conserva estudio antiguo y deduplica preguntas sin declararlas verificadas
 test('vínculo explícito conserva historial y agrega estadísticas por identidad estable',()=>{let s=registrarEvento(nuevoSeguimiento(),{id:'e1',tipo:'repaso',nodoId:'hist:2018:1',fecha:'2026-11-30T12:00:00Z'});s=vincular(s,'hist:2018:1','doc-1',['doc-1']);s=registrarPreguntaOficial(s,{id:'Q1',nodoId:'doc-1',anio:2025});s=registrarEvento(s,{id:'e2',tipo:'test',nodoId:'doc-1',preguntaId:'Q1',acierto:false,fecha:'2026-11-30T12:00:00Z'});const [r]=construirGuia(h,s,[doc]);assert.equal(r.id,'doc-1');assert.equal(r.repasos,1);assert.equal(r.frecuencia,1);assert.equal(r.oficiales,1);assert.equal(r.fallos,1);assert.equal(r.exito,0);assert.throws(()=>registrarEvento(s,s.eventos[0]));});
 test('no se mezclan dos filas con igual código sin decisión',()=>{const h2={registros:[h.registros[0],{...h.registros[0],id:'hist:2018:2'}]};assert.equal(construirGuia(h2,nuevoSeguimiento()).length,2);});
 
-import {importarBancoExamenes,aplicarPlantilla} from '../src/lib/examenes-banco.mjs';
+import {importarBancoExamenes,aplicarPlantilla,vincularExamenConvocatoria} from '../src/lib/examenes-banco.mjs';
 test('DEV-03 conserva ocurrencias y agrupa opciones reordenadas sin fusionar respuestas',async()=>{
  const q={section:'teoria',number:1,reserve:false,stem:'Pregunta ficticia',options:{a:'Uno',b:'Dos',c:'Tres',d:'Cuatro'},answer:'a',answer_status:'definitive'};
  const b={exams:[{id:'2026-libre-A',questions:[q]},{id:'2026-libre-B',questions:[{...q,options:{a:'Dos',b:'Uno',c:'Tres',d:'Cuatro'},answer:'b'}]}]};
@@ -30,4 +30,16 @@ test('DEV-03 plantilla completa conserva historial y no degrada definitiva',asyn
  assert.equal(Object.values(db.questions)[0].answer,'a');
  assert.throws(()=>aplicarPlantilla(next,'2026-libre-A',[e],'otra.pdf','provisional'),/degradar/);
  assert.throws(()=>aplicarPlantilla(db,'2026-libre-A',[],'otra.pdf','definitive'),/incompleta/);
+});
+
+test('vinculación explícita conserva banco y rechaza reasignaciones y convocatorias desconocidas',async()=>{
+ const q={section:'teoria',number:1,reserve:false,stem:'Ficticia',options:{a:'A',b:'B',c:'C',d:'D'},answer:'a',answer_status:'definitive'};
+ const eid='2026-libre-A',db=await importarBancoExamenes({exams:[{exam_id:eid,questions:[q]}]});
+ const modelo={calls:[{id:'call-a'},{id:'call-b'}]};
+ const next=vincularExamenConvocatoria(db,eid,'call-a',modelo);
+ assert.equal(next.exams[eid].convocatoria,'call-a');
+ assert.equal(db.exams[eid].convocatoria,null);
+ assert.deepEqual(next.questions,structuredClone(db.questions));
+ assert.throws(()=>vincularExamenConvocatoria(next,eid,'call-b',modelo),/otra convocatoria/);
+ assert.throws(()=>vincularExamenConvocatoria(db,eid,'missing',modelo),/inexistente/);
 });
