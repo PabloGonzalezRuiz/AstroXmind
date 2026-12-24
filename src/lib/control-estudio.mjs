@@ -101,3 +101,15 @@ export function generarFichasPreguntas(s,bank,now){
  }
  return s;
 }
+
+/** Article cards require explicit identity and validated literal supplied by the catalog. */
+export function generarFichasArticulos(s,articles,now){
+ assert(Array.isArray(articles),'Catálogo de artículos inválido.');
+ const seen=new Set();
+ for(const a of articles){
+ assert(a&&typeof a.id==='string'&&a.id&&typeof a.title==='string'&&a.title&&typeof a.literal==='string'&&a.literal.trim()&&typeof a.sha256==='string'&&/^[a-f0-9]{64}$/.test(a.sha256)&&!seen.has(a.id),'Artículo inválido o duplicado.');
+ seen.add(a.id);
+ s=registrarFicha(s,{id:'article:'+a.id,content_hash:a.sha256,front:a.title,back:a.literal,source:a.id},now);
+ }
+ return s;
+}
