@@ -118,3 +118,19 @@ test('repaso selecciona una ocurrencia definitiva ordinaria por grupo pendiente'
  assert.deepEqual(preguntasPendientesTest(s,bank),['q']);
  assert.deepEqual(preguntasPendientesTest(s,{groups:{},questions:{}}),[]);
 });
+
+import {registrarFicha,valorarFicha,fichasPendientes} from '../src/lib/control-estudio.mjs';
+test('DEV-07 conserva historial y reinicia plazo al cambiar contenido',()=>{
+ const card={id:'q:g',content_hash:'h1',front:'Pregunta',back:'Respuesta'};
+ const s=registrarFicha(nuevoSeguimiento(),card,1000);
+ assert.equal(fichasPendientes(s,1000).length,1);
+ const a=valorarFicha(s,card.id,'again',1000);
+ assert.equal(a.fichas[card.id].due,601000);
+ assert.equal(fichasPendientes(a,1000).length,0);
+ const b=valorarFicha(a,card.id,'good',601000);
+ assert.equal(b.fichas[card.id].intervalDays,3);
+ const c=registrarFicha(b,{...card,content_hash:'h2'},700000);
+ assert.equal(c.fichas[card.id].history.length,2);
+ assert.equal(c.fichas[card.id].intervalDays,0);
+ assert.equal(fichasPendientes(c,700000).length,1);
+});
