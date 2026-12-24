@@ -84,3 +84,13 @@ test('MVP-INT-01: conservative TXT opening heading and original evidence',async(
   assert.equal(plain.headings.length,0);
  }
 });
+
+test('MVP-INT-01: STABLE-02 legislative heading labels, ancestry and exact spans',()=>{
+ const source='# Norma\n\n## TÍTULO I\n\n### CAPÍTULO I\n\n#### Sección 1.ª\n\n##### Subsección 1.ª\n\n###### Artículo 46 bis.\n\nSegún el artículo primero.\n\n## Disposición final primera.\n\n## ANEXO I\n\n### 1.2 Requisitos\n\n```md\n## Artículo 99\n```\n';
+ const result=splitImportMarkdown(source);
+ assert.deepEqual(result.headings.map(h=>h.kind),['heading','title','chapter','section','subsection','article','disposition','annex','part']);
+ assert.deepEqual(result.headings.map(h=>h.parent),[null,0,1,2,3,4,0,0,7]);
+ for(const h of result.headings)assert.equal(source.slice(h.start,h.end),h.title);
+ assert.equal(result.blocks.map(b=>b.markdown).join(''),source);
+ assert.equal(splitImportMarkdown('Artículo primero.\n---\n').headings[0].kind,'article');
+});

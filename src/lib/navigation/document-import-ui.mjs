@@ -79,7 +79,7 @@ export function installDocumentImport(doc,{readSnapshot=readDocumentSnapshot,sav
    if(position.value==='')item.position=null;
    position.addEventListener('change',()=>{item.position=position.value===''?null:Number(position.value);invalidate();renderItems();});
    section.append(field('Destino (árbol)',destination),field('Posición',position));
-   if(item.headings?.length){const details=el('details');details.append(el('summary','Jerarquía de encabezados detectada'));const list=el('ul');for(const h of item.headings)list.append(el('li','　'.repeat(h.level-1)+h.title));details.append(list);section.append(details);}
+   if(item.headings?.length){const details=el('details');details.append(el('summary','Jerarquía de encabezados detectada'));const list=el('ul');const labels={title:'Título',chapter:'Capítulo',section:'Sección',subsection:'Subsección',article:'Artículo',annex:'Anexo',part:'Parte',disposition:'Disposición',heading:'Encabezado'};for(const h of item.headings)list.append(el('li','　'.repeat(h.level-1)+(labels[h.kind]??'Encabezado')+' · '+h.title));details.append(list);section.append(details);}
    for(const block of item.blocks??[]){
     const panel=el('section');panel.dataset.docImportBlock=block.id;
     const icons=el('div');icons.setAttribute('role','group');icons.setAttribute('aria-label','Representación de '+block.id);

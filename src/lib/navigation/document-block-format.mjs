@@ -9,6 +9,11 @@ export const importKinds=['markdown','tree','treetable','matrix'];
 const fail=m=>{throw Error('Importación: '+m);};
 export const parseImportMarkdown=(text,mdx=false)=>fromMarkdown(text,{extensions:[gfm(),...(mdx?[mdxjs()]:[])],mdastExtensions:[gfmFromMarkdown(),...(mdx?[mdxFromMarkdown()]:[])]});
 function walk(node,fn){fn(node);for(const child of node.children??[])walk(child,fn);}
+// STABLE-02 logical labels; AST headings only, never infer from prose.
+export function headingKind(title){
+ const patterns=[[/^T[IÍ]TULO\b/iu,'title'],[/^CAP[IÍ]TULO\b/iu,'chapter'],[/^Sección\b/iu,'section'],[/^Subsección\b/iu,'subsection'],[/^Artículo\s+(?:\d+|[a-záéíóú]+\.)/iu,'article'],[/^ANEXO\b/iu,'annex'],[/^(?:[IVXLCDM]+\.|\d+(?:\.\d+)+\.?)\s+/iu,'part'],[/^Disposición\s+/iu,'disposition']];
+ return patterns.find(([pattern])=>pattern.test(title))?.[1]??'heading';
+}
 export function splitImportMarkdown(markdown){
  if(typeof markdown!=='string'||markdown.length>120000||markdown.includes('\0'))fail('texto demasiado grande o inválido.');
  const tree=parseImportMarkdown(markdown);
@@ -16,7 +21,14 @@ export function splitImportMarkdown(markdown){
  // Keep each corresponding exact source span (including inter-block whitespace)
  // until reviewed; grouping avoids breaking lists or GFM tables.
  for(const node of tree.children){
-  if(node.type==='heading')headings.push({level:node.depth,title:markdown.slice(node.position.start.offset,node.position.end.offset)});
+  if(node.type==='heading'){
+   const title=markdown.slice(node.position.start.offset,node.position.end.offset);
+   const label=node.children.map(child=>child.type==='text'?child.value:'').join('');
+   const kind=headingKind(label);
+   let parent=null;
+   for(let i=headings.length-1;i>=0;i--)if(headings[i].level<node.depth){parent=i;break;}
+   headings.push({level:node.depth,title,kind,parent,start:node.position.start.offset,end:node.position.end.offset});
+  }
   let kind=node.type==='table'?'matrix':node.type==='list'?'tree':'markdown';
   if(kind==='tree'&&node.children.some(item=>item.children.some(child=>child.type==='list'))){
    try{pmdRows(markdown.slice(node.position.start.offset,node.position.end.offset));kind='treetable';}catch{/* Retain a generic list. */}
