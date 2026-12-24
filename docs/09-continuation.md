@@ -39,3 +39,7 @@ CI y Wiki correctos en e97e077. Fichas de preguntas y artículos, repetición es
 
 ### INT-08 — núcleo implementado; cierre condicionado
 Cola sin transporte real, reservas y caché mediante adaptador del almacén privado, regresión CAS simulada en b656401. Pendientes proveedor original, validador JSON-05 certificado, conexión al laboratorio y certificación CI. No habilitar consumo. INT-09 iniciado en b360450 con regresión sintética sesión→recuperación→repaso→estadísticas→ficha. No equivale a aceptación integral del corpus ni de la UI. Mantener sin fusión ni publicación.
+
+
+### MVP-ACCEPTANCE-01 — prioridad enero
+Bloqueantes: aceptación de importación real Ley 39/40 con identidad y recuperación; acceso privado y publicación autorizada de Markdown validado; prueba real del banco y clasificación compatibles, contexto de supuestos, persistencia y recuperación física; CI del HEAD. Correcciones de contexto, secciones obligatorias y hash de clasificación aplicadas. No bloqueantes: IA/JSON-05 (desactivada), perfeccionamiento semántico, fichas automáticas de artículos, refactorización y OCR. No fusionar ni publicar sin autorización. Auditoría parcial: no certifica corpus completo ni almacenamiento remoto.
