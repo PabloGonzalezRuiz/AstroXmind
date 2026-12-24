@@ -43,3 +43,7 @@ Cola sin transporte real, reservas y caché mediante adaptador del almacén priv
 
 ### MVP-ACCEPTANCE-01 — prioridad enero
 Bloqueantes: aceptación de importación real Ley 39/40 con identidad y recuperación; acceso privado y publicación autorizada de Markdown validado; prueba real del banco y clasificación compatibles, contexto de supuestos, persistencia y recuperación física; CI del HEAD. Correcciones de contexto, secciones obligatorias y hash de clasificación aplicadas. No bloqueantes: IA/JSON-05 (desactivada), perfeccionamiento semántico, fichas automáticas de artículos, refactorización y OCR. No fusionar ni publicar sin autorización. Auditoría parcial: no certifica corpus completo ni almacenamiento remoto.
+
+
+### MVP-ACCEPTANCE-02 — corpus real, comprobación local
+CI y Wiki correctos en 89f266e. Auditoría local de MVP02B/DEV-03/DEV-04: 895 ocurrencias, 634 grupos, 895/895 hashes de contenido e identidades reproducidos con algoritmo JS del importador; partición idéntica. DEV-04 antiguo carece de content_hash en las 895 filas; preparado fichero combinado syllabus/classification con hashes del banco contrastado, sin cambiar candidatos. 211 grupos teóricos definitivos ordinarios. Comprobación independiente de elegibilidad: 8/14 combinaciones modelo/supuesto disponibles (Interna 2019, Libre 2019 y dos modelos 2024); 4 provisionales y 2 sin plantilla bloqueadas. Pendiente ejecución de módulos completos sobre corpus y aceptación física; no confundir comprobación de hashes con importación integral. IA aplazada. Sin publicación.
