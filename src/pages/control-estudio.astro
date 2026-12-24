@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <button id="ce-topic-start" type="button">Iniciar test por tema</button>
         <label>Sesiones guardadas <select id="ce-saved"></select></label>
         <button id="ce-resume" type="button">Recuperar</button>
-        <div id="ce-quiz" aria-live="polite"></div>
+        <p id="ce-progress" aria-live="polite"></p><button id="ce-review-errors" type="button">Repasar errores pendientes</button><div id="ce-quiz" aria-live="polite"></div>
         <button id="ce-finish" type="button" hidden>Finalizar</button>
       </section>
       <div class="ce-filtros">
@@ -40,7 +40,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   import {reportFailure} from "../lib/diagnostics.mjs";
   import { readToken, tokenChangedEvent, watchToken } from '../lib/github-connection.mjs';
   import { abrirControlEstudio } from '../lib/oposiciones.mjs';
-  import { construirGuia, registrarEvento, vincular, guardarSesionTest, recuperarSesionTest } from '../lib/control-estudio.mjs';
+  import { construirGuia, registrarEvento, vincular, guardarSesionTest, recuperarSesionTest, calcularProgresoTest } from '../lib/control-estudio.mjs';
   import { importarBancoExamenes } from '../lib/examenes-banco.mjs';
   import { seleccionarPreguntas, prepararSimulacro, crearSesion, vistaSesion, responderSesion, finalizarSesion } from '../lib/examenes-test.mjs';
   const $ = (id: string) => document.getElementById(`ce-${id}`)!;
@@ -83,6 +83,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   load.addEventListener('click',()=>void run(async g=>{say('Abriendo el almacén privado…');const next=await abrirControlEstudio(window,readToken(window));if(g!==generation)return;session=next;panel.hidden=false;say('Conexión privada verificada.');}));
   $('catalog').addEventListener('click',()=>void run(async g=>{if(!session)return;say('Leyendo catálogo privado…');const next=await session.documentos();if(g!==generation)return;docs=next;say(`${docs.length} nodos del catálogo cargados.`);}));
   function renderQuiz(){
+    const p=calcularProgresoTest(session.seguimiento);$('progress').textContent=`Sesiones: ${p.sessions} · Únicas: ${p.unique} · Aciertos: ${p.correct} · Fallos: ${p.wrong} · Blancos: ${p.blank} · Pendientes: ${p.pending.length}`;
     const saved=$('saved') as HTMLSelectElement,selected=saved.value;
     saved.replaceChildren();for(const id of Object.keys(session.seguimiento.sesionesTest??{}))saved.add(new Option(id,id));saved.value=selected||activeId||'';
     const target=$('quiz');target.replaceChildren();const entry=activeId?recuperarSesionTest(session.seguimiento,activeId):null;
@@ -100,6 +101,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   $('topic-start').addEventListener('click',()=>{if(!bank||!topicData||!session||busy)return;void save((state:any)=>{const count=Number(($('count') as HTMLInputElement).value);if(!Number.isInteger(count)||count<1||count>100)throw Error('Cantidad inválida.');const ids=seleccionarPreguntas(topicData.syllabus,bank,topicData.classification,{count,topic:($('topic') as HTMLSelectElement).value,seed:Date.now()});const id=crypto.randomUUID();const next=guardarSesionTest(state,crearSesion(bank,ids,{id,start:Date.now(),durationMs:count*90000}));activeId=id;return next;},'Test guardado.');});
   const ticker=window.setInterval(()=>{if(!session||!activeId)return;const e=recuperarSesionTest(session.seguimiento,activeId),timer=document.getElementById('ce-countdown');if(!e||!timer)return;const seconds=Math.ceil(Math.max(0,e.sesion.deadline-Date.now())/1000);timer.textContent=`Tiempo restante: ${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;if(seconds===0)for(const input of $('quiz').querySelectorAll('input'))input.disabled=true;},1000);
   window.addEventListener('pagehide',()=>window.clearInterval(ticker),{once:true});
+  $('review-errors').addEventListener('click',()=>{if(!session||!bank||busy)return;void save((state:any)=>{const p=calcularProgresoTest(state),ids:string[]=[];for(const g of p.pending){const id=(bank.groups[g.id]??[]).find((uid:string)=>bank.questions[uid].answer_status==='definitive'&&!bank.questions[uid].reserve);if(id)ids.push(id);}if(!ids.length)throw Error('No hay preguntas pendientes disponibles en el banco cargado.');const id=crypto.randomUUID();const next=guardarSesionTest(state,crearSesion(bank,ids,{id,start:Date.now(),durationMs:ids.length*90000}));activeId=id;return next;},'Repaso guardado.');});
   $('resume').addEventListener('click',()=>{if(!session||busy)return;activeId=($('saved') as HTMLSelectElement).value;renderQuiz();});
   $('finish').addEventListener('click',()=>{if(!activeId||!session||busy)return;void save((state:any)=>{const e=recuperarSesionTest(state,activeId!);return guardarSesionTest(state,finalizarSesion(e.sesion,Date.now()),e.revision);},'Simulacro finalizado.');});
   for(const c of [search,filter,sort])c.addEventListener('input',()=>{limit=60;render();});$('more').addEventListener('click',()=>{limit+=60;render();});
