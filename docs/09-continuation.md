@@ -31,3 +31,7 @@ Interfaz en control-estudio.astro conectada a abrirControlEstudio/guardar privad
 
 ### INT-06 — desarrollo cerrado, aceptación pendiente
 CI y Wiki correctos en 7c1096f. Progreso deduplicado y repaso de errores integrado en control-estudio; selector común y regresión añadidos en 7e719c6. CI de cambios posteriores pendiente. INT-07 activo: fichas de preguntas y planificación heurística en el mismo estado privado; pendientes fichas de artículos, interfaz, equivalencia DEV-07 y aceptación física. No publicar.
+
+
+### INT-07 — desarrollo cerrado, aceptación pendiente
+CI y Wiki correctos en e97e077. Fichas de preguntas y artículos, repetición espaciada y guardado privado integrados. Importación de artículos JSON con huella literal; catálogo automático y aceptación física pendientes. INT-08 activo: cola pura con reservas en micro-USD, caché validada y proveedor desactivado. Pendientes integración CAS persistente, reutilización comprobada de DEV-08 y proveedor existente, validador certificado JSON-05 y CI. Sin llamadas de pago ni publicación.
