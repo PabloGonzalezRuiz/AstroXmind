@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
-import {prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
+import {makeOriginal,prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
 import {planDocumentImport,splitDocumentDraft,adaptMvpCorpus} from '../src/lib/navigation/document-import.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
@@ -161,4 +161,11 @@ test('MVP integration: 459 nodes, two originals, cross references and determinis
   const id=plan.aliases['@'+ns+'-2'],target=plan.aliases['@'+ns+'-1'];
   assert.ok(plan.files.find(f=>f.id===id).markdown.includes('doc:'+target));
  }
+});
+
+test('MVP original size boundary covers the Ley 40 corpus',async()=>{
+ const raw=new Uint8Array(616751);
+ const original=await makeOriginal('synthetic.pdf',raw);
+ assert.equal(original.bytes,616751);
+ await assert.rejects(makeOriginal('oversize.pdf',new Uint8Array(640*1024+1)),/640 KiB/);
 });

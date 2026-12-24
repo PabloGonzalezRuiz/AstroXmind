@@ -4,7 +4,7 @@ import {hashText} from '../semantic-core.mjs';
 import {projectTreeTableForAstro} from '../xmind-pmd.mjs';
 import {normalizeNavigationDate} from './index.mjs';
 
-export const maxOriginalBytes=600*1024;
+export const maxOriginalBytes=640*1024;
 export const maxImportDocuments=512;
 export const importArchiveDirectory='imports/documents/';
 import {importKinds,splitImportMarkdown} from './document-block-format.mjs';
@@ -26,7 +26,7 @@ export function validateOriginal(original){
  return bytes;
 }
 export async function makeOriginal(name,bytes){
- if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 600 KiB.');
+ if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 640 KiB.');
  const original={name,bytes:bytes.length,base64:encodeOriginal(bytes),sha256:await shaBytes(bytes)};
  validateOriginal(original);return original;
 }
