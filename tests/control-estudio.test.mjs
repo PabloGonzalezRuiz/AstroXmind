@@ -71,3 +71,16 @@ test('DEV-04 correcciones por hash y frecuencia por grupo elegible',()=>{
  assert.throws(()=>corregirClasificacion(bank,syllabus,inventory,{},'a',{...correction,content_hash:'old'}),/obsoleta/);
  assert.throws(()=>ejecutarClasificacion(bank,syllabus,inventory,rules,{a:{...correction,articles:['unknown']}}),/inválida/);
 });
+
+import {prepararSimulacro,crearSesion,vistaSesion,responderSesion,finalizarSesion} from '../src/lib/examenes-test.mjs';
+test('DEV-05 reserva definitiva, plazo y puntuación sin revelar plantilla',()=>{
+ const q={section:'primera parte',number:1,reserve:false,answer_status:'definitive',answer:'a',stem:'Ficticia',options:{a:'A',b:'B',c:'C',d:'D'}};
+ const bank={questions:{a:{...q,uid:'a',answer_status:'annulled',answer:null},r:{...q,uid:'r',reserve:true},p:{...q,uid:'p',section:'supuesto i'}},exams:{e:{question_ids:['a','r','p']}}};
+ const ids=prepararSimulacro(bank,'e','supuesto i');assert.deepEqual(ids,['r','p']);
+ const s=crearSesion(bank,ids,{id:'s',start:100,durationMs:1000});
+ assert.equal(Object.hasOwn(vistaSesion(s,100).questions[0],'answer'),false);
+ const next=responderSesion(responderSesion(s,'r','a',200),'p','b',300);
+ assert.deepEqual(s.answers,{});
+ assert.throws(()=>responderSesion(next,'p','a',1100),/cerrada/);
+ const done=finalizarSesion(next,1200);assert.equal(done.finished,1100);assert.equal(done.result.correct,1);assert.equal(done.result.wrong,1);assert.equal(done.result.score,1-1/3);
+});
