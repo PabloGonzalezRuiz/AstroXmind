@@ -7,7 +7,7 @@ export async function importarBancoExamenes(banco){
  const exams=Object.create(null),questions=Object.create(null),groups=Object.create(null);
  for(const e of banco.exams){
   const eid=e.exam_id??e.id;
-  if(typeof eid!=='string'||!eid||Object.hasOwn(exams,eid)||!Array.isArray(e.questions))throw Error('Examen inválido o duplicado.');
+  if(typeof eid!=='string'||eid.split('-',2).length!==2||Object.hasOwn(exams,eid)||!Array.isArray(e.questions))throw Error('Examen inválido o duplicado.');
   const {questions:originales,...meta}=e;
   const ids=[];
   for(const q of originales){
@@ -51,4 +51,13 @@ export function aplicarPlantilla(db,eid,entries,source,version){
  if(seen.size!==index.size)throw Error('Plantilla incompleta.');
  out.warnings=advertencias(out.questions,out.groups);
  return out;
+}
+
+export function vincularExamenConvocatoria(db,eid,callId,modelo){
+ if(!Object.hasOwn(db.exams,eid)||typeof callId!=='string'||!callId)throw Error('Identidad inválida.');
+ const matches=modelo.calls.filter(c=>c.id===callId);
+ if(matches.length!==1)throw Error('Convocatoria inexistente o ambigua.');
+ const actual=db.exams[eid].convocatoria;
+ if(actual!==null&&actual!==callId)throw Error('Examen ya vinculado a otra convocatoria.');
+ const out=structuredClone(db);out.exams[eid].convocatoria=callId;return out;
 }
