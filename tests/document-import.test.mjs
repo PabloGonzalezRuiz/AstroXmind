@@ -129,3 +129,36 @@ test('MVP-01 adapter rejects duplicate fragments and plans a shared original',as
  assert.equal(plan.reserved.length,2);
  await assert.rejects(adaptMvpCorpus({...input,output:{...input.output,nodes:[...input.output.nodes,{id:'b',parent:'root',title:'Duplicado',fragments:['f1']}]}}),/corpus/);
 });
+
+test('MVP integration: 459 nodes, two originals, cross references and deterministic allocation',async()=>{
+ const items=[];
+ for(const [namespace,count] of [['ley39',198],['ley40',261]]){
+  const fragments=[],nodes=[{id:'root',parent:null,fragments:[]}];let offset=0;
+  for(let i=1;i<count;i++){
+   const text='## Artículo '+i+'.\n\nTexto sintético '+i+'.'+(i===2?' [Referencia](doc:@'+namespace+'-1)':'')+'\n\n';
+   fragments.push({id:'f'+i,start:offset,end:offset+text.length,text});offset+=text.length;
+   nodes.push({id:'n'+i,parent:i===1?'root':'n1',title:'Artículo '+i,fragments:['f'+i]});
+  }
+  const source=fragments.map(f=>f.text).join('');
+  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes(source))),b=>b.toString(16).padStart(2,'0')).join('');
+  const derived=await adaptMvpCorpus({source,output:{source_sha256:hash,nodes},fragments,name:namespace+'.pdf',bytes:bytes(namespace),parent:'A',namespace,title:namespace});
+  assert.equal(derived.map(d=>d.blocks.map(b=>b.markdown).join('')).join(''),source);
+  items.push(...derived);
+ }
+ const before=JSON.stringify(snapshot);
+ const {plan}=await planDocumentImport(snapshot,items,{created});
+ assert.equal(plan.reserved.length,459);
+ assert.equal(new Set(plan.reserved).size,459);
+ assert.equal(JSON.stringify(snapshot),before);
+ assert.deepEqual((await planDocumentImport(snapshot,items,{created})).plan.files,plan.files);
+ const receipts=plan.files.filter(f=>f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ assert.equal(receipts.length,459);assert.equal(receipts.filter(r=>r.original.base64).length,2);
+ for(const item of items){
+  const id=plan.aliases[item.tempId],parent=plan.aliases[item.parent]??item.parent;
+  assert.equal(plan.index.nodes[id].parent,parent);
+ }
+ for(const ns of ['ley39','ley40']){
+  const id=plan.aliases['@'+ns+'-2'],target=plan.aliases['@'+ns+'-1'];
+  assert.ok(plan.files.find(f=>f.id===id).markdown.includes('doc:'+target));
+ }
+});
