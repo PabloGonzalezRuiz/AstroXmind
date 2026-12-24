@@ -83,3 +83,15 @@ test('parser conserva líneas y páginas exactas, sin cabeceras ni pie de BOE',(
   const {modelo,versionId}=generarPrograma(a,{...opciones,year:2024});
   assert.deepEqual(validarCobertura(modelo,versionId,a),[]);
 });
+
+import {vincularCandidatos} from '../src/lib/programa-candidatos.mjs';
+test('DEV-02 vincula por evidencia literal sin mutar identidades ni confirmar cobertura',()=>{
+ const {modelo,versionId}=generarPrograma({publicacion:'2026-01-01',referencia:'FICTICIO',anexo:'V',destino:'TAI_LIBRE',programaFuente:[{numero:'I',lineas:[{texto:'I. Bloque',pagina:1}],temas:[{numero:1,lineas:[{texto:'1. Norma ficticia.',pagina:1}]}]}]},{oppositionId:'op-00000000-0000-4000-8000-000000000001',year:2026,modalidad:'LIBRE',artifactId:'ficticio',sha256:'a'.repeat(64)});
+ const dev={schema:1,id:'TAI.LBR.2026',blocks:[{id:'I',topics:[{id:'I.1',title:'Norma ficticia.',references:['02']}]}],catalog:{'02':{source_ref:'MVP-01:02',source_sha256:'b'.repeat(64),title:'Fuente ficticia'}}};
+ const before=structuredClone(modelo);
+ const result=vincularCandidatos(modelo,versionId,dev);
+ assert.equal(result.links[0].nodeId,modelo.nodes.find(n=>n.kind==='topic').id);
+ assert.equal(result.confirmedCoverage,null);assert.deepEqual(modelo,before);
+ dev.blocks[0].topics[0].title='Otro literal.';
+ assert.deepEqual(vincularCandidatos(modelo,versionId,dev).unmatched,['I.1']);
+});
