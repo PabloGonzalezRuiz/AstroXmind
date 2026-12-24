@@ -15,3 +15,38 @@ export function seleccionarSimulacro(bank,exam,practical){
  const ids=bank.exams[exam].question_ids.filter(i=>['primera parte',practical].includes(bank.questions[i].section));
  if(!ids.length)throw Error('Modelo vacío.');return ids;
 }
+
+export function prepararSimulacro(bank,exam,practical){
+ const ids=seleccionarSimulacro(bank,exam,practical),out=[];
+ for(const section of ['primera parte',practical]){
+  const qs=ids.filter(id=>bank.questions[id].section===section).sort((a,b)=>bank.questions[a].number-bank.questions[b].number);
+  const reserves=qs.filter(id=>bank.questions[id].reserve&&bank.questions[id].answer_status==='definitive');
+  for(const id of qs.filter(id=>!bank.questions[id].reserve)){
+   const q=bank.questions[id];
+   if(q.answer_status==='annulled'){if(!reserves.length)throw Error('Reservas insuficientes.');out.push(reserves.shift());}
+   else if(q.answer_status==='definitive')out.push(id);
+   else throw Error('Plantilla definitiva incompleta.');
+  }
+ }
+ return out;
+}
+export function crearSesion(bank,ids,{id,start,durationMs,penalty=1/3}){
+ if(typeof id!=='string'||!id||!Number.isSafeInteger(start)||!Number.isSafeInteger(durationMs)||durationMs<=0||!Number.isSafeInteger(start+durationMs)||!Number.isFinite(penalty)||penalty<0||!ids.length||new Set(ids).size!==ids.length)throw Error('Sesión inválida.');
+ const questions=ids.map(uid=>{const q=bank.questions[uid];if(!q||!['definitive','provisional'].includes(q.answer_status)||!Object.hasOwn(q.options,q.answer))throw Error('Pregunta no evaluable.');return structuredClone(q);});
+ return {id,start,deadline:start+durationMs,penalty,questions,answers:{},finished:null};
+}
+export function vistaSesion(s,now){
+ return {id:s.id,remainingMs:Math.max(0,s.deadline-now),finished:s.finished!==null||now>=s.deadline,questions:s.questions.map(q=>({uid:q.uid,stem:q.stem,options:structuredClone(q.options)})),answers:structuredClone(s.answers)};
+}
+export function responderSesion(s,uid,answer,now){
+ if(!Number.isFinite(now)||now<s.start||now>=s.deadline||s.finished!==null)throw Error('Sesión cerrada.');
+ const q=s.questions.find(q=>q.uid===uid);if(!q||answer!==null&&!Object.hasOwn(q.options,answer))throw Error('Respuesta inválida.');
+ return {...s,answers:{...s.answers,[uid]:answer}};
+}
+export function finalizarSesion(s,now){
+ if(!Number.isFinite(now)||now<s.start)throw Error('Fecha inválida.');
+ if(s.finished!==null)return s;
+ let correct=0,wrong=0,blank=0;
+ for(const q of s.questions){const a=s.answers[q.uid];if(a==null)blank++;else if(a===q.answer)correct++;else wrong++;}
+ return {...s,finished:Math.min(now,s.deadline),result:{correct,wrong,blank,score:correct-wrong*s.penalty}};
+}
