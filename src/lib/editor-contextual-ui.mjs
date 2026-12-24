@@ -1,3 +1,4 @@
+import { vincularCandidatos } from './programa-candidatos.mjs';
 import {reportFailure} from './diagnostics.mjs';
 import { contextoDesdeUrl, prepararSolicitudContextual, eventoRevisionEditor } from './editor-contextual.mjs';
 
@@ -14,9 +15,33 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
   estado.textContent='Cargando la convocatoria y su revisión editorial…';
   let base=null,token=leerToken(w),ocupado=false,cerrando=false,incierto=false;
   const vigente=()=>!!token&&token===leerToken(w);
+  const candidatosPanel=q('[data-candidatos-panel]'),catalogo=q('#dev02-catalogo'),candidatosEstado=q('[data-candidatos-estado]'),candidatosResultado=q('[data-candidatos-resultado]');
+  let cargaCatalogo=0;
+  const limpiarCandidatos=()=>{cargaCatalogo++;if(candidatosPanel)candidatosPanel.hidden=true;if(catalogo)catalogo.value='';if(candidatosEstado)candidatosEstado.textContent='';candidatosResultado?.replaceChildren();};
+  catalogo?.addEventListener('change',async()=>{
+    const turno=++cargaCatalogo,archivo=catalogo.files?.[0],actual=base;
+    candidatosResultado.replaceChildren();candidatosEstado.textContent='';
+    if(!archivo||!actual?.modeloOficial||!vigente())return;
+    try{
+      if(archivo.size>2*1024*1024)throw Error('Catálogo superior a 2 MB.');
+      const dev=JSON.parse(await archivo.text());
+      if(turno!==cargaCatalogo||base!==actual||!vigente())return;
+      const resultado=vincularCandidatos(actual.modeloOficial,ctx.versionId,dev);
+      candidatosEstado.textContent=resultado.links.length+' referencias pendientes de revisión · '+resultado.unmatched.length+' temas sin correspondencia. Cobertura no confirmada.';
+      const temas=new Map(actual.modeloOficial.nodes.map(n=>[n.id,n]));
+      const grupos=new Map();
+      for(const enlace of resultado.links){if(!grupos.has(enlace.nodeId))grupos.set(enlace.nodeId,[]);grupos.get(enlace.nodeId).push(enlace);}
+      for(const [id,enlaces] of grupos){
+        const bloque=root.ownerDocument.createElement('section'),titulo=root.ownerDocument.createElement('h3'),lista=root.ownerDocument.createElement('ul');
+        titulo.textContent=temas.get(id)?.title??id;
+        for(const enlace of enlaces){const li=root.ownerDocument.createElement('li');li.textContent=enlace.title+' · '+enlace.sourceRef+' · pendiente de revisión';lista.append(li);}
+        bloque.append(titulo,lista);candidatosResultado.append(bloque);
+      }
+    }catch(e){if(turno===cargaCatalogo&&base===actual&&vigente())candidatosEstado.textContent=e.message;}
+  });
   const sucio=()=>!!base&&(base.primeraApertura||reglas.value!==base.plantilla.reglas||md.value!==base.markdown||selector.value!==base.plantilla.id);
   const validar=()=>{if(!base||base.soloLecturaOficial||!vigente()||ocupado||incierto){save.disabled=true;return;}try{prepararSolicitudContextual(base,reglas.value,md.value,selector.value);save.disabled=!sucio();}catch{save.disabled=true;}};
-  const bloquear=()=>{base=null;reglas.value=md.value='';q('[data-resultado]').replaceChildren();panel.hidden=barra.hidden=true;save.disabled=true;estado.textContent='La sesión ha cambiado. Vuelve a abrir la convocatoria.';};
+  const bloquear=()=>{limpiarCandidatos();base=null;reglas.value=md.value='';q('[data-resultado]').replaceChildren();panel.hidden=barra.hidden=true;save.disabled=true;estado.textContent='La sesión ha cambiado. Vuelve a abrir la convocatoria.';};
   w.addEventListener('storage',()=>{if(!vigente())bloquear();});
   w.addEventListener('astroxmind:github-token-changed',()=>{if(!vigente())bloquear();});
   w.addEventListener('beforeunload',e=>{if(!cerrando&&sucio()){e.preventDefault();e.returnValue='';}});
@@ -43,7 +68,7 @@ export function instalarContextoEditor(root,{cargar,guardar,leerToken,render}){
   void (async()=>{try{
     if(!vigente())throw Error('Configura el acceso privado antes de editar.');
     const b=await cargar(w,token,ctx.id,ctx.anio,ctx.versionId);if(!vigente()){bloquear();return;}
-    base=b;reglas.value=b.plantilla.reglas;md.value=b.markdown;
+    base=b;if(candidatosPanel)candidatosPanel.hidden=!b.modeloOficial;reglas.value=b.plantilla.reglas;md.value=b.markdown;
     if(![...selector.options].some(o=>o.value===b.plantilla.id)){const o=root.ownerDocument.createElement('option');o.value=b.plantilla.id;o.textContent=b.plantilla.id;selector.append(o);}
     selector.value=b.plantilla.id;panel.hidden=barra.hidden=false;save.hidden=!!b.soloLecturaOficial;estado.textContent=b.soloLecturaOficial?'Programa aceptado · copia editorial editable y exportable; el original y el catálogo no se modifican.':b.primeraApertura?'Primera apertura · Confirma las correspondencias al guardar.':'Revisión recuperada: '+b.revision;render();validar();
   }catch(e){reportFailure(w,"programa.editor",e);estado.textContent=e.message;save.disabled=true;}})();
