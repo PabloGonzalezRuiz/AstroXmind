@@ -19,7 +19,7 @@ export async function importarBancoExamenes(banco){
    const st=q.answer_status,a=q.answer;
    if(!['definitive','provisional','missing','annulled'].includes(st)||(['definitive','provisional'].includes(st)?!Object.hasOwn(options,a):a!==null))throw Error('Respuesta o estado inválido.');
    const group=await digest([eid.split('-',2),section,norm(Array.isArray(ctx)?ctx.join(' '):String(ctx)),norm(stem),Object.values(options).map(norm).sort()]);
-   questions[uid]={...structuredClone(q),uid,exam_id:eid,candidate_group:group,content_hash:await digest([stem,options,ctx]),answer_history:[{status:st,answer:a,source:e.answer_source??null}]};
+   questions[uid]={...structuredClone(q),uid,context:structuredClone(ctx),exam_id:eid,candidate_group:group,content_hash:await digest([stem,options,ctx]),answer_history:[{status:st,answer:a,source:e.answer_source??null}]};
    (groups[group]??=[]).push(uid);ids.push(uid);
   }
   exams[eid]={...structuredClone(meta),convocatoria:null,question_ids:ids};
