@@ -35,3 +35,7 @@ CI y Wiki correctos en 7c1096f. Progreso deduplicado y repaso de errores integra
 
 ### INT-07 — desarrollo cerrado, aceptación pendiente
 CI y Wiki correctos en e97e077. Fichas de preguntas y artículos, repetición espaciada y guardado privado integrados. Importación de artículos JSON con huella literal; catálogo automático y aceptación física pendientes. INT-08 activo: cola pura con reservas en micro-USD, caché validada y proveedor desactivado. Pendientes integración CAS persistente, reutilización comprobada de DEV-08 y proveedor existente, validador certificado JSON-05 y CI. Sin llamadas de pago ni publicación.
+
+
+### INT-08 — núcleo implementado; cierre condicionado
+Cola sin transporte real, reservas y caché mediante adaptador del almacén privado, regresión CAS simulada en b656401. Pendientes proveedor original, validador JSON-05 certificado, conexión al laboratorio y certificación CI. No habilitar consumo. INT-09 iniciado en b360450 con regresión sintética sesión→recuperación→repaso→estadísticas→ficha. No equivale a aceptación integral del corpus ni de la UI. Mantener sin fusión ni publicación.
