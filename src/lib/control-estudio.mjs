@@ -69,3 +69,10 @@ export function calcularProgresoTest(s){
  const pending=[...groups.values()].filter(g=>g.last!=='correct').map(g=>({...g,priority:2*g.wrong+g.blank})).sort((a,b)=>b.priority-a.priority||a.lastAt-b.lastAt||a.id.localeCompare(b.id));
  return {sessions:sessions.length,attempts,unique:groups.size,repetitions:attempts-groups.size,correct,wrong,blank,pending};
 }
+
+export function preguntasPendientesTest(s,bank){
+ return calcularProgresoTest(s).pending.flatMap(g=>{
+ const id=(bank.groups[g.id]??[]).find(uid=>bank.questions[uid]?.answer_status==='definitive'&&!bank.questions[uid].reserve);
+ return id?[id]:[];
+ });
+}
