@@ -151,3 +151,25 @@ test('fichas de preguntas excluyen reservas y respuestas provisionales',()=>{
  const s=generarFichasPreguntas(nuevoSeguimiento(),bank,1000);
  assert.deepEqual(Object.keys(s.fichas),['question:g']);
 });
+
+test('INT-09 circuito sintético: sesión, recuperación, error, repaso y ficha',()=>{
+ const q={uid:'q',candidate_group:'g',content_hash:'h',stem:'SQL',section:'primera parte',number:1,reserve:false,answer_status:'definitive',answer:'a',options:{a:'A',b:'B',c:'C',d:'D'}};
+ const bank={questions:{q},groups:{g:['q']}};
+ let state=nuevoSeguimiento();
+ state=guardarSesionTest(state,crearSesion(bank,['q'],{id:'first',start:100,durationMs:1000}));
+ state=JSON.parse(JSON.stringify(state));
+ const recovered=recuperarSesionTest(state,'first');
+ state=guardarSesionTest(state,finalizarSesion(responderSesion(recovered.sesion,'q','b',200),300),recovered.revision);
+ assert.deepEqual(preguntasPendientesTest(state,bank),['q']);
+ const second=crearSesion(bank,preguntasPendientesTest(state,bank),{id:'review',start:400,durationMs:1000});
+ state=guardarSesionTest(state,finalizarSesion(responderSesion(second,'q','a',500),600));
+ assert.equal(calcularProgresoTest(state).pending.length,0);
+ assert.equal(calcularProgresoTest(state).unique,1);
+ state=generarFichasPreguntas(state,bank,700);
+ const card=fichasPendientes(state,700)[0];
+ assert.equal(card.card.back,'A');
+ state=valorarFicha(state,card.card.id,'good',800);
+ state=JSON.parse(JSON.stringify(state));
+ assert.equal(fichasPendientes(state,800).length,0);
+ assert.equal(state.fichas[card.card.id].history.length,1);
+});
