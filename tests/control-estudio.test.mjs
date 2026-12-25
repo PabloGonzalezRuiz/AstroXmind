@@ -192,3 +192,27 @@ test('ENERO-P06: tres respuestas consecutivas sobreviven a cada recuperación',(
  assert.equal(done.finished,1100);
  assert.deepEqual(finalizarSesion(done,1300),done);
 });
+
+import {readFileSync} from 'node:fs';
+import {JSDOM} from 'jsdom';
+test('ENERO-P06: bloqueo síncrono de controles durante guardado lento',async()=>{
+ const source=readFileSync(new URL('../src/pages/control-estudio.astro',import.meta.url),'utf8');
+ const match=source.match(/  async function run\(work: \(g:number\)=>Promise<void>\)\{([^\n]+)\}/);
+ assert.ok(match,'Debe existir el controlador real de operaciones');
+ const body=match[1].replace('querySelectorAll<HTMLInputElement|HTMLButtonElement|HTMLSelectElement>','querySelectorAll');
+ const {window}=new JSDOM('<div id="panel"><input type="radio"><button>Finalizar</button><select></select></div><button id="load"></button><p id="status"></p>');
+ const panel=window.document.getElementById('panel'),load=window.document.getElementById('load'),status=window.document.getElementById('status');
+ const run=new Function('window','panel','load','status','reportFailure','say','render','let busy=false,generation=0,session={};return async function(work){'+body+'}')(window,panel,load,status,()=>{},s=>{status.textContent=s},()=>{});
+ let release,calls=0;
+ try{
+ const pending=run(async()=>{calls++;await new Promise(resolve=>{release=resolve})});
+ assert.ok([...panel.querySelectorAll('input,button,select')].every(c=>c.disabled));
+ await run(async()=>{calls++});
+ assert.equal(calls,1);
+ release();await pending;
+ assert.ok([...panel.querySelectorAll('input,button,select')].every(c=>!c.disabled));
+ await run(async()=>{throw Error('Fallo simulado')});
+ assert.match(status.textContent,/no confirmada/i);
+ assert.ok(!load.disabled);
+ }finally{window.close()}
+});
