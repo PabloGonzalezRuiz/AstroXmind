@@ -229,3 +229,27 @@ test('CL-03 recupera archivos mediante el importador real y no aplica resultados
  files.set('bank','invalid');await restore(1);assert.match(message,/manualmente/);
  files.clear();await restore(1);assert.match(message,/falten/);
 });
+
+test('CL-04: seis modos exclusivos y conservación de controles compartidos',()=>{
+ const source=readFileSync(new URL('../src/pages/control-estudio.astro',import.meta.url),'utf8');
+ const markup=source.slice(source.indexOf('<div id="ce-panel"'),source.indexOf('</StarlightPage>'));
+ const {window}=new JSDOM(markup);
+ try{
+ const panel=window.document.getElementById('ce-panel');
+ panel.hidden=false;
+ const match=source.match(/  function selectMode\(mode:string\)\{([^\n]+)\}/);
+ assert.ok(match);
+ const select=new Function('panel','mode',match[1].replace(/querySelectorAll<(?:HTMLElement|HTMLButtonElement)>/g,'querySelectorAll').replace('dataset.ceModes!','dataset.ceModes'));
+ const modes=['topic','exam','errors','cards','stats','resume'];
+ const buttons=[...panel.querySelectorAll('[data-ce-mode]')];
+ assert.deepEqual(buttons.map(b=>b.dataset.ceMode),modes);
+ for(const mode of modes){
+   select(panel,mode);
+   assert.deepEqual(buttons.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.ceMode),[mode]);
+   for(const node of panel.querySelectorAll('[data-ce-modes]'))assert.equal(node.hidden,!node.dataset.ceModes.split(' ').includes(mode));
+   assert.equal(Boolean(panel.querySelector('#ce-quiz').closest('[hidden]')),['cards','stats'].includes(mode));
+ }
+ const ids=[...panel.querySelectorAll('[id]')].map(n=>n.id);
+ assert.equal(new Set(ids).size,ids.length);
+ }finally{window.close()}
+});
