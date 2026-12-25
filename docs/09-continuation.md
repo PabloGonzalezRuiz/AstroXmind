@@ -91,3 +91,10 @@ npm.cmd run dev
 Abrir http://localhost:4321/AstroXmind/control-estudio/ y conectar al almacén privado.
 P01 arranque TT05; P02 recuperar banco/clasificación tras cerrar y abrir navegador (primera importación necesaria); P03 seis modos y ancho de pantalla; P04 tres respuestas confirmadas, F5 y recuperación exacta; P05 finalizar y contrastar resultados; P06 simulacro oficial con contexto y temporizador; P07 repaso de errores; P08 fichas y recuperación de valoración.
 Registrar OK/FAIL por prueba, sin borrar sesiones existentes. Detener ante fallo crítico de persistencia. No publicar sin autorización.
+
+
+### ENERO-02-FIX · CHAIN-LITE · 2026-12-25
+
+CL-01 a CL-05: desarrollo completado; aceptación física pendiente. HEAD funcional certificado: `ea18c8e11405e98a3a99004994b0094d02336874`. CI 51781919175 y Wiki Build 51781919176 satisfactorios. TT05 conserva pin y hashes del motor/licencias; se actualizó la huella de receta tras corregir limpieza Windows. Persistencia: bloqueo de controles durante guardado, aviso de operación no confirmada, recuperación de estado privado tras fallo de escritura. Caché IndexedDB local de banco y clasificación, sin token ni respuestas; importación manual y borrado disponibles. Seis modos de estudio separados, etiquetas de sesiones legibles. Regresiones unitarias y JSDOM; no equivalen a pruebas físicas ni certifican IndexedDB real. Auditoría limitada al circuito de estudio modificado.
+
+CL-06 Windows: actualizar clon existente AstroXmind-Ensayo con git pull --ff-only; comprobar HEAD; npm.cmd run dev (Node 26 instalado). P01 arranque y TT05; P02 recuperación de archivos tras reinicio; P03 seis modos y ancho móvil; P04 tres respuestas confirmadas, F5 y recuperación; P05 finalización y puntuación; P06 simulacro, contexto y temporizador; P07 repaso de errores; P08 fichas y recuperación. Usar sesiones nuevas de prueba, conservar historial existente. No fusionar ni publicar. P04 bloqueante; si falla, registrar evidencia y corregir antes de publicación. No repetir pruebas de legislación ni procesado masivo no afectados.
