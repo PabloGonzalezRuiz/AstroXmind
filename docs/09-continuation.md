@@ -63,3 +63,31 @@ EXAM-P01 pendiente física. CI y Wiki de cf4df7b correctos. STABLE-02 SHA256 113
 
 ### MVP-ENERO — continuidad sin Codex (24-12-2026)
 MVP-LEG-ACCEPTANCE-02 y MVP-LEG-REMOTE-01 siguen abiertos: no se ha ejecutado el adaptador sobre el corpus real ni lanzado workflow remoto. Acceso GitHub por conector operativo; clonación directa con fallo DNS observado; transferencia automatizada de archivos locales al conector no resuelta. No repetir preprocesamiento STABLE-02 ni afirmar reconciliación, idempotencia o persistencia remota certificadas. EXAM-P01 pendiente física. Prioridad enero: (1) habilitar ensayo local Windows desde PR #245 mediante checkout y npm ci, sin Codex; (2) cargar banco MVP02B y clasificación preparada, comprobar test, simulacro, recuperación y estadísticas; (3) transferir corpus congelado mediante copia local/checkout a sandbox autorizado, ejecutar adaptador y reconciliación por identidad, conservar PMD existente y bloquear diferencias; (4) verificar plan, referencias, segunda importación sin cambios, recuperación y CI; (5) solicitar autorización explícita para integración/publicación. Mientras tanto estudiar con Markdown validado y exámenes oficiales fuera de la wiki si es necesario. Posponer IA, OCR, refactor y nuevas funcionalidades. No fusionar, publicar ni modificar contenidos reales sin autorización. No crear commits documentales repetitivos ante el mismo bloqueo.
+
+
+## ENERO-02 — CHAIN-LITE CL-05 / CL-06 (2026-12-25)
+
+Base funcional auditada: ea18c8e11405e98a3a99004994b0094d02336874.
+CI 51781919175 y Wiki Build 51781919176 satisfactorias.
+CL-01 a CL-04 cerrados en desarrollo. CL-05 auditoría focalizada del circuito de estudio, no auditoría completa del repositorio. CL-06 pendiente de aceptación física.
+
+- TT05: receta de limpieza Windows actualizada, pin y huellas de motor/licencias conservados.
+- Persistencia: bloqueo durante guardado, recuperación tras error, regresión secuencial de tres respuestas y prueba JSDOM.
+- Banco y clasificación: caché IndexedDB local, importación manual alternativa; regresión con almacenamiento simulado, no IndexedDB físico.
+- Interfaz: seis modos, navegación de preguntas, contexto antes del enunciado, estadísticas, etiquetas de sesiones y acciones deshabilitadas si faltan archivos.
+- No se certifica todavía persistencia física, diseño móvil ni recuperación ante fallo remoto real. No se autoriza publicación ni fusión.
+
+### CL-06 Windows
+
+En PowerShell, detener servidor anterior con Ctrl+C y ejecutar:
+
+```powershell
+cd "$env:USERPROFILE\Downloads\AstroXmind-Ensayo"
+git pull --ff-only
+git rev-parse HEAD
+npm.cmd run dev
+```
+
+Abrir http://localhost:4321/AstroXmind/control-estudio/ y conectar al almacén privado.
+P01 arranque TT05; P02 recuperar banco/clasificación tras cerrar y abrir navegador (primera importación necesaria); P03 seis modos y ancho de pantalla; P04 tres respuestas confirmadas, F5 y recuperación exacta; P05 finalizar y contrastar resultados; P06 simulacro oficial con contexto y temporizador; P07 repaso de errores; P08 fichas y recuperación de valoración.
+Registrar OK/FAIL por prueba, sin borrar sesiones existentes. Detener ante fallo crítico de persistencia. No publicar sin autorización.
