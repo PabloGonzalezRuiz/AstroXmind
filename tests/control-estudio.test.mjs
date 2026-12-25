@@ -216,3 +216,16 @@ test('ENERO-P06: bloqueo síncrono de controles durante guardado lento',async()=
  assert.ok(!load.disabled);
  }finally{window.close()}
 });
+
+test('CL-03 recupera archivos mediante el importador real y no aplica resultados de sesión revocada',async()=>{
+ const source=readFileSync(new URL('../src/pages/control-estudio.astro',import.meta.url),'utf8');
+ const match=source.match(/  async function restoreFiles\(g:number\)\{([^\n]+)\}/);
+ assert.ok(match);
+ const files=new Map([['bank',JSON.stringify({exams:[{id:'Libre-2024-test',questions:[{section:'primera parte',number:1,reserve:false,stem:'Ficticia',options:{a:'A',b:'B',c:'C',d:'D'},answer:'a',answer_status:'definitive'}]}]})],['topics',JSON.stringify({syllabus:{blocks:[]},classification:{rows:{}}})]]);
+ let bank=null,topics=null,message='';
+ const restore=new Function('cachedFile','importarBancoExamenes','showBank','showTopics','say','generation','return async function(g){'+match[1]+'}')(async k=>files.get(k),importarBancoExamenes,b=>{bank=b},t=>{topics=t},s=>{message=s},1);
+ await restore(1);assert.equal(Object.keys(bank.questions).length,1);assert.ok(topics);assert.match(message,/recuperados/);
+ bank=null;topics=null;await restore(0);assert.equal(bank,null);assert.equal(topics,null);
+ files.set('bank','invalid');await restore(1);assert.match(message,/manualmente/);
+ files.clear();await restore(1);assert.match(message,/falten/);
+});
