@@ -95,14 +95,16 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     }
     $('more').hidden=limit>=list.length;
   }
-  async function save(change:(s:any)=>any,message:string){await run(async g=>{if(!session)return;const old=session;const next=change(old.seguimiento);say('Guardando en el repositorio privado…');await old.guardar(next);if(g!==generation)return;session=await abrirControlEstudio(window,readToken(window));if(g!==generation){clear();return;}say(message);});}
+  async function save(change:(s:any)=>any,message:string){await run(async g=>{if(!session)return;const old=session;const next=change(old.seguimiento);say('Guardando en el repositorio privado…');try{await old.guardar(next);}catch(error){if(g===generation){try{const recovered=await abrirControlEstudio(window,readToken(window));if(g===generation)session=recovered;}catch{if(g===generation)clear();}}throw error;}if(g!==generation)return;session=await abrirControlEstudio(window,readToken(window));if(g!==generation){clear();return;}say(message);});}
   load.addEventListener('click',()=>void run(async g=>{say('Abriendo el almacén privado…');const next=await abrirControlEstudio(window,readToken(window));if(g!==generation)return;session=next;panel.hidden=false;await restoreFiles(g);}));
   $('catalog').addEventListener('click',()=>void run(async g=>{if(!session)return;say('Leyendo catálogo privado…');const next=await session.documentos();if(g!==generation)return;docs=next;say(`${docs.length} nodos del catálogo cargados.`);}));
   function renderQuiz(){
+    for(const id of ['start','review-errors','cards-generate'])($(id) as HTMLButtonElement).disabled=busy||!bank;
+    ($('topic-start') as HTMLButtonElement).disabled=busy||!bank||!topicData;
     renderCards();
     const p=calcularProgresoTest(session.seguimiento);$('progress').textContent=`Sesiones: ${p.sessions} · Únicas: ${p.unique} · Aciertos: ${p.correct} · Fallos: ${p.wrong} · Blancos: ${p.blank} · Pendientes: ${p.pending.length}`;
     const saved=$('saved') as HTMLSelectElement,selected=saved.value;
-    saved.replaceChildren();for(const id of Object.keys(session.seguimiento.sesionesTest??{}))saved.add(new Option(id,id));saved.value=selected||activeId||'';
+    saved.replaceChildren();for(const [id,entry] of Object.entries<any>(session.seguimiento.sesionesTest??{})){const s=entry.sesion;saved.add(new Option(new Date(s.start).toLocaleString('es-ES')+' · '+s.questions.length+' preguntas · '+(s.finished===null?'En curso':'Finalizada'),id));}saved.value=selected||activeId||'';
     const target=$('quiz');target.replaceChildren();const entry=activeId?recuperarSesionTest(session.seguimiento,activeId):null;
     $('finish').hidden=!entry||entry.sesion.finished!==null;
     if(!entry)return;
