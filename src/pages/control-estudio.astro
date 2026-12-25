@@ -9,28 +9,28 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <button id="ce-load" type="button">Abrir control privado</button>
     <p class="ce-status" id="ce-status" role="status" aria-live="polite">Pendiente de conectar.</p>
     <div id="ce-panel" hidden>
-      <section aria-label="Test y simulacros">
-        <h2>Test y simulacros</h2>
+      <nav class="ce-mode-nav" aria-label="Modo de estudio"><button type="button" data-ce-mode="topic" aria-pressed="true">Test por tema</button><button type="button" data-ce-mode="exam" aria-pressed="false">Simulacros</button><button type="button" data-ce-mode="errors" aria-pressed="false">Repasar errores</button><button type="button" data-ce-mode="cards" aria-pressed="false">Fichas</button><button type="button" data-ce-mode="stats" aria-pressed="false">Estadísticas</button><button type="button" data-ce-mode="resume" aria-pressed="false">Continuar sesión</button></nav>
+      <section aria-label="Test y simulacros" data-ce-modes="topic exam errors resume">
         <details class="ce-settings"><summary>Archivos de estudio</summary><p>Los archivos importados se recuerdan en este navegador. No se guardan las respuestas ni el token en esta caché.</p><button id="ce-forget-files" type="button">Olvidar archivos de este dispositivo</button><label>Banco de preguntas <input id="ce-bank" type="file" accept=".json,application/json" /></label>
-        <label>Temario y clasificación <input id="ce-topics-file" type="file" accept=".json,application/json" /></label></details><div class="ce-actions"><section><h3>Simulacro oficial</h3><label>Modelo <select id="ce-exam"></select></label>
+        <label>Temario y clasificación <input id="ce-topics-file" type="file" accept=".json,application/json" /></label></details><div class="ce-actions"><section data-ce-modes="exam" hidden><h3>Simulacro oficial</h3><label>Modelo <select id="ce-exam"></select></label>
         <label>Supuesto <select id="ce-practical"><option value="supuesto i">I</option><option value="supuesto ii">II</option></select></label>
         <button id="ce-start" type="button">Iniciar simulacro</button>
-        </section><section><h3>Test por tema</h3>
+        </section><section data-ce-modes="topic"><h3>Test por tema</h3>
         <label>Tema <select id="ce-topic"></select></label>
         <label>Preguntas <input id="ce-count" type="number" min="1" max="100" value="10" /></label>
         <button id="ce-topic-start" type="button">Iniciar test por tema</button>
-        </section><section><h3>Continuar sesión</h3><label>Sesiones guardadas <select id="ce-saved"></select></label>
+        </section><section data-ce-modes="resume" hidden><h3>Continuar sesión</h3><label>Sesiones guardadas <select id="ce-saved"></select></label>
         <button id="ce-resume" type="button">Recuperar</button>
-        </section></div><p id="ce-progress" aria-live="polite"></p><button id="ce-review-errors" type="button">Repasar errores pendientes</button><div id="ce-quiz" aria-live="polite"></div>
+        </section></div><p id="ce-progress" aria-live="polite"></p><button id="ce-review-errors" data-ce-modes="errors" hidden type="button">Repasar errores pendientes</button><div id="ce-quiz" aria-live="polite"></div>
         <button id="ce-finish" type="button" hidden>Finalizar</button>
       </section>
-      <section aria-label="Fichas de estudio">
+      <section aria-label="Fichas de estudio" data-ce-modes="cards" hidden>
         <h2>Fichas de estudio</h2>
         <button id="ce-cards-generate" type="button">Generar fichas de preguntas</button>
-        <label>Artículos (JSON con id, title, literal y sha256) <input id="ce-articles" type="file" accept=".json,application/json" /></label>
+        <details><summary>Importar fichas de artículos</summary><label>Archivo de artículos <input id="ce-articles" type="file" accept=".json,application/json" /></label></details>
         <p id="ce-cards-count"></p><div id="ce-card"></div>
       </section>
-      <div class="ce-filtros">
+      <section data-ce-modes="stats" hidden aria-label="Estadísticas y guía histórica"><h2>Estadísticas y guía histórica</h2><p id="ce-statistics"></p><div class="ce-filtros">
         <label>Buscar por título, código o pregunta <input id="ce-search" type="search" /></label>
         <label>Mostrar <select id="ce-filter"><option value="all">Todo</option><option value="pending">Sin repasos nuevos</option><option value="frequency">Con preguntas históricas u oficiales</option><option value="fail">Con fallos de test</option><option value="linked">Nodos del catálogo</option></select></label>
         <label>Orden <select id="ce-sort"><option value="frequency">Frecuencia</option><option value="priority">Importancia</option><option value="review">Menos repasos</option><option value="old">Repaso más antiguo</option><option value="fail">Más fallos</option></select></label>
@@ -38,7 +38,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <p><button type="button" id="ce-catalog">Cargar catálogo actual para asociar nodos</button></p>
       <p id="ce-summary" aria-live="polite"></p>
       <div class="ce-scroll"><table><thead><tr><th>Conocimiento</th><th>Preguntas</th><th>Importancia</th><th>Estudio histórico</th><th>Repasos nuevos</th><th>Test</th><th>Acciones</th></tr></thead><tbody id="ce-rows"></tbody></table></div>
-      <p><button id="ce-more" type="button">Mostrar más</button></p>
+      <p><button id="ce-more" type="button">Mostrar más</button></p></section>
     </div>
   </section>
 </StarlightPage>
@@ -55,6 +55,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   let session: any=null, docs: any[]=[], busy=false, limit=60, generation=0;
   const say=(s: string)=>{status.textContent=s;};
   let questionIndex=0;
+  function selectMode(mode:string){for(const node of panel.querySelectorAll<HTMLElement>('[data-ce-modes]'))node.hidden=!node.dataset.ceModes!.split(' ').includes(mode);for(const b of panel.querySelectorAll<HTMLButtonElement>('[data-ce-mode]'))b.setAttribute('aria-pressed',String(b.dataset.ceMode===mode));}
+  for(const b of panel.querySelectorAll<HTMLButtonElement>('[data-ce-mode]'))b.addEventListener('click',()=>{if(!busy)selectMode(b.dataset.ceMode!);});
   window.addEventListener("beforeunload",e=>{if(busy){e.preventDefault();e.returnValue="";}});
   let topicData:any=null;
   let bank:any=null, activeId:string|null=null;
@@ -70,7 +72,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   window.addEventListener('pagehide',clear);
   function button(text: string, click: ()=>void){const b=document.createElement('button');b.type='button';b.textContent=text;b.disabled=busy;b.addEventListener('click',click);return b;}
   async function run(work: (g:number)=>Promise<void>){if(busy)return;busy=true;load.disabled=true;const controls=Array.from(panel.querySelectorAll<HTMLInputElement|HTMLButtonElement|HTMLSelectElement>("input,button,select")).filter(c=>!c.disabled);for(const c of controls)c.disabled=true;const started=Date.now();say("Procesando…");const elapsed=window.setInterval(()=>{status.dataset.elapsed=`${Math.floor((Date.now()-started)/1000)} s`;},1000);const g=generation;try{await work(g);}catch(e){reportFailure(window,"estudio.operation",e);if(g===generation)say("Operación no confirmada. Comprueba el estado antes de repetir. "+(e instanceof Error?e.message:"No se pudo completar la operación."));}finally{window.clearInterval(elapsed);delete status.dataset.elapsed;busy=false;load.disabled=false;for(const c of controls)c.disabled=false;if(session)render();}}
-  function render(){if(!session)return;renderQuiz();const q=search.value.trim().toLowerCase();let list=construirGuia(session.historico,session.seguimiento,docs).filter((r:any)=>{
+  function render(){if(!session)return;const stats=calcularProgresoTest(session.seguimiento);$('statistics').textContent=`${stats.sessions} sesiones · ${stats.correct} aciertos · ${stats.wrong} errores · ${stats.blank} sin responder · ${stats.pending.length} pendientes de repaso`;renderQuiz();const q=search.value.trim().toLowerCase();let list=construirGuia(session.historico,session.seguimiento,docs).filter((r:any)=>{
     const matches=[r.titulo,r.codigo,...r.ruta,...r.preguntas.map((p:any)=>p.id),...r.historial.flatMap((h:any)=>h.preguntas.map((p:any)=>p.literal))].join(' ').toLowerCase().includes(q);
     return matches&&(filter.value==='all'||filter.value==='pending'&&!r.repasos||filter.value==='frequency'&&r.frecuencia>0||filter.value==='fail'&&r.fallos>0||filter.value==='linked'&&r.estadoEditorial==='catalogado');});
     const priority:Record<string,number>={ALTA:3,MEDIA:2,BAJA:1};
@@ -133,6 +135,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   for(const c of [search,filter,sort])c.addEventListener('input',()=>{if(busy)return;limit=60;render();});$('more').addEventListener('click',()=>{limit+=60;render();});
 </script>
 <style>
+  .ce-mode-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:1rem}.ce-mode-nav button[aria-pressed="true"]{font-weight:bold;outline:2px solid var(--sl-color-accent)} #ce-panel [hidden]{display:none!important}.ce-actions>section{min-width:0;width:100%}
   .ce-filtros{display:flex;flex-wrap:wrap;gap:1rem}.ce-filtros label{display:grid;gap:.25rem;flex:1;min-width:12rem}
   .ce-scroll{overflow-x:auto}table{width:100%;font-size:.88rem}td{vertical-align:top}td :global(small){display:block;color:var(--sl-color-gray-3)}td :global(button),td :global(select){display:block;margin:.25rem 0;max-width:15rem}
   input,select,button{font:inherit;padding:.35rem .55rem;color:var(--sl-color-white);background:var(--sl-color-bg);border:1px solid var(--sl-color-gray-4);border-radius:.3rem}button{cursor:pointer}button:disabled{opacity:.6;cursor:wait}button:hover:not(:disabled){border-color:var(--sl-color-accent)}
