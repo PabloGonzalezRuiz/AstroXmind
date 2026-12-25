@@ -173,3 +173,22 @@ test('INT-09 circuito sintético: sesión, recuperación, error, repaso y ficha'
  assert.equal(fichasPendientes(state,800).length,0);
  assert.equal(state.fichas[card.card.id].history.length,1);
 });
+
+test('ENERO-P06: tres respuestas consecutivas sobreviven a cada recuperación',()=>{
+ const questions=Object.fromEntries(['a','b','c'].map(uid=>[uid,{uid,answer:'a',answer_status:'definitive',options:{a:'A',b:'B'}}]));
+ let state=guardarSesionTest(nuevoSeguimiento(),crearSesion({questions},['a','b','c'],{id:'p06',start:100,durationMs:1000}));
+ for(const [i,uid] of ['a','b','c'].entries()){
+   const entry=recuperarSesionTest(state,'p06');
+   const next=responderSesion(entry.sesion,uid,'a',200+i);
+   state=guardarSesionTest(state,next,entry.revision);
+   state=JSON.parse(JSON.stringify(state));
+   assert.equal(Object.keys(recuperarSesionTest(state,'p06').sesion.answers).length,i+1);
+   assert.throws(()=>guardarSesionTest(state,next,entry.revision),/Conflicto/);
+ }
+ const entry=recuperarSesionTest(state,'p06');
+ assert.deepEqual(entry.sesion.answers,{a:'a',b:'a',c:'a'});
+ const done=finalizarSesion(entry.sesion,1200);
+ assert.equal(done.result.correct,3);
+ assert.equal(done.finished,1100);
+ assert.deepEqual(finalizarSesion(done,1300),done);
+});
