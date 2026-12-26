@@ -1,0 +1,1930 @@
+{
+  "status": "draft-not-certified",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "rows": [
+    {
+      "unit": "kb-ce-art57",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:2",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ce-art9",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:1",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ce-art78",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:4",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ce-art66",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:3",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:5",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:6",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ce-art99",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:5",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ods1",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:9",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-trebep-art78",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:8",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:8",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-transparencia-art36",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:7",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-lo1-2004-art4",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:11",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-discapacidad-art4",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:11",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:10",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-dnie-zonas",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:12",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:14",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-eidas-anexo3",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:13",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ley6-2020-art8",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:12",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-lo3-2018-art96",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:15",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:16",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-lo3-2018-art79",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:15",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-eni-da1",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:20",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ens-compromiso",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:19",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ens-art13",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:18",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-rd209-2003-art18",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:17",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-pid-services",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:21",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:22",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-rd203-2021-art2",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:22",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:21",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-cpu-cache",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:23",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:24",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-system-bus",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:24",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:23",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ssd",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:25",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:28",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-hdmi-bandwidth",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:26",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:27",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-raid-levels",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:26",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ipp",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:28",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:25",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-csv",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:29",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:30",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-json-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:30",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:29",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-android-kernel",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:31",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:32",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ios-sandbox",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:32",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:31",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-nosql-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:36",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-object-collections",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:34",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:35",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-object-identity",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:34",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-nosql-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:33",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-kimball-outrigger",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:37",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:39",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-relational-degree",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:38",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:38",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-er-attributes",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:39",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:37",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-js-conditional",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:40",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:41",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-red-black-tree",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:40",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:44",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:43",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:42",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-pattern-observer",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:45",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:46",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-oop-overriding",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:46",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:45",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-java-jit",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:47",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:49",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-dotnet-runtime",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:48",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-dotnet-assemblies",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:49",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:47",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-wsdl",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:50",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:51",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-http-methods",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:51",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:50",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-html-structure",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:52",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:53",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-xml-wellformed",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:53",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:52",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-rd1112-art3",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:54",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:55",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-mfa",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:55",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:54",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-testing-tools",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:58",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-pull-request",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:57",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:57",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-testing-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:58",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:56",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-filesystem-interoperability",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:59",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:61",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-tail",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:60",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:60",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-cron",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:61",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:59",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-hypervisor-types",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:65",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-backup-321",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:64",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:64",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:67",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-kubernetes-control-plane",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:66",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ad-ds",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:66",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:69",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-switch-port-security",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:67",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:68",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-vulnerability-nvd",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:68",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:72",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-password-strength",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:69",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:71",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-cpd-tia942",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:70",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:70",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-osi-layers",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:71",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:74",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-network-switching",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:72",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:73",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ipv4-cidr",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:76",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ipv6-hop",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:74",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:75",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-tls13",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:75",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:78",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-http-status",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:76",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:77",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-pharming",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:77",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:80",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-dmz",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:78",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:79",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-bus-termination",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:79",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:63",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-vlan-8021q",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:0:80",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:0:62",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-espana-digital-cuantica",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:1:1",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:1:1",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-key-exchange-strength",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:1:2",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:1:2",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ley4-2023-art79",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:1:3",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sort-radix",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:1:4",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:1:4",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ble-extended-advertising",
+      "A": "Libre-2026-2026Libre1Mod1:primera parte:1:5",
+      "B": "Libre-2026-2026Libre1Mod2:primera parte:1:5",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-unique",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:1",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:3",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-join",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:2",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:2",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-sql-group",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:3",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:1",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-spring-rest",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:4",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:5",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-java-junit-exceptions",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:5",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:4",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-java-comparison",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:6",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:6",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-maven-spring-run",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:7",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:7",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-dotnet-trace",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:8",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:9",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-csharp-async",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:9",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:8",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-html-structure",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:10",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:12",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-xml-wellformed",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:11",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:11",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-xml-attributes",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:12",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:10",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-js-fetch",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:13",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:14",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-python-tensorflow",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:14",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:15",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-js-dom",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:15",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:13",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-http-status",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:16",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:18",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-html-semantics",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:17",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:17",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-aria-menu",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:18",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:16",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-git-fetch",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:19",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:20",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-web-xss",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:20",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:19",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-github-workflows",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:1",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:1",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-tomcat-lifecycle",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:2",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:2",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-git-data-model",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:3",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:3",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-algorithm-greedy",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:4",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:4",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-oracle-create-user",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:5",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:5",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:3",
+      "reserve": false,
+      "match": "context"
+    },
+    {
+      "unit": "kb-ipv4-capacidad",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:2",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:1",
+      "reserve": false,
+      "match": "context"
+    },
+    {
+      "unit": "kb-dhcp-relay",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:4",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-routing",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:5",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-systemd-services",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:9",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:7",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:8",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:6",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:11",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-routing",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:10",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:13",
+      "reserve": false,
+      "match": "context"
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:12",
+      "reserve": false,
+      "match": "context"
+    },
+    {
+      "unit": "kb-backup-321",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:14",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-tar",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:15",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-audit",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:17",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-mail-ports",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:16",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ad-ds",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:20",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ad-ds",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:19",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-powershell-copy",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:18",
+      "reserve": false,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:1",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-linux-rp-filter",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:2",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-windows-firewall",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:3",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-ad-ds",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:4",
+      "reserve": true,
+      "match": "hash"
+    },
+    {
+      "unit": "kb-lvm-xfs",
+      "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+      "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:5",
+      "reserve": true,
+      "match": "hash"
+    }
+  ],
+  "units": [
+    {
+      "unit": "kb-ce-art57",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ce-art9",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ce-art78",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ce-art66",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ce-art99",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ods1",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-trebep-art78",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-transparencia-art36",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-lo1-2004-art4",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-discapacidad-art4",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dnie-zonas",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-eidas-anexo3",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ley6-2020-art8",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-lo3-2018-art96",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-lo3-2018-art79",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-eni-da1",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ens-compromiso",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ens-art13",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-rd209-2003-art18",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-pid-services",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-rd203-2021-art2",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-cpu-cache",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-system-bus",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ssd",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-hdmi-bandwidth",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-raid-levels",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ipp",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-csv",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-json-types",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-android-kernel",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ios-sandbox",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-nosql-types",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-object-collections",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-object-identity",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-kimball-outrigger",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-relational-degree",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-er-attributes",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-js-conditional",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-red-black-tree",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-pattern-observer",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-oop-overriding",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-java-jit",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dotnet-runtime",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dotnet-assemblies",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-wsdl",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-http-methods",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-html-structure",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-xml-wellformed",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-rd1112-art3",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-mfa",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-testing-tools",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-pull-request",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-testing-types",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-filesystem-interoperability",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-tail",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-cron",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-hypervisor-types",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-backup-321",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "ordinary": 4,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-kubernetes-control-plane",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ad-ds",
+      "ordinary": 3,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-switch-port-security",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-vulnerability-nvd",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-password-strength",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-cpd-tia942",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-osi-layers",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-network-switching",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ipv4-cidr",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ipv6-hop",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-tls13",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-http-status",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-pharming",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dmz",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-bus-termination",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-vlan-8021q",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-espana-digital-cuantica",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-key-exchange-strength",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ley4-2023-art79",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sort-radix",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ble-extended-advertising",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-unique",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-join",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-sql-group",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-spring-rest",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-java-junit-exceptions",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-java-comparison",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-maven-spring-run",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dotnet-trace",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-csharp-async",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-xml-attributes",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-js-fetch",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-python-tensorflow",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-js-dom",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-html-semantics",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-aria-menu",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-git-fetch",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-web-xss",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-github-workflows",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-tomcat-lifecycle",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-git-data-model",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-algorithm-greedy",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-oracle-create-user",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-ipv4-capacidad",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-dhcp-relay",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-routing",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-systemd-services",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "ordinary": 1,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "ordinary": 2,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-tar",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-audit",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-mail-ports",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-powershell-copy",
+      "ordinary": 1,
+      "reserve": 0,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-linux-rp-filter",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-windows-firewall",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    },
+    {
+      "unit": "kb-lvm-xfs",
+      "ordinary": 0,
+      "reserve": 1,
+      "canonicalId": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "exam-2026",
+      "units": [
+        "kb-ce-art57",
+        "kb-ce-art9",
+        "kb-ce-art78",
+        "kb-ce-art66",
+        "kb-gobierno-art21",
+        "kb-ce-art99",
+        "kb-ods1",
+        "kb-trebep-art78",
+        "kb-transparencia-art36",
+        "kb-lo1-2004-art4",
+        "kb-discapacidad-art4",
+        "kb-dnie-zonas",
+        "kb-eidas-anexo3",
+        "kb-ley6-2020-art8",
+        "kb-lo3-2018-art96",
+        "kb-lo3-2018-art79",
+        "kb-eni-da1",
+        "kb-ens-compromiso",
+        "kb-ens-art13",
+        "kb-rd209-2003-art18",
+        "kb-pid-services",
+        "kb-rd203-2021-art2",
+        "kb-cpu-cache",
+        "kb-system-bus",
+        "kb-ssd",
+        "kb-hdmi-bandwidth",
+        "kb-raid-levels",
+        "kb-ipp",
+        "kb-csv",
+        "kb-json-types",
+        "kb-android-kernel",
+        "kb-ios-sandbox",
+        "kb-nosql-types",
+        "kb-object-collections",
+        "kb-object-identity",
+        "kb-kimball-outrigger",
+        "kb-relational-degree",
+        "kb-er-attributes",
+        "kb-js-conditional",
+        "kb-red-black-tree",
+        "kb-sql-command-types",
+        "kb-sql-transactions",
+        "kb-sql-trigger",
+        "kb-pattern-observer",
+        "kb-oop-overriding",
+        "kb-java-jit",
+        "kb-dotnet-runtime",
+        "kb-dotnet-assemblies",
+        "kb-wsdl",
+        "kb-http-methods",
+        "kb-html-structure",
+        "kb-xml-wellformed",
+        "kb-rd1112-art3",
+        "kb-mfa",
+        "kb-testing-tools",
+        "kb-pull-request",
+        "kb-testing-types",
+        "kb-filesystem-interoperability",
+        "kb-linux-tail",
+        "kb-linux-cron",
+        "kb-hypervisor-types",
+        "kb-backup-321",
+        "kb-docker-lifecycle",
+        "kb-kubernetes-control-plane",
+        "kb-ad-ds",
+        "kb-switch-port-security",
+        "kb-vulnerability-nvd",
+        "kb-password-strength",
+        "kb-cpd-tia942",
+        "kb-osi-layers",
+        "kb-network-switching",
+        "kb-ipv4-cidr",
+        "kb-ipv6-hop",
+        "kb-tls13",
+        "kb-http-status",
+        "kb-pharming",
+        "kb-dmz",
+        "kb-bus-termination",
+        "kb-vlan-8021q",
+        "kb-espana-digital-cuantica",
+        "kb-key-exchange-strength",
+        "kb-ley4-2023-art79",
+        "kb-sort-radix",
+        "kb-ble-extended-advertising",
+        "kb-sql-unique",
+        "kb-sql-join",
+        "kb-sql-group",
+        "kb-spring-rest",
+        "kb-java-junit-exceptions",
+        "kb-java-comparison",
+        "kb-maven-spring-run",
+        "kb-dotnet-trace",
+        "kb-csharp-async",
+        "kb-xml-attributes",
+        "kb-js-fetch",
+        "kb-python-tensorflow",
+        "kb-js-dom",
+        "kb-html-semantics",
+        "kb-aria-menu",
+        "kb-git-fetch",
+        "kb-web-xss",
+        "kb-github-workflows",
+        "kb-tomcat-lifecycle",
+        "kb-git-data-model",
+        "kb-algorithm-greedy",
+        "kb-oracle-create-user",
+        "kb-ipv4-limites",
+        "kb-ipv4-capacidad",
+        "kb-dhcp-relay",
+        "kb-linux-routing",
+        "kb-systemd-services",
+        "kb-firewalld-zones",
+        "kb-linux-tcp-diagnostics",
+        "kb-linux-tar",
+        "kb-linux-audit",
+        "kb-mail-ports",
+        "kb-powershell-copy",
+        "kb-linux-rp-filter",
+        "kb-windows-firewall",
+        "kb-lvm-xfs"
+      ]
+    },
+    {
+      "id": "all-exams",
+      "units": [
+        "kb-ce-art57",
+        "kb-ce-art9",
+        "kb-ce-art78",
+        "kb-ce-art66",
+        "kb-gobierno-art21",
+        "kb-ce-art99",
+        "kb-ods1",
+        "kb-trebep-art78",
+        "kb-transparencia-art36",
+        "kb-lo1-2004-art4",
+        "kb-discapacidad-art4",
+        "kb-dnie-zonas",
+        "kb-eidas-anexo3",
+        "kb-ley6-2020-art8",
+        "kb-lo3-2018-art96",
+        "kb-lo3-2018-art79",
+        "kb-eni-da1",
+        "kb-ens-compromiso",
+        "kb-ens-art13",
+        "kb-rd209-2003-art18",
+        "kb-pid-services",
+        "kb-rd203-2021-art2",
+        "kb-cpu-cache",
+        "kb-system-bus",
+        "kb-ssd",
+        "kb-hdmi-bandwidth",
+        "kb-raid-levels",
+        "kb-ipp",
+        "kb-csv",
+        "kb-json-types",
+        "kb-android-kernel",
+        "kb-ios-sandbox",
+        "kb-nosql-types",
+        "kb-object-collections",
+        "kb-object-identity",
+        "kb-kimball-outrigger",
+        "kb-relational-degree",
+        "kb-er-attributes",
+        "kb-js-conditional",
+        "kb-red-black-tree",
+        "kb-sql-command-types",
+        "kb-sql-transactions",
+        "kb-sql-trigger",
+        "kb-pattern-observer",
+        "kb-oop-overriding",
+        "kb-java-jit",
+        "kb-dotnet-runtime",
+        "kb-dotnet-assemblies",
+        "kb-wsdl",
+        "kb-http-methods",
+        "kb-html-structure",
+        "kb-xml-wellformed",
+        "kb-rd1112-art3",
+        "kb-mfa",
+        "kb-testing-tools",
+        "kb-pull-request",
+        "kb-testing-types",
+        "kb-filesystem-interoperability",
+        "kb-linux-tail",
+        "kb-linux-cron",
+        "kb-hypervisor-types",
+        "kb-backup-321",
+        "kb-docker-lifecycle",
+        "kb-kubernetes-control-plane",
+        "kb-ad-ds",
+        "kb-switch-port-security",
+        "kb-vulnerability-nvd",
+        "kb-password-strength",
+        "kb-cpd-tia942",
+        "kb-osi-layers",
+        "kb-network-switching",
+        "kb-ipv4-cidr",
+        "kb-ipv6-hop",
+        "kb-tls13",
+        "kb-http-status",
+        "kb-pharming",
+        "kb-dmz",
+        "kb-bus-termination",
+        "kb-vlan-8021q",
+        "kb-espana-digital-cuantica",
+        "kb-key-exchange-strength",
+        "kb-ley4-2023-art79",
+        "kb-sort-radix",
+        "kb-ble-extended-advertising",
+        "kb-sql-unique",
+        "kb-sql-join",
+        "kb-sql-group",
+        "kb-spring-rest",
+        "kb-java-junit-exceptions",
+        "kb-java-comparison",
+        "kb-maven-spring-run",
+        "kb-dotnet-trace",
+        "kb-csharp-async",
+        "kb-xml-attributes",
+        "kb-js-fetch",
+        "kb-python-tensorflow",
+        "kb-js-dom",
+        "kb-html-semantics",
+        "kb-aria-menu",
+        "kb-git-fetch",
+        "kb-web-xss",
+        "kb-github-workflows",
+        "kb-tomcat-lifecycle",
+        "kb-git-data-model",
+        "kb-algorithm-greedy",
+        "kb-oracle-create-user",
+        "kb-ipv4-limites",
+        "kb-ipv4-capacidad",
+        "kb-dhcp-relay",
+        "kb-linux-routing",
+        "kb-systemd-services",
+        "kb-firewalld-zones",
+        "kb-linux-tcp-diagnostics",
+        "kb-linux-tar",
+        "kb-linux-audit",
+        "kb-mail-ports",
+        "kb-powershell-copy",
+        "kb-linux-rp-filter",
+        "kb-windows-firewall",
+        "kb-lvm-xfs"
+      ]
+    }
+  ],
+  "excludedDependencies": [
+    "kb-java-exceptions"
+  ],
+  "order": "first occurrence, provisional"
+}
