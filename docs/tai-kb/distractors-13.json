@@ -1,0 +1,905 @@
+{
+  "status": "pilot-draft",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "base": "distractors-12.json",
+  "questions": [
+    {
+      "group": "ee04aecbe9d79bde959821b4135e489fc3e892d0520268013236ae2e605dd54c",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+          "uid": "q-24d1502b484f3db68779f1e1f675d7a38505ca32d31aa49b2dbad917c3fe9a04",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "ee04aecbe9d79bde959821b4135e489fc3e892d0520268013236ae2e605dd54c",
+          "rawOptions": {
+            "a": "systemctl enable nginx",
+            "b": "systemctl autostart nginx",
+            "c": "service nginx start-enable",
+            "d": "systemctl run nginx -onboot"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:9",
+          "uid": "q-19f8413e74e2314ead8ea86aaf9c28b060dacf762be2adf12e5fec47f4b2212b",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "ee04aecbe9d79bde959821b4135e489fc3e892d0520268013236ae2e605dd54c",
+          "rawOptions": {
+            "a": "systemctl enable nginx",
+            "b": "systemctl autostart nginx",
+            "c": "service nginx start-enable",
+            "d": "systemctl run nginx -onboot"
+          }
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "systemctl enable nginx",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-systemd-services"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "systemctl enable: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "b",
+          "label": "systemctl autostart nginx",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Subcomando autostart no acreditado.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "service nginx start-enable",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Mezcla service y start-enable; sintaxis candidata a alteración.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "systemctl run nginx -onboot",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Subcomando run y opción onboot no acreditados.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "f753664915b8d012390d1fdd82b5357dbc61e46bdf5cdba8217cb34bef825454",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+          "uid": "q-20c0e957070866f0eaa3d23d0ce3c1f324ba3f18f248ee153c4c9ada6d60ee52",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "f753664915b8d012390d1fdd82b5357dbc61e46bdf5cdba8217cb34bef825454",
+          "rawOptions": {
+            "a": "docker kill 3f7",
+            "b": "docker end 3f7",
+            "c": "docker interrupt 3f7",
+            "d": "docker block 3f7"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:7",
+          "uid": "q-1a1cd4dc2b5756ea04dfe6bb1cdeae31fce346e5bcdbd85d7a83c6335d4f20e4",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "f753664915b8d012390d1fdd82b5357dbc61e46bdf5cdba8217cb34bef825454",
+          "rawOptions": {
+            "a": "docker kill 3f7",
+            "b": "docker end 3f7",
+            "c": "docker interrupt 3f7",
+            "d": "docker block 3f7"
+          }
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "docker kill 3f7",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-docker-lifecycle"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "docker kill: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "b",
+          "label": "docker end 3f7",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo de parada.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "docker interrupt 3f7",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo de interrupción.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "docker block 3f7",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo de bloqueo.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "6e56c9014d1cf74de08f60f566b5b081bb94a2c4acc45e4335baa1a02edbcc63",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+          "uid": "q-23b43d2345b87791fba3e52e18c053b94d58177bc44828907143270bb40fa5e5",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "6e56c9014d1cf74de08f60f566b5b081bb94a2c4acc45e4335baa1a02edbcc63",
+          "rawOptions": {
+            "a": "docker delete 3f7",
+            "b": "docker rm 3f7",
+            "c": "docker eliminate 3f7",
+            "d": "docker excise 3f7"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:8",
+          "uid": "q-b545ebfcdbbc5c24fa38fab968b81581c5a98beb627cea915af8d1c59ba7c2c9",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "6e56c9014d1cf74de08f60f566b5b081bb94a2c4acc45e4335baa1a02edbcc63",
+          "rawOptions": {
+            "a": "docker delete 3f7",
+            "b": "docker rm 3f7",
+            "c": "docker eliminate 3f7",
+            "d": "docker excise 3f7"
+          }
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "docker delete 3f7",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo de eliminación.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "docker rm 3f7",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-docker-lifecycle"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "docker rm: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "c",
+          "label": "docker eliminate 3f7",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración léxica de rm.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "docker excise 3f7",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración léxica de rm.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "a5878354ecff0737516737a5fbe22fd3f94569e5c07f94762e9c9e7086ba90fa",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+          "uid": "q-0bb7567bd4297cb80a5740831528de05dc8ab14da32fde1efafcec0949287841",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "a5878354ecff0737516737a5fbe22fd3f94569e5c07f94762e9c9e7086ba90fa",
+          "rawOptions": {
+            "a": "docker download ImagenA",
+            "b": "docker get ImagenA",
+            "c": "docker images ImagenA",
+            "d": "docker pull ImagenA"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:6",
+          "uid": "q-68196f7538899e3ff6884005dc10d0bccdaca139bfd1392ee134d21619708eff",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "a5878354ecff0737516737a5fbe22fd3f94569e5c07f94762e9c9e7086ba90fa",
+          "rawOptions": {
+            "a": "docker download ImagenA",
+            "b": "docker get ImagenA",
+            "c": "docker images ImagenA",
+            "d": "docker pull ImagenA"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "docker download ImagenA",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo pull.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "docker get ImagenA",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo pull.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "docker images ImagenA",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-docker-lifecycle"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "docker images es comando real, no descarga.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "docker pull ImagenA",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-docker-lifecycle"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "docker pull: destino directo provisional.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "79aa1d85195d24ca456b71786e2998ffc6089d17d6eb59d93925f1c61cf82822",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+          "uid": "q-f91587f0303a1dddd81806d0365d83d246ff5cd14e67fdeb5da99ffd221ca500",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "79aa1d85195d24ca456b71786e2998ffc6089d17d6eb59d93925f1c61cf82822",
+          "rawOptions": {
+            "a": "firewall-cmd --zone=public --list-services",
+            "b": "firewall-cmd --get-active-zones=public",
+            "c": "firewall-cmd --list-ports",
+            "d": "iptables -L -n nat"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:11",
+          "uid": "q-2d1745109e784c230ddfbb09bd8b1463ed5f90c43fab559f24cd2b5fb78fe472",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "79aa1d85195d24ca456b71786e2998ffc6089d17d6eb59d93925f1c61cf82822",
+          "rawOptions": {
+            "a": "firewall-cmd --zone=public --list-services",
+            "b": "firewall-cmd --get-active-zones=public",
+            "c": "firewall-cmd --list-ports",
+            "d": "iptables -L -n nat"
+          }
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "firewall-cmd --zone=public --list-services",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Consulta de servicios por zona.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "b",
+          "label": "firewall-cmd --get-active-zones=public",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Concepto real: zonas activas; argumento no acreditado.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "firewall-cmd --list-ports",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Consulta de puertos, distinta de servicios.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "iptables -L -n nat",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-iptables"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "iptables es otro mecanismo; sintaxis de tabla no acreditada.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "34ff56229a9a5fb28c3780e8963996bc857b6e682257594ebe874288c214f732",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+          "uid": "q-68c0aede4ee86fff4e62b9c87c6195b0691e73fd52e7c59178adc66b6da542aa",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "34ff56229a9a5fb28c3780e8963996bc857b6e682257594ebe874288c214f732",
+          "rawOptions": {
+            "a": "ip route neigh 10.30.20.30",
+            "b": "ip route get 10.30.20.30",
+            "c": "ip net show 10.30.20.30",
+            "d": "ip route net 10.30.20.30"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:10",
+          "uid": "q-afdf4df08e6d85dc4b9867a8f5d7bde4f7e4cd8df401220e8970b5cf8f63d8f5",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "34ff56229a9a5fb28c3780e8963996bc857b6e682257594ebe874288c214f732",
+          "rawOptions": {
+            "a": "ip route neigh 10.30.20.30",
+            "b": "ip route get 10.30.20.30",
+            "c": "ip net show 10.30.20.30",
+            "d": "ip route net 10.30.20.30"
+          }
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "ip route neigh 10.30.20.30",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Mezcla route con neighbour.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "ip route get 10.30.20.30",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-routing"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "ip route get: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "c",
+          "label": "ip net show 10.30.20.30",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración de familia de comando ip.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "ip route net 10.30.20.30",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración de sintaxis ip route.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "fc2ac847fa113ee5740ca93a90ef703f1e32ee34460b3819beda483c577e09bb",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "contextual-normalized",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+          "uid": "q-9f8431b3a6991a4701d4bb54e40303a9595b5e6954484ccc28a37399bf360074",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "fc2ac847fa113ee5740ca93a90ef703f1e32ee34460b3819beda483c577e09bb",
+          "rawOptions": {
+            "a": "curl -vk https://10.30.20.30:3306",
+            "b": "nc -vz 10.30.20.30 3306",
+            "c": "telnet 10.30.20.30 3306/udp",
+            "d": "ping 10.30.20.30 -p 3306"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:13",
+          "uid": "q-bd8088bec4d3d687bbb2a71d148069b597c94cb358085a30c1050658a89788d3",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "23aaec9d5cff29e2bf646b8ecc1b01f532125b2b0f02488d866388cff9ead056",
+          "rawOptions": {
+            "a": "curl -vk https://10.30.20.30:3306",
+            "b": "nc -vz 10.30.20.30 3306",
+            "c": "telnet 10.30.20.30 3306/udp",
+            "d": "ping 10.30.20.30 -p 3306\nEn los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de\nseguridad se usa el producto Veeam Backup y se sigue la política de copias 3-2-1, usando estrategias basadas en snapshots y backups.\nLos servidores RHEL deberán seguir las recomendaciones de seguridad del CCN-CERT."
+          }
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "curl -vk https://10.30.20.30:3306",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-curl"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "curl existe, pero petición HTTPS distinta de sonda TCP simple.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "nc -vz 10.30.20.30 3306",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-tcp-diagnostics"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "nc -vz: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "c",
+          "label": "telnet 10.30.20.30 3306/udp",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-telnet"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "telnet existe; sufijo UDP no acreditado.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "ping 10.30.20.30 -p 3306",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-ping"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "ping existe; no equivale a comprobar puerto TCP.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "ffc2f92da75c70d80d2b7496ccced5a468c41d82d7d909eba45f1ad210763d49",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "contextual-normalized",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "uid": "q-f130828426b3c120a06e9d5546870f0e671b7004972868882f20da8fc4987401",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "ffc2f92da75c70d80d2b7496ccced5a468c41d82d7d909eba45f1ad210763d49",
+          "rawOptions": {
+            "a": "route -n",
+            "b": "arp -an",
+            "c": "hostnamectl",
+            "d": "ss -ltn\nEn los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de\nseguridad se usa el producto Veeam Backup y se sigue la política de copias 3-2-1, usando estrategias basadas en snapshots y backups.\nLos servidores RHEL deberán seguir las recomendaciones de seguridad del CCN-CERT."
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:12",
+          "uid": "q-d0ca419d63ae21604427667677877f213c1647837565611014da6ff15593d0a8",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "96b95ef9544bfa303026ad84ab7c26d460f8ed078ac09e60d26771655a748f19",
+          "rawOptions": {
+            "a": "route -n",
+            "b": "arp -an",
+            "c": "hostnamectl",
+            "d": "ss -ltn"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "route -n",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-linux-routing"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "route lista rutas, no sockets.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "arp -an",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-arp"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "arp consulta vecinos IPv4, no sockets.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "hostnamectl",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-hostnamectl"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "hostnamectl gestiona información del host, no sockets.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "ss -ltn",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-tcp-diagnostics"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "ss -ltn: destino directo provisional; contexto de extracción conservado.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "410226d75d90885c6b919c916e41a05bc3b27bab8c72d2da18d020e80cf9b163",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+          "uid": "q-2212660bd1a00dbd1d3035c002d5206735fcdca3ed4ee86a1edbf817c3625dbb",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "410226d75d90885c6b919c916e41a05bc3b27bab8c72d2da18d020e80cf9b163",
+          "rawOptions": {
+            "a": "3 copias de los datos, en 2 soportes fuera de la sede, con 1 copia cifrada.",
+            "b": "3 copias de los datos, en 2 servidores fuera de la sede, con 1 copia en nube.",
+            "c": "3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de la sede.",
+            "d": "3 copias de los datos, en 2 soportes distintos, con 1 copia cifrada."
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:14",
+          "uid": "q-cb9c28671857c500006b53a59db9cb2804db73df97f70fba10b82de0685e8033",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "410226d75d90885c6b919c916e41a05bc3b27bab8c72d2da18d020e80cf9b163",
+          "rawOptions": {
+            "a": "3 copias de los datos, en 2 soportes fuera de la sede, con 1 copia cifrada.",
+            "b": "3 copias de los datos, en 2 servidores fuera de la sede, con 1 copia en nube.",
+            "c": "3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de la sede.",
+            "d": "3 copias de los datos, en 2 soportes distintos, con 1 copia cifrada."
+          }
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "3 copias de los datos, en 2 soportes fuera de la sede, con 1 copia cifrada.",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-backup-321"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Variante incorrecta: copia cifrada no es requisito definitorio 3-2-1.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "3 copias de los datos, en 2 servidores fuera de la sede, con 1 copia en nube.",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-backup-321"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Variante incorrecta: nube no es requisito definitorio.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de la sede.",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-backup-321"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Terminología 3-2-1 correcta según respuesta provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "d",
+          "label": "3 copias de los datos, en 2 soportes distintos, con 1 copia cifrada.",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-backup-321"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Variante incorrecta: cifrado no sustituye copia externa.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "b06aa79eca9c079c632ce10b1bdf60aa40e3b576dbf5769b554c4bdbfceada4c",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+          "uid": "q-93070085cdc64e3f39a7240335c753f4df13cffcfcc1039bed6bb45869aa7939",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "b06aa79eca9c079c632ce10b1bdf60aa40e3b576dbf5769b554c4bdbfceada4c",
+          "rawOptions": {
+            "a": "tar -xzf config_backup.tar.gz /srv/app/config/",
+            "b": "tar -czf config_backup.tar.gz /srv/app/config/",
+            "c": "gzip -cf /srv/app/config/ > config_backup.tar",
+            "d": "zip -r config_backup.tar.gz /srv/app/config/"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:15",
+          "uid": "q-ed7a7a128c7e69d12def073fac9b506dfd64e07c32016e5f6de45d9fa78fed56",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "b06aa79eca9c079c632ce10b1bdf60aa40e3b576dbf5769b554c4bdbfceada4c",
+          "rawOptions": {
+            "a": "tar -xzf config_backup.tar.gz /srv/app/config/",
+            "b": "tar -czf config_backup.tar.gz /srv/app/config/",
+            "c": "gzip -cf /srv/app/config/ > config_backup.tar",
+            "d": "zip -r config_backup.tar.gz /srv/app/config/"
+          }
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "tar -xzf config_backup.tar.gz /srv/app/config/",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-linux-tar"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "tar de extracción, no creación.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "tar -czf config_backup.tar.gz /srv/app/config/",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-tar"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "tar de creación comprimida: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "c",
+          "label": "gzip -cf /srv/app/config/ > config_backup.tar",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-gzip"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "gzip es compresor; la opción no crea tar.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "zip -r config_backup.tar.gz /srv/app/config/",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-zip"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "zip es archivador distinto de tar.gz.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit": "kb-systemd-services",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-iptables",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-curl",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-telnet",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-ping",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-arp",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-hostnamectl",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-tar",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-gzip",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-zip",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    }
+  ],
+  "limitations": [
+    "Incremental snapshot; audit script reconstructs cumulative chain. All new semantic links candidates pending primary verification; bank literals and UID preserved. No definitive answers verified."
+  ]
+}

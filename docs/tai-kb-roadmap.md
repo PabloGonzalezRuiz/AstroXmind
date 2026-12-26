@@ -145,3 +145,7 @@ Continuar las tandas de distractores sin ampliar su alcance ni ralentizarlas por
 ### TAI-KB-QUESTION-GENERATOR — fase futura
 
 Objetivo explícito: aprender y reproducir las técnicas de elaboración de preguntas del tribunal, incluidos enunciados, distractores, selección de fuentes, granularidad y dificultad. Tras completar las convocatorias y la investigación retrospectiva de fuentes, diseñar un generador de preguntas nuevas fundamentadas en fuentes verificadas, con respuesta y justificación, etiquetadas inequívocamente como sintéticas. Evaluar con exámenes históricos reservados, evitando contaminación y duplicación literal. Durante las tandas actuales registrar únicamente indicios oportunistas; no alterar prioridades ni iniciar implementación.
+
+
+## TAI-KB-CONSOLIDATE-LITE-01 — consolidación estructural 2026
+Se completaron las tandas 13 y 14 (20 preguntas, incluidas cinco reservas) y se auditaron los 14 manifiestos contra el banco original. [Informe y reproducción](tai-kb/consolidate-lite-01.md); [consolidado derivado](tai-kb/consolidated-2026.json). 135 preguntas, 270 UID, 131 parejas exactas y cuatro contextuales, 120 destinos directos y 333 expandidos, todos candidatos a integración. No hay respuestas definitivas ni destinos certificados; no se modificó producción. Siguiente: adaptar el formato histórico de 2024/2023 al script y avanzar con contrastes pendientes sin repetir análisis.
