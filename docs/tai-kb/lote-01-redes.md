@@ -47,3 +47,15 @@ Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de 
 | kb-ipv6-hop | 1 | 0 | 2 | 1 | 0 |
 
 Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
+
+## CERT-04A — Cotejo de identidad (prevalece sobre pendientes anteriores)
+T=teoría, I/II=supuesto; A/B números ordinarios. IDs de tablas anteriores confirmados. UID originales y respuesta A provisional; B sin respuesta en banco.
+
+| Pareja | UID A | UID B | A provisional |
+|---|---|---|---|
+| T73/76 | q-724f45dbf32a7c7a157c5506940912d81479150458fcec3f97a1be4f6ad1e249 | q-a97fed223d08f7734ddd5f66168bce9614cee189951be5d6ddb961598a223ef4 | b |
+| T74/75 | q-aac4239e9718c3d1022ddfdd0ffedb8b0f6b3b77e7bd3c80acc440e9d3d34fc2 | q-4884b67a6da7228ead4681b1e51b2945ed7a4c6b9e528d89185845c1543e07e8 | b |
+| II1/3 | q-2b4f9329f4554e823f66059bec49080f793f91cc82a660611ffdd17e411dc724 | q-7ecbb56e025c157177e56b63e494ac4ebb8dd19ac39563873a930a921019429a | d |
+| II2/2 | q-603beb9d2f28ac36fb1bd40f8dcf7a180c590127e1ed9d0d289da5225eac6707 | q-741b4db4a31a1378985a8bbaa19c54392fe38db9084765ab04abd67b0d4c8c2c | c |
+| II3/1 | q-9821417e17fd3544892e9ef36edf627d5805bbe9bc7a1c827e6d1c790304ee12 | q-fdfbb70a2c15b7dd88677065d531e7c097630fb399f57ac82f53a46fa5c514c6 | c |
+II1/3 y II3/1: mismo enunciado y opciones a–c, opción d con contexto añadido en un modelo; no hash idéntico.
