@@ -38,3 +38,15 @@ Sintaxis CREATE USER nombre IDENTIFIED BY contraseña; ejemplo ilustrativo CREAT
 Cada unidad: frecuencia ordinaria 0, frecuencia reserva candidata 1, dos ocurrencias, un año efectivo, cero certificadas, activación como sustituta desconocida. Grupo de equivalencia provisional = pareja IDs; B según inventario, pendiente cotejo individual; códigos editoriales pendientes. Asociaciones candidatas III.9, III.5, III.9, II.3, IV.2/III.3 respectivamente. Fuentes técnicas no abiertas; ejemplos no ejecutados; definitivas no cotejadas. Incluir en ruta de estudio global y anual con indicador reserva, no en puntuación ordinaria hasta confirmar sustitución.
 
 Siguiente lote: supuesto II normal A4–8, recuperar equivalencias B y textos del índice; reutilizar redes ya cubiertas A1–3. Antes de redactar identificar tema exacto y no duplicar nodos.
+
+## CERT-04B — Identidad verificada contra bank.json
+Prevalece sobre pendientes anteriores. Parejas A/B del supuesto I reserva.
+
+| A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| 1/1 | q-5642078a870118eaaaa3764f27a6fa6d8a360a614ede4fb171855bd588fde3e9 | q-f61742a009c6b09e974ba9703d980b22d833b389bd6e99ff79084cd90e697905 | b |
+| 2/2 | q-f0d2fb83317429eef6ee08914ff4ed1688e62fdba01bc1f6591c1e9b6b71f73f | q-6254f8aa38fec5bbf42795168c41c6f0c22101c40d94b1c371e53ae3d3a6c6fe | c |
+| 3/3 | q-0d94aea069b76ee15ef1a3eea1b3975657f17ba29624ac8b3bc885625dfce0df | q-c5535f9cd58bbde78b3eca347c19170b01c29a375e20021421ce958dd0aa671d | a |
+| 4/4 | q-8007cd594f0fb39250dd0d019fef6beeffbbbc768e3dc31a16d4ac0c2f3e162b | q-d38a90003fd5aae5db30fedd4280b4fc75e1b9d68760e4b21207148199c1bd5a | b |
+| 5/5 | q-b011b78f3e57e0286708b6f4cabc09aa2b9d757b2dff590dcc4962ef9d66a49c | q-697dcf7905e7ac305a0496953628bb18f9bd3faf2f587d69e5b365f6ad586110 | d |
+Todas las parejas de esta tabla tienen duplicate_group idéntico.
