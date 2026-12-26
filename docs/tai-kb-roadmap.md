@@ -117,3 +117,6 @@ Retroaplicado a lotes 01–03: 12 unidades (11 directas, una dependencia), 12 pa
 [Lote 25 cierre preguntas](tai-kb/lote-25-cierre-preguntas.md): A1/B2 y cinco reservas A/B mismo número, seis hashes idénticos, doce UID, B3 recuperado. 121 destinos provisionales, 135 preguntas redactadas (120 normales,15 reservas), 270 ocurrencias identificadas o candidatas, cero certificadas. Lote 26 auditoría integral contra banco completo, plantillas definitivas, fuentes, códigos, IDs canónicos y manifiestos de rutas. Sin producción.
 
 [Lote 26 auditoría](tai-kb/lote-26-auditoria.md): mapa estructural consolidado 135 parejas, 131 hash y 4 contexto, 120 destinos directos y una dependencia excluida. [Manifiesto provisional](tai-kb/manifest-2026-audited.json). Certificación oficial, UID históricos escritos, fuentes y resolución canónica pendientes; no importar producción.
+
+## CERT-04 — cierre documental
+[Informe consolidado](tai-kb/cert-04.md). 25 lotes documentados; banco 270 UID/ID únicos, 131 parejas exactas y cuatro contextuales. Manifiesto con 0 duplicidades, 0 ausentes. Pendiente cotejo independiente global de UID escritos en primeros 20 lotes, definitivas, códigos históricos, identidad canónica y vigencia. Siguiente: resolución canónica en modo lectura y reutilización 2024. Sin producción.
