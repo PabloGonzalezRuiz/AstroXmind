@@ -189,6 +189,54 @@
           "evidence": "Stem names CCN-CERT; exact document not identified."
         }
       ]
+    },
+    {
+      "id": "quantum-strategy-2025",
+      "url": "https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2025/04/2025-04-24/EstrategiaTecnologiasCuanticas_compressed_24_04.pdf#page=73",
+      "type": "primary",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 1,
+          "reserve": true,
+          "uid": "q-40fcfdae032790d954067e8c9be7239d45e0df1d5327fdef52f22381346974a2",
+          "confidence": "strong-textual-match",
+          "evidence": "Priority 4 heading, p73"
+        }
+      ]
+    },
+    {
+      "id": "ccn-stic-807-ssh",
+      "url": "https://www.ccn-cert.cni.es/es/pdf/guias/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/513-ccn-stic-807-criptologia-de-empleo-en-el-ens/file.html#page=24",
+      "type": "primary",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 2,
+          "reserve": true,
+          "uid": "q-c6675afe902f9194fbefb5e05f9350c4bcc48080fb03a021ac24d0c1e46315d2",
+          "confidence": "strong-textual-match",
+          "evidence": "Section 4.2.1 exact threshold and wording"
+        }
+      ]
+    },
+    {
+      "id": "ley4-2023-art79",
+      "url": "https://www.boe.es/eli/es/l/2023/02/28/4/con",
+      "type": "primary",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 3,
+          "reserve": true,
+          "uid": "q-e7c78be71880146c03fe1781c9321c1cc3c5ff54491ad8b5750beb5b20f50ba8",
+          "confidence": "documented-by-tribunal",
+          "evidence": "79.3.c and 79.4.a/e/i literal classification"
+        }
+      ]
     }
   ],
   "patterns": [
@@ -205,6 +253,15 @@
       "status": "hypothesis",
       "examples": [
         37
+      ]
+    },
+    {
+      "id": "classification-sibling-distractors",
+      "status": "observed",
+      "examples": [
+        "2026 theory reserve 3",
+        "2026 theory 76",
+        "2026 theory 80"
       ]
     }
   ],
