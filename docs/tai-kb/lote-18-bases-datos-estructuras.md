@@ -38,3 +38,5 @@ IDs Libre-2026-2026Libre1Mod1:primera parte:0:N y Libre-2026-2026Libre1Mod2:prim
 
 Corrección lote 17: A44/B42, texto y opciones coinciden, B UID q-cd55406017b247f81c230f44b795ff51c1926bd5a09bb5df418a57d0d803ecc8. A UID pendiente. No aumenta frecuencia de trigger.
 Origen directo, frecuencia ordinaria 1 por unidad, reserva 0, un año, cero certificadas. Códigos editoriales pendientes. Asociaciones candidatas III.1/III.2/III.3/III.7. Referencias contextuales no suman frecuencia. Fuentes técnicas no consultadas. Siguiente A32–37, A37/B39 outrigger Kimball ya localizado. Sin producción.
+
+LOTE-19: A40/B41 resuelta por hash coincidente b1c144e2e72313b10315ac00a4216ba9f88ac5f823ef73c1c6a7aaede3fb3838. B UID q-8bfe1884c3597ebcbe072575541e9fd1af462247f2a115320a42b579a48e9868. Frecuencia permanece 1.
