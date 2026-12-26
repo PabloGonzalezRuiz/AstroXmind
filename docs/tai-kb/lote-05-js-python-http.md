@@ -23,3 +23,14 @@ Unidad genérica reutilizable, no exclusiva de REST. 1xx informativos, 2xx éxit
 Cada unidad: una pareja candidata, dos ocurrencias, un año efectivo, cero certificadas. Grupo provisional = pareja de IDs; códigos editoriales pendientes. UID recuperados A13 q-2e43deda70d054711000cda07d098672a188d02e18083e776d509d4fb2472362; A14 q-246d47c7b7fb992ed2cefc5d664a65b1f4d5b22da4d3a758edd300f8dd37d617; A15 q-80f945db864fdf3e4eddeffe11eaf15cc737a6f473c8deaa7448922eb33661db; A16 q-0ffb226d6d19bf765fd7c8a2e1c076d364149cebcdae3be78783e392237cd523; B18 q-1c878ef58cc63006de95485828631b0747604e9fc7ba2cf5f966323ce5477a41. Resto pendiente. Asociaciones candidatas III.7, II.6 (programa 2026), III.6/IV.8. No sumar relaciones contextuales como cobertura directa. Fuentes técnicas no abiertas, ejemplos no ejecutados, definitivas no cotejadas. Siguiente lote A17–20/B17,16,20,19: main HTML, accesibilidad menú, Git clone y XSS.
 
 Actualización LOTE-12: kb-http-status incorpora A76/B77 teoría, 4xx error del cliente (c provisional A), hash coincidente. Frecuencia ordinaria acumulada 2, reserva 0, cuatro ocurrencias. Véase [lote 12](lote-12-teoria-redes.md) para UID y referencias. RFC 9110: 1xx informativos, 2xx éxito, 3xx redirección, 4xx error cliente, 5xx error servidor.
+
+## CERT-04A — Cotejo de identidad (prevalece sobre pendientes anteriores)
+T=teoría, I/II=supuesto; A/B números ordinarios. IDs de tablas anteriores confirmados. UID originales y respuesta A provisional; B sin respuesta en banco.
+
+| Pareja | UID A | UID B | A provisional |
+|---|---|---|---|
+| I13/14 | q-2e43deda70d054711000cda07d098672a188d02e18083e776d509d4fb2472362 | q-39d5386e166b9f6059e6add4c3e86e4ddb4f7d367038cb182b4960458e225ca7 | a |
+| I14/15 | q-246d47c7b7fb992ed2cefc5d664a65b1f4d5b22da4d3a758edd300f8dd37d617 | q-77a447a531f6c3628c1d13eb681f543cd894fdcd4d1c5c390068df56dc8556df | a |
+| I15/13 | q-80f945db864fdf3e4eddeffe11eaf15cc737a6f473c8deaa7448922eb33661db | q-c32d9d55c92b0ac752efa676c6e1a2e2fb0022abcf115dffe90809a8f8b6ab15 | d |
+| I16/18 | q-0ffb226d6d19bf765fd7c8a2e1c076d364149cebcdae3be78783e392237cd523 | q-1c878ef58cc63006de95485828631b0747604e9fc7ba2cf5f966323ce5477a41 | b |
+Todas las parejas coinciden por duplicate_group.
