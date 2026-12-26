@@ -145,6 +145,50 @@
           "evidence": "All four components documented together; pre-exam version pending."
         }
       ]
+    },
+    {
+      "id": "rfc8200-ipv6",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+      "type": "standard",
+      "published": "2017-07",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 74,
+          "uid": "q-aac4239e9718c3d1022ddfdd0ffedb8b0f6b3b77e7bd3c80acc440e9d3d34fc2",
+          "confidence": "documented-by-tribunal",
+          "evidence": "Stem explicitly names RFC8200; all four options correspond to fields in sections 3 and 7."
+        }
+      ]
+    },
+    {
+      "id": "tia942-b",
+      "type": "standard",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 70,
+          "uid": "q-23a1de53868a0195f32bb1d0a3fbe565ca7c394c489ce1ac2e4916818d9e486b",
+          "confidence": "documented-by-tribunal",
+          "evidence": "Stem explicitly names ANSI/TIA 942-B; full text not consulted."
+        }
+      ]
+    },
+    {
+      "id": "ccn-cert-passwords",
+      "type": "official-guidance",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 69,
+          "uid": "q-c424127c9e6e267f1a0d5c87a6c2044712a0c21af657ec59e64d99b8d9508ddf",
+          "confidence": "unverified",
+          "evidence": "Stem names CCN-CERT; exact document not identified."
+        }
+      ]
     }
   ],
   "patterns": [
