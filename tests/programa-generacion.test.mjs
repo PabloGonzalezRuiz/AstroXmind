@@ -78,6 +78,11 @@ test('parser conserva líneas y páginas exactas, sin cabeceras ni pie de BOE',(
     'BOLETÍN OFICIAL DEL ESTADO\nNúm. 306 Lunes 22 de diciembre de 2024\nSec. II.B. Pág. 3\nSegundo fragmento.\nII. Bloque dos\n1. Tema.\nIII. Bloque tres\n1. Tema.\nIV. Bloque cuatro\n1. Tema.\ncve: BOE-A-2024-123\nVerificable en https://www.boe.es\nANEXO VI'
   ];
   const a=analizarPaginasTAI(p,{},2024);
+  const inline=p.map(t=>t.replace('2. Proceso de selección.\nmáximo','2. Proceso de selección. máximo'));
+  const b=analizarPaginasTAI(inline,{},2024);
+  assert.deepEqual(b.examen,a.examen);
+  assert.deepEqual(b.programaFuente,a.programaFuente);
+
   assert.deepEqual(a.programaFuente[0].temas[0].lineas.map(l=>l.pagina),[1,2]);
   assert.equal(a.programaFuente[0].temas[0].lineas.map(l=>l.texto).join(' '),'1. Primer fragmento. Segundo fragmento.');
   const {modelo,versionId}=generarPrograma(a,{...opciones,year:2024});
