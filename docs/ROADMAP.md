@@ -1,5 +1,7 @@
 # AstroXmind · Hoja de ruta
 
+**TAI-KB · Enero Lite (aprobado 26-12-2026):** [hoja de ruta de la base de conocimiento](tai-kb-roadmap.md). Primera prioridad de contenidos TAI: reanudar por TAI-KB-01 y 02, después 03; fuentes independientes de convocatorias, cobertura de exámenes y referencias por ID. Mantener las prioridades de importación legislativa acordadas.
+
 **main es la única base mantenida.** [Continuidad](09-continuation.md) y [mediciones](performance.md). Fase 0 cerrada en [astroxmind-stable-00](stability/close-00.md). Fase 1 en mantenimiento.
 
 **PMD-AI congelado.** Conservar [05](semantic-prompt-05.md) con sus seis documentos como selección predeterminada del laboratorio y [03](semantic-prompt.md) por compatibilidad. [Hashes](../experiments/phase1/inventory.json). Sin promover anexos, generar variantes ni abrir la reserva. Reabrir solo por defecto reproducible con entrada, salida, resultado esperado y regresión.
