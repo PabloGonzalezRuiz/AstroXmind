@@ -26,3 +26,15 @@ Etiqueta Ethernet 802.1Q de 4 bytes: TPID 16 bits (habitualmente 0x8100), TCI 16
 | kb-bus-termination | Libre-2026-2026Libre1Mod1:primera parte:0:79 | Libre-2026-2026Libre1Mod2:primera parte:0:63 | b | B pendiente |
 | kb-vlan-8021q | Libre-2026-2026Libre1Mod1:primera parte:0:80 | Libre-2026-2026Libre1Mod2:primera parte:0:62 | c | B y plantilla A pendientes |
 A75–79 provisionales recuperadas, A80 técnica. B sin plantilla. UID A75 q-3c6f1b53d92004d90a083ccbf407dd6f9ebc000b077b8c36fb3684873e671fe3; A76 q-9e1eabc542c18b522519e30ebb791ef92cb579cb89098fb0415ed09f80aac97a; A77 q-f6de3e920c13bcbdc3c5e4141cfaffe3b56b942cf20747d02d3b8a49a54e0b50; A78 q-9dede3d1f22663f4de7f2ae97523219f379ea1f31b82764f0374a7e92d5cfa4d; A79 q-54d2306f55ffc079629827c8f19350b867c1bf8c41307cbe56c6726f4180523d; A80 q-54fc3c364d90b9d9c1e1c1932aaebf48e4758fda2e2dec4435280055680fd59a; B78 q-7e1a71b9faadfb0f759e6e06e8fc0b1c1b312191f5856692d1e53caa5a10dab2; B77 q-698c8ee920169a765582a4c98dc11ffc796d96a5c57a7a783b243c63a5726aab; B79 q-0b0c232b30b63532f3a4ef77b658a5299624e9e9ad6099f3c006de73838ef4b5. Resto pendiente. Origen directo, frecuencia ordinaria 1 cada nueva unidad; HTTP acumulada 2; reserva 0; un año; cero certificadas. Códigos editoriales pendientes. Asociaciones candidatas IV.7/IV.8. Fuentes técnicas no abiertas. Siguiente teoría A68–72, recuperar temas y equivalencias antes de redactar. No producción.
+
+## CERT-04C — Identidad cotejada contra bank.json
+Prevalece sobre estados pendientes anteriores. T=primera parte, II=supuesto II; 0=ordinaria, 1=reserva. Todas las parejas tienen content_hash y duplicate_group idénticos. A provisional, B missing en banco.
+
+| Sección/reserva:A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| T0:75/78 | q-3c6f1b53d92004d90a083ccbf407dd6f9ebc000b077b8c36fb3684873e671fe3 | q-7e1a71b9faadfb0f759e6e06e8fc0b1c1b312191f5856692d1e53caa5a10dab2 | d |
+| T0:76/77 | q-9e1eabc542c18b522519e30ebb791ef92cb579cb89098fb0415ed09f80aac97a | q-698c8ee920169a765582a4c98dc11ffc796d96a5c57a7a783b243c63a5726aab | c |
+| T0:77/80 | q-f6de3e920c13bcbdc3c5e4141cfaffe3b56b942cf20747d02d3b8a49a54e0b50 | q-a8c5965a5bea138488cbe2fc3b1646e24c7c207ab862fece92777fa62e87da05 | a |
+| T0:78/79 | q-9dede3d1f22663f4de7f2ae97523219f379ea1f31b82764f0374a7e92d5cfa4d | q-0b0c232b30b63532f3a4ef77b658a5299624e9e9ad6099f3c006de73838ef4b5 | b |
+| T0:79/63 | q-54d2306f55ffc079629827c8f19350b867c1bf8c41307cbe56c6726f4180523d | q-696a9f83cd7786d58e6846e41222e4091155bc59783e6a55ce3f0b21f9933794 | b |
+| T0:80/62 | q-54fc3c364d90b9d9c1e1c1932aaebf48e4758fda2e2dec4435280055680fd59a | q-f1169db9d7d506f1c5a86a4a146eb1e1936860aa0f5ea5af9a7f2899aab49c26 | c |
