@@ -13,7 +13,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ce-art9",
@@ -25,7 +27,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ce-art78",
@@ -37,7 +41,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ce-art66",
@@ -49,7 +55,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-gobierno-art21",
@@ -61,7 +69,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ce-art99",
@@ -73,7 +83,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ods1",
@@ -85,7 +97,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-trebep-art78",
@@ -97,7 +111,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-transparencia-art36",
@@ -109,7 +125,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-lo1-2004-art4",
@@ -121,7 +139,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-discapacidad-art4",
@@ -133,7 +153,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dnie-zonas",
@@ -145,7 +167,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-eidas-anexo3",
@@ -157,7 +181,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ley6-2020-art8",
@@ -169,7 +195,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-lo3-2018-art96",
@@ -181,7 +209,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-lo3-2018-art79",
@@ -193,7 +223,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-eni-da1",
@@ -205,7 +237,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ens-compromiso",
@@ -217,7 +251,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ens-art13",
@@ -229,7 +265,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-rd209-2003-art18",
@@ -241,7 +279,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-pid-services",
@@ -253,7 +293,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-rd203-2021-art2",
@@ -265,7 +307,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-cpu-cache",
@@ -277,7 +321,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-system-bus",
@@ -289,7 +335,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ssd",
@@ -301,7 +349,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-hdmi-bandwidth",
@@ -313,7 +363,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-raid-levels",
@@ -325,7 +377,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipp",
@@ -337,7 +391,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-csv",
@@ -349,7 +405,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-json-types",
@@ -361,7 +419,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-android-kernel",
@@ -373,7 +433,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ios-sandbox",
@@ -385,7 +447,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-nosql-types",
@@ -397,7 +461,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-object-collections",
@@ -409,7 +475,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-object-identity",
@@ -421,7 +489,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-nosql-types",
@@ -433,7 +503,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-kimball-outrigger",
@@ -445,7 +517,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-relational-degree",
@@ -457,7 +531,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-er-attributes",
@@ -469,7 +545,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-js-conditional",
@@ -481,7 +559,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-red-black-tree",
@@ -493,7 +573,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-command-types",
@@ -505,7 +587,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-transactions",
@@ -517,7 +601,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-trigger",
@@ -529,7 +615,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-pattern-observer",
@@ -541,7 +629,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-oop-overriding",
@@ -553,7 +643,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-java-jit",
@@ -565,7 +657,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dotnet-runtime",
@@ -577,7 +671,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dotnet-assemblies",
@@ -589,7 +685,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-wsdl",
@@ -601,7 +699,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-http-methods",
@@ -613,7 +713,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-html-structure",
@@ -625,7 +727,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-xml-wellformed",
@@ -637,7 +741,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-rd1112-art3",
@@ -649,7 +755,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-mfa",
@@ -661,7 +769,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-testing-tools",
@@ -673,7 +783,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-pull-request",
@@ -685,7 +797,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-testing-types",
@@ -697,7 +811,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-filesystem-interoperability",
@@ -709,7 +825,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-tail",
@@ -721,7 +839,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-cron",
@@ -733,7 +853,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-hypervisor-types",
@@ -745,7 +867,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-backup-321",
@@ -757,7 +881,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-docker-lifecycle",
@@ -769,7 +895,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-kubernetes-control-plane",
@@ -781,7 +909,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ad-ds",
@@ -793,7 +923,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-switch-port-security",
@@ -805,7 +937,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-vulnerability-nvd",
@@ -817,7 +951,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-password-strength",
@@ -829,7 +965,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-cpd-tia942",
@@ -841,7 +979,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-osi-layers",
@@ -853,7 +993,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-network-switching",
@@ -865,7 +1007,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipv4-cidr",
@@ -877,7 +1021,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipv6-hop",
@@ -889,7 +1035,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-tls13",
@@ -901,7 +1049,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-http-status",
@@ -913,7 +1063,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-pharming",
@@ -925,7 +1077,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dmz",
@@ -937,7 +1091,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-bus-termination",
@@ -949,7 +1105,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-vlan-8021q",
@@ -961,7 +1119,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-espana-digital-cuantica",
@@ -973,7 +1133,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-key-exchange-strength",
@@ -985,7 +1147,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ley4-2023-art79",
@@ -997,7 +1161,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sort-radix",
@@ -1009,7 +1175,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ble-extended-advertising",
@@ -1021,7 +1189,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-unique",
@@ -1033,7 +1203,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-join",
@@ -1045,7 +1217,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-sql-group",
@@ -1057,7 +1231,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-spring-rest",
@@ -1069,7 +1245,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-java-junit-exceptions",
@@ -1081,7 +1259,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-java-comparison",
@@ -1093,7 +1273,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-maven-spring-run",
@@ -1105,7 +1287,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dotnet-trace",
@@ -1117,7 +1301,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-csharp-async",
@@ -1129,7 +1315,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "review"
     },
     {
       "unit": "kb-html-structure",
@@ -1141,7 +1329,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-xml-wellformed",
@@ -1153,7 +1343,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-xml-attributes",
@@ -1165,7 +1357,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-js-fetch",
@@ -1177,7 +1371,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-python-tensorflow",
@@ -1189,7 +1385,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-js-dom",
@@ -1201,7 +1399,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-http-status",
@@ -1213,7 +1413,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-html-semantics",
@@ -1225,7 +1427,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-aria-menu",
@@ -1237,7 +1441,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "review"
     },
     {
       "unit": "kb-git-fetch",
@@ -1249,7 +1455,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-web-xss",
@@ -1261,7 +1469,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-github-workflows",
@@ -1273,7 +1483,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-tomcat-lifecycle",
@@ -1285,7 +1497,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-git-data-model",
@@ -1297,7 +1511,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-algorithm-greedy",
@@ -1309,7 +1525,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-oracle-create-user",
@@ -1321,7 +1539,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipv4-limites",
@@ -1333,7 +1553,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipv4-capacidad",
@@ -1345,7 +1567,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ipv4-limites",
@@ -1357,7 +1581,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-dhcp-relay",
@@ -1369,7 +1595,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-routing",
@@ -1381,7 +1609,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-systemd-services",
@@ -1393,7 +1623,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-docker-lifecycle",
@@ -1405,7 +1637,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-docker-lifecycle",
@@ -1417,7 +1651,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-docker-lifecycle",
@@ -1429,7 +1665,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-firewalld-zones",
@@ -1441,7 +1679,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-routing",
@@ -1453,7 +1693,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-tcp-diagnostics",
@@ -1465,7 +1707,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-tcp-diagnostics",
@@ -1477,7 +1721,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-backup-321",
@@ -1489,7 +1735,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-tar",
@@ -1501,7 +1749,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-audit",
@@ -1513,7 +1763,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-mail-ports",
@@ -1525,7 +1777,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ad-ds",
@@ -1537,7 +1791,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "a",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ad-ds",
@@ -1549,7 +1805,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-powershell-copy",
@@ -1561,7 +1819,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-firewalld-zones",
@@ -1573,7 +1833,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-linux-rp-filter",
@@ -1585,7 +1847,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "b",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-windows-firewall",
@@ -1597,7 +1861,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "d",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-ad-ds",
@@ -1609,7 +1875,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     },
     {
       "unit": "kb-lvm-xfs",
@@ -1621,7 +1889,9 @@
       "definitiveA": null,
       "definitiveB": null,
       "annulled": null,
-      "reserveActivated": null
+      "reserveActivated": null,
+      "provisionalA": "c",
+      "provisionalComparison": "same-letter"
     }
   ],
   "units": [
@@ -2607,5 +2877,20 @@
     "definitiveA": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-A_G4WN8WY1M8_154AB89SD658.pdf",
     "definitiveB": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-B_35JU78W1JX_154AB89SD658.pdf",
     "definitiveStatus": "located-not-readable"
+  },
+  "internalAudit": {
+    "bankOccurrences": 270,
+    "exactDuplicateGroups": 131,
+    "contextPairs": 4,
+    "provisionalBSourceRecheckRequired": true,
+    "canonicalResolution": "pending",
+    "editorialCodes": "pending",
+    "historicalLaw": {
+      "unit": "kb-rd209-2003-art18",
+      "canonicalLegalReference": "RD 772/1999 art.18, introduced by RD 209/2003 art.3.1",
+      "status": "historical",
+      "currentReference": "Ley 39/2015 art.31",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1"
+    }
   }
 }
