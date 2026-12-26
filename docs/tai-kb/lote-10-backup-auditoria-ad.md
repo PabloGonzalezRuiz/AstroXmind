@@ -29,3 +29,15 @@ Cada unidad origen directo, frecuencia ordinaria 1, reserva 0, dos ocurrencias, 
 Actualización LOTE-11: kb-ad-ds ampliado con instalación y replicación en [lote 11](lote-11-cierre-practicos.md). Frecuencia ordinaria acumulada 2, reserva 1; seis ocurrencias candidatas. Prevalece sobre recuento inicial.
 
 LOTE-14: kb-backup-321 incorpora snapshot vs backup A63/B64 candidato, frecuencia ordinaria 2; kb-ad-ds incorpora PSO A66/B69 candidato, frecuencia ordinaria 3 y reserva 1. Detalles y UID en [lote 14](lote-14-virtualizacion.md).
+
+## CERT-04B — Identidad verificada contra bank.json
+Prevalece sobre pendientes anteriores. Parejas A/B del supuesto II ordinario.
+
+| A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| 14/14 | q-2212660bd1a00dbd1d3035c002d5206735fcdca3ed4ee86a1edbf817c3625dbb | q-cb9c28671857c500006b53a59db9cb2804db73df97f70fba10b82de0685e8033 | c |
+| 15/15 | q-93070085cdc64e3f39a7240335c753f4df13cffcfcc1039bed6bb45869aa7939 | q-ed7a7a128c7e69d12def073fac9b506dfd64e07c32016e5f6de45d9fa78fed56 | b |
+| 16/17 | q-0f63b166025d34fe056ab494a37b1968ed07bde96e2a42283547863aa528304f | q-6d2bdefad78f6d062dd5e4c71452b62ec63c3e95cfc4b635648f5983f6097d43 | d |
+| 17/16 | q-97a2057f5080d1c6da423ae55b22a21e62ca2ac6585998d43a4e7d9a08509cf6 | q-70adafaf4c91e1c81ecdd78dd83aaf73c3577b1d0ecc4d597d732a4b55e9b8e2 | d |
+| 18/20 | q-0781e037a588c156a21b37a71360d474f585bd1f570b03e06eeb98eec78fa1a2 | q-1dc56244f9215c65883cc99f7ae36081cbe18c6953f73d4489b625259b60f69a | a |
+Todas las parejas de esta tabla tienen duplicate_group idéntico.
