@@ -27,3 +27,23 @@ Convocatoria 2025, ordinario 23-05-2026. A/B según inventario previo, portadas 
 Asociación candidata IV.7 (programa 2026), separada de agrupación Redes/Direccionamiento IP. Recorridos candidatos global y año efectivo 2026: cuatro claves, sin duplicar contenidos. No publicar como cobertura oficial validada. 
 Publicación oficial de definitivas: https://laadministracionaldia.inap.es/noticia.asp?id=1520923. Provisional A: https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20TAI-L-ModeloA.pdf. Extraordinario localizado, PDFs directos no accesibles en esta sesión. 
 Siguiente lote: SQL (UNIQUE, JOIN, GROUP BY), supuesto I A1–3/B3,2,1. Recuperar enunciados y alternativas del banco y cotejar definitivas; revisar cuatro parejas ambiguas y anulaciones antes de certificar.
+
+## METADATA-01 — Origen e importancia por unidad
+Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de ocurrencia reconstruidos según formato del banco e inventario; cotejo individual pendiente donde no se recuperó registro completo. Código editorial pendiente de confirmar bloque, semántica del año y sintaxis práctica. No confundir ID de ocurrencia con UID hash. Estado de respuesta según tabla anterior.
+
+| Unidad | Origen | ID modelo 1 | ID modelo 2 | Código editorial | Relación |
+|---|---|---|---|---|---|
+| kb-ipv4-cidr | directo | `Libre-2026-2026Libre1Mod1:primera parte:0:73` | `Libre-2026-2026Libre1Mod2:primera parte:0:76` | pendiente | candidata |
+| kb-ipv4-limites | directo | `Libre-2026-2026Libre1Mod1:supuesto ii:0:1` | `Libre-2026-2026Libre1Mod2:supuesto ii:0:3` | pendiente | candidata |
+| kb-ipv4-limites | directo | `Libre-2026-2026Libre1Mod1:supuesto ii:0:3` | `Libre-2026-2026Libre1Mod2:supuesto ii:0:1` | pendiente | candidata |
+| kb-ipv4-capacidad | directo | `Libre-2026-2026Libre1Mod1:supuesto ii:0:2` | `Libre-2026-2026Libre1Mod2:supuesto ii:0:2` | pendiente | candidata |
+| kb-ipv6-hop | directo | `Libre-2026-2026Libre1Mod1:primera parte:0:74` | `Libre-2026-2026Libre1Mod2:primera parte:0:75` | pendiente | candidata |
+
+| Unidad | Preguntas distintas directas candidatas | Dependencias candidatas | Ocurrencias asociadas | Años efectivos | Preguntas definitivas certificadas |
+|---|---:|---:|---:|---:|---:|
+| kb-ipv4-cidr | 1 | 0 | 2 | 1 | 0 |
+| kb-ipv4-limites | 2 | 0 | 4 | 1 | 0 |
+| kb-ipv4-capacidad | 1 | 0 | 2 | 1 | 0 |
+| kb-ipv6-hop | 1 | 0 | 2 | 1 | 0 |
+
+Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
