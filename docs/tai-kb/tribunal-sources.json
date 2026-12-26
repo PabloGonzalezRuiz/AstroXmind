@@ -237,6 +237,70 @@
           "evidence": "79.3.c and 79.4.a/e/i literal classification"
         }
       ]
+    },
+    {
+      "id": "practical-i-1",
+      "type": "technical-documentation",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/constraint.html",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 1,
+          "uid": "q-18cfb8315f49d8e1dbe0d922d32f8ad1821971ff84249b3297a89e9d1995ae99",
+          "confidence": "conceptual-match",
+          "evidence": "Official API or syntax documentation supports answer; actual examiner source not established."
+        }
+      ]
+    },
+    {
+      "id": "practical-i-5",
+      "type": "technical-documentation",
+      "url": "https://docs.junit.org/6.0.3/writing-tests/exception-handling.html",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 5,
+          "uid": "q-9ba275ddce04dd22053bd8c95666865aa3db30ba4331722284c935eda1cd885a",
+          "confidence": "conceptual-match",
+          "evidence": "Official API or syntax documentation supports answer; actual examiner source not established."
+        }
+      ]
+    },
+    {
+      "id": "practical-i-7",
+      "type": "technical-documentation",
+      "url": "https://docs.spring.io/spring-boot/tutorial/first-application/",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 7,
+          "uid": "q-622a0a0ec50416ca74de95813f077ae079a307f3959a45dc0d46defaccf30119",
+          "confidence": "conceptual-match",
+          "evidence": "Official API or syntax documentation supports answer; actual examiner source not established."
+        }
+      ]
+    },
+    {
+      "id": "practical-i-8",
+      "type": "technical-documentation",
+      "url": "https://learn.microsoft.com/es-es/dotnet/core/extensions/logging",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 8,
+          "uid": "q-ad85a4095c006842431facdceb7b482f5933cb8ec501acae637b443d61c53bc3",
+          "confidence": "conceptual-match",
+          "evidence": "Official API or syntax documentation supports answer; actual examiner source not established."
+        }
+      ]
     }
   ],
   "patterns": [
@@ -263,6 +327,17 @@
         "2026 theory 76",
         "2026 theory 80"
       ]
+    },
+    {
+      "id": "practical-syntax-mutations",
+      "status": "observed",
+      "examples": [
+        "I.3 missing BY and SUM(*)",
+        "I.5 missing executable",
+        "I.7 invented plugin goals",
+        "I.8 mutated API method names"
+      ],
+      "generatorConstraint": "Use real API and version; mutate one feature at a time; validate exactly one correct option; preserve context and distinguish typographic extraction defects."
     }
   ],
   "pending": [
