@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2099-999999.pdf",
+    "bytes": 49,
+    "base64": "QVNUUk9YTUlORCBTWU5USEVUSUMgVEVTVDsgTk9UIEEgUkVBTCBQREYgT1IgTEFXCg==",
+    "sha256": "6b8099eef6517dc0c542c02e6c6f137ce9d18377382b3a15c27a7a12c27987c2"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T10:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "Referencia: BOE-A-2099-999999\n\n**ENSAYO SINTÉTICO — no es legislación.**\n\n",
+      "sha256": "140cc1f70d93635b5c3623d3939302ae7b967919dee34d13e9284deddb0c6a35"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2099-999999",
+    "unit": "root",
+    "version": "5de853eb25cb81e15a77fef080ed6e1826bac217c00174cfe84d71d0d87dcb02",
+    "unitHash": "8a1914ffa1ba68ec667ce67ef42923e8063a796d16a9783f5be3066337dd671d"
+  },
+  "documentId": "000000000002",
+  "baseRevision": "21f51e750b83661900d634ee1b2dd1dd0529309a",
+  "aliases": {
+    "@sandbox-enero": "000000000001",
+    "@synthetic-enero-0": "000000000002",
+    "@synthetic-enero-1": "000000000003"
+  }
+}
