@@ -14,7 +14,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 ## Hoja de ruta
 | ID | Entregable | Estado |
 |---|---|---|
-| TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Pendiente |
+| TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
 | TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Pendiente |
 | TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | Pendiente |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
@@ -26,3 +26,19 @@ Preparar relaciones de convocatoria y recorridos desde la primera pregunta aunqu
 
 ## Reanudación
 Leer este documento y la continuidad general. Empezar por TAI-KB-01 y 02 de forma minimalista, después 03. No modificar código ni contenidos reales durante la planificación; reservar integración técnica para cuando se compruebe el contrato existente. No dar por ejecutada una fase sin evidencia.
+
+## TAI-KB-01 · Contrato mínimo (26-12-2026)
+
+Revisión estática de main: [NAV-01](14-navigation-contract.md), [NAV-03](16-document-references.md), [NAV-04](23-reference-relations.md) y [regresión de renombrado](../tests/reference-rebuild.test.mjs). El contrato publicado admite IDs documentales doc-000000 reservados, padre lógico único, referencias doc:ID#ref-ancla, índice derivado y reconstrucción de enlaces tras mover/renombrar. La prueba existente comprueba dos builds con caché persistente; no se ha ejecutado de nuevo. No asumir que el asignador hexadecimal de desarrollos posteriores esté integrado en main ni sustituir IDs vigentes. Antes de importar, verificar asignador efectivo y compatibilidad de IDs de nodos; conservar los existentes. No usar IDs inventados en producción.
+
+Reglas operativas:
+1. Unidad = concepto autónomo que permite comprender una o varias preguntas; separar si es reutilizable independientemente (IPv4/IPv6), agrupar definiciones inseparables. Agrupaciones emergentes genéricas; no crear carpetas por tema oficial.
+2. Buscar por concepto, sinónimos y contenido antes de crear; reutilizar si suficiente, ampliar si falta conocimiento, crear solo si no existe. Mantener procedencia y vigencia; no sustituir silenciosamente respuestas históricas.
+3. Preparar datos de trabajo independientes del formato de producción: unidad (clave provisional, título, agrupación, contenido, fuentes, vigencia), pregunta (convocatoria, fecha, modelo, número, respuesta oficial, procedencia), cobertura (pregunta→unidad, justificación, estado), asociación oficial (versión del programa, apartado→unidad). Claves provisionales no son IDs de producción; reconciliar al importar.
+4. Mantener un padre canónico para cada unidad en el árbol existente; pertenencias adicionales mediante relaciones, no duplicación ni múltiples padres en navigation.parent. Recorridos derivados de cobertura validada; deduplicar por identidad, ancestros solo contexto. Orden inicial lógico/pedagógico; conservar metadatos de año y pregunta.
+5. Mover/renombrar conserva ID y anclas. Mover un fragmento entre documentos requiere reconciliar referencias compuestas; no está acreditada resolución automática de fragmentos trasladados entre páginas. División/fusión: mapa explícito de equivalencias y revisión antes de publicar. No crear un segundo resolver.
+6. Criterio de aceptación de cada lote: respuesta oficial verificada o pendiente explícita, cobertura suficiente justificada, sin duplicados conocidos, referencias resolubles al integrar, trazabilidad. No declarar cobertura por mera coincidencia de palabras.
+
+Estado: contrato documental completado; compatibilidad del esquema hexadecimal y recorridos muchos-a-muchos en producción pendiente de verificación antes de integración. No bloquea TAI-KB-02/03 con datos provisionales. Sin cambios de código ni ejecución de pruebas.
+
+Siguiente: TAI-KB-02, comparar programas oficiales de varias convocatorias, registrar ejemplos concretos de cambios y enlaces BOE/INAP, sin diseñar taxonomía exhaustiva; continuar después con el examen más reciente.
