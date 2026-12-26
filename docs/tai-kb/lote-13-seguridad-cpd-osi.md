@@ -30,3 +30,14 @@ Circuitos: establecimiento, comunicación con recursos dedicados físicos o lóg
 - kb-osi-layers: UID A q-67c02dd6159dc38e74abda94524c2f0be07b8b40ab176b8a5184d5c1b3b4290a; UID B q-58f68db8d05996dbb1f53afe803ba1eb83d438c4922bc27ddd8a6a5bacc533be.
 - kb-network-switching: UID A q-b10947e147c5e48e164b85881910df62ccfcece32ef67427fe9ed831b039b7f9; UID B q-75aa4be8ab03c3eb811a9ef716218f48c5f53f49336f749ba6323baa2d3319be.
 Cinco equivalencias por texto y alternativas recuperados, hashes coincidentes en banco. B sin plantilla; A provisional. Origen directo, frecuencia ordinaria 1, reserva 0, dos ocurrencias, un año, cero certificadas por unidad. Grupo provisional pareja IDs; código editorial pendiente. Recorridos global y anual candidatos. Fuentes técnicas no abiertas, no producción. Siguiente A62–67: hipervisor tipo 1, snapshot vs backup, Docker run, plano control Kubernetes, AD GPO, port security sticky; reutilizar Docker, backup y AD.
+
+## CERT-04C — Identidad cotejada contra bank.json
+Prevalece sobre estados pendientes anteriores. T=primera parte, II=supuesto II; 0=ordinaria, 1=reserva. Todas las parejas tienen content_hash y duplicate_group idénticos. A provisional, B missing en banco.
+
+| Sección/reserva:A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| T0:68/72 | q-86943f3bc07778025235ec3786e8d747953a86bcf8f761ee222ee64f191af58d | q-1bc968c27a362a92a9aff043a2ae38145b92780044062c60069e9f538978772e | a |
+| T0:69/71 | q-c424127c9e6e267f1a0d5c87a6c2044712a0c21af657ec59e64d99b8d9508ddf | q-19de42fbeaec932e711935a5e24980d22c16f0c045169ca0feb98a6dccf3c92b | c |
+| T0:70/70 | q-23a1de53868a0195f32bb1d0a3fbe565ca7c394c489ce1ac2e4916818d9e486b | q-6319a36f409105707d1c62b1c477e987125d9c079775dbbd22e83742c9f9923b | b |
+| T0:71/74 | q-67c02dd6159dc38e74abda94524c2f0be07b8b40ab176b8a5184d5c1b3b4290a | q-58f68db8d05996dbb1f53afe803ba1eb83d438c4922bc27ddd8a6a5bacc533be | b |
+| T0:72/73 | q-b10947e147c5e48e164b85881910df62ccfcece32ef67427fe9ed831b039b7f9 | q-75aa4be8ab03c3eb811a9ef716218f48c5f53f49336f749ba6323baa2d3319be | c |
