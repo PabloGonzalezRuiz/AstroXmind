@@ -18,7 +18,8 @@ const fail=m=>{throw Error('Transacción documental: '+m);};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const sha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
 export const ledgerPath='navigation-ids.json';
-const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=300&&!/[\u0000-\u001f]/u.test(t);
+export const maxDocumentTitleLength=512;
+const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=maxDocumentTitleLength&&!/[\u0000-\u001f]/u.test(t);
 const mapRoot=contentDirectory+'estudio-documentos/';
 const newPath=(id,change)=>mapRoot+id+'.'+(change.create.imported?importDocumentExtension(change.create.imported):change.create.blocks?.some(b=>b.kind!=='markdown')?'mdx':'md');
 

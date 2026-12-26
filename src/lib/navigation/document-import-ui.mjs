@@ -1,5 +1,5 @@
 import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox} from './document-persist.mjs';
-import {documentSnapshot} from './document-transaction.mjs';
+import {documentSnapshot,maxDocumentTitleLength} from './document-transaction.mjs';
 import {planDocumentImport,splitDocumentDraft,importOriginalBytes} from './document-import.mjs';
 import {prepareImportFile,importKinds,maxOriginalBytes,maxImportDocuments} from './document-import-format.mjs';
 import {ecoRepresentationCatalog,attachEcoRepresentationIcon} from '../eco-representation-catalog.mjs';
@@ -53,7 +53,7 @@ export function installDocumentImport(doc,{readSnapshot=readDocumentSnapshot,sav
   for(const item of items){
    const section=el('section');section.dataset.docImportItem=item.tempId;
    const remove=button('Quitar','remove');remove.addEventListener('click',()=>{if(busy)return;items=items.filter(i=>i!==item);for(const i of items)if(i.parent===item.tempId){i.parent=defaultParent();i.position=null;}invalidate();renderItems();});
-   const title=el('input');title.value=item.title;title.maxLength=300;
+   const title=el('input');title.value=item.title;title.maxLength=maxDocumentTitleLength;
    title.addEventListener('input',()=>{item.title=title.value;invalidate();});
    title.addEventListener('change',renderItems);
    section.append(el('strong',item.tempId+' · '+(item.original?.name??'Nueva rama')),remove,field('Título',title));

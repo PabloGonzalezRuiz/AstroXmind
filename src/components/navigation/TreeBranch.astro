@@ -10,7 +10,11 @@ const available = branchAvailable(index,id);
 // Al abrir Fuentes, se despliega su jerarquía íntegra.
 const current = index.nodes[currentId];
 const isSources = /\/fuentes\/$/.test(node.url);
-const showChildren = !isSources || current.id === id || current.ancestors.includes(id);
+// Las colecciones importadas tienen rutas planas e identidades estables. Mostrar
+// sus hijos sólo en la rama activa evita replicar miles de nodos en cada HTML;
+// cada padre sigue visible y enlazado desde su nivel, incluso fuera de la rama.
+const isImported = /\/estudio-documentos\/[0-9a-f]{12}\/$/.test(node.url);
+const showChildren = !(isSources || isImported) || current.id === id || current.ancestors.includes(id);
 ---
 <li>
   <a href={node.url} aria-current={id === currentId ? 'page' : undefined}><NavigationLabel {node} /></a>

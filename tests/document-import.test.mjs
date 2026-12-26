@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {makeOriginal,prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown,validateOriginal} from '../src/lib/navigation/document-import-format.mjs';
 import {planDocumentImport,splitDocumentDraft,adaptMvpCorpus} from '../src/lib/navigation/document-import.mjs';
-import {planDocumentTransaction} from '../src/lib/navigation/document-transaction.mjs';
+import {planDocumentTransaction,maxDocumentTitleLength} from '../src/lib/navigation/document-transaction.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
 
@@ -246,4 +246,20 @@ test('ENERO-LITE: changed, partial, mixed or legacy BOE identity fails closed',a
  await assert.rejects(planDocumentImport(next,[...baseItems,unrelated],{created}),/ajenas/);
  const legacy={...snapshot,ledgerSource:serializeNavigationLedger(['Root','A','B','Aurora','Legacy']),documents:[...snapshot.documents,{...doc('fuentes/legislacion/test','Legacy','Root',99),source:doc('fuentes/legislacion/test','Legacy','Root',99).source+'[BOE](https://www.boe.es/buscar/act.php?id='+sampleNorm+')\n'}]};
  await assert.rejects(planDocumentImport(legacy,baseItems,{created}),/sin identidad de corpus/);
+});
+
+
+test('long legislative heading is preserved, title bounds shared with review UI',async()=>{
+ const title='Artículo de ensayo '+ 'x'.repeat(maxDocumentTitleLength-'Artículo de ensayo '.length);
+ assert.equal(title.length,maxDocumentTitleLength);
+ const source='# '+title+'\n\nTexto de ensayo sin contenido normativo.\n';
+ const file=await prepareImportFile('test.md',bytes(source));
+ const {plan}=await planDocumentImport(snapshot,[draft({...file,title})],{created});
+ assert.equal(plan.reserved.length,1);
+ const document=plan.files.find(f=>f.path.startsWith('src/content/docs/estudio-documentos/'));
+ assert.ok(document.markdown.includes(title));
+ const receipt=JSON.parse(plan.files.find(f=>f.path.startsWith('imports/documents/')).markdown);
+ assert.deepEqual(await recoverImportOriginal(receipt),bytes(source));
+ await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:title+'x'})],{created}),/título nuevo inválido/);
+ await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:'a\nb'})],{created}),/título nuevo inválido/);
 });
