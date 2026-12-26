@@ -37,3 +37,13 @@ Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de 
 | kb-sql-group | 1 | 0 | 2 | 1 | 0 |
 
 Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
+
+## CERT-04A — Cotejo de identidad (prevalece sobre pendientes anteriores)
+T=teoría, I/II=supuesto; A/B números ordinarios. IDs de tablas anteriores confirmados. UID originales y respuesta A provisional; B sin respuesta en banco.
+
+| Pareja | UID A | UID B | A provisional |
+|---|---|---|---|
+| I1/3 | q-18cfb8315f49d8e1dbe0d922d32f8ad1821971ff84249b3297a89e9d1995ae99 | q-b746711c51e9558c404cca45d9e1a569fe27d1fefd55ec1e5e253ea129af80f8 | b |
+| I2/2 | q-15ee0dd079547e342e151ffd37ef5b4151e4ac5696bc05fecf81fb3d0c6ea30e | q-0fcedb1ce67aaf034b7123c643b1af26d0aee145dd8b27910e1488256261b8d7 | b |
+| I3/1 | q-a31e893ad87003a495252a7b0a74715ecf18bc31ae2f08647e078a59bf25fde0 | q-3587adc9bf1cc883306d59fd202bf424c51db05d92aa29524b2fbd6749e7d8ce | c |
+Todas las parejas coinciden por duplicate_group.
