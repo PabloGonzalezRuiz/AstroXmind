@@ -20,3 +20,20 @@ GROUP BY agrupa filas por valores; COUNT(*) cuenta filas, COUNT(columna) excluye
 Banco recuperado bank.json: Libre-2026-2026Libre1Mod1/Mod2, supuesto i, reserva 0, números anteriores. JOIN y GROUP BY cotejados con enunciados y alternativas extraídos de ambos modelos; no PDF original. UNIQUE relación según inventario y respuesta provisional A, no certificada. Réplicas definitivas A/B inaccesibles en esta sesión; no declarar respuesta oficial definitiva ni ausencia de anulaciones. Asociación candidata III.3 separada de agrupación genérica. Fuentes Oracle indicadas para revisión, no abiertas en esta sesión. Recorridos candidatos global y 2026: tres claves adicionales. 
 
 Siguiente lote: Java y Spring Boot, supuesto I A4–7/B5,4,6,7: controlador REST, excepciones, comparación Java, Maven/Spring Boot. Recuperar enunciados y opciones; mantener pendientes las definitivas y cotejo UNIQUE.
+
+## METADATA-01 — Origen e importancia por unidad
+Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de ocurrencia reconstruidos según formato del banco e inventario; cotejo individual pendiente donde no se recuperó registro completo. Código editorial pendiente de confirmar bloque, semántica del año y sintaxis práctica. No confundir ID de ocurrencia con UID hash. Estado de respuesta según tabla anterior.
+
+| Unidad | Origen | ID modelo 1 | ID modelo 2 | Código editorial | Relación |
+|---|---|---|---|---|---|
+| kb-sql-unique | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:1` | `Libre-2026-2026Libre1Mod2:supuesto i:0:3` | pendiente | candidata |
+| kb-sql-join | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:2` | `Libre-2026-2026Libre1Mod2:supuesto i:0:2` | pendiente | candidata |
+| kb-sql-group | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:3` | `Libre-2026-2026Libre1Mod2:supuesto i:0:1` | pendiente | candidata |
+
+| Unidad | Preguntas distintas directas candidatas | Dependencias candidatas | Ocurrencias asociadas | Años efectivos | Preguntas definitivas certificadas |
+|---|---:|---:|---:|---:|---:|
+| kb-sql-unique | 1 | 0 | 2 | 1 | 0 |
+| kb-sql-join | 1 | 0 | 2 | 1 | 0 |
+| kb-sql-group | 1 | 0 | 2 | 1 | 0 |
+
+Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
