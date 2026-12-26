@@ -140,3 +140,8 @@ Transversal a todas las tandas de distractores: mantener docs/tai-kb/tribunal-so
 ### Ajuste de prioridad: fuentes del tribunal
 
 Continuar las tandas de distractores sin ampliar su alcance ni ralentizarlas por la atribución de fuentes. Registrar oportunísticamente los indicios encontrados durante la verificación ordinaria. Aplazar la investigación exhaustiva y retrospectiva de procedencia y patrones hasta finalizar el procesamiento de las convocatorias disponibles. Esta instrucción prevalece sobre la investigación transversal exhaustiva anterior. Siguiente: DISTRACTORS-06, preguntas 46–55. Sin Codex ni cambios de producción.
+
+
+### TAI-KB-QUESTION-GENERATOR — fase futura
+
+Objetivo explícito: aprender y reproducir las técnicas de elaboración de preguntas del tribunal, incluidos enunciados, distractores, selección de fuentes, granularidad y dificultad. Tras completar las convocatorias y la investigación retrospectiva de fuentes, diseñar un generador de preguntas nuevas fundamentadas en fuentes verificadas, con respuesta y justificación, etiquetadas inequívocamente como sintéticas. Evaluar con exámenes históricos reservados, evitando contaminación y duplicación literal. Durante las tandas actuales registrar únicamente indicios oportunistas; no alterar prioridades ni iniciar implementación.
