@@ -15,7 +15,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 | ID | Entregable | Estado |
 |---|---|---|
 | TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
-| TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Pendiente |
+| TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Completado (muestreo) |
 | TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | Pendiente |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
 | TAI-KB-05 | Auditoría de cobertura pregunta→contenido, respuestas oficiales, duplicados e integridad | Pendiente |
@@ -42,3 +42,19 @@ Reglas operativas:
 Estado: contrato documental completado; compatibilidad del esquema hexadecimal y recorridos muchos-a-muchos en producción pendiente de verificación antes de integración. No bloquea TAI-KB-02/03 con datos provisionales. Sin cambios de código ni ejecución de pruebas.
 
 Siguiente: TAI-KB-02, comparar programas oficiales de varias convocatorias, registrar ejemplos concretos de cambios y enlaces BOE/INAP, sin diseñar taxonomía exhaustiva; continuar después con el examen más reciente.
+
+## TAI-KB-02 · Comparativa histórica ligera (26-12-2026)
+
+Fuentes oficiales de ingreso libre AGE: [2021, anexo VII](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-8892), [2023, anexo VI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-2175), [2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-14098) (localizado, no cotejado íntegramente), [2025, anexo V](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262), [2026, anexo V](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839).
+
+Evidencia comparada por muestreo:
+- 2021 III.10 incluye CASE y repositorios; 2023 y 2025 III.9 conservan repositorios/control de versiones sin mención explícita a CASE. Conservar conocimiento histórico y cambiar asociaciones, no eliminar fuentes.
+- Bases de datos: gestores II.5, diseño III.1, SQL III.3 y administración IV.2 en programas recientes. Una agrupación genérica Bases de datos permite asociaciones distintas a nivel de unidad.
+- TCP/IP IV.7 y contenedores IV.3 permanecen en 2021, 2023 y 2025: reutilizar unidades estables.
+- 2026 II.6 añade IA, inteligencia de negocio, OLTP/OLAP. Separar conceptos reutilizables; no generar por adelantado todo el nuevo tema en la ruta histórica.
+- Versionar asociaciones por convocatoria y distinguir año de convocatoria, año efectivo de examen y sesión. La ausencia de mención explícita no demuestra exclusión material. No inferir cobertura por coincidencia de epígrafes.
+
+Conclusión: mantener TAI-KB-01 sin taxonomía adicional. Comparativa representativa, no diff literal exhaustivo; 2024 localizado pero pendiente de cotejo detallado si fuera necesario.
+
+## Preparación TAI-KB-03
+Recuperar inventario histórico y trabajo IPv4 previo; contrastar con cuestionarios y plantillas definitivas INAP. Empezar por la convocatoria 2025 celebrada en 2026; comprobar fechas y sesiones ordinaria/extraordinaria, modelos equivalentes y anulaciones. La convocatoria 2026 publicada en noviembre es una versión del programa, no evidencia de examen celebrado. Procesar lotes pequeños, conservar pregunta y respuesta oficial, deduplicar modelos equivalentes sin perder ocurrencias, buscar/reutilizar/ampliar/crear unidades, registrar cobertura y asociaciones a programa 2025 y 2026 cuando proceda. Generar candidatos a recorridos global y año efectivo 2026, con filtro por convocatoria. Mantener claves provisionales hasta reconciliar IDs reales. No publicar contenidos ni declarar preguntas cubiertas sin evidencia. Primer lote: recuperar material previo y verificar una muestra antes de escalar.
