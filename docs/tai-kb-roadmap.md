@@ -16,7 +16,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 |---|---|---|
 | TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
 | TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Completado (muestreo) |
-| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lotes 01–06 |
+| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lotes 01–07 |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
 | TAI-KB-05 | Auditoría de cobertura pregunta→contenido, respuestas oficiales, duplicados e integridad | Pendiente |
 | TAI-KB-06 | Asociar a árboles de convocatoria y generar recorridos global y anuales por ID | Pendiente |
@@ -77,3 +77,5 @@ Retroaplicado a lotes 01–03: 12 unidades (11 directas, una dependencia), 12 pa
 [Lote 05 JS/Python/HTTP](tai-kb/lote-05-js-python-http.md): cuatro unidades directas, cuatro parejas candidatas, ocho ocurrencias; A provisionales a/a/d/b, B18 texto cotejado, otros B pendientes. Reutilización contextual HTML y Spring; unidad HTTP genérica preparada para teoría A76/B77 sin contabilizar todavía. Acumulado 21 unidades (20 directas, una dependencia), 21 parejas, 42 ocurrencias, 44 asociaciones, cero certificadas. Siguiente lote accesibilidad HTML main/menú, Git clone y XSS A17–20/B17,16,20,19.
 
 [Lote 06 accesibilidad/Git/XSS](tai-kb/lote-06-accessibility-git-xss.md): cuatro unidades directas, cuatro parejas candidatas, ocho ocurrencias. A17/A18 provisionales c/a; B20/B19 técnicas d/a, A19/A20 pendientes. Git corregido de clone a fetch. Acumulado 25 unidades (24 directas, una dependencia), 25 parejas, 50 ocurrencias, 52 asociaciones, cero certificadas. Supuesto I normal 20/20 parejas redactadas provisionalmente. Siguiente lote reservas supuesto I 1–5, frecuencia separada.
+
+[Lote 07 reservas I](tai-kb/lote-07-reservas-i.md): cinco unidades directas reserva, cinco parejas, diez ocurrencias. A textos completos y provisionales b/c/a/b/d; B pendiente cotejo individual. Frecuencia ordinaria 0 y reserva 1 por unidad; activación desconocida. Acumulado 30 unidades (24 directas ordinarias, cinco directas reserva, una dependencia), 30 parejas (25 normales, cinco reserva), 60 ocurrencias, 62 asociaciones, cero certificadas. Supuesto I 25/25 parejas redactadas. Siguiente lote supuesto II A4–8, recuperar equivalencias B. Sin producción.
