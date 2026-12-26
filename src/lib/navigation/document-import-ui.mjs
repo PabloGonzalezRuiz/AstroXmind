@@ -1,7 +1,7 @@
 import {readDocumentSnapshot,saveDocumentTransaction,assertNavigationSandbox} from './document-persist.mjs';
 import {documentSnapshot,maxDocumentTitleLength} from './document-transaction.mjs';
 import {planDocumentImport,splitDocumentDraft,importOriginalBytes} from './document-import.mjs';
-import {prepareImportFile,importKinds,maxOriginalBytes,maxImportDocuments} from './document-import-format.mjs';
+import {prepareImportFile,importKinds,maxOriginalBytes,maxImportDocuments,maxBatchOriginalBytes} from './document-import-format.mjs';
 import {ecoRepresentationCatalog,attachEcoRepresentationIcon} from '../eco-representation-catalog.mjs';
 import {loadPinnedCore} from '../tt05-core-pin.mjs';
 import {leerPaginasPdf} from '../convocatoria-pdf.mjs';
@@ -85,7 +85,7 @@ export function installDocumentImport(doc,{readSnapshot=readDocumentSnapshot,sav
     split.addEventListener('click',()=>{if(busy)return;try{
      const parts=splitDocumentDraft(item,()=> '@import-'+(++nextId));
      const candidate=items.flatMap(x=>x===item?parts:[x]);
-     if(candidate.length>maxImportDocuments||importOriginalBytes(candidate)>4*1024*1024)throw Error('División: supera el límite del lote.');
+     if(candidate.length>maxImportDocuments||importOriginalBytes(candidate)>maxBatchOriginalBytes)throw Error('División: supera el límite del lote.');
      items=candidate;invalidate();renderItems();message('División propuesta. Revisa destinos y contenido antes de guardar.');
     }catch(e){message(e.message,'error');}});
     section.append(split);

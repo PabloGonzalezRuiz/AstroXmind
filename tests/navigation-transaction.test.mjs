@@ -285,3 +285,19 @@ test('forward recovery of compatible block content preserves body identities and
  const later=applyContentPlan(current,expanded,'1'.repeat(40));
  assert.throws(()=>planDocumentNavigationRestore(later,historical,['A'],{includeBlocks:true}),/mismas identidades/);
 });
+
+test('large original parts remain in the same reviewed atomic Git transaction',async()=>{
+ const {makeOriginal,hydrateArchivedOriginal,recoverImportOriginal}=await import('../src/lib/navigation/document-import-format.mjs');
+ const {planDocumentImport}=await import('../src/lib/navigation/document-import.mjs');
+ const snapshot=fixture(),mock=mockGit(snapshot),read=await readDocumentSnapshot(win,'dev/nav-sandbox-test',{request:mock.request});
+ const raw=Uint8Array.from({length:700001},(_,i)=>(i*31+17)&255);
+ const original=await makeOriginal('large.pdf',raw);
+ const item={tempId:'@large',parent:'A',position:null,title:'Archivo grande sintético',method:'manual',original,blocks:[{id:'b1',kind:'markdown',markdown:'Texto sintético.'}]};
+ const {changes,plan}=await planDocumentImport(read,[item],{created:'2026-12-21T19:00:00.000Z'});
+ const parts=plan.files.filter(f=>f.path.endsWith('.b64'));assert(parts.length>1);
+ const result=await saveDocumentTransaction(win,'dev/nav-sandbox-test',read,changes,plan,{request:mock.request});
+ assert.equal(result.count,plan.files.length);assert.equal(mock.patches,1);assert.equal(mock.written.size,plan.files.length);
+ const record=JSON.parse(plan.files.find(f=>f.path.startsWith('imports/documents/')&&f.path.endsWith('.json')).markdown);
+ const hydrated=await hydrateArchivedOriginal(record.original,record.documentId,name=>parts.find(f=>f.path.endsWith('/'+name)).markdown);
+ assert.deepEqual(await recoverImportOriginal({...record,original:hydrated}),raw);
+});

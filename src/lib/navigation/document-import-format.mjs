@@ -4,7 +4,11 @@ import {hashText} from '../semantic-core.mjs';
 import {projectTreeTableForAstro} from '../xmind-pmd.mjs';
 import {normalizeNavigationDate} from './index.mjs';
 
-export const maxOriginalBytes=640*1024;
+export const maxInlineOriginalBytes=640*1024;
+export const maxOriginalBytes=5*1024*1024;
+export const maxBatchOriginalBytes=8*1024*1024;
+// Base64 chunks use an exact multiple of 4 and remain below Git blob limits.
+export const originalPartChars=600000;
 export const maxImportDocuments=512;
 export const importArchiveDirectory='imports/documents/';
 import {maxDocumentMarkdownChars,importKinds,splitImportMarkdown} from './document-block-format.mjs';
@@ -46,9 +50,39 @@ export function validateOriginal(original){
  return bytes;
 }
 export async function makeOriginal(name,bytes){
- if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 640 KiB.');
+ if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 5 MiB.');
  const original={name,bytes:bytes.length,base64:encodeOriginal(bytes),sha256:await shaBytes(bytes)};
  validateOriginal(original);return original;
+}
+const partOwnerPattern=/^[a-f0-9]{12}$/;
+function partName(ownerId,i){
+ if(!partOwnerPattern.test(ownerId))fail('ID de propietario del original inválido.');
+ return ownerId+'.original-'+String(i+1).padStart(3,'0')+'.b64';
+}
+// Called by the synchronous transaction planner on an already reviewed original.
+// Parts belong to the newly issued owner ID, so no previous blobs are replaced.
+export function archiveOriginal(original,ownerId){
+ if(original.bytes<=maxInlineOriginalBytes)return {original,parts:[]};
+ validateOriginal(original);
+ const parts=[];
+ for(let offset=0,i=0;offset<original.base64.length;offset+=originalPartChars,i++)parts.push({name:partName(ownerId,i),content:original.base64.slice(offset,offset+originalPartChars)});
+ return {original:{name:original.name,bytes:original.bytes,sha256:original.sha256,parts:parts.length},parts};
+}
+// Restore only the exact prescribed filenames and lengths; the caller subsequently
+// verifies canonical Base64, complete SHA-256 and receipt block fingerprints.
+export async function hydrateArchivedOriginal(original,ownerId,readPart){
+ if(!Object.hasOwn(original??{},'parts'))return original;
+ const length=4*Math.ceil(original.bytes/3),count=Math.ceil(length/originalPartChars);
+ if(!Number.isSafeInteger(original.bytes)||original.bytes<=maxInlineOriginalBytes||original.bytes>maxOriginalBytes||
+  !Number.isSafeInteger(original.parts)||original.parts!==count||typeof readPart!=='function'||Object.hasOwn(original,'base64')||Object.hasOwn(original,'receipt'))fail('manifiesto de original dividido inválido.');
+ const fragments=[];
+ for(let i=0;i<count;i++){
+  const part=await readPart(partName(ownerId,i)),expected=Math.min(originalPartChars,length-i*originalPartChars);
+  if(typeof part!=='string'||part.length!==expected||!/^[A-Za-z0-9+/]+={0,2}$/.test(part))fail('parte de original inválida.');
+  fragments.push(part);
+ }
+ const hydrated={name:original.name,bytes:original.bytes,sha256:original.sha256,base64:fragments.join('')};
+ validateOriginal(hydrated);return hydrated;
 }
 export async function recoverImportOriginal(record){
  await verifyImportEvidence(record);return validateOriginal(record.original);

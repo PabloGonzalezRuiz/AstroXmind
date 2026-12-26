@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2012-10049.pdf",
+    "bytes": 1265831,
+    "sha256": "5dd63f17ab15c6481bca3ecd165e10e8dd73f510f61db44fd8f9742b4e9d0f04",
+    "receipt": "000000000d50.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## II. Agentes en los intercambios intermediados de datos\n\nII.1 Cedente y Emisor.\n\n1\\. Un Cedente será cualquier organización que posea datos relativos a los ciudadanos que otra pueda necesitar consultar en el ámbito del ejercicio de sus competencias; es el responsable de los mismos según la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal, y los ofrecerá a posibles Cesionarios a través de un Emisor.\n\n2\\. Un Emisor será el que facilita la cesión de los datos desde un punto de vista tecnológico.\n\n3\\. Un Cedente que facilita la cesión de sus propios datos actuará, en el ámbito de esta norma, como Emisor a la vez de ser Cedente.\n\n4\\. Cualquier nodo de interoperabilidad que participe en la gestión de los trámites de emisión o cesión de datos de un Emisor, tomará también el rol de Emisor en el ámbito de esta norma, incluyendo las funciones relacionadas con la firma electrónica de las comunicaciones que realiza.\n\n5\\. Rol del Cedente:\n\na) Facilitará la información para el catálogo o registro de sus servicios de intercambio de datos disponibles bajo servicios de intercambio a disposición de otras organizaciones para su consulta.\n\nb) Respecto a las autorizaciones de acceso a los servicios:\n\nb.1) Establecerá los protocolos y condiciones de acceso a los servicios de intercambio de datos que ofrecen, los métodos de consulta permitidos así como la información a conocer de cada Requirente.\n\nb.2) Justificará los casos de rechazo o denegación de una solicitud.\n\nb.3) Definirá la política de auditoría y realizará auditorías periódicas sobre el uso del sistema relativo a las consultas de sus datos.\n\nc) Podrá delegar estas tareas en el Emisor o en un nodo de interoperabilidad.\n\n6\\. Rol del Emisor:\n\na) Establecerá las condiciones técnicas de acceso a los servicios de intercambio de datos que ofrece, los métodos de consulta permitidos y los controles y auditoría técnica, pudiendo delegar la ejecución de dichas condiciones en un nodo de interoperabilidad.\n\nb) Definirá los controles y criterios de acceso a los datos necesarios para garantizar la confidencialidad de la información: políticas y procedimientos de gestión y control de acceso de usuarios y órganos.\n\nc) Proporcionará los datos pertinentes a cada consulta con garantía de integridad y confidencialidad.\n\nd) Informará sobre la disponibilidad de cada servicio de intercambio bajo su responsabilidad, así como sobre los mecanismos de soporte y resolución de incidencias disponibles en cada caso, incluyendo los datos de contacto para dichos servicios.\n\ne) Definirá Acuerdos de Nivel de Servicio (ANS) para regular las condiciones de prestación de los servicios y mecanismos de respuesta a incidencias específicos acorde a la criticidad del servicio que se está prestando.\n\nf) Mantendrá la traza de todas las peticiones recibidas y respuestas generadas.\n\nII.2 Cesionario y Requirente.\n\n1\\. Un Cesionario será cualquier organización autorizada a consultar determinados datos de los ciudadanos en poder de un Cedente.\n\n2\\. Un Requirente será el que facilita la consulta de los datos desde un punto de vista tecnológico.\n\n3\\. Un Cesionario que realiza directamente la consulta de datos actuará, en el ámbito de esta norma, como Requirente a la vez de ser Cesionario.\n\n4\\. Cualquier nodo de interoperabilidad que participe en la gestión de los trámites de consulta de datos de un Requirente, tomará también el rol de Requirente en el ámbito de esta norma, incluyendo las funciones relacionadas con la firma electrónica de las comunicaciones.\n\n5\\. Rol del Cesionario:\n\na) Solicitará información siempre en relación con los trámites y procedimientos autorizados por el cedente y dentro del marco de un procedimiento administrativo.\n\nb) Cumplirá las condiciones de acceso a los datos establecidas por el Cedente.\n\nc) Recabará el consentimiento del interesado, salvo que una ley le exima de ello, y reflejará la respuesta obtenida del sistema, en el ámbito del expediente correspondiente.\n\nd) Utilizará la información obtenida de cada consulta para la finalidad que corresponda en cada caso, realizando una misma consulta tantas veces como sea necesario y lo requiera el trámite a que se refiera la consulta, asumiendo expresamente la responsabilidad que pudiera derivar de posibles incumplimientos.\n\ne) Colaborará en las labores de auditoría cuando sea requerido para ello, facilitando al Cedente la información o documentos necesarios para el control de las consultas.\n\n6\\. Rol del Requirente:\n\na) Cumplirá las condiciones de acceso a los datos establecidas por el Emisor.\n\nb) Asegurará que las peticiones de consulta contienen los datos de identificación, la información solicitada y la especificación del trámite o procedimiento en el que los datos serán usados y, si procede, los datos del Cesionario.\n\nc) Mantendrá la traza de las peticiones que realiza y de las respuestas recibidas.\n\nd) Colaborará en las labores de auditoría cuando sea requerido para ello.\n\ne) Realizará las labores de monitorización y control necesarias para mantener un correcto funcionamiento de su servicio de consulta.\n\nf) Asegurará las máximas garantías de seguridad y confidencialidad de las consultas, preservando la privacidad de los datos consultados tanto en el propio intercambio como en el tratamiento posterior de la información obtenida. Para ello, establecerá controles de autorización, acceso y uso por parte de los usuarios a las diferentes aplicaciones, mantendrá actualizados los datos de los usuarios y aplicaciones que acceden al sistema, notificando cualquier cambio de estado y asegurando la tramitación de su baja cuando corresponda.\n\ng) No almacenará información personal de ningún ciudadano salvo la imprescindible para el trámite que se solicita, para la organización en nombre de la cual ha sido recabada y sólo durante el tiempo imprescindible.\n\n",
+      "sha256": "45c914a4f6a06c006f6023b2e755683d476d40543cbed48bbedbb2273c432df6"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2012-10049",
+    "unit": "s000006",
+    "version": "3b4b5b0b1fa87f752f95ddcd732a5f709dd037b851a31bd1c16e853094e7a279",
+    "unitHash": "25e3315259a4c2706056b9a4ff74e9625e7a7e92b9a71f69fe152eb6a1c0d7f3"
+  },
+  "documentId": "000000000d56",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

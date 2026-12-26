@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2021-13749.pdf",
+    "bytes": 4681651,
+    "sha256": "1d6aa43d4a6e5bc3a3e2bea3c6c5351dda6637d3cfdd697dbc30e8c1b3663294",
+    "receipt": "000000000d69.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "# § 44. Norma Técnica de Interoperabilidad de Modelo de Datos€para el intercambio de asientos\n\n§ 44\n\nResolución de 22 de julio de 2021, de la Secretaría de Estado de\n\nDigitalización e Inteligencia Artificial, por la que se aprueba la Norma\n\nTécnica de Interoperabilidad de Modelo de Datos para el intercambio\n\nde asientos entre las entidades registrales\n\nMinisterio de Asuntos Económicos y Transformación Digital\n\n«BOE» núm. 190, de 10 de agosto de 2021\n\nÚltima modificación: sin modificaciones\n\nReferencia: BOE-A-2021-13749\n\nEl Esquema Nacional de Interoperabilidad (ENI) se establece en el artículo 156 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, que sustituye al apartado 1 del artículo 42 de la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos. Su finalidad es la creación de las condiciones necesarias para garantizar el adecuado nivel de interoperabilidad técnica, semántica y organizativa de los sistemas y aplicaciones empleados por las Administraciones públicas, que permitan el ejercicio de derechos y el cumplimiento de deberes a través del acceso electrónico a los servicios públicos, a la vez que redunda en beneficio de la eficacia y la eficiencia, en el marco, entre otras normas, de la Ley 39/2015 de Procedimiento Administrativo Común de las Administraciones Públicas.\n\nEl Esquema Nacional de Interoperabilidad se establece en el apartado 1 del artículo 156 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. Su finalidad es la creación de las condiciones necesarias para garantizar el adecuado nivel de interoperabilidad técnica, semántica y organizativa de los sistemas y aplicaciones empleados por las Administraciones públicas, que permitan el ejercicio de derechos y el cumplimiento de deberes a través del acceso electrónico a los servicios públicos, a la vez que redunda en beneficio de la eficacia y la eficiencia.\n\nEl Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica establece, en su disposición adicional primera, el desarrollo de la serie de Normas Técnicas de Interoperabilidad que son de obligado cumplimiento por parte de las Administraciones públicas.\n\nLas Normas Técnicas de Interoperabilidad desarrollan aspectos concretos de diversas cuestiones, tales como: documento electrónico, digitalización, expediente electrónico, copiado auténtico y conversión, política de firma, estándares, intermediación de datos, modelos de datos, gestión de documentos electrónicos, conexión a la red de comunicaciones de las Administraciones públicas españolas, modelo de datos para el intercambio de asientos registrales y declaración de conformidad; todos ellos necesarios para asegurar los aspectos más prácticos y operativos de la interoperabilidad entre las Administraciones públicas y con el ciudadano.\n\nEn particular, la Norma Técnica de Interoperabilidad de Modelo de Datos para el Intercambio de asientos entre las entidades registrales se aprobó mediante Resolución de 19 de julio de 2011 (BOE de 30 de julio), de la Secretaría de Estado para la Función Pública, para responder a lo recogido en el artículo 24.4 de la Ley 11/2007, de 22 de junio, sobre garantía de interconexión de todas oficinas de registro y posibilitar el acceso por medios electrónicos a los asientos registrales y a las copias electrónicas de los documentos presentados.\n\nPosteriormente, la entrada en vigor de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y las previsiones recogidas en su artículo 16.4, que establece que los registros electrónicos de todas y cada una de las Administraciones, deberán ser plenamente interoperables, de modo que se garantice su compatibilidad informática e interconexión, así como la transmisión telemática de los asientos registrales y de los documentos que se presenten en cualquiera de los registros, hacen necesario la actualización de esta Norma Técnica de Interoperabilidad.\n\nAsí, la Norma Técnica de Interoperabilidad de Modelo de Datos para el intercambio de asientos entre las Entidades Registrales, que sustituye a la anterior, normaliza los intercambios registrales entre las oficinas de registro para garantizar su interoperabilidad y, como novedad, permite la adecuación de los intercambios a las nuevas necesidades de las oficinas de registro y favorece el avance hacia una tramitación automatizada de la documentación intercambiada.\n\nLa presente norma técnica se ha elaborado con la participación de todas las Administraciones públicas a las que les es de aplicación, ha sido informada favorablemente por el Comité de Dirección de Tecnologías de la Información y Comunicaciones y por la Comisión Sectorial de Administración Electrónica.\n\nEn aplicación de lo dispuesto en el apartado 2 de la disposición adicional primera del Real Decreto 4/2010, de 8 de enero,\n\nEsta Secretaría de Estado resuelve:\n\n",
+      "sha256": "8931e7a538a59499af00539efa607d20fa0f67487f3ee35566a0955ec2f909aa"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2021-13749",
+    "unit": "s000001",
+    "version": "812b93b84404be999964ad7381ee00276147a1f34d0a22e8f0c7e2b7876bd805",
+    "unitHash": "3cef166247e9b4e1e3f9c767a37726672822d2d35cf5cde24584d4b7e91b3176"
+  },
+  "documentId": "000000000d6a",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

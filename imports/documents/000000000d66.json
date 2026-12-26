@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2012-10050.pdf",
+    "bytes": 812294,
+    "sha256": "5d0229623413e9df63f1f228aaf5f754da1209ef1352044636d72e1642650272",
+    "receipt": "000000000d5a.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## VIII. Codificaciones\n\nVIII.1 Las definiciones y codificaciones de interés estadístico:\n\na) Serán aquellas que dispongan de un modelo estándar definido por el Instituto Nacional de Estadística disponible en el portal del Instituto y en el Centro de Interoperabilidad Semántica.\n\nb) Serán identificadas en los modelos de datos de las que formen parte según lo dispuesto en el apartado V de esta norma.\n\nc) Ante su presencia en nuevos modelos o en actualizaciones de modelos de datos existentes publicados en el Centro de Interoperabilidad Semántica, podrán ser contrastadas por el Instituto Nacional de Estadística con sus modelos estándar.\n\nEn caso de que dichos modelos de datos no se ajusten a los modelos estándar definidos, el Instituto Nacional de Estadística lo pondrá en conocimiento del Ministerio de Hacienda y Administraciones Públicas, quien lo pondrá en conocimiento de la Administración o Entidad responsable a los efectos oportunos.\n\nVIII.2 La codificación de Unidades Orgánicas y Oficinas de la Administración en los modelos de datos aplicará las establecidas en el Directorio Común de Organismos y Oficinas, que será gestionado por el Ministerio de Hacienda y Administraciones Públicas y alimentado por todos los órganos de la Administración pública o Entidades de Derecho Público vinculadas o dependientes de aquélla.\n\nEl Centro de Interoperabilidad Semántica publicará toda la documentación de integración, procedimientos de colaboración, y definición de atributos de la información del Directorio, teniendo en cuenta lo recogido en esta norma sobre intercambio de modelos de datos. Asimismo, dicho Centro publicará y mantendrá actualizada una relación de las fuentes colaboradoras y un enlace a la aplicación de gestión del Directorio Común.\n\n",
+      "sha256": "591564fece719dcae6da0f02184afa91c0209ae692f0f54df36b9a6f00ae81eb"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2012-10050",
+    "unit": "s000012",
+    "version": "c03911dfe7479825901c13b219850ee03f03e63f89e9b03d6034543ad66080d4",
+    "unitHash": "6743e2077665c6e216be53e533060589f96a3cc44241f6a28b450b24bf54473b"
+  },
+  "documentId": "000000000d66",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

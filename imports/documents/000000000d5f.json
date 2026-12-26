@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2012-10050.pdf",
+    "bytes": 812294,
+    "sha256": "5d0229623413e9df63f1f228aaf5f754da1209ef1352044636d72e1642650272",
+    "receipt": "000000000d5a.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## I. Objeto\n\nLa Norma Técnica de Interoperabilidad de Relación de modelos de datos tiene por objeto definir las condiciones para establecer y publicar modelos de datos que tengan el carácter de comunes en la Administración y aquellos que se refieran a materias sujetas a intercambio de información con los ciudadanos y otras administraciones, así como las definiciones y codificaciones asociadas, de cara a su publicación en el Centro de Interoperabilidad Semántica.\n\n",
+      "sha256": "74ac6356e7e5161a6176c9f8344fd8e8e48c8de1423cfa2df40fe03f9de08b2b"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2012-10050",
+    "unit": "s000005",
+    "version": "c03911dfe7479825901c13b219850ee03f03e63f89e9b03d6034543ad66080d4",
+    "unitHash": "6a023207f507da175119ed2ed293b311fdedcb05d738944267fcd19cff383bb6"
+  },
+  "documentId": "000000000d5f",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

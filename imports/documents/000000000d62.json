@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2012-10050.pdf",
+    "bytes": 812294,
+    "sha256": "5d0229623413e9df63f1f228aaf5f754da1209ef1352044636d72e1642650272",
+    "receipt": "000000000d5a.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## IV. Estructura de intercambio de los modelos de datos\n\nLos modelos de datos a publicar en el Centro de Interoperabilidad Semántica (CISE) se ajustarán a la estructura de intercambio definida en el anexo I conteniendo:\n\na) Activos semánticos, en formato XSD (XML Schema Definition), clasificados según los servicios ó unidades de negocio de las diferentes administraciones.\n\nb) Guías explicativas, en formato PDF (Portable Document Format), atendiendo a lo establecido en la Norma Técnica de Interoperabilidad de Catálogo de estándares, de los diferentes servicios ó sistemas de intercambio, que incluirán:\n\ni. Descripción de los tipos y definiciones de datos que se intercambian bajo el modelo de datos de que se trate, así como una descripción funcional de las operaciones que se pueden realizar.\n\nii. Breve descripción de las condiciones de seguridad aplicables a los intercambios con dicho modelo.\n\niii. Condiciones que deben cumplir lo receptores de la información a la que aplica el modelo en cuestión.\n\niv. Ejemplos de implementación de los diferentes servicios bajo el modelo de datos que corresponda.\n\nv. De forma opcional, manuales de ayuda del servicio de intercambio y juegos de pruebas.\n\n",
+      "sha256": "b3e1ba9ad06cebc55455c705040c487aa2aa8ab1e9b3577a4ab1d2cdc6266e24"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2012-10050",
+    "unit": "s000008",
+    "version": "c03911dfe7479825901c13b219850ee03f03e63f89e9b03d6034543ad66080d4",
+    "unitHash": "adce6913d8682e366198daf312f97dabe59a0d0954cc031612298cc3f77c4041"
+  },
+  "documentId": "000000000d62",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

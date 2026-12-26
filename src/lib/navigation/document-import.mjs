@@ -1,6 +1,6 @@
 import {documentSnapshot,planDocumentTransaction,inspectCorpusImports} from './document-transaction.mjs';
 import {hashText} from '../semantic-core.mjs';
-import {maxImportDocuments,sealImportRecord,splitImportMarkdown,makeOriginal} from './document-import-format.mjs';
+import {maxBatchOriginalBytes,maxImportDocuments,sealImportRecord,splitImportMarkdown,makeOriginal} from './document-import-format.mjs';
 
 // Each position is an insertion index in the destination's current visible
 // children plus previous insertions in this batch. The final candidate is
@@ -8,7 +8,7 @@ import {maxImportDocuments,sealImportRecord,splitImportMarkdown,makeOriginal} fr
 export async function planDocumentImport(snapshot,items,{created}={}){
  const base=documentSnapshot(snapshot);
  if(!Array.isArray(items)||!items.length||items.length>maxImportDocuments)throw Error('Importación: selecciona entre 1 y '+maxImportDocuments+' documentos o ramas.');
- if(importOriginalBytes(items)>4*1024*1024)throw Error('Importación: máximo de 4 MiB de originales por lote.');
+ if(importOriginalBytes(items)>maxBatchOriginalBytes)throw Error('Importación: máximo de 8 MiB de originales por lote.');
  const aliases=new Set(),groups=new Map(),changes=[];
  const records=new Map();
  for(const item of items){
