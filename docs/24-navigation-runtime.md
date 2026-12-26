@@ -18,7 +18,7 @@ Los módulos cliente de navegación viven en `src/lib/navigation/`. La implement
 
 1. Astro valida el contenido. La integración de navegación construye el índice y el middleware publica el contexto de documento para Starlight. En compilación, el módulo virtual comparte un índice inmutable entre páginas y enlaces. En desarrollo vuelve a leer los metadatos en cada consulta.
 2. El procesamiento Markdown/MDX resuelve las citas. En el render, `MarkdownContent.astro` resuelve otra vez la URL para evitar referencias obsoletas procedentes de la caché.
-3. `astro:build:done` analiza cada HTML final una vez. Referencias, grafo y exportación comparten ese DOM. Valida destinos, genera IDs de cita, referencias salientes y entrantes, y entrega esos datos al grafo. Guarda HTML e índices y genera las exportaciones de rama.
+3. `astro:build:done` procesa los HTML finales por página, sin retener todos los DOM en memoria. Primero recoge los IDs de destino; después valida/enriquece las citas, escribe los paneles de referencias y el grafo, y genera las exportaciones. Conserva los índices y el contenido extraído de cada rama, no los árboles laterales repetidos de las páginas completas. El coste de varias lecturas/parses evita el crecimiento cuadrático de DOM simultáneos al importar legislación masiva; la validación de destinos y los formatos de salida no cambian.
 4. Los scripts del navegador gestionan el salto a los nodos plegados, el retorno de sesión y el panel de vista previa. El grafo es HTML y SVG estático con enlaces normales.
 
 ## Contratos al modificar

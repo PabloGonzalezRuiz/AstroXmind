@@ -1,6 +1,5 @@
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { parse } from 'node-html-parser';
 import { addDocumentGraphs } from './document-graph.mjs';
 import { writeBranchExports } from './branch-export.mjs';
 import { loadNavigation } from './navigation-content.mjs';
@@ -39,7 +38,6 @@ export default function navigationIntegration() {
       },
       'astro:build:done': ({ dir, logger }) => {
         // Fail if route resolution diverges from this static, single-locale project.
-        const pages = new Map();
         const files = new Map();
         for (const id of index.traversal) {
           const route = index.nodes[id].url.slice(config.base.replace(/\/$/, '').length).replace(/^\//, '');
@@ -48,11 +46,15 @@ export default function navigationIntegration() {
           if (!existsSync(new URL(output, dir))) throw new Error(`Navegación: falta la página generada para ${id}: ${output}.`);
           const file = new URL(output, dir);
           files.set(id, file);
-          pages.set(id, parse(readFileSync(file, 'utf8')));
         }
+        // Mantener sólo rutas. Cada fase lee y escribe una página a la vez;
+        // los DOM completos no crecen con el número de documentos.
+        const pages = {
+          get: id => readFileSync(files.get(id), 'utf8'),
+          set: (id, html) => writeFileSync(files.get(id), html),
+        };
         const references = validateRenderedReferences(index, pages, { annotate: true });
         addDocumentGraphs(index, references.references, pages);
-        for (const [id, page] of pages) writeFileSync(files.get(id), page.toString());
         writeFileSync(new URL('references.json', dir), JSON.stringify(references, null, 2) + '\n');
         logger.info(`Referencias resueltas y verificadas: ${references.references.length}`);
         writeFileSync(new URL('navigation.json', dir), JSON.stringify(index, null, 2) + '\n');
