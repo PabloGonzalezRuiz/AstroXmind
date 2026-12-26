@@ -1,0 +1,4214 @@
+{
+  "status": "complete-inventory-candidate",
+  "relations": [
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:21",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:22",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ssd",
+      "action": "expand",
+      "note": "M.2 es formato físico y conector; admite distintas interfaces, entre ellas SATA y PCIe/NVMe. No confundir formato y protocolo.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:37",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:39",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-command-types",
+      "action": "reuse",
+      "note": "DML manipula datos; SELECT se clasifica como DML en este examen, aunque algunas taxonomías distinguen DQL.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:38",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:38",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "DROP TABLE elimina definición y datos; DELETE elimina filas; TRUNCATE vacía tabla conservando estructura.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:39",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:37",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-trigger",
+      "action": "expand",
+      "note": "Triggers reaccionan a eventos; BEFORE/AFTER según motor. Un error puede abortar la operación desencadenante; no afirmar idéntica semántica transaccional en todos los motores.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:54",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:53",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-testing-types",
+      "action": "reuse",
+      "note": "Métrica v3: pruebas de integración verifican interacción entre componentes y subsistemas mediante interfaces internas y externas; distinguir unitarias y sistema.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:60",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:62",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-backup-321",
+      "action": "reuse",
+      "note": "Tres copias, dos medios diferentes y una externa.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:64",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:63",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-docker-lifecycle",
+      "action": "expand",
+      "note": "Docker, containerd y Podman son tecnologías de contenedores; distinguir motor, runtime y orquestación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:74",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-osi-layers",
+      "action": "expand",
+      "note": "ISO/IEC 7498-1:1994 según examen; siete capas; encaminamiento en red, MAC/LLC en enlace.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ipv4-limites",
+      "action": "reuse",
+      "note": "/26 bloques de 64: .71 pertenece a .64/26 y .133 a .128/26. Clases históricas, no CIDR moderno.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:75",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:77",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-http-status",
+      "action": "expand",
+      "note": "403 Forbidden: servidor entiende petición pero rehúsa autorizarla; 401 requiere credenciales válidas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:3",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:18",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "INSERT INTO tabla (columnas) VALUES (valores); cadenas entre comillas simples.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:13",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:8",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "CREATE TABLE nombre (columna tipo, ...); bigint y varchar(2000).",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:14",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:7",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-transactions",
+      "action": "expand",
+      "note": "Repeatable read evita lecturas sucias y no repetibles, puede permitir fantasmas según estándar; motores pueden ofrecer garantías superiores.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:20",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ipv4-capacidad",
+      "action": "reuse",
+      "note": "4094 hosts para /20; verificar máscara en supuesto original.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:14",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-vlan-8021q",
+      "action": "expand",
+      "note": "switchport access vlan 1 asigna VLAN de acceso a interfaz seleccionada.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:13",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:8",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-kubernetes-control-plane",
+      "action": "expand",
+      "note": "Service admite TCP por defecto, UDP y SCTP; separar nodo Service del control plane en revisión de granularidad.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:20",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:1",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ad-ds",
+      "action": "expand",
+      "note": "OU permite organizar objetos y vincular GPO; distinguir grupo de seguridad de OU.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:1:5",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:1:5",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-tls13",
+      "action": "expand",
+      "note": "TLS 1.2 mínimo y 1.3 recomendado según examen; guía CCN y vigencia pendientes.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:3",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art33",
+      "canonicalId": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+      "scope": "1",
+      "note": "Propiedad privada y herencia: sección segunda, no derechos de arts. 15–29. Distractores: 28.1,20.1.b,19.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:2",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:2",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art54",
+      "canonicalId": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+      "scope": null,
+      "note": "Ley orgánica regula Defensor del Pueblo; art. 53 distingue reserva de ley y garantías.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:1",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art62",
+      "canonicalId": "Constitucion1978.TituloII.Articulo062",
+      "scope": "c",
+      "note": "Art. 62.c no incluye autorización previa de Cortes en su literal; art. 92.2 sí exige autorización previa del Congreso para referéndum consultivo.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:4",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:7",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-lo3-1981-art3",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Español mayor de edad en pleno disfrute de derechos civiles y políticos.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:5",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:6",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art71",
+      "canonicalId": "Constitucion1978.TituloIII.CapituloI.Articulo071",
+      "scope": "3",
+      "note": "Sala de lo Penal del Tribunal Supremo.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:6",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:5",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art77",
+      "canonicalId": "Constitucion1978.TituloIII.CapituloI.Articulo077",
+      "scope": "1",
+      "note": "Peticiones individuales y colectivas por escrito; prohibida presentación directa por manifestaciones ciudadanas.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:7",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:4",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art159",
+      "canonicalId": "Constitucion1978.TituloIX.Articulo159",
+      "scope": "3",
+      "note": "Mandato nueve años, renovación por terceras partes cada tres.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:8",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:11",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ley50-1997-identidad",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Ley 50/1997 de 27 de noviembre, del Gobierno; identificación normativa, no duplicar art.21.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:9",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:10",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ce-art113",
+      "canonicalId": "Constitucion1978.TituloV.Articulo113",
+      "scope": "1",
+      "note": "Responsabilidad política mediante moción de censura por mayoría absoluta.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:10",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:9",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ley39-2015-art11",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Firma obligatoria para solicitudes, declaraciones responsables/comunicaciones, recursos, desistimiento y renuncia; no mera consulta de tramitación.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:11",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:8",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-clave-firma-centralizada",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Resolución 14-12-2015: acceso a firma con certificados centralizados; vigencia y cambios posteriores pendientes.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:12",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:12",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ley19-2013-art17",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Solicitud al titular del órgano o entidad que posee información; motivación no obligatoria, contacto preferentemente electrónico.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:14",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-dnie-certificados-vigencia",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Máximo cinco años según respuesta histórica; verificar norma y vigencia actual.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:14",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:13",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ley56-2007-art1",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Formatos estructurados permiten visualizar y emitir en lenguas oficiales existentes; comprobar vigencia.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:15",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-rgpd-art5-minimizacion",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Datos adecuados, pertinentes y limitados a lo necesario: art.5.1.c.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:16",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:16",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ley39-2015-art44",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Notificación infructuosa por anuncio BOE; distractores: diez días art.40.2, preferencia electrónica art.41, mayor de catorce años art.42.2.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:17",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:18",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-rd203-2021-sede-contenido",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Normativa reguladora del registro accesible desde sede; verificar art.11 y vigencia.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:18",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:17",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-eidas-nodo-saml",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Intercambio SAML 2.0 según examen; verificar documentación técnica vigente.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:19",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:20",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-flynn",
+      "action": "new",
+      "note": "SISD: una instrucción y un flujo de datos; SIMD: una instrucción sobre múltiples datos; MISD: múltiples instrucciones sobre un flujo; MIMD: múltiples instrucciones y datos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:20",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:19",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-hexadecimal",
+      "action": "new",
+      "note": "Base 16: dígitos 0–9 y A–F. ACCEDA es válido; O, S y G no lo son.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:22",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:21",
+      "answer": null,
+      "answerStatus": "annulled",
+      "unit": null,
+      "action": "annulled",
+      "note": "Conservar antecedente sin destino directo ni frecuencia.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:23",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:25",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-tree-234",
+      "action": "new",
+      "note": "Árbol B de orden 4: nodos internos con 2, 3 o 4 hijos, 1–3 claves; hojas al mismo nivel. Relación con árboles rojinegros, no equivalencia de conocimiento.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:24",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:24",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-queue",
+      "action": "new",
+      "note": "Cola FIFO: inserción al final y extracción al principio; implementación dinámica enlazada o estática circular.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:25",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:23",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-abstract-data-type",
+      "action": "new",
+      "note": "TAD especifica operaciones y propiedades independientemente de representación. En Java una clase implementa una interfaz, no al revés.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:26",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:27",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-os-kernel",
+      "action": "new",
+      "note": "Núcleo gestiona procesos, memoria, dispositivos y recursos; también puede implementar pila de red. Relación con kb-android-kernel, no sumar frecuencia a Android.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:27",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:26",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-android-ndk",
+      "action": "new",
+      "note": "NDK permite C/C++, bibliotecas nativas por ABI y comunicación JNI; permite reutilizar bibliotecas. No siempre mejora rendimiento.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:28",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:30",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-relational-foreign-key",
+      "action": "new",
+      "note": "Clave foránea referencia clave candidata única de tabla referenciada, frecuentemente primaria; puede ser autorreferente, compuesta y admitir duplicados. Respuesta b según examen.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:29",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:29",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-object-db-matisse",
+      "action": "new",
+      "note": "Matisse es el SGBD orientado a objetos identificado en examen; comprobar documentación histórica del producto.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:30",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:28",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-oql",
+      "action": "new",
+      "note": "Object Query Language de ODMG consulta objetos y colecciones; distinguir definición y manipulación.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:31",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:33",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-er-cardinality",
+      "action": "new",
+      "note": "Cardinalidad expresa participación mínima/máxima de cada entidad en relación; distinguir correspondencia 1:1, 1:N, N:M según Métrica v3.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:32",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:32",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-db-normalization",
+      "action": "new",
+      "note": "1FN valores atómicos; 2FN elimina dependencias parciales de atributos no primos respecto de claves candidatas; 3FN restringe dependencias transitivas. 3FN implica 2FN y 1FN.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:33",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:31",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-er-association",
+      "action": "new",
+      "note": "Asociación en Métrica v3 relaciona entidades de dominios normalmente independientes que se vinculan coyunturalmente; distinguir generalización.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:34",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:36",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-boolean-logic",
+      "action": "new",
+      "note": "NOT(a==c) AND(c>b) = NOT(false) AND true = true; evaluar comparaciones antes de operadores lógicos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:35",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:35",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-parameter-passing",
+      "action": "new",
+      "note": "Referencia permite entrada/salida y modificación del objeto o variable según semántica del lenguaje; por valor copia el valor. No confundir referencia pasada por valor.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:36",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:34",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-loop-termination",
+      "action": "new",
+      "note": "x comienza en 0, aumenta a 1, imprime 1 y vuelve a 0; condición x<100 permanece verdadera: bucle infinito.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:40",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:42",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-oop-generalization",
+      "action": "new",
+      "note": "Generalización: subclase hereda propiedades y comportamiento y puede añadir otros. UML: línea continua con triángulo hueco hacia superclase; asociación y agregación son distintas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:41",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:41",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-uml",
+      "action": "new",
+      "note": "UML modela estructura y comportamiento; diagramas de clases y componentes frente a secuencia, actividad y estados. Independiente de metodología y lenguaje.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:42",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:40",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-pattern-composite",
+      "action": "new",
+      "note": "Composite estructura objetos en árboles parte-todo con interfaz común para hojas y compuestos. Decorator añade responsabilidades dinámicamente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:43",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:45",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-dotnet-maui",
+      "action": "new",
+      "note": ".NET MAUI permite aplicaciones nativas móviles y de escritorio multiplataforma con C# y XAML; no se limita a Android.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:44",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:44",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-aspnet-razor",
+      "action": "new",
+      "note": "Razor es sintaxis de plantillas que combina HTML y C# para vistas dinámicas; @ introduce expresiones o código C# desde marcado, no al revés como indica distractor.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:45",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:43",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-jakarta-persistence",
+      "action": "new",
+      "note": "Jakarta Persistence mapea entidades a tablas y normalmente instancias a filas; JPQL consulta entidades, admite relaciones uno a muchos y requiere implementación proveedora.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:46",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:47",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-distributed-scalability",
+      "action": "new",
+      "note": "Escalabilidad horizontal añade máquinas; vertical aumenta recursos de una máquina. Distribución requiere comunicación y coordinación entre nodos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:47",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:46",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-rest-stateless",
+      "action": "new",
+      "note": "REST exige peticiones autocontenidas sin conservar estado de sesión del cliente en servidor entre peticiones; no prohíbe persistir recursos. Relacionado con Spring REST, no misma unidad.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:48",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:49",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-html-structure",
+      "action": "expand",
+      "note": "XHTML 1.0 exige head explícito y sintaxis XML bien formada; HTML permite omitir ciertas etiquetas en condiciones definidas. Distinguir versiones.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:49",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:48",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-html-mouse-events",
+      "action": "new",
+      "note": "mouseover se dispara al entrar puntero en elemento o descendiente y propaga; mouseout al salir; mousedown al pulsar; click tras activación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:50",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:52",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-rd1112-art12",
+      "action": "new",
+      "note": "RD 1112/2018: solicitudes de información accesible y quejas, respuesta en veinte días hábiles según examen; artículo y vigencia pendientes de cotejo BOE.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:51",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:51",
+      "answer": null,
+      "answerStatus": "annulled",
+      "unit": null,
+      "action": "annulled",
+      "note": "Diseño universal: conservar antecedente, sin frecuencia ni destino directo.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:52",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:50",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-atag",
+      "action": "new",
+      "note": "ATAG del W3C: accesibilidad de herramientas de autor y apoyo a creación de contenido accesible. Distinguir WCAG, UAAG y WAI-ARIA.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:53",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:54",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-version-control-tools",
+      "action": "new",
+      "note": "GitHub y GitLab alojan repositorios y colaboración sobre Git; Apache Subversion es VCS centralizado. Selenium y Cucumber son herramientas de pruebas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:55",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:56",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-os-threads",
+      "action": "new",
+      "note": "Hilos: flujos de ejecución dentro de un proceso; comparten recursos y tienen pila y contexto propios.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:56",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:55",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-windows-sfc",
+      "action": "new",
+      "note": "sfc /scannow verifica archivos protegidos de Windows y repara los dañados cuando es posible.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:57",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:59",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ethernet-jumbo",
+      "action": "new",
+      "note": "Carga útil típica de jumbo frame: 9000 bytes; tamaño configurable, no universal.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:58",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:58",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-arp",
+      "action": "new",
+      "note": "ARP resuelve IPv4 a dirección de enlace en la red local; IPv6 usa Neighbor Discovery.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:59",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:57",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-network-star",
+      "action": "new",
+      "note": "Topología estrella: nodos conectados a un dispositivo central.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:61",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-storage-san-nas",
+      "action": "new",
+      "note": "NAS comparte archivos; SAN proporciona normalmente almacenamiento por bloques.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:60",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-backup-321",
+      "action": "expand",
+      "note": "Backups pueden almacenarse en medios y ubicaciones distintos; snapshot no equivale necesariamente a copia independiente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:63",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:64",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-mail-imap-pop",
+      "action": "new",
+      "note": "IMAP permite consultar y sincronizar mensajes en servidor; POP3 orientado a descarga. IMAP también transfiere datos al cliente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:65",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:66",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-poe",
+      "action": "new",
+      "note": "PoE transmite datos y alimentación; IEEE 802.3bt es posterior a 802.3at. Pasivo no sigue negociación IEEE.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:66",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:65",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ieee-80211",
+      "action": "new",
+      "note": "IEEE 802.11 define redes locales inalámbricas WLAN.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:67",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:69",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ccn-lucia",
+      "action": "new",
+      "note": "LUCIA: ticketing de incidentes de seguridad en ámbito ENS según examen; vigencia pendiente.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:68",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:68",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-signature-cades",
+      "action": "new",
+      "note": "CAdES usa CMS binario; adecuado para archivos grandes, incluso firma con contenido encapsulado. Distinguir XAdES y PAdES.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:69",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:67",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-network-attack-types",
+      "action": "new",
+      "note": "Escaneo de puertos identifica servicios; sniffing captura tráfico, spoofing suplanta origen, DDoS usa múltiples fuentes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:70",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:71",
+      "answer": null,
+      "answerStatus": "annulled",
+      "unit": null,
+      "action": "annulled",
+      "note": "Cable Ethernet: antecedente sin frecuencia.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:71",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:70",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-lpwan",
+      "action": "new",
+      "note": "LoRaWAN, Sigfox y NB-IoT son LPWAN; BLE no se clasifica como LPWAN.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:73",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:73",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-tcpip-layers",
+      "action": "new",
+      "note": "ICMP pertenece a capa Internet; TCP/UDP transporte, Telnet aplicación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:76",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:76",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ietf",
+      "action": "new",
+      "note": "IETF desarrolla estándares técnicos de Internet; distinguir IANA, ICANN e IGF.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:77",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:75",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ftp-transfer",
+      "action": "new",
+      "note": "FTP ASCII para texto plano con conversiones de representación; binario preserva bytes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:78",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:80",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-social-engineering",
+      "action": "new",
+      "note": "Vishing por voz, smishing por SMS, whaling dirigido a altos cargos; pharming redirige a sitios falsos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:79",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:79",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-honeypot",
+      "action": "new",
+      "note": "Honeypot: señuelo para observar actividad atacante; distinguir IDS, IPS y SIEM.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:80",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:78",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ccn-emma",
+      "action": "new",
+      "note": "EMMA: visibilidad y control de red según examen; comprobar catálogo CCN vigente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:1",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:1",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-display-resolution",
+      "action": "new",
+      "note": "WQHD 2560×1440; 8K UHD 7680×4320; Full HD 1920×1080.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:2",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:2",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-lcd-panels",
+      "action": "new",
+      "note": "IPS In-Plane Switching; otros paneles TN y VA.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:3",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-rstp",
+      "action": "new",
+      "note": "RSTP IEEE 802.1w, posteriormente integrado en 802.1D y 802.1Q; convergencia rápida.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:4",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:4",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-css-units",
+      "action": "new",
+      "note": "Q unidad absoluta de cuarto de milímetro; vw, ex, ch relativas.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:5",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:5",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-swiftui",
+      "action": "new",
+      "note": "SwiftUI framework declarativo multiplataforma Apple; Xcode no exclusivo iOS.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:1",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:20",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-html-input-constraints",
+      "action": "new",
+      "note": "maxlength limita longitud de entrada email; size visual, max numérico/fecha. Validar también servidor.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:2",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:19",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-jakarta-persistence",
+      "action": "expand",
+      "note": "Hibernate proveedor ORM Java/JPA; Entity Framework ORM .NET.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:4",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:17",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-er-cardinality",
+      "action": "reuse",
+      "note": "Una solicitud puede tener N adjuntos; relación 1:N según supuesto; diagrama original pendiente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:5",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:16",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-accessibility-testing",
+      "action": "new",
+      "note": "QualWeb automatiza comprobaciones de accesibilidad; no sustituye evaluación humana.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:6",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:15",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-server-side-rendering",
+      "action": "new",
+      "note": "SSR genera HTML en servidor; AJAX, SSE y WebSocket son mecanismos de comunicación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:7",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:14",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-uml",
+      "action": "expand",
+      "note": "Diagrama de secuencia representa interacciones ordenadas temporalmente entre participantes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:8",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:13",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-apache-cxf",
+      "action": "new",
+      "note": "Apache CXF permite clientes y servicios web SOAP/REST; Flink procesamiento, Xalan XSLT, Xerces XML.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:9",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:12",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-jaxb",
+      "action": "new",
+      "note": "JAXB/Jakarta XML Binding mapea XML y objetos Java; JPA persistencia, JAX-RS REST.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:10",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:11",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-code-quality-tools",
+      "action": "new",
+      "note": "SonarQube, linters y PMD analizan código; Mercurial control de versiones.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:11",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:10",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-java-datetime",
+      "action": "new",
+      "note": "LocalDateTime fecha y hora sin zona; LocalDate fecha, LocalTime hora, OffsetTime hora con desplazamiento.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:12",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:9",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-wsdl",
+      "action": "expand",
+      "note": "WSDL, RAML y OpenAPI describen servicios; REST es estilo arquitectónico, no formato de documentación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:15",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:6",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ws-security",
+      "action": "new",
+      "note": "WS-Security incorpora firmas y otros mecanismos de seguridad en mensajes SOAP.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:16",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:5",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-dotnet-nuget",
+      "action": "new",
+      "note": "dotnet add package iText según CLI del examen; sintaxis moderna puede variar.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:17",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:4",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-db-denormalization",
+      "action": "new",
+      "note": "Redundancia controlada reduce accesos a costa de espacio y mantenimiento de consistencia; Métrica v3.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:18",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:3",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-scrum-retrospective",
+      "action": "new",
+      "note": "Sprint Retrospective planifica mejoras de calidad y efectividad; distinguir Review, Planning y Daily.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:19",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:2",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-soa",
+      "action": "new",
+      "note": "Modelo clásico SOA: servicio, proveedor, consumidor y registro; registro no obligatorio en toda arquitectura.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:20",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:1",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-csharp-nullable",
+      "action": "new",
+      "note": "int? equivale a Nullable<int>, admite entero o null.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:1:1",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:1",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-css-specificity",
+      "action": "new",
+      "note": "input:required especificidad 0-1-1: pseudoclase y selector de tipo.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:1:2",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:2",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-aria-live",
+      "action": "new",
+      "note": "aria-live anuncia cambios dinámicos; polite o assertive según urgencia.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:1:3",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:3",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-subqueries-like",
+      "action": "new",
+      "note": "NOT LIKE '%.pdf' y subconsultas por solicitud e interesado; igualdad escalar requiere como máximo una fila, considerar IN/EXISTS si múltiples.",
+      "reserve": true,
+      "match": "contextual-verified",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:1:4",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:4",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-cors",
+      "action": "new",
+      "note": "CORS controla acceso desde scripts de otros orígenes mediante cabeceras; no sustituye autenticación ni bloquea todas las peticiones.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:1:5",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:5",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-repository-readme",
+      "action": "new",
+      "note": "README.md explica propósito y arranque; CODEOWNERS responsables, LICENSE licencia, CITATION citación.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:2",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:19",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-linux-fsck",
+      "action": "new",
+      "note": "fsck -y /dev/sda8 acepta reparaciones automáticamente; verificar tipo de sistema de archivos y desmontar antes; XFS requiere herramientas propias.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:3",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:18",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-https-redirect",
+      "action": "new",
+      "note": "Redirección HTTP a HTTPS en puerto 80 según recomendación histórica CCN; HSTS complementario.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:4",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:17",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-social-engineering",
+      "action": "expand",
+      "note": "Tailgating/piggybacking: acceso físico no autorizado siguiendo a persona autorizada.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:5",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:16",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-network-gateway",
+      "action": "new",
+      "note": "Pasarela interconecta redes heterogéneas; adaptación concreta depende de interfaces y protocolos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:6",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:15",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-tcpip-layers",
+      "action": "expand",
+      "note": "DNS soporte y FTP usuario según taxonomía del examen; ambos capa aplicación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:8",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:13",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-security-dimensions",
+      "action": "new",
+      "note": "Corrupción afecta integridad; inaccesibilidad afecta disponibilidad.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:9",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:12",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-ethernet-link-speed",
+      "action": "new",
+      "note": "LED naranja puede indicar velocidad inferior según fabricante; no es código universal.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:10",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:11",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-linux-uname",
+      "action": "new",
+      "note": "uname -r muestra release del kernel; uname -o sistema operativo.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:11",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:10",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sftp-ftps",
+      "action": "new",
+      "note": "SFTP sobre SSH, FTPS sobre TLS; ambos admiten distintos mecanismos de autenticación. La opción d también es técnicamente discutible: FTP tiene comandos de directorio y atributos; conservar respuesta del banco y marcar revisión.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:12",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:9",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-apt",
+      "action": "new",
+      "note": "APT amenaza persistente avanzada, selectiva y sostenida; definición histórica CCN y herramienta CLAUDIA pendientes de fuente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:14",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:7",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-mdm-enrollment",
+      "action": "new",
+      "note": "Enrolamiento registra dispositivo en MDM y lo asocia a usuario o política según modalidad.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:15",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:6",
+      "answer": null,
+      "answerStatus": "annulled",
+      "unit": null,
+      "action": "annulled",
+      "note": "Climatización CPD: antecedente sin frecuencia.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:16",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:5",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-hash-integrity",
+      "action": "new",
+      "note": "Comparar hash con referencia confiable verifica integridad; no garantiza autenticidad si referencia manipulada.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:17",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:4",
+      "answer": "b",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sip-nat",
+      "action": "new",
+      "note": "NAT puede interferir con señalización SIP y medios RTP; no es diagnóstico único.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:18",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:3",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-mail-imap-pop",
+      "action": "expand",
+      "note": "IMAP sincroniza carpetas y estado; POP3 no replica organización de carpetas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:0:19",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:2",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-mysql-accounts",
+      "action": "new",
+      "note": "SELECT user,host FROM mysql.user enumera cuentas y hosts permitidos, no sesiones activas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:1:1",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:1:1",
+      "answer": "d",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-postfix-helo",
+      "action": "new",
+      "note": "Respuesta histórica d; parámetro real cliente smtp_helo_name en main.cf, no $helo_name; servidor smtpd_banner distinto. Revisar fuente antes de estudiar como literal.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:1:2",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:1:2",
+      "answer": "c",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-wpa3-enterprise",
+      "action": "new",
+      "note": "WPA3-Enterprise usa 802.1X/EAP, normalmente RADIUS; EAP-TLS según configuración.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:1:3",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:1:3",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "CREATE TABLE con PRIMARY KEY AUTO_INCREMENT en MySQL y columnas VARCHAR.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto ii:1:4",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto ii:1:4",
+      "answer": "a",
+      "answerStatus": "definitive-in-bank",
+      "unit": "kb-nagios-validation",
+      "action": "new",
+      "note": "nagios -v /usr/local/nagios/etc/nagios.cfg verifica configuración; guion ASCII.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked"
+    }
+  ],
+  "route": {
+    "id": "exam-2024",
+    "status": "candidate",
+    "units": [
+      "kb-ssd",
+      "kb-sql-command-types",
+      "kb-sql-trigger",
+      "kb-testing-types",
+      "kb-backup-321",
+      "kb-docker-lifecycle",
+      "kb-osi-layers",
+      "kb-ipv4-limites",
+      "kb-http-status",
+      "kb-sql-transactions",
+      "kb-ipv4-capacidad",
+      "kb-vlan-8021q",
+      "kb-kubernetes-control-plane",
+      "kb-ad-ds",
+      "kb-tls13",
+      "kb-ce-art33",
+      "kb-ce-art54",
+      "kb-ce-art62",
+      "kb-lo3-1981-art3",
+      "kb-ce-art71",
+      "kb-ce-art77",
+      "kb-ce-art159",
+      "kb-ley50-1997-identidad",
+      "kb-ce-art113",
+      "kb-ley39-2015-art11",
+      "kb-clave-firma-centralizada",
+      "kb-ley19-2013-art17",
+      "kb-dnie-certificados-vigencia",
+      "kb-ley56-2007-art1",
+      "kb-rgpd-art5-minimizacion",
+      "kb-ley39-2015-art44",
+      "kb-rd203-2021-sede-contenido",
+      "kb-eidas-nodo-saml",
+      "kb-flynn",
+      "kb-hexadecimal",
+      "kb-tree-234",
+      "kb-queue",
+      "kb-abstract-data-type",
+      "kb-os-kernel",
+      "kb-android-ndk",
+      "kb-relational-foreign-key",
+      "kb-object-db-matisse",
+      "kb-oql",
+      "kb-er-cardinality",
+      "kb-db-normalization",
+      "kb-er-association",
+      "kb-boolean-logic",
+      "kb-parameter-passing",
+      "kb-loop-termination",
+      "kb-oop-generalization",
+      "kb-uml",
+      "kb-pattern-composite",
+      "kb-dotnet-maui",
+      "kb-aspnet-razor",
+      "kb-jakarta-persistence",
+      "kb-distributed-scalability",
+      "kb-rest-stateless",
+      "kb-html-structure",
+      "kb-html-mouse-events",
+      "kb-rd1112-art12",
+      "kb-atag",
+      "kb-version-control-tools",
+      "kb-os-threads",
+      "kb-windows-sfc",
+      "kb-ethernet-jumbo",
+      "kb-arp",
+      "kb-network-star",
+      "kb-storage-san-nas",
+      "kb-mail-imap-pop",
+      "kb-poe",
+      "kb-ieee-80211",
+      "kb-ccn-lucia",
+      "kb-signature-cades",
+      "kb-network-attack-types",
+      "kb-lpwan",
+      "kb-tcpip-layers",
+      "kb-ietf",
+      "kb-ftp-transfer",
+      "kb-social-engineering",
+      "kb-honeypot",
+      "kb-ccn-emma",
+      "kb-display-resolution",
+      "kb-lcd-panels",
+      "kb-rstp",
+      "kb-css-units",
+      "kb-swiftui",
+      "kb-html-input-constraints",
+      "kb-accessibility-testing",
+      "kb-server-side-rendering",
+      "kb-apache-cxf",
+      "kb-jaxb",
+      "kb-code-quality-tools",
+      "kb-java-datetime",
+      "kb-wsdl",
+      "kb-ws-security",
+      "kb-dotnet-nuget",
+      "kb-db-denormalization",
+      "kb-scrum-retrospective",
+      "kb-soa",
+      "kb-csharp-nullable",
+      "kb-css-specificity",
+      "kb-aria-live",
+      "kb-sql-subqueries-like",
+      "kb-cors",
+      "kb-repository-readme",
+      "kb-linux-fsck",
+      "kb-https-redirect",
+      "kb-network-gateway",
+      "kb-security-dimensions",
+      "kb-ethernet-link-speed",
+      "kb-linux-uname",
+      "kb-sftp-ftps",
+      "kb-apt",
+      "kb-mdm-enrollment",
+      "kb-hash-integrity",
+      "kb-sip-nat",
+      "kb-mysql-accounts",
+      "kb-postfix-helo",
+      "kb-wpa3-enterprise",
+      "kb-nagios-validation"
+    ]
+  },
+  "frequency2024": [
+    {
+      "unit": "kb-ssd",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "ordinary": 4,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-testing-types",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-backup-321",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-osi-layers",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-http-status",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ipv4-capacidad",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-vlan-8021q",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-kubernetes-control-plane",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ad-ds",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-tls13",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-ce-art33",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art54",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art62",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-lo3-1981-art3",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art71",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art77",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art159",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ley50-1997-identidad",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ce-art113",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art11",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-clave-firma-centralizada",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ley19-2013-art17",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-dnie-certificados-vigencia",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ley56-2007-art1",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-rgpd-art5-minimizacion",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art44",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-rd203-2021-sede-contenido",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-eidas-nodo-saml",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-flynn",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-hexadecimal",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-tree-234",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-queue",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-abstract-data-type",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-os-kernel",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-android-ndk",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-relational-foreign-key",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-object-db-matisse",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-oql",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-er-cardinality",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-db-normalization",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-er-association",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-boolean-logic",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-parameter-passing",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-loop-termination",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-oop-generalization",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-uml",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-pattern-composite",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-dotnet-maui",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-aspnet-razor",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-jakarta-persistence",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-distributed-scalability",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-rest-stateless",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-html-structure",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-html-mouse-events",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-rd1112-art12",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-atag",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-version-control-tools",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-os-threads",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-windows-sfc",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ethernet-jumbo",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-arp",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-network-star",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-storage-san-nas",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-mail-imap-pop",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-poe",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ieee-80211",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ccn-lucia",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-signature-cades",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-network-attack-types",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-lpwan",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-tcpip-layers",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ietf",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ftp-transfer",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-social-engineering",
+      "ordinary": 2,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-honeypot",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ccn-emma",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-display-resolution",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-lcd-panels",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-rstp",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-css-units",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-swiftui",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-html-input-constraints",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-accessibility-testing",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-server-side-rendering",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-apache-cxf",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-jaxb",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-code-quality-tools",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-java-datetime",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-wsdl",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ws-security",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-dotnet-nuget",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-db-denormalization",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-scrum-retrospective",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-soa",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-csharp-nullable",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-css-specificity",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-aria-live",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-sql-subqueries-like",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-cors",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-repository-readme",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-linux-fsck",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-https-redirect",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-network-gateway",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-security-dimensions",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-ethernet-link-speed",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-linux-uname",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-sftp-ftps",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-apt",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-mdm-enrollment",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-hash-integrity",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-sip-nat",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-mysql-accounts",
+      "ordinary": 1,
+      "reserve": 0
+    },
+    {
+      "unit": "kb-postfix-helo",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-wpa3-enterprise",
+      "ordinary": 0,
+      "reserve": 1
+    },
+    {
+      "unit": "kb-nagios-validation",
+      "ordinary": 0,
+      "reserve": 1
+    }
+  ],
+  "baseline": "canonical-03.json",
+  "limitations": "Previous batches retained without independent bank recheck. Official templates, primary sources, case context, reserve activation, granularity and canonical IDs pending. Postfix HELO and SFTP/FTPS technical caveats. No production.",
+  "fundamental": {
+    "status": "candidate",
+    "units": [
+      "kb-ce-art57",
+      "kb-ce-art9",
+      "kb-ce-art78",
+      "kb-ce-art66",
+      "kb-gobierno-art21",
+      "kb-ce-art99",
+      "kb-ods1",
+      "kb-trebep-art78",
+      "kb-transparencia-art36",
+      "kb-lo1-2004-art4",
+      "kb-discapacidad-art4",
+      "kb-dnie-zonas",
+      "kb-eidas-anexo3",
+      "kb-ley6-2020-art8",
+      "kb-lo3-2018-art96",
+      "kb-lo3-2018-art79",
+      "kb-eni-da1",
+      "kb-ens-compromiso",
+      "kb-ens-art13",
+      "kb-rd209-2003-art18",
+      "kb-pid-services",
+      "kb-rd203-2021-art2",
+      "kb-cpu-cache",
+      "kb-system-bus",
+      "kb-ssd",
+      "kb-hdmi-bandwidth",
+      "kb-raid-levels",
+      "kb-ipp",
+      "kb-csv",
+      "kb-json-types",
+      "kb-android-kernel",
+      "kb-ios-sandbox",
+      "kb-nosql-types",
+      "kb-object-collections",
+      "kb-object-identity",
+      "kb-kimball-outrigger",
+      "kb-relational-degree",
+      "kb-er-attributes",
+      "kb-js-conditional",
+      "kb-red-black-tree",
+      "kb-sql-command-types",
+      "kb-sql-transactions",
+      "kb-sql-trigger",
+      "kb-pattern-observer",
+      "kb-oop-overriding",
+      "kb-java-jit",
+      "kb-dotnet-runtime",
+      "kb-dotnet-assemblies",
+      "kb-wsdl",
+      "kb-http-methods",
+      "kb-html-structure",
+      "kb-xml-wellformed",
+      "kb-rd1112-art3",
+      "kb-mfa",
+      "kb-testing-tools",
+      "kb-pull-request",
+      "kb-testing-types",
+      "kb-filesystem-interoperability",
+      "kb-linux-tail",
+      "kb-linux-cron",
+      "kb-hypervisor-types",
+      "kb-backup-321",
+      "kb-docker-lifecycle",
+      "kb-kubernetes-control-plane",
+      "kb-ad-ds",
+      "kb-switch-port-security",
+      "kb-vulnerability-nvd",
+      "kb-password-strength",
+      "kb-cpd-tia942",
+      "kb-osi-layers",
+      "kb-network-switching",
+      "kb-ipv4-cidr",
+      "kb-ipv6-hop",
+      "kb-tls13",
+      "kb-http-status",
+      "kb-pharming",
+      "kb-dmz",
+      "kb-bus-termination",
+      "kb-vlan-8021q",
+      "kb-espana-digital-cuantica",
+      "kb-key-exchange-strength",
+      "kb-ley4-2023-art79",
+      "kb-sort-radix",
+      "kb-ble-extended-advertising",
+      "kb-sql-unique",
+      "kb-sql-join",
+      "kb-sql-group",
+      "kb-spring-rest",
+      "kb-java-junit-exceptions",
+      "kb-java-comparison",
+      "kb-maven-spring-run",
+      "kb-dotnet-trace",
+      "kb-csharp-async",
+      "kb-xml-attributes",
+      "kb-js-fetch",
+      "kb-python-tensorflow",
+      "kb-js-dom",
+      "kb-html-semantics",
+      "kb-aria-menu",
+      "kb-git-fetch",
+      "kb-web-xss",
+      "kb-github-workflows",
+      "kb-tomcat-lifecycle",
+      "kb-git-data-model",
+      "kb-algorithm-greedy",
+      "kb-oracle-create-user",
+      "kb-ipv4-limites",
+      "kb-ipv4-capacidad",
+      "kb-dhcp-relay",
+      "kb-linux-routing",
+      "kb-systemd-services",
+      "kb-firewalld-zones",
+      "kb-linux-tcp-diagnostics",
+      "kb-linux-tar",
+      "kb-linux-audit",
+      "kb-mail-ports",
+      "kb-powershell-copy",
+      "kb-linux-rp-filter",
+      "kb-windows-firewall",
+      "kb-lvm-xfs",
+      "kb-ce-art33",
+      "kb-ce-art54",
+      "kb-ce-art62",
+      "kb-lo3-1981-art3",
+      "kb-ce-art71",
+      "kb-ce-art77",
+      "kb-ce-art159",
+      "kb-ley50-1997-identidad",
+      "kb-ce-art113",
+      "kb-ley39-2015-art11",
+      "kb-clave-firma-centralizada",
+      "kb-ley19-2013-art17",
+      "kb-dnie-certificados-vigencia",
+      "kb-ley56-2007-art1",
+      "kb-rgpd-art5-minimizacion",
+      "kb-ley39-2015-art44",
+      "kb-rd203-2021-sede-contenido",
+      "kb-eidas-nodo-saml",
+      "kb-flynn",
+      "kb-hexadecimal",
+      "kb-tree-234",
+      "kb-queue",
+      "kb-abstract-data-type",
+      "kb-os-kernel",
+      "kb-android-ndk",
+      "kb-relational-foreign-key",
+      "kb-object-db-matisse",
+      "kb-oql",
+      "kb-er-cardinality",
+      "kb-db-normalization",
+      "kb-er-association",
+      "kb-boolean-logic",
+      "kb-parameter-passing",
+      "kb-loop-termination",
+      "kb-oop-generalization",
+      "kb-uml",
+      "kb-pattern-composite",
+      "kb-dotnet-maui",
+      "kb-aspnet-razor",
+      "kb-jakarta-persistence",
+      "kb-distributed-scalability",
+      "kb-rest-stateless",
+      "kb-html-mouse-events",
+      "kb-rd1112-art12",
+      "kb-atag",
+      "kb-version-control-tools",
+      "kb-os-threads",
+      "kb-windows-sfc",
+      "kb-ethernet-jumbo",
+      "kb-arp",
+      "kb-network-star",
+      "kb-storage-san-nas",
+      "kb-mail-imap-pop",
+      "kb-poe",
+      "kb-ieee-80211",
+      "kb-ccn-lucia",
+      "kb-signature-cades",
+      "kb-network-attack-types",
+      "kb-lpwan",
+      "kb-tcpip-layers",
+      "kb-ietf",
+      "kb-ftp-transfer",
+      "kb-social-engineering",
+      "kb-honeypot",
+      "kb-ccn-emma",
+      "kb-display-resolution",
+      "kb-lcd-panels",
+      "kb-rstp",
+      "kb-css-units",
+      "kb-swiftui",
+      "kb-html-input-constraints",
+      "kb-accessibility-testing",
+      "kb-server-side-rendering",
+      "kb-apache-cxf",
+      "kb-jaxb",
+      "kb-code-quality-tools",
+      "kb-java-datetime",
+      "kb-ws-security",
+      "kb-dotnet-nuget",
+      "kb-db-denormalization",
+      "kb-scrum-retrospective",
+      "kb-soa",
+      "kb-csharp-nullable",
+      "kb-css-specificity",
+      "kb-aria-live",
+      "kb-sql-subqueries-like",
+      "kb-cors",
+      "kb-repository-readme",
+      "kb-linux-fsck",
+      "kb-https-redirect",
+      "kb-network-gateway",
+      "kb-security-dimensions",
+      "kb-ethernet-link-speed",
+      "kb-linux-uname",
+      "kb-sftp-ftps",
+      "kb-apt",
+      "kb-mdm-enrollment",
+      "kb-hash-integrity",
+      "kb-sip-nat",
+      "kb-mysql-accounts",
+      "kb-postfix-helo",
+      "kb-wpa3-enterprise",
+      "kb-nagios-validation"
+    ]
+  },
+  "historicalFrequency": [
+    {
+      "unit": "kb-ce-art57",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art9",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art78",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art66",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art99",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ods1",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-trebep-art78",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-transparencia-art36",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lo1-2004-art4",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-discapacidad-art4",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dnie-zonas",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-eidas-anexo3",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley6-2020-art8",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lo3-2018-art96",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lo3-2018-art79",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-eni-da1",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ens-compromiso",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ens-art13",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rd209-2003-art18",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-pid-services",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rd203-2021-art2",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-cpu-cache",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-system-bus",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ssd",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-hdmi-bandwidth",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-raid-levels",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ipp",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-csv",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-json-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-android-kernel",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ios-sandbox",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-nosql-types",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-object-collections",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-object-identity",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-kimball-outrigger",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-relational-degree",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-er-attributes",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-js-conditional",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-red-black-tree",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 4,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-pattern-observer",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-oop-overriding",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-java-jit",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dotnet-runtime",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dotnet-assemblies",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-wsdl",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-http-methods",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-html-structure",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-xml-wellformed",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rd1112-art3",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-mfa",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-testing-tools",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-pull-request",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-testing-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-filesystem-interoperability",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-tail",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-cron",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-hypervisor-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-backup-321",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "ordinary2026": 4,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-kubernetes-control-plane",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ad-ds",
+      "ordinary2026": 3,
+      "reserve2026": 1,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-switch-port-security",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-vulnerability-nvd",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-password-strength",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-cpd-tia942",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-osi-layers",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-network-switching",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ipv4-cidr",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ipv6-hop",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-tls13",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-http-status",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-pharming",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dmz",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-bus-termination",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-vlan-8021q",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-espana-digital-cuantica",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-key-exchange-strength",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley4-2023-art79",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sort-radix",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ble-extended-advertising",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sql-unique",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sql-join",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sql-group",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-spring-rest",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-java-junit-exceptions",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-java-comparison",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-maven-spring-run",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dotnet-trace",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-csharp-async",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-xml-attributes",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-js-fetch",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-python-tensorflow",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-js-dom",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-html-semantics",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-aria-menu",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-git-fetch",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-web-xss",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-github-workflows",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-tomcat-lifecycle",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-git-data-model",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-algorithm-greedy",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-oracle-create-user",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ipv4-capacidad",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dhcp-relay",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-routing",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-systemd-services",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "ordinary2026": 1,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-tar",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-audit",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-mail-ports",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-powershell-copy",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-rp-filter",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-windows-firewall",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lvm-xfs",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art33",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art54",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art62",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lo3-1981-art3",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art71",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art77",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art159",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley50-1997-identidad",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ce-art113",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art11",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-clave-firma-centralizada",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley19-2013-art17",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dnie-certificados-vigencia",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley56-2007-art1",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rgpd-art5-minimizacion",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art44",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rd203-2021-sede-contenido",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-eidas-nodo-saml",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-flynn",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-hexadecimal",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-tree-234",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-queue",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-abstract-data-type",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-os-kernel",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-android-ndk",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-relational-foreign-key",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-object-db-matisse",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-oql",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-er-cardinality",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-db-normalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-er-association",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-boolean-logic",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-parameter-passing",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-loop-termination",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-oop-generalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-uml",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-pattern-composite",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dotnet-maui",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-aspnet-razor",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-jakarta-persistence",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-distributed-scalability",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rest-stateless",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-html-mouse-events",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-rd1112-art12",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-atag",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-version-control-tools",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-os-threads",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-windows-sfc",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ethernet-jumbo",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-arp",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-network-star",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-storage-san-nas",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-mail-imap-pop",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-poe",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ieee-80211",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ccn-lucia",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-signature-cades",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-network-attack-types",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-lpwan",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-tcpip-layers",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ietf",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ftp-transfer",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-social-engineering",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-honeypot",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ccn-emma",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-display-resolution",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-lcd-panels",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-rstp",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-css-units",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-swiftui",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-html-input-constraints",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-accessibility-testing",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-server-side-rendering",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-apache-cxf",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-jaxb",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-code-quality-tools",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-java-datetime",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ws-security",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-dotnet-nuget",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-db-denormalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-scrum-retrospective",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-soa",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-csharp-nullable",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-css-specificity",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-aria-live",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-sql-subqueries-like",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-cors",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-repository-readme",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-linux-fsck",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-https-redirect",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-network-gateway",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-security-dimensions",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-ethernet-link-speed",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-linux-uname",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sftp-ftps",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-apt",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-mdm-enrollment",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-hash-integrity",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-sip-nat",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-mysql-accounts",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0
+    },
+    {
+      "unit": "kb-postfix-helo",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-wpa3-enterprise",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    },
+    {
+      "unit": "kb-nagios-validation",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1
+    }
+  ],
+  "audit": {
+    "relations": 135,
+    "valid": 131,
+    "units": 120,
+    "fundamental": 223,
+    "ordinary": 116,
+    "reserve": 15,
+    "uniqueA": 135,
+    "uniqueB": 135,
+    "replaced": 5,
+    "newUnits": 15,
+    "missingA": [],
+    "missingB": []
+  },
+  "audit2024": {
+    "changes": [],
+    "bankUniqueUIDs": 270,
+    "exactPairs": 130,
+    "contextualPairs": 5,
+    "uidPersistence": "pending automated transfer of per-occurrence UID",
+    "granularityReview": [
+      "kb-backup-321: distinguish rule from general backups and snapshots",
+      "kb-kubernetes-control-plane: Service protocols separate child",
+      "kb-sql-command-types: distinguish commands at fragment level"
+    ],
+    "next2023": {
+      "occurrences": 135,
+      "status": "provisional-in-bank",
+      "modelCount": 1
+    },
+    "limitations": "Compared compact Python-derived A answers and pair mapping to manifest in JS; contextual mappings retained; per-row B answer and UID persistence not independently automated in this comparison. No official PDFs or semantic certification."
+  }
+}
