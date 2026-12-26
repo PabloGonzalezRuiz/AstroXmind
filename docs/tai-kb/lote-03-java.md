@@ -47,3 +47,14 @@ Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de 
 | kb-maven-spring-run | 1 | 0 | 2 | 1 | 0 |
 
 Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
+
+## CERT-04A — Cotejo de identidad (prevalece sobre pendientes anteriores)
+T=teoría, I/II=supuesto; A/B números ordinarios. IDs de tablas anteriores confirmados. UID originales y respuesta A provisional; B sin respuesta en banco.
+
+| Pareja | UID A | UID B | A provisional |
+|---|---|---|---|
+| I4/5 | q-932ffc0289c74aeae9eb32c35811f628d01a7c092e30d1f638494c721fd9c4c6 | q-af0367585cbb59221c95d4227db2420bb733db2fdb967aaea5d56c21ca80e4c4 | a |
+| I5/4 | q-9ba275ddce04dd22053bd8c95666865aa3db30ba4331722284c935eda1cd885a | q-5cf741a5052946a67ea883bdee91bd62058c983f978ea25bd9f38daa4da04102 | b |
+| I6/6 | q-7559b607abacf7ee9c1df39a0d6da7072419f15cd0449a11522c5d205d3499a5 | q-f9aaa91607ffc1e19341ff52ef185b7e7b446bb44cd4752c42666fb1449c9956 | a |
+| I7/7 | q-622a0a0ec50416ca74de95813f077ae079a307f3959a45dc0d46defaccf30119 | q-a740edbb64d14c69f34f857b2b0c08748138a00aedfedb1ba9b214fb99ad3de8 | c |
+Todas las parejas coinciden por duplicate_group.
