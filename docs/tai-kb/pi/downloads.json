@@ -1,0 +1,142 @@
+[
+  {
+    "year": "2026",
+    "label": "Cuestionario A",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20TAI-P-ModeloA.pdf",
+    "file": "2026-cuestionario-a.pdf",
+    "http": "200",
+    "bytes": 273820,
+    "sha256": "962c989a5f81a83375bd2e52afbdd3bb94de8ae1f5339f910ff46087430f77e6",
+    "error": ""
+  },
+  {
+    "year": "2026",
+    "label": "Cuestionario B",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20TAI-P-ModeloB.pdf",
+    "file": "2026-cuestionario-b.pdf",
+    "http": "200",
+    "bytes": 273179,
+    "sha256": "b1b6cde00ab500cb3e35fd3e27218b3d26993968bffffbff522a743898a7e38a",
+    "error": ""
+  },
+  {
+    "year": "2026",
+    "label": "Definitiva A",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20Def%20TAI-P-A.pdf",
+    "file": "2026-definitiva-a.pdf",
+    "http": "200",
+    "bytes": 65836,
+    "sha256": "b71936a38162bec29218c5a27382b9007226eec1d990ac4c53970ba6f264ac5f",
+    "error": ""
+  },
+  {
+    "year": "2026",
+    "label": "Definitiva B",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20Def%20TAI-P-B.pdf",
+    "file": "2026-definitiva-b.pdf",
+    "http": "200",
+    "bytes": 66263,
+    "sha256": "e830f6832831a0f72ce42f04416b10f23cc8c9a3c9983f39d274f9222c6fe3cc",
+    "error": ""
+  },
+  {
+    "year": "2026",
+    "label": "Provisional A",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20TAI-P-ModeloA.pdf",
+    "file": "2026-provisional-a.pdf",
+    "http": "200",
+    "bytes": 72627,
+    "sha256": "2ede71bf4d3eb1c1eea94e74f17ace92ed008abf6f45e41ce3c706317a322239",
+    "error": ""
+  },
+  {
+    "year": "2026",
+    "label": "provisional B",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20TAI-P-ModeloB.pdf",
+    "file": "2026-provisional-b.pdf",
+    "http": "200",
+    "bytes": 73064,
+    "sha256": "474f5d430f8840cd7ab825cf2555f8834f128014c9531111f48e046d63d8fd52",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "Cuestionario A",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Cuestionario_TAI_PI_2024_A_3GZ5F829JV_154AB89SD658.pdf/1b2e81f9-779b-c97a-580e-0dd1da24ad18",
+    "file": "2024-cuestionario-a.pdf",
+    "http": "200",
+    "bytes": 138468,
+    "sha256": "093f93c4ea881edda08055cd748fa50fd5d2b3c60917d56da76685289fb9ea9f",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "Cuestionario B",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Cuestionario_TAI_PI_2024_B_IBTCZNPEKW_154AB89SD658.pdf/d479daaa-bc84-ef5d-19fe-43058b64e7e9",
+    "file": "2024-cuestionario-b.pdf",
+    "http": "200",
+    "bytes": 137678,
+    "sha256": "2d99b173ca5ca2d28b2b02eaeda1e9dc0dad26c3e6ae6e73f41def600e697011",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "Definitiva A",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Plantilla%2BCuestionario_TAI_PI_2024_A_definitiva.pdf/31d14516-c3c6-9852-7d7c-94345641fb3e",
+    "file": "2024-definitiva-a.pdf",
+    "http": "200",
+    "bytes": 83898,
+    "sha256": "213e0407d13ce6f8b8dc1293eef35afce64b713328c2575c04e91eb5c9c838d2",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "Definitiva B",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Plantilla%2BCuestionario_TAI_PI_2024_B_definitiva.pdf/a36bbe4a-bef1-bf10-358d-61a4548e799e",
+    "file": "2024-definitiva-b.pdf",
+    "http": "200",
+    "bytes": 81224,
+    "sha256": "bc94adf198e9164de4272da9d0745ec7531d7d84308d6c8901f11e219d498a10",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "Provisional A",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Plantilla_Respuestas_PROV_TAI_PI_2024_A_OIGFE7ZBA4_154AB89SD658.pdf/3ca3a976-2c9f-8975-395d-f3c9ca1ce1d0",
+    "file": "2024-provisional-a.pdf",
+    "http": "200",
+    "bytes": 11847,
+    "sha256": "5eef6e7d133fd2a7923eb79d8164eea56b388784fe60c37e77ee0ee9cd82c859",
+    "error": ""
+  },
+  {
+    "year": "2024",
+    "label": "provisional B",
+    "url": "https://sede.inap.gob.es/documents/59312/2364118/Plantilla_Respuestas_PROV_TAI_PI_2024_B_5MPW0HO7B0_154AB89SD658.pdf/b9a0427f-f370-321c-1c22-52c8959e24fa",
+    "file": "2024-provisional-b.pdf",
+    "http": "200",
+    "bytes": 11816,
+    "sha256": "c2602d1c97f367f3ee43612f14e9d6cc44fe9d4315482223003161401bf34b2b",
+    "error": ""
+  },
+  {
+    "year": "2023",
+    "label": "Cuestionario único",
+    "url": "https://sede.inap.gob.es/documents/59312/2194876/Cuestionario%2BTAI-PI_2023.pdf/5de03cad-c8b3-7231-1aff-96afaa23d3f2",
+    "file": "2023-cuestionario-nico.pdf",
+    "http": "200",
+    "bytes": 280629,
+    "sha256": "f43ab65607d02a095b3e6dc72f6cc3057401ecb4ba4b580d6a4ee206dccf36c7",
+    "error": ""
+  },
+  {
+    "year": "2023",
+    "label": "Definitiva",
+    "url": "https://sede.inap.gob.es/documents/59312/2194876/Plantilla%2Brespuestas%2BDEFINITIVA%2BTAI-P_oep2022.pdf/3dd0da87-b08b-00e2-5cc1-35d8579b4136",
+    "file": "2023-definitiva.pdf",
+    "http": "200",
+    "bytes": 11890,
+    "sha256": "7956acf52e2361c0444bb059984e12855db560d9c18516b7410bdba3a2d5f9e1",
+    "error": ""
+  }
+]
