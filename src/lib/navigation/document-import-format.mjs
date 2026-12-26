@@ -15,9 +15,29 @@ export function encodeOriginal(bytes){
  let text='';for(let i=0;i<bytes.length;i+=8192)text+=String.fromCharCode(...bytes.subarray(i,i+8192));
  return btoa(text);
 }
-const decodeOriginal=base64=>Uint8Array.from(atob(base64),c=>c.charCodeAt(0));
+// atob already validates and decodes Base64. Copy the decoded bytes without
+// the per-character iterator/callback overhead of Uint8Array.from. Canonical
+// encoding, size and SHA checks remain identical at their existing callers.
+const decodeOriginal=base64=>{
+ const text=atob(base64),bytes=new Uint8Array(text.length);
+ for(let i=0;i<text.length;i++)bytes[i]=text.charCodeAt(i);
+ return bytes;
+};
 const shaBytes=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
 const hashPattern=/^[a-f0-9]{64}$/;
+export function validateCorpusIdentity(corpus){
+ if(!corpus||Object.keys(corpus).sort().join(',')!=='norm,unit,unitHash,version'||
+ !/^BOE-A-[0-9]{4}-[0-9]{1,10}$/.test(corpus.norm)||!/^[-A-Za-z0-9_]{1,128}$/.test(corpus.unit)||
+ !hashPattern.test(corpus.version)||!hashPattern.test(corpus.unitHash))fail('identidad de corpus inválida.');
+}
+export const corpusMarker=c=>c?'# astroxmind-corpus: '+c.norm+' '+c.unit+' '+c.version+' '+c.unitHash+'\n':'';
+export function readCorpusMarker(header){
+ const lines=header.split(/\r?\n/).filter(l=>/^\s*#\s*astroxmind-corpus:/.test(l));
+ if(!lines.length)return null;
+ const match=lines.length===1&&/^# astroxmind-corpus: (BOE-A-[0-9]{4}-[0-9]+) ([-A-Za-z0-9_]{1,128}) ([a-f0-9]{64}) ([a-f0-9]{64})$/.exec(lines[0]);
+ if(!match)fail('marca de corpus inválida.');
+ return {norm:match[1],unit:match[2],version:match[3],unitHash:match[4]};
+}
 export function validateOriginal(original){
  if(!original||typeof original.name!=='string'||!original.name.trim()||original.name.length>240||/[\\/\u0000-\u001f]/u.test(original.name)||
  !Number.isSafeInteger(original.bytes)||original.bytes<1||original.bytes>maxOriginalBytes||typeof original.base64!=='string'||original.base64.length!==4*Math.ceil(original.bytes/3)||!hashPattern.test(original.sha256))fail('original inválido.');
@@ -37,6 +57,7 @@ export async function verifyImportEvidence(record){
  const bytes=validateOriginal(record.original);
  if(await shaBytes(bytes)!==record.original.sha256)fail('huella del original alterada.');
  for(const block of record.blocks)if(await hashText(block.markdown)!==block.sha256)fail('huella de bloque alterada.');
+ if(record.corpus&&await hashText(JSON.stringify(record.blocks))!==record.corpus.unitHash)fail('huella de unidad de corpus alterada.');
 }
 export function literalMarkdown(text){
  // Keep plain text literal rather than interpreting it as HTML or Markdown.
@@ -81,14 +102,16 @@ export async function prepareImportFile(name,bytes,{readPdf,loadCore}={}){
  }else warning='Formato sin conversor general certificado. Conserva el original y añade una transcripción manual si procede.';
  return {title:name.replace(/\.[^.]+$/,'').trim()||name,original,method,warning,...splitImportMarkdown(text)};
 }
-export async function sealImportRecord({original,method,blocks,created,warning=''}){
+export async function sealImportRecord({original,method,blocks,created,warning='',corpus}){
  const record={schema:1,original,method,created,warning,blocks:await Promise.all(blocks.map(async b=>({id:b.id,kind:b.kind,markdown:b.markdown,sha256:await hashText(b.markdown)})))};
+ if(corpus)record.corpus={...corpus,unitHash:await hashText(JSON.stringify(record.blocks))};
  validateImportRecord(record);await verifyImportEvidence(record);return record;
 }
 export function validateImportRecord(record){
  if(record?.schema!==1||!['markdown','text','pdf-text','xmind-treetable','manual'].includes(record.method)||typeof record.warning!=='string'||record.warning.length>500||
  !Array.isArray(record.blocks)||!record.blocks.length||record.blocks.length>100)fail('registro de importación inválido.');
  normalizeNavigationDate(record.created);validateOriginal(record.original);
+ if(record.corpus){validateCorpusIdentity(record.corpus);if(record.original.name!==record.corpus.norm+'.pdf')fail('original e identidad de corpus no coinciden.');}
  const ids=new Set();let size=0;
  for(const b of record.blocks){
   if(!/^b[1-9][0-9]*$/.test(b.id)||ids.has(b.id)||!importKinds.includes(b.kind)||typeof b.markdown!=='string'||!hashPattern.test(b.sha256))fail('bloque inválido o duplicado.');

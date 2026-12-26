@@ -1,4 +1,5 @@
-import {documentSnapshot,planDocumentTransaction} from './document-transaction.mjs';
+import {documentSnapshot,planDocumentTransaction,inspectCorpusImports} from './document-transaction.mjs';
+import {hashText} from '../semantic-core.mjs';
 import {maxImportDocuments,sealImportRecord,splitImportMarkdown,makeOriginal} from './document-import-format.mjs';
 
 // Each position is an insertion index in the destination's current visible
@@ -9,9 +10,24 @@ export async function planDocumentImport(snapshot,items,{created}={}){
  if(!Array.isArray(items)||!items.length||items.length>maxImportDocuments)throw Error('Importación: selecciona entre 1 y '+maxImportDocuments+' documentos o ramas.');
  if(importOriginalBytes(items)>4*1024*1024)throw Error('Importación: máximo de 4 MiB de originales por lote.');
  const aliases=new Set(),groups=new Map(),changes=[];
+ const records=new Map();
  for(const item of items){
   if(!/^@[A-Za-z0-9_-]+$/.test(item.tempId)||aliases.has(item.tempId))throw Error('Importación: alias inválido o duplicado.');
   aliases.add(item.tempId);
+  if(item.original)records.set(item.tempId,await sealImportRecord({original:item.original,method:item.method,blocks:item.blocks,warning:item.warning,created,corpus:item.corpus}));
+  else if(item.corpus)throw Error('Importación: corpus sin original.');
+ }
+ const repeat=inspectCorpusImports(base,[...records].map(([alias,record])=>({alias,record})));
+ if(repeat.matched){
+  // A retry may include purely structural containers of the corpus, but never
+  // silently discard other imported documents or unrelated branch operations.
+  const ancestors=new Set(),byAlias=new Map(items.map(item=>[item.tempId,item]));
+  for(const item of items.filter(i=>i.corpus)){
+   let parent=item.parent;const seen=new Set([item.tempId]);
+   while(byAlias.has(parent)){if(seen.has(parent))throw Error('Importación: ciclo de corpus.');seen.add(parent);ancestors.add(parent);parent=byAlias.get(parent).parent;}
+  }
+  if(items.some(i=>!i.corpus&&(i.original||!ancestors.has(i.tempId))))throw Error('Importación: separa las altas ajenas al corpus repetido.');
+  return {changes:[],plan:planDocumentTransaction(snapshot,[]),reused:repeat.reused};
  }
  for(const item of items){
   if(!base.index.nodes[item.parent]&&!aliases.has(item.parent))throw Error('Importación: destino no disponible.');
@@ -21,21 +37,28 @@ export async function planDocumentImport(snapshot,items,{created}={}){
   const position=item.position===null?children.length:item.position;
   if(!Number.isSafeInteger(position)||position<0||position>children.length)throw Error('Importación: posición fuera del destino.');
   children.splice(position,0,item.tempId);
-  const imported=item.original?await sealImportRecord({original:item.original,method:item.method,blocks:item.blocks,warning:item.warning,created}):null;
+  const imported=records.get(item.tempId)??null;
   changes.push({tempId:item.tempId,parent:item.parent,order:0,create:{title:item.title,created,...(imported?{imported}:{})}});
  }
  const byAlias=new Map(changes.map(c=>[c.tempId,c]));
  for(const [parent,children] of groups){
   // If all former sibling ranks are strictly increasing and there is room,
   // keep their order metadata. Otherwise the review lists renumbering.
-  let previous=-1,canKeep=true;
+  let previous=-1,canKeep=true,unorderedTail=false;
   const planned=new Map();
   for(let i=0;i<children.length;i++){
    const id=children[i],old=base.index.nodes[id];
-   if(old){if(old.order===null||old.order<=previous){canKeep=false;break;}previous=old.order;continue;}
+   if(old){
+    // Unordered siblings sort after every explicitly ordered sibling. Keep
+    // their missing order intact when inserting before that tail; a request
+    // to insert after it still requires the existing guarded renumbering.
+    if(old.order===null){unorderedTail=true;continue;}
+    if(unorderedTail||old.order<=previous){canKeep=false;break;}previous=old.order;continue;
+   }
+   if(unorderedTail){canKeep=false;break;}
    const next=children.slice(i+1).map(k=>base.index.nodes[k]).find(Boolean);
    const order=previous+1;
-   if(next&&(next.order===null||order>=next.order)){canKeep=false;break;}
+   if(next&&next.order!==null&&order>=next.order){canKeep=false;break;}
    if(!Number.isSafeInteger(order)){canKeep=false;break;}
    previous=order;planned.set(id,order);
   }
@@ -53,7 +76,7 @@ export async function planDocumentImport(snapshot,items,{created}={}){
  // Optional split of an unedited extraction. Each derived receipt retains
  // the exact original; the existing batch size gate counts every copy.
  export function splitDocumentDraft(item,allocate){
-  if(!item.original||!['markdown','text'].includes(item.method))throw Error('División: solo Markdown o TXT extraído.');
+  if(item.corpus||!item.original||!['markdown','text'].includes(item.method))throw Error('División: solo Markdown o TXT extraído.');
   const source=item.blocks.map(b=>b.markdown).join('');
   if(item.initialBlocks&&JSON.stringify(item.blocks)!==JSON.stringify(item.initialBlocks))throw Error('División: realiza la división antes de editar los bloques.');
   const {headings}=splitImportMarkdown(source);
@@ -89,12 +112,15 @@ export function importOriginalBytes(items){
   }
   if(fragments.map(f=>f.text).join('')!==source)fail();
   const original=await makeOriginal(name,bytes);
+  const norm=/^(BOE-A-[0-9]{4}-[0-9]+)\.pdf$/.exec(name)?.[1];
+  if(norm&&!source.slice(0,4000).split(/\r?\n/).includes('Referencia: '+norm))fail();
+  const version=norm?await hashText(JSON.stringify({source:hash,nodes:output.nodes,original:original.sha256})):null;
   for(const [i,n] of output.nodes.entries()){
    if(nodes.has(n.id)||!Array.isArray(n.fragments)||(i===0?n.parent!==null:!nodes.has(n.parent)))fail();
    const tempId='@'+namespace+'-'+i;
    const text=n.fragments.map(id=>{if(!map.has(id)||used.has(id))fail();used.add(id);return map.get(id);}).join('');
    nodes.set(n.id,tempId);
-   items.push({tempId,parent:i===0?parent:nodes.get(n.parent),position:null,title:i===0?title:n.title,original,method:text.trim()?'pdf-text':'manual',warning:'MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.',blocks:splitImportMarkdown(text).blocks});
+   items.push({tempId,parent:i===0?parent:nodes.get(n.parent),position:null,title:i===0?title:n.title,original,method:text.trim()?'pdf-text':'manual',warning:'MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.',...(norm?{corpus:{norm,unit:n.id,version}}:{}),blocks:splitImportMarkdown(text).blocks});
   }
   if(used.size!==map.size||!items.length||items.length>maxImportDocuments)fail();
   return items;

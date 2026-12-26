@@ -50,3 +50,13 @@ Hasta 512 altas por lote, manteniendo 640 KiB por original y 4 MiB de originales
 - 70536651: límite del original 640 KiB; Ley 40/2015 requiere 616751 bytes.
 - Pendiente: ejecutar corpus MVP-01 real (198 y 261 nodos), reconciliar documentos existentes y verificar guardado remoto en sandbox. No se certifica el cierre por pruebas sintéticas.
 - El adaptador actual genera altas; no debe utilizarse para sustituir documentos existentes sin reconciliación explícita.
+
+## ENERO-LITE-LEG-03 · Reintento de corpus BOE (experimental)
+
+El adaptador MVP-01 identifica de forma explícita los PDF llamados BOE-A-año-número.pdf únicamente si la cabecera Markdown contiene la misma línea `Referencia:`. El recibo y el comentario YAML conservan norma, clave de unidad del árbol congelado, huella de versión (original, Markdown y árbol) y huella de bloques. No se asigna un segundo ID de navegación. La clave de unidad del árbol no se presume estable entre versiones de una norma.
+
+- Reintento íntegro del mismo corpus: devuelve los IDs previamente asignados en `reused`, sin nuevas altas, archivos o renumeraciones; no mueve ni sobrescribe contenido editado. Los contenedores provisionales de ese reintento tampoco se duplican.
+- Una versión, selección parcial, bloques distintos, mezcla de normas nuevas y ya importadas, o coincidencia de fuente anterior sin marca compatible exige reconciliación explícita. El planificador documental inferior también rechaza altas repetidas con marca de corpus. Una referencia BOE en fuentes legislativas protegidas bloquea la adopción automática. No se promete detectar toda equivalencia semántica en documentos antiguos sin procedencia ni se modifica el importador genérico para impedir copias deliberadas.
+- La inserción antes de hermanos pendientes de orden preserva su rango ausente; insertar después de ellos sigue sujeto a las restricciones de renumeración y protección. La decodificación del original usa el mismo atob y mantiene tamaño, recodificación canónica y SHA.
+- Evidencia local: 80/80 navegación (regresión de reintento, cambios, parcial, mezcla, legado, movimiento editorial y original grande). En ensayo real Ley 39/40 con la versión de desarrollo previa al endurecimiento final de validación, 459 nodos + 1 contenedor, 920 rutas de candidato, dos originales recuperados, cero documentos existentes modificados; segundo plan recupera 459 IDs y genera cero archivos. Los últimos ajustes de validación de nombre y detección de cabecera se cubren por la suite; no se ha escrito legislación real ni fusionado.
+- Un ensayo de persistencia remota sintético no sustituye la aceptación física o la importación real en el sandbox. No actualizar fuentes existentes sin revisión de identidad y literal aplicable.

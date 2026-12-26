@@ -10,7 +10,7 @@ import {planNavigationTransaction} from './transaction.mjs';
 import {pmdRows} from '../pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from '../wiki-editor-mdx.mjs';
 import {semanticBody} from '../semantic-core.mjs';
-import {validateImportRecord,importDocumentExtension,renderImportBody,importArchiveDirectory} from './document-import-format.mjs';
+import {validateImportRecord,importDocumentExtension,renderImportBody,importArchiveDirectory,readCorpusMarker,corpusMarker,validateCorpusIdentity} from './document-import-format.mjs';
 import {readContentBlocks,renderContentBlocks,validateContentBlocks,contentAnchors} from './document-blocks.mjs';
 import {sourceEntry,splitDocumentSource,contentDirectory} from './document-source.mjs';
 
@@ -33,6 +33,54 @@ export function documentSnapshot(snapshot){
   paths.add(d.path);routes.add(entry.url);files.set(id,d);entries.push(entry);
  }
  return {issued,files,entries,index:buildNavigationIndex(entries),paths};
+}
+
+// Corpus identities are deliberately scoped to a frozen, explicitly identified
+// BOE norm. A changed version, incomplete retry or legacy match is not an update.
+export function inspectCorpusImports(base,records){
+ const requested=new Map(),existing=new Map(),reused={};
+ for(const {alias,record} of records){
+  if(!record?.corpus)continue;
+  const c=record.corpus;validateCorpusIdentity(c);
+  if(!requested.has(c.norm))requested.set(c.norm,new Map());
+  const units=requested.get(c.norm);
+  if(units.has(c.unit))fail('unidad de corpus duplicada en el lote.');
+  if(units.size&&[...units.values()][0].record.corpus.version!==c.version)fail('versiones de norma mezcladas.');
+  units.set(c.unit,{alias,record});
+ }
+ if(!requested.size)return {reused,matched:0,total:0};
+ for(const [id,d] of base.files){
+  const {header,body}=splitDocumentSource(d.source,d.path),c=readCorpusMarker(header);
+  if(c&&requested.has(c.norm)){
+   if(!existing.has(c.norm))existing.set(c.norm,new Map());
+   const units=existing.get(c.norm);
+   if(units.has(c.unit))fail('identidad de corpus existente duplicada.');
+   const original=/^# astroxmind-import: imports\/documents\/[^\s]+\.json \| original-sha256: ([a-f0-9]{64})$/m.exec(header)?.[1];
+   if(!original)fail('corpus existente sin procedencia verificable.');
+   units.set(c.unit,{id,c,original});
+  }else if(!c){
+   const original=/^# astroxmind-import: imports\/documents\/[^\s]+\.json \| original-sha256: ([a-f0-9]{64})$/m.exec(header)?.[1];
+   for(const [norm,units] of requested){
+    // Protected legacy sources are never adopted or duplicated automatically.
+    if((d.path.includes('/fuentes/legislacion/')&&body.includes(norm))||body.split(/\r?\n/).includes('Referencia: '+norm)||original&&[...units.values()].some(x=>x.record.original.sha256===original))
+     fail('norma u original existente sin identidad de corpus; requiere reconciliación explícita: '+norm);
+   }
+  }
+ }
+ let total=0,matched=0;
+ for(const [norm,units] of requested){
+  total+=units.size;
+  const old=existing.get(norm);if(!old)continue;
+  if(old.size!==units.size)fail('corpus parcial o versión distinta; requiere reconciliación explícita: '+norm);
+  for(const [unit,{alias,record}] of units){
+   const prior=old.get(unit),c=record.corpus;
+   if(!prior||prior.c.version!==c.version||prior.c.unitHash!==c.unitHash||prior.original!==record.original.sha256)
+    fail('corpus distinto; requiere reconciliación explícita: '+norm);
+   reused[alias]=prior.id;matched++;
+  }
+ }
+ if(matched&&matched!==total)fail('mezcla de corpus nuevos y existentes; separa los lotes.');
+ return {reused,matched,total};
 }
 
 // Authority is derived from the committed navigation AND source path. A slug
@@ -121,6 +169,7 @@ function patchExisting(source,after,title){
 export function planDocumentTransaction(snapshot,changes){
  const base=documentSnapshot(snapshot);
  if(!Array.isArray(changes))fail('cambios inválidos.');
+ if(inspectCorpusImports(base,changes.map(c=>({alias:c?.tempId,record:c?.create?.imported}))).matched)fail('corpus ya importado; usar el planificador de importación sin cambios.');
  const usedUrls=new Set(base.entries.map(e=>e.url));
  let provisional=0;
  const prepared=changes.map(change=>{
@@ -218,7 +267,7 @@ export function planDocumentTransaction(snapshot,changes){
    const imported=c.create.imported;
    const body=imported?renderImportBody(imported,path,text=>remapPlain(text,mapping,index,hasFragment)):c.create.blocks?renderContentBlocks(c.create.blocks.map(b=>({...b,markdown:remapPlain(b.markdown,mapping,index,hasFragment)})),path):remapPlain(c.create.body??'',mapping,index,hasFragment);
    const archivePath=importArchiveDirectory+id+'.json';
-   const marker=imported?'# astroxmind-import: '+archivePath+' | original-sha256: '+imported.original.sha256+'\n':'';
+   const marker=imported?'# astroxmind-import: '+archivePath+' | original-sha256: '+imported.original.sha256+'\n'+corpusMarker(imported.corpus):'';
    if(imported){
     const key=JSON.stringify(imported.original);
     const owner=originalOwners.get(key);

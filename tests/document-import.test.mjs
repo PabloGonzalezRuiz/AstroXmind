@@ -1,8 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
-import {makeOriginal,prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown} from '../src/lib/navigation/document-import-format.mjs';
+import {makeOriginal,prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown,validateOriginal} from '../src/lib/navigation/document-import-format.mjs';
 import {planDocumentImport,splitDocumentDraft,adaptMvpCorpus} from '../src/lib/navigation/document-import.mjs';
+import {planDocumentTransaction} from '../src/lib/navigation/document-transaction.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
 
@@ -168,4 +169,81 @@ test('MVP original size boundary covers the Ley 40 corpus',async()=>{
  const original=await makeOriginal('synthetic.pdf',raw);
  assert.equal(original.bytes,616751);
  await assert.rejects(makeOriginal('oversize.pdf',new Uint8Array(640*1024+1)),/640 KiB/);
+});
+
+
+test('ENERO-LITE: insert before unordered protected sibling without changing existing ranks',async()=>{
+ const base={...snapshot,documents:snapshot.documents.map(d=>d.path.includes('/aurora/')?{...d,source:d.source.replace('  order: 20\n','')}:d)};
+ const result=await planDocumentImport(base,[draft(await prepareImportFile('test.md',bytes('Literal.')),'Root',1)],{created});
+ const id=result.plan.aliases['@new'];
+ assert.deepEqual(result.plan.index.nodes.Root.children,['A',id,'Aurora']);
+ assert.equal(result.plan.index.nodes.Aurora.order,null);
+ assert.equal(result.plan.index.nodes.A.order,1);
+ assert.ok(!result.plan.files.some(f=>base.documents.some(d=>d.path===f.path)));
+ await assert.rejects(planDocumentImport(base,[draft(await prepareImportFile('test.md',bytes('Literal.')),'Root',null)],{created}),/protegido/);
+});
+
+
+test('ENERO-LITE: large original byte decoding preserves canonical Base64 and hash guards',async()=>{
+ const raw=Uint8Array.from({length:616751},(_,i)=>(i*31+17)&255);
+ const original=await makeOriginal('large.pdf',raw);
+ assert.deepEqual(validateOriginal(original),raw);
+ assert.throws(()=>validateOriginal({...original,base64:original.base64.slice(0,-1)+'!'}));
+ assert.throws(()=>validateOriginal({...original,bytes:original.bytes-1}));
+ const record=await sealImportRecord({original,method:'manual',blocks:[{id:'b1',kind:'markdown',markdown:''}],created});
+ assert.deepEqual(await recoverImportOriginal(record),raw);
+ await assert.rejects(recoverImportOriginal({...record,original:{...original,sha256:'0'.repeat(64)}}),/huella/);
+});
+
+const sampleNorm='BOE-A-2099-999999'; // synthetic, not an actual legal source
+async function corpusFixture({norm=sampleNorm,namespace='test-corpus',text='Literal de ensayo.',parent='@container'}={}){
+ const parts=['Referencia: '+norm+'\n\n','## Artículo 1.\n\n'+text+'\n'];
+ let offset=0;
+ const fragments=parts.map((text,i)=>{const start=offset;offset+=Array.from(text).length;return {id:'f'+i,start,end:offset,text};});
+ const source=parts.join(''),source_sha256=Buffer.from(await crypto.subtle.digest('SHA-256',bytes(source))).toString('hex');
+ const output={source_sha256,nodes:[{id:'root',parent:null,fragments:['f0']},{id:'article-1',parent:'root',title:'Artículo 1',fragments:['f1']}]};
+ return adaptMvpCorpus({source,output,fragments,name:norm+'.pdf',bytes:bytes('synthetic '+norm),parent,namespace,title:'Norma sintética'});
+}
+function snapshotAfter(s,plan){
+ const ledger=plan.files.find(f=>f.path==='navigation-ids.json');
+ return {...s,ledgerSource:ledger.markdown,documents:[...s.documents,...plan.files.filter(f=>f.id).map(f=>({path:f.path,source:f.markdown,sha:'a'.repeat(40)}))]};
+}
+test('ENERO-LITE: native BOE corpus retry is a no-op, with reused IDs and no extra container',async()=>{
+ const items=[{tempId:'@container',parent:'A',position:null,title:'Normas'},...await corpusFixture()];
+ const first=await planDocumentImport(snapshot,items,{created});
+ assert.equal(first.plan.reserved.length,3);
+ const next=snapshotAfter(snapshot,first.plan);
+ const retry=await planDocumentImport(next,items,{created:'2026-12-26T05:00:00.000Z'});
+ assert.throws(()=>planDocumentTransaction(next,first.changes),/corpus ya importado/);
+ assert.deepEqual(retry.changes,[]);assert.deepEqual(retry.plan.files,[]);assert.deepEqual(retry.plan.reserved,[]);
+ assert.equal(retry.reused['@test-corpus-0'],first.plan.aliases['@test-corpus-0']);
+ assert.equal(retry.reused['@test-corpus-1'],first.plan.aliases['@test-corpus-1']);
+ // Different provisional alias and a changed destination are still a retry,
+ // not an implicit move/reset of existing identities.
+ const changed=await corpusFixture({namespace:'other',parent:'B'});
+ const again=await planDocumentImport(next,changed,{created});
+ assert.deepEqual(again.plan.files,[]);assert.equal(again.reused['@other-1'],first.plan.aliases['@test-corpus-1']);
+ // An editorial move or rename does not erase source identity or trigger a reset.
+ const article=first.plan.aliases['@test-corpus-1'];
+ const move=planDocumentTransaction(next,[{id:article,parent:'B',order:10,title:'Título editorial'}]);
+ const moved={...next,documents:next.documents.map(d=>move.files.some(f=>f.path===d.path)?{...d,source:move.files.find(f=>f.path===d.path).markdown}:d)};
+ const retryMoved=await planDocumentImport(moved,items,{created});
+ assert.equal(retryMoved.reused['@test-corpus-1'],article);assert.equal(retryMoved.plan.files.length,0);
+ const receipts=first.plan.files.filter(f=>f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ assert.equal(receipts.length,2);assert.ok(receipts.every(r=>r.corpus.norm===sampleNorm));
+ assert.ok(first.plan.files.filter(f=>f.id&&f.markdown.includes('astroxmind-corpus:')).length===2);
+});
+test('ENERO-LITE: changed, partial, mixed or legacy BOE identity fails closed',async()=>{
+ const baseItems=await corpusFixture({parent:'A'}),first=await planDocumentImport(snapshot,baseItems,{created}),next=snapshotAfter(snapshot,first.plan);
+ const changed=await corpusFixture({parent:'A',text:'Versión diferente.'});
+ await assert.rejects(planDocumentImport(next,changed,{created}),/reconciliación explícita/);
+ const edited=baseItems.map((i,n)=>n?{...i,blocks:i.blocks.map(b=>({...b,markdown:b.markdown+' añadido'}))}:i);
+ await assert.rejects(planDocumentImport(next,edited,{created}),/reconciliación explícita/);
+ await assert.rejects(planDocumentImport(next,baseItems.slice(0,1),{created}),/parcial/);
+ const other=await corpusFixture({norm:'BOE-A-2099-999998',namespace:'other',parent:'A'});
+ await assert.rejects(planDocumentImport(next,[...baseItems,...other],{created}),/mezcla/);
+ const unrelated={tempId:'@unrelated',parent:'A',position:null,title:'Otro documento'};
+ await assert.rejects(planDocumentImport(next,[...baseItems,unrelated],{created}),/ajenas/);
+ const legacy={...snapshot,ledgerSource:serializeNavigationLedger(['Root','A','B','Aurora','Legacy']),documents:[...snapshot.documents,{...doc('fuentes/legislacion/test','Legacy','Root',99),source:doc('fuentes/legislacion/test','Legacy','Root',99).source+'[BOE](https://www.boe.es/buscar/act.php?id='+sampleNorm+')\n'}]};
+ await assert.rejects(planDocumentImport(legacy,baseItems,{created}),/sin identidad de corpus/);
 });
