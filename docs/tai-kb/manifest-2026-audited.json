@@ -8,945 +8,1620 @@
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:2",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ce-art9",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:1",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ce-art78",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:4",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ce-art66",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:3",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-gobierno-art21",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:5",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:6",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ce-art99",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:5",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ods1",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:9",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-trebep-art78",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:8",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:8",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-transparencia-art36",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:7",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-lo1-2004-art4",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:11",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-discapacidad-art4",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:11",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:10",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dnie-zonas",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:12",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:14",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-eidas-anexo3",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:13",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ley6-2020-art8",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:12",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-lo3-2018-art96",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:15",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:16",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-lo3-2018-art79",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:15",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-eni-da1",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:20",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ens-compromiso",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:19",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ens-art13",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:18",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-rd209-2003-art18",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:17",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-pid-services",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:21",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:22",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-rd203-2021-art2",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:22",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:21",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-cpu-cache",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:23",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:24",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-system-bus",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:24",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:23",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ssd",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:25",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:28",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-hdmi-bandwidth",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:26",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:27",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-raid-levels",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:26",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipp",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:28",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:25",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-csv",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:29",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:30",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-json-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:30",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:29",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-android-kernel",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:31",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:32",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ios-sandbox",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:32",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:31",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-nosql-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:36",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-object-collections",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:34",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:35",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-object-identity",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:34",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-nosql-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:33",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-kimball-outrigger",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:37",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:39",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-relational-degree",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:38",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:38",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-er-attributes",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:39",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:37",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-js-conditional",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:40",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:41",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-red-black-tree",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:40",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-command-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:44",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-transactions",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:43",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-trigger",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:42",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-pattern-observer",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:45",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:46",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-oop-overriding",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:46",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:45",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-java-jit",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:47",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:49",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dotnet-runtime",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:48",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:48",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dotnet-assemblies",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:49",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:47",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-wsdl",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:50",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:51",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-http-methods",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:51",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:50",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-html-structure",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:52",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:53",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-xml-wellformed",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:53",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:52",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-rd1112-art3",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:54",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:55",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-mfa",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:55",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:54",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-testing-tools",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:56",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:58",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-pull-request",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:57",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:57",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-testing-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:58",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:56",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-filesystem-interoperability",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:59",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:61",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-tail",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:60",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:60",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-cron",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:61",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:59",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-hypervisor-types",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:62",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:65",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-backup-321",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:63",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:64",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-docker-lifecycle",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:64",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:67",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-kubernetes-control-plane",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:65",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:66",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ad-ds",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:66",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:69",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-switch-port-security",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:67",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:68",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-vulnerability-nvd",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:68",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:72",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-password-strength",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:69",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:71",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-cpd-tia942",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:70",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:70",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-osi-layers",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:71",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:74",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-network-switching",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:72",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:73",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipv4-cidr",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:76",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipv6-hop",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:74",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:75",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-tls13",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:75",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:78",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-http-status",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:76",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:77",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-pharming",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:77",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:80",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dmz",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:78",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:79",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-bus-termination",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:79",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:63",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-vlan-8021q",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:0:80",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:0:62",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-espana-digital-cuantica",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:1:1",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:1:1",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-key-exchange-strength",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:1:2",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:1:2",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ley4-2023-art79",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:1:3",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sort-radix",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:1:4",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:1:4",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ble-extended-advertising",
       "A": "Libre-2026-2026Libre1Mod1:primera parte:1:5",
       "B": "Libre-2026-2026Libre1Mod2:primera parte:1:5",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-unique",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:1",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:3",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-join",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:2",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:2",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-sql-group",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:3",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:1",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-spring-rest",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:4",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:5",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-java-junit-exceptions",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:5",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:4",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-java-comparison",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:6",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:6",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-maven-spring-run",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:7",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:7",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dotnet-trace",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:8",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:9",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-csharp-async",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:9",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:8",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-html-structure",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:10",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:12",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-xml-wellformed",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:11",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:11",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-xml-attributes",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:12",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:10",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-js-fetch",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:13",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:14",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-python-tensorflow",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:14",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:15",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-js-dom",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:15",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:13",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-http-status",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:16",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:18",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-html-semantics",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:17",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:17",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-aria-menu",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:18",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:16",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-git-fetch",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:19",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:20",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-web-xss",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:0:20",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:0:19",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-github-workflows",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:1",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:1",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-tomcat-lifecycle",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:2",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:2",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-git-data-model",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:3",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:3",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-algorithm-greedy",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:4",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:4",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-oracle-create-user",
       "A": "Libre-2026-2026Libre1Mod1:supuesto i:1:5",
       "B": "Libre-2026-2026Libre1Mod2:supuesto i:1:5",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipv4-limites",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:3",
       "reserve": false,
-      "match": "context"
+      "match": "context",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipv4-capacidad",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:2",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ipv4-limites",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:1",
       "reserve": false,
-      "match": "context"
+      "match": "context",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-dhcp-relay",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:4",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-routing",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:5",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-systemd-services",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:9",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-docker-lifecycle",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:7",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-docker-lifecycle",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:8",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-docker-lifecycle",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:6",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-firewalld-zones",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:11",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-routing",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:10",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-tcp-diagnostics",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:13",
       "reserve": false,
-      "match": "context"
+      "match": "context",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-tcp-diagnostics",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:12",
       "reserve": false,
-      "match": "context"
+      "match": "context",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-backup-321",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:14",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-tar",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:15",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-audit",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:17",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-mail-ports",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:16",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ad-ds",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:20",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "a",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ad-ds",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:19",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-powershell-copy",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:0:18",
       "reserve": false,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-firewalld-zones",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:1",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-linux-rp-filter",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:2",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "b",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-windows-firewall",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:3",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "d",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-ad-ds",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:4",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     },
     {
       "unit": "kb-lvm-xfs",
       "A": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
       "B": "Libre-2026-2026Libre1Mod2:supuesto ii:1:5",
       "reserve": true,
-      "match": "hash"
+      "match": "hash",
+      "provisionalB": "c",
+      "definitiveA": null,
+      "definitiveB": null,
+      "annulled": null,
+      "reserveActivated": null
     }
   ],
   "units": [
@@ -1926,5 +2601,11 @@
   "excludedDependencies": [
     "kb-java-exceptions"
   ],
-  "order": "first occurrence, provisional"
+  "order": "first occurrence, provisional",
+  "sources": {
+    "provisionalB": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20TAI-L-ModeloB.pdf",
+    "definitiveA": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-A_G4WN8WY1M8_154AB89SD658.pdf",
+    "definitiveB": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-B_35JU78W1JX_154AB89SD658.pdf",
+    "definitiveStatus": "located-not-readable"
+  }
 }
