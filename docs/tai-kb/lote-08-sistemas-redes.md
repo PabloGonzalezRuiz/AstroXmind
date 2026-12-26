@@ -36,3 +36,15 @@ ip route get 10.30.20.30 consulta ruta efectiva del kernel, sin enviar una sonda
 UID A9 q-0bb7567bd4297cb80a5740831528de05dc8ab14da32fde1efafcec0949287841; A11 q-68c0aede4ee86fff4e62b9c87c6195b0691e73fd52e7c59178adc66b6da542aa. B UID pendientes; B10 enunciado recuperado, opciones pendientes. Origen directo, convocatoria 2025, examen 23-05-2026, no reserva, un año, cero certificadas, código editorial pendiente. Ocurrencias acumuladas Docker 6, rutas 4. Véase lote 09 para resto.
 
 LOTE-14: kb-docker-lifecycle incorpora docker run A64/B67 hash coincidente, frecuencia ordinaria 4, reserva 0. Véase [lote 14](lote-14-virtualizacion.md).
+
+## CERT-04B — Identidad verificada contra bank.json
+Prevalece sobre pendientes anteriores. Parejas A/B del supuesto II ordinario.
+
+| A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| 4/4 | q-8faac061c6f2d8968c4affe9315fd9d3daee5e364eb9a75ec793c5fca2d9ca67 | q-2f330cb5aed3413ae7c2fe4f46d1a9d1266c09535b57d201d80b3c90600568d0 | a |
+| 5/5 | q-a60e01ef85934524d486343ea099ed6a6fc8d0b7337416f027b7c41ca70dc2ad | q-cd5e67fed7ba881022d9542525fd1ddb66287f5657e1978f4e4cd7c42e3a2483 | c |
+| 6/9 | q-24d1502b484f3db68779f1e1f675d7a38505ca32d31aa49b2dbad917c3fe9a04 | q-19f8413e74e2314ead8ea86aaf9c28b060dacf762be2adf12e5fec47f4b2212b | a |
+| 7/7 | q-20c0e957070866f0eaa3d23d0ce3c1f324ba3f18f248ee153c4c9ada6d60ee52 | q-1a1cd4dc2b5756ea04dfe6bb1cdeae31fce346e5bcdbd85d7a83c6335d4f20e4 | a |
+| 8/8 | q-23b43d2345b87791fba3e52e18c053b94d58177bc44828907143270bb40fa5e5 | q-b545ebfcdbbc5c24fa38fab968b81581c5a98beb627cea915af8d1c59ba7c2c9 | b |
+Todas las parejas de esta tabla tienen duplicate_group idéntico.
