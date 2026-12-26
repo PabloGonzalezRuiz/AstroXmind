@@ -1495,6 +1495,11 @@
   "policy": "Reuse existing document ID, never allocate by path; exact fragment pending; create candidates not approved; enrich metadata separately; preserve routes and frequencies.",
   "sourceAudit": {
     "scope": "main path inventory; semantic/sources only CE76 original; library and other branches not yet reviewed",
-    "candidateCreation": 115
+    "candidateCreation": 115,
+    "libraryFinding": {
+      "file": "TAI.LBR.2025-base-v0.1.identidades.json",
+      "type": "syllabus appearance/document identities, not verified knowledge content",
+      "policy": "do not substitute syllabus IDs for canonical knowledge IDs"
+    }
   }
 }
