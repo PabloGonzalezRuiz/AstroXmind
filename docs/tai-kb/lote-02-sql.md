@@ -1,0 +1,22 @@
+# Lote 02 — Bases de datos / SQL
+Borrador no publicado. Claves provisionales independientes de ubicación. Convocatoria 2025, ordinario 23-05-2026; modelos según inventario.
+
+## kb-sql-unique — Restricciones de unicidad
+UNIQUE impide repetir valores de una columna o combinación de columnas. PRIMARY KEY además exige no nulos y solo existe una por tabla; puede haber varias UNIQUE. FOREIGN KEY asegura integridad referencial, CHECK valida una condición, NOT NULL exige valor. En Oracle una UNIQUE de una columna permite varios NULL; en claves compuestas hay matices para valores parcialmente nulos. Ejemplo: ALTER TABLE ALUMNO ADD CONSTRAINT uq_email UNIQUE (email); para una combinación: UNIQUE(id_alumno,id_programa). No confundir unicidad de la combinación con unicidad individual. Fuente técnica de consulta: https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/constraint.html
+
+## kb-sql-join — Combinación de tablas
+INNER JOIN devuelve pares que cumplen ON; LEFT JOIN conserva todas las filas izquierdas, RIGHT las derechas, FULL ambas; CROSS JOIN genera producto cartesiano. Ejemplo del supuesto: SELECT * FROM ALUMNO INNER JOIN MATRICULA ON ALUMNO.id_alumno = MATRICULA.id_alumno; es la alternativa técnicamente correcta entre las recuperadas, aunque devuelve columnas de ambas tablas y puede repetir alumnos. Para solo datos de alumnos sin multiplicación: SELECT a.* FROM ALUMNO a WHERE EXISTS (SELECT 1 FROM MATRICULA m WHERE m.id_alumno=a.id_alumno); IN requiere subconsulta o lista, no nombre de tabla aislado. Una tabla no incluida en FROM no puede referenciarse directamente en WHERE. Fuente: https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Joins.html
+
+## kb-sql-group — Agregación
+GROUP BY agrupa filas por valores; COUNT(*) cuenta filas, COUNT(columna) excluye NULL, COUNT(DISTINCT columna) cuenta valores distintos no nulos. SUM suma valores numéricos, no admite SUM(*). WHERE filtra filas antes de agrupar, HAVING filtra grupos. Ejemplo: SELECT id_programa, COUNT(*) FROM MATRICULA GROUP BY id_programa; para programas con más de cinco matrículas añadir HAVING COUNT(*) > 5. En Oracle las expresiones seleccionadas no agregadas deben estar agrupadas (salvo expresiones constantes y otras permitidas). Para incluir programas sin matrícula usar LEFT JOIN desde PROGRAMA y COUNT(m.id_matricula), no COUNT(*). Fuente: https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SELECT.html
+
+## Cobertura candidata
+| Supuesto I A | B | Unidad | Resultado técnico | Evidencia |
+|---|---|---|---|---|
+|1|3|kb-sql-unique|UNIQUE|A provisional b en banco; enunciado completo y B pendientes|
+|2|2|kb-sql-join|INNER JOIN, opción b en ambos textos|A provisional b; B sin plantilla en banco|
+|3|1|kb-sql-group|COUNT(*) GROUP BY id_programa, opción c en ambos textos|A provisional c; B sin plantilla en banco|
+
+Banco recuperado bank.json: Libre-2026-2026Libre1Mod1/Mod2, supuesto i, reserva 0, números anteriores. JOIN y GROUP BY cotejados con enunciados y alternativas extraídos de ambos modelos; no PDF original. UNIQUE relación según inventario y respuesta provisional A, no certificada. Réplicas definitivas A/B inaccesibles en esta sesión; no declarar respuesta oficial definitiva ni ausencia de anulaciones. Asociación candidata III.3 separada de agrupación genérica. Fuentes Oracle indicadas para revisión, no abiertas en esta sesión. Recorridos candidatos global y 2026: tres claves adicionales. 
+
+Siguiente lote: Java y Spring Boot, supuesto I A4–7/B5,4,6,7: controlador REST, excepciones, comparación Java, Maven/Spring Boot. Recuperar enunciados y opciones; mantener pendientes las definitivas y cotejo UNIQUE.
