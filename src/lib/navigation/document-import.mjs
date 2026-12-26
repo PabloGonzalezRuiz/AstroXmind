@@ -112,7 +112,7 @@ export function importOriginalBytes(items){
   }
   if(fragments.map(f=>f.text).join('')!==source)fail();
   const original=await makeOriginal(name,bytes);
-  const norm=/^(BOE-A-[0-9]{4}-[0-9]+)\.pdf$/.exec(name)?.[1];
+  const norm=/^((?:BOE-A|DOUE-L)-[0-9]{4}-[0-9]+)\.pdf$/.exec(name)?.[1];
   if(norm&&!source.slice(0,4000).split(/\r?\n/).includes('Referencia: '+norm))fail();
   const version=norm?await hashText(JSON.stringify({source:hash,nodes:output.nodes,original:original.sha256})):null;
   for(const [i,n] of output.nodes.entries()){

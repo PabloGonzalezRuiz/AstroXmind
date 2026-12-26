@@ -263,3 +263,20 @@ test('long legislative heading is preserved, title bounds shared with review UI'
  await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:title+'x'})],{created}),/título nuevo inválido/);
  await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:'a\nb'})],{created}),/título nuevo inválido/);
 });
+
+test('ENERO-LITE: explicit DOUE identity with long literal Markdown, bounded and idempotent',async()=>{
+ const {maxDocumentMarkdownChars,parseSafeMarkdown}=await import('../src/lib/navigation/document-block-format.mjs');
+ const {validateCorpusIdentity,readCorpusMarker}=await import('../src/lib/navigation/document-import-format.mjs');
+ const norm='DOUE-L-2099-999999',literal='Párrafo sintético de prueba.\n\n'.repeat(6000);
+ const items=await corpusFixture({norm,parent:'A',text:literal});
+ const text=items[1].blocks.map(b=>b.markdown).join('');assert(text.length>120000&&text.length<maxDocumentMarkdownChars);
+ assert.equal(text,'## Artículo 1.\n\n'+literal+'\n');
+ const first=await planDocumentImport(snapshot,items,{created}),next=snapshotAfter(snapshot,first.plan);
+ const records=first.plan.files.filter(f=>f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ assert.equal(records.length,2);assert(records.every(r=>r.corpus.norm===norm));
+ for(const r of records){const d=first.plan.files.find(f=>f.id===r.documentId);assert.deepEqual(readCorpusMarker(d.markdown),r.corpus);}
+ assert.equal(records.find(r=>r.corpus.unit==='article-1').blocks.map(b=>b.markdown).join(''),text);
+ const retry=await planDocumentImport(next,items,{created});assert.equal(retry.plan.files.length,0);assert.equal(Object.keys(retry.reused).length,2);
+ const invalid={...records[0].corpus,norm:'OTHER-2099-999999'};assert.throws(()=>validateCorpusIdentity(invalid),/identidad/);
+ const tooLong='x'.repeat(maxDocumentMarkdownChars+1);assert.throws(()=>splitImportMarkdown(tooLong),/grande/);assert.throws(()=>parseSafeMarkdown(tooLong),/inválido/);
+});

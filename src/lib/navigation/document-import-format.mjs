@@ -7,7 +7,7 @@ import {normalizeNavigationDate} from './index.mjs';
 export const maxOriginalBytes=640*1024;
 export const maxImportDocuments=512;
 export const importArchiveDirectory='imports/documents/';
-import {importKinds,splitImportMarkdown} from './document-block-format.mjs';
+import {maxDocumentMarkdownChars,importKinds,splitImportMarkdown} from './document-block-format.mjs';
 export {importKinds,splitImportMarkdown,parseImportMarkdown,validateImportBlock} from './document-block-format.mjs';
 import {renderContentBlocks} from './document-blocks.mjs';
 const fail=m=>{throw Error('Importación: '+m);};
@@ -27,14 +27,14 @@ const shaBytes=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest
 const hashPattern=/^[a-f0-9]{64}$/;
 export function validateCorpusIdentity(corpus){
  if(!corpus||Object.keys(corpus).sort().join(',')!=='norm,unit,unitHash,version'||
- !/^BOE-A-[0-9]{4}-[0-9]{1,10}$/.test(corpus.norm)||!/^[-A-Za-z0-9_]{1,128}$/.test(corpus.unit)||
+ !/^(?:BOE-A|DOUE-L)-[0-9]{4}-[0-9]{1,10}$/.test(corpus.norm)||!/^[-A-Za-z0-9_]{1,128}$/.test(corpus.unit)||
  !hashPattern.test(corpus.version)||!hashPattern.test(corpus.unitHash))fail('identidad de corpus inválida.');
 }
 export const corpusMarker=c=>c?'# astroxmind-corpus: '+c.norm+' '+c.unit+' '+c.version+' '+c.unitHash+'\n':'';
 export function readCorpusMarker(header){
  const lines=header.split(/\r?\n/).filter(l=>/^\s*#\s*astroxmind-corpus:/.test(l));
  if(!lines.length)return null;
- const match=lines.length===1&&/^# astroxmind-corpus: (BOE-A-[0-9]{4}-[0-9]+) ([-A-Za-z0-9_]{1,128}) ([a-f0-9]{64}) ([a-f0-9]{64})$/.exec(lines[0]);
+ const match=lines.length===1&&/^# astroxmind-corpus: ((?:BOE-A|DOUE-L)-[0-9]{4}-[0-9]+) ([-A-Za-z0-9_]{1,128}) ([a-f0-9]{64}) ([a-f0-9]{64})$/.exec(lines[0]);
  if(!match)fail('marca de corpus inválida.');
  return {norm:match[1],unit:match[2],version:match[3],unitHash:match[4]};
 }
@@ -117,7 +117,7 @@ export function validateImportRecord(record){
   if(!/^b[1-9][0-9]*$/.test(b.id)||ids.has(b.id)||!importKinds.includes(b.kind)||typeof b.markdown!=='string'||!hashPattern.test(b.sha256))fail('bloque inválido o duplicado.');
   ids.add(b.id);size+=b.markdown.length;
  }
- if(size>120000)fail('contenido derivado demasiado grande.');
+ if(size>maxDocumentMarkdownChars)fail('contenido derivado demasiado grande.');
  // Never publish an empty automatic extraction as if it were the original.
  if(!record.blocks.some(b=>b.markdown.trim())&&record.method!=='manual')fail('no hay texto extraído; corrige la propuesta.');
 }
