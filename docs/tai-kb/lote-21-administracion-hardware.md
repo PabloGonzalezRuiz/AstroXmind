@@ -29,3 +29,13 @@ Informática/Hardware/Almacenamiento. SSD almacena datos persistentemente en mem
 | kb-system-bus | 24 | 23 | d | q-6f1fa0502ffde1594a7f9e79b02dcfbc088a249e821d451927e9de607d93e14e | q-fbb7c1ef09af6e95b4df23f4996f3b0b2aae4f3534e3ba9170e54dc52c01713d |
 | kb-ssd | 25 | 28 | c | q-0a2c191c7f812ec3f2d032aac5bd707ad7793181fb0e60e510fcc53040ec7e0e | q-07af52458fdb47b55ae5cd7ab980dbbd3c76f8f0e03c4685a18ddf89ba0dd88b |
 IDs Libre-2026-2026Libre1Mod1:primera parte:0:N y Libre-2026-2026Libre1Mod2:primera parte:0:N. Seis hashes coincidentes (SSD cotejado lote 20). Origen directo, frecuencia ordinaria 1 por unidad, reserva 0, un año, cero certificadas. Códigos editoriales pendientes. Asociaciones candidatas bloque I administración electrónica y II hardware; verificar programa. Recorridos global y anual candidatos; marcar histórica A20 y no incorporarla como derecho vigente. Fuentes oficiales normativas y técnicas no consultadas directamente. Siguiente A14–19, ENS y ENI localizados parcialmente. Sin producción.
+
+## CERT-04E — Identidad extraída de bank.json
+| Reserva | A | B | UID A | UID B | A provisional |
+|---|---|---|---|---|---|
+| 0 | 20 | 17 | q-9bd50777ad87eb88b94c0d584fca79ba855aa8baa1e98c541aa290feb3ddd0e8 | q-c8d5bf6152d68e6a30d58b5df5e3cd03c48916d4d5400dd1013a17314b64562b | c |
+| 0 | 21 | 22 | q-fcef71fb9c82e7f8318a9f809718b5c030c5f28c650cab1f4ad58a2ae2b2da22 | q-9b74c57c668d500226d271fc92f2af3e508b485ce3505cdb47a5eee062261d95 | c |
+| 0 | 22 | 21 | q-9b004bb10bd043cf7f888aed3242dd906e2622150ec045156483039ec4e65a2f | q-f491b0bc037314618ef5dd0e9089181d6ba2f95484bd59835a0a1dafe08cf1ea | a |
+| 0 | 23 | 24 | q-b4050a141d8673a5b5d4c3c7624122f6b807cbe56c11d59f9293b69b0078ed53 | q-28f030f3b9c6dfa14e41eebf03e3e7b427560e513fc1610702414e8f438108e0 | a |
+| 0 | 24 | 23 | q-6f1fa0502ffde1594a7f9e79b02dcfbc088a249e821d451927e9de607d93e14e | q-fbb7c1ef09af6e95b4df23f4996f3b0b2aae4f3534e3ba9170e54dc52c01713d | d |
+| 0 | 25 | 28 | q-0a2c191c7f812ec3f2d032aac5bd707ad7793181fb0e60e510fcc53040ec7e0e | q-07af52458fdb47b55ae5cd7ab980dbbd3c76f8f0e03c4685a18ddf89ba0dd88b | c |
