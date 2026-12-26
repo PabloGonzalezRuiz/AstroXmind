@@ -1,0 +1,4612 @@
+{
+  "status": "semantic-first-pass",
+  "rows": [
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:1",
+      "unit": "kb-ce-art64",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-81789520f222d637ea42acccd8a1c83a44e6c357d5a8c34ac3b1ed85b8f0f28b",
+      "note": "Refrendo por presidente del Gobierno o ministros competentes; excepciones art.64.1 presidente Congreso.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64",
+      "canonical": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0750-articulo-064.mdx",
+        "id": "Constitucion1978.TituloII.Articulo064"
+      },
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:2",
+      "unit": "kb-ce-art55",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-bced487d1329c252af93fa415dacc296e26c010f2d51343594c3bd615461cef9",
+      "note": "Título I capítulo V, art.55; distinguir suspensión general e individual.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55",
+      "canonical": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+        "id": "Constitucion1978.TituloI.CapituloV.Articulo055"
+      },
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "relevant-text-inspected"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:3",
+      "unit": "kb-ce-art68",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-efd73057ea36905d89de267ee146b12b139dd1944e3604f90c06f26b3c9a1561",
+      "note": "Provincia; Ceuta y Melilla representadas cada una por un diputado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68",
+      "canonical": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx",
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo068"
+      },
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:4",
+      "unit": "kb-gobierno-art18",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-736fa8bb9a0620173d259c79311e36190860f9fb3ebd75fb0812f47c899ff48a",
+      "note": "Secretario del Consejo de Ministros: ministro de la Presidencia, art.18.1.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336&p=20230629#a18",
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "relevant-text-inspected"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:5",
+      "unit": "kb-ce-art78",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-84d3f7cff9954da502e42412fa9ceb97302b621da0bdbb855e9d305663180d88",
+      "note": "Diputaciones Permanentes continúan hasta constitución de nuevas Cortes, art.78.3; distinguir composición art.78.1.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "canonical": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx",
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo078"
+      },
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:6",
+      "unit": "kb-transparencia-art24",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-6d726c0f7b89ca034e98923d1a2b27dda82c75694357505069cd122259110703",
+      "note": "Tres meses y silencio desestimatorio, art.24.4.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:7",
+      "unit": "kb-gobierno-abierto-iv",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-111442a216847fb01de365ba7ff257d0e80b6b681bb4d5d45c2afdabba5d1435",
+      "note": "IV Plan 2020–2024: respuesta histórica a; no confundir con plan vigente.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "historical-review-required",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:8",
+      "unit": "kb-ley53-1984-art18",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3df5ad3838e2c6de187763e4600c3c1ca89868c17d9bf5a465bf9c801216eab9",
+      "note": "Inscripción en registros de personal correspondientes; requisito para acreditar haberes del segundo puesto público.",
+      "source": "https://www.boe.es/eli/es/l/1984/12/26/53",
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "relevant-text-inspected"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:9",
+      "unit": "kb-ley39-2006-art30",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-c6496ee035425cf808b3c06c50f7c909aec52d8742414ddb73f29e4ad19fb865",
+      "note": "Revisión a instancia interesado, representantes o de oficio; causas art.30 pendientes de cotejo.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990",
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:10",
+      "unit": "kb-lo3-2007-art49",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ef45debf3cf37ab33c552a3433087e8dc45c3b7d7033fd95978468b58a9f4308",
+      "note": "Medidas de fomento especialmente para pymes; distinguir obligación de planes art.45.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:11",
+      "unit": "kb-dni-validez",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4ea391818991fe064645a51f8e84557d53cc92d737956630c7d9a8b158d486be",
+      "note": "Dos años menores de cinco; régimen histórico RD1553/2005, revisar sustitución por RD255/2025 antes de certificar vigencia.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "historical-review-required",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:12",
+      "unit": "kb-ley6-2020-art4",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c",
+      "note": "Certificados cualificados máximo cinco años, art.4 Ley6/2020; distinguir validez física DNI.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:13",
+      "unit": "kb-derechos-digitales",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c",
+      "note": "Título X incluye testamento, olvido y desconexión; igualdad/no discriminación no es rúbrica autónoma enumerada, no negar derecho general.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:14",
+      "unit": "kb-lo3-2018-art34",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-60770f6196ee15a4921d407c800bf2b15ae4bc3e0f33bea562dcbdedbf3d0d56",
+      "note": "Comunicar designación, nombramiento y cese DPD en diez días, art.34.3.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673&p=20230221",
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:15",
+      "unit": "kb-ens-criptografia",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-f5922b044d0056c741d963a769bca4b045c3d8a8193e3c242f24303c3be1a315",
+      "note": "Criptografía protege confidencialidad; distinguir otras dimensiones y medidas ENS.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:16",
+      "unit": "kb-nti-intermediacion",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-f9df42fe1f47331d3de8dcb4a85d2733a71a58aa623df1e8e951e035014e24e0",
+      "note": "Banco marca d: servicios web; opción a también parece compatible con NTI, revisar literal y plantilla definitiva.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:17",
+      "unit": "kb-ccn-elena",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff",
+      "note": "ELENA simulador de cibervigilancia según banco; catálogo histórico, comprobar GLORIA y MONICA.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "historical-review-required",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:18",
+      "unit": "kb-circab",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4d0722eb1ca1d99030549599601818278565d6635c21a455178634b8819ef7cc",
+      "note": "CIRCAB según banco; revisar denominación y catálogo histórico, opción ENVIA también requiere contraste.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "historical-review-required",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:19",
+      "unit": "kb-ce-art54",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-998b356c5a5cfd0b50c29d70839603f291fbd3959e68c59507a26c98fd7c1181",
+      "note": "Defensor del Pueblo alto comisionado de Cortes Generales, art.54.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+      "canonical": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+        "id": "Constitucion1978.TituloI.CapituloIV.Articulo054"
+      },
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "relevant-text-inspected"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:20",
+      "unit": "kb-wcag",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-40494eaab281df2ef7e9561588d9ce0852763f141527e0790782ef91683cd573",
+      "note": "WCAG pautas W3C para accesibilidad web; distinguir versión exigible legalmente de última recomendación.",
+      "source": null,
+      "canonical": null,
+      "origin": "direct",
+      "vigency": "current-text-review-pending",
+      "sourceStatus": "pending-full-article-check"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:21",
+      "unit": "kb-lightning",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee",
+      "note": "Lightning: conector propietario Apple para datos y carga; histórico, no universal en dispositivos actuales.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:22",
+      "unit": "kb-sql-command-types",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9",
+      "note": "DELETE elimina filas; DROP elimina objetos; INSERT añade filas, UPDATE modifica y GRANT concede permisos. Separar fragmentos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:23",
+      "unit": "kb-kubernetes-objects",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08",
+      "note": "Pod, Service, Volume y Namespace son básicos según documentación histórica; Job y Deployment son controladores. Volume no siempre objeto API independiente.",
+      "origin": "direct",
+      "source": "https://kubernetes.io/es/docs/concepts/",
+      "sourceStatus": "primary-consulted"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:24",
+      "unit": "kb-cpu-alu",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-dea37fc634a7750ba608c5b44a8e4ba97c5046e5026b9dc464add10663c85959",
+      "note": "ALU unidad aritmético-lógica de CPU: operaciones aritméticas y booleanas.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:25",
+      "unit": "kb-cisc",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-74e83ea5ad311f63adc12ba2712538bca8d138a2fe0d85f31c16116cbccf38c9",
+      "note": "CISC repertorio complejo, históricamente microprogramación frecuente, no requisito universal.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:26",
+      "unit": "kb-raid-levels",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-e931a35e64f117e5a691d35a2a0348bfd167b5ca18a4cb559920cbe349936009",
+      "note": "RAID4 paridad dedicada única; RAID5 distribuida mínimo 3; RAID6 doble paridad mínimo 4; RAID10 clásico mínimo 4.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:27",
+      "unit": "kb-sata",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e",
+      "note": "SATA interfaz serie de almacenamiento; distinguir PATA y NVMe.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:28",
+      "unit": "kb-usb",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-33b171a6f2f80594545ffac47bd7287c936cbdd314eae0c75e6f67efa5aafdd6",
+      "note": "USB-C conector, no versión de protocolo; USB 3.2 hasta 20 Gbps, USB2 hasta 480 Mbps; Gen1/Gen2 no difieren exclusivamente en velocidad física, también codificación.",
+      "origin": "direct",
+      "source": "https://usb.org/usb-32-0",
+      "sourceStatus": "primary-consulted"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:29",
+      "unit": "kb-dijkstra",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f",
+      "note": "Dijkstra caminos mínimos desde origen con pesos no negativos; Prim/Kruskal árbol expansión mínima, Floyd-Warshall todos pares.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:30",
+      "unit": "kb-pdf-standards",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5ec10d0d60737ab2c8d7452a6771c6a4e1723db9e29f5ea590f6a9a053b21d37",
+      "note": "PDF/A archivo, PDF/UA accesibilidad, PDF/E ingeniería, PDF/X impresión; PDF/I no corresponde.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:31",
+      "unit": "kb-macos-versions",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ecdf738b1ed3d872bd3c5b04b67e182e7576722a4abd7700c5b437d4248e77db",
+      "note": "Ventura es posterior a Monterey, Big Sur y Sierra; respuesta relativa a alternativas, no versión actual.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:32",
+      "unit": "kb-windows-rpc",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f",
+      "note": "DLL en proceso debe coincidir arquitectura; RPC entre 32 y 64 bits local o remoto; fuente primaria pendiente.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:33",
+      "unit": "kb-sql-transactions",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a",
+      "note": "ACID atomicidad, consistencia, aislamiento, durabilidad; ampliar transacciones existentes.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:34",
+      "unit": "kb-object-db-types",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb",
+      "note": "BDOO admite objetos complejos, identidad independiente y tipos extensibles; no conjunto fijo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:35",
+      "unit": "kb-sql-server-ml",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73",
+      "note": "SQL Server Machine Learning Services ejecuta Python y R con datos relacionales.",
+      "origin": "direct",
+      "source": "https://learn.microsoft.com/sql/machine-learning/sql-server-machine-learning-services",
+      "sourceStatus": "primary-consulted"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:36",
+      "unit": "kb-er-entity",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7",
+      "note": "Entidad objeto real o abstracto sobre el que se almacena información; opción d también parece plausible, revisar literal Métrica v3.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:37",
+      "unit": "kb-ansi-sparc",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe",
+      "note": "ANSI/SPARC externo, conceptual, interno/físico; c incorrecta, d también problemática: interno no es lógico conceptual. Revisar definitiva.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:38",
+      "unit": "kb-transpiler",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-29f99052bfeb25fdf0911d02bd59fa624ef02bf7a65088cc30831e7865542ae4",
+      "note": "Transpilador traduce código fuente a otro código fuente; compilador cruzado genera para otra plataforma; no necesariamente compilador e intérprete simultáneos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:39",
+      "unit": "kb-oop-overloading",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0714f8d462500d24dcb19120a1d0f5164653402157a7e6e5339aab319d792409",
+      "note": "Sobrecarga: mismo nombre, distintas firmas; distinguir sobrescritura y tipo de retorno solo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:40",
+      "unit": "kb-arrays",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2",
+      "note": "Array C++ elementos homogéneos contiguos; inicialización mostrada válida. Bytecode también puede describirse como binario compilado: revisar ambigüedad.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending"
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:41",
+      "unit": "kb-jdbc",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:42",
+      "unit": "kb-db-anomalies",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:43",
+      "unit": "kb-sql-command-types",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:44",
+      "unit": "kb-grasp",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:45",
+      "unit": "kb-oop-aggregation",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:46",
+      "unit": "kb-uml",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:47",
+      "unit": "kb-apache-java-libraries",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:48",
+      "unit": "kb-dotnet-runtime",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:49",
+      "unit": "kb-dotnet-poco",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:50",
+      "unit": "kb-rest-uri",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:51",
+      "unit": "kb-ws-secureconversation",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:52",
+      "unit": "kb-wsil",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:53",
+      "unit": "kb-gecko",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:54",
+      "unit": "kb-xop",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:55",
+      "unit": "kb-js-frameworks",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:56",
+      "unit": "kb-secure-sdlc",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:57",
+      "unit": "kb-wcag",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:58",
+      "unit": "kb-testing-types",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:59",
+      "unit": "kb-metrica-manuals",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:60",
+      "unit": "kb-version-control-tools",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:61",
+      "unit": "kb-os-kernel",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:62",
+      "unit": "kb-unix-init",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:63",
+      "unit": "kb-virtualization",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:64",
+      "unit": "kb-backup-differential",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:65",
+      "unit": "kb-kubernetes-objects",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:66",
+      "unit": "kb-mail-protocols",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:67",
+      "unit": "kb-cmip",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:68",
+      "unit": "kb-snmp",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:69",
+      "unit": "kb-ecdsa",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:70",
+      "unit": "kb-signature-pades",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:71",
+      "unit": "kb-osi-layers",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:72",
+      "unit": "kb-plastic-fiber",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:73",
+      "unit": "kb-ipv6-multicast",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:74",
+      "unit": "kb-osi-layers",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:75",
+      "unit": "kb-itu",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:76",
+      "unit": "kb-tls-certificate",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:77",
+      "unit": "kb-captive-portal",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:78",
+      "unit": "kb-vpn-protocols",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:79",
+      "unit": "kb-csma-cd",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:80",
+      "unit": "kb-network-switching",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:1",
+      "unit": "kb-soho",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:2",
+      "unit": "kb-android-customization",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:3",
+      "unit": "kb-sql-server-ml",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:4",
+      "unit": "kb-go-language",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:5",
+      "unit": "kb-wps",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:1",
+      "unit": "kb-er-cardinality",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:2",
+      "unit": "kb-java-visibility",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:3",
+      "unit": "kb-object-collections",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:4",
+      "unit": "kb-sql-command-types",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:5",
+      "unit": "kb-plsql",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:6",
+      "unit": "kb-pattern-adapter",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:7",
+      "unit": "kb-uml",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:8",
+      "unit": "kb-uml",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:9",
+      "unit": "kb-dotnet-maui",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:10",
+      "unit": "kb-rd1112-art3",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:11",
+      "unit": "kb-jdbc",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:12",
+      "unit": "kb-microprofile",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:13",
+      "unit": "kb-testing-tools",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:14",
+      "unit": "kb-code-quality-tools",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:15",
+      "unit": "kb-tls13",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:16",
+      "unit": "kb-mobile-push",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:17",
+      "unit": "kb-css",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:18",
+      "unit": "kb-material-design",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:19",
+      "unit": "kb-csrf",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:20",
+      "unit": "kb-ci-jenkins",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:1",
+      "unit": "kb-js-operators",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:2",
+      "unit": "kb-cookie-samesite",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:3",
+      "unit": "kb-php-session",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:4",
+      "unit": "kb-bootstrap",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:5",
+      "unit": "kb-json-parse",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:1",
+      "unit": "kb-windows-dns-cache",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:2",
+      "unit": "kb-windows-local-user",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:3",
+      "unit": "kb-thin-provisioning",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:4",
+      "unit": "kb-checkmk",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:5",
+      "unit": "kb-ipv4-cidr",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:6",
+      "unit": "kb-arp",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:7",
+      "unit": "kb-ipv4-limites",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:8",
+      "unit": "kb-squid",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:9",
+      "unit": "kb-mfa",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:10",
+      "unit": "kb-mail-ports",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:11",
+      "unit": "kb-autofirma-hash",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:12",
+      "unit": "kb-ieee-80211",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:13",
+      "unit": "kb-ssh-port",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:14",
+      "unit": "kb-iis-reset",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:15",
+      "unit": "kb-tcpdump",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:16",
+      "unit": "kb-apache-virtualhost",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:17",
+      "unit": "kb-vlan-8021q",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:18",
+      "unit": "kb-ccn-ada",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:19",
+      "unit": "kb-waf",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:20",
+      "unit": "kb-windows-routing",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:1",
+      "unit": "kb-ad-ds",
+      "answer": "c",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:2",
+      "unit": "kb-pptp",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:3",
+      "unit": "kb-poe",
+      "answer": "d",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:4",
+      "unit": "kb-oracle-rman",
+      "answer": "a",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:5",
+      "unit": "kb-ipv4-limites",
+      "answer": "b",
+      "answerStatus": "provisional",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true
+    }
+  ],
+  "route": {
+    "id": "exam-2023",
+    "units": [
+      "kb-ce-art64",
+      "kb-ce-art55",
+      "kb-ce-art68",
+      "kb-gobierno-art18",
+      "kb-ce-art78",
+      "kb-transparencia-art24",
+      "kb-gobierno-abierto-iv",
+      "kb-ley53-1984-art18",
+      "kb-ley39-2006-art30",
+      "kb-lo3-2007-art49",
+      "kb-dni-validez",
+      "kb-ley6-2020-art4",
+      "kb-derechos-digitales",
+      "kb-lo3-2018-art34",
+      "kb-ens-criptografia",
+      "kb-nti-intermediacion",
+      "kb-ccn-elena",
+      "kb-circab",
+      "kb-ce-art54",
+      "kb-wcag",
+      "kb-lightning",
+      "kb-sql-command-types",
+      "kb-kubernetes-objects",
+      "kb-cpu-alu",
+      "kb-cisc",
+      "kb-raid-levels",
+      "kb-sata",
+      "kb-usb",
+      "kb-dijkstra",
+      "kb-pdf-standards",
+      "kb-macos-versions",
+      "kb-windows-rpc",
+      "kb-sql-transactions",
+      "kb-object-db-types",
+      "kb-sql-server-ml",
+      "kb-er-entity",
+      "kb-ansi-sparc",
+      "kb-transpiler",
+      "kb-oop-overloading",
+      "kb-arrays",
+      "kb-jdbc",
+      "kb-db-anomalies",
+      "kb-grasp",
+      "kb-oop-aggregation",
+      "kb-uml",
+      "kb-apache-java-libraries",
+      "kb-dotnet-runtime",
+      "kb-dotnet-poco",
+      "kb-rest-uri",
+      "kb-ws-secureconversation",
+      "kb-wsil",
+      "kb-gecko",
+      "kb-xop",
+      "kb-js-frameworks",
+      "kb-secure-sdlc",
+      "kb-testing-types",
+      "kb-metrica-manuals",
+      "kb-version-control-tools",
+      "kb-os-kernel",
+      "kb-unix-init",
+      "kb-virtualization",
+      "kb-backup-differential",
+      "kb-mail-protocols",
+      "kb-cmip",
+      "kb-snmp",
+      "kb-ecdsa",
+      "kb-signature-pades",
+      "kb-osi-layers",
+      "kb-plastic-fiber",
+      "kb-ipv6-multicast",
+      "kb-itu",
+      "kb-tls-certificate",
+      "kb-captive-portal",
+      "kb-vpn-protocols",
+      "kb-csma-cd",
+      "kb-network-switching",
+      "kb-soho",
+      "kb-android-customization",
+      "kb-go-language",
+      "kb-wps",
+      "kb-er-cardinality",
+      "kb-java-visibility",
+      "kb-object-collections",
+      "kb-plsql",
+      "kb-pattern-adapter",
+      "kb-dotnet-maui",
+      "kb-rd1112-art3",
+      "kb-microprofile",
+      "kb-testing-tools",
+      "kb-code-quality-tools",
+      "kb-tls13",
+      "kb-mobile-push",
+      "kb-css",
+      "kb-material-design",
+      "kb-csrf",
+      "kb-ci-jenkins",
+      "kb-js-operators",
+      "kb-cookie-samesite",
+      "kb-php-session",
+      "kb-bootstrap",
+      "kb-json-parse",
+      "kb-windows-dns-cache",
+      "kb-windows-local-user",
+      "kb-thin-provisioning",
+      "kb-checkmk",
+      "kb-ipv4-cidr",
+      "kb-arp",
+      "kb-ipv4-limites",
+      "kb-squid",
+      "kb-mfa",
+      "kb-mail-ports",
+      "kb-autofirma-hash",
+      "kb-ieee-80211",
+      "kb-ssh-port",
+      "kb-iis-reset",
+      "kb-tcpdump",
+      "kb-apache-virtualhost",
+      "kb-vlan-8021q",
+      "kb-ccn-ada",
+      "kb-waf",
+      "kb-windows-routing",
+      "kb-ad-ds",
+      "kb-pptp",
+      "kb-poe",
+      "kb-oracle-rman"
+    ]
+  },
+  "fundamental": {
+    "units": [
+      "kb-ce-art57",
+      "kb-ce-art9",
+      "kb-ce-art78",
+      "kb-ce-art66",
+      "kb-gobierno-art21",
+      "kb-ce-art99",
+      "kb-ods1",
+      "kb-trebep-art78",
+      "kb-transparencia-art36",
+      "kb-lo1-2004-art4",
+      "kb-discapacidad-art4",
+      "kb-dnie-zonas",
+      "kb-eidas-anexo3",
+      "kb-ley6-2020-art8",
+      "kb-lo3-2018-art96",
+      "kb-lo3-2018-art79",
+      "kb-eni-da1",
+      "kb-ens-compromiso",
+      "kb-ens-art13",
+      "kb-rd209-2003-art18",
+      "kb-pid-services",
+      "kb-rd203-2021-art2",
+      "kb-cpu-cache",
+      "kb-system-bus",
+      "kb-ssd",
+      "kb-hdmi-bandwidth",
+      "kb-raid-levels",
+      "kb-ipp",
+      "kb-csv",
+      "kb-json-types",
+      "kb-android-kernel",
+      "kb-ios-sandbox",
+      "kb-nosql-types",
+      "kb-object-collections",
+      "kb-object-identity",
+      "kb-kimball-outrigger",
+      "kb-relational-degree",
+      "kb-er-attributes",
+      "kb-js-conditional",
+      "kb-red-black-tree",
+      "kb-sql-command-types",
+      "kb-sql-transactions",
+      "kb-sql-trigger",
+      "kb-pattern-observer",
+      "kb-oop-overriding",
+      "kb-java-jit",
+      "kb-dotnet-runtime",
+      "kb-dotnet-assemblies",
+      "kb-wsdl",
+      "kb-http-methods",
+      "kb-html-structure",
+      "kb-xml-wellformed",
+      "kb-rd1112-art3",
+      "kb-mfa",
+      "kb-testing-tools",
+      "kb-pull-request",
+      "kb-testing-types",
+      "kb-filesystem-interoperability",
+      "kb-linux-tail",
+      "kb-linux-cron",
+      "kb-hypervisor-types",
+      "kb-backup-321",
+      "kb-docker-lifecycle",
+      "kb-kubernetes-control-plane",
+      "kb-ad-ds",
+      "kb-switch-port-security",
+      "kb-vulnerability-nvd",
+      "kb-password-strength",
+      "kb-cpd-tia942",
+      "kb-osi-layers",
+      "kb-network-switching",
+      "kb-ipv4-cidr",
+      "kb-ipv6-hop",
+      "kb-tls13",
+      "kb-http-status",
+      "kb-pharming",
+      "kb-dmz",
+      "kb-bus-termination",
+      "kb-vlan-8021q",
+      "kb-espana-digital-cuantica",
+      "kb-key-exchange-strength",
+      "kb-ley4-2023-art79",
+      "kb-sort-radix",
+      "kb-ble-extended-advertising",
+      "kb-sql-unique",
+      "kb-sql-join",
+      "kb-sql-group",
+      "kb-spring-rest",
+      "kb-java-junit-exceptions",
+      "kb-java-comparison",
+      "kb-maven-spring-run",
+      "kb-dotnet-trace",
+      "kb-csharp-async",
+      "kb-xml-attributes",
+      "kb-js-fetch",
+      "kb-python-tensorflow",
+      "kb-js-dom",
+      "kb-html-semantics",
+      "kb-aria-menu",
+      "kb-git-fetch",
+      "kb-web-xss",
+      "kb-github-workflows",
+      "kb-tomcat-lifecycle",
+      "kb-git-data-model",
+      "kb-algorithm-greedy",
+      "kb-oracle-create-user",
+      "kb-ipv4-limites",
+      "kb-ipv4-capacidad",
+      "kb-dhcp-relay",
+      "kb-linux-routing",
+      "kb-systemd-services",
+      "kb-firewalld-zones",
+      "kb-linux-tcp-diagnostics",
+      "kb-linux-tar",
+      "kb-linux-audit",
+      "kb-mail-ports",
+      "kb-powershell-copy",
+      "kb-linux-rp-filter",
+      "kb-windows-firewall",
+      "kb-lvm-xfs",
+      "kb-ce-art33",
+      "kb-ce-art54",
+      "kb-ce-art62",
+      "kb-lo3-1981-art3",
+      "kb-ce-art71",
+      "kb-ce-art77",
+      "kb-ce-art159",
+      "kb-ley50-1997-identidad",
+      "kb-ce-art113",
+      "kb-ley39-2015-art11",
+      "kb-clave-firma-centralizada",
+      "kb-ley19-2013-art17",
+      "kb-dnie-certificados-vigencia",
+      "kb-ley56-2007-art1",
+      "kb-rgpd-art5-minimizacion",
+      "kb-ley39-2015-art44",
+      "kb-rd203-2021-sede-contenido",
+      "kb-eidas-nodo-saml",
+      "kb-flynn",
+      "kb-hexadecimal",
+      "kb-tree-234",
+      "kb-queue",
+      "kb-abstract-data-type",
+      "kb-os-kernel",
+      "kb-android-ndk",
+      "kb-relational-foreign-key",
+      "kb-object-db-matisse",
+      "kb-oql",
+      "kb-er-cardinality",
+      "kb-db-normalization",
+      "kb-er-association",
+      "kb-boolean-logic",
+      "kb-parameter-passing",
+      "kb-loop-termination",
+      "kb-oop-generalization",
+      "kb-uml",
+      "kb-pattern-composite",
+      "kb-dotnet-maui",
+      "kb-aspnet-razor",
+      "kb-jakarta-persistence",
+      "kb-distributed-scalability",
+      "kb-rest-stateless",
+      "kb-html-mouse-events",
+      "kb-rd1112-art12",
+      "kb-atag",
+      "kb-version-control-tools",
+      "kb-os-threads",
+      "kb-windows-sfc",
+      "kb-ethernet-jumbo",
+      "kb-arp",
+      "kb-network-star",
+      "kb-storage-san-nas",
+      "kb-mail-imap-pop",
+      "kb-poe",
+      "kb-ieee-80211",
+      "kb-ccn-lucia",
+      "kb-signature-cades",
+      "kb-network-attack-types",
+      "kb-lpwan",
+      "kb-tcpip-layers",
+      "kb-ietf",
+      "kb-ftp-transfer",
+      "kb-social-engineering",
+      "kb-honeypot",
+      "kb-ccn-emma",
+      "kb-display-resolution",
+      "kb-lcd-panels",
+      "kb-rstp",
+      "kb-css-units",
+      "kb-swiftui",
+      "kb-html-input-constraints",
+      "kb-accessibility-testing",
+      "kb-server-side-rendering",
+      "kb-apache-cxf",
+      "kb-jaxb",
+      "kb-code-quality-tools",
+      "kb-java-datetime",
+      "kb-ws-security",
+      "kb-dotnet-nuget",
+      "kb-db-denormalization",
+      "kb-scrum-retrospective",
+      "kb-soa",
+      "kb-csharp-nullable",
+      "kb-css-specificity",
+      "kb-aria-live",
+      "kb-sql-subqueries-like",
+      "kb-cors",
+      "kb-repository-readme",
+      "kb-linux-fsck",
+      "kb-https-redirect",
+      "kb-network-gateway",
+      "kb-security-dimensions",
+      "kb-ethernet-link-speed",
+      "kb-linux-uname",
+      "kb-sftp-ftps",
+      "kb-apt",
+      "kb-mdm-enrollment",
+      "kb-hash-integrity",
+      "kb-sip-nat",
+      "kb-mysql-accounts",
+      "kb-postfix-helo",
+      "kb-wpa3-enterprise",
+      "kb-nagios-validation",
+      "kb-ce-art64",
+      "kb-ce-art55",
+      "kb-ce-art68",
+      "kb-gobierno-art18",
+      "kb-transparencia-art24",
+      "kb-gobierno-abierto-iv",
+      "kb-ley53-1984-art18",
+      "kb-ley39-2006-art30",
+      "kb-lo3-2007-art49",
+      "kb-dni-validez",
+      "kb-ley6-2020-art4",
+      "kb-derechos-digitales",
+      "kb-lo3-2018-art34",
+      "kb-ens-criptografia",
+      "kb-nti-intermediacion",
+      "kb-ccn-elena",
+      "kb-circab",
+      "kb-wcag",
+      "kb-lightning",
+      "kb-kubernetes-objects",
+      "kb-cpu-alu",
+      "kb-cisc",
+      "kb-sata",
+      "kb-usb",
+      "kb-dijkstra",
+      "kb-pdf-standards",
+      "kb-macos-versions",
+      "kb-windows-rpc",
+      "kb-object-db-types",
+      "kb-sql-server-ml",
+      "kb-er-entity",
+      "kb-ansi-sparc",
+      "kb-transpiler",
+      "kb-oop-overloading",
+      "kb-arrays",
+      "kb-jdbc",
+      "kb-db-anomalies",
+      "kb-grasp",
+      "kb-oop-aggregation",
+      "kb-apache-java-libraries",
+      "kb-dotnet-poco",
+      "kb-rest-uri",
+      "kb-ws-secureconversation",
+      "kb-wsil",
+      "kb-gecko",
+      "kb-xop",
+      "kb-js-frameworks",
+      "kb-secure-sdlc",
+      "kb-metrica-manuals",
+      "kb-unix-init",
+      "kb-virtualization",
+      "kb-backup-differential",
+      "kb-mail-protocols",
+      "kb-cmip",
+      "kb-snmp",
+      "kb-ecdsa",
+      "kb-signature-pades",
+      "kb-plastic-fiber",
+      "kb-ipv6-multicast",
+      "kb-itu",
+      "kb-tls-certificate",
+      "kb-captive-portal",
+      "kb-vpn-protocols",
+      "kb-csma-cd",
+      "kb-soho",
+      "kb-android-customization",
+      "kb-go-language",
+      "kb-wps",
+      "kb-java-visibility",
+      "kb-plsql",
+      "kb-pattern-adapter",
+      "kb-microprofile",
+      "kb-mobile-push",
+      "kb-css",
+      "kb-material-design",
+      "kb-csrf",
+      "kb-ci-jenkins",
+      "kb-js-operators",
+      "kb-cookie-samesite",
+      "kb-php-session",
+      "kb-bootstrap",
+      "kb-json-parse",
+      "kb-windows-dns-cache",
+      "kb-windows-local-user",
+      "kb-thin-provisioning",
+      "kb-checkmk",
+      "kb-squid",
+      "kb-autofirma-hash",
+      "kb-ssh-port",
+      "kb-iis-reset",
+      "kb-tcpdump",
+      "kb-apache-virtualhost",
+      "kb-ccn-ada",
+      "kb-waf",
+      "kb-windows-routing",
+      "kb-pptp",
+      "kb-oracle-rman"
+    ]
+  },
+  "frequency": [
+    {
+      "unit": "kb-ce-art57",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art9",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art78",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art66",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art99",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ods1",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-trebep-art78",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-transparencia-art36",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo1-2004-art4",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-discapacidad-art4",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dnie-zonas",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-eidas-anexo3",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley6-2020-art8",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo3-2018-art96",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo3-2018-art79",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-eni-da1",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ens-compromiso",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ens-art13",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rd209-2003-art18",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pid-services",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rd203-2021-art2",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cpu-cache",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-system-bus",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ssd",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-hdmi-bandwidth",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-raid-levels",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ipp",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-csv",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-json-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-android-kernel",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ios-sandbox",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-nosql-types",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-object-collections",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-object-identity",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-kimball-outrigger",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-relational-degree",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-er-attributes",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-js-conditional",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-red-black-tree",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 4,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 3,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pattern-observer",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oop-overriding",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-java-jit",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-runtime",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-assemblies",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-wsdl",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-http-methods",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-html-structure",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-xml-wellformed",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rd1112-art3",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mfa",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-testing-tools",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pull-request",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-testing-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-filesystem-interoperability",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-tail",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-cron",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-hypervisor-types",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-backup-321",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-docker-lifecycle",
+      "ordinary2026": 4,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-kubernetes-control-plane",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ad-ds",
+      "ordinary2026": 3,
+      "reserve2026": 1,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-switch-port-security",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-vulnerability-nvd",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-password-strength",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cpd-tia942",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-osi-layers",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 2,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-network-switching",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ipv4-cidr",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ipv6-hop",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tls13",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-http-status",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pharming",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dmz",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-bus-termination",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-vlan-8021q",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-espana-digital-cuantica",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-key-exchange-strength",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley4-2023-art79",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sort-radix",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ble-extended-advertising",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-unique",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-join",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-group",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-spring-rest",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-java-junit-exceptions",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-java-comparison",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-maven-spring-run",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-trace",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-csharp-async",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-xml-attributes",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-js-fetch",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-python-tensorflow",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-js-dom",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-html-semantics",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-aria-menu",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-git-fetch",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-web-xss",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-github-workflows",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tomcat-lifecycle",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-git-data-model",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-algorithm-greedy",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oracle-create-user",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ipv4-limites",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-ipv4-capacidad",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dhcp-relay",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-routing",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-systemd-services",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-firewalld-zones",
+      "ordinary2026": 1,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-tcp-diagnostics",
+      "ordinary2026": 2,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-tar",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-audit",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mail-ports",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-powershell-copy",
+      "ordinary2026": 1,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-rp-filter",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-windows-firewall",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lvm-xfs",
+      "ordinary2026": 0,
+      "reserve2026": 1,
+      "ordinary2024": 0,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art33",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art54",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art62",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo3-1981-art3",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art71",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art77",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art159",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley50-1997-identidad",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art113",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art11",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-clave-firma-centralizada",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley19-2013-art17",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dnie-certificados-vigencia",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley56-2007-art1",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rgpd-art5-minimizacion",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley39-2015-art44",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rd203-2021-sede-contenido",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-eidas-nodo-saml",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-flynn",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-hexadecimal",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tree-234",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-queue",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-abstract-data-type",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-os-kernel",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-android-ndk",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-relational-foreign-key",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-object-db-matisse",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oql",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-er-cardinality",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-db-normalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-er-association",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-boolean-logic",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-parameter-passing",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-loop-termination",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oop-generalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-uml",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 3,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pattern-composite",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-maui",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-aspnet-razor",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-jakarta-persistence",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-distributed-scalability",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rest-stateless",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-html-mouse-events",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rd1112-art12",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-atag",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-version-control-tools",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-os-threads",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-windows-sfc",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ethernet-jumbo",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-arp",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-network-star",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-storage-san-nas",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mail-imap-pop",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-poe",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-ieee-80211",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ccn-lucia",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-signature-cades",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-network-attack-types",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lpwan",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tcpip-layers",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ietf",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ftp-transfer",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-social-engineering",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 2,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-honeypot",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ccn-emma",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-display-resolution",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lcd-panels",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rstp",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-css-units",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-swiftui",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-html-input-constraints",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-accessibility-testing",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-server-side-rendering",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-apache-cxf",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-jaxb",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-code-quality-tools",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-java-datetime",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ws-security",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-nuget",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-db-denormalization",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-scrum-retrospective",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-soa",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-csharp-nullable",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-css-specificity",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-aria-live",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-subqueries-like",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cors",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-repository-readme",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-fsck",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-https-redirect",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-network-gateway",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-security-dimensions",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ethernet-link-speed",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-linux-uname",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sftp-ftps",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-apt",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mdm-enrollment",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-hash-integrity",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sip-nat",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mysql-accounts",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 1,
+      "reserve2024": 0,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-postfix-helo",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-wpa3-enterprise",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-nagios-validation",
+      "ordinary2026": 0,
+      "reserve2026": 0,
+      "ordinary2024": 0,
+      "reserve2024": 1,
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art64",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art55",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ce-art68",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-gobierno-art18",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-transparencia-art24",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-gobierno-abierto-iv",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley53-1984-art18",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley39-2006-art30",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo3-2007-art49",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dni-validez",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ley6-2020-art4",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-derechos-digitales",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lo3-2018-art34",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ens-criptografia",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-nti-intermediacion",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ccn-elena",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-circab",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-wcag",
+      "ordinary2023Provisional": 2,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-lightning",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-kubernetes-objects",
+      "ordinary2023Provisional": 2,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cpu-alu",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cisc",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sata",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-usb",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dijkstra",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pdf-standards",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-macos-versions",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-windows-rpc",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-object-db-types",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-sql-server-ml",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-er-entity",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ansi-sparc",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-transpiler",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oop-overloading",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-arrays",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-jdbc",
+      "ordinary2023Provisional": 2,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-db-anomalies",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-grasp",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-oop-aggregation",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-apache-java-libraries",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-dotnet-poco",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-rest-uri",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ws-secureconversation",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-wsil",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-gecko",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-xop",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-js-frameworks",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-secure-sdlc",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-metrica-manuals",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-unix-init",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-virtualization",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-backup-differential",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mail-protocols",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-cmip",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-snmp",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ecdsa",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-signature-pades",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-plastic-fiber",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ipv6-multicast",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-itu",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tls-certificate",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-captive-portal",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-vpn-protocols",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-csma-cd",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-soho",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-android-customization",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-go-language",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-wps",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-java-visibility",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-plsql",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pattern-adapter",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-microprofile",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-mobile-push",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-css",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-material-design",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-csrf",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ci-jenkins",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-js-operators",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-cookie-samesite",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-php-session",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-bootstrap",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-json-parse",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-windows-dns-cache",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-windows-local-user",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-thin-provisioning",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-checkmk",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-squid",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-autofirma-hash",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ssh-port",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-iis-reset",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-tcpdump",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-apache-virtualhost",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-ccn-ada",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-waf",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-windows-routing",
+      "ordinary2023Provisional": 1,
+      "reserve2023Provisional": 0
+    },
+    {
+      "unit": "kb-pptp",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    },
+    {
+      "unit": "kb-oracle-rman",
+      "ordinary2023Provisional": 0,
+      "reserve2023Provisional": 1
+    }
+  ],
+  "stats": {
+    "questions": 135,
+    "existing": 34,
+    "newQuestions": 101,
+    "units": 125,
+    "fundamental": 320,
+    "newUnits": 97
+  },
+  "limitations": "UIDs extracted locally but not embedded; mappings manually assigned from stems and correct options, not certified. Questions 49 POCO, 76 TLS certificate, 80 hub require special review; no official source verification. No production.",
+  "audit02": {
+    "uidCount": 20,
+    "changes": [],
+    "canonical": {
+      "54": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+        "id": "Constitucion1978.TituloI.CapituloIV.Articulo054"
+      },
+      "55": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+        "id": "Constitucion1978.TituloI.CapituloV.Articulo055"
+      },
+      "64": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0750-articulo-064.mdx",
+        "id": "Constitucion1978.TituloII.Articulo064"
+      },
+      "68": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx",
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo068"
+      },
+      "78": {
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx",
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo078"
+      }
+    },
+    "limitations": "UIDs transcribed from direct bank extraction; only selected BOE passages inspected, not complete historical/current comparison; no official answer sheet. No production."
+  },
+  "audit03": {
+    "count": 20,
+    "changes": [],
+    "uidCount": 20,
+    "primaryConsulted": [
+      23,
+      28,
+      35
+    ],
+    "ambiguities": [
+      25,
+      28,
+      36,
+      37,
+      40
+    ],
+    "limitations": "UID and answers transcribed from direct Python bank output; no official definitive answer sheet; no automated post-write comparison. No production."
+  }
+}
