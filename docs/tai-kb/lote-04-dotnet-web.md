@@ -29,3 +29,15 @@ Cada unidad: una pareja candidata distinta, dos ocurrencias, un año efectivo, c
 Siguiente lote: Fetch JavaScript, TensorFlow Python, interacción dinámica web, REST registro recurso (A13–16/B14,15,13,18). Recuperar textos y respuestas; mantener pendientes anteriores.
 
 LOTE-16: kb-html-structure A52/B53 y kb-xml-wellformed A53/B52 incorporadas; ambas frecuencia ordinaria acumulada 2, reserva 0. Véase [lote 16](lote-16-web-accesibilidad-mfa.md) para contenido y UID.
+
+## CERT-04A — Cotejo de identidad (prevalece sobre pendientes anteriores)
+T=teoría, I/II=supuesto; A/B números ordinarios. IDs de tablas anteriores confirmados. UID originales y respuesta A provisional; B sin respuesta en banco.
+
+| Pareja | UID A | UID B | A provisional |
+|---|---|---|---|
+| I8/9 | q-ad85a4095c006842431facdceb7b482f5933cb8ec501acae637b443d61c53bc3 | q-9b0273538db00a488326e7f317a096f930b234c2e765aae28f2d9449bf65f8ea | c |
+| I9/8 | q-0854a89c9a9374667f1669f9b5f56ee66f457e2c769481c672983c899ec518a6 | q-724c79831315a5b953badaba33e960006e5f6166103b5e68062e1054525993ff | b |
+| I10/12 | q-7c239adc549b7d15c5149a0acb6ae3c28c581a9630cd9ee02b7f9976ac28b3f3 | q-43c702e00f2d1022d2b24316b63c72905d683ad7dd931b300e1eefd5a68f9dbd | b |
+| I11/11 | q-c2699c2e6eb1128bcd8598cd63ee4906e353f2699c563d53cb117ee18b9255e7 | q-a60913d09c497dfc598b1af98cd38c53d81d5a392b4b64c55a73c249e26e303d | b |
+| I12/10 | q-72db37d1bcb697caf026c5ad8b575caf70ad2c7176545f38f80948ba3d5fa58d | q-0dcc0dcbc19b50931185b61cce9e1c882b42afef6d737ab444d63da98ca1a7ad | c |
+A8=c, A9=b, A12=c recuperadas. B8 respuesta técnica b, discrepancia con transcripción CERT-01 pendiente de PDF.
