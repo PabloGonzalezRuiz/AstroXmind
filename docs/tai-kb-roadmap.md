@@ -135,3 +135,8 @@ Usar «Preguntas de examen» y «Preguntas de examen expandido» globales; por a
 ## TAI-KB-TRIBUNAL-SOURCES-01
 
 Transversal a todas las tandas de distractores: mantener docs/tai-kb/tribunal-sources.json. Investigar coincidencias literales, traducciones, orden de alternativas, errores distintivos y versiones anteriores al examen; contrastar BOE, documentación oficial, manuales de autores, temarios OneDrive y repositorios externos accesibles. Distinguir fuente explicativa de fuente probable del tribunal y atribución documentada. Registrar UID, opción, fuente, sección, evidencia, confianza, fuentes competidoras, frecuencia deduplicada por año. Analizar patrones de construcción y secciones vecinas potencialmente preguntables sin mezclarlas con el recorrido expandido basado en alternativas reales. Retrospectiva 1–45 pendiente; aplicar desde tanda 06. Sin Codex ni cambios de producción.
+
+
+### Ajuste de prioridad: fuentes del tribunal
+
+Continuar las tandas de distractores sin ampliar su alcance ni ralentizarlas por la atribución de fuentes. Registrar oportunísticamente los indicios encontrados durante la verificación ordinaria. Aplazar la investigación exhaustiva y retrospectiva de procedencia y patrones hasta finalizar el procesamiento de las convocatorias disponibles. Esta instrucción prevalece sobre la investigación transversal exhaustiva anterior. Siguiente: DISTRACTORS-06, preguntas 46–55. Sin Codex ni cambios de producción.
