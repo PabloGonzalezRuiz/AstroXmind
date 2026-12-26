@@ -17,6 +17,8 @@ if(coreReady(target,tt05CoreCommit,fileURLToPath(import.meta.url),proof)){
 }
 
 async function prepareCore(){
+  let stopBuild;
+  let buildError;
   const repo=mkdtempSync(join(tmpdir(),'astroxmind-tt05-'));
   const run=(command,args,{capture=false}={})=>{
     const result=spawnSync(command,args,{cwd:repo,encoding:'utf8',stdio:capture?['ignore','pipe','inherit']:'inherit'});
@@ -32,7 +34,8 @@ async function prepareCore(){
     run(process.execPath,[process.env.npm_execpath,'ci','--ignore-scripts','--no-audit','--no-fund']);
     mkdirSync(dirname(target),{recursive:true});
     // Bundle only the browser-safe native bridge, not the CLI or Node adapters.
-    const {build}=await import(pathToFileURL(join(repo,'node_modules/esbuild/lib/main.js')).href);
+    const {build,stop}=await import(pathToFileURL(join(repo,'node_modules/esbuild/lib/main.js')).href);
+    stopBuild=stop;
     const bundle=await build({absWorkingDir:repo,stdin:{contents:'export {zipSync,strToU8} from "fflate";export {originalEnumerationMarkerPng,ORIGINAL_ENUMERATION_MARKER_SHA256,projectNativeEnumerationTreeTable,applyNativeOriginalEnumeration} from "./src/adapters/xmind/native-enumeration.ts";export {descriptiveMarkerPng,DESCRIPTIVE_MARKER_SHA256,projectNativeDescriptiveTreeTable,applyNativeDescriptiveTreeTable} from "./src/adapters/xmind/native-descriptive.ts";export {readNativeXMind} from "./src/adapters/xmind/native-reader.ts";export {exportNativeTreeTablePmd,editNativeTreeTablePmd,restoreNativeTreeTablePmd} from "./src/adapters/xmind/native-treetable-pmd.ts";',resolveDir:repo},outfile:target,bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'linked',metafile:true});
     // Preserve the license of every dependency actually included in the bundle.
     const packages=new Set(Object.keys(bundle.metafile.inputs).map(p=>p.replaceAll('\\','/').match(/(?:^|\/)node_modules\/((?:@[^/]+\/)?[^/]+)\//)?.[1]).filter(Boolean));
@@ -45,5 +48,18 @@ async function prepareCore(){
     }
     writeFileSync(target+'.LICENSE.txt',notices.join('\n\n--------------------\n\n'));
     console.log(`TT05: bundled pinned core ${tt05CoreCommit}`);
-  }finally{rmSync(repo,{recursive:true,force:true});}
+  }catch(error){
+    buildError=error;
+    throw error;
+  }finally{
+    try{
+      if(stopBuild) await stopBuild();
+    }finally{
+      try{rmSync(repo,{recursive:true,force:true,maxRetries:10,retryDelay:200});}
+      catch(error){
+        if(!buildError && !['EPERM','EBUSY','EACCES'].includes(error.code)) throw error;
+        console.warn(`TT05: temporary cleanup failed (${error.code}); directory retained: ${repo}`);
+      }
+    }
+  }
 }

@@ -3,16 +3,16 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readIssuedIds, loadNavigation } from './navigation-content.mjs';
 
+import { createNavigationIdAllocator, serializeNavigationLedger } from '../src/lib/navigation/identity.mjs';
+
 export function reserveNavigationId(ledgerPath) {
   const lock = ledgerPath + '.lock';
   const temporary = ledgerPath + '.tmp';
   const fd = openSync(lock, 'wx');
   try {
     const issued = readIssuedIds(ledgerPath);
-    const next = issued.filter(id => /^doc-[0-9]{6}$/.test(id)).reduce((max, id) => Math.max(max, Number(id.slice(4))), 0) + 1;
-    if (next > 999999) throw new Error('Navegación: espacio de IDs agotado; ampliar el contrato antes de asignar más.');
-    const id = `doc-${String(next).padStart(6, '0')}`;
-    writeFileSync(temporary, JSON.stringify({ version: 1, issued: [...issued, id] }, null, 2) + '\n');
+    const id = createNavigationIdAllocator(issued)();
+    writeFileSync(temporary, serializeNavigationLedger([...issued,id]));
     renameSync(temporary, ledgerPath);
     return id;
   } finally {

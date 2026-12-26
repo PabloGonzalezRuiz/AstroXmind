@@ -7,6 +7,7 @@ import { buildNavigationIndex, getParent, getChildren, getAncestors, getDescenda
 import { documentUrl, loadNavigation, readFrontmatter } from '../scripts/navigation-content.mjs';
 import { reserveNavigationId } from '../scripts/navigation.mjs';
 
+const hex = n => n.toString(16).padStart(12,'0');
 const id = n => `doc-${String(n).padStart(6,'0')}`;
 const doc = (n, parent, order = 0, extra = {}) => ({ title: `Documento ${n}`, url: `/documento-${n}/`, navigation: { id: id(n), parent: parent === null ? null : id(parent), order }, ...extra });
 const flatTree = () => [doc(1,null),doc(2,1,10),doc(3,2,10),doc(4,1,20),doc(5,3,10)];
@@ -67,7 +68,7 @@ test('valid draft subtree is omitted from the public registry',()=>{
 });
 
 test('ID allocator reserves and never reuses issued IDs, including IDs with no active page',()=>{
- const dir=mkdtempSync(join(tmpdir(),'astro-nav-id-'));try{const ledger=join(dir,'navigation-ids.json');writeFileSync(ledger,JSON.stringify({version:1,issued:[id(1),id(42)]}));assert.equal(reserveNavigationId(ledger),id(43));assert.equal(reserveNavigationId(ledger),id(44));assert.deepEqual(JSON.parse(readFileSync(ledger)).issued,[id(1),id(42),id(43),id(44)]);}finally{rmSync(dir,{recursive:true,force:true});}
+ const dir=mkdtempSync(join(tmpdir(),'astro-nav-id-'));try{const ledger=join(dir,'navigation-ids.json');writeFileSync(ledger,JSON.stringify({version:1,issued:[id(1),id(42)]}));assert.equal(reserveNavigationId(ledger),hex(1));assert.equal(reserveNavigationId(ledger),hex(2));assert.deepEqual(JSON.parse(readFileSync(ledger)).issued,[id(1),id(42),hex(1),hex(2)]);}finally{rmSync(dir,{recursive:true,force:true});}
 });
 
 test('numeric allocator coexists with permanent readable document identities',()=>{
@@ -75,7 +76,7 @@ test('numeric allocator coexists with permanent readable document identities',()
  try{
   const ledger=join(dir,'navigation-ids.json');
   writeFileSync(ledger,JSON.stringify({version:1,issued:[id(1),id(42),'Constitucion1978','Constitucion1978.Articulo001']}));
-  assert.equal(reserveNavigationId(ledger),id(43));
+  assert.equal(reserveNavigationId(ledger),hex(1));
   assert.ok(JSON.parse(readFileSync(ledger)).issued.includes('Constitucion1978.Articulo001'));
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
@@ -153,4 +154,38 @@ test('real article documents share a folder and have a multi-level logical hiera
  assert.equal(new Set(urls.map(url=>url.slice(0,url.slice(0,-1).lastIndexOf('/')+1))).size,1);
  assert.deepEqual(getAncestors(index,id(8)).map(n=>n.id),[id(1),id(10),id(5),id(6),id(7)]);
  assert.equal(getParent(index,id(9)).id,id(5));
+});
+
+test('hex allocator advances across gaps and hexadecimal boundaries',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'astro-nav-hex-'));try{
+ const ledger=join(dir,'navigation-ids.json');writeFileSync(ledger,JSON.stringify({version:1,issued:[id(42),hex(1),hex(15),'Constitucion1978']}));
+ assert.equal(reserveNavigationId(ledger),hex(16));assert.equal(reserveNavigationId(ledger),hex(17));
+ const entries=flatTree();entries[1].navigation.id=hex(16);entries[2].navigation.parent=hex(16);
+ assert.equal(getParent(buildNavigationIndex(entries),id(3)).id,hex(16));
+ }finally{rmSync(dir,{recursive:true,force:true});}
+});
+
+test('reconciliation preserves omitted descendants and content while moving and reordering', async()=>{
+ const {reconcileNavigation}=await import('../src/lib/navigation/reconcile.mjs');
+ const entries=flatTree();entries[1].body='literal';
+ const before=JSON.stringify(entries);
+ const result=reconcileNavigation(entries,[{id:id(2),parent:id(4),order:20},{id:id(4),parent:id(1),order:5}]);
+ assert.equal(JSON.stringify(entries),before);
+ assert.equal(result.entries.find(e=>e.navigation.id===id(2)).body,'literal');
+ assert.deepEqual(getAncestors(result.index,id(5)).map(n=>n.id),[id(1),id(4),id(2),id(3)]);
+ assert.equal(result.entries.length,entries.length);
+ assert.equal(result.operations.length,2);
+});
+test('reconciliation validates reserved additions, forward parents and conflicts',async()=>{
+ const {reconcileNavigation}=await import('../src/lib/navigation/reconcile.mjs');
+ const entries=flatTree();
+ const a={id:hex(1),parent:hex(2),order:10,create:{title:'Nuevo hijo',url:'/nuevo-hijo/'}};
+ const b={id:hex(2),parent:id(1),order:30,create:{title:'Nuevo padre',url:'/nuevo-padre/'}};
+ const options={reservedIds:[hex(1),hex(2)]};
+ assert.equal(getParent(reconcileNavigation(entries,[a,b],options).index,hex(1)).id,hex(2));
+ assert.throws(()=>reconcileNavigation(entries,[a,b]),/no reservado/);
+ assert.throws(()=>reconcileNavigation(entries,[a,a,b],options),/duplicado/);
+ assert.throws(()=>reconcileNavigation(entries,[{id:id(2),parent:id(5),order:10}]),/ciclo/);
+ assert.throws(()=>reconcileNavigation(entries,[{id:hex(3),parent:id(1),order:10}]),/desconocido/);
+ assert.deepEqual(reconcileNavigation(entries,[]).operations,[]);
 });

@@ -294,7 +294,7 @@ async function contextoEditorV2(window,token,id,anio,versionId){
   const puntero=await leerArchivo(prefijo+'actual.yaml',true);
   const revision=puntero===null?null:leerPuntero(puntero);
   const abrir=revision=>abrirRevisionEditor(revision,ruta=>leerArchivo(prefijo+'revisiones/'+revision+'/'+ruta),{contexto,idsOficiales});
-  return {snapshot,prefijo,contexto,idsOficiales,revision,abrir,leerArchivo,vista,datos:item.datos,oposicion:op.datos};
+  return {snapshot,prefijo,contexto,idsOficiales,revision,abrir,leerArchivo,vista,modeloOficial:base.modelo,datos:item.datos,oposicion:op.datos};
 }
 // Una sola lectura coherente del expediente y puntero; en la primera apertura no escribe.
 export async function cargarEditorV2(window,token,id,anio,versionId){
@@ -304,7 +304,7 @@ export async function cargarEditorV2(window,token,id,anio,versionId){
     ? prepararPrimeraApertura(c.vista.bloques,{nombre:c.oposicion.nombre,nombreCorto:c.oposicion.nombreCorto,anio:c.datos.anio,modalidad:c.datos.modalidad},()=>window.crypto.randomUUID())
     : await c.abrir(c.revision);
   vigente(window,token);
-  return {...estado,contexto:c.contexto,idsOficiales:c.idsOficiales,primeraApertura:c.revision===null,slug:c.oposicion.slug};
+  return {...estado,modeloOficial:c.modeloOficial,contexto:c.contexto,idsOficiales:c.idsOficiales,primeraApertura:c.revision===null,slug:c.oposicion.slug};
 }
 export async function abrirEditorV2Guardado(window,token,id,anio,versionId,revisionSolicitada=null){
   const c=await contextoEditorV2(window,token,id,anio,versionId);

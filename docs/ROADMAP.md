@@ -44,3 +44,24 @@ Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendie
 [Contrato de intercambio documental](44-tree-table-roundtrip.md#xmind-universal-01--intercambio-documental-21-12-2026): ramas anidadas, puntos de entrada por tabla, documentos con varias tablas y actualización atómica de tablas existentes. Mantener el índice como control de identidad y el BOE inalterado. Validación automática y aceptación física separadas.
 
 **Siguiente: XMIND-RAMA-CREACION-01.** Diseñar la edición del árbol de navegación desde XMind, creación de nuevos documentos/hojas e inserción ordenada entre hermanos. Probar primero en datos sintéticos, con reserva de IDs, vista previa y commit atómico; no inventar artículos legales ni eliminar documentos implícitamente.
+
+### NAV-TRANSACTION-02 / XMIND-RAMA-CREACION-01 · PR #245 (experimental)
+
+[Contrato y puntos de entrada](14-navigation-contract.md#nav-transaction-02--xmind-rama-creacion-01-experimental-21-12-2026). Asignador/ledger compartidos, instantánea Git completa, altas y traslados por identidad, copia de ramas documentales Markdown simples, referencias provisionales entre altas, transporte atómico reutilizado y formato XMind monohoja editable separado de RAMA v1/v2. CLI de revisión local habilitada; persistencia experimental solo dev/nav-sandbox-*, menú lateral opt-in PUBLIC_AX_NAV_EXPERIMENT=1 para dev/nav-sandbox-*. Pruebas contra fixture y Git simulado, sin alterar fuentes reales.
+
+**Siguiente:** CI/Wiki de la rama; prueba física con el fixture, aceptar físicamente la vista previa y el transporte experimental en una rama de ensayo. Completar referencias con fragmentos y transferencia de ramas/celdas entre documentos PMD preservando sus ámbitos, representaciones e historial. No fusionar, publicar ni cambiar pin sin autorización.
+
+### DOC-IMPORT-01 · Asistente de documentos nuevos (PR #245, experimental)
+
+[Contrato, recorrido, límites y aceptación](document-import-01.md). Importación individual/masiva con originales verificables, selección de jerarquía y posición, ramas provisionales, propuestas de bloques e iconos Eco editables, revisión renderizada y guardado atómico por la transacción existente. Sin proveedores ni modificación de contenidos reales. Mantener el acceso opt-in y el destino sandbox hasta aceptación. Continuar #243/#244 para el intercambio XMind heterogéneo bidireccional de documentos existentes; no equivale a ese cierre.
+
+
+### NAV-RECONCILE-02 · Reconciliación segura y recuperación histórica (PR #245, experimental)
+
+[Contrato](14-navigation-contract.md#nav-reconcile-02--blindaje-y-restauración-histórica-pr-245-experimental). Un único planificador para reorganización/altas/copia/importación y recuperación selectiva; fuentes/Aurora y borradores protegidos, inventario/bytes y rama sandbox verificables, referencias TreeTable existentes y restitución de título/padre/orden mediante nuevo commit conservando cuerpos, identidad y nuevos documentos. Vista previa antes/después, histórico ligado a ancestro Git y trazabilidad del SHA; sin cambio del pin ni contenido. Base de trabajo actualizada con #246 y pruebas recuperadas. Pendiente aceptación física del mismo fixture y validación de los intercambios heterogéneos sin alterar documentos reales. No promover la PR ni publicar automáticamente.
+
+### NAV-CONTENT-01 · #243 / #244 + DOC-IMPORT-01 (PR #245, experimental)
+
+[Contrato del intercambio heterogéneo, fixture y aceptación](navigation-content-exchange.md). Continúa el mismo HEAD sobre main 7a54e47e: una hoja v2, texto/listas/TreeTable/matriz GFM/bloques opacos, identidad fuente común con importación, alta de documentos/bloques, movimiento intra e interdocumental compatible, revisión antes/después, copia de rama compatible y restauración selectiva de bloques con las mismas identidades. Rechazo de operaciones ambiguas, borrados, pérdida de anclas, componentes no reversibles y ámbitos protegidos. Pruebas exclusivamente sintéticas en los intercambios y Git simulado; mantener incidencias abiertas hasta completar aceptación. No afirmar Matrix nativa ni traslado de anclas/celdas arbitrarias. Sin fusión ni despliegue.
+
+[Revisión real de referencias Git 22-12-2026](stability/branches-2026-12-22.md): 12 ramas, 3 PR abiertas; no se añade otra rama. Tres referencias son ancestros de main, pero sus workflows impiden retirarlas todavía. Mantener el inventario como control de cierre.

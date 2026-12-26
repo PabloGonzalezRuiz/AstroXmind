@@ -16,7 +16,7 @@ const context = Astro.locals.documentNavigation;
   import {applyPageModeTemplates} from '../../../examples/astro-component-lab/src/components/page-mode.mjs';
   import {installEcoSidebar} from '../../lib/eco-sidebar.mjs';
   import {installBranchXmind} from '../../lib/branch-xmind-ui.mjs';
-  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); installBranchXmind(document); };
+  const initEcoSidebar = () => { applyPageModeTemplates(document); installEcoSidebar(document); installBranchXmind(document); if(import.meta.env.PUBLIC_AX_NAV_EXPERIMENT==='1'){void import('../../lib/navigation/xmind-navigation-ui.mjs').then(m=>m.installNavigationXmind(document)); void import('../../lib/navigation/document-import-ui.mjs').then(m=>m.installDocumentImport(document));} };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEcoSidebar,{once:true});else initEcoSidebar();
   const revealCurrentDocument = () => {
     const current = document.querySelector<HTMLElement>('[data-sync-sidebar] a[aria-current="page"]');
@@ -103,3 +103,11 @@ const context = Astro.locals.documentNavigation;
 [data-branch-xmind-dialog] a:not([hidden]) { display:block; margin:.5rem 0; }
 </style>
 
+
+<style is:global>
+[data-doc-import-dialog] label {display:block;margin:.5rem 0;}
+[data-doc-import-dialog] :is(input,textarea,select) {display:block;width:100%;max-width:100%;background:var(--sl-color-bg);color:inherit;border:1px solid var(--sl-color-gray-3);border-radius:.3rem;padding:.4rem;}
+[data-doc-import-dialog] section {border-top:1px solid var(--sl-color-gray-5);margin-block:.75rem;padding-block:.5rem;overflow-wrap:anywhere;}
+[data-doc-import-dialog] button[aria-pressed="true"] {outline:2px solid var(--sl-color-text-accent);font-weight:700;}
+[data-doc-import-dialog] table {max-width:100%;overflow:auto;display:block;}
+</style>
