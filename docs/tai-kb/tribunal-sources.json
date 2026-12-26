@@ -395,6 +395,22 @@
         "I.12 missing quotes or wrong assignment operator"
       ],
       "generatorConstraint": "Validate well-formedness with parser; distinguish validity against schema."
+    },
+    {
+      "id": "cross-platform-command-distractors",
+      "status": "observed",
+      "examples": [
+        "II.5 Windows commands in RHEL question"
+      ]
+    },
+    {
+      "id": "numeric-subnet-distractors",
+      "status": "observed",
+      "examples": [
+        "II.1 first host vs network",
+        "II.2 adjacent prefix capacities",
+        "II.3 adjacent subnet or wrong prefix"
+      ]
     }
   ],
   "pending": [
