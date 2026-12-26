@@ -16,7 +16,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 |---|---|---|
 | TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
 | TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Completado (muestreo) |
-| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lotes 01–03 |
+| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lotes 01–04 |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
 | TAI-KB-05 | Auditoría de cobertura pregunta→contenido, respuestas oficiales, duplicados e integridad | Pendiente |
 | TAI-KB-06 | Asociar a árboles de convocatoria y generar recorridos global y anuales por ID | Pendiente |
@@ -71,3 +71,5 @@ Recuperar nomenclatura histórica acordada: BI2016TrnLbrGenNrmPrg1 y BI2026TrnLb
 
 ## METADATA-01 — Aplicación y puerta de calidad
 Retroaplicado a lotes 01–03: 12 unidades (11 directas, una dependencia), 12 parejas distintas candidatas, 24 ocurrencias únicas y 26 asociaciones unidad-ocurrencia. Frecuencia directa por unidad: IPv4 límites=2, diez restantes directas=1, dependencia Java excepciones=0. Año efectivo 2026, convocatoria 2025. Cero certificadas. Contrato histórico recuperado parcialmente de conversación 03-12: BI2016TrnLbrGenNrmPrg1 y BI2026TrnLbrMod1GenNrmPrg2, distinción normal/reserva y anulaciones/sustituciones. No recuperada sintaxis completa de prácticos/extraordinarios ni regla inequívoca de bloque y año. Códigos editoriales pendientes; IDs de ocurrencia del banco reconstruidos y marcados pendientes de cotejo cuando corresponda. No inventar UID hash. Obligatorio para cada lote: registrar unidad, origen directo/dependencia/complementario, ID de ocurrencia y UID cuando recuperado, código editorial confirmado o pendiente, grupo de equivalencia, convocatoria, fecha, sección, reserva, estado de respuesta y relación; derivar frecuencia directa deduplicada y años, mantener dependencias separadas. Validar que toda unidad directa tenga al menos una relación y que las ocurrencias no inflen frecuencia. No certificar sin definitiva. Siguiente lote 04 .NET/web puede redactarse con este contrato; resolver nomenclatura pendiente antes de integración.
+
+[Lote 04 .NET/web](tai-kb/lote-04-dotnet-web.md): cinco unidades directas con METADATA-01, cinco parejas candidatas, diez ocurrencias. Recuperados HTML A, XML A y async B; trazas y atributos pendientes de texto; definitivas y códigos editoriales pendientes. Acumulado 17 unidades (16 directas, una dependencia), 17 parejas, 34 ocurrencias únicas, 36 asociaciones, cero certificadas. Siguiente lote Fetch, TensorFlow, interacción web, REST A13–16/B14,15,13,18.
