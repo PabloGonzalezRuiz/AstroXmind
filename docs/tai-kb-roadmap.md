@@ -16,7 +16,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 |---|---|---|
 | TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
 | TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Completado (muestreo) |
-| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | Pendiente |
+| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lote 01 |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
 | TAI-KB-05 | Auditoría de cobertura pregunta→contenido, respuestas oficiales, duplicados e integridad | Pendiente |
 | TAI-KB-06 | Asociar a árboles de convocatoria y generar recorridos global y anuales por ID | Pendiente |
@@ -58,3 +58,6 @@ Conclusión: mantener TAI-KB-01 sin taxonomía adicional. Comparativa representa
 
 ## Preparación TAI-KB-03
 Recuperar inventario histórico y trabajo IPv4 previo; contrastar con cuestionarios y plantillas definitivas INAP. Empezar por la convocatoria 2025 celebrada en 2026; comprobar fechas y sesiones ordinaria/extraordinaria, modelos equivalentes y anulaciones. La convocatoria 2026 publicada en noviembre es una versión del programa, no evidencia de examen celebrado. Procesar lotes pequeños, conservar pregunta y respuesta oficial, deduplicar modelos equivalentes sin perder ocurrencias, buscar/reutilizar/ampliar/crear unidades, registrar cobertura y asociaciones a programa 2025 y 2026 cuando proceda. Generar candidatos a recorridos global y año efectivo 2026, con filtro por convocatoria. Mantener claves provisionales hasta reconciliar IDs reales. No publicar contenidos ni declarar preguntas cubiertas sin evidencia. Primer lote: recuperar material previo y verificar una muestra antes de escalar.
+
+## TAI-KB-03 · Avance
+[Lote 01 Redes](tai-kb/lote-01-redes.md): tres unidades IPv4 reutilizadas/reorganizadas y una IPv6 nueva, cinco parejas candidatas (diez ocurrencias). Recuperados originales de biblioteca; inventario 270 ocurrencias, 131 parejas exactas candidatas y cuatro ambiguas. Publicación INAP de definitivas confirmada, PDF directo no accesible; cero parejas certificadas en esta sesión. Siguiente lote SQL: UNIQUE, JOIN, GROUP BY. No modificar producción.
