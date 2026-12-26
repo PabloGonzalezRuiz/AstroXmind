@@ -1,0 +1,81 @@
+{
+  "status": "initial-hypotheses",
+  "method": {
+    "levels": [
+      "documented-by-tribunal",
+      "strong-textual-match",
+      "conceptual-match",
+      "unverified"
+    ],
+    "rules": [
+      "Compare exact exam text and all options with dated source versions predating exam",
+      "Search distinctive phrases and translations; compare competing sources and derivative syllabi",
+      "Record question UID, equivalent group, option, section, source version, evidence, confidence and counterevidence",
+      "Count distinct questions per source and year; multiple candidate sources allowed; no double counting models",
+      "Separate explanatory source from inferred examiner source; never infer actual use from conceptual match alone",
+      "Inspect adjacent sections for potential questions; keep separate from expanded route until actual distractor relation exists"
+    ]
+  },
+  "sources": [
+    {
+      "id": "boe-ens-2022",
+      "url": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "type": "primary-law",
+      "published": "2022-05-04",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 18,
+          "section": "Annex IV",
+          "confidence": "conceptual-match"
+        },
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 19,
+          "section": "Article 13",
+          "confidence": "conceptual-match"
+        }
+      ],
+      "evidence": "Official text consulted; exact bank wording comparison pending"
+    },
+    {
+      "id": "kimball-outrigger",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+      "type": "author-technical-documentation",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 37,
+          "section": "Outrigger Dimensions",
+          "confidence": "conceptual-match"
+        }
+      ],
+      "evidence": "Definition also published in 2013 techniques PDF; competing textbook or translation not excluded"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "neighboring-definitions",
+      "status": "hypothesis",
+      "examples": [
+        18,
+        19
+      ]
+    },
+    {
+      "id": "specialized-author-terminology",
+      "status": "hypothesis",
+      "examples": [
+        37
+      ]
+    }
+  ],
+  "pending": [
+    "Exact bank wording and UID verification",
+    "OneDrive and external syllabi access",
+    "Historical cross-year comparisons"
+  ]
+}
