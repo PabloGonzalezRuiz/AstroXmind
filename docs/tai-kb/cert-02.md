@@ -1,0 +1,4 @@
+# CERT-02 — parcial
+Banco original materializado, 135 A y 135 B; 131 grupos exactos y cuatro equivalencias contextuales. Se recuperaron las 135 respuestas A directamente del banco y se compararon con los valores B persistidos en CERT-01: 133 letras iguales, dos discrepancias (supuesto I A9 b/B8 a y A18 a/B16 b). No corregir sin cotejar PDF B original; su transcripción requiere verificación. No equivale a certificación definitiva.
+A20/B17: art.18 del RD 772/1999 introducido por art.3.1 RD209/2003, no artículo autónomo del RD209. Norma histórica; RD772 derogado, referencia vigente Ley39/2015 art.31. Fuentes https://www.boe.es/buscar/act.php?id=BOE-A-2003-4151 y https://www.boe.es/eli/es/l/2015/10/01/39/con . Conservar clave provisional.
+Pendiente cotejo de cada UID escrito en lotes, resolución IDs internos, códigos editoriales reales, resto vigencia y plantillas definitivas. No producción ni Codex.
