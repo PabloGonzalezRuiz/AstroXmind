@@ -23,3 +23,14 @@ Cross-site scripting: contenido no confiable interpretado como código activo en
 Cada unidad: una pareja candidata, dos ocurrencias, un año efectivo, cero certificadas. Grupo provisional = pareja de IDs; código editorial pendiente de contrato histórico. UID recuperados A17 q-623c5ba8d53694af340404d17a31ad51ca61a39102e47245b02963a1aae7d064; A18 q-9b2d440f76519d7d3de5b2cca0f47aa1804a1b9c0880ddf1e4c7fd25677c006f; B17 q-bc9b4250bc189f06cc37321f0856de7d5998cdc112ff6c2189e4b4ebde7c3575 (recuperado lote anterior); B19 q-5079f2fe1c6f48eeadcabf9432adee6cffa468d1ac07945a5c067c0a5b66374b; B20 q-8f85831ca02ea179e18f49d4de59fc7a40dfb423aeada5de53230a56062f5bb2. Resto pendiente. Asociaciones candidatas III.8, III.9. Fuentes técnicas no abiertas; ejemplos no ejecutados; definitivas no cotejadas. Recorridos candidatos global y 2026: cuatro unidades directas. No sumar referencias contextuales como cobertura.
 
 Siguiente lote: cinco reservas supuesto I A/B 1–5: GitHub Actions workflows, Catalina Tomcat, estructura Git, algoritmos voraces, CREATE USER Oracle. Registrar reserva=true y no equiparar a pregunta normal para puntuación.
+
+## CERT-04B — Identidad verificada contra bank.json
+Prevalece sobre pendientes anteriores. Parejas A/B del supuesto I ordinario.
+
+| A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| 17/17 | q-623c5ba8d53694af340404d17a31ad51ca61a39102e47245b02963a1aae7d064 | q-bc9b4250bc189f06cc37321f0856de7d5998cdc112ff6c2189e4b4ebde7c3575 | c |
+| 18/16 | q-9b2d440f76519d7d3de5b2cca0f47aa1804a1b9c0880ddf1e4c7fd25677c006f | q-3eeeb6ed7cdaa6f77a13dc1e8b35ea3ebed193f86bfe4aa6c6e425ecdf0ddfa5 | a |
+| 19/20 | q-5f9665e3996129ca7ae42e748e31d4c343774041d08638dc285fc33716e45e78 | q-8f85831ca02ea179e18f49d4de59fc7a40dfb423aeada5de53230a56062f5bb2 | d |
+| 20/19 | q-d5485d4967931032d07c56114ed08ca5968f17dfe98d8afd6aab8d5d2052d4c3 | q-5079f2fe1c6f48eeadcabf9432adee6cffa468d1ac07945a5c067c0a5b66374b | a |
+Todas las parejas de esta tabla tienen duplicate_group idéntico.
