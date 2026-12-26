@@ -26,3 +26,14 @@ B3 UID q-68c09cdc3264383382e282e437b326eec54fbd7244428d0a81d45a28e04661b8, CE66.
 
 ## Lote 26
 Auditar todos los lotes contra JSON completo: UID, ID, hashes, equivalencias semánticas, respuestas, grupos, cobertura, deduplicación, frecuencia ordinaria/reserva, anulaciones y activación; obtener plantillas definitivas INAP; cotejar fuentes normativas/técnicas y resolver IDs canónicos; recuperar códigos editoriales reales; construir manifiestos de rutas sin duplicar contenidos, distinguir redacción de certificación. No importar producción hasta validar.
+
+## CERT-04E — Identidad extraída de bank.json
+| Reserva | A | B | UID A | UID B | A provisional |
+|---|---|---|---|---|---|
+| 0 | 1 | 2 | q-b79c71f20ca12ade2e49628a524258fff045f3616cad0526fe0a717620194cdf | q-e4cf31578733653bcbbf53b21d286964578e99c8dd7f5a36051e5ea53f646fdb | c |
+| 1 | 1 | 1 | q-40fcfdae032790d954067e8c9be7239d45e0df1d5327fdef52f22381346974a2 | q-f708c0cca19112a2ce3041fa3dfb1a511527785baa3a8612c5395ea391841e45 | b |
+| 1 | 2 | 2 | q-c6675afe902f9194fbefb5e05f9350c4bcc48080fb03a021ac24d0c1e46315d2 | q-f46e809e369022d1477f1548360afe5c25bc107b41322d17373bc8f01a8ef177 | c |
+| 1 | 3 | 3 | q-e7c78be71880146c03fe1781c9321c1cc3c5ff54491ad8b5750beb5b20f50ba8 | q-fb10e701b0c42b08c6f5a2d93c7af1fa32da66b720e23b3599fef5c749d04b51 | a |
+| 1 | 4 | 4 | q-987cacc87cf24305b1208688740c251da8ca41a6a7eefe6d0ad3ef541aa2bcda | q-e9b864121ac5190650bd2807fbd96313428ddf7fd4470d212258c5d3e0950c36 | c |
+| 1 | 5 | 5 | q-214c7e4e3af5e88d632e05f17002db2413295625b834abe296ed732ebe4dd9e9 | q-5e0d5f4475042393173b4182f81a34986a3f9003eb45f852fab813788a8e358e | d |
+UID anteriores fuera de esta tabla (revisar referencias cruzadas): q-68c09cdc3264383382e282e437b326eec54fbd7244428d0a81d45a28e04661b8
