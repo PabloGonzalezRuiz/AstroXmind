@@ -1,0 +1,4193 @@
+{
+  "status": "pilot-draft",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "questions": [
+    {
+      "group": "e7c5c105ef41c00a8d8b210a347ee6a1197f943833cdff537c1aee947b17ac80",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "uid": "q-b79c71f20ca12ade2e49628a524258fff045f3616cad0526fe0a717620194cdf",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:2",
+          "uid": "q-e4cf31578733653bcbbf53b21d286964578e99c8dd7f5a36051e5ea53f646fdb",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "443a69b1003c17eff4691fe382cc163841b4bb290f6c9a29f8e130b122f08938",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "uid": "q-6471b1ff4da1404c67b710fa02b76c8804b587043acd036a529dd2a1f7dc3cee",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:1",
+          "uid": "q-3b0502c55470098a75cbef1a2743d43e9496fa52f9c267571b36fcf55d12cba1",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art9"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ley40-art26"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art9"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art9"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "b9936ac4f01f9ba9b9013b83a5e2aafb8c4162ffb062deceb4da88106754faa5",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "uid": "q-d42ae76406c11fbb1ea02dff4b14169436b7986e80a6d699358e66686c3f529d",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:4",
+          "uid": "q-f411d8118461015c32958cc431f19d45144cc1ff9431f4360ebb2a3e6998645b",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78-p2"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art78"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78-p2",
+            "kb-ce-art78-p3"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "8eb206056f679973197f956750bd315b034bd408aaa14f58f91f8bb14aa744a8",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "uid": "q-637d5d97924a3fcc0f92386b34d654ad78fccec67629ac0bc8ce6e6981baecfc",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:3",
+          "uid": "q-68c09cdc3264383382e282e437b326eec54fbd7244428d0a81d45a28e04661b8",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art66"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art99",
+            "kb-ce-art93",
+            "kb-ce-art94"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art86"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art54",
+            "kb-ce-art123"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "330fe502e6cddbf87fc49c10be465832e37a67263d77d0d0af6255691347922e",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:5",
+          "uid": "q-ffdb7a49c9f3c1efcc102380f8efb1d48a0eeea400392eab422e3cdaecaa5e3a",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:6",
+          "uid": "q-f0345de3cd0501f6e6c5499cf9239de7c8a5a9bd35eca2af8040a8497753c7bf",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p5a"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p5b"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p4a"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-gobierno-art21"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "uid": "q-7dfc724a41edbe8e55af9bf0d2102ab960415254d920a36493accbc780da4df4",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:5",
+          "uid": "q-912d0dcdf54de0e59f2489142be0ff03713f93b79ffdcfca4fe24e6905fb8cf0",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art99"
+          ],
+          "note": "Mayoría simple en segunda votación 48 horas después (CE99.3).",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art99"
+          ],
+          "note": "Mayoría absoluta Congreso primera votación.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [],
+          "note": "Senado no interviene en investidura.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [],
+          "note": "Dos tercios no exigidos; origen concreto no acreditado.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+          "uid": "q-e912b80feb1e947adbddda2f6bde92a22d21d1407978df5586e71bf9ec404788",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:9",
+          "uid": "q-4455db92ae8291a60ccc216a581135e0704e52cd90ba2c44d2ae99d0aa9074e1",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ods2"
+          ],
+          "note": "ODS2 hambre cero.",
+          "source": "https://sdgs.un.org/es/goals",
+          "sourceStatus": "consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ods12"
+          ],
+          "note": "ODS12 producción y consumo responsables.",
+          "source": "https://sdgs.un.org/es/goals",
+          "sourceStatus": "consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-ods16"
+          ],
+          "note": "ODS16 paz, justicia e instituciones sólidas.",
+          "source": "https://sdgs.un.org/es/goals",
+          "sourceStatus": "consulted",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-ods1"
+          ],
+          "note": "ODS1 fin de pobreza.",
+          "source": "https://sdgs.un.org/es/goals",
+          "sourceStatus": "consulted",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:8",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:8",
+          "uid": "q-8ce88f64ee1f377cc2707f72164eeb324df88dd756d3e2c98e0168055d15d70b",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:8",
+          "uid": "q-0760faf3bbc003ea00b9ff849c4a7217062d0e2c29f52db3cb2f5702afb27597",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-trebep-art78"
+          ],
+          "note": "Mérito es principio.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-trebep-art78"
+          ],
+          "note": "Conocimiento no figura como principio autónomo; pregunta negativa.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-trebep-art78"
+          ],
+          "note": "Igualdad es principio.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-trebep-art78"
+          ],
+          "note": "Publicidad es principio; también capacidad.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+          "uid": "q-f36048e70674db92c85f3818b77309b4a794149ccc6daba60eee9a560daafaee",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:7",
+          "uid": "q-bc54be07555811980fc7184260e6ac629d41cf02348261cb28ae88a1115ff88d",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-transparencia-art36"
+          ],
+          "note": "Representante Defensor del Pueblo.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [],
+          "note": "No es miembro con esa denominación; origen pendiente.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-tribunal-constitucional"
+          ],
+          "note": "TC institución real, no miembro por ese título; vínculo contextual pendiente.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [],
+          "note": "AEAT no miembro por ese título; origen pendiente.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+          "uid": "q-fae332eb23ba8efa11a8a1f3d5ea6bc401765e3e3f5df36b9a53d5a4e5d34e83",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:11",
+          "uid": "q-46d36826b387101ba9f051856ece070ededc547eb15a3ed18610bdeaf2d9214f",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-lo1-2004-art4-infantil"
+          ],
+          "note": "Infantil: aprendizaje de resolución pacífica de conflictos; texto mezcla etapas.",
+          "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-lo1-2004-art4-primaria"
+          ],
+          "note": "Primaria: resolución pacífica y respeto igualdad entre sexos; cotejo literal pendiente.",
+          "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-lo1-2004-art4-eso-bachillerato"
+          ],
+          "note": "Mezcla ESO y Bachillerato; cotejo literal pendiente.",
+          "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-lo1-2004-art4"
+          ],
+          "note": "Universidades: formación, docencia e investigación transversal.",
+          "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:11",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:11",
+          "uid": "q-a71ff195f118a569c2abbc9d2ddd7d1322e651eb7e15731d794e21e4b5dc61cd",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:10",
+          "uid": "q-fa873a05ca2ffc041f5db263e6bb0fb41b40cc2fcd54d7f1dd6215d6039144c6",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [],
+          "note": "30% distractor numérico.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-discapacidad-art4"
+          ],
+          "note": "33% umbral legal con matices del artículo.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [],
+          "note": "35% distractor numérico.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [],
+          "note": "38% distractor numérico.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:12",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:12",
+          "uid": "q-02030d84d39b093af3f58cd95debf7c53bdfe8403fcebbfe8e45f4e12aabca2a",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:14",
+          "uid": "q-9c3b1e501cb1d14a6460609227af0e36d41f2955ad7c3e8e7ee1aa2f1a923ce9",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-dnie-zona-privada"
+          ],
+          "note": "Certificado firma en zona privada con PIN.",
+          "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+          "sourceStatus": "consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-dnie-zona-privada"
+          ],
+          "note": "Certificado autenticación en zona privada con PIN.",
+          "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+          "sourceStatus": "consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-dnie-zona-publica"
+          ],
+          "note": "CA intermedia en zona pública.",
+          "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+          "sourceStatus": "consulted",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-dnie-zonas"
+          ],
+          "note": "Fotografía en zona seguridad; también filiación y firma manuscrita.",
+          "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+          "sourceStatus": "consulted",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "uid": "q-aff857f9b70ab97be7f04b91714e5295d9639128698014791172d068d2766172",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:13",
+          "uid": "q-cac152261a561a8273bcc6085d2d0e75b39beaf0bf8f7ee4d36f61eee6a8a01c",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-eidas-anexo4"
+          ],
+          "note": "Anexo IV e: dominios.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+          "sourceStatus": "consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-eidas-anexo3"
+          ],
+          "note": "Anexo III c: creador del sello y registro cuando proceda.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+          "sourceStatus": "consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-eidas-anexo4"
+          ],
+          "note": "Anexo IV d: dirección.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+          "sourceStatus": "consulted",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-eidas-anexo4"
+          ],
+          "note": "Anexo IV c: persona física nombre o seudónimo.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+          "sourceStatus": "consulted",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "uid": "q-af3e23a871d320529d1cf76d0ec8c1988bc54f0fafdb555640728e0d6b04ccd3",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:12",
+          "uid": "q-595c71f2952c0dfff463c2bea5ed7ab6b7dc6e66df75aac242d0a4483106fde1",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ley6-2020-art8"
+          ],
+          "note": "Art8.2 admite seudónimo y exige verificar identidad.",
+          "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+          "sourceStatus": "consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ley6-2020-art8"
+          ],
+          "note": "Art8.3 revelación a autoridades no depende exclusivamente de autorización titular.",
+          "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+          "sourceStatus": "consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ley6-2020-art8"
+          ],
+          "note": "Art8.3 revelación a autoridades competentes.",
+          "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+          "sourceStatus": "consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-eidas-anexo1"
+          ],
+          "note": "Anexo I c eIDAS permite seudónimo del firmante.",
+          "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+          "sourceStatus": "consulted",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:15",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:15",
+          "uid": "q-d346632e7de75e8c86b2422cd89e6fe79022f489d406c5f48e668d24811ea821",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:16",
+          "uid": "q-4ce94f98012313cf36e408b9b27f82382411be3b9fa09d966c69d230ecfef41e",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [],
+          "note": "No transmisión automática de activos; origen alternativo no acreditado.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a96",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-lo3-2018-art96"
+          ],
+          "note": "Art96 acceso a contenidos de fallecidos por legitimados, con límites.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a96",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [],
+          "note": "No regula herencia física de dispositivos; origen no acreditado.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a96",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-lo3-2018-art96"
+          ],
+          "note": "Art96 permite decidir mantenimiento o eliminación, no supresión automática.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a96",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+          "uid": "q-d6c3a03e7528d28dc248a5028e4bbc77401350161a5551361c7166d666a574bb",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:15",
+          "uid": "q-bc17af1d54af4f24a9a0e21c98d02e5292a5091c91c3ee61e2eeefd3e92eef63",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [],
+          "note": "Restricción ficticia fuera de Internet.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a79",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [],
+          "note": "No se limita al tratamiento de datos.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a79",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-lo3-2018-art79"
+          ],
+          "note": "Derechos constitucionales e internacionales plenamente aplicables en Internet.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a79",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [],
+          "note": "No depende de desarrollo reglamentario.",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a79",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+          "uid": "q-2be69705e28e38294b569a75ba0fe20de159e73b4e336b37e4ed297f61c873d5",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:20",
+          "uid": "q-2a2519d2e2dffce6fe514885fd9c039e29250303101264e95770faf4496175da",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-nti-reutilizacion-activos"
+          ],
+          "note": "Reutilización de activos como producto o servicio.",
+          "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "direct",
+          "units": [
+            "kb-eni-da1"
+          ],
+          "note": "Pregunta negativa: plan de seguridad para ciberataques no figura con ese nombre.",
+          "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-nti-direccionamiento"
+          ],
+          "note": "Plan de direccionamiento.",
+          "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-nti-repositorios-confianza"
+          ],
+          "note": "Sistema de referencia de documentos y repositorios de confianza.",
+          "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "uid": "q-bf539405141cf417f87a0f106a0f8177a31d5f832e7bb0251512e1081fc5c240",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:19",
+          "uid": "q-34ae3e7514e4637ef41d0b93278b4a054f82885e87991f04e0ef5a8d79f32fbd",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ens-ciberincidente"
+          ],
+          "note": "Incidente TIC en ciberespacio.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ens-ciberataque"
+          ],
+          "note": "Conducta dolosa contra sistemas mediante ciberespacio.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ens-compromiso"
+          ],
+          "note": "Exposición real o potencial a acceso no autorizado por vulneración de medidas.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ens-categoria"
+          ],
+          "note": "Categoría según impacto y riesgo; art40 y anexo I.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "uid": "q-761c85b51105a6a2e0bbfd794c3e61dbbf67cae4566521d05eb82d4fdb3e19d8",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:18",
+          "uid": "q-40961e44ab2b03c3d99287d1caa66e58cb44b0898101cd778ebe7bcfef69983d",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-ens-art13"
+          ],
+          "note": "Responsable sistema implementa seguridad y supervisa operación diaria.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ens-responsable-servicio"
+          ],
+          "note": "Responsable servicio determina requisitos de servicios.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [],
+          "note": "No es uno de los roles del art13.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ens-responsable-seguridad"
+          ],
+          "note": "Responsable seguridad decide y supervisa medidas.",
+          "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+          "uid": "q-9bd50777ad87eb88b94c0d584fca79ba855aa8baa1e98c541aa290feb3ddd0e8",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:17",
+          "uid": "q-c8d5bf6152d68e6a30d58b5df5e3cd03c48916d4d5400dd1013a17314b64562b",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-registro-historico-calendario"
+          ],
+          "note": "Calendario nacional histórico.",
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-registro-historico-computo"
+          ],
+          "note": "Entrada inhábil se computa primera hora siguiente hábil.",
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-rd209-2003-art18"
+          ],
+          "note": "Pregunta negativa: norma histórica no anotaba entradas y salidas en inhábiles; verificar literal c.",
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-registro-historico-calendario"
+          ],
+          "note": "Calendario territorial adicional para competencias delimitadas.",
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:21",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:21",
+          "uid": "q-fcef71fb9c82e7f8318a9f809718b5c030c5f28c650cab1f4ad58a2ae2b2da22",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:22",
+          "uid": "q-9b74c57c668d500226d271fc92f2af3e508b485ce3505cdb47a5eee062261d95",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-pid-identidad"
+          ],
+          "note": "Consulta identidad.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-pid-desempleo"
+          ],
+          "note": "Consulta prestaciones desempleo.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-pid-services"
+          ],
+          "note": "Patrimonio: respuesta negativa provisional; catálogo dinámico pendiente.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-pid-titulos"
+          ],
+          "note": "Consulta títulos no universitarios por documentación.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:22",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:22",
+          "uid": "q-9b004bb10bd043cf7f888aed3242dd906e2622150ec045156483039ec4e65a2f",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:21",
+          "uid": "q-f491b0bc037314618ef5dd0e9089181d6ba2f95484bd59835a0a1dafe08cf1ea",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-rd203-2021-art2"
+          ],
+          "note": "Servicios precumplimentados y anticipación necesidades.",
+          "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [],
+          "note": "Personalización visual no es definición normativa.",
+          "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-interoperabilidad"
+          ],
+          "note": "Intercambio de datos relacionado con interoperabilidad; no equivalencia literal.",
+          "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-mfa"
+          ],
+          "note": "MFA combina factores independientes; adaptación al riesgo es concepto distinto.",
+          "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:23",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:23",
+          "uid": "q-b4050a141d8673a5b5d4c3c7624122f6b807cbe56c11d59f9293b69b0078ed53",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:24",
+          "uid": "q-28f030f3b9c6dfa14e41eebf03e3e7b427560e513fc1610702414e8f438108e0",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-cpu-cache"
+          ],
+          "note": "L1 típicamente menor y más rápida por núcleo.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-cache-l2"
+          ],
+          "note": "L2 típicamente mayor y más lenta; ubicación depende de arquitectura.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-cache-l3"
+          ],
+          "note": "L3 frecuentemente compartida; no universal.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-cache-l4"
+          ],
+          "note": "L4 opcional en ciertas arquitecturas; no universal.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:24",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:24",
+          "uid": "q-6f1fa0502ffde1594a7f9e79b02dcfbc088a249e821d451927e9de607d93e14e",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:23",
+          "uid": "q-fbb7c1ef09af6e95b4df23f4996f3b0b2aae4f3534e3ba9170e54dc52c01713d",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-cpu-execution"
+          ],
+          "note": "CPU ejecuta instrucciones.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-power-supply"
+          ],
+          "note": "Fuente convierte y suministra energía.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-persistent-storage"
+          ],
+          "note": "Almacenamiento no volátil conserva datos.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-system-bus"
+          ],
+          "note": "Bus transporta datos, direcciones y control.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:25",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:25",
+          "uid": "q-0a2c191c7f812ec3f2d032aac5bd707ad7793181fb0e60e510fcc53040ec7e0e",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:28",
+          "uid": "q-07af52458fdb47b55ae5cd7ab980dbbd3c76f8f0e03c4685a18ddf89ba0dd88b",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-hdd"
+          ],
+          "note": "HDD usa platos magnéticos.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ram-volatility"
+          ],
+          "note": "RAM convencional volátil no conserva datos sin energía.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ssd"
+          ],
+          "note": "SSD usa almacenamiento no volátil sin mecanismos móviles.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-hdd"
+          ],
+          "note": "HDD usa cabezales mecánicos.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:26",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:26",
+          "uid": "q-566894cdc5d74952200dddb804458e514c3f510612cd42f4df24722150d56510",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:27",
+          "uid": "q-2559f51876c3817e629973d19ad04fe2f707c7d7b0a5166d52c180733f3f2890",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "10 Gbps.",
+          "origin": "alternative",
+          "units": [],
+          "note": "10 is not exact 10.2 Gbps HDMI 1.3/1.4; no exact attribution.",
+          "source": "https://www.hdmi.org/announce/detail/172",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "18 Gbps.",
+          "origin": "alternative",
+          "units": [
+            "kb-hdmi-20"
+          ],
+          "note": "HDMI 2.0 maximum 18 Gbps; source pending.",
+          "source": "https://www.hdmi.org/announce/detail/172",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "32 Gbps.",
+          "origin": "alternative",
+          "units": [],
+          "note": "32 may be FRL mode, not maximum; exact source pending.",
+          "source": "https://www.hdmi.org/announce/detail/172",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "48 Gbps.",
+          "origin": "direct",
+          "units": [
+            "kb-hdmi-bandwidth"
+          ],
+          "note": "HDMI 2.1 maximum 48 Gbps.",
+          "source": "https://www.hdmi.org/announce/detail/172",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "uid": "q-a83eb301e1c5a759692562bdd27592cd34fc21cef9aaccfd13f54b25cbd0acd6",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:26",
+          "uid": "q-eff531953cb416520d9b51f912cebd74aeeebafb01cffe983b94272fb1ecc4cb",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Ningún fallo",
+          "origin": "alternative",
+          "units": [
+            "kb-raid0"
+          ],
+          "note": "RAID0 striping without redundancy.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Un fallo",
+          "origin": "direct",
+          "units": [
+            "kb-raid-levels"
+          ],
+          "note": "RAID5 tolerates one drive failure.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "label": "Dos fallos",
+          "origin": "alternative",
+          "units": [
+            "kb-raid6"
+          ],
+          "note": "RAID6 dual parity tolerates two failures.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Tres fallos",
+          "origin": "alternative",
+          "units": [],
+          "note": "Three failures not a unique RAID level; no independent block.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:28",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:28",
+          "uid": "q-e422368d93bee5b3d232f0b7d630786653e97a077c872ad7277fda4e7aa70cb9",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:25",
+          "uid": "q-92ebaefff4640626fc5945d65583c3335abd67c727aa980cf7f037727e487314",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Protocolo de impresión en red",
+          "origin": "direct",
+          "units": [
+            "kb-ipp"
+          ],
+          "note": "IPP application-level network printing protocol.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "Compresión",
+          "origin": "alternative",
+          "units": [],
+          "note": "No named compression protocol.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Formato vectorial",
+          "origin": "alternative",
+          "units": [],
+          "note": "No unique vector format identified; do not infer PDF or SVG.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Conexión USB",
+          "origin": "alternative",
+          "units": [
+            "kb-usb"
+          ],
+          "note": "USB physical interface family; not IPP.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:29",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:29",
+          "uid": "q-b6e0356495ea51390d3b8f55342c3301133e5f071bf35b3ba738a4305757fab9",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:30",
+          "uid": "q-bf48a9f3b954e6cb4332fa353a884dc48a3de171005ffa1cf8e60e4efb0e543a",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Solo comillas simples",
+          "origin": "alternative",
+          "units": [
+            "kb-csv-escaping"
+          ],
+          "note": "Double quotes permitted; embedded double quote doubled.",
+          "source": "https://www.rfc-editor.org/rfc/rfc4180",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "CRLF y comillas dobles",
+          "origin": "direct",
+          "units": [
+            "kb-csv"
+          ],
+          "note": "RFC4180 CRLF records and quoting special fields.",
+          "source": "https://www.rfc-editor.org/rfc/rfc4180",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "label": "Nunca comas",
+          "origin": "alternative",
+          "units": [
+            "kb-csv-escaping"
+          ],
+          "note": "Quoted fields can contain commas.",
+          "source": "https://www.rfc-editor.org/rfc/rfc4180",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "application/csv",
+          "origin": "alternative",
+          "units": [
+            "kb-csv-mime"
+          ],
+          "note": "Registered MIME text/csv, not application/csv.",
+          "source": "https://www.rfc-editor.org/rfc/rfc4180",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:30",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:30",
+          "uid": "q-4a2d175d852799540c5bd7631990f10e7c0cc2475ee6f6ca10aa23d0f1c6306e",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:29",
+          "uid": "q-fa3bfe9126ee1f2d55b7387e08c88e137071addf03090b252b9ae036819b4a38",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "date y undefined",
+          "origin": "alternative",
+          "units": [
+            "kb-js-date-undefined"
+          ],
+          "note": "Date object and undefined are JS concepts, not JSON types.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8259",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "boolean y function",
+          "origin": "alternative",
+          "units": [
+            "kb-js-function"
+          ],
+          "note": "Function is not a JSON value; boolean is valid.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8259",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "true false null",
+          "origin": "direct",
+          "units": [
+            "kb-json-types"
+          ],
+          "note": "Object array number string true false null.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8259",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "label": "boolean y NaN",
+          "origin": "alternative",
+          "units": [
+            "kb-js-nan"
+          ],
+          "note": "NaN is not a JSON number.",
+          "source": "https://www.rfc-editor.org/rfc/rfc8259",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:31",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:31",
+          "uid": "q-4151d58c629134f46d41bbe58d0526081bd4a6e137a712371e756f2978a83a52",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:32",
+          "uid": "q-8f1ced38baef1763782c4e272475095b9c6dbf4573775131552fa8fbab042902",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Mach",
+          "origin": "alternative",
+          "units": [
+            "kb-kernel-mach"
+          ],
+          "note": "Mach is a component of hybrid XNU used by macOS and iOS.",
+          "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Windows NT",
+          "origin": "alternative",
+          "units": [
+            "kb-kernel-windows-nt"
+          ],
+          "note": "Windows NT kernel family.",
+          "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Linux",
+          "origin": "direct",
+          "units": [
+            "kb-android-kernel"
+          ],
+          "note": "Android based on Linux.",
+          "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "label": "L4",
+          "origin": "alternative",
+          "units": [
+            "kb-kernel-l4"
+          ],
+          "note": "L4 microkernel family; not Android kernel.",
+          "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:32",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:32",
+          "uid": "q-734601419696337c6f8b6a0943b819e3e2064bd034f5dd3d49ba46ed2772bebe",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:31",
+          "uid": "q-43194b5decb3992f5793ba3a1b4ec252d1eb3c011db6936ee035884ecb470c0b",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Sandboxing",
+          "origin": "direct",
+          "units": [
+            "kb-ios-sandbox"
+          ],
+          "note": "Sandbox restricts app access; entitlements permit controlled sharing.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "Jailbreaking",
+          "origin": "alternative",
+          "units": [
+            "kb-ios-jailbreak"
+          ],
+          "note": "Jailbreaking removes or bypasses platform restrictions.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Sideloading",
+          "origin": "alternative",
+          "units": [
+            "kb-mobile-sideloading"
+          ],
+          "note": "Sideloading installs apps outside usual store; not necessarily jailbreak.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Hypervisioning",
+          "origin": "alternative",
+          "units": [],
+          "note": "Hypervisioning not established term here; do not equate automatically to hypervisor.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "uid": "q-045a6ab26173dedfabc81863846634810667aa564452a7efd1c4e0e8490f82df",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:36",
+          "uid": "q-b13f661bf228ad6032211c8d65da8e55cd41015094b107d9e10002bc7cb763c7",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "MongoDB",
+          "origin": "alternative",
+          "units": [
+            "kb-mongodb"
+          ],
+          "note": "Document database, MQL.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "CouchDB",
+          "origin": "alternative",
+          "units": [
+            "kb-couchdb"
+          ],
+          "note": "Document database, Mango selectors and indexes.",
+          "source": "https://docs.couchdb.org/en/stable/ddocs/mango.html",
+          "sourceStatus": "primary-consulted",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Cassandra",
+          "origin": "alternative",
+          "units": [
+            "kb-cassandra"
+          ],
+          "note": "Wide-column database, CQL.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Neo4j",
+          "origin": "direct",
+          "units": [
+            "kb-nosql-types"
+          ],
+          "note": "Graph database, Cypher.",
+          "source": "https://neo4j.com/docs/getting-started/cypher/",
+          "sourceStatus": "primary-consulted",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:34",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:34",
+          "uid": "q-f4cf3f096e4fcd09f6ac4adc14427c305dac3be45c6442886218d596efc002a0",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:35",
+          "uid": "q-fbfd4cf8b4b5fa15102ace7b2224370beab9848782d5720de43f86a4d657ec04",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Columna",
+          "origin": "direct",
+          "units": [
+            "kb-object-collections"
+          ],
+          "note": "Negative question: column is not collection constructor.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "Array",
+          "origin": "alternative",
+          "units": [
+            "kb-collection-array"
+          ],
+          "note": "Indexed ordered collection.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Bolsa",
+          "origin": "alternative",
+          "units": [
+            "kb-collection-bag"
+          ],
+          "note": "Unordered collection allowing duplicates.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Lista",
+          "origin": "alternative",
+          "units": [
+            "kb-collection-list"
+          ],
+          "note": "Ordered collection allowing duplicates.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+          "uid": "q-dd5725014a96693d1ff823e7415de89fcad08c9993728c806527bb5287992789",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:34",
+          "uid": "q-a7ef0509b459a3e7b858d6c6e0a09617436849d34511306d377eac490f77e20e",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Visible usuario",
+          "origin": "alternative",
+          "units": [],
+          "note": "Visibility depends on implementation; no separate source established.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Depende atributos",
+          "origin": "alternative",
+          "units": [
+            "kb-relational-key"
+          ],
+          "note": "Contrast logical keys based on attributes with system-generated OID.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Generado sistema",
+          "origin": "direct",
+          "units": [
+            "kb-object-identity"
+          ],
+          "note": "OID system-generated identity independent of attribute values in classical model.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "label": "Almacenado programa",
+          "origin": "alternative",
+          "units": [],
+          "note": "Not defined by application program storage.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+          "uid": "q-8815abff8e24068050cc6967fa9608562dd6c682ac8040c0a12e2d3c62459ff7",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:33",
+          "uid": "q-5aae72d4774da9b0a40f0dbb784a8347a6c8dca9d8a97a982f74e88b3be38e2c",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Sistemáticos y documentales.",
+          "origin": "alternative",
+          "units": [
+            "kb-nosql-types"
+          ],
+          "note": "Documentales sí; sistemáticos no es categoría habitual.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Clave-valor y sistemáticos.",
+          "origin": "alternative",
+          "units": [
+            "kb-nosql-types"
+          ],
+          "note": "Clave-valor sí; sistemáticos no.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Documentales y clave-valor.",
+          "origin": "direct",
+          "units": [
+            "kb-nosql-types"
+          ],
+          "note": "Ambas categorías válidas.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "label": "Grafos y metodológicas.",
+          "origin": "alternative",
+          "units": [
+            "kb-nosql-graph"
+          ],
+          "note": "Grafos sí; metodológicas no es categoría habitual.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:37",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:37",
+          "uid": "q-0f7ca55f691f34901e08eb4488c2d28dd9388ee0ce75f2342dc2d8445a5c6a98",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:39",
+          "uid": "q-d2f87ef1c505b24a808bf12ec9dd09333069c03afbb1a83f78ab8e40c3db5536",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Una tabla de hechos enlazada en otra tabla de hechos.",
+          "origin": "alternative",
+          "units": [],
+          "note": "No define outrigger; no inferir patrón específico.",
+          "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Una tabla de dimensión enlazada en otra tabla de dimensión.",
+          "origin": "direct",
+          "units": [
+            "kb-kimball-outrigger"
+          ],
+          "note": "Dimensión referencia otra dimensión.",
+          "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "label": "Una tabla de dimensión enlazada en una tabla de hechos.",
+          "origin": "alternative",
+          "units": [
+            "kb-kimball-fact-dimension"
+          ],
+          "note": "Hechos contienen claves de dimensiones para contextualizar medidas.",
+          "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Una tabla de hechos enlazada en una tabla de dimensión.",
+          "origin": "alternative",
+          "units": [],
+          "note": "Invierte relación habitual; no define outrigger.",
+          "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:38",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:38",
+          "uid": "q-dcd284625a1766e329015cdf8483c8b209f8c117951a04ae12b8330a5f5b3fbd",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:38",
+          "uid": "q-8933ed40af498d5c324d6668aa8014b69673ef33f95d8b327d4442179854d764",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "El grado es 4 y la cardinalidad 7.",
+          "origin": "direct",
+          "units": [
+            "kb-relational-degree"
+          ],
+          "note": "Grado columnas; cardinalidad filas.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "La cardinalidad es 4 y el grado 7.",
+          "origin": "alternative",
+          "units": [
+            "kb-relational-degree"
+          ],
+          "note": "Invierte definiciones.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "El grado es 4 y el dominio 7.",
+          "origin": "alternative",
+          "units": [
+            "kb-relational-domain"
+          ],
+          "note": "Dominio conjunto de valores admisibles, no número de filas.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "El dominio es 4 y la cardinalidad 7.",
+          "origin": "alternative",
+          "units": [
+            "kb-relational-domain"
+          ],
+          "note": "Dominio no número de columnas.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:39",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:39",
+          "uid": "q-db83d9894c48462add4a98120fe65f48d8f96f810cc28498be89ebd488f0e3e9",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:37",
+          "uid": "q-020751efafba8997b54ebb01388f9f0305cc64fdec34548a3f9886ae53ed89b9",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Clave primaria.",
+          "origin": "alternative",
+          "units": [
+            "kb-er-key-attribute"
+          ],
+          "note": "Chen: atributo clave subrayado.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Compuesto.",
+          "origin": "alternative",
+          "units": [
+            "kb-er-composite-attribute"
+          ],
+          "note": "Compuesto desglosado en componentes.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Multivaluado.",
+          "origin": "alternative",
+          "units": [
+            "kb-er-multivalued-attribute"
+          ],
+          "note": "Multivaluado elipse doble.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Derivado.",
+          "origin": "direct",
+          "units": [
+            "kb-er-attributes"
+          ],
+          "note": "Derivado elipse discontinua.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:40",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:40",
+          "uid": "q-c02ff6a092625464606163f5bfd03916d82ac613d763d6ed8b6be6c36433cd5f",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:41",
+          "uid": "q-8bfe1884c3597ebcbe072575541e9fd1af462247f2a115320a42b579a48e9868",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "8",
+          "origin": "direct",
+          "units": [
+            "kb-js-conditional"
+          ],
+          "note": "14%2=0, rama verdadera 4+4=8.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "4",
+          "origin": "alternative",
+          "units": [],
+          "note": "Resultado incorrecto sin concepto independiente.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "7",
+          "origin": "alternative",
+          "units": [],
+          "note": "Resultado incorrecto.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "9",
+          "origin": "alternative",
+          "units": [],
+          "note": "Resultado incorrecto.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+          "uid": "q-523e8534f7cbd0027e4915a83e8090ab5a6dfc9903da0fc9aeec6fef38439c24",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:40",
+          "uid": "q-d73bc1527bf940d924894ed063f61bf2bad353e43f0d378dad1c1a8ef2e9b5ab",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Un nodo negro puede tener más de 2 subárboles.",
+          "origin": "alternative",
+          "units": [
+            "kb-red-black-tree"
+          ],
+          "note": "Árbol binario.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Si un nodo es rojo, sus hijos son nodos rojos.",
+          "origin": "alternative",
+          "units": [
+            "kb-red-black-tree"
+          ],
+          "note": "Hijos de nodo rojo son negros.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "Para cada nodo, el camino de ese nodo a las hojas descendientes contiene la misma cantidad de nodos rojos.",
+          "origin": "alternative",
+          "units": [
+            "kb-red-black-tree"
+          ],
+          "note": "Igual altura negra, no roja.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "La raíz es un nodo negro.",
+          "origin": "direct",
+          "units": [
+            "kb-red-black-tree"
+          ],
+          "note": "Raíz negra en definición habitual.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+          "uid": "q-7bbb85ef1949bde15642ee12d958d5f21a11648ce4a951f863eb4be6bc334f3b",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:44",
+          "uid": "q-e3b5276e7992ba85fdf18c09a8bd1f7b783364886d62eb5d53cba78a99890b85",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "DCL.",
+          "origin": "direct",
+          "units": [
+            "kb-sql-command-types"
+          ],
+          "note": "DENY deniega permisos en T-SQL; DCL.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "b",
+          "label": "DQL.",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-dql"
+          ],
+          "note": "DQL consulta SELECT; clasificación didáctica no universal.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "DML.",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-dml"
+          ],
+          "note": "DML modifica datos, INSERT UPDATE DELETE; algunas clasificaciones incluyen SELECT.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "TCL.",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-tcl"
+          ],
+          "note": "TCL controla transacciones COMMIT ROLLBACK.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+          "uid": "q-dac4276ff9d50cadd9f58dff5d3ab947556e7c732097ae72b8b97da220326fb2",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:43",
+          "uid": "q-4bcb3b401e93070345269cb68cd45aa1a109c795e1e1d10e265f3af44e4bd499",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "SAVEPOINT",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-savepoint"
+          ],
+          "note": "SAVEPOINT crea punto de retorno.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "DELETE",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-dml"
+          ],
+          "note": "DELETE elimina filas; no revierte transacción.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "ROLLBACK",
+          "origin": "direct",
+          "units": [
+            "kb-sql-transactions"
+          ],
+          "note": "ROLLBACK revierte transacción o hasta punto de retorno según sintaxis.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "d",
+          "label": "RETURNBACK",
+          "origin": "alternative",
+          "units": [],
+          "note": "RETURNBACK no sentencia SQL acreditada.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+          "uid": "q-dcf28e8a8fe9a15947023f6cdb2db2940382a7b1a80db72f1c40e98226a53784",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:42",
+          "uid": "q-cd55406017b247f81c230f44b795ff51c1926bd5a09bb5df418a57d0d803ecc8",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
+          "origin": "alternative",
+          "units": [
+            "kb-sql-trigger-update-of"
+          ],
+          "note": "UPDATE OF lista columnas, no OF TABLE; ON tabla.",
+          "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "CREATE NEW TRIGGER Validar_cambio OF Departamento BEFORE UPDATE",
+          "origin": "alternative",
+          "units": [],
+          "note": "CREATE NEW TRIGGER inválido.",
+          "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-B"
+        },
+        {
+          "letter": "c",
+          "label": "CREATE TRIGGER Validar_cambio ON TABLE Departamento BEFORE UPDATE",
+          "origin": "alternative",
+          "units": [],
+          "note": "Orden no válido en sintaxis consultada.",
+          "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento",
+          "origin": "direct",
+          "units": [
+            "kb-sql-trigger"
+          ],
+          "note": "Prefijo válido en PostgreSQL; estándar ANSI no consultado directamente.",
+          "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+          "sourceStatus": "primary-consulted-limited",
+          "mark": "DIRECT"
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:primera parte:0:45",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:45",
+          "uid": "q-1beb70e66bf834ebbd734932f355f785534cf698f1782bc0c2d52e2fbdc01af8",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:46",
+          "uid": "q-ebc7a185f1dd8b9d5b17fcf0dfc76a8b22882a938b72a46f94d4f7e2e8365383",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Singleton.",
+          "origin": "alternative",
+          "units": [
+            "kb-pattern-singleton"
+          ],
+          "note": "Creacional, instancia única y acceso.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-A"
+        },
+        {
+          "letter": "b",
+          "label": "Observer.",
+          "origin": "direct",
+          "units": [
+            "kb-pattern-observer"
+          ],
+          "note": "Comportamiento, notifica observadores.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "DIRECT"
+        },
+        {
+          "letter": "c",
+          "label": "Adapter.",
+          "origin": "alternative",
+          "units": [
+            "kb-pattern-adapter"
+          ],
+          "note": "Estructural, adapta interfaces; reutilizar 2023.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-C"
+        },
+        {
+          "letter": "d",
+          "label": "Factory Method.",
+          "origin": "alternative",
+          "units": [
+            "kb-pattern-factory-method"
+          ],
+          "note": "Creacional, delega creación a subclases.",
+          "source": null,
+          "sourceStatus": "pending-exact-check",
+          "mark": "ALT-D"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit": "kb-ce-art57",
+      "scope": "57.1",
+      "note": "Sucesión: prioridad de línea anterior; dentro de línea grado próximo; mismo grado preferencia de varón; mismo sexo mayor edad.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art9",
+      "scope": "9.3",
+      "note": "Garantías constitucionales: irretroactividad sancionadora desfavorable o restrictiva de derechos individuales y prohibición de arbitrariedad.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ley40-art26",
+      "scope": "L40:26.2",
+      "note": "Retroactividad favorable en materia sancionadora administrativa, incluso sanciones pendientes de cumplimiento.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a26",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78",
+      "scope": "78.1",
+      "note": "Diputación Permanente: mínimo 21 miembros, representación proporcional.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78-p2",
+      "scope": "78.2",
+      "note": "Preside el presidente de la Cámara respectiva; funciones constitucionales en disolución o fuera de sesiones.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78-p3",
+      "scope": "78.3",
+      "note": "Continúa ejerciendo funciones hasta constitución de nuevas Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art66",
+      "scope": "66.2",
+      "note": "Potestad legislativa, presupuestos y control del Gobierno.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ce-art99",
+      "scope": "99",
+      "note": "Investidura: Congreso otorga confianza al candidato; Rey lo nombra.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+      "direct": 1,
+      "alternative": 2
+    },
+    {
+      "unit": "kb-ce-art93",
+      "scope": "93",
+      "note": "Ley orgánica autoriza tratados que atribuyen ejercicio de competencias constitucionales.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art94",
+      "scope": "94",
+      "note": "Autorización previa de Cortes para determinadas categorías de tratados; información para restantes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art86",
+      "scope": "86",
+      "note": "Gobierno dicta decretos-leyes por extraordinaria y urgente necesidad; Congreso decide convalidación o derogación.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art54",
+      "scope": "54",
+      "note": "Defensor del Pueblo, alto comisionado designado por Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art123",
+      "scope": "123",
+      "note": "Tribunal Supremo superior salvo garantías constitucionales; presidente nombrado por Rey a propuesta del CGPJ. No atribuye elección de magistrados a Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "scope": "L50:21.3",
+      "note": "Despacho ordinario; excepciones por urgencia acreditada o interés general expresamente justificado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-gobierno-art21-p5a",
+      "scope": "L50:21.5.a",
+      "note": "Gobierno en funciones no aprueba proyecto de presupuestos.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21-p5b",
+      "scope": "L50:21.5.b",
+      "note": "Gobierno en funciones no presenta proyectos de ley a Congreso o Senado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21-p4a",
+      "scope": "L50:21.4.a",
+      "note": "Presidente en funciones no propone disolución de Cámaras.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ods2",
+      "note": "ODS2 hambre cero.",
+      "source": "https://sdgs.un.org/es/goals",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ods12",
+      "note": "ODS12 producción y consumo responsables.",
+      "source": "https://sdgs.un.org/es/goals",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ods16",
+      "note": "ODS16 paz, justicia e instituciones sólidas.",
+      "source": "https://sdgs.un.org/es/goals",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ods1",
+      "note": "ODS1 fin de pobreza.",
+      "source": "https://sdgs.un.org/es/goals",
+      "action": "reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-trebep-art78",
+      "note": "Mérito es principio.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-transparencia-art36",
+      "note": "Representante Defensor del Pueblo.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ce-tribunal-constitucional",
+      "note": "TC institución real, no miembro por ese título; vínculo contextual pendiente.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a36",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo1-2004-art4-infantil",
+      "note": "Infantil: aprendizaje de resolución pacífica de conflictos; texto mezcla etapas.",
+      "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo1-2004-art4-primaria",
+      "note": "Primaria: resolución pacífica y respeto igualdad entre sexos; cotejo literal pendiente.",
+      "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo1-2004-art4-eso-bachillerato",
+      "note": "Mezcla ESO y Bachillerato; cotejo literal pendiente.",
+      "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo1-2004-art4",
+      "note": "Universidades: formación, docencia e investigación transversal.",
+      "source": "https://www.boe.es/buscar/pdf/2004/BOE-A-2004-21760-consolidado.pdf",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-discapacidad-art4",
+      "note": "33% umbral legal con matices del artículo.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-dnie-zona-privada",
+      "note": "Certificado firma en zona privada con PIN.",
+      "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-dnie-zona-publica",
+      "note": "CA intermedia en zona pública.",
+      "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-dnie-zonas",
+      "note": "Fotografía en zona seguridad; también filiación y firma manuscrita.",
+      "source": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_083",
+      "action": "reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-eidas-anexo4",
+      "note": "Anexo IV e: dominios.",
+      "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-eidas-anexo3",
+      "note": "Anexo III c: creador del sello y registro cuando proceda.",
+      "source": "https://eur-lex.europa.eu/eli/reg/2014/910/",
+      "action": "reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ley6-2020-art8",
+      "note": "Art8.2 admite seudónimo y exige verificar identidad.",
+      "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+      "action": "reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-eidas-anexo1",
+      "note": "Anexo I c eIDAS permite seudónimo del firmante.",
+      "source": "https://www.sede.fnmt.gob.es/documents/10445900/10526844/Ley_6_2020.pdf",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "consulted",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo3-2018-art96",
+      "note": "Art96 acceso a contenidos de fallecidos por legitimados, con límites.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a96",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-exact-check",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-lo3-2018-art79",
+      "note": "Derechos constitucionales e internacionales plenamente aplicables en Internet.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a79",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-nti-reutilizacion-activos",
+      "note": "Reutilización de activos como producto o servicio.",
+      "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-eni-da1",
+      "note": "Pregunta negativa: plan de seguridad para ciberataques no figura con ese nombre.",
+      "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-nti-direccionamiento",
+      "note": "Plan de direccionamiento.",
+      "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-nti-repositorios-confianza",
+      "note": "Sistema de referencia de documentos y repositorios de confianza.",
+      "source": "https://www.boe.es/eli/es/rd/2010/01/08/4/con",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ens-ciberincidente",
+      "note": "Incidente TIC en ciberespacio.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ens-ciberataque",
+      "note": "Conducta dolosa contra sistemas mediante ciberespacio.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ens-compromiso",
+      "note": "Exposición real o potencial a acceso no autorizado por vulneración de medidas.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ens-categoria",
+      "note": "Categoría según impacto y riesgo; art40 y anexo I.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ens-art13",
+      "note": "Responsable sistema implementa seguridad y supervisa operación diaria.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ens-responsable-servicio",
+      "note": "Responsable servicio determina requisitos de servicios.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ens-responsable-seguridad",
+      "note": "Responsable seguridad decide y supervisa medidas.",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-registro-historico-calendario",
+      "note": "Calendario nacional histórico.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-registro-historico-computo",
+      "note": "Entrada inhábil se computa primera hora siguiente hábil.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-rd209-2003-art18",
+      "note": "Pregunta negativa: norma histórica no anotaba entradas y salidas en inhábiles; verificar literal c.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&lang=es&p=20030228&tn=1",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-pid-identidad",
+      "note": "Consulta identidad.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-pid-desempleo",
+      "note": "Consulta prestaciones desempleo.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-pid-services",
+      "note": "Patrimonio: respuesta negativa provisional; catálogo dinámico pendiente.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-pid-titulos",
+      "note": "Consulta títulos no universitarios por documentación.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-rd203-2021-art2",
+      "note": "Servicios precumplimentados y anticipación necesidades.",
+      "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-interoperabilidad",
+      "note": "Intercambio de datos relacionado con interoperabilidad; no equivalencia literal.",
+      "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-mfa",
+      "note": "MFA combina factores independientes; adaptación al riesgo es concepto distinto.",
+      "source": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-cpu-cache",
+      "note": "L1 típicamente menor y más rápida por núcleo.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-cache-l2",
+      "note": "L2 típicamente mayor y más lenta; ubicación depende de arquitectura.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-cache-l3",
+      "note": "L3 frecuentemente compartida; no universal.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-cache-l4",
+      "note": "L4 opcional en ciertas arquitecturas; no universal.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-cpu-execution",
+      "note": "CPU ejecuta instrucciones.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-power-supply",
+      "note": "Fuente convierte y suministra energía.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-persistent-storage",
+      "note": "Almacenamiento no volátil conserva datos.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-system-bus",
+      "note": "Bus transporta datos, direcciones y control.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-hdd",
+      "note": "HDD usa platos magnéticos.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ram-volatility",
+      "note": "RAM convencional volátil no conserva datos sin energía.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ssd",
+      "note": "SSD usa almacenamiento no volátil sin mecanismos móviles.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-hdmi-20",
+      "note": "HDMI 2.0 maximum 18 Gbps; source pending.",
+      "source": "https://www.hdmi.org/announce/detail/172",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-hdmi-bandwidth",
+      "note": "HDMI 2.1 maximum 48 Gbps.",
+      "source": "https://www.hdmi.org/announce/detail/172",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-raid0",
+      "note": "RAID0 striping without redundancy.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-raid-levels",
+      "note": "RAID5 tolerates one drive failure.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-raid6",
+      "note": "RAID6 dual parity tolerates two failures.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ipp",
+      "note": "IPP application-level network printing protocol.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-usb",
+      "note": "USB physical interface family; not IPP.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8011.html",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-csv-escaping",
+      "note": "Double quotes permitted; embedded double quote doubled.",
+      "source": "https://www.rfc-editor.org/rfc/rfc4180",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-csv",
+      "note": "RFC4180 CRLF records and quoting special fields.",
+      "source": "https://www.rfc-editor.org/rfc/rfc4180",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-csv-mime",
+      "note": "Registered MIME text/csv, not application/csv.",
+      "source": "https://www.rfc-editor.org/rfc/rfc4180",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-js-date-undefined",
+      "note": "Date object and undefined are JS concepts, not JSON types.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8259",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-js-function",
+      "note": "Function is not a JSON value; boolean is valid.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8259",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-json-types",
+      "note": "Object array number string true false null.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8259",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-js-nan",
+      "note": "NaN is not a JSON number.",
+      "source": "https://www.rfc-editor.org/rfc/rfc8259",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-kernel-mach",
+      "note": "Mach is a component of hybrid XNU used by macOS and iOS.",
+      "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-kernel-windows-nt",
+      "note": "Windows NT kernel family.",
+      "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-android-kernel",
+      "note": "Android based on Linux.",
+      "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-kernel-l4",
+      "note": "L4 microkernel family; not Android kernel.",
+      "source": "https://github.com/apple-oss-distributions/xnu/blob/main/README.md",
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ios-sandbox",
+      "note": "Sandbox restricts app access; entitlements permit controlled sharing.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ios-jailbreak",
+      "note": "Jailbreaking removes or bypasses platform restrictions.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-mobile-sideloading",
+      "note": "Sideloading installs apps outside usual store; not necessarily jailbreak.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-mongodb",
+      "note": "Document database, MQL.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-couchdb",
+      "note": "Document database, Mango selectors and indexes.",
+      "source": "https://docs.couchdb.org/en/stable/ddocs/mango.html",
+      "sourceStatus": "primary-consulted",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-cassandra",
+      "note": "Wide-column database, CQL.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-nosql-types",
+      "note": "Graph database, Cypher.",
+      "source": "https://neo4j.com/docs/getting-started/cypher/",
+      "sourceStatus": "primary-consulted",
+      "action": "reuse-candidate",
+      "direct": 2,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-object-collections",
+      "note": "Negative question: column is not collection constructor.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-collection-array",
+      "note": "Indexed ordered collection.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-collection-bag",
+      "note": "Unordered collection allowing duplicates.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-collection-list",
+      "note": "Ordered collection allowing duplicates.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-relational-key",
+      "note": "Contrast logical keys based on attributes with system-generated OID.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-object-identity",
+      "note": "OID system-generated identity independent of attribute values in classical model.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-nosql-graph",
+      "note": "Grafos sí; metodológicas no es categoría habitual.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-kimball-outrigger",
+      "note": "Dimensión referencia otra dimensión.",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+      "sourceStatus": "primary-consulted-limited",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-kimball-fact-dimension",
+      "note": "Hechos contienen claves de dimensiones para contextualizar medidas.",
+      "source": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+      "sourceStatus": "primary-consulted-limited",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-relational-degree",
+      "note": "Grado columnas; cardinalidad filas.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-relational-domain",
+      "note": "Dominio conjunto de valores admisibles, no número de filas.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-er-key-attribute",
+      "note": "Chen: atributo clave subrayado.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-er-composite-attribute",
+      "note": "Compuesto desglosado en componentes.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-er-multivalued-attribute",
+      "note": "Multivaluado elipse doble.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-er-attributes",
+      "note": "Derivado elipse discontinua.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-js-conditional",
+      "note": "14%2=0, rama verdadera 4+4=8.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-red-black-tree",
+      "note": "Árbol binario.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-sql-command-types",
+      "note": "DENY deniega permisos en T-SQL; DCL.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-sql-dql",
+      "note": "DQL consulta SELECT; clasificación didáctica no universal.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-sql-dml",
+      "note": "DML modifica datos, INSERT UPDATE DELETE; algunas clasificaciones incluyen SELECT.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 2
+    },
+    {
+      "unit": "kb-sql-tcl",
+      "note": "TCL controla transacciones COMMIT ROLLBACK.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-sql-savepoint",
+      "note": "SAVEPOINT crea punto de retorno.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-sql-transactions",
+      "note": "ROLLBACK revierte transacción o hasta punto de retorno según sintaxis.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-sql-trigger-update-of",
+      "note": "UPDATE OF lista columnas, no OF TABLE; ON tabla.",
+      "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+      "sourceStatus": "primary-consulted-limited",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-sql-trigger",
+      "note": "Prefijo válido en PostgreSQL; estándar ANSI no consultado directamente.",
+      "source": "https://www.postgresql.org/docs/current/sql-createtrigger.html",
+      "sourceStatus": "primary-consulted-limited",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-pattern-singleton",
+      "note": "Creacional, instancia única y acceso.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-pattern-observer",
+      "note": "Comportamiento, notifica observadores.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-pattern-adapter",
+      "note": "Estructural, adapta interfaces; reutilizar 2023.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-pattern-factory-method",
+      "note": "Creacional, delega creación a subclases.",
+      "source": null,
+      "sourceStatus": "pending-exact-check",
+      "action": "create-or-reuse-candidate",
+      "direct": 0,
+      "alternative": 1
+    }
+  ],
+  "route": {
+    "name": "Preguntas 2026 expandido",
+    "units": [
+      "kb-ce-art57",
+      "kb-ce-art9",
+      "kb-ce-art78",
+      "kb-ce-art66",
+      "kb-gobierno-art21",
+      "kb-ce-art99",
+      "kb-ods1",
+      "kb-trebep-art78",
+      "kb-transparencia-art36",
+      "kb-lo1-2004-art4",
+      "kb-discapacidad-art4",
+      "kb-dnie-zonas",
+      "kb-eidas-anexo3",
+      "kb-ley6-2020-art8",
+      "kb-lo3-2018-art96",
+      "kb-lo3-2018-art79",
+      "kb-eni-da1",
+      "kb-ens-compromiso",
+      "kb-ens-art13",
+      "kb-rd209-2003-art18",
+      "kb-pid-services",
+      "kb-rd203-2021-art2",
+      "kb-cpu-cache",
+      "kb-system-bus",
+      "kb-ssd",
+      "kb-hdmi-bandwidth",
+      "kb-raid-levels",
+      "kb-ipp",
+      "kb-csv",
+      "kb-json-types",
+      "kb-android-kernel",
+      "kb-ios-sandbox",
+      "kb-nosql-types",
+      "kb-object-collections",
+      "kb-object-identity",
+      "kb-kimball-outrigger",
+      "kb-relational-degree",
+      "kb-er-attributes",
+      "kb-js-conditional",
+      "kb-red-black-tree",
+      "kb-sql-command-types",
+      "kb-sql-transactions",
+      "kb-sql-trigger",
+      "kb-pattern-observer",
+      "kb-oop-overriding",
+      "kb-java-jit",
+      "kb-dotnet-runtime",
+      "kb-dotnet-assemblies",
+      "kb-wsdl",
+      "kb-http-methods",
+      "kb-html-structure",
+      "kb-xml-wellformed",
+      "kb-rd1112-art3",
+      "kb-mfa",
+      "kb-testing-tools",
+      "kb-pull-request",
+      "kb-testing-types",
+      "kb-filesystem-interoperability",
+      "kb-linux-tail",
+      "kb-linux-cron",
+      "kb-hypervisor-types",
+      "kb-backup-321",
+      "kb-docker-lifecycle",
+      "kb-kubernetes-control-plane",
+      "kb-ad-ds",
+      "kb-switch-port-security",
+      "kb-vulnerability-nvd",
+      "kb-password-strength",
+      "kb-cpd-tia942",
+      "kb-osi-layers",
+      "kb-network-switching",
+      "kb-ipv4-cidr",
+      "kb-ipv6-hop",
+      "kb-tls13",
+      "kb-http-status",
+      "kb-pharming",
+      "kb-dmz",
+      "kb-bus-termination",
+      "kb-vlan-8021q",
+      "kb-espana-digital-cuantica",
+      "kb-key-exchange-strength",
+      "kb-ley4-2023-art79",
+      "kb-sort-radix",
+      "kb-ble-extended-advertising",
+      "kb-sql-unique",
+      "kb-sql-join",
+      "kb-sql-group",
+      "kb-spring-rest",
+      "kb-java-junit-exceptions",
+      "kb-java-comparison",
+      "kb-maven-spring-run",
+      "kb-dotnet-trace",
+      "kb-csharp-async",
+      "kb-xml-attributes",
+      "kb-js-fetch",
+      "kb-python-tensorflow",
+      "kb-js-dom",
+      "kb-html-semantics",
+      "kb-aria-menu",
+      "kb-git-fetch",
+      "kb-web-xss",
+      "kb-github-workflows",
+      "kb-tomcat-lifecycle",
+      "kb-git-data-model",
+      "kb-algorithm-greedy",
+      "kb-oracle-create-user",
+      "kb-ipv4-limites",
+      "kb-ipv4-capacidad",
+      "kb-dhcp-relay",
+      "kb-linux-routing",
+      "kb-systemd-services",
+      "kb-firewalld-zones",
+      "kb-linux-tcp-diagnostics",
+      "kb-linux-tar",
+      "kb-linux-audit",
+      "kb-mail-ports",
+      "kb-powershell-copy",
+      "kb-linux-rp-filter",
+      "kb-windows-firewall",
+      "kb-lvm-xfs",
+      "kb-ley40-art26",
+      "kb-ce-art78-p2",
+      "kb-ce-art78-p3",
+      "kb-ce-art93",
+      "kb-ce-art94",
+      "kb-ce-art86",
+      "kb-ce-art54",
+      "kb-ce-art123",
+      "kb-gobierno-art21-p5a",
+      "kb-gobierno-art21-p5b",
+      "kb-gobierno-art21-p4a",
+      "kb-ods2",
+      "kb-ods12",
+      "kb-ods16",
+      "kb-ce-tribunal-constitucional",
+      "kb-lo1-2004-art4-infantil",
+      "kb-lo1-2004-art4-primaria",
+      "kb-lo1-2004-art4-eso-bachillerato",
+      "kb-dnie-zona-privada",
+      "kb-dnie-zona-publica",
+      "kb-eidas-anexo4",
+      "kb-eidas-anexo1",
+      "kb-nti-reutilizacion-activos",
+      "kb-nti-direccionamiento",
+      "kb-nti-repositorios-confianza",
+      "kb-ens-ciberincidente",
+      "kb-ens-ciberataque",
+      "kb-ens-categoria",
+      "kb-ens-responsable-servicio",
+      "kb-ens-responsable-seguridad",
+      "kb-registro-historico-calendario",
+      "kb-registro-historico-computo",
+      "kb-pid-identidad",
+      "kb-pid-desempleo",
+      "kb-pid-titulos",
+      "kb-interoperabilidad",
+      "kb-cache-l2",
+      "kb-cache-l3",
+      "kb-cache-l4",
+      "kb-cpu-execution",
+      "kb-power-supply",
+      "kb-persistent-storage",
+      "kb-hdd",
+      "kb-ram-volatility",
+      "kb-hdmi-20",
+      "kb-raid0",
+      "kb-raid6",
+      "kb-usb",
+      "kb-csv-escaping",
+      "kb-csv-mime",
+      "kb-js-date-undefined",
+      "kb-js-function",
+      "kb-js-nan",
+      "kb-kernel-mach",
+      "kb-kernel-windows-nt",
+      "kb-kernel-l4",
+      "kb-ios-jailbreak",
+      "kb-mobile-sideloading",
+      "kb-mongodb",
+      "kb-couchdb",
+      "kb-cassandra",
+      "kb-collection-array",
+      "kb-collection-bag",
+      "kb-collection-list",
+      "kb-relational-key",
+      "kb-nosql-graph",
+      "kb-kimball-fact-dimension",
+      "kb-relational-domain",
+      "kb-er-key-attribute",
+      "kb-er-composite-attribute",
+      "kb-er-multivalued-attribute",
+      "kb-sql-dql",
+      "kb-sql-dml",
+      "kb-sql-tcl",
+      "kb-sql-savepoint",
+      "kb-sql-trigger-update-of",
+      "kb-pattern-singleton",
+      "kb-pattern-adapter",
+      "kb-pattern-factory-method"
+    ],
+    "coverage": "45/135 questions analyzed for alternatives"
+  },
+  "limitations": [
+    "Historical editorial codes not present in bank; pending mapping",
+    "Canonical fragments pending; no production",
+    "OneDrive and third-party repositories not checked",
+    "Source provenance is normative correspondence, not proof of examiner source",
+    "Article 123 contextual only; exact magistrate appointment procedure requires LOPJ",
+    "Batch 02: 20 UID directly extracted by Python; exact source check pending for several legal questions; no OneDrive or external repository verification; pilot 01 not independently rechecked.",
+    "Batch03: actual Python extraction of 20 UID and exact options; primary ENS and historical register sources consulted; other source checks pending, including PID catalogue, hardware and OneDrive/external syllabi. Negative questions distinguish correct option from true normative propositions; no production.",
+    "Batch04: Python extraction of 20 UID and options verified against duplicate groups; option labels are summaries. Primary sources consulted for HDMI2.1, IPP, XNU/Mach, CouchDB and Neo4j only; other references pending. OneDrive/external syllabi not inspected. No production.",
+    "Batch05: Python extracted 20 UIDs and exact option text; Kimball and PostgreSQL consulted, ANSI standard not directly consulted. Internal 2023 and 2026 manifests checked; OneDrive/external syllabi and remaining primary sources pending. Earlier batches not independently reverified."
+  ]
+}
