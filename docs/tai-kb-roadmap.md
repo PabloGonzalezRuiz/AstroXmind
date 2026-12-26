@@ -149,3 +149,7 @@ Objetivo explícito: aprender y reproducir las técnicas de elaboración de preg
 
 ## TAI-KB-CONSOLIDATE-LITE-01 — consolidación estructural 2026
 Se completaron las tandas 13 y 14 (20 preguntas, incluidas cinco reservas) y se auditaron los 14 manifiestos contra el banco original. [Informe y reproducción](tai-kb/consolidate-lite-01.md); [consolidado derivado](tai-kb/consolidated-2026.json). 135 preguntas, 270 UID, 131 parejas exactas y cuatro contextuales, 120 destinos directos y 333 expandidos, todos candidatos a integración. No hay respuestas definitivas ni destinos certificados; no se modificó producción. Siguiente: adaptar el formato histórico de 2024/2023 al script y avanzar con contrastes pendientes sin repetir análisis.
+
+
+## TAI-KB-HISTORICAL-LITE-01 — 2024 y 2023
+Auditoría estructural de 16 manifiestos históricos completada. [Informe](tai-kb/historical-lite-01.md), [2024](tai-kb/consolidated-2024.json), [2023](tai-kb/consolidated-2023.json) y [unión global](tai-kb/consolidated-historical.json). Con 2026: 405 preguntas, 675 ocurrencias, 356 ordinarias con destino, 45 reservas y cuatro anuladas de 2024 excluidas. 320 destinos directos globales; 526 candidatos de recorrido expandido parcial (solo alternativas de 2026). Las alternativas de 2024/2023 siguen pendientes; cero destinos certificados. Siguiente: 2019 libre e interna por separado, luego distractores históricos. Sin cambios de producción.
