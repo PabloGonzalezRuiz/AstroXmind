@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {makeOriginal,prepareImportFile,recoverImportOriginal,sealImportRecord,splitImportMarkdown,validateOriginal} from '../src/lib/navigation/document-import-format.mjs';
 import {planDocumentImport,splitDocumentDraft,adaptMvpCorpus} from '../src/lib/navigation/document-import.mjs';
-import {planDocumentTransaction} from '../src/lib/navigation/document-transaction.mjs';
+import {planDocumentTransaction,maxDocumentTitleLength} from '../src/lib/navigation/document-transaction.mjs';
 import {serializeNavigationLedger} from '../src/lib/navigation/identity.mjs';
 import {installDocumentImport} from '../src/lib/navigation/document-import-ui.mjs';
 
@@ -168,7 +168,7 @@ test('MVP original size boundary covers the Ley 40 corpus',async()=>{
  const raw=new Uint8Array(616751);
  const original=await makeOriginal('synthetic.pdf',raw);
  assert.equal(original.bytes,616751);
- await assert.rejects(makeOriginal('oversize.pdf',new Uint8Array(640*1024+1)),/640 KiB/);
+ await assert.rejects(makeOriginal('oversize.pdf',new Uint8Array(5*1024*1024+1)),/5 MiB/);
 });
 
 
@@ -246,4 +246,67 @@ test('ENERO-LITE: changed, partial, mixed or legacy BOE identity fails closed',a
  await assert.rejects(planDocumentImport(next,[...baseItems,unrelated],{created}),/ajenas/);
  const legacy={...snapshot,ledgerSource:serializeNavigationLedger(['Root','A','B','Aurora','Legacy']),documents:[...snapshot.documents,{...doc('fuentes/legislacion/test','Legacy','Root',99),source:doc('fuentes/legislacion/test','Legacy','Root',99).source+'[BOE](https://www.boe.es/buscar/act.php?id='+sampleNorm+')\n'}]};
  await assert.rejects(planDocumentImport(legacy,baseItems,{created}),/sin identidad de corpus/);
+});
+
+
+test('long legislative heading is preserved, title bounds shared with review UI',async()=>{
+ const title='Artículo de ensayo '+ 'x'.repeat(maxDocumentTitleLength-'Artículo de ensayo '.length);
+ assert.equal(title.length,maxDocumentTitleLength);
+ const source='# '+title+'\n\nTexto de ensayo sin contenido normativo.\n';
+ const file=await prepareImportFile('test.md',bytes(source));
+ const {plan}=await planDocumentImport(snapshot,[draft({...file,title})],{created});
+ assert.equal(plan.reserved.length,1);
+ const document=plan.files.find(f=>f.path.startsWith('src/content/docs/estudio-documentos/'));
+ assert.ok(document.markdown.includes(title));
+ const receipt=JSON.parse(plan.files.find(f=>f.path.startsWith('imports/documents/')).markdown);
+ assert.deepEqual(await recoverImportOriginal(receipt),bytes(source));
+ await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:title+'x'})],{created}),/título nuevo inválido/);
+ await assert.rejects(planDocumentImport(snapshot,[draft({...file,title:'a\nb'})],{created}),/título nuevo inválido/);
+});
+
+test('ENERO-LITE: explicit DOUE identity with long literal Markdown, bounded and idempotent',async()=>{
+ const {maxDocumentMarkdownChars,parseSafeMarkdown}=await import('../src/lib/navigation/document-block-format.mjs');
+ const {validateCorpusIdentity,readCorpusMarker}=await import('../src/lib/navigation/document-import-format.mjs');
+ const norm='DOUE-L-2099-999999',literal='Párrafo sintético de prueba.\n\n'.repeat(6000);
+ const items=await corpusFixture({norm,parent:'A',text:literal});
+ const text=items[1].blocks.map(b=>b.markdown).join('');assert(text.length>120000&&text.length<maxDocumentMarkdownChars);
+ assert.equal(text,'## Artículo 1.\n\n'+literal+'\n');
+ const first=await planDocumentImport(snapshot,items,{created}),next=snapshotAfter(snapshot,first.plan);
+ const records=first.plan.files.filter(f=>f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ assert.equal(records.length,2);assert(records.every(r=>r.corpus.norm===norm));
+ for(const r of records){const d=first.plan.files.find(f=>f.id===r.documentId);assert.deepEqual(readCorpusMarker(d.markdown),r.corpus);}
+ assert.equal(records.find(r=>r.corpus.unit==='article-1').blocks.map(b=>b.markdown).join(''),text);
+ const retry=await planDocumentImport(next,items,{created});assert.equal(retry.plan.files.length,0);assert.equal(Object.keys(retry.reused).length,2);
+ const invalid={...records[0].corpus,norm:'OTHER-2099-999999'};assert.throws(()=>validateCorpusIdentity(invalid),/identidad/);
+ const tooLong='x'.repeat(maxDocumentMarkdownChars+1);assert.throws(()=>splitImportMarkdown(tooLong),/grande/);assert.throws(()=>parseSafeMarkdown(tooLong),/inválido/);
+});
+
+test('ENERO-LITE: large original is partitioned atomically and recovered from owner or child',async()=>{
+ const {hydrateArchivedOriginal,originalPartChars,maxInlineOriginalBytes}=await import('../src/lib/navigation/document-import-format.mjs');
+ const {mkdtempSync,writeFileSync,readFileSync,rmSync,existsSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');const {join,basename}=await import('node:path');const {spawnSync}=await import('node:child_process');
+ const norm='BOE-A-2099-999997',source='Referencia: '+norm+'\n\n',txt='Texto literal de ensayo.\n';
+ const f=[{id:'f0',start:0,end:source.length,text:source},{id:'f1',start:source.length,end:source.length+txt.length,text:txt}];
+ const raw=Uint8Array.from({length:maxInlineOriginalBytes+645123},(_,i)=>(i*31+7)&255);
+ const source_sha256=Buffer.from(await crypto.subtle.digest('SHA-256',bytes(source+txt))).toString('hex');
+ const items=await adaptMvpCorpus({source:source+txt,output:{source_sha256,nodes:[{id:'root',parent:null,fragments:['f0']},{id:'article-1',parent:'root',title:'Artículo 1',fragments:['f1']}]},fragments:f,name:norm+'.pdf',bytes:raw,parent:'A',namespace:'chunk',title:'Norma sintética'});
+ const {plan}=await planDocumentImport(snapshot,items,{created});
+ const receipts=plan.files.filter(f=>f.path.endsWith('.json')&&f.path.startsWith('imports/documents/')).map(f=>JSON.parse(f.markdown));
+ const owner=receipts.find(r=>r.original.parts),child=receipts.find(r=>r.original.receipt);assert(owner&&child);assert(!('base64' in owner.original));assert.equal(child.original.receipt,owner.documentId+'.json');
+ const parts=plan.files.filter(f=>f.path.endsWith('.b64'));assert.equal(parts.length,owner.original.parts);assert(parts.length>1);assert(parts.every(f=>f.markdown.length<=originalPartChars));
+ const map=new Map(parts.map(f=>[basename(f.path),f.markdown]));
+ const hydrated=await hydrateArchivedOriginal(owner.original,owner.documentId,name=>map.get(name));assert.deepEqual(await recoverImportOriginal({...owner,original:hydrated}),raw);
+ await assert.rejects(hydrateArchivedOriginal(owner.original,'../unsafe',name=>map.get(name)),/propietario/);
+ await assert.rejects(hydrateArchivedOriginal({...owner.original,parts:owner.original.parts+1},owner.documentId,name=>map.get(name)),/manifiesto/);
+ await assert.rejects(hydrateArchivedOriginal(owner.original,owner.documentId,()=>undefined),/parte/);
+ const first=basename(parts[0].path),bad=await hydrateArchivedOriginal(owner.original,owner.documentId,name=>name===first?(map.get(name)[0]==='A'?'B':'A')+map.get(name).slice(1):map.get(name));
+ await assert.rejects(recoverImportOriginal({...owner,original:bad}),/huella/);
+ const next=snapshotAfter(snapshot,plan),retry=await planDocumentImport(next,items,{created});assert.equal(retry.plan.files.length,0);assert.equal(Object.keys(retry.reused).length,2);
+ const dir=mkdtempSync(join(tmpdir(),'ax-original-'));
+ try{
+  for(const file of plan.files.filter(f=>f.path.startsWith('imports/documents/')))writeFileSync(join(dir,basename(file.path)),file.markdown);
+  const cli=new URL('../scripts/document-import-original.mjs',import.meta.url);
+  for(const r of [owner,child]){const output=join(dir,r.documentId+'.pdf');const result=spawnSync(process.execPath,[cli.pathname,join(dir,r.documentId+'.json'),output],{encoding:'utf8'});assert.equal(result.status,0,result.stderr);assert.deepEqual(readFileSync(output),Buffer.from(raw));}
+  rmSync(join(dir,first));const target=join(dir,'no-file.pdf');const result=spawnSync(process.execPath,[cli.pathname,join(dir,child.documentId+'.json'),target],{encoding:'utf8'});assert.notEqual(result.status,0);assert.equal(existsSync(target),false);
+ }finally{rmSync(dir,{recursive:true,force:true});}
 });

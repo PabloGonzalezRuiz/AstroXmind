@@ -4,11 +4,15 @@ import { resolveDocumentReference, REFERENCE_TARGET_PATTERN } from '../src/lib/n
 
 /** Validate actual rendered destinations, including MDX components and TreeTable cells. */
 export function validateRenderedReferences(index, htmlByDocument, { annotate = false } = {}) {
-  const pages = new Map();
-  for (const id of index.traversal) {
+  const idsByDocument = new Map();
+  const pageFor = id => {
     const html = htmlByDocument.get(id);
     if (typeof html !== 'string' && !html?.querySelectorAll) throw new Error(`Referencias: falta HTML de ${id}.`);
-    const page = typeof html === 'string' ? parse(html) : html;
+    return { page: typeof html === 'string' ? parse(html) : html, serialized: typeof html === 'string' };
+  };
+  // Retener sólo IDs, no el DOM de cada página (que repite el árbol lateral completo).
+  for (const id of index.traversal) {
+    const { page } = pageFor(id);
     const ids = new Set();
     for (const element of page.querySelectorAll('[id]')) {
       const target = element.getAttribute('id');
@@ -16,10 +20,11 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
       if (target.startsWith('ref-') && !REFERENCE_TARGET_PATTERN.test(target)) throw new Error(`Referencias: ID de destino inválido ${target} en ${id}.`);
       ids.add(target);
     }
-    pages.set(id, { page, ids });
+    idsByDocument.set(id, ids);
   }
   const references = [];
-  for (const [source, {page, ids}] of pages) {
+  for (const [source, ids] of idsByDocument) {
+    const { page, serialized } = pageFor(source);
     for (const anchor of page.querySelectorAll('a[href]')) {
       const href = anchor.getAttribute('href');
       if (href.startsWith('doc:')) throw new Error(`Referencias: enlace sin resolver en ${source}; usar Markdown o DocLink para MDX.`);
@@ -27,7 +32,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
       if (reference === undefined) continue;
       const resolved = resolveDocumentReference(index, reference);
       if (href !== resolved.href) throw new Error(`Referencias: URL divergente para ${reference} en ${source}.`);
-      if (resolved.fragment && !pages.get(resolved.documentId)?.ids.has(resolved.fragment)) throw new Error(`Referencias: destino inexistente ${reference} desde ${source}.`);
+      if (resolved.fragment && !idsByDocument.get(resolved.documentId)?.has(resolved.fragment)) throw new Error(`Referencias: destino inexistente ${reference} desde ${source}.`);
       const edge = { source, target: resolved.documentId, fragment: resolved.fragment, href };
       if (annotate) {
         const label = anchor.text.trim().replace(/\s+/g, ' ');
@@ -46,6 +51,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
       }
       references.push(edge);
     }
+    if (annotate && serialized) htmlByDocument.set(source, page.toString());
   }
   if (annotate) {
     const outgoing = new Map();
@@ -54,7 +60,8 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
       append(outgoing, edge.source, edge);
       append(incoming, edge.target, edge);
     }
-    for (const [id, {page}] of pages) {
+    for (const id of index.traversal) {
+      const { page, serialized } = pageFor(id);
       const panel = page.querySelector('[data-reference-relations]');
       if (!panel) throw new Error(`Referencias: falta el panel en ${id}.`);
       const sections = [
@@ -65,7 +72,7 @@ export function validateRenderedReferences(index, htmlByDocument, { annotate = f
         panel.innerHTML = sections;
         panel.removeAttribute('hidden');
       }
-      if (typeof htmlByDocument.get(id) === 'string') htmlByDocument.set(id, page.toString());
+      if (serialized) htmlByDocument.set(id, page.toString());
     }
   }
   return { schemaVersion: annotate ? 2 : 1, references };

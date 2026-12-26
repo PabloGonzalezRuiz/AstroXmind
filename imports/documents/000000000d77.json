@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2021-13749.pdf",
+    "bytes": 4681651,
+    "sha256": "1d6aa43d4a6e5bc3a3e2bea3c6c5351dda6637d3cfdd697dbc30e8c1b3663294",
+    "receipt": "000000000d69.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-26T13:00:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## ANEXO 1B Identificadores de ficheros de mensajes de datos de intercambio y anexos\n\nEn el proceso de intercambio se transmiten diferentes ficheros entre Origen y Destino. Por un lado, a través de la Plataforma de Intercambio, se transmiten ficheros con Mensajes de Datos de Intercambio y Mensajes de Control. Además, haciendo uso de las interfaces y canales habilitadas por los repositorios del sistema de referencias únicas, se transmiten ficheros con documentos electrónicos en formato ENI que contiene los documentos anexos.\n\nTodos estos ficheros deben ser intercambiados con nombres de acuerdo con un formato normalizado. El uso de esta notación permite identificar de forma única a los ficheros dentro del espacio de intercambio registral.\n\nA continuación se muestra el formato del nombre que deben tener los ficheros de Mensajes de Datos de Intercambio y de fichero de Anexos:\n\n\\<Identificador del Intercambio\\>\\_\\<Código de tipo de archivo\\>\\_\\<Número Secuencial\\>.\\<Extensión del fichero\\>\n\nCampo\n\nDefinición / Valor\n\n\\<Identificador del Intercambio\\>.\n\nSe genera tal y como se indica en el apartado anterior (Anexo 1 A).\n\nPor tanto, este campo, a su vez, tendrá el formato:\n\n\\<Código Entidad Registral Origen\\>\\_\\<AA\\>\\_\\<Número Secuencial\\> \\<Código de tipo de archivo\\>.\n\n00 = Mensaje SICRES: indica que el fichero es un mensaje de datos de intercambio.\n\n01 = Anexo: indica que el fichero es un anexo. \\<Número secuencial\\>.\n\nHasta cuatro dígitos y la secuencia puede reiniciarse con cada proceso de intercambio que tenga un identificador de intercambio\n\ndiferente. \\<Extensión del fichero\\>.\n\nFormato que se determine para el intercambio.\n\nTabla 11. Formato del identificador de los ficheros de Mensajes de Datos de Intercambio y de\n\nAnexos\n\n",
+      "sha256": "4f88347372bcf7a39365b2557b2adc9781e7ecf14997ca20fe9af0ab018950af"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2021-13749",
+    "unit": "s000014",
+    "version": "812b93b84404be999964ad7381ee00276147a1f34d0a22e8f0c7e2b7876bd805",
+    "unitHash": "43e93d3713a901c1b3a7aa0dae68799b6c7f127af68cc590a9c9d809d53dea60"
+  },
+  "documentId": "000000000d77",
+  "baseRevision": "1ff020ce568486afcb128c1510aff4a33523ac10",
+  "aliases": {
+    "@norm-38-0": "000000000d50",
+    "@norm-38-1": "000000000d51",
+    "@norm-38-2": "000000000d52",
+    "@norm-38-3": "000000000d53",
+    "@norm-38-4": "000000000d54",
+    "@norm-38-5": "000000000d55",
+    "@norm-38-6": "000000000d56",
+    "@norm-38-7": "000000000d57",
+    "@norm-38-8": "000000000d58",
+    "@norm-38-9": "000000000d59",
+    "@norm-39-0": "000000000d5a",
+    "@norm-39-1": "000000000d5b",
+    "@norm-39-2": "000000000d5c",
+    "@norm-39-3": "000000000d5d",
+    "@norm-39-4": "000000000d5e",
+    "@norm-39-5": "000000000d5f",
+    "@norm-39-6": "000000000d60",
+    "@norm-39-7": "000000000d61",
+    "@norm-39-8": "000000000d62",
+    "@norm-39-9": "000000000d63",
+    "@norm-39-10": "000000000d64",
+    "@norm-39-11": "000000000d65",
+    "@norm-39-12": "000000000d66",
+    "@norm-39-13": "000000000d67",
+    "@norm-39-14": "000000000d68",
+    "@norm-44-0": "000000000d69",
+    "@norm-44-1": "000000000d6a",
+    "@norm-44-2": "000000000d6b",
+    "@norm-44-3": "000000000d6c",
+    "@norm-44-4": "000000000d6d",
+    "@norm-44-5": "000000000d6e",
+    "@norm-44-6": "000000000d6f",
+    "@norm-44-7": "000000000d70",
+    "@norm-44-8": "000000000d71",
+    "@norm-44-9": "000000000d72",
+    "@norm-44-10": "000000000d73",
+    "@norm-44-11": "000000000d74",
+    "@norm-44-12": "000000000d75",
+    "@norm-44-13": "000000000d76",
+    "@norm-44-14": "000000000d77",
+    "@norm-44-15": "000000000d78",
+    "@norm-44-16": "000000000d79",
+    "@norm-44-17": "000000000d7a"
+  }
+}

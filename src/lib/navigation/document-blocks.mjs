@@ -1,7 +1,7 @@
 // Canonical, source-backed exchange blocks. Legacy content is opened only if
 // its syntax is in the existing import catalog; otherwise the whole body is
 // an opaque, immovable block. No second stored copy of editable text.
-import {importKinds,parseImportMarkdown,splitImportMarkdown,validateImportBlock,parseSafeMarkdown} from './document-block-format.mjs';
+import {maxDocumentMarkdownChars,importKinds,parseImportMarkdown,splitImportMarkdown,validateImportBlock,parseSafeMarkdown} from './document-block-format.mjs';
 import {planComponentTransformation,relativeComponentImport} from '../wiki-editor-transform.mjs';
 import {pmdRows} from '../pmd-rows.mjs';
 const catalogPath='examples/astro-component-lab/src/components/TreeTable.astro';
@@ -14,14 +14,14 @@ const span=(text,n)=>text.slice(n.position.start.offset,n.position.end.offset);
 const strip=text=>text.replace(/^(?:\r?\n)+|(?:\r?\n)+$/g,'');
 const marker=(b,mdx)=>mdx?'{/* ax-block:'+b.id+' '+b.kind+' */}':'<!-- ax-block:'+b.id+' '+b.kind+' -->';
 function allowed(block,mdx){
- if(!idPattern.test(block.id)||!importKinds.includes(block.kind)||typeof block.markdown!=='string'||block.markdown.length>120000||/\u0000|ax-blocks?:|ax-xmind-table:|ax-semantic:|astroxmind-semantic/i.test(block.markdown))fail('identidad o contenido no admitido.');
+ if(!idPattern.test(block.id)||!importKinds.includes(block.kind)||typeof block.markdown!=='string'||block.markdown.length>maxDocumentMarkdownChars||/\u0000|ax-blocks?:|ax-xmind-table:|ax-semantic:|astroxmind-semantic/i.test(block.markdown))fail('identidad o contenido no admitido.');
  if(block.kind==='treetable'&&!mdx)fail('TreeTable requiere MDX; no se cambia la ruta ni extensión de un documento existente.');
  validateImportBlock(block,mdx);
  parseSafeMarkdown(block.markdown);
  if(block.kind==='treetable')pmdRows(block.markdown);
 }
 export function validateContentBlocks(blocks,path){
- if(!Array.isArray(blocks)||blocks.length>100||new Set(blocks.map(b=>b.id)).size!==blocks.length||blocks.reduce((n,b)=>n+b.markdown.length,0)>120000)fail('lista de bloques duplicada o demasiado grande.');
+ if(!Array.isArray(blocks)||blocks.length>100||new Set(blocks.map(b=>b.id)).size!==blocks.length||blocks.reduce((n,b)=>n+b.markdown.length,0)>maxDocumentMarkdownChars)fail('lista de bloques duplicada o demasiado grande.');
  for(const b of blocks){if(Object.keys(b).some(k=>!['id','kind','markdown'].includes(k)))fail('metadatos de bloque desconocidos.');allowed(b,path.endsWith('.mdx'));}
 }
 const emptyMarker=path=>path.endsWith('.mdx')?'{/* ax-blocks:1 */}':'<!-- ax-blocks:1 -->';

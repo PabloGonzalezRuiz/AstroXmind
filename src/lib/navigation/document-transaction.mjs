@@ -10,7 +10,7 @@ import {planNavigationTransaction} from './transaction.mjs';
 import {pmdRows} from '../pmd-rows.mjs';
 import {splitEditorMdx,treeProperties} from '../wiki-editor-mdx.mjs';
 import {semanticBody} from '../semantic-core.mjs';
-import {validateImportRecord,importDocumentExtension,renderImportBody,importArchiveDirectory,readCorpusMarker,corpusMarker,validateCorpusIdentity} from './document-import-format.mjs';
+import {validateImportRecord,archiveOriginal,importDocumentExtension,renderImportBody,importArchiveDirectory,readCorpusMarker,corpusMarker,validateCorpusIdentity} from './document-import-format.mjs';
 import {readContentBlocks,renderContentBlocks,validateContentBlocks,contentAnchors} from './document-blocks.mjs';
 import {sourceEntry,splitDocumentSource,contentDirectory} from './document-source.mjs';
 
@@ -18,7 +18,8 @@ const fail=m=>{throw Error('Transacción documental: '+m);};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const sha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
 export const ledgerPath='navigation-ids.json';
-const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=300&&!/[\u0000-\u001f]/u.test(t);
+export const maxDocumentTitleLength=512;
+const titleOk=t=>typeof t==='string'&&!!t.trim()&&t.length<=maxDocumentTitleLength&&!/[\u0000-\u001f]/u.test(t);
 const mapRoot=contentDirectory+'estudio-documentos/';
 const newPath=(id,change)=>mapRoot+id+'.'+(change.create.imported?importDocumentExtension(change.create.imported):change.create.blocks?.some(b=>b.kind!=='markdown')?'mdx':'md');
 
@@ -272,7 +273,9 @@ export function planDocumentTransaction(snapshot,changes){
     const key=JSON.stringify(imported.original);
     const owner=originalOwners.get(key);
     if(!owner)originalOwners.set(key,id);
-    const stored=owner?{...imported,original:{name:imported.original.name,bytes:imported.original.bytes,sha256:imported.original.sha256,receipt:owner+'.json'}}:imported;
+    const archived=owner?null:archiveOriginal(imported.original,id);
+    const stored={...imported,original:owner?{name:imported.original.name,bytes:imported.original.bytes,sha256:imported.original.sha256,receipt:owner+'.json'}:archived.original};
+    for(const part of archived?.parts??[])files.push({path:importArchiveDirectory+part.name,markdown:part.content,previousSha:null});
     const markdown=JSON.stringify({...stored,documentId:id,baseRevision:snapshot.revision,aliases:result.aliases},null,2)+'\n';
     if(new TextEncoder().encode(markdown).length>950000)fail('recibo de importación demasiado grande para GitHub.');
     files.push({path:archivePath,markdown,previousSha:null});

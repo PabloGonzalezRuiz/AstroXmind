@@ -4,10 +4,14 @@ import {hashText} from '../semantic-core.mjs';
 import {projectTreeTableForAstro} from '../xmind-pmd.mjs';
 import {normalizeNavigationDate} from './index.mjs';
 
-export const maxOriginalBytes=640*1024;
+export const maxInlineOriginalBytes=640*1024;
+export const maxOriginalBytes=5*1024*1024;
+export const maxBatchOriginalBytes=8*1024*1024;
+// Base64 chunks use an exact multiple of 4 and remain below Git blob limits.
+export const originalPartChars=600000;
 export const maxImportDocuments=512;
 export const importArchiveDirectory='imports/documents/';
-import {importKinds,splitImportMarkdown} from './document-block-format.mjs';
+import {maxDocumentMarkdownChars,importKinds,splitImportMarkdown} from './document-block-format.mjs';
 export {importKinds,splitImportMarkdown,parseImportMarkdown,validateImportBlock} from './document-block-format.mjs';
 import {renderContentBlocks} from './document-blocks.mjs';
 const fail=m=>{throw Error('Importación: '+m);};
@@ -27,14 +31,14 @@ const shaBytes=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest
 const hashPattern=/^[a-f0-9]{64}$/;
 export function validateCorpusIdentity(corpus){
  if(!corpus||Object.keys(corpus).sort().join(',')!=='norm,unit,unitHash,version'||
- !/^BOE-A-[0-9]{4}-[0-9]{1,10}$/.test(corpus.norm)||!/^[-A-Za-z0-9_]{1,128}$/.test(corpus.unit)||
+ !/^(?:BOE-A|DOUE-L)-[0-9]{4}-[0-9]{1,10}$/.test(corpus.norm)||!/^[-A-Za-z0-9_]{1,128}$/.test(corpus.unit)||
  !hashPattern.test(corpus.version)||!hashPattern.test(corpus.unitHash))fail('identidad de corpus inválida.');
 }
 export const corpusMarker=c=>c?'# astroxmind-corpus: '+c.norm+' '+c.unit+' '+c.version+' '+c.unitHash+'\n':'';
 export function readCorpusMarker(header){
  const lines=header.split(/\r?\n/).filter(l=>/^\s*#\s*astroxmind-corpus:/.test(l));
  if(!lines.length)return null;
- const match=lines.length===1&&/^# astroxmind-corpus: (BOE-A-[0-9]{4}-[0-9]+) ([-A-Za-z0-9_]{1,128}) ([a-f0-9]{64}) ([a-f0-9]{64})$/.exec(lines[0]);
+ const match=lines.length===1&&/^# astroxmind-corpus: ((?:BOE-A|DOUE-L)-[0-9]{4}-[0-9]+) ([-A-Za-z0-9_]{1,128}) ([a-f0-9]{64}) ([a-f0-9]{64})$/.exec(lines[0]);
  if(!match)fail('marca de corpus inválida.');
  return {norm:match[1],unit:match[2],version:match[3],unitHash:match[4]};
 }
@@ -46,9 +50,39 @@ export function validateOriginal(original){
  return bytes;
 }
 export async function makeOriginal(name,bytes){
- if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 640 KiB.');
+ if(!(bytes instanceof Uint8Array)||!bytes.length||bytes.length>maxOriginalBytes)fail('el original debe tener entre 1 byte y 5 MiB.');
  const original={name,bytes:bytes.length,base64:encodeOriginal(bytes),sha256:await shaBytes(bytes)};
  validateOriginal(original);return original;
+}
+const partOwnerPattern=/^[a-f0-9]{12}$/;
+function partName(ownerId,i){
+ if(!partOwnerPattern.test(ownerId))fail('ID de propietario del original inválido.');
+ return ownerId+'.original-'+String(i+1).padStart(3,'0')+'.b64';
+}
+// Called by the synchronous transaction planner on an already reviewed original.
+// Parts belong to the newly issued owner ID, so no previous blobs are replaced.
+export function archiveOriginal(original,ownerId){
+ if(original.bytes<=maxInlineOriginalBytes)return {original,parts:[]};
+ validateOriginal(original);
+ const parts=[];
+ for(let offset=0,i=0;offset<original.base64.length;offset+=originalPartChars,i++)parts.push({name:partName(ownerId,i),content:original.base64.slice(offset,offset+originalPartChars)});
+ return {original:{name:original.name,bytes:original.bytes,sha256:original.sha256,parts:parts.length},parts};
+}
+// Restore only the exact prescribed filenames and lengths; the caller subsequently
+// verifies canonical Base64, complete SHA-256 and receipt block fingerprints.
+export async function hydrateArchivedOriginal(original,ownerId,readPart){
+ if(!Object.hasOwn(original??{},'parts'))return original;
+ const length=4*Math.ceil(original.bytes/3),count=Math.ceil(length/originalPartChars);
+ if(!Number.isSafeInteger(original.bytes)||original.bytes<=maxInlineOriginalBytes||original.bytes>maxOriginalBytes||
+  !Number.isSafeInteger(original.parts)||original.parts!==count||typeof readPart!=='function'||Object.hasOwn(original,'base64')||Object.hasOwn(original,'receipt'))fail('manifiesto de original dividido inválido.');
+ const fragments=[];
+ for(let i=0;i<count;i++){
+  const part=await readPart(partName(ownerId,i)),expected=Math.min(originalPartChars,length-i*originalPartChars);
+  if(typeof part!=='string'||part.length!==expected||!/^[A-Za-z0-9+/]+={0,2}$/.test(part))fail('parte de original inválida.');
+  fragments.push(part);
+ }
+ const hydrated={name:original.name,bytes:original.bytes,sha256:original.sha256,base64:fragments.join('')};
+ validateOriginal(hydrated);return hydrated;
 }
 export async function recoverImportOriginal(record){
  await verifyImportEvidence(record);return validateOriginal(record.original);
@@ -117,7 +151,7 @@ export function validateImportRecord(record){
   if(!/^b[1-9][0-9]*$/.test(b.id)||ids.has(b.id)||!importKinds.includes(b.kind)||typeof b.markdown!=='string'||!hashPattern.test(b.sha256))fail('bloque inválido o duplicado.');
   ids.add(b.id);size+=b.markdown.length;
  }
- if(size>120000)fail('contenido derivado demasiado grande.');
+ if(size>maxDocumentMarkdownChars)fail('contenido derivado demasiado grande.');
  // Never publish an empty automatic extraction as if it were the original.
  if(!record.blocks.some(b=>b.markdown.trim())&&record.method!=='manual')fail('no hay texto extraído; corrige la propuesta.');
 }

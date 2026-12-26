@@ -5,6 +5,7 @@ import {gfm} from 'micromark-extension-gfm';
 import {mdxFromMarkdown} from 'mdast-util-mdx';
 import {mdxjs} from 'micromark-extension-mdxjs';
 import {pmdRows} from '../pmd-rows.mjs';
+export const maxDocumentMarkdownChars=200000;
 export const importKinds=['markdown','tree','treetable','matrix'];
 const fail=m=>{throw Error('Importación: '+m);};
 export const parseImportMarkdown=(text,mdx=false)=>fromMarkdown(text,{extensions:[gfm(),...(mdx?[mdxjs()]:[])],mdastExtensions:[gfmFromMarkdown(),...(mdx?[mdxFromMarkdown()]:[])]});
@@ -15,7 +16,7 @@ export function headingKind(title){
  return patterns.find(([pattern])=>pattern.test(title))?.[1]??'heading';
 }
 export function splitImportMarkdown(markdown){
- if(typeof markdown!=='string'||markdown.length>120000||markdown.includes('\0'))fail('texto demasiado grande o inválido.');
+ if(typeof markdown!=='string'||markdown.length>maxDocumentMarkdownChars||markdown.includes('\0'))fail('texto demasiado grande o inválido.');
  const tree=parseImportMarkdown(markdown);
  const headings=[],blocks=[];
  // Keep each corresponding exact source span (including inter-block whitespace)
@@ -59,7 +60,7 @@ export function validateImportBlock(block,mdx){
 
 // The same conservative source gate for import, copy and the branch exchange.
 export function parseSafeMarkdown(body){
- if(typeof body!=='string'||body.length>120000||/\u0000/.test(body))fail('cuerpo Markdown inválido.');
+ if(typeof body!=='string'||body.length>maxDocumentMarkdownChars||/\u0000/.test(body))fail('cuerpo Markdown inválido.');
  const tree=parseImportMarkdown(body);
  walk(tree,node=>{
   if(['html','image','imageReference'].includes(node.type))fail('la copia/importación simple no admite HTML, MDX ni recursos incrustados.');

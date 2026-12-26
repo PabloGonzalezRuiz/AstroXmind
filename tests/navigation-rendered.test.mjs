@@ -11,6 +11,7 @@ import { ecoTargetIdentity } from '../src/lib/eco/eco-target-identity.mjs';
 import { installDiagnostics } from '../src/lib/diagnostics.mjs';
 
 const index=JSON.parse(readFileSync(new URL('../dist/navigation.json',import.meta.url),'utf8'));
+const nodesByUrl=new Map(Object.values(index.nodes).map(node=>[node.url,node]));
 const base='/AstroXmind/';
 const readPage=url=>parse(readFileSync(new URL(`../dist/${decodeURIComponent(url.slice(base.length))}index.html`,import.meta.url),'utf8'));
 const links=element=>element?.querySelectorAll('a').map(a=>a.getAttribute('href')) ?? [];
@@ -49,12 +50,14 @@ for(const id of index.traversal) test(`rendered contextual navigation: ${id}`,()
  const tree=page.querySelector('nav[aria-label="Árbol de documentos"]');
  const sources=Object.values(index.nodes).find(node=>/\/fuentes\/$/.test(node.url));
  const showSources=!sources || id===sources.id || context.current.ancestors.includes(sources.id);
- const visible=index.traversal.filter(key=>showSources || !index.nodes[key].ancestors.includes(sources.id));
+ const active=new Set([...context.current.ancestors,id]);
+ const visible=index.traversal.filter(key=>(showSources || !index.nodes[key].ancestors.includes(sources.id)) &&
+  index.nodes[key].ancestors.every(ancestor=>! /\/estudio-documentos\/[0-9a-f]{12}\/$/.test(index.nodes[ancestor].url)||active.has(ancestor)));
  assert.deepEqual(links(tree),visible.map(key=>index.nodes[key].url));
  assert.equal(tree.querySelectorAll('[aria-current="page"]').length,1);
  assert.equal(tree.querySelector('[aria-current="page"]').getAttribute('href'),context.current.url);
  for(const anchor of tree.querySelectorAll('a')){
-  const node=Object.values(index.nodes).find(n=>n.url===anchor.getAttribute('href'));
+  const node=nodesByUrl.get(anchor.getAttribute('href'));
   const parentLi=anchor.parentNode.parentNode.parentNode;
   const parentLink=parentLi.tagName==='LI'?parentLi.childNodes.find(child=>child.tagName==='A'):null;
   assert.equal(parentLink?.getAttribute('href')??null,node.parent?index.nodes[node.parent].url:null);

@@ -96,3 +96,27 @@ test('shared DOM preserves citations and graphs and still rejects broken targets
  original.querySelector('#ref-detail').remove();
  assert.throws(()=>validateRenderedReferences(index,roots),/destino inexistente/);
 });
+
+test('disk-backed rendered pages preserve references, graphs and branch exports without retaining DOMs',async()=>{
+ const {mkdtempSync,readFileSync,writeFileSync,rmSync,mkdirSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');
+ const {join}=await import('node:path');
+ const {pathToFileURL}=await import('node:url');
+ const {parse}=await import('node-html-parser');
+ const {addDocumentGraphs}=await import('../scripts/document-graph.mjs');
+ const {writeBranchExports}=await import('../scripts/branch-export.mjs');
+ const directory=mkdtempSync(join(tmpdir(),'ax-rendered-pages-'));
+ try{
+  const index=makeIndex(), roots=new Map(), files=new Map();
+  for(const [id,body] of pages()){
+   const html='<html><body><nav><a href="/base/">Root</a></nav><main class="sl-markdown-content">'+body+'</main><aside data-reference-relations hidden></aside><aside data-document-graph hidden></aside></body></html>';
+   roots.set(id,parse(html));files.set(id,join(directory,id+'.html'));writeFileSync(files.get(id),html);
+  }
+  const disk={get:id=>readFileSync(files.get(id),'utf8'),set:(id,html)=>writeFileSync(files.get(id),html)};
+  const run=(store,sub)=>{const out=join(directory,sub);mkdirSync(out);const result=validateRenderedReferences(index,store,{annotate:true});addDocumentGraphs(index,result.references,store);writeBranchExports(index,store,pathToFileURL(out+'/'),'https://example.test','/base');return result;};
+  assert.deepEqual(run(disk,'disk'),run(roots,'dom'));
+  for(const id of index.traversal){assert.equal(disk.get(id),roots.get(id).toString());assert.equal(readFileSync(join(directory,'disk','rama',id+'.html'),'utf8'),readFileSync(join(directory,'dom','rama',id+'.html'),'utf8'));}
+  disk.set('doc-000002',disk.get('doc-000002').replace('id="ref-detail"','id="ref-other"'));
+  assert.throws(()=>validateRenderedReferences(index,disk),/destino inexistente/);
+ }finally{rmSync(directory,{recursive:true,force:true});}
+});
