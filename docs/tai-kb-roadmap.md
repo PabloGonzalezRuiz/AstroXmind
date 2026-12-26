@@ -16,7 +16,7 @@ Aprobado por Pablo el 26-12-2026. Primera línea de trabajo de contenidos TAI; n
 |---|---|---|
 | TAI-KB-01 | Reglas mínimas de granularidad, identidad, reorganización y referencias; comprobar compatibilidad existente | Contrato completado; integración por verificar |
 | TAI-KB-02 | Comparativa ligera de programas oficiales históricos, cambios de ubicación y agrupaciones recurrentes, con enlaces oficiales | Completado (muestreo) |
-| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lote 01 |
+| TAI-KB-03 | Procesar último examen oficial y construir incrementalmente fuentes y relaciones | En curso: lotes 01–02 |
 | TAI-KB-04 | Procesar exámenes anteriores, reutilizar y ampliar unidades | Pendiente |
 | TAI-KB-05 | Auditoría de cobertura pregunta→contenido, respuestas oficiales, duplicados e integridad | Pendiente |
 | TAI-KB-06 | Asociar a árboles de convocatoria y generar recorridos global y anuales por ID | Pendiente |
@@ -61,3 +61,5 @@ Recuperar inventario histórico y trabajo IPv4 previo; contrastar con cuestionar
 
 ## TAI-KB-03 · Avance
 [Lote 01 Redes](tai-kb/lote-01-redes.md): tres unidades IPv4 reutilizadas/reorganizadas y una IPv6 nueva, cinco parejas candidatas (diez ocurrencias). Recuperados originales de biblioteca; inventario 270 ocurrencias, 131 parejas exactas candidatas y cuatro ambiguas. Publicación INAP de definitivas confirmada, PDF directo no accesible; cero parejas certificadas en esta sesión. Siguiente lote SQL: UNIQUE, JOIN, GROUP BY. No modificar producción.
+
+[Lote 02 SQL](tai-kb/lote-02-sql.md): tres unidades nuevas, tres parejas candidatas. JOIN y GROUP BY cotejados con textos A/B extraídos del banco, respuestas A provisionales; UNIQUE pendiente de enunciado completo. Definitivas inaccesibles. Acumulado siete unidades, ocho parejas candidatas (16 ocurrencias), cero certificadas. Siguiente lote Java/Spring Boot A4–7/B5,4,6,7.
