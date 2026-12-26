@@ -54,6 +54,53 @@
         }
       ],
       "evidence": "Definition also published in 2013 techniques PDF; competing textbook or translation not excluded"
+    },
+    {
+      "id": "mslearn-assemblies",
+      "url": "https://learn.microsoft.com/es-es/dotnet/standard/assembly/",
+      "type": "vendor-documentation",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 49,
+          "uid": "q-43d5e8140048e8088b7bf8dcc41f716c128ba6192ae8eb977f0b9a530ccbdebb",
+          "confidence": "strong-textual-match",
+          "evidence": "Stem and D match current Spanish page; B alters GAC to GAP, A extensions, C CLR. Pre-exam snapshot pending."
+        }
+      ]
+    },
+    {
+      "id": "w3c-wsdl20",
+      "url": "https://www.w3.org/TR/wsdl20/",
+      "type": "standard",
+      "published": "2007-06-26",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 50,
+          "uid": "q-8a7d3e64882733c23b33743e9110def47331b7f65cca9396aa07d7f76e5dc0a5",
+          "confidence": "strong-textual-match",
+          "evidence": "Stem names W3C; A closely translates abstract."
+        }
+      ]
+    },
+    {
+      "id": "w3c-xml",
+      "url": "https://www.w3.org/TR/xml/",
+      "type": "standard",
+      "published": "2008-11-26",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 53,
+          "uid": "q-5b9d55afacff7537a2295dd6363ae304a10b6da78e47813f8e9e3319b0789c27",
+          "confidence": "conceptual-match",
+          "evidence": "Stem names W3C XML."
+        }
+      ]
     }
   ],
   "patterns": [
