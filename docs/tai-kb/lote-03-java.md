@@ -26,3 +26,24 @@ Maven usa pom.xml para dependencias, plugins y configuración. Con Spring Boot M
 Fuente: bank.json biblioteca, Libre-2026-2026Libre1Mod1/Mod2, supuesto i, reserva 0. No se han cotejado PDF originales ni definitivas en esta sesión; fuentes técnicas indicadas para revisión, no abiertas. No se han ejecutado ejemplos. Asociaciones candidatas III.5, III.2, III.9 y III.9 para pruebas JUnit según programa; verificar por versión. Excepciones es prerrequisito explícito de JUnit, no pregunta independiente. Recorridos candidatos global y 2026: cuatro unidades directamente vinculadas y una dependencia justificada; no incluir hermanos automáticamente.
 
 Siguiente lote .NET: trazas y async/await (A8–9/B9–8), seguido de HTML/XML (A10–12/B12,11,10). Recuperar textos y respuestas, mantener pendientes definitivas y cotejos anteriores.
+
+## METADATA-01 — Origen e importancia por unidad
+Convocatoria 2025, examen ordinario 23-05-2026, turno libre, no reserva. IDs de ocurrencia reconstruidos según formato del banco e inventario; cotejo individual pendiente donde no se recuperó registro completo. Código editorial pendiente de confirmar bloque, semántica del año y sintaxis práctica. No confundir ID de ocurrencia con UID hash. Estado de respuesta según tabla anterior.
+
+| Unidad | Origen | ID modelo 1 | ID modelo 2 | Código editorial | Relación |
+|---|---|---|---|---|---|
+| kb-spring-rest | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:4` | `Libre-2026-2026Libre1Mod2:supuesto i:0:5` | pendiente | candidata |
+| kb-java-junit-exceptions | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:5` | `Libre-2026-2026Libre1Mod2:supuesto i:0:4` | pendiente | candidata |
+| kb-java-exceptions | dependencia | `Libre-2026-2026Libre1Mod1:supuesto i:0:5` | `Libre-2026-2026Libre1Mod2:supuesto i:0:4` | pendiente | candidata |
+| kb-java-comparison | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:6` | `Libre-2026-2026Libre1Mod2:supuesto i:0:6` | pendiente | candidata |
+| kb-maven-spring-run | directo | `Libre-2026-2026Libre1Mod1:supuesto i:0:7` | `Libre-2026-2026Libre1Mod2:supuesto i:0:7` | pendiente | candidata |
+
+| Unidad | Preguntas distintas directas candidatas | Dependencias candidatas | Ocurrencias asociadas | Años efectivos | Preguntas definitivas certificadas |
+|---|---:|---:|---:|---:|---:|
+| kb-spring-rest | 1 | 0 | 2 | 1 | 0 |
+| kb-java-junit-exceptions | 1 | 0 | 2 | 1 | 0 |
+| kb-java-exceptions | 0 | 1 | 2 | 1 | 0 |
+| kb-java-comparison | 1 | 0 | 2 | 1 | 0 |
+| kb-maven-spring-run | 1 | 0 | 2 | 1 | 0 |
+
+Importancia histórica provisional = frecuencia directa deduplicada; dependencia separada. No sumar modelos como preguntas distintas. No publicar como frecuencia certificada.
