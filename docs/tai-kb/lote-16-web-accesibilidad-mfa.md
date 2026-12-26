@@ -29,3 +29,15 @@ IDs Libre-2026-2026Libre1Mod1:primera parte:0:N y Libre-2026-2026Libre1Mod2:prim
 - 54/55: q-bf5885a121a7a78a4cf0afc933c2c986dadb38aa7666c5fcc2c64f73220eaee8 / q-c69240f24f8453217b5daaa404dc183b1eb66195884c8ccf9c88b9211c5d3e2d
 - 55/54: q-d8c5e7b4fe1a8b93cb848f5d9c10accfb4b8c082e2e3042fd417082d86290598 / q-89b361ea09e4b88ad7cdc2b7baf2701381197b074940414a27afb585a3fb1156
 Origen directo, nuevas unidades frecuencia ordinaria 1, reserva 0, un año, cero certificadas. Códigos editoriales pendientes; B sin plantilla. Asociaciones candidatas III.6/III.7/III.8/IV.5. Fuentes no abiertas. Siguiente A44–49. Sin producción.
+
+## CERT-04D — Identidad cotejada contra bank.json
+Prevalece sobre estados pendientes anteriores. Primera parte ordinaria. IDs Libre-2026-2026Libre1Mod1/Mod2:primera parte:0:N. Hash y grupo idénticos en cada pareja. A provisional; B missing.
+
+| A/B | UID A | UID B | A provisional |
+|---|---|---|---|
+| 50/51 | q-8a7d3e64882733c23b33743e9110def47331b7f65cca9396aa07d7f76e5dc0a5 | q-82156c75abb7aac6c08d905c73710647dd3d336f2847f43618884810f96a63d4 | a |
+| 51/50 | q-ae5fd73b749ee8af5599a32eb40b2a12273139d2ef7f99097f321a9bcab55b14 | q-a6c9beca4c94ffee43517a04a7d6c7922d2659c6f30f14e026593c30f563405e | c |
+| 52/53 | q-ccc82927681050b85e4b63d68531b2b1a3c7b0a1c742d0dac9458f2cdcd8da15 | q-2420eafe45d91cfc41b201c1f96dd6890374af0ec35b982ebbf9ab9f57448496 | a |
+| 53/52 | q-5b9d55afacff7537a2295dd6363ae304a10b6da78e47813f8e9e3319b0789c27 | q-6f796a8ba5ed0791a011371275c8b7ddcb00eee6d003b5e4c87a1bebc2bda79c | d |
+| 54/55 | q-bf5885a121a7a78a4cf0afc933c2c986dadb38aa7666c5fcc2c64f73220eaee8 | q-c69240f24f8453217b5daaa404dc183b1eb66195884c8ccf9c88b9211c5d3e2d | b |
+| 55/54 | q-d8c5e7b4fe1a8b93cb848f5d9c10accfb4b8c082e2e3042fd417082d86290598 | q-89b361ea09e4b88ad7cdc2b7baf2701381197b074940414a27afb585a3fb1156 | b |
