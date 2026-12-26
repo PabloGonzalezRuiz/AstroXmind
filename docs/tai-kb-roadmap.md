@@ -120,3 +120,8 @@ Retroaplicado a lotes 01–03: 12 unidades (11 directas, una dependencia), 12 pa
 
 ## CERT-04 — cierre documental
 [Informe consolidado](tai-kb/cert-04.md). 25 lotes documentados; banco 270 UID/ID únicos, 131 parejas exactas y cuatro contextuales. Manifiesto con 0 duplicidades, 0 ausentes. Pendiente cotejo independiente global de UID escritos en primeros 20 lotes, definitivas, códigos históricos, identidad canónica y vigencia. Siguiente: resolución canónica en modo lectura y reutilización 2024. Sin producción.
+
+
+## TAI-KB-DISTRACTORS-01 — Cambio de prioridad
+
+Pausar 2019. Volver al examen ordinario 23-05-2026 (convocatoria 2025). Analizar las cuatro alternativas de cada pregunta, conservando ocurrencia, UID, modelo, letra y equivalencia semántica. Buscar primero unidades existentes, después temarios accesibles de OneDrive y repositorios de referencia, y fuentes primarias. Clasificar distractores como concepto real, concepto de otro tema, fragmento normativo, verdad condicionada, alteración o invención. Reutilizar/ampliar/crear candidatos de conocimiento verificables, con fuente exacta y vigencia; no inventar contenido. Mantener frecuencia directa separada de frecuencia como distractor, deduplicar modelos y distinguir reservas y anulaciones. Mantener recorrido fundamental directo y añadir recorrido ampliado por distractores, global y anual; conservar contexto jerárquico e IDs. Empezar con piloto de cinco preguntas, después lotes. Preparar bloques para wiki sin escribir producción hasta validar integración y fuentes. Sin Codex. Las auditorías previas de UID requieren cotejo independiente reproducible si no existe evidencia de ejecución.
