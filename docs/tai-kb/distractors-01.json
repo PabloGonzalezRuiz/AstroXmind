@@ -1,0 +1,538 @@
+{
+  "status": "pilot-draft",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "questions": [
+    {
+      "group": "e7c5c105ef41c00a8d8b210a347ee6a1197f943833cdff537c1aee947b17ac80",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "uid": "q-b79c71f20ca12ade2e49628a524258fff045f3616cad0526fe0a717620194cdf",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:2",
+          "uid": "q-e4cf31578733653bcbbf53b21d286964578e99c8dd7f5a36051e5ea53f646fdb",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art57"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art57"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "443a69b1003c17eff4691fe382cc163841b4bb290f6c9a29f8e130b122f08938",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "uid": "q-6471b1ff4da1404c67b710fa02b76c8804b587043acd036a529dd2a1f7dc3cee",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:1",
+          "uid": "q-3b0502c55470098a75cbef1a2743d43e9496fa52f9c267571b36fcf55d12cba1",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art9"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ley40-art26"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art9"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art9"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "b9936ac4f01f9ba9b9013b83a5e2aafb8c4162ffb062deceb4da88106754faa5",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "uid": "q-d42ae76406c11fbb1ea02dff4b14169436b7986e80a6d699358e66686c3f529d",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:4",
+          "uid": "q-f411d8118461015c32958cc431f19d45144cc1ff9431f4360ebb2a3e6998645b",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78-p2"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art78"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art78-p2",
+            "kb-ce-art78-p3"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "8eb206056f679973197f956750bd315b034bd408aaa14f58f91f8bb14aa744a8",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "uid": "q-637d5d97924a3fcc0f92386b34d654ad78fccec67629ac0bc8ce6e6981baecfc",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:3",
+          "uid": "q-68c09cdc3264383382e282e437b326eec54fbd7244428d0a81d45a28e04661b8",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "direct",
+          "units": [
+            "kb-ce-art66"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art99",
+            "kb-ce-art93",
+            "kb-ce-art94"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art86"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "alternative",
+          "units": [
+            "kb-ce-art54",
+            "kb-ce-art123"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "330fe502e6cddbf87fc49c10be465832e37a67263d77d0d0af6255691347922e",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:5",
+          "uid": "q-ffdb7a49c9f3c1efcc102380f8efb1d48a0eeea400392eab422e3cdaecaa5e3a",
+          "model": "A",
+          "historicalCode": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:6",
+          "uid": "q-f0345de3cd0501f6e6c5499cf9239de7c8a5a9bd35eca2af8040a8497753c7bf",
+          "model": "B",
+          "historicalCode": null
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p5a"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p5b"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "alternative",
+          "units": [
+            "kb-gobierno-art21-p4a"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "direct",
+          "units": [
+            "kb-gobierno-art21"
+          ]
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit": "kb-ce-art57",
+      "scope": "57.1",
+      "note": "Sucesión: prioridad de línea anterior; dentro de línea grado próximo; mismo grado preferencia de varón; mismo sexo mayor edad.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art9",
+      "scope": "9.3",
+      "note": "Garantías constitucionales: irretroactividad sancionadora desfavorable o restrictiva de derechos individuales y prohibición de arbitrariedad.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ley40-art26",
+      "scope": "L40:26.2",
+      "note": "Retroactividad favorable en materia sancionadora administrativa, incluso sanciones pendientes de cumplimiento.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a26",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78",
+      "scope": "78.1",
+      "note": "Diputación Permanente: mínimo 21 miembros, representación proporcional.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 1,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78-p2",
+      "scope": "78.2",
+      "note": "Preside el presidente de la Cámara respectiva; funciones constitucionales en disolución o fuera de sesiones.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art78-p3",
+      "scope": "78.3",
+      "note": "Continúa ejerciendo funciones hasta constitución de nuevas Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art66",
+      "scope": "66.2",
+      "note": "Potestad legislativa, presupuestos y control del Gobierno.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-ce-art99",
+      "scope": "99",
+      "note": "Investidura: Congreso otorga confianza al candidato; Rey lo nombra.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art93",
+      "scope": "93",
+      "note": "Ley orgánica autoriza tratados que atribuyen ejercicio de competencias constitucionales.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art94",
+      "scope": "94",
+      "note": "Autorización previa de Cortes para determinadas categorías de tratados; información para restantes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art86",
+      "scope": "86",
+      "note": "Gobierno dicta decretos-leyes por extraordinaria y urgente necesidad; Congreso decide convalidación o derogación.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art54",
+      "scope": "54",
+      "note": "Defensor del Pueblo, alto comisionado designado por Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-ce-art123",
+      "scope": "123",
+      "note": "Tribunal Supremo superior salvo garantías constitucionales; presidente nombrado por Rey a propuesta del CGPJ. No atribuye elección de magistrados a Cortes.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21",
+      "scope": "L50:21.3",
+      "note": "Despacho ordinario; excepciones por urgencia acreditada o interés general expresamente justificado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 1,
+      "alternative": 0
+    },
+    {
+      "unit": "kb-gobierno-art21-p5a",
+      "scope": "L50:21.5.a",
+      "note": "Gobierno en funciones no aprueba proyecto de presupuestos.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21-p5b",
+      "scope": "L50:21.5.b",
+      "note": "Gobierno en funciones no presenta proyectos de ley a Congreso o Senado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    },
+    {
+      "unit": "kb-gobierno-art21-p4a",
+      "scope": "L50:21.4.a",
+      "note": "Presidente en funciones no propone disolución de Cámaras.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "direct": 0,
+      "alternative": 1
+    }
+  ],
+  "route": {
+    "name": "Preguntas 2026 expandido",
+    "units": [
+      "kb-ce-art57",
+      "kb-ce-art9",
+      "kb-ce-art78",
+      "kb-ce-art66",
+      "kb-gobierno-art21",
+      "kb-ce-art99",
+      "kb-ods1",
+      "kb-trebep-art78",
+      "kb-transparencia-art36",
+      "kb-lo1-2004-art4",
+      "kb-discapacidad-art4",
+      "kb-dnie-zonas",
+      "kb-eidas-anexo3",
+      "kb-ley6-2020-art8",
+      "kb-lo3-2018-art96",
+      "kb-lo3-2018-art79",
+      "kb-eni-da1",
+      "kb-ens-compromiso",
+      "kb-ens-art13",
+      "kb-rd209-2003-art18",
+      "kb-pid-services",
+      "kb-rd203-2021-art2",
+      "kb-cpu-cache",
+      "kb-system-bus",
+      "kb-ssd",
+      "kb-hdmi-bandwidth",
+      "kb-raid-levels",
+      "kb-ipp",
+      "kb-csv",
+      "kb-json-types",
+      "kb-android-kernel",
+      "kb-ios-sandbox",
+      "kb-nosql-types",
+      "kb-object-collections",
+      "kb-object-identity",
+      "kb-kimball-outrigger",
+      "kb-relational-degree",
+      "kb-er-attributes",
+      "kb-js-conditional",
+      "kb-red-black-tree",
+      "kb-sql-command-types",
+      "kb-sql-transactions",
+      "kb-sql-trigger",
+      "kb-pattern-observer",
+      "kb-oop-overriding",
+      "kb-java-jit",
+      "kb-dotnet-runtime",
+      "kb-dotnet-assemblies",
+      "kb-wsdl",
+      "kb-http-methods",
+      "kb-html-structure",
+      "kb-xml-wellformed",
+      "kb-rd1112-art3",
+      "kb-mfa",
+      "kb-testing-tools",
+      "kb-pull-request",
+      "kb-testing-types",
+      "kb-filesystem-interoperability",
+      "kb-linux-tail",
+      "kb-linux-cron",
+      "kb-hypervisor-types",
+      "kb-backup-321",
+      "kb-docker-lifecycle",
+      "kb-kubernetes-control-plane",
+      "kb-ad-ds",
+      "kb-switch-port-security",
+      "kb-vulnerability-nvd",
+      "kb-password-strength",
+      "kb-cpd-tia942",
+      "kb-osi-layers",
+      "kb-network-switching",
+      "kb-ipv4-cidr",
+      "kb-ipv6-hop",
+      "kb-tls13",
+      "kb-http-status",
+      "kb-pharming",
+      "kb-dmz",
+      "kb-bus-termination",
+      "kb-vlan-8021q",
+      "kb-espana-digital-cuantica",
+      "kb-key-exchange-strength",
+      "kb-ley4-2023-art79",
+      "kb-sort-radix",
+      "kb-ble-extended-advertising",
+      "kb-sql-unique",
+      "kb-sql-join",
+      "kb-sql-group",
+      "kb-spring-rest",
+      "kb-java-junit-exceptions",
+      "kb-java-comparison",
+      "kb-maven-spring-run",
+      "kb-dotnet-trace",
+      "kb-csharp-async",
+      "kb-xml-attributes",
+      "kb-js-fetch",
+      "kb-python-tensorflow",
+      "kb-js-dom",
+      "kb-html-semantics",
+      "kb-aria-menu",
+      "kb-git-fetch",
+      "kb-web-xss",
+      "kb-github-workflows",
+      "kb-tomcat-lifecycle",
+      "kb-git-data-model",
+      "kb-algorithm-greedy",
+      "kb-oracle-create-user",
+      "kb-ipv4-limites",
+      "kb-ipv4-capacidad",
+      "kb-dhcp-relay",
+      "kb-linux-routing",
+      "kb-systemd-services",
+      "kb-firewalld-zones",
+      "kb-linux-tcp-diagnostics",
+      "kb-linux-tar",
+      "kb-linux-audit",
+      "kb-mail-ports",
+      "kb-powershell-copy",
+      "kb-linux-rp-filter",
+      "kb-windows-firewall",
+      "kb-lvm-xfs",
+      "kb-ley40-art26",
+      "kb-ce-art78-p2",
+      "kb-ce-art78-p3",
+      "kb-ce-art93",
+      "kb-ce-art94",
+      "kb-ce-art86",
+      "kb-ce-art54",
+      "kb-ce-art123",
+      "kb-gobierno-art21-p5a",
+      "kb-gobierno-art21-p5b",
+      "kb-gobierno-art21-p4a"
+    ],
+    "coverage": "5/135 questions analyzed for alternatives"
+  },
+  "limitations": [
+    "Historical editorial codes not present in bank; pending mapping",
+    "Canonical fragments pending; no production",
+    "OneDrive and third-party repositories not checked",
+    "Source provenance is normative correspondence, not proof of examiner source",
+    "Article 123 contextual only; exact magistrate appointment procedure requires LOPJ"
+  ]
+}
