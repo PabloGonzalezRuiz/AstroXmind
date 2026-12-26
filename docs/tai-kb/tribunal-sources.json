@@ -301,6 +301,54 @@
           "evidence": "Official API or syntax documentation supports answer; actual examiner source not established."
         }
       ]
+    },
+    {
+      "id": "practical-i-16",
+      "type": "technical-documentation",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 16,
+          "uid": "q-0ffb226d6d19bf765fd7c8a2e1c076d364149cebcdae3be78783e392237cd523",
+          "confidence": "conceptual-match",
+          "evidence": "Adjacent 2xx codes in RFC9110"
+        }
+      ]
+    },
+    {
+      "id": "practical-i-19",
+      "type": "technical-documentation",
+      "url": "https://git-scm.com/docs/git-fetch",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 19,
+          "uid": "q-5f9665e3996129ca7ae42e748e31d4c343774041d08638dc285fc33716e45e78",
+          "confidence": "conceptual-match",
+          "evidence": "FETCH_HEAD and remote tracking wording; historical version pending"
+        }
+      ]
+    },
+    {
+      "id": "practical-i-20",
+      "type": "technical-documentation",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "section": "supuesto i",
+          "model": "A",
+          "number": 20,
+          "uid": "q-d5485d4967931032d07c56114ed08ca5968f17dfe98d8afd6aab8d5d2052d4c3",
+          "confidence": "documented-by-tribunal",
+          "evidence": "OWASP explicitly named; exact document not established"
+        }
+      ]
     }
   ],
   "patterns": [
@@ -338,6 +386,15 @@
         "I.8 mutated API method names"
       ],
       "generatorConstraint": "Use real API and version; mutate one feature at a time; validate exactly one correct option; preserve context and distinguish typographic extraction defects."
+    },
+    {
+      "id": "practical-xml-single-mutation",
+      "status": "observed",
+      "examples": [
+        "I.11 mismatched or missing closing tag",
+        "I.12 missing quotes or wrong assignment operator"
+      ],
+      "generatorConstraint": "Validate well-formedness with parser; distinguish validity against schema."
     }
   ],
   "pending": [
