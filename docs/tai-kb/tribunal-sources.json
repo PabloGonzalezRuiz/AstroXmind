@@ -101,6 +101,50 @@
           "evidence": "Stem names W3C XML."
         }
       ]
+    },
+    {
+      "id": "metrica-v3-testing",
+      "type": "methodology",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 58,
+          "uid": "q-7d341a61162f6bf95efea184436bcf92b7d6352c3324af2842bc1ba5d462b51e",
+          "confidence": "unverified",
+          "evidence": "Secondary commentary https://mareosdeungeek.es/tai-anexo-2026-libre/ identifies Métrica v3; original pending."
+        }
+      ]
+    },
+    {
+      "id": "docker-cli-run",
+      "url": "https://docs.docker.com/reference/cli/docker/container/run",
+      "type": "vendor-documentation",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 64,
+          "uid": "q-c1a946c1163722bc47f4cca3c8fbd2910e5d4b883a12e9d88848fb6eed5de5d3",
+          "confidence": "strong-textual-match",
+          "evidence": "Close translation of run description; pre-exam version pending."
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-components",
+      "url": "https://kubernetes.io/docs/concepts/architecture/",
+      "type": "project-documentation",
+      "candidateQuestions": [
+        {
+          "exam": "2026-05-23",
+          "model": "A",
+          "number": 65,
+          "uid": "q-de2cfbb1369b5c9823993df21635c12383495cc18a7a1226d237e58527ee5442",
+          "confidence": "conceptual-match",
+          "evidence": "All four components documented together; pre-exam version pending."
+        }
+      ]
     }
   ],
   "patterns": [
