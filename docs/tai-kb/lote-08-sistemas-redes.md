@@ -34,3 +34,5 @@ ip route get 10.30.20.30 consulta ruta efectiva del kernel, sin enviar una sonda
 | kb-docker-lifecycle | Libre-2026-2026Libre1Mod1:supuesto ii:0:9 | Libre-2026-2026Libre1Mod2:supuesto ii:0:6 | d | 3 |
 | kb-linux-routing | Libre-2026-2026Libre1Mod1:supuesto ii:0:11 | Libre-2026-2026Libre1Mod2:supuesto ii:0:10 | b | 2 |
 UID A9 q-0bb7567bd4297cb80a5740831528de05dc8ab14da32fde1efafcec0949287841; A11 q-68c0aede4ee86fff4e62b9c87c6195b0691e73fd52e7c59178adc66b6da542aa. B UID pendientes; B10 enunciado recuperado, opciones pendientes. Origen directo, convocatoria 2025, examen 23-05-2026, no reserva, un año, cero certificadas, código editorial pendiente. Ocurrencias acumuladas Docker 6, rutas 4. Véase lote 09 para resto.
+
+LOTE-14: kb-docker-lifecycle incorpora docker run A64/B67 hash coincidente, frecuencia ordinaria 4, reserva 0. Véase [lote 14](lote-14-virtualizacion.md).
