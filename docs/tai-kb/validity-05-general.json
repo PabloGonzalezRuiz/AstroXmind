@@ -1,0 +1,308 @@
+{
+  "status": "partial-source-index-review",
+  "date": "2026-12-27",
+  "base": "104a63d733a891bd42a600fcea5f4aef10c56ff1",
+  "decisions": [
+    {
+      "key": "kb-ce-art64",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art55",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art68",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art78",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art54",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art33",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art62",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art71",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art77",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art159",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art113",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art57",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art9",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art66",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art99",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art78-p2",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art78-p3",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art93",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art94",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art86",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-art123",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ce-tribunal-constitucional",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "version": "2026-05-20",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-art18",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-abierto-iv",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-art21",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-art21-p5a",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-art21-p5b",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-gobierno-art21-p4a",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
+      "version": "2025-01-03",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-transparencia-art24",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "version": "2022-07-09",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-transparencia-art36",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "version": "2022-07-09",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    },
+    {
+      "key": "kb-ley19-2013-art17",
+      "state": "current-norm-index-verified",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "version": "2022-07-09",
+      "activeWeight": null,
+      "reason": "Consolidated norm and article index retrieved; exact proposition and amendment comparison pending; no certification of historical equivalence."
+    }
+  ],
+  "pending": [
+    "kb-ley53-1984-art18",
+    "kb-ley39-2006-art30",
+    "kb-ley39-2015-art44",
+    "kb-lo3-2007-art49",
+    "kb-lo3-2018-art34",
+    "kb-lo3-1981-art3",
+    "kb-lo3-2018-art96",
+    "kb-lo3-2018-art79",
+    "kb-ens-criptografia",
+    "kb-ens-ciberincidente",
+    "kb-ens-ciberataque",
+    "kb-ens-categoria",
+    "kb-nti-intermediacion",
+    "kb-nti-reutilizacion-activos",
+    "kb-nti-direccionamiento",
+    "kb-nti-repositorios-confianza",
+    "kb-ccn-elena",
+    "kb-circab",
+    "kb-lightning",
+    "kb-macos-versions",
+    "kb-sql-server-ml",
+    "kb-wsil",
+    "kb-cmip",
+    "kb-ccn-ada",
+    "kb-pptp",
+    "kb-object-db-matisse",
+    "kb-ccn-lucia",
+    "kb-ccn-emma",
+    "kb-espana-digital-cuantica",
+    "kb-rd1112-art3",
+    "kb-rd1112-art12",
+    "kb-ley50-1997-identidad",
+    "kb-ley56-2007-art1",
+    "kb-rgpd-art5-minimizacion",
+    "kb-rd203-2021-sede-contenido",
+    "kb-rd203-2021-art2",
+    "kb-eidas-nodo-saml",
+    "kb-loop-termination",
+    "kb-trebep-art78",
+    "kb-lo1-2004-art4",
+    "kb-lo1-2004-art4-infantil",
+    "kb-lo1-2004-art4-primaria",
+    "kb-lo1-2004-art4-eso-bachillerato",
+    "kb-discapacidad-art4",
+    "kb-ley4-2023-art79",
+    "kb-ley4-2023-art79-4a",
+    "kb-ley4-2023-art79-4e",
+    "kb-ley4-2023-art79-4i",
+    "kb-ley40-art26"
+  ],
+  "limitations": "Only consolidated indexes and version dates directly retrieved; no article-level equivalence certification. Employment and equality pending. All active weights unchanged.",
+  "production": false
+}
