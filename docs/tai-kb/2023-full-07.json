@@ -1,0 +1,1094 @@
+{
+  "status": "editorial-reviewed-definitive-copy",
+  "sources": [
+    {
+      "p": "2023-full-01.json",
+      "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+    },
+    {
+      "p": "cross-2024-2026-01.json",
+      "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+    }
+  ],
+  "originalBank": "libfile_6403827cbb4c8191926f364ccab961aa",
+  "definitive": {
+    "url": "https://www.baquedano.es/TAI_sol_1_libre_AGE_2022.pdf",
+    "authenticated": false,
+    "lines": [
+      106,
+      127
+    ]
+  },
+  "questions": [
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:16",
+      "unit": "kb-mobile-push",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-d8f66fdc47ff782ab8597032652802605e1d16d897f4df15365aa44f64d7833b",
+      "note": "Mobile push notificaciones mediante servicios de plataforma.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-mobile-push",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-webview",
+          "note": "Componente web embebido",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-mobile-push",
+          "note": "Notificación push nativa",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-cdma",
+          "note": "Acceso radio",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ieee-80211",
+          "note": "Conectividad local",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:17",
+      "unit": "kb-css-presentation",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58",
+      "note": "CSS define presentación; color y background-color según propiedad.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-css",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-xml",
+          "note": "Marcado",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-sgml",
+          "note": "Metalenguaje",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-xsl",
+          "note": "Familia transformación y presentación XML",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-css-presentation",
+          "note": "Estilos web",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:18",
+      "unit": "kb-material-design",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a",
+      "note": "Material Design sistema de diseño de Google.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-material-design",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-wcag",
+          "note": "Accesibilidad",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-wai-aria",
+          "note": "Semántica accesible",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-material-design",
+          "note": "Sistema diseño Google",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-inclusive-design",
+          "note": "Enfoque inclusivo general",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:19",
+      "unit": "kb-web-csrf",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-6330c41ecf18de389f405389ecedd98fae97040ae5d5d42af3a4ebb5c161bdfa",
+      "note": "CSRF induce petición no deseada usando credenciales de sesión; tokens y SameSite como defensa.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-csrf",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-web-csrf",
+          "note": "Cross-Site Request Forgery",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Expansión ficticia",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Expansión ficticia",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Expansión ficticia",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:20",
+      "unit": "kb-jenkins",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b",
+      "note": "Jenkins automatiza CI/CD con pipelines.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ci-jenkins",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-jenkins",
+          "note": "Automatización CI/CD pipelines",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-rabbitmq",
+          "note": "Broker mensajes",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-apache-kafka",
+          "note": "Streaming eventos",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-version-control-tools",
+          "note": "Control versiones",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:1",
+      "unit": "kb-js-operators",
+      "answer": "a",
+      "answerStatus": "annulled-definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-9c38f1bc3d9f84251aa111cc1ce77868f85579e3667bd512ed4e857ae47388fc",
+      "note": "JavaScript 4 * 3 ** 2 = 36; JSON no ejecuta expresiones.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": 0,
+      "originalUnit": "kb-js-operators",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": null,
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-js-operators",
+          "note": "JavaScript 36; JSON no ejecuta código",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Resultado incorrecto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Resultado incorrecto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Resultado incorrecto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:2",
+      "unit": "kb-cookie-samesite",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-98a9a6c4a146fb927b7e55011334d45602eba7aece79b53b5bb710b6bce14937",
+      "note": "SameSite restringe envío cross-site; Strict y Lax difieren; site no equivale a origin.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-cookie-samesite",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-cookie-domain",
+          "note": "Ámbito dominio",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-cookie-samesite",
+          "note": "Restringe envío cross-site según modo; no equivale a mismo origen",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-cookie-secure",
+          "note": "Canal seguro",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-cookie-httponly",
+          "note": "Impide acceso por scripts",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:3",
+      "unit": "kb-php-session",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-85143a511d2f208df25f55dbf4c414a52757278d8a671de3af064b3f38453e92",
+      "note": "$_SESSION superglobal PHP de sesión, no variable de entorno; session_start según configuración.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-php-session",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-php-session",
+          "note": "Superglobal sesión, no variable entorno estrictamente",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "No superglobal estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "No superglobal estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No superglobal estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:4",
+      "unit": "kb-bootstrap",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3aba4ed874745457be456da3ebc45e026e6a5f5d5e51898e3e0eaa2f93606115",
+      "note": "Bootstrap toolkit frontend con CSS y componentes JS.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-bootstrap",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-numpy",
+          "note": "Cálculo numérico",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-activemq",
+          "note": "Broker mensajes",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-bootstrap",
+          "note": "Toolkit frontend",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-python-tensorflow",
+          "note": "Aprendizaje automático",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:5",
+      "unit": "kb-json-parse",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0dd70a7b3009d98bd74a1ec70bbeec05cf71a9bc77ced109945d3ceb296853be",
+      "note": "JSON.parse convierte texto JSON válido en valor JS; stringify inversa.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-json-parse",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-json-parse",
+          "note": "Analiza JSON",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-json-stringify",
+          "note": "Serializa",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Asigna objeto JSON global",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Sintaxis inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:1",
+      "unit": "kb-windows-dns-flush",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3b20a1ce61927d5c2452a49a4ae31155a0c3ca8d2b8058ba98c5400caabfcdbc",
+      "note": "ipconfig /flushdns vacía caché DNS cliente.",
+      "origin": "direct",
+      "source": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-windows-dns-cache",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-windows-dns-flush",
+          "note": "ipconfig /flushdns",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:2",
+      "unit": "kb-windows-local-users",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-24d345078908476c5aa9fa8e44ee9f46ff283bcdaac91a4f68612a12abf6a50c",
+      "note": "net user Infocentro muestra datos de cuenta local; /domain consulta dominio.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-windows-local-user",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-windows-local-users",
+          "note": "net user nombre consulta cuenta",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Orden inválida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:3",
+      "unit": "kb-thin-provisioning",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-eb1d19532e8090a21f504859326e9ae77ccdad89ead3ff6a65c79710ef042c65",
+      "note": "Thin provisioning asigna capacidad física bajo demanda; vigilar sobreasignación.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-thin-provisioning",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-thin-provisioning",
+          "note": "No despliegue cliente ligero",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-san",
+          "note": "Adición discos no define thin provisioning",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-thin-provisioning",
+          "note": "Asignación física bajo demanda",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-thin-provisioning",
+          "note": "No asignación completa inicial",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:4",
+      "unit": "kb-checkmk",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986",
+      "note": "Checkmk monitoriza sistemas; Nagstamon cliente de alertas, no plataforma equivalente.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-checkmk",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-checkmk",
+          "note": "Monitorización infraestructura",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-redis",
+          "note": "Redis almacén datos; errata Reddis",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-jenkins",
+          "note": "CI/CD",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-nagstamon",
+          "note": "Cliente de estado monitorización, no servidor equivalente",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:5",
+      "unit": "kb-ipv4-cidr",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ae76bf73ae96729b76e45fae6efa8f3134a0a048ac9eba46d95f172031604c8b",
+      "note": "Si red original /24, cuatro subredes /26, máscara 255.255.255.192.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ipv4-cidr",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ipv4-cidr",
+          "note": "Máscara no contigua",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-ipv4-cidr",
+          "note": "/26 cuatro subredes desde /24",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ipv4-cidr",
+          "note": "Máscara no contigua",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ipv4-cidr",
+          "note": "Máscara no contigua",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:6",
+      "unit": "kb-arp",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5e75d10c102256d8a427bb2384cb76eaf3332a0e42dcbb12138b421544606cf5",
+      "note": "arp -d elimina entrada; sintaxis depende del SO; Linux ip neigh flush alternativa.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-arp",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "Orden no estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-arp",
+          "note": "arp -d elimina entrada; vaciado total depende plataforma; ip neigh flush alternativa Linux",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-linux-iptables",
+          "note": "Filtrado paquetes no caché ARP",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Orden incompleta",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:7",
+      "unit": "kb-ipv4-limites",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-bbca7cd98b6fb3843ebc15fcb724021ebc706e0fcd12197b8c9a0a9cafdc4cd1",
+      "note": "10.20.30.0/26 red .0, broadcast .63, hosts .1–.62.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ipv4-limites",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ipv4-limites",
+          "note": "Broadcast /24",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-ipv4-capacidad",
+          "note": "Primer y último host",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ipv4-limites",
+          "note": "Red .0 broadcast .63",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ipv4-limites",
+          "note": "Segunda subred",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:8",
+      "unit": "kb-squid",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873",
+      "note": "Squid proxy caché HTTP; verificar HTTP/2 según versión y modo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-squid",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-influxdb",
+          "note": "Base datos series temporales",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-grafana",
+          "note": "Visualización",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-checkmk",
+          "note": "Monitorización",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-squid",
+          "note": "Proxy caché; soporte HTTP/2 depende versión y modo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:9",
+      "unit": "kb-mfa",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5ffbf9e1d0777873052c979eb24d6f1ee1ed812165a44754808055b6e862aabd",
+      "note": "SMS segundo factor solo combinado con factor independiente; preferir resistentes a phishing.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-mfa",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "No denominación específica",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Concepto genérico",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-mfa",
+          "note": "Segundo factor si independiente del primero; SMS limitado",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-mfa",
+          "note": "Factor único no corresponde",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:10",
+      "unit": "kb-mail-ports",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4c8a91ab3977188b4f4fe87e993ec055502858be08e380618110de8b580ce114",
+      "note": "POP3S 995, submission TLS 465, IMAPS 993; SMTP relay 25 y submission STARTTLS 587 distintos.",
+      "origin": "direct",
+      "source": "https://www.rfc-editor.org/rfc/rfc8314.html",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-mail-ports",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-mail-ports",
+          "note": "POP e IMAP invertidos",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-mail-ports",
+          "note": "SMTP e IMAP incorrectos",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-mail-ports",
+          "note": "995 POP3S,465 submission TLS,993 IMAPS",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-mail-ports",
+          "note": "POP y SMTP incorrectos",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "primary documentation verification",
+    "Squid HTTP/2 version",
+    "ARP platform semantics",
+    "SameSite modes",
+    "SMS MFA current recommendations",
+    "official annulment rationale",
+    "canonical IDs and validity"
+  ],
+  "production": false
+}
