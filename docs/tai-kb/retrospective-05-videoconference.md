@@ -1,0 +1,23 @@
+# RETROSPECTIVE-05 — Videoconference — 2026-12-27
+Explicit parent novelty TAI 2026 II.2; child topics inferred, not literal BOE. Priority high, REÚNETE very high. Partial audit.
+## p-vc-equipment
+Camera resolution/frame rate, PTZ pan tilt zoom, microphone array, echo cancellation, speakers/headset, display, capture device, room terminal. Official PAe https://administracionelectronica.gob.es/ctt/reunete/infoadicional confirms peripheral quality, webcam HD vs VGA and fps; other hardware source pending.
+## p-vc-codecs
+Codec compression/decompression, resolution vs bitrate vs fps. Audio Opus/G.711, video VP8/H.264 baseline WebRTC candidates; RFC7874/7742 referenced by RFC8825 section6, direct verification pending. H.265/AV1 optional candidates not mandatory.
+## p-vc-sip-h323
+SIP signaling RFC3261, SDP session description/offer answer RFC3264, H.323 ITU suite H.225/H.245 candidates pending direct source. SIP native vs H.323 translation specifically REÚNETE, not universal.
+## p-vc-rtp-rtcp
+RFC8834 section4.1 https://www.rfc-editor.org/rfc/rfc8834.html requires both RTP and RTCP in WebRTC. RTP media sequence/timestamp/SSRC, RTCP reports/control; neither guarantees QoS. RFC3550 direct pending.
+## p-vc-webrtc
+RFC8825 sections4–7 https://www.rfc-editor.org/rfc/rfc8825.html browser multimedia, RTP/SRTP, data channels RFC8831/8832, SDP offer answer, signaling gateway SIP possible; application signaling not fixed. W3C API direct pending.
+## p-vc-nat
+ICE connectivity checks, STUN address discovery, TURN relay; RFC8835 https://www.rfc-editor.org/rfc/rfc8835.html overview, exact RFC8445/8489/8656 pending.
+## p-vc-topology
+Mesh peer links n(n-1)/2; MCU mixes/transcodes typically; SFU selectively forwards streams typically without mixing. RFC7667 direct pending; no claim REÚNETE topology.
+## p-vc-security
+RFC8827 section6.5 https://www.rfc-editor.org/rfc/rfc8827.html SRTP/SRTCP mandatory for media, DTLS-SRTP keying, SCTP over DTLS data. Transport encryption not necessarily participant-to-participant E2EE when media server terminates encryption. Access control, recording privacy, ENS/GDPR crossrefs; specific legal obligations pending.
+## p-vc-qos
+Latency, jitter, loss, throughput, jitter buffer, adaptive bitrate, congestion control, DSCP EF audio candidate pending exact standards. PAe explicitly cannot guarantee QoS on mobile Internet/Red SARA. 
+## p-vc-reunete
+https://administracionelectronica.gob.es/ctt/reunete official update Oct26 2026 installable app PC/tablet/mobile (source calls WPA, do not silently correct), employee identification AUTENTICA, AEAD responsible, all AAPP, recording download, authorized streaming, screen sharing, delegated management. Technical https://administracionelectronica.gob.es/ctt/reunete/infoadicional browser WebRTC, SIP preferred native vs H323 translation, telephone voice only, Internet/Red SARA. Historical catalogue https://administracionelectronica.gob.es/estrategias/racionaliza-comparte/kit-subsecretaria/kit-subsecretaria/reunete describes recording via Almacén; distinguish versions. No evidence update caused syllabus change.
+Historical adjacent references only, not videoconference questions: [{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:26","keys":["kb-hdmi-20","kb-hdmi-bandwidth"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:50","keys":["kb-wsdl","kb-soap","kb-http-methods","kb-websocket"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:51","keys":["kb-http-get","kb-http-post","kb-http-methods","kb-http-connect"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:71","keys":["kb-osi-session","kb-osi-layers","kb-osi-application","kb-osi-transport"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:72","keys":["kb-packet-switching","kb-network-switching","kb-store-forward"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:73","keys":["kb-ipv4-cidr"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:75","keys":["kb-tls13"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:78","keys":["kb-vpn","kb-dmz","kb-ids","kb-ip-public-private"]},{"id":"Libre-2026-2026Libre1Mod1:primera parte:0:79","keys":["kb-network-repeater","kb-bus-termination","kb-dhcp","kb-network-encryption"]}]. No official GSI or direct TAI videoconference question certified; INAP search no relevant result, FOCYL/CPS individual research pending. Distractors SIP/RTP, RTP/RTCP, STUN/TURN, MCU/SFU, bitrate/fps, SRTP/DTLS, AUTENTICA/Cl@ve, REÚNETE/nubeSARA, SIP/H323, voice-only telephone. No frequency changes. No production.
