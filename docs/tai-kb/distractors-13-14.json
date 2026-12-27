@@ -1,0 +1,938 @@
+{
+  "status": "editorial-draft-not-certified",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "source": {
+    "bank": "bank.json",
+    "bankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "zip": "00_ExamenesOficialesTAI.zip",
+    "zipLibraryId": "libfile_13671ee8d6fc819187272f0fbabbd4a6",
+    "template": "2026Libre1Mod1(RESPUESTAS).pdf",
+    "templateStatus": "provisional",
+    "validitySha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+  },
+  "questions": [
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:9",
+          "model": "B"
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-systemd-services",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "correct",
+          "note": "enable",
+          "units": [
+            "kb-systemd-services"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "autostart inexistente",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "start-enable inexistente",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "run -onboot inexistente",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:7",
+          "model": "B"
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-docker-lifecycle",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "correct",
+          "note": "kill: señal inmediata",
+          "units": [
+            "kb-docker-lifecycle"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "end inexistente",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "interrupt inexistente",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "block inexistente",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:8",
+          "model": "B"
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-docker-lifecycle",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "delete inexistente",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "correct",
+          "note": "rm elimina contenedor",
+          "units": [
+            "kb-docker-lifecycle"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "eliminate inexistente",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "excise inexistente",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:6",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-docker-lifecycle",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "download inexistente",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "get inexistente",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "images lista imágenes",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "pull descarga imagen",
+          "units": [
+            "kb-docker-lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:11",
+          "model": "B"
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-firewalld-zones",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "correct",
+          "note": "lista servicios zona public",
+          "units": [
+            "kb-firewalld-zones"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "get-active-zones no admite ese filtro",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "list-ports no lista servicios",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "iptables sintaxis tabla incorrecta",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:10",
+          "model": "B"
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-routing",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "neigh es otro objeto ip",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "correct",
+          "note": "route get resuelve ruta efectiva",
+          "units": [
+            "kb-linux-routing"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "ip net show no válido",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "route net no válido",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:13",
+          "model": "B"
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-tcp-diagnostics",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "curl prueba HTTPS no TCP puro",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "correct",
+          "note": "nc -vz prueba conexión TCP",
+          "units": [
+            "kb-linux-tcp-diagnostics"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "telnet puerto /udp inválido",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "ping ICMP no prueba TCP",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:12",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-tcp-diagnostics",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "route tabla rutas",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "arp caché vecinos",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "hostnamectl nombre sistema",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "ss -ltn sockets TCP escucha numéricos; contexto posterior separado",
+          "units": [
+            "kb-linux-tcp-diagnostics"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:14",
+          "model": "B"
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-backup-321",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "no exige dos medios distintos; cifrado no sustituye offsite",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "dos servidores no equivalen a dos medios",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "correct",
+          "note": "tres copias dos medios una externa",
+          "units": [
+            "kb-backup-321"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "cifrado no sustituye copia externa",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:15",
+          "model": "B"
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-tar",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "tar -x extrae",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "correct",
+          "note": "tar -c crea -z gzip -f archivo",
+          "units": [
+            "kb-linux-tar"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "gzip no archiva directorio",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "zip formato distinto",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:17",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-audit",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "traceguardian no componente estándar RHEL",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "top procesos",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "journalctl consulta journal",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "auditd auditoría",
+          "units": [
+            "kb-linux-audit"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:16",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-mail-ports",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "143 IMAP",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "110 POP3",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "995 POP3 TLS",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "993 IMAPS",
+          "units": [
+            "kb-mail-ports"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:20",
+          "model": "B"
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-ad-ds",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "correct",
+          "note": "dsa.msc ADUC",
+          "units": [
+            "kb-ad-ds"
+          ]
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "lusrmgr cuentas locales",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "netplwiz cuentas locales",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "certmgr certificados",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:19",
+          "model": "B"
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-ad-ds",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "Add-ADDSRole inexistente",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "Install-ADDSForest promoción bosque no instalación rol",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "correct",
+          "note": "Install-WindowsFeature instala rol",
+          "units": [
+            "kb-ad-ds"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "New-ADDomainService inexistente",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:18",
+          "model": "B"
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-powershell-copy",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "-Recursive no parámetro correcto",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "Copy-Path inexistente",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "correct",
+          "note": "Copy-Item -Recurse",
+          "units": [
+            "kb-powershell-copy"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "Copy-Path inexistente",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:1",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-firewalld-zones",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "falta source y port number incorrecto",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "permanent-direct y sintaxis inválidos",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "permanent-direct y sintaxis inválidos",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "rich rule persistente source address port protocol y port correcto",
+          "units": [
+            "kb-firewalld-zones"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:2",
+          "model": "B"
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-linux-rp-filter",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "ip_forward reenvío",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "correct",
+          "note": "rp_filter=1 filtro inverso estricto",
+          "units": [
+            "kb-linux-rp-filter"
+          ]
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "tcp_syncookies mitigación SYN flood",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "accept_ra IPv6 no este ajuste",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:3",
+          "model": "B"
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-windows-firewall",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "create y permit incorrectos",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "netsh firewall sintaxis antigua incorrecta",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "distractor",
+          "note": "set modifica no crea",
+          "units": []
+        },
+        {
+          "letter": "d",
+          "origin": "correct",
+          "note": "advfirewall firewall add rule action=allow",
+          "units": [
+            "kb-windows-firewall"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:4",
+          "model": "B"
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-ad-ds",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "dcdiag /q errores diagnóstico",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "netdom query fsmo roles",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "correct",
+          "note": "repadmin /replsummary resumen",
+          "units": [
+            "kb-ad-ds"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "nltest /sc_verify canal seguro",
+          "units": []
+        }
+      ]
+    },
+    {
+      "group": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+          "model": "A"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:5",
+          "model": "B"
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A-verified-local-PDF",
+      "unit": "kb-lvm-xfs",
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "origin": "distractor",
+          "note": "nuevo LV sustituye estructura",
+          "units": []
+        },
+        {
+          "letter": "b",
+          "origin": "distractor",
+          "note": "snapshot no amplía original",
+          "units": []
+        },
+        {
+          "letter": "c",
+          "origin": "correct",
+          "note": "extender LV y XFS montado",
+          "units": [
+            "kb-lvm-xfs"
+          ]
+        },
+        {
+          "letter": "d",
+          "origin": "distractor",
+          "note": "PV innecesario y fsck no ampliación XFS",
+          "units": []
+        }
+      ]
+    }
+  ],
+  "coverage": "135/135 editorial question analysis; option-level canonical links pending",
+  "limitations": "Model B options not independently compared; no definitive template in 2026 ZIP directory; option notes paraphrased from bank, distractor unit links pending; no active weights or production changes."
+}
