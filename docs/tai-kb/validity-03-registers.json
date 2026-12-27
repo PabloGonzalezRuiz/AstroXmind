@@ -1,0 +1,42 @@
+{
+  "status": "partial-evidence-reviewed",
+  "program": "BOE-A-2026-24839",
+  "date": "2026-12-27",
+  "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2003-4151",
+    "https://boe.es/buscar/act.php?id=BOE-A-1999-11499&p=20151002&tn=1",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-5032"
+  ],
+  "question": {
+    "A": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+    "B": "Libre-2026-2026Libre1Mod2:primera parte:0:17",
+    "state": "deprecated-candidate",
+    "activeWeight": null,
+    "reason": "bank notes refer to repealed regime; original wording not retrieved; provisional answer c unchanged"
+  },
+  "units": [
+    {
+      "key": "kb-rd209-2003-art18",
+      "state": "deprecated",
+      "activeWeight": 0,
+      "reason": "actually article 18 RD772/1999 inserted by article 3 RD209/2003; repealed 19 Nov 2009 by RD1671/2009 DD b; old rule only outgoing entries prohibited on nonworking days, bank note inaccurately says incoming and outgoing"
+    },
+    {
+      "key": "kb-registro-historico-calendario",
+      "state": "deprecated",
+      "activeWeight": 0,
+      "reason": "historical national plus territorial calendar rule; current art31.3 uses single calendar determined by registry seat territorial competence; AGE specific order PCM1382/2021 art calendar remains national; do not generalize"
+    },
+    {
+      "key": "kb-registro-historico-computo",
+      "state": "updated",
+      "activeWeight": null,
+      "reason": "first hour next working day concept survives art31.2b with express exception; historical zero hours one second detail not carried over; transfer only after original option checked",
+      "replacement": "Ley39/2015 art31.2b; canonical ID pending"
+    }
+  ],
+  "remainingUncertain": 92,
+  "historyPreserved": true,
+  "production": false
+}
