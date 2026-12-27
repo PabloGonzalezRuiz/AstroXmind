@@ -212,6 +212,21 @@
       "newUnits": 0,
       "status": "partial-normative-audit",
       "date": "2026-12-27"
+    },
+    {
+      "stage": "20",
+      "keys": [
+        "p-ai-act"
+      ],
+      "crossReferences": [
+        "p-ai-oversight",
+        "p-ai-privacy",
+        "p-llm"
+      ],
+      "document": "docs/tai-kb/prospective-20-ai-act.md",
+      "newUnits": 0,
+      "status": "partial-normative-audit",
+      "date": "2026-12-27"
     }
   ],
   "audit18": {
