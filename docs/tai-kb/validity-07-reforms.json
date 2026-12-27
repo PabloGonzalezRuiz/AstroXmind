@@ -1,0 +1,55 @@
+{
+  "status": "partial-article-review",
+  "program": "BOE-A-2026-24839",
+  "date": "2026-12-27",
+  "prospectiveRouteExtension": {
+    "key": "p-ce-art69-3-reform",
+    "epigraph": "I.1",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69",
+    "amendment": "BOE-A-2026-10881",
+    "effective": "2026-05-20",
+    "transition": "Separate Ibiza and Formentera constituencies effective at first Senate elections called after entry into force; distinguish current wording from transitional operation",
+    "weight": null,
+    "canonicalResolution": "pending",
+    "route": "2026 novelty supplement, not yet merged into frozen manifest"
+  },
+  "decisions": [
+    {
+      "key": "kb-gobierno-art21",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "note": "Acting PM cannot propose dissolution; acting Government cannot approve budget bill or submit bills; ordinary business subject to urgency/public interest exceptions in paragraph 3; historical exact options pending",
+      "activeWeight": null
+    },
+    {
+      "key": "kb-gobierno-art21-p5a",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "note": "Acting PM cannot propose dissolution; acting Government cannot approve budget bill or submit bills; ordinary business subject to urgency/public interest exceptions in paragraph 3; historical exact options pending",
+      "activeWeight": null
+    },
+    {
+      "key": "kb-gobierno-art21-p5b",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "note": "Acting PM cannot propose dissolution; acting Government cannot approve budget bill or submit bills; ordinary business subject to urgency/public interest exceptions in paragraph 3; historical exact options pending",
+      "activeWeight": null
+    },
+    {
+      "key": "kb-gobierno-art21-p4a",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "note": "Acting PM cannot propose dissolution; acting Government cannot approve budget bill or submit bills; ordinary business subject to urgency/public interest exceptions in paragraph 3; historical exact options pending",
+      "activeWeight": null
+    },
+    {
+      "key": "kb-trebep-art78",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a78",
+      "note": "Equality merit capacity publicity; competition and free designation with public call; other statutory procedures paragraph 3; exact historical wording pending",
+      "activeWeight": null
+    }
+  ],
+  "pending": "Transparency and equality pages opened but article text not retrieved; no new certification. Government art18 pending. No historical answers or weights modified.",
+  "production": false
+}
