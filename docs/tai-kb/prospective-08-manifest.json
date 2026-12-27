@@ -118,6 +118,20 @@
         "full catalogue and PDF editions",
         "INAP FOCYL tribunal links"
       ]
+    },
+    {
+      "stage": "13",
+      "keys": [
+        "p-cloud-service",
+        "p-cloud-deployment"
+      ],
+      "crossReferences": [
+        "p-llm",
+        "p-ai-ens"
+      ],
+      "newUnits": 0,
+      "status": "official-institutional-sources-personal-links-pending",
+      "date": "2026-12-27"
     }
   ]
 }
