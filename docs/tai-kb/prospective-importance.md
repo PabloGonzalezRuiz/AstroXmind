@@ -1,0 +1,7 @@
+# TAI-KB — Importancia multidimensional
+
+27-12-2026. Requisito del usuario: marcar importancia de novedades y material prospectivo independientemente de frecuencia histórica.
+
+Marcadores acumulables derivados de metadatos, no del título ni del ID: 🔥 frecuente (frecuencia TAI ordinaria deduplicada, umbral configurable pendiente); 🆕 novedad (programa y convocatoria, distinguir epígrafe nuevo de unidad específica inferida); 🎯 prospectivo (prioridad editorial justificada); 👤 tribunal (vínculo público documental verificado con miembro y material); 🎓 formación (curso/proveedor relevante documentado); 🔄 GSI (pregunta GSI identificada, estado de verificación explícito).
+
+Dimensiones independientes: frecuencia histórica TAI ordinaria/reserva y convocatorias; novedad por versión de programa; prioridad prospectiva alta/media/baja con justificación; evidencias por tipo, URL, fecha, sección y estado; eventos de estudio por ID. No sumar GSI, formación ni prospectiva a frecuencia TAI. No inferir autoría ni probabilidad de examen. Una unidad puede pertenecer a varios recorridos sin duplicarse. Permitir futura ordenación configurable combinando dimensiones y reduciendo prioridad según estudios realizados, sin borrar importancia original. No fijar pesos numéricos aún. Mantener claves provisionales hasta reconciliar IDs. Ejemplos no certificados: TensorFlow, MLOps, transformers, IA/ENS. Aplicar desde próximas tandas prospectivas y retroaplicar cuando se verifiquen evidencias. Solo contrato documental; sin cambios de producción ni Codex.
