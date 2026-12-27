@@ -1,0 +1,1033 @@
+{
+  "status": "editorial-reviewed-not-certified",
+  "sources": [
+    {
+      "p": "2023-full-01.json",
+      "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+    },
+    {
+      "p": "cross-2024-2026-01.json",
+      "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:21",
+      "unit": "kb-lightning",
+      "answer": "d",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee",
+      "note": "Lightning: conector propietario Apple para datos y carga; histórico, no universal en dispositivos actuales.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "USB-C conector estándar no exclusivo Apple",
+          "unit": "kb-usb",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "iUSB no conector Apple acreditado",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "FireWire distinto de Lightning",
+          "unit": "kb-firewire",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Lightning propietario Apple; transición USB-C",
+          "unit": "kb-apple-lightning",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:22",
+      "unit": "kb-sql-command-types",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9",
+      "note": "DELETE elimina filas; DROP elimina objetos; INSERT añade filas, UPDATE modifica y GRANT concede permisos. Separar fragmentos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "DELETE filas; DROP objetos",
+          "unit": "kb-sql-dml",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "INSERT filas",
+          "unit": "kb-sql-dml",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "UPDATE filas",
+          "unit": "kb-sql-dml",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "GRANT permisos",
+          "unit": "kb-sql-dcl",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:23",
+      "unit": "kb-kubernetes-objects",
+      "answer": "b",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08",
+      "note": "Pod, Service, Volume y Namespace son básicos según documentación histórica; Job y Deployment son controladores. Volume no siempre objeto API independiente.",
+      "origin": "direct",
+      "source": "https://kubernetes.io/es/docs/concepts/",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "State no objeto básico de esa lista",
+          "unit": "kb-k8s-objects",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Pod Service Volume Namespace; Volume no necesariamente recurso API independiente",
+          "unit": "kb-k8s-objects",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Job controlador de tareas",
+          "unit": "kb-k8s-job",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Deployment controlador declarativo",
+          "unit": "kb-k8s-deployment",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:24",
+      "unit": "kb-cpu-alu",
+      "answer": "b",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-dea37fc634a7750ba608c5b44a8e4ba97c5046e5026b9dc464add10663c85959",
+      "note": "ALU unidad aritmético-lógica de CPU: operaciones aritméticas y booleanas.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Memoria almacena",
+          "unit": "kb-memory",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "ALU parte CPU",
+          "unit": "kb-cpu",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Bus transporta",
+          "unit": "kb-system-bus",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Multiplexor selecciona",
+          "unit": "kb-multiplexer",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:25",
+      "unit": "kb-cisc",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-74e83ea5ad311f63adc12ba2712538bca8d138a2fe0d85f31c16116cbccf38c9",
+      "note": "CISC repertorio complejo, históricamente microprogramación frecuente, no requisito universal.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Microprogramación frecuente históricamente, no requisito universal",
+          "unit": "kb-cisc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "RISC conjunto reducido",
+          "unit": "kb-risc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Implementación hardware no exclusiva RISC",
+          "unit": "kb-risc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "ARM/RISC habitual móvil",
+          "unit": "kb-risc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:26",
+      "unit": "kb-raid-levels",
+      "answer": "d",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-e931a35e64f117e5a691d35a2a0348bfd167b5ca18a4cb559920cbe349936009",
+      "note": "RAID4 paridad dedicada única; RAID5 distribuida mínimo 3; RAID6 doble paridad mínimo 4; RAID10 clásico mínimo 4.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "RAID10 mínimo cuatro habitual",
+          "unit": "kb-raid10",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "RAID6 doble paridad distribuida",
+          "unit": "kb-raid6",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "RAID5 mínimo tres",
+          "unit": "kb-raid5",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "RAID4 una paridad dedicada",
+          "unit": "kb-raid4",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:27",
+      "unit": "kb-sata",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e",
+      "note": "SATA interfaz serie de almacenamiento; distinguir PATA y NVMe.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "SATA serie",
+          "unit": "kb-sata",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "ATA ambiguo; PATA paralelo",
+          "unit": "kb-pata",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "SCSI familia incluye SAS serie",
+          "unit": "kb-scsi",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "DLT cinta",
+          "unit": "kb-dlt",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:28",
+      "unit": "kb-usb",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-33b171a6f2f80594545ffac47bd7287c936cbdd314eae0c75e6f67efa5aafdd6",
+      "note": "USB-C conector, no versión de protocolo; USB 3.2 hasta 20 Gbps, USB2 hasta 480 Mbps; Gen1/Gen2 no difieren exclusivamente en velocidad física, también codificación.",
+      "origin": "direct",
+      "source": "https://usb.org/usb-32-0",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "USB-C forma física no velocidad",
+          "unit": "kb-usb",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Gen1/Gen2 diferencias de señalización además de velocidad",
+          "unit": "kb-usb",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "USB3.2 hasta 20 Gbps",
+          "unit": "kb-usb",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "USB2 hasta 480 Mbps",
+          "unit": "kb-usb",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:29",
+      "unit": "kb-dijkstra",
+      "answer": "c",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f",
+      "note": "Dijkstra caminos mínimos desde origen con pesos no negativos; Prim/Kruskal árbol expansión mínima, Floyd-Warshall todos pares.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Kruskal árbol expansión mínima",
+          "unit": "kb-kruskal",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Prim árbol expansión mínima",
+          "unit": "kb-prim",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Dijkstra origen único pesos no negativos",
+          "unit": "kb-dijkstra",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Floyd-Warshall todos pares",
+          "unit": "kb-floyd-warshall",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:30",
+      "unit": "kb-pdf-standards",
+      "answer": "d",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5ec10d0d60737ab2c8d7452a6771c6a4e1723db9e29f5ea590f6a9a053b21d37",
+      "note": "PDF/A archivo, PDF/UA accesibilidad, PDF/E ingeniería, PDF/X impresión; PDF/I no corresponde.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "PDF/UA accesibilidad",
+          "unit": "kb-pdf-ua",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "PDF/A archivo",
+          "unit": "kb-pdf-a",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "PDF/E ingeniería",
+          "unit": "kb-pdf-e",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "PDF/X impresión, no PDF/I",
+          "unit": "kb-pdf-x",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:31",
+      "unit": "kb-macos-versions",
+      "answer": "d",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ecdf738b1ed3d872bd3c5b04b67e182e7576722a4abd7700c5b437d4248e77db",
+      "note": "Ventura es posterior a Monterey, Big Sur y Sierra; respuesta relativa a alternativas, no versión actual.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "historical-version-comparison",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Sierra anterior",
+          "unit": "kb-macos-versions",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Monterey anterior",
+          "unit": "kb-macos-versions",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Big Sur anterior",
+          "unit": "kb-macos-versions",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Ventura más reciente entre opciones; no versión actual",
+          "unit": "kb-macos-versions",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:32",
+      "unit": "kb-windows-rpc",
+      "answer": "c",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f",
+      "note": "DLL en proceso debe coincidir arquitectura; RPC entre 32 y 64 bits local o remoto; fuente primaria pendiente.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "DLL 32 no carga proceso 64",
+          "unit": "kb-windows-dll",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "DLL 64 no carga proceso 32",
+          "unit": "kb-windows-dll",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "RPC no limitado mismo equipo",
+          "unit": "kb-rpc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "RPC local o remoto",
+          "unit": "kb-rpc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:33",
+      "unit": "kb-sql-transactions",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a",
+      "note": "ACID atomicidad, consistencia, aislamiento, durabilidad; ampliar transacciones existentes.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Atomicidad consistencia aislamiento durabilidad",
+          "unit": "kb-sql-transactions",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Expansión incorrecta",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Expansión incorrecta",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Disponibilidad no durabilidad",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:34",
+      "unit": "kb-object-db-types",
+      "answer": "b",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb",
+      "note": "BDOO admite objetos complejos, identidad independiente y tipos extensibles; no conjunto fijo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Objetos complejos",
+          "unit": "kb-object-db-complex",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Extensibilidad de tipos, no conjunto fijo",
+          "unit": "kb-object-db-extensibility",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Identidad independiente de atributos",
+          "unit": "kb-object-identity",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Afirmación restrictiva discutible; revisar fuente",
+          "unit": "kb-object-db-schema",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:35",
+      "unit": "kb-sql-server-ml",
+      "answer": "b",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73",
+      "note": "SQL Server Machine Learning Services ejecuta Python y R con datos relacionales.",
+      "origin": "direct",
+      "source": "https://learn.microsoft.com/sql/machine-learning/sql-server-machine-learning-services",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Replicación",
+          "unit": "kb-sql-replication",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Machine Learning Services Python/R; versiones y soporte revisar",
+          "unit": "kb-sql-server-ml",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Data Quality Services",
+          "unit": "kb-sql-server-dqs",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Database Engine",
+          "unit": "kb-sql-server-engine",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:36",
+      "unit": "kb-er-entity",
+      "answer": "c",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7",
+      "note": "Entidad objeto real o abstracto sobre el que se almacena información; opción d también parece plausible, revisar literal Métrica v3.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Atributo definido sobre dominio; cotejar literal",
+          "unit": "kb-er-attributes",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Dominio tiene existencia propia según modelo; cotejar",
+          "unit": "kb-relational-domain",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Entidad real o abstracta",
+          "unit": "kb-er-entity",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Clave candidata requiere minimalidad",
+          "unit": "kb-relational-key",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:37",
+      "unit": "kb-ansi-sparc",
+      "answer": "c",
+      "answerStatus": "annulled-reported-secondary",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe",
+      "note": "ANSI/SPARC externo, conceptual, interno/físico; c incorrecta, d también problemática: interno no es lógico conceptual. Revisar definitiva.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Nivel externo vistas",
+          "unit": "kb-ansi-sparc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Interno/físico almacenamiento",
+          "unit": "kb-ansi-sparc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Nivel contextual inexistente",
+          "unit": "kb-ansi-sparc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Interno no lógico/conceptual",
+          "unit": "kb-ansi-sparc",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:38",
+      "unit": "kb-transpiler",
+      "answer": "c",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-29f99052bfeb25fdf0911d02bd59fa624ef02bf7a65088cc30831e7865542ae4",
+      "note": "Transpilador traduce código fuente a otro código fuente; compilador cruzado genera para otra plataforma; no necesariamente compilador e intérprete simultáneos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Intérprete ejecuta instrucciones",
+          "unit": "kb-interpreter",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Compilador traduce; no siempre a nivel inferior",
+          "unit": "kb-compiler",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Transpilador fuente a fuente",
+          "unit": "kb-transpiler",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Cross compiler destino distinto",
+          "unit": "kb-cross-compiler",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:39",
+      "unit": "kb-oop-overloading",
+      "answer": "c",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0714f8d462500d24dcb19120a1d0f5164653402157a7e6e5339aab319d792409",
+      "note": "Sobrecarga: mismo nombre, distintas firmas; distinguir sobrescritura y tipo de retorno solo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "No término estándar",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "No término estándar",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Sobrecarga",
+          "unit": "kb-oop-overloading",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Sobrecarga permitida",
+          "unit": null,
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:40",
+      "unit": "kb-arrays",
+      "answer": "a",
+      "answerStatus": "provisional-official",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2",
+      "note": "Array C++ elementos homogéneos contiguos; inicialización mostrada válida. Bytecode también puede describirse como binario compilado: revisar ambigüedad.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Array contiguo en C/C++",
+          "unit": "kb-collection-array",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Bytecode instrucciones máquina virtual; afirmación también plausible según definición",
+          "unit": "kb-java-bytecode",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "C++ alto nivel tercera generación habitual",
+          "unit": "kb-language-generations",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Declaración válida",
+          "unit": "kb-collection-array",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "originalBank": "libfile_6403827cbb4c8191926f364ccab961aa",
+  "definitive": {
+    "status": "secondary-corroboration-only",
+    "sources": [
+      "https://oporama.com/oposiciones/tecnico-auxiliar-informatica/examenes/17-septiembre-2023",
+      "https://yaizasanchezz.github.io/tai-estudio/examenes/tai-libre-2023/"
+    ],
+    "annulment37": "reported",
+    "provisional": "https://www.inap.es/documents/59312/2194858/PlantillaRespuestas%2BTAI-L_2023.pdf/0c2b4a46-bfa5-f165-dc95-7bbec8b675ef"
+  },
+  "pending": [
+    "official definitive PDF",
+    "Métrica v3 literal Q36",
+    "Microsoft SQL Server ML version support",
+    "Q37 annulment rationale not official",
+    "Q40 ambiguity"
+  ],
+  "production": false
+}
