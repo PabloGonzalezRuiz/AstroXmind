@@ -1,0 +1,106 @@
+{
+  "status": "partial-audit-draft",
+  "date": "2026-12-27",
+  "route": "Temario prospectivo TAI 2026",
+  "files": [
+    {
+      "file": "prospective-02-ml.md",
+      "keys": [
+        "p-ml-paradigms",
+        "p-ml-tasks",
+        "p-ml-splits",
+        "p-ml-generalization",
+        "p-ml-metrics"
+      ]
+    },
+    {
+      "file": "prospective-03-genai.md",
+      "keys": [
+        "p-genai",
+        "p-transformer",
+        "p-llm",
+        "p-tokens",
+        "p-embeddings",
+        "p-rag",
+        "p-finetuning",
+        "p-prompts",
+        "p-agents"
+      ]
+    },
+    {
+      "file": "prospective-04-security.md",
+      "keys": [
+        "p-ai-ens",
+        "p-ai-risk",
+        "p-ai-hallucination",
+        "p-ai-injection",
+        "p-ai-agency",
+        "p-ai-act",
+        "p-ai-oversight",
+        "p-ai-privacy"
+      ]
+    },
+    {
+      "file": "prospective-05-mlops.md",
+      "keys": [
+        "kb-python-tensorflow",
+        "p-pytorch",
+        "p-sklearn",
+        "p-ml-training",
+        "p-mlops",
+        "p-ml-drift",
+        "p-ml-monitoring"
+      ]
+    },
+    {
+      "file": "prospective-06-bi.md",
+      "keys": [
+        "p-bi",
+        "p-oltp-olap",
+        "kb-sql-transactions",
+        "p-olap-storage",
+        "p-etl-elt",
+        "p-data-warehouse",
+        "p-data-mart-lake",
+        "p-dimensional",
+        "p-star-snowflake",
+        "kb-kimball-outrigger",
+        "p-fact-types",
+        "p-scd",
+        "p-olap-cube",
+        "p-kpi-dashboard",
+        "p-powerbi"
+      ]
+    },
+    {
+      "file": "prospective-07-program-diff.md",
+      "keys": [
+        "p-cloud-characteristics",
+        "p-cloud-service",
+        "p-cloud-deployment",
+        "p-dev-methods",
+        "p-scrum",
+        "p-ci",
+        "p-ccn-series800",
+        "p-ccn-updates"
+      ]
+    }
+  ],
+  "counts": {
+    "candidate": 49,
+    "reuse": 3
+  },
+  "duplicateKeys": [],
+  "gatesPending": [
+    "global semantic deduplication",
+    "resolve canonical IDs",
+    "verify all source sections and legal versions",
+    "official GSI keys",
+    "tribunal and FOCYL evidence",
+    "INAP cloud and CI training",
+    "expand CCN catalogue",
+    "validate Spanish AI adaptation"
+  ],
+  "frequencyPolicy": "Do not change TAI historical counts",
+  "production": false
+}
