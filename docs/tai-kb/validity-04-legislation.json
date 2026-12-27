@@ -1,0 +1,346 @@
+{
+  "status": "partial-provision-level-review",
+  "program": "BOE-A-2026-24839",
+  "base": "2d1058007747a5c2f2fcdf24db5f8318bf8bbbe7",
+  "date": "2026-12-27",
+  "decisions": [
+    {
+      "key": "kb-ley6-2020-art4",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046",
+      "note": "Art4 qualified certificate maximum five years; art8 pseudonym identity verification and disclosure to competent authorities.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:12",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-ley39-2015-art11",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "note": "Five mandatory signature acts; original and consolidated excerpt match.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:10",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-dnie-certificados-vigencia",
+      "state": "updated",
+      "source": "https://www.boe.es/eli/es/rd/2025/04/01/255",
+      "note": "Art7 2/5/10/>10 years by age <5/5–29/30–69/70+, certificates two years; RD1553/2005 repealed. Exact historical answer pending.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-eidas-anexo3",
+      "state": "version-review",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32024R1183",
+      "note": "Annex I and III letter i amended; annex IV exact comparison pending. No automatic frequency transfer.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "origin": "direct"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "option": "b",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-ley6-2020-art8",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046",
+      "note": "Art4 qualified certificate maximum five years; art8 pseudonym identity verification and disclosure to competent authorities.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "origin": "direct"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "option": "a",
+          "origin": "alternative"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "option": "b",
+          "origin": "alternative"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "option": "c",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-eni-da1",
+      "state": "updated",
+      "source": "https://www.boe.es/eli/es/rd/2010/01/08/4",
+      "note": "DA1 modified 2021 and paragraph 2 in 2024; exact proposition pending.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+          "origin": "direct"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+          "option": "b",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-ens-compromiso",
+      "state": "current-provision",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "note": "Art13 all members committed; service owner requirements, security owner decisions/supervision/reporting. RD3/2010 repealed.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "origin": "direct"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "option": "c",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-ens-art13",
+      "state": "current-provision",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "note": "Art13 all members committed; service owner requirements, security owner decisions/supervision/reporting. RD3/2010 repealed.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "origin": "direct"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "option": "a",
+          "origin": "direct"
+        }
+      ]
+    },
+    {
+      "key": "kb-eidas-anexo4",
+      "state": "version-review",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32024R1183",
+      "note": "Annex I and III letter i amended; annex IV exact comparison pending. No automatic frequency transfer.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "option": "a",
+          "origin": "alternative"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "option": "c",
+          "origin": "alternative"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "option": "d",
+          "origin": "alternative"
+        }
+      ]
+    },
+    {
+      "key": "kb-eidas-anexo1",
+      "state": "version-review",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=celex%3A32024R1183",
+      "note": "Annex I and III letter i amended; annex IV exact comparison pending. No automatic frequency transfer.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "option": "d",
+          "origin": "alternative"
+        }
+      ]
+    },
+    {
+      "key": "kb-ens-responsable-servicio",
+      "state": "current-provision",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "note": "Art13 all members committed; service owner requirements, security owner decisions/supervision/reporting. RD3/2010 repealed.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "option": "b",
+          "origin": "alternative"
+        }
+      ]
+    },
+    {
+      "key": "kb-ens-responsable-seguridad",
+      "state": "current-provision",
+      "source": "https://www.boe.es/eli/es/rd/2022/05/03/311",
+      "note": "Art13 all members committed; service owner requirements, security owner decisions/supervision/reporting. RD3/2010 repealed.",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "option": "d",
+          "origin": "alternative"
+        }
+      ]
+    }
+  ],
+  "pendingByNorm": {
+    "ce": [
+      "kb-ce-art64",
+      "kb-ce-art55",
+      "kb-ce-art68",
+      "kb-ce-art78",
+      "kb-ce-art54",
+      "kb-ce-art33",
+      "kb-ce-art62",
+      "kb-ce-art71",
+      "kb-ce-art77",
+      "kb-ce-art159",
+      "kb-ce-art113",
+      "kb-ce-art57",
+      "kb-ce-art9",
+      "kb-ce-art66",
+      "kb-ce-art99",
+      "kb-ce-art78-p2",
+      "kb-ce-art78-p3",
+      "kb-ce-art93",
+      "kb-ce-art94",
+      "kb-ce-art86",
+      "kb-ce-art123",
+      "kb-ce-tribunal-constitucional"
+    ],
+    "gobierno": [
+      "kb-gobierno-art18",
+      "kb-gobierno-abierto-iv",
+      "kb-gobierno-art21",
+      "kb-gobierno-art21-p5a",
+      "kb-gobierno-art21-p5b",
+      "kb-gobierno-art21-p4a"
+    ],
+    "transparencia": [
+      "kb-transparencia-art24",
+      "kb-transparencia-art36"
+    ],
+    "ley53": [
+      "kb-ley53-1984-art18"
+    ],
+    "ley39": [
+      "kb-ley39-2006-art30",
+      "kb-ley39-2015-art44"
+    ],
+    "lo3": [
+      "kb-lo3-2007-art49",
+      "kb-lo3-2018-art34",
+      "kb-lo3-1981-art3",
+      "kb-lo3-2018-art96",
+      "kb-lo3-2018-art79"
+    ],
+    "ens": [
+      "kb-ens-criptografia",
+      "kb-ens-ciberincidente",
+      "kb-ens-ciberataque",
+      "kb-ens-categoria"
+    ],
+    "nti": [
+      "kb-nti-intermediacion",
+      "kb-nti-reutilizacion-activos",
+      "kb-nti-direccionamiento",
+      "kb-nti-repositorios-confianza"
+    ],
+    "technical-or-other": [
+      "kb-ccn-elena",
+      "kb-circab",
+      "kb-lightning",
+      "kb-macos-versions",
+      "kb-sql-server-ml",
+      "kb-wsil",
+      "kb-cmip",
+      "kb-ccn-ada",
+      "kb-pptp",
+      "kb-object-db-matisse",
+      "kb-ccn-lucia",
+      "kb-ccn-emma",
+      "kb-espana-digital-cuantica"
+    ],
+    "rd1112": [
+      "kb-rd1112-art3",
+      "kb-rd1112-art12"
+    ],
+    "ley50": [
+      "kb-ley50-1997-identidad"
+    ],
+    "ley19": [
+      "kb-ley19-2013-art17"
+    ],
+    "ley56": [
+      "kb-ley56-2007-art1"
+    ],
+    "rgpd": [
+      "kb-rgpd-art5-minimizacion"
+    ],
+    "rd203": [
+      "kb-rd203-2021-sede-contenido",
+      "kb-rd203-2021-art2"
+    ],
+    "eidas": [
+      "kb-eidas-nodo-saml"
+    ],
+    "lo": [
+      "kb-loop-termination"
+    ],
+    "trebep": [
+      "kb-trebep-art78"
+    ],
+    "lo1": [
+      "kb-lo1-2004-art4",
+      "kb-lo1-2004-art4-infantil",
+      "kb-lo1-2004-art4-primaria",
+      "kb-lo1-2004-art4-eso-bachillerato"
+    ],
+    "discapacidad": [
+      "kb-discapacidad-art4"
+    ],
+    "ley4": [
+      "kb-ley4-2023-art79",
+      "kb-ley4-2023-art79-4a",
+      "kb-ley4-2023-art79-4e",
+      "kb-ley4-2023-art79-4i"
+    ],
+    "ley40": [
+      "kb-ley40-art26"
+    ]
+  },
+  "additionalEvidence": [
+    {
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+      "note": "Consolidated 2025-04-02; arts27.1/28.1 modified by RD255/2025; art37 registry current. Exact art2 and sede questions pending."
+    }
+  ],
+  "limitations": "No original question wording verified; no active frequency certified; only 92 uncertain keys screened here, prior 3 candidates separately handled. No production changes."
+}
