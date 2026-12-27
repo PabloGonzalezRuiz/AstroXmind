@@ -1,0 +1,258 @@
+{
+  "status": "draft-route-group-level-not-importable",
+  "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+  "verified": "2026-12-27",
+  "annex": "V.3 lines 1076–1133",
+  "files": [
+    {
+      "path": "docs/tai-kb/retrospective-cover-01-ebep.md",
+      "sha": "e58ac04807063d9507106c732f97a4c0b1a40620"
+    },
+    {
+      "path": "docs/tai-kb/retrospective-cover-02-lgtbi.md",
+      "sha": "be7aab69e0acf13f6a4112689a49b037269dd2a4"
+    },
+    {
+      "path": "docs/tai-kb/retrospective-cover-03-digital.md",
+      "sha": "9643ef3a299c691f53c842f648a715a36010e120"
+    },
+    {
+      "path": "docs/tai-kb/retrospective-cover-04-interfaces.md",
+      "sha": "a62e21cf4c9ced571d4b041fb75f086517228486"
+    },
+    {
+      "path": "docs/tai-kb/retrospective-cover-05-modeling.md",
+      "sha": "60fb2216e876b9f43686a172e6aca4a789890f9c"
+    }
+  ],
+  "route": [
+    {
+      "key": "r-ebep-rights",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ebep-career",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ebep-duties",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "kb-trebep-art78",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ebep-status",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ebep-discipline",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ebep-incompatibility",
+      "epigraph": "I.4",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-lgtbi-strategy",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-employment",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-training",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-forms",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-protection",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-proof",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-sanction-procedure",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-company",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "r-lgtbi-education",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "kb-ley4-2023-art79",
+      "epigraph": "I.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2024
+    },
+    {
+      "key": "kb-derechos-digitales",
+      "epigraph": "I.7",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "kb-lo3-2018-art79",
+      "epigraph": "I.7",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "kb-lo3-2018-art96",
+      "epigraph": "I.7",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ui-gui",
+      "epigraph": "III.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    },
+    {
+      "key": "r-ui-patterns",
+      "epigraph": "III.5",
+      "state": "current-scope",
+      "weight": "eligible-after-unit-version-review",
+      "noveltyYear": 2023
+    }
+  ],
+  "support": [
+    {
+      "key": "r-ui-wcag",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-aria",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-evaluation",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-usability",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-legal",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-wcag-metrics",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-hci",
+      "epigraph": "III.8",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    },
+    {
+      "key": "r-ui-responsive",
+      "epigraph": "III.7",
+      "state": "current",
+      "route": "general-support-not-explicit-novelty"
+    }
+  ],
+  "hold": [
+    {
+      "topic": "DFD and flowcharts",
+      "epigraph": "III.1/III.2",
+      "state": "uncertain",
+      "activeWeight": null
+    },
+    {
+      "topic": "CASE",
+      "epigraph": "III.9",
+      "state": "uncertain",
+      "activeWeight": null
+    }
+  ],
+  "rules": {
+    "deprecated": 0,
+    "out-of-syllabus": 0,
+    "uncertain": null,
+    "history": "preserve",
+    "dedup": "unique group keys; nested article refs are not separate route entries until canonical resolution; no claim of global semantic dedup"
+  },
+  "modeling": "III.1 current baseline, not novelty",
+  "year2025": "no substantive addition in prior comparison",
+  "production": false
+}
