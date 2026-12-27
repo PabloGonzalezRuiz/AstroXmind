@@ -1,0 +1,581 @@
+{
+  "status": "partial-article-review",
+  "program": "BOE-A-2026-24839",
+  "date": "2026-12-27",
+  "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+  "reforms": [
+    {
+      "article": 49,
+      "date": "2024-02-17",
+      "source": "BOE-A-2024-3099",
+      "note": "Disability rights and inclusion, accessible environments"
+    },
+    {
+      "article": 69,
+      "paragraph": 3,
+      "date": "2026-05-20",
+      "source": "BOE-A-2026-10881",
+      "note": "Separate Ibiza and Formentera constituencies; effectiveness deferred until first Senate elections called after entry into force"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "kb-ce-art64",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 64,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:1",
+          "unit": "kb-ce-art64",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art55",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 55,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55",
+      "articleTextReviewed": true,
+      "note": "Suspensión excepcional e individual en condiciones constitucionales",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:2",
+          "unit": "kb-ce-art55",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art68",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 68,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68",
+      "articleTextReviewed": true,
+      "note": "Congreso 300–400, mandato cuatro años, elecciones 30–60 días, convocatoria 25 días",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:3",
+          "unit": "kb-ce-art68",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art78",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 78,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "articleTextReviewed": true,
+      "note": "Diputación Permanente mínimo 21, presidencia cámara, funciones y continuidad",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:5",
+          "unit": "kb-ce-art78",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78",
+          "option": "a",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78",
+          "option": "c",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art54",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 54,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+      "articleTextReviewed": true,
+      "note": "Defensor del Pueblo alto comisionado Cortes",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:19",
+          "unit": "kb-ce-art54",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:2",
+          "unit": "kb-ce-art54",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art54",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art33",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 33,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art33",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art62",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 62,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art62",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art71",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 71,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71",
+      "articleTextReviewed": true,
+      "note": "Inviolabilidad, inmunidad, flagrante delito, autorización cámara, Sala Penal TS",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:5",
+          "unit": "kb-ce-art71",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art77",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 77,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a77",
+      "articleTextReviewed": true,
+      "note": "Peticiones escritas, no manifestaciones directas, explicación Gobierno",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:6",
+          "unit": "kb-ce-art77",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art159",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 159,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:7",
+          "unit": "kb-ce-art159",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art113",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 113,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:9",
+          "unit": "kb-ce-art113",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art57",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 57,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art57",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art57",
+          "option": "a",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art57",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art57",
+          "option": "c",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "unit": "kb-ce-art57",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art9",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 9,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "unit": "kb-ce-art9",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "unit": "kb-ce-art9",
+          "option": "a",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "unit": "kb-ce-art9",
+          "option": "c",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "unit": "kb-ce-art9",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art66",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 66,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art66",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art66",
+          "option": "a",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art99",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 99,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "unit": "kb-ce-art99",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art99",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "unit": "kb-ce-art99",
+          "option": "a",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "unit": "kb-ce-art99",
+          "option": "b",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art78-p2",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 78,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "articleTextReviewed": true,
+      "note": "Diputación Permanente mínimo 21, presidencia cámara, funciones y continuidad",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78-p2",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78-p2",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art78-p3",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 78,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78",
+      "articleTextReviewed": true,
+      "note": "Diputación Permanente mínimo 21, presidencia cámara, funciones y continuidad",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "unit": "kb-ce-art78-p3",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art93",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 93,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art93",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art94",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 94,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art94",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art86",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 86,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art86",
+          "option": "c",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    },
+    {
+      "key": "kb-ce-art123",
+      "state": "unchanged-by-2024-2026-reforms",
+      "article": 123,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123",
+      "articleTextReviewed": false,
+      "note": "Not among articles 49 and 69 amended in 2024/2026; individual text not checked",
+      "activeWeight": null,
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "unit": "kb-ce-art123",
+          "option": "d",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ]
+    }
+  ],
+  "limitations": "No original question text reviewed; generic constitutional court unit and other legislation pending; no active weights changed. Reform impact screening not full article certification.",
+  "production": false
+}
