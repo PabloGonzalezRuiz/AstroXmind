@@ -1,0 +1,161 @@
+{
+  "status": "partial-bank-screen-not-official-recertification",
+  "date": "2026-12-27",
+  "data": [
+    {
+      "y": 2023,
+      "sha": "d7df4ff2305a55180dc405f2abcb55b9a0e9bf3b",
+      "total": 135,
+      "ordinary": 120,
+      "reserve": 15,
+      "hits": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:8",
+          "unit": "kb-ley53-1984-art18",
+          "note": "Inscripción en registros de personal correspondientes; requisito para acreditar haberes del segundo puesto público.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:14",
+          "unit": "kb-lo3-2018-art34",
+          "note": "Comunicar designación, nombramiento y cese DPD en diez días, art.34.3.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:20",
+          "unit": "kb-wcag",
+          "note": "WCAG pautas W3C para accesibilidad web; distinguir versión exigible legalmente de última recomendación.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:30",
+          "unit": "kb-pdf-standards",
+          "note": "PDF/A archivo, PDF/UA accesibilidad, PDF/E ingeniería, PDF/X impresión; PDF/I no corresponde.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:49",
+          "unit": "kb-dotnet-poco",
+          "note": "POCO Plain Old CLR Object: no exige dependencia de framework; puede tener métodos, eventos, interfaces y herencia. Respuesta D cuestionable; A y C también restrictivas.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:57",
+          "unit": "kb-wcag",
+          "note": "WCAG: perceptible, operable, comprensible y robusto; operable exige poder usar interfaz y navegación.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:58",
+          "unit": "kb-testing-types",
+          "note": "Integración comprueba interacción e interfaces entre componentes; reutilizar unidad 2024; literal Métrica pendiente.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:supuesto i:0:2",
+          "unit": "kb-java-visibility",
+          "note": "public permite acceso directo si clase y módulo accesibles; preferir encapsulación.",
+          "reserve": false,
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2023-2023Libre1:supuesto i:0:10",
+          "unit": "kb-rd1112-art3",
+          "note": "RD 1112/2018 regula accesibilidad web y móvil sector público; art.5 requisitos; no limitar al art.3.",
+          "reserve": false,
+          "status": "provisional"
+        }
+      ]
+    },
+    {
+      "y": 2024,
+      "sha": "d725d7ad448f281d29b09f089c846f700072b8be",
+      "total": 135,
+      "ordinary": 120,
+      "reserve": 15,
+      "hits": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:21",
+          "B": "Libre-2024-2024Libre1Mod2:primera parte:0:22",
+          "unit": "kb-ssd",
+          "note": "M.2 es formato físico y conector; admite distintas interfaces, entre ellas SATA y PCIe/NVMe. No confundir formato y protocolo.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:54",
+          "B": "Libre-2024-2024Libre1Mod2:primera parte:0:53",
+          "unit": "kb-testing-types",
+          "note": "Métrica v3: pruebas de integración verifican interacción entre componentes y subsistemas mediante interfaces internas y externas; distinguir unitarias y sistema.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:17",
+          "B": "Libre-2024-2024Libre1Mod2:primera parte:0:18",
+          "unit": "kb-rd203-2021-sede-contenido",
+          "note": "Normativa reguladora del registro accesible desde sede; verificar art.11 y vigencia.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:50",
+          "B": "Libre-2024-2024Libre1Mod2:primera parte:0:52",
+          "unit": "kb-rd1112-art12",
+          "note": "RD 1112/2018: solicitudes de información accesible y quejas, respuesta en veinte días hábiles según examen; artículo y vigencia pendientes de cotejo BOE.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:52",
+          "B": "Libre-2024-2024Libre1Mod2:primera parte:0:50",
+          "unit": "kb-atag",
+          "note": "ATAG del W3C: accesibilidad de herramientas de autor y apoyo a creación de contenido accesible. Distinguir WCAG, UAAG y WAI-ARIA.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:supuesto i:0:5",
+          "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:16",
+          "unit": "kb-accessibility-testing",
+          "note": "QualWeb automatiza comprobaciones de accesibilidad; no sustituye evaluación humana.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:supuesto i:1:2",
+          "B": "Libre-2024-2024Libre1Mod2:supuesto i:1:2",
+          "unit": "kb-aria-live",
+          "note": "aria-live anuncia cambios dinámicos; polite o assertive según urgencia.",
+          "reserve": true,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:5",
+          "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:16",
+          "unit": "kb-network-gateway",
+          "note": "Pasarela interconecta redes heterogéneas; adaptación concreta depende de interfaces y protocolos.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:8",
+          "B": "Libre-2024-2024Libre1Mod2:supuesto ii:0:13",
+          "unit": "kb-security-dimensions",
+          "note": "Corrupción afecta integridad; inaccesibilidad afecta disponibilidad.",
+          "reserve": false,
+          "status": "definitive-in-bank"
+        }
+      ]
+    }
+  ],
+  "method": "unit and note regex screening; A/B relations counted once; false positives require semantic review; no first appearance claim or predictive rate until full official corpus and dated pre-exam evidence checked",
+  "production": false
+}
