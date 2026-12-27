@@ -1,0 +1,916 @@
+{
+  "status": "partial-editorial-review",
+  "sourceSha": "9d4e120701ea04556eecbc8423bcae08f50bf32b",
+  "library": {
+    "bank": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "zip": "libfile_13671ee8d6fc819187272f0fbabbd4a6"
+  },
+  "templates": [
+    "2024Libre1Mod1Respuestas.pdf",
+    "2024Libre1Mod2Respuestas.pdf"
+  ],
+  "questions": [
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:3",
+      "answer": "b",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art33",
+      "canonicalId": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+      "scope": "1",
+      "note": "Propiedad privada y herencia: sección segunda, no derechos de arts. 15–29. Distractores: 28.1,20.1.b,19.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Sindicación art28",
+          "unit": "kb-ce-art28",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Propiedad art33 fuera sección primera",
+          "unit": "kb-ce-art33",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Creación art20",
+          "unit": "kb-ce-art20",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Residencia art19",
+          "unit": "kb-ce-art19",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:2",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:2",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art54",
+      "canonicalId": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+      "scope": null,
+      "note": "Ley orgánica regula Defensor del Pueblo; art. 53 distingue reserva de ley y garantías.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Art53 vincula poderes públicos",
+          "unit": "kb-ce-art53",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Reserva de ley; orgánica para desarrollo derechos fundamentales art81",
+          "unit": "kb-ce-art81",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Defensor LO art54",
+          "unit": "kb-ce-art54",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Art53.3 práctica judicial, no judicialización positiva",
+          "unit": "kb-ce-art53",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:1",
+      "answer": "a",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art62",
+      "canonicalId": "Constitucion1978.TituloII.Articulo062",
+      "scope": "c",
+      "note": "Art. 62.c no incluye autorización previa de Cortes en su literal; art. 92.2 sí exige autorización previa del Congreso para referéndum consultivo.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Art62.c referéndum; autorización Congreso art92.2",
+          "unit": "kb-ce-art92",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Art62.b",
+          "unit": "kb-ce-art62",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Art62.d",
+          "unit": "kb-ce-art62",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Art62.e",
+          "unit": "kb-ce-art62",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:4",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:7",
+      "answer": "d",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-lo3-1981-art3",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Español mayor de edad en pleno disfrute de derechos civiles y políticos.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "No exige magistratura",
+          "unit": "kb-lo3-1981-art3",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "No exige ser senador",
+          "unit": "kb-lo3-1981-art3",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Exige nacionalidad edad y derechos políticos también",
+          "unit": "kb-lo3-1981-art3",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "LO3/1981 art3",
+          "unit": "kb-lo3-1981-art3",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:5",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:6",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art71",
+      "canonicalId": "Constitucion1978.TituloIII.CapituloI.Articulo071",
+      "scope": "3",
+      "note": "Sala de lo Penal del Tribunal Supremo.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "TC no tiene sala penal",
+          "unit": "kb-ce-art71",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Contencioso no competente",
+          "unit": "kb-ce-art71",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Sala Penal TS art71.3",
+          "unit": "kb-ce-art71",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Civil no competente",
+          "unit": "kb-ce-art71",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:6",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:5",
+      "answer": "a",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art77",
+      "canonicalId": "Constitucion1978.TituloIII.CapituloI.Articulo077",
+      "scope": "1",
+      "note": "Peticiones individuales y colectivas por escrito; prohibida presentación directa por manifestaciones ciudadanas.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Art77 petición escrita",
+          "unit": "kb-ce-art77",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Art75.3 excluye presupuestos",
+          "unit": "kb-ce-art75",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Art73.2 mayoría absoluta",
+          "unit": "kb-ce-art73",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Art76 conclusiones no vinculantes",
+          "unit": "kb-ce-art76",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:7",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:4",
+      "answer": "a",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art159",
+      "canonicalId": "Constitucion1978.TituloIX.Articulo159",
+      "scope": "3",
+      "note": "Mandato nueve años, renovación por terceras partes cada tres.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "9 años tercios cada 3",
+          "unit": "kb-ce-art159",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Periodicidad errónea",
+          "unit": "kb-ce-art159",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Mandato erróneo",
+          "unit": "kb-ce-art159",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Ambos erróneos",
+          "unit": "kb-ce-art159",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:8",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:11",
+      "answer": "a",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ley50-1997-identidad",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Ley 50/1997 de 27 de noviembre, del Gobierno; identificación normativa, no duplicar art.21.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Ley50/1997",
+          "unit": "kb-ley50-1997-identidad",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Fecha y número erróneos",
+          "unit": "kb-ley50-1997-identidad",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Fecha y número erróneos",
+          "unit": "kb-ley50-1997-identidad",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Fecha y número erróneos",
+          "unit": "kb-ley50-1997-identidad",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:9",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:10",
+      "answer": "d",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ce-art113",
+      "canonicalId": "Constitucion1978.TituloV.Articulo113",
+      "scope": "1",
+      "note": "Responsabilidad política mediante moción de censura por mayoría absoluta.",
+      "action": "reuse-document",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": "pending-anchor-audit",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Responsabilidad política no jurídica",
+          "unit": "kb-ce-art113",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Mayoría absoluta no simple",
+          "unit": "kb-ce-art113",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No responsabilidad civil",
+          "unit": "kb-ce-art113",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Art113 responsabilidad política mayoría absoluta",
+          "unit": "kb-ce-art113",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:10",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:9",
+      "answer": "a",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ley39-2015-art11",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Firma obligatoria para solicitudes, declaraciones responsables/comunicaciones, recursos, desistimiento y renuncia; no mera consulta de tramitación.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Consultar estado no exige firma art11.2",
+          "unit": "kb-ley39-2015-art11",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Desistir sí",
+          "unit": "kb-ley39-2015-art11",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Declaraciones y comunicaciones sí",
+          "unit": "kb-ley39-2015-art11",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Solicitudes sí",
+          "unit": "kb-ley39-2015-art11",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:11",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:8",
+      "answer": "d",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-clave-firma-centralizada",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Resolución 14-12-2015: acceso a firma con certificados centralizados; vigencia y cambios posteriores pendientes.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Alcance de usuarios: revisar literal resolución",
+          "unit": "kb-clave-firma-centralizada",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Niveles de registro: revisar versión",
+          "unit": "kb-clave-firma-centralizada",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Modalidades: revisar versión",
+          "unit": "kb-clave-firma-centralizada",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Firma centralizada según resolución 2015",
+          "unit": "kb-clave-firma-centralizada",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:12",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:12",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ley19-2013-art17",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Solicitud al titular del órgano o entidad que posee información; motivación no obligatoria, contacto preferentemente electrónico.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Lenguas cooficiales art17.4",
+          "unit": "kb-ley19-2013-art17",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Contacto preferentemente electrónico",
+          "unit": "kb-ley19-2013-art17",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Órgano poseedor",
+          "unit": "kb-ley19-2013-art17",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Motivación no obligatoria",
+          "unit": "kb-ley19-2013-art17",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:14",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-dnie-certificados-vigencia",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Máximo cinco años según respuesta histórica; verificar norma y vigencia actual.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Plazo histórico incorrecto",
+          "unit": "kb-dnie-certificados-vigencia",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Plazo histórico incorrecto",
+          "unit": "kb-dnie-certificados-vigencia",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Cinco años según plantilla histórica; revisar RD255/2025 y Ley6/2020",
+          "unit": "kb-dnie-certificados-vigencia",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Plazo histórico incorrecto",
+          "unit": "kb-dnie-certificados-vigencia",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:14",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:13",
+      "answer": "b",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ley56-2007-art1",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Formatos estructurados permiten visualizar y emitir en lenguas oficiales existentes; comprobar vigencia.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Inglés añadido",
+          "unit": "kb-ley56-2007-art1",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Lenguas oficiales",
+          "unit": "kb-ley56-2007-art1",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Art1 sí regula factura",
+          "unit": "kb-ley56-2007-art1",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No se limita a contratación",
+          "unit": "kb-ley56-2007-art1",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:15",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-rgpd-art5-minimizacion",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Datos adecuados, pertinentes y limitados a lo necesario: art.5.1.c.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Finalidad art5.1.b",
+          "unit": "kb-rgpd-art5-finalidad",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Exactitud art5.1.d",
+          "unit": "kb-rgpd-art5-exactitud",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Minimización art5.1.c",
+          "unit": "kb-rgpd-art5-minimizacion",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No denominación del principio",
+          "unit": "kb-rgpd-art5-minimizacion",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:16",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:16",
+      "answer": "b",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-ley39-2015-art44",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Notificación infructuosa por anuncio BOE; distractores: diez días art.40.2, preferencia electrónica art.41, mayor de catorce años art.42.2.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Art40.2 diez días",
+          "unit": "kb-ley39-2015-art40",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Art44 anuncio BOE",
+          "unit": "kb-ley39-2015-art44",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Art41 preferencia electrónica",
+          "unit": "kb-ley39-2015-art41",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Art42.2 mayor de 14 años",
+          "unit": "kb-ley39-2015-art42",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:17",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:18",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-rd203-2021-sede-contenido",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Normativa reguladora del registro accesible desde sede; verificar art.11 y vigencia.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Canales: contrastar art11",
+          "unit": "kb-rd203-2021-sede-contenido",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "PAG: contrastar art11",
+          "unit": "kb-rd203-2021-sede-contenido",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Normativa registro art11",
+          "unit": "kb-rd203-2021-sede-contenido",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "BOE: contrastar art11",
+          "unit": "kb-rd203-2021-sede-contenido",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:18",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:17",
+      "answer": "d",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-eidas-nodo-saml",
+      "canonicalId": null,
+      "scope": null,
+      "note": "Intercambio SAML 2.0 según examen; verificar documentación técnica vigente.",
+      "action": "create-candidate",
+      "ordinary": 1,
+      "reserve": false,
+      "fragmentStatus": null,
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "@firma no equivale integración Cl@ve",
+          "unit": "kb-eidas-nodo-saml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Reconocimiento electrónico no soporte físico por sí mismo",
+          "unit": "kb-eidas-nodo-saml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Marco UE no OCDE",
+          "unit": "kb-eidas-nodo-saml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "SAML 2.0",
+          "unit": "kb-eidas-nodo-saml",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:19",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:20",
+      "answer": "b",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-flynn",
+      "action": "new",
+      "note": "SISD: una instrucción y un flujo de datos; SIMD: una instrucción sobre múltiples datos; MISD: múltiples instrucciones sobre un flujo; MIMD: múltiples instrucciones y datos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Patrones diseño software",
+          "unit": "kb-design-patterns",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Flynn flujos instrucciones y datos SISD SIMD MISD MIMD",
+          "unit": "kb-flynn",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No taxonomía IA",
+          "unit": "kb-flynn",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No clasificación JDBC",
+          "unit": "kb-jdbc-driver-types",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:20",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:19",
+      "answer": "c",
+      "answerStatus": "definitive-local-template-A-and-B",
+      "unit": "kb-hexadecimal",
+      "action": "new",
+      "note": "Base 16: dígitos 0–9 y A–F. ACCEDA es válido; O, S y G no lo son.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "O no hexadecimal",
+          "unit": "kb-hexadecimal",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "S no hexadecimal",
+          "unit": "kb-hexadecimal",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "ACCEDA válido",
+          "unit": "kb-hexadecimal",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "G no hexadecimal",
+          "unit": "kb-hexadecimal",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "B answer letters checked by mapped number, B option text not independently compared",
+    "Legal current text not independently checked; all active weights pending",
+    "Candidate unit keys not canonical; spreadsheet provenance unverified"
+  ],
+  "production": false
+}
