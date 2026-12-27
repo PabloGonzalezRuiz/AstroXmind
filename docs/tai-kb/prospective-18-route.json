@@ -82,11 +82,26 @@
         "p-cloud-service",
         "p-cloud-deployment"
       ]
+    },
+    {
+      "topic": "II.2 videoconferencia",
+      "keys": [
+        "p-vc-equipment",
+        "p-vc-codecs",
+        "p-vc-sip-h323",
+        "p-vc-rtp-rtcp",
+        "p-vc-webrtc",
+        "p-vc-nat",
+        "p-vc-topology",
+        "p-vc-security",
+        "p-vc-qos",
+        "p-vc-reunete"
+      ]
     }
   ],
   "counts": {
-    "references": 52,
-    "candidates": 49,
+    "references": 62,
+    "candidates": 59,
     "reuse": 3
   },
   "canonicalIdsPending": true,
