@@ -1,0 +1,59 @@
+{
+  "status": "provisional-documentary-freeze-not-certified",
+  "date": "2026-12-27",
+  "directory": "docs/tai-kb",
+  "blobs": {
+    "prospective-01.md": "15ddcbd7012b0e971d4c55ea39e4abc1e792f6a7",
+    "prospective-importance.md": "9a9ca4b59dc1297ed6310d5cd13c446e6660308f",
+    "prospective-02-ml.md": "f39d514454cb8ec6563ca001e7a6c8a6b2be9088",
+    "prospective-03-genai.md": "1f604d188fa7b0bb253fde2983709f900829f91f",
+    "prospective-04-security.md": "8c6c407770a32e8fe95ee5acb76cfcffa5e0cee8",
+    "prospective-05-mlops.md": "9944d98bac0991041aa3dba84c23fd70494f1e51",
+    "prospective-06-bi.md": "37ecba994f478bf56c3271936085be57ed151563",
+    "prospective-07-program-diff.md": "6e9a6a0f968ca5c062220b51b5fbb14e4146161e",
+    "prospective-08-manifest.json": "e4e02785d068eb2108d413daa91dce9356c66aa0",
+    "prospective-10-cps.md": "382e35ef36946730f2eec0e063e9ca559f1e02a0",
+    "prospective-11-profiles.md": "4f77c243b7c6b024531ff48379b89f31167b0d38",
+    "prospective-12-profiles.md": "e73e41db07297b2d5f0d65ea7350c9d81ea05159",
+    "prospective-13-profiles.md": "21c93bc0a8f588f8f58cf757223c2ba3d16b72a8",
+    "prospective-14-profiles.md": "d6b98a802b6dedc497113daa03f0ef354c8c46a3",
+    "prospective-17-magerit.md": "2076d8ff3d8b0f0efd7f557786daf7b2bda101f2",
+    "prospective-18-audit.md": "0dd521715cb35bbeadf2ac38abd2d0bbf61b063f",
+    "prospective-18-route.json": "9aa771e7e6509db1e929000e5deeb39809d7462d",
+    "prospective-19-ai-act.md": "ca87744e4b936d2f27e690d7e5dc34c8086fd953",
+    "prospective-20-ai-act.md": "5e1d9d5d1185732ce27710995f33602eeea5d7cf",
+    "distractors-12.json": "9eb25090c92f967b6a98441755644659420c1224"
+  },
+  "counts": {
+    "references": 52,
+    "candidates": 49,
+    "reuse": 3
+  },
+  "routeCoverageVerified": true,
+  "stageCoverage": "01–20 inventory; 09,15,16 embedded; not full source audit",
+  "legal": {
+    "congress": "XV 121/000096",
+    "source": "https://www.congreso.es/es/proyectos-de-ley?_iniciativas_id=121%2F000096&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view",
+    "lastVisible": "2026-10-07 amendments deadline",
+    "status": "cached parliamentary record, no enactment certified",
+    "eurlex": "bot verification blocked access; outstanding articles not certified",
+    "followup": "check Congress, Senate and BOE before legal import; no automatic task created"
+  },
+  "pending": [
+    "global semantic deduplication",
+    "canonical IDs",
+    "source sections and legal versions",
+    "official GSI keys",
+    "CPS FOCYL INAP",
+    "CCN catalogue",
+    "AI Act outstanding articles",
+    "MAGERIT full annex and PILAR"
+  ],
+  "restart": {
+    "file": "distractors-12.json",
+    "coverage": "115/135; 105 ordinary and 10 reserve",
+    "next": "verify latest repository batch, then supuesto II 6–15 if still pending",
+    "preserve": "A/B dedup, reserve separate, provisional keys, literal options and answer status"
+  },
+  "production": false
+}
