@@ -148,6 +148,23 @@
       "newUnits": 0,
       "status": "official-institutional-evidence-partial-profile-screening",
       "date": "2026-12-27"
+    },
+    {
+      "stage": "15",
+      "keys": [
+        "p-dev-methods",
+        "p-scrum",
+        "p-ci"
+      ],
+      "newUnits": 0,
+      "status": "partial-source-verification",
+      "pending": [
+        "Jenkins Kanban testing primary sources",
+        "INAP FOCYL CPS",
+        "fourth screening batch",
+        "MAGERIT 4 diff"
+      ],
+      "date": "2026-12-27"
     }
   ]
 }
