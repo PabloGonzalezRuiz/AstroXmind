@@ -102,5 +102,22 @@
     "validate Spanish AI adaptation"
   ],
   "frequencyPolicy": "Do not change TAI historical counts",
-  "production": false
+  "production": false,
+  "extensions": [
+    {
+      "stage": "09",
+      "keys": [
+        "p-ccn-series800",
+        "p-ccn-updates"
+      ],
+      "crossReference": "p-ai-ens",
+      "status": "partial-source-verification",
+      "date": "2026-12-27",
+      "newUnits": 0,
+      "pending": [
+        "full catalogue and PDF editions",
+        "INAP FOCYL tribunal links"
+      ]
+    }
+  ]
 }
