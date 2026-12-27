@@ -1,0 +1,90 @@
+{
+  "status": "provisional-documentary-audit",
+  "program": "BOE-A-2026-24839",
+  "evidence": "persisted manual program comparison; direct current BOE recheck pending",
+  "refs": [
+    {
+      "p": "retrospective-cover-01-ebep.md",
+      "sha": "e58ac04807063d9507106c732f97a4c0b1a40620"
+    },
+    {
+      "p": "retrospective-cover-02-lgtbi.md",
+      "sha": "be7aab69e0acf13f6a4112689a49b037269dd2a4"
+    },
+    {
+      "p": "retrospective-cover-03-digital.md",
+      "sha": "9643ef3a299c691f53c842f648a715a36010e120"
+    },
+    {
+      "p": "retrospective-cover-04-interfaces.md",
+      "sha": "a62e21cf4c9ced571d4b041fb75f086517228486"
+    }
+  ],
+  "rows": [
+    {
+      "topic": "TREBEP e incompatibilidades",
+      "epigraph": "I.4",
+      "state": "current",
+      "reason": "explicit scope; individual legal versions pending",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "Igualdad LGTBI",
+      "epigraph": "I.5",
+      "state": "current",
+      "reason": "explicit scope; sectoral details secondary",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "Derechos digitales",
+      "epigraph": "I.7",
+      "state": "current",
+      "reason": "explicit scope",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "Java/Jakarta EE/.NET interfaces",
+      "epigraph": "III.5",
+      "state": "current",
+      "reason": "explicit parent; frameworks editorial",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "WCAG/ARIA/accesibilidad",
+      "epigraph": "III.7",
+      "state": "uncertain",
+      "reason": "exact current epigraph and scope need direct BOE check; retain historical",
+      "activeWeight": null
+    },
+    {
+      "topic": "DFD, flujogramas, CASE",
+      "epigraph": "III.1/III.9",
+      "state": "uncertain",
+      "reason": "removed explicit wording; possible semantic coverage; no active weight until reviewed",
+      "activeWeight": null
+    },
+    {
+      "topic": "Modelado conceptual lógico físico ER normalización",
+      "epigraph": "III.1",
+      "state": "current",
+      "reason": "retained subject, not new",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "AWT/Swing",
+      "epigraph": "III.5",
+      "state": "current",
+      "reason": "age alone not deprecation; Java desktop interface scope",
+      "activeWeight": "eligible-not-calculated"
+    },
+    {
+      "topic": "JavaFX/WPF/WinForms/MAUI/Faces",
+      "epigraph": "III.5",
+      "state": "current",
+      "reason": "candidate coverage under parent; not explicitly named",
+      "activeWeight": "eligible-not-calculated"
+    }
+  ],
+  "historicalPreserved": true,
+  "production": false
+}
