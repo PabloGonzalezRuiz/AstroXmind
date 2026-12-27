@@ -132,6 +132,22 @@
       "newUnits": 0,
       "status": "official-institutional-sources-personal-links-pending",
       "date": "2026-12-27"
+    },
+    {
+      "stage": "14",
+      "keys": [
+        "p-llm",
+        "p-genai"
+      ],
+      "crossReferences": [
+        "p-cloud-deployment",
+        "p-ml-training",
+        "p-ai-act",
+        "p-ai-ens"
+      ],
+      "newUnits": 0,
+      "status": "official-institutional-evidence-partial-profile-screening",
+      "date": "2026-12-27"
     }
   ]
 }
