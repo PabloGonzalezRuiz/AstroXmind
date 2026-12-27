@@ -1,0 +1,69 @@
+{
+  "status": "partial-current-text-review-not-differential-certified",
+  "program": "BOE-A-2026-24839",
+  "decisions": [
+    {
+      "key": "kb-ley39-2015-art44",
+      "state": "current-provision",
+      "source": "https://www.boe.es/eli/es/l/2015/10/01/39/con",
+      "note": "Art44 mandatory BOE announcement when unknown recipient/address or failed notification; other channels complementary. Current text retrieved; historical version not compared.",
+      "relations": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:16",
+          "unit": "kb-ley39-2015-art44",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ],
+      "activeWeight": null
+    },
+    {
+      "key": "kb-ley4-2023-art79",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366",
+      "note": "Article 79 distinguishes minor, serious and very serious infringements; paragraphs 1–4a retrieved, remaining letters not verified.",
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+          "unit": "kb-ley4-2023-art79",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+          "unit": "kb-ley4-2023-art79",
+          "option": "a",
+          "origin": "direct",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ],
+      "activeWeight": null
+    },
+    {
+      "key": "kb-ley4-2023-art79-4a",
+      "state": "current-provision",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366",
+      "note": "Discriminatory harassment not constituting criminal offence remains very serious.",
+      "relations": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+          "unit": "kb-ley4-2023-art79-4a",
+          "option": "b",
+          "origin": "alternative",
+          "state": "uncertain",
+          "reason": "legal version and exact proposition review",
+          "activeWeight": null
+        }
+      ],
+      "activeWeight": null
+    }
+  ],
+  "limitations": "Historical versions and original question wording not recovered. No new deprecated or active frequency decisions. Art79 letters e/i pending. Other norms pending.",
+  "production": false
+}
