@@ -40,3 +40,22 @@ II completo e IV completo, más I.2 (Cortes/TC/Defensor), I.8 (admin. electróni
 Prioridad técnica: IV.7 (14 preguntas prácticas), IV.3 e IV.4 (9 cada uno), IV.1 (6), IV.9 (4), IV.5 e IV.10 (3 cada uno); además II (nuevo práctico común) y SQL. Entrenar IPv4/CIDR, rutas, ARP/DHCP, comandos Linux/Windows, contenedores, AD, correo, backup y seguridad. Hacer práctica sin apuntes y simulacros con tiempo. No comprometerse con una modalidad hasta diagnóstico.
 
 Siguiente: TAI-KB-APROBADO-01, verificar primero las 145 claves candidatas (121 con encaje y 24 de revisión), plantillas, predicción de coste por nodo, generar minirrutas, ejercicios y diagnóstico comparativo; incluir II.6 y cambios vigentes. Mantener la validación del catálogo completo y el recorrido histórico separado. Sin Codex, API de pago ni cambios de producción.
+
+## Addendum obligatorio — novedades del programa vigente (27/12/2026)
+
+Requisito de Pablo: ningún itinerario estratégico de mínimos puede prescindir de las novedades explícitas del programa, aunque su frecuencia histórica sea cero. Contraste directo del anexo V de [BOE 2025](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26262) y [BOE 2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839). Se incorpora II.2 videoconferencia, que faltaba en prospective-07-program-diff.md.
+
+| Epígrafe | Contenido que debe quedar cubierto | Orden de prioridad |
+|---|---|---|
+| II.6 | Fundamentos, tecnologías y aplicaciones de inteligencia artificial; Uso responsable y riesgos de IA; Inteligencia de negocio y cuadros de mando; Sistemas OLTP y OLAP | Máxima |
+| I.7 | Reglamento europeo de inteligencia artificial y adaptación normativa española | Máxima |
+| IV.3 | Computación en la nube: IaaS, PaaS, SaaS; nube pública, privada e híbrida | Máxima |
+| I.8 | Guías CCN-STIC serie 800 | Alta |
+| III.9 | Metodologías de desarrollo clásicas y ágiles; Integración continua: herramientas y aplicaciones | Alta |
+| II.2 | Sistemas de videoconferencia | Alta |
+
+II.6: cubrir el epígrafe nuevo completo (IA y BI), no solo IA generativa. En los otros cinco basta exigir el contenido nuevo explícito; la parte anterior se selecciona según cobertura histórica, utilidad y coste. Los 19 epígrafes del núcleo anterior se conservan; I.7 y III.9 añaden sus novedades, por tanto la ruta toca 21 epígrafes, sin exigir necesariamente 21 temas completos. Las 145 claves históricas y las coberturas 42/18, 45/18, 45/20 permanecen como línea base, no se recalculan aquí; no son conteos de la ruta definitiva. No asignar frecuencia histórica ficticia ni asumir que la novedad garantiza preguntas.
+
+Reutilizar prospective-18-route.json, prospective-21-freeze.json, prospective-08-manifest.json y retrospective-05-videoconference.md. Los elementos hijos son propuestas editoriales, sujetos a validación, deduplicación, vigencia y ancla oficial; no todos son automáticamente exigencias literales del BOE. Verificar Reglamento IA y adaptación española a la fecha de estudio. Discriminar hipótesis del tribunal respecto a exigencias oficiales. Para IA técnica: fundamentos, aprendizaje automático y profundo, aplicaciones, IA generativa como candidata pertinente, riesgos, sesgos, privacidad, seguridad y supervisión; no sustituir el BI y OLTP/OLAP con ellos. Para videoconferencia: principios, conectividad, protocolos y seguridad según fuente y alcance, no memorizar catálogos arbitrarios de productos. Para nube, trabajar ejemplos prácticos de clasificación, responsabilidades y despliegue. Para metodologías e integración continua, conceptos y ejercicios breves.
+
+Gate de TAI-KB-APROBADO-01: tabla de cobertura novedad → unidad canónica → fuente vigente → estado → recorrido; bloquear la certificación de la ruta de mínimos si faltan partes, anclas o validación. Una unidad puede pertenecer simultáneamente a recorridos sin duplicar contenido. Mantener intactos el recorrido fundamental puramente histórico y los recorridos anuales. No alterar pesos históricos ni certificar las referencias prospectivas automáticamente. Validación del catálogo completo sigue siendo una línea independiente. Sin Codex, API de pago ni producción.

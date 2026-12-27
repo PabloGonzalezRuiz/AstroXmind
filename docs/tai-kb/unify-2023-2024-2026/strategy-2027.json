@@ -3018,8 +3018,268 @@
     "notes": [
       "145 primary keys across selected theory and practice II ordinary historical questions, 121 candidate-fit and 24 priority review, not certification",
       "New II.6 and current changes require new content, not covered by historical keys alone",
-      "DAW background: compare timed scores of I and II before choosing"
+      "DAW background: compare timed scores of I and II before choosing",
+      "26/27 Dec 2026: all six explicit new/expanded epigraph portions required in strategic minimum; I.7 and III.9 only their new content, not entire legacy epigraph by default. No new historical frequencies or certified unit counts."
+    ],
+    "mandatoryNoveltyEpigraphs": [
+      "II.6",
+      "I.7",
+      "IV.3",
+      "I.8",
+      "III.9",
+      "II.2"
+    ],
+    "epigraphsWithMandatoryAdditions": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3",
+      "I.7",
+      "III.9"
     ]
   },
-  "production": false
+  "production": false,
+  "noveltyPolicy": {
+    "date": "2026-12-27",
+    "status": "mandatory-coverage-constraint-editorial-not-certified",
+    "request": "Incluir sí o sí todas las novedades explícitas de la convocatoria vigente, especialmente IA, en cualquier itinerario de mínimos.",
+    "source": {
+      "prior": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26262",
+      "current": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "annex": "V",
+      "comparison": "Direct comparison; II.2 videoconference supplements earlier prospective-07-program-diff.md."
+    },
+    "mandatory": [
+      {
+        "epigraph": "II.6",
+        "scope": "complete-new-epigraph",
+        "priority": "maximum",
+        "parts": [
+          "Fundamentos, tecnologías y aplicaciones de inteligencia artificial",
+          "Uso responsable y riesgos de IA",
+          "Inteligencia de negocio y cuadros de mando",
+          "Sistemas OLTP y OLAP"
+        ],
+        "candidateGroups": [
+          "II.6 IA",
+          "II.6 BI"
+        ],
+        "application": "teoría y fundamento común de práctica; preguntas aplicadas sin atribuirles frecuencia futura",
+        "candidateReferences": [
+          "p-ml-paradigms",
+          "p-ml-tasks",
+          "p-ml-splits",
+          "p-ml-generalization",
+          "p-ml-metrics",
+          "p-genai",
+          "p-transformer",
+          "p-llm",
+          "p-tokens",
+          "p-embeddings",
+          "p-rag",
+          "p-finetuning",
+          "p-prompts",
+          "p-agents",
+          "kb-python-tensorflow",
+          "p-pytorch",
+          "p-sklearn",
+          "p-ml-training",
+          "p-mlops",
+          "p-ml-drift",
+          "p-ml-monitoring",
+          "p-bi",
+          "p-oltp-olap",
+          "kb-sql-transactions",
+          "p-olap-storage",
+          "p-etl-elt",
+          "p-data-warehouse",
+          "p-data-mart-lake",
+          "p-dimensional",
+          "p-star-snowflake",
+          "kb-kimball-outrigger",
+          "p-fact-types",
+          "p-scd",
+          "p-olap-cube",
+          "p-kpi-dashboard",
+          "p-powerbi"
+        ]
+      },
+      {
+        "epigraph": "I.7",
+        "scope": "new-explicit-part-only",
+        "priority": "maximum",
+        "parts": [
+          "Reglamento europeo de inteligencia artificial y adaptación normativa española"
+        ],
+        "candidateGroups": [
+          "I.7"
+        ],
+        "application": "teoría; verificar texto vigente y calendario de aplicación",
+        "candidateReferences": [
+          "p-ai-act",
+          "p-ai-oversight",
+          "p-ai-privacy"
+        ]
+      },
+      {
+        "epigraph": "IV.3",
+        "scope": "new-explicit-part-only",
+        "priority": "maximum",
+        "parts": [
+          "Computación en la nube: IaaS, PaaS, SaaS; nube pública, privada e híbrida"
+        ],
+        "candidateGroups": [
+          "IV.3"
+        ],
+        "application": "teoría y supuesto II",
+        "candidateReferences": [
+          "p-cloud-characteristics",
+          "p-cloud-service",
+          "p-cloud-deployment"
+        ]
+      },
+      {
+        "epigraph": "I.8",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Guías CCN-STIC serie 800"
+        ],
+        "candidateGroups": [
+          "I.8"
+        ],
+        "application": "teoría y seguridad aplicada",
+        "candidateReferences": [
+          "p-ccn-series800",
+          "p-ccn-updates",
+          "p-ai-ens",
+          "p-ai-risk",
+          "p-ai-hallucination",
+          "p-ai-injection",
+          "p-ai-agency"
+        ]
+      },
+      {
+        "epigraph": "III.9",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Metodologías de desarrollo clásicas y ágiles",
+          "Integración continua: herramientas y aplicaciones"
+        ],
+        "candidateGroups": [
+          "III.9"
+        ],
+        "application": "teoría; supuesto I cuando proceda",
+        "candidateReferences": [
+          "p-dev-methods",
+          "p-scrum",
+          "p-ci"
+        ]
+      },
+      {
+        "epigraph": "II.2",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Sistemas de videoconferencia"
+        ],
+        "candidateGroups": [
+          "II.2 videoconferencia"
+        ],
+        "application": "teoría y práctica común/conectividad cuando proceda",
+        "candidateReferences": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-webrtc",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-security",
+          "p-vc-qos",
+          "p-vc-reunete"
+        ]
+      }
+    ],
+    "baseHistoricalEpigraphs": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3"
+    ],
+    "additionalEpigraphs": [
+      "I.7",
+      "III.9"
+    ],
+    "epigraphsTouched": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3",
+      "I.7",
+      "III.9"
+    ],
+    "historicalMetricsUnchanged": true,
+    "prospectiveReferences": {
+      "route": "docs/tai-kb/prospective-18-route.json",
+      "freeze": "docs/tai-kb/prospective-21-freeze.json",
+      "videoconference": "docs/tai-kb/retrospective-05-videoconference.md",
+      "manifest": "docs/tai-kb/prospective-08-manifest.json",
+      "policy": "Review and reconcile by current BOE scope and canonical ID; do not make editorial child references individually mandatory without validation. Equal knowledge only once, multiple source/route links. Existing historical frequency retained, no invented occurrences. Count of final mandatory units pending."
+    },
+    "acceptance": [
+      "Every explicit new portion mapped to active/current source-backed learning units after validation; no omission due to zero frequency, high study cost or practical modality.",
+      "For II.6 cover full new topic, including BI/OLTP/OLAP, not only AI. For other five cover the new portion; prior historical selection remains independent.",
+      "Distinguish source-verified mandatory syllabus from inferred study depth/technologies and optional tribunal predictions.",
+      "Reject publication of a minimum route if any explicit novelty has uncovered scope, missing source, unresolved validity, or only an unvalidated candidate reference.",
+      "Maintain purely historical fundamental/year routes unchanged; add mandatory novelties only in strategic minimum and predicted routes.",
+      "Do not invent prospective historical weight or exam likelihood; validate historical candidates and prospective evidence separately."
+    ]
+  }
 }
