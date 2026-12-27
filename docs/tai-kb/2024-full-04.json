@@ -1,0 +1,992 @@
+{
+  "status": "editorial-reviewed-not-importable",
+  "sources": [
+    {
+      "p": "2024-full-01.json",
+      "sha": "9d4e120701ea04556eecbc8423bcae08f50bf32b"
+    },
+    {
+      "p": "distractors-close.json",
+      "sha": "376fa91d485d9e293c87d5d2ba8d9e44eb493ae5"
+    },
+    {
+      "p": "validity-10-manifest.json",
+      "sha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+    }
+  ],
+  "library": {
+    "bank": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "zip": "libfile_13671ee8d6fc819187272f0fbabbd4a6"
+  },
+  "questions": [
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:41",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:41",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-uml",
+      "action": "new",
+      "note": "UML modela estructura y comportamiento; diagramas de clases y componentes frente a secuencia, actividad y estados. Independiente de metodología y lenguaje.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "UML especifica y documenta",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Independiente de metodología",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Orientación a objetos",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Falso: incluye comportamiento",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:42",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:40",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-pattern-composite",
+      "action": "new",
+      "note": "Composite estructura objetos en árboles parte-todo con interfaz común para hojas y compuestos. Decorator añade responsabilidades dinámicamente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Estructural y árbol",
+          "unit": "kb-pattern-composite",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Composición recursiva",
+          "unit": "kb-pattern-composite",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Interfaz común",
+          "unit": "kb-pattern-composite",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Describe Decorator",
+          "unit": "kb-pattern-decorator",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:43",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:45",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-dotnet-maui",
+      "action": "new",
+      "note": ".NET MAUI permite aplicaciones nativas móviles y de escritorio multiplataforma con C# y XAML; no se limita a Android.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "C# XAML multiplataforma",
+          "unit": "kb-dotnet-maui",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "No Java",
+          "unit": "kb-dotnet-maui",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No pruebas",
+          "unit": "kb-dotnet-maui",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No solo Android",
+          "unit": "kb-dotnet-maui",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:44",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:44",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-aspnet-razor",
+      "action": "new",
+      "note": "Razor es sintaxis de plantillas que combina HTML y C# para vistas dinámicas; @ introduce expresiones o código C# desde marcado, no al revés como indica distractor.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Plantillas dinámicas",
+          "unit": "kb-aspnet-razor",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Sintaxis no lenguaje autónomo",
+          "unit": "kb-aspnet-razor",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Normalmente servidor",
+          "unit": "kb-aspnet-razor",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "@ transición HTML a C#",
+          "unit": "kb-aspnet-razor",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:45",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:43",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-jakarta-persistence",
+      "action": "new",
+      "note": "Jakarta Persistence mapea entidades a tablas y normalmente instancias a filas; JPQL consulta entidades, admite relaciones uno a muchos y requiere implementación proveedora.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Requiere implementación",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "JPQL no JPSQL",
+          "unit": "kb-jpa-jpql",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Entidad tabla típicamente",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "OneToMany existe",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:46",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:47",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-distributed-scalability",
+      "action": "new",
+      "note": "Escalabilidad horizontal añade máquinas; vertical aumenta recursos de una máquina. Distribución requiere comunicación y coordinación entre nodos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Transparencia oculta distribución",
+          "unit": "kb-distributed-scalability",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Concurrencia posible",
+          "unit": "kb-distributed-scalability",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Escalado horizontal",
+          "unit": "kb-distributed-scalability",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No exige redes independientes",
+          "unit": "kb-distributed-scalability",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:47",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:46",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-rest-stateless",
+      "action": "new",
+      "note": "REST exige peticiones autocontenidas sin conservar estado de sesión del cliente en servidor entre peticiones; no prohíbe persistir recursos. Relacionado con Spring REST, no misma unidad.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Sin estado de sesión cliente entre peticiones",
+          "unit": "kb-rest-stateless",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "URI no exclusivo SOA",
+          "unit": "kb-rest-stateless",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "REST abstracto no prescribe protocolo; opción imprecisa",
+          "unit": "kb-rest-stateless",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Orientado a recursos",
+          "unit": "kb-rest-stateless",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:48",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:49",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-html-structure",
+      "action": "expand",
+      "note": "XHTML 1.0 exige head explícito y sintaxis XML bien formada; HTML permite omitir ciertas etiquetas en condiciones definidas. Distinguir versiones.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "XHTML XML distingue mayúsculas",
+          "unit": "kb-html-structure",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "XML exige cierre",
+          "unit": "kb-html-structure",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "XML exige comillas",
+          "unit": "kb-html-structure",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "head requerido en XHTML clásico",
+          "unit": "kb-html-structure",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:49",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:48",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-html-mouse-events",
+      "action": "new",
+      "note": "mouseover se dispara al entrar puntero en elemento o descendiente y propaga; mouseout al salir; mousedown al pulsar; click tras activación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Clic",
+          "unit": "kb-html-mouse-events",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Entrada puntero",
+          "unit": "kb-html-mouse-events",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Pulsación",
+          "unit": "kb-html-mouse-events",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Salida puntero",
+          "unit": "kb-html-mouse-events",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:50",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:52",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-rd1112-art12",
+      "action": "new",
+      "note": "RD 1112/2018: solicitudes de información accesible y quejas, respuesta en veinte días hábiles según examen; artículo y vigencia pendientes de cotejo BOE.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "current-provision-AGE",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "No naturales",
+          "unit": "kb-rd1112-art12",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "20 hábiles AGE",
+          "unit": "kb-rd1112-art12",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "10 naturales no",
+          "unit": "kb-rd1112-art12",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "10 hábiles aclaraciones art12.4",
+          "unit": "kb-rd1112-art12",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:51",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:51",
+      "answer": null,
+      "answerStatus": "annulled-both-local-templates",
+      "unit": null,
+      "action": "annulled",
+      "note": "Diseño universal: conservar antecedente, sin frecuencia ni destino directo.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "annulled",
+      "activeWeight": 0,
+      "distractorStatus": "pending-original-options",
+      "answerB": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "No principio clásico",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Confunde WCAG",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "WCAG robustez",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Principio clásico bajo esfuerzo",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:52",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:50",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-atag",
+      "action": "new",
+      "note": "ATAG del W3C: accesibilidad de herramientas de autor y apoyo a creación de contenido accesible. Distinguir WCAG, UAAG y WAI-ARIA.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "WCAG",
+          "unit": "kb-wcag",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "WAI-ARIA",
+          "unit": "kb-wai-aria",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "UAAG",
+          "unit": "kb-uaag",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "ATAG herramientas autor",
+          "unit": "kb-atag",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:53",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:54",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-version-control-tools",
+      "action": "new",
+      "note": "GitHub y GitLab alojan repositorios y colaboración sobre Git; Apache Subversion es VCS centralizado. Selenium y Cucumber son herramientas de pruebas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Selenium pruebas",
+          "unit": "kb-testing-selenium",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "GitLab GitHub plataformas Git; SVN VCS",
+          "unit": "kb-version-control-tools",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Cucumber pruebas",
+          "unit": "kb-testing-cucumber",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Selenium Cucumber pruebas",
+          "unit": "kb-testing-cucumber",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:54",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:53",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-testing-types",
+      "action": "reuse",
+      "note": "Métrica v3: pruebas de integración verifican interacción entre componentes y subsistemas mediante interfaces internas y externas; distinguir unitarias y sistema.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Unidad aislada",
+          "unit": "kb-testing-unit",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Integración interfaces",
+          "unit": "kb-testing-integration",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Sistema completo",
+          "unit": "kb-testing-system",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Migración datos",
+          "unit": "kb-testing-migration",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:55",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:56",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-os-threads",
+      "action": "new",
+      "note": "Hilos: flujos de ejecución dentro de un proceso; comparten recursos y tienen pila y contexto propios.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Segmentación memoria",
+          "unit": "kb-memory-segmentation",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Paginación memoria",
+          "unit": "kb-memory-paging",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Precarga páginas",
+          "unit": "kb-memory-paging",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Hilos concurrencia",
+          "unit": "kb-os-threads",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:56",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:55",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-windows-sfc",
+      "action": "new",
+      "note": "sfc /scannow verifica archivos protegidos de Windows y repara los dañados cuando es posible.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "SFC verifica y repara archivos protegidos",
+          "unit": "kb-windows-sfc",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "BCDBoot entorno arranque",
+          "unit": "kb-windows-bcdboot",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "diskpart SAN",
+          "unit": "kb-windows-diskpart",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "SCW políticas",
+          "unit": "kb-windows-scw",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:57",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:59",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ethernet-jumbo",
+      "action": "new",
+      "note": "Carga útil típica de jumbo frame: 9000 bytes; tamaño configurable, no universal.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "No valor típico",
+          "unit": "kb-ethernet-jumbo",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "MTU Ethernet estándar",
+          "unit": "kb-ethernet-jumbo",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "9000 típico no universal",
+          "unit": "kb-ethernet-jumbo",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No valor universal",
+          "unit": "kb-ethernet-jumbo",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:58",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:58",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-arp",
+      "action": "new",
+      "note": "ARP resuelve IPv4 a dirección de enlace en la red local; IPv6 usa Neighbor Discovery.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "RARP inverso",
+          "unit": "kb-rarp",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "NAT traducción IP",
+          "unit": "kb-nat",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "ARP IPv4 a MAC",
+          "unit": "kb-arp",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "PAT traducción puertos",
+          "unit": "kb-pat",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:59",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:57",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-network-star",
+      "action": "new",
+      "note": "Topología estrella: nodos conectados a un dispositivo central.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Estrella",
+          "unit": "kb-network-star",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Anillo",
+          "unit": "kb-network-topology-ring",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Bus",
+          "unit": "kb-network-topology-bus",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Árbol",
+          "unit": "kb-network-topology-tree",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:60",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:62",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-backup-321",
+      "action": "reuse",
+      "note": "Tres copias, dos medios diferentes y una externa.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "3 copias 2 medios 1 externa",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Medios iguales no",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Medios iguales y local no",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Local no",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "question": 54,
+      "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=146",
+      "printedPage": 145,
+      "match": "near-verbatim",
+      "authorship": "unproven"
+    },
+    {
+      "question": 50,
+      "url": "https://boe.es/buscar/act.php?id=BOE-A-2018-12699",
+      "article": "12.3",
+      "qualification": "STC 100/2019: not basic legislation, AGE scope"
+    }
+  ],
+  "excelAudit": {
+    "confirmedRows": [
+      25,
+      26,
+      27
+    ],
+    "notes": "P51 annulled; P53 b; P54 integration. Other rows not fully matched."
+  },
+  "limitations": [
+    "Bank duplicate-group exact matches for 19 questions; Q54 pairing from audit and templates, full B text not compared",
+    "Semantic keys provisional; current versions not fully certified",
+    "No tribunal attribution"
+  ],
+  "production": false
+}
