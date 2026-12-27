@@ -1,0 +1,1019 @@
+{
+  "status": "editorial-reviewed-definitive-copy",
+  "sources": [
+    {
+      "p": "2023-full-01.json",
+      "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+    },
+    {
+      "p": "cross-2024-2026-01.json",
+      "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+    }
+  ],
+  "originalBank": "libfile_6403827cbb4c8191926f364ccab961aa",
+  "definitive": {
+    "url": "https://www.baquedano.es/TAI_sol_1_libre_AGE_2022.pdf",
+    "authenticated": false,
+    "lines": [
+      85,
+      105
+    ],
+    "allAnnulments": [
+      "theory37",
+      "theory45",
+      "theory50",
+      "theory80",
+      "SI15",
+      "SIR1"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:1",
+      "unit": "kb-soho",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-198d25531562abd324e4ddd87fca3ed65e19489b1cb1ae48b588f12daadc5e09",
+      "note": "SOHO Small Office/Home Office.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-soho",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Expansión incorrecta",
+          "unit": "kb-soho",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Expansión incorrecta",
+          "unit": "kb-soho",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Small Office Home Office",
+          "unit": "kb-soho",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Expansión incorrecta",
+          "unit": "kb-soho",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:2",
+      "unit": "kb-android-customization",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-37e0598a589204222afc5f507baf90a653d604934c16c71d66a4188c4e20ab61",
+      "note": "MIUI, One UI y OriginOS capas Android; PenPoint OS sistema histórico independiente.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-android-customization",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "MIUI Xiaomi; evolución HyperOS",
+          "unit": "kb-android-miui",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "PenPoint OS sistema histórico independiente",
+          "unit": "kb-penpoint-os",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "One UI Samsung",
+          "unit": "kb-android-one-ui",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "OriginOS vivo",
+          "unit": "kb-android-originos",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:3",
+      "unit": "kb-sql-server-revoscaler",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-849f73e0b3c8f9a138111ad9355854e284fe66646f7b96b7454c17084ac421b7",
+      "note": "RevoScaleR paquete R de análisis escalable; revoscalepy Python; MicrosoftML algoritmos ML; SqlRUtils integración SQL. Verificar versión histórica.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-sql-server-ml",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "revoscalepy Python",
+          "unit": "kb-sql-server-revoscalepy",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "MicrosoftML algoritmos ML",
+          "unit": "kb-sql-server-microsoftml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "RevoScaleR paquete R de análisis escalable",
+          "unit": "kb-sql-server-revoscaler",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "sqlrutils integración scripts R en SQL Server",
+          "unit": "kb-sql-server-sqlrutils",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:4",
+      "unit": "kb-go",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea",
+      "note": "Go lenguaje compilado usado en backend; Sass preprocesador CSS, XML marcado, Angular framework frontend.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-go-language",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Go lenguaje backend",
+          "unit": "kb-go",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Sass preprocesador CSS",
+          "unit": "kb-sass",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "XML marcado",
+          "unit": "kb-xml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Angular framework frontend",
+          "unit": "kb-angular",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:5",
+      "unit": "kb-wps",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1c159600fa30dc10905168105e9f35a59d2feb0fd4b858ed7620908c1640336d",
+      "note": "WPS métodos históricos PIN, PBC, NFC, USB; soporte varía; PIN presenta riesgos, preferir desactivar WPS.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-wps",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Omite NFC",
+          "unit": "kb-wps",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Omite PBC",
+          "unit": "kb-wps",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Omite PBC y NFC",
+          "unit": "kb-wps",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Cuatro métodos históricos; USB legado",
+          "unit": "kb-wps",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:1",
+      "unit": "kb-uml-multiplicity",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-c44036f7cc9fa7671926b9b77cecc96a9dd1c9309098ec09d7be1f250d0dc071",
+      "note": "Multiplicidad UML 0..* y 1; C según banco; comprobar diagrama y enunciado original antes de certificar.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-er-cardinality",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "1 a 1",
+          "unit": "kb-uml-multiplicity",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "1 a 0..N",
+          "unit": "kb-uml-multiplicity",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "0..N a 1 según plantilla; verificar escenario",
+          "unit": "kb-uml-multiplicity",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "1..N a 0..N",
+          "unit": "kb-uml-multiplicity",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:2",
+      "unit": "kb-java-visibility",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1ccdf699f5df635f8f0a33d3138caf6c82132f6cfef739050b56253a4ae31b02",
+      "note": "public permite acceso directo si clase y módulo accesibles; preferir encapsulación.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-java-visibility",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "public acceso sujeto a accesibilidad clase/módulo",
+          "unit": "kb-java-visibility",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "protected paquete y subclases",
+          "unit": "kb-java-visibility",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "package-private",
+          "unit": "kb-java-visibility",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "private acceso restringido",
+          "unit": "kb-java-visibility",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:3",
+      "unit": "kb-java-set",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4cbf7d25a6c5ca0ea7352f0f09919fb37a32cd28eaa8c5cd4567261d45104ce3",
+      "note": "Set no admite duplicados; List sí; Collection no impone unicidad.",
+      "origin": "direct",
+      "source": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Set.html",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-object-collections",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "List admite duplicados",
+          "unit": "kb-collection-list",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Stack admite duplicados",
+          "unit": "kb-stack",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Collection interfaz general",
+          "unit": "kb-java-collection",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Set excluye duplicados según igualdad",
+          "unit": "kb-java-set",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:4",
+      "unit": "kb-sql-command-types",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-05c20b1d8d2d6a72d2da358d850a57035592f2e80a7cc1dedb385c148ae41e66",
+      "note": "CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255)); sintaxis dependiente del motor.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-sql-command-types",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "ALTER modifica",
+          "unit": "kb-sql-command-types",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "INSERT añade filas con otra sintaxis",
+          "unit": "kb-sql-command-types",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "CREATE TABLE define tabla",
+          "unit": "kb-sql-command-types",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "DROP elimina tabla",
+          "unit": "kb-sql-command-types",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:5",
+      "unit": "kb-oracle-plsql",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630",
+      "note": "PL/SQL extensión procedimental Oracle; procedimientos almacenados pueden compilarse en BD.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-plsql",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "T-SQL SQL Server",
+          "unit": "kb-tsql",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "PL/SQL Oracle",
+          "unit": "kb-oracle-plsql",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Fortran lenguaje general",
+          "unit": "kb-fortran",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "COBOL lenguaje general",
+          "unit": "kb-cobol",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:6",
+      "unit": "kb-pattern-adapter",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-6040767f8c7790cad86dace556be194184d00df0a97564a6e696c786d9d4c7a1",
+      "note": "Adapter adapta interfaz incompatible sin modificar biblioteca.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-pattern-adapter",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Adapter adapta interfaz",
+          "unit": "kb-pattern-adapter",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Singleton instancia única",
+          "unit": "kb-pattern-singleton",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Chain of responsibility cadena manejadores",
+          "unit": "kb-pattern-chain",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Iterator recorrido",
+          "unit": "kb-pattern-iterator",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:7",
+      "unit": "kb-uml",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-dd615d16aba35691d6f12ab9f07c514179f70b8b562995045de105fd6a67f53c",
+      "note": "UML 2.5.1 desde 2017; A 2.5 es opción más cercana, no versión exacta.",
+      "origin": "direct",
+      "source": "https://www.omg.org/spec/UML/About-UML",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-uml",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "2.5 respuesta entre opciones; 2.5.1 revisión posterior a 2.5 pero anterior al examen",
+          "unit": "kb-uml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "2.4.1 anterior",
+          "unit": "kb-uml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "2.4 anterior",
+          "unit": "kb-uml",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "3.0 no acreditada",
+          "unit": "kb-uml",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:8",
+      "unit": "kb-uml-component",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3",
+      "note": "Diagrama de componentes representa componentes y dependencias; distinguir clases, despliegue y objetos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-uml",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Diagrama clases",
+          "unit": "kb-uml-class",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Componentes y dependencias",
+          "unit": "kb-uml-component",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Despliegue",
+          "unit": "kb-uml-deployment",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Objetos: instantánea",
+          "unit": "kb-uml-object",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:9",
+      "unit": "kb-dotnet-maui",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-fa4bbcb6501c270c8957a0b0b66a8a1d3be32e65de7fd84dc205fec592a3ae5b",
+      "note": "MAUI permite aplicaciones nativas multiplataforma; Blazor Hybrid también puede integrarse en MAUI, matizar.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-dotnet-maui",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "MAUI escritorio nativo multiplataforma",
+          "unit": "kb-dotnet-maui",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Blazor Hybrid también permite aplicaciones nativas mediante host",
+          "unit": "kb-blazor-hybrid",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "JavaFX Java",
+          "unit": "kb-javafx",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "WebView componente",
+          "unit": "kb-webview",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:10",
+      "unit": "kb-rd1112-2018",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-2fd757ad2cfc54323111b7951aad909e01c03439ed458df6e516e795c9b194d7",
+      "note": "RD 1112/2018 regula accesibilidad web y móvil sector público; art.5 requisitos; no limitar al art.3.",
+      "origin": "direct",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-2018-12699",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-rd1112-art3",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "No orden ministerial",
+          "unit": "kb-rd1112-2018",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "No ley orgánica",
+          "unit": "kb-rd1112-2018",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No ley",
+          "unit": "kb-rd1112-2018",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "RD 1112/2018",
+          "unit": "kb-rd1112-2018",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:11",
+      "unit": "kb-jdbc",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4e8f2db0cb7f46e03904095d068a9cf7a466b0f1f9cb33ea3aead119552c4fb3",
+      "note": "javax.naming JNDI y javax.sql DataSource; java.sql también fundamental.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-jdbc",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "java.database no paquete estándar",
+          "unit": "kb-jdbc",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "javax.naming JNDI y javax.sql DataSource; java.sql también JDBC",
+          "unit": "kb-jdbc",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "javax.io no paquete estándar; servlet no JDBC",
+          "unit": "kb-jdbc",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Servlet no JDBC",
+          "unit": "kb-jdbc",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:12",
+      "unit": "kb-microprofile",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1",
+      "note": "MicroProfile especificaciones para microservicios Java, alineadas con Jakarta EE Core Profile según versión.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-microprofile",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Autenticación",
+          "unit": "kb-jakarta-authentication",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Procesamiento por lotes",
+          "unit": "kb-jakarta-batch",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "MicroProfile microservicios",
+          "unit": "kb-microprofile",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Conectores",
+          "unit": "kb-jakarta-connectors",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:13",
+      "unit": "kb-testing-selenium",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-40110333845603024b7d47fc1ed2a2c5dcb5549f583b8e0f814043d2253dab3c",
+      "note": "Selenium WebDriver automatiza navegadores para pruebas.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-testing-tools",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "No síntesis de voz",
+          "unit": "kb-testing-selenium",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Automatización navegador",
+          "unit": "kb-testing-selenium",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No optimizador carga",
+          "unit": "kb-testing-selenium",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "No diseño responsive",
+          "unit": "kb-testing-selenium",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:14",
+      "unit": "kb-sonarqube",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-ddaed360851565e900f7c49c3765177f0f9e973b045feac7090fe59ba303e327",
+      "note": "SonarQube análisis estático de calidad y seguridad.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-code-quality-tools",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "SonarQube análisis estático",
+          "unit": "kb-sonarqube",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Nombre no acreditado",
+          "unit": null,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Nombre no acreditado",
+          "unit": null,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Nombre no acreditado",
+          "unit": null,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:15",
+      "unit": "kb-tls13",
+      "answer": "a",
+      "answerStatus": "annulled-definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-315fe3a169eaa528b708ee3345cf6a90d41acd31f01ffafdb6e1a33862d3eaf3",
+      "note": "HTTPS usa TLS; SSL histórico obsoleto; STARTTLS actualización de conexión en otros protocolos. No limitar a TLS1.3.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": 0,
+      "originalUnit": "kb-tls13",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "TLS seguridad HTTPS moderna",
+          "unit": "kb-tls13",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "SSL histórico obsoleto; también usado históricamente",
+          "unit": "kb-ssl",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "STARTTLS negociación en otros protocolos",
+          "unit": "kb-starttls",
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "WPA2 seguridad Wi-Fi",
+          "unit": "kb-wpa2",
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "original practical scenario for multiplicity",
+    "primary documentation for WPS, UML 2.5.1, SQL Server R packages, MAUI and MicroProfile",
+    "official annulment rationale",
+    "current validity and canonical IDs"
+  ],
+  "production": false
+}
