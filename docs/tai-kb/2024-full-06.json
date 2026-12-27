@@ -1,0 +1,1029 @@
+{
+  "status": "editorial-reviewed-not-importable",
+  "sources": [
+    {
+      "p": "2024-full-01.json",
+      "sha": "9d4e120701ea04556eecbc8423bcae08f50bf32b"
+    },
+    {
+      "p": "distractors-close.json",
+      "sha": "376fa91d485d9e293c87d5d2ba8d9e44eb493ae5"
+    },
+    {
+      "p": "validity-10-manifest.json",
+      "sha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+    }
+  ],
+  "library": {
+    "bank": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "zip": "libfile_13671ee8d6fc819187272f0fbabbd4a6"
+  },
+  "questions": [
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:1",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:1",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-display-resolution",
+      "action": "new",
+      "note": "WQHD 2560×1440; 8K UHD 7680×4320; Full HD 1920×1080.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "8K UHD 7680×4320",
+          "unit": "kb-display-resolution",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "UHD 3840×2160 o 7680×4320",
+          "unit": "kb-display-resolution",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "WQHD 2560×1440",
+          "unit": "kb-display-resolution",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "1920×1080 Full HD",
+          "unit": "kb-display-resolution",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:2",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:2",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-lcd-panels",
+      "action": "new",
+      "note": "IPS In-Plane Switching; otros paneles TN y VA.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "IPS panel LCD",
+          "unit": "kb-lcd-panels",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "VN no denominación estándar; VA vertical alignment",
+          "unit": "kb-lcd-panels",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "TA no denominación estándar; TN twisted nematic",
+          "unit": "kb-lcd-panels",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "PSI no denominación estándar",
+          "unit": "kb-lcd-panels",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:3",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-rstp",
+      "action": "new",
+      "note": "RSTP IEEE 802.1w, posteriormente integrado en 802.1D y 802.1Q; convergencia rápida.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "802.1w RSTP histórico",
+          "unit": "kb-rstp",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "802.1Q bridges/VLAN incluye RSTP consolidado",
+          "unit": "kb-vlan-8021q",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "802.1D STP histórico",
+          "unit": "kb-stp",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "802.1aq shortest path bridging",
+          "unit": "kb-spb",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:4",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:4",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-css-units",
+      "action": "new",
+      "note": "Q unidad absoluta de cuarto de milímetro; vw, ex, ch relativas.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Q cuarto de mm",
+          "unit": "kb-css-units",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "vw 1% ancho viewport",
+          "unit": "kb-css-units",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "ex altura x fuente",
+          "unit": "kb-css-units",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "ch avance glifo cero",
+          "unit": "kb-css-units",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:1:5",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:1:5",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-swiftui",
+      "action": "new",
+      "note": "SwiftUI framework declarativo multiplataforma Apple; Xcode no exclusivo iOS.",
+      "reserve": true,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Xcode múltiples plataformas Apple",
+          "unit": "kb-xcode",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Xcode Cloud existe",
+          "unit": "kb-xcode-cloud",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "SwiftUI framework UI plataformas Apple compatibles",
+          "unit": "kb-swiftui",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "iOS SDK no SDK de todas plataformas",
+          "unit": "kb-ios-sdk",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:1",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:20",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-html-input-constraints",
+      "action": "new",
+      "note": "maxlength limita longitud de entrada email; size visual, max numérico/fecha. Validar también servidor.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "size ancho visual",
+          "unit": "kb-html-input-constraints",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "max valor numérico/fecha no longitud email",
+          "unit": "kb-html-input-constraints",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "maxlength límite longitud",
+          "unit": "kb-html-input-constraints",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "length no atributo estándar",
+          "unit": "kb-html-input-constraints",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:2",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:19",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-jakarta-persistence",
+      "action": "expand",
+      "note": "Hibernate proveedor ORM Java/JPA; Entity Framework ORM .NET.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "JPA Java no .NET",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Hibernate Java; NHibernate distinto; EF .NET",
+          "unit": "kb-orm",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "EF .NET Hibernate Java",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Spring Data Java",
+          "unit": "kb-spring-data",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:3",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:18",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "INSERT INTO tabla (columnas) VALUES (valores); cadenas entre comillas simples.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "comilla sin cerrar",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "literales texto sin comillas",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "INSERT TO inválido",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "INSERT INTO VALUES correcto",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:4",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:17",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-er-cardinality",
+      "action": "reuse",
+      "note": "Una solicitud puede tener N adjuntos; relación 1:N según supuesto; diagrama original pendiente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "1:N según esquema del supuesto",
+          "unit": "kb-er-cardinality",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "1:1 máximo",
+          "unit": "kb-er-cardinality",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "N:M",
+          "unit": "kb-er-cardinality",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "0..1",
+          "unit": "kb-er-cardinality",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:5",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:16",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-accessibility-testing",
+      "action": "new",
+      "note": "QualWeb automatiza comprobaciones de accesibilidad; no sustituye evaluación humana.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "QualWeb evaluación automática",
+          "unit": "kb-accessibility-testing",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "nombre exacto no acreditado; Equal Access Accessibility Checker sí existe",
+          "unit": "kb-accessibility-testing",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "AccSite no acreditado",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Shovel no acreditado",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:6",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:15",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-server-side-rendering",
+      "action": "new",
+      "note": "SSR genera HTML en servidor; AJAX, SSE y WebSocket son mecanismos de comunicación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "SSE eventos servidor a cliente",
+          "unit": "kb-sse",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Ajax solicitudes asíncronas",
+          "unit": "kb-ajax",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "WebSocket bidireccional",
+          "unit": "kb-websocket",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "SSR genera HTML servidor",
+          "unit": "kb-server-side-rendering",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:7",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:14",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-uml",
+      "action": "expand",
+      "note": "Diagrama de secuencia representa interacciones ordenadas temporalmente entre participantes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "paquetes organización",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "objetos instancias",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "secuencia mensajes orden temporal",
+          "unit": "kb-uml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "ER datos no UML de interacción",
+          "unit": "kb-er-association",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:8",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:13",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-apache-cxf",
+      "action": "new",
+      "note": "Apache CXF permite clientes y servicios web SOAP/REST; Flink procesamiento, Xalan XSLT, Xerces XML.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Flink procesamiento flujos",
+          "unit": "kb-apache-flink",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Xalan XSLT",
+          "unit": "kb-xslt",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Xerces parser XML",
+          "unit": "kb-xml-parser",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "CXF servicios web",
+          "unit": "kb-apache-cxf",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:9",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:12",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-jaxb",
+      "action": "new",
+      "note": "JAXB/Jakarta XML Binding mapea XML y objetos Java; JPA persistencia, JAX-RS REST.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "JAXB XML objetos",
+          "unit": "kb-jaxb",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "JPA persistencia",
+          "unit": "kb-jakarta-persistence",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "JAXR registros XML histórico",
+          "unit": "kb-jaxr",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "JAX-RS REST",
+          "unit": "kb-jaxrs",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:10",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:11",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-code-quality-tools",
+      "action": "new",
+      "note": "SonarQube, linters y PMD analizan código; Mercurial control de versiones.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "SonarQube análisis estático",
+          "unit": "kb-sonarqube",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "linter JS",
+          "unit": "kb-linter",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "PMD análisis estático",
+          "unit": "kb-pmd",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Mercurial control versiones",
+          "unit": "kb-code-quality-tools",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:11",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:10",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-java-datetime",
+      "action": "new",
+      "note": "LocalDateTime fecha y hora sin zona; LocalDate fecha, LocalTime hora, OffsetTime hora con desplazamiento.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "LocalDateTime fecha hora sin zona",
+          "unit": "kb-java-datetime",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "LocalDate fecha",
+          "unit": "kb-java-datetime",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "LocalTime hora",
+          "unit": "kb-java-datetime",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "OffsetTime hora con offset",
+          "unit": "kb-java-datetime",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:12",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:9",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-wsdl",
+      "action": "expand",
+      "note": "WSDL, RAML y OpenAPI describen servicios; REST es estilo arquitectónico, no formato de documentación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "RAML descripción API",
+          "unit": "kb-raml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "REST estilo arquitectónico no lenguaje descripción",
+          "unit": "kb-wsdl",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "WSDL descripción servicios",
+          "unit": "kb-wsdl",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "OpenAPI especificación HTTP API; Swagger herramientas",
+          "unit": "kb-openapi",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:13",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:8",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-sql-command-types",
+      "action": "expand",
+      "note": "CREATE TABLE nombre (columna tipo, ...); bigint y varchar(2000).",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "CREATE TABLE columnas tipos",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "falta TABLE",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "NEW inválido",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "AS requiere consulta según dialecto",
+          "unit": "kb-sql-command-types",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:14",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:7",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-sql-transactions",
+      "action": "expand",
+      "note": "Repeatable read evita lecturas sucias y no repetibles, puede permitir fantasmas según estándar; motores pueden ofrecer garantías superiores.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Serializable evita fantasmas",
+          "unit": "kb-sql-transactions",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Read committed permite no repetibles",
+          "unit": "kb-sql-transactions",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Read uncommitted permite sucias",
+          "unit": "kb-sql-transactions",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Repeatable read mínimo SQL permite fantasmas; motores pueden evitar",
+          "unit": "kb-sql-transactions",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:supuesto i:0:15",
+      "B": "Libre-2024-2024Libre1Mod2:supuesto i:0:6",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ws-security",
+      "action": "new",
+      "note": "WS-Security incorpora firmas y otros mecanismos de seguridad en mensajes SOAP.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "pairStatus": "bank-duplicate-group-identical-options",
+      "options": [
+        {
+          "letter": "a",
+          "note": "WS-Security firma mensajes SOAP",
+          "unit": "kb-ws-security",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "SAML aserciones identidad",
+          "unit": "kb-eidas-nodo-saml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "JWT claims",
+          "unit": "kb-jwt",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "XML Encryption cifra no firma",
+          "unit": "kb-xml-encryption",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "excelAudit": {
+    "matches": [
+      {
+        "row": 37,
+        "question": "SI1",
+        "answer": "c"
+      },
+      {
+        "row": 38,
+        "question": "SI4",
+        "answer": "a"
+      },
+      {
+        "row": 39,
+        "question": "SI5",
+        "answer": "a"
+      },
+      {
+        "row": 40,
+        "question": "SI13",
+        "answer": "a"
+      }
+    ],
+    "sourceColumn": "2024Libre1Mod1",
+    "independentProvenance": false
+  },
+  "sourceEvidence": [
+    {
+      "question": "SI5",
+      "url": "https://www.w3.org/WAI/test-evaluate/tools/list/",
+      "catalogEntryUpdated": "2023-12",
+      "match": "functional",
+      "authorship": "unproven"
+    },
+    {
+      "question": "SI5",
+      "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting/",
+      "note": "automated tests cannot certify full accessibility"
+    }
+  ],
+  "limitations": [
+    "Métrica v3 textual source not established in this batch",
+    "RSTP consolidated standard, JAXR and SQL isolation engine-specific behavior require source review",
+    "Canonical semantic resolution pending"
+  ],
+  "production": false
+}
