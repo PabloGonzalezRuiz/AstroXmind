@@ -1,0 +1,828 @@
+{
+  "status": "editorial-reviewed-definitive-copy",
+  "sources": [
+    {
+      "p": "2023-full-01.json",
+      "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+    },
+    {
+      "p": "cross-2024-2026-01.json",
+      "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+    }
+  ],
+  "originalBank": "libfile_6403827cbb4c8191926f364ccab961aa",
+  "definitive": {
+    "url": "https://www.baquedano.es/TAI_sol_1_libre_AGE_2022.pdf",
+    "authenticated": false,
+    "lines": [
+      128,
+      143
+    ]
+  },
+  "questions": [
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:11",
+      "unit": "kb-autofirma-digest",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-7315db8abc3ed5e5cb0365c8fbc3cb291c587d39fc1b9edee3bd97360c3dfd3e",
+      "note": "SHA-384 hash; ECDSA y DSA firmas; verificar versión AutoFirma 1.8.2.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-autofirma-hash",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ecdsa",
+          "note": "Algoritmo firma, no hash",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-md5",
+          "note": "Hash criptográficamente roto; no recomendar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-sha384",
+          "note": "Hash SHA-2",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-dsa",
+          "note": "Algoritmo firma, no hash",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:12",
+      "unit": "kb-ieee-80211",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-22f7cc61e7391b9d4eeda65fa61ab91c32c4796d975c0c4e19e13c081c915c99",
+      "note": "802.11ax Wi-Fi 6E y 802.11be Wi-Fi 7 admiten 6 GHz; B y D defendibles.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ieee-80211",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-wifi-6ghz",
+          "note": "Banda existente",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-wifi6e",
+          "note": "802.11ax puede operar en 6 GHz; ambigüedad",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-wifi5",
+          "note": "802.11ac 5 GHz",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-wifi7",
+          "note": "802.11be tres bandas",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:13",
+      "unit": "kb-ssh-scp",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-306e1eb970eadf18bde4ee0809f2dde1c46efca25100b4780eff803e31954ab5",
+      "note": "SSH y SCP TCP 22 por defecto.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ssh-port",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ssh-scp",
+          "note": "SSH 22 no 21",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-ssh-scp",
+          "note": "SCP usa SSH 22",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ftp-transfer",
+          "note": "21 control FTP",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ssh-scp",
+          "note": "Ambos TCP 22 por defecto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:14",
+      "unit": "kb-iisreset",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-d7fd9398f55b7f9ac4563460230f9611c1631728cdc0d4f25e230831984b75fa",
+      "note": "iisreset reinicia servicios IIS; valorar reinicio específico de sitio o pool.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-iis-reset",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "Sintaxis no válida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-iisreset",
+          "note": "Comando IISRESET; impacto servicio",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "Sintaxis no válida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Sintaxis no válida",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:15",
+      "unit": "kb-tcpdump",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-4f9b58ecf9d2af7324ad6db4fa121a30492350267c8faac1a3b63fbbad6679fc",
+      "note": "tcpdump -i eth1 -w fichero.out captura en archivo; requiere permisos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-tcpdump",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-snoop",
+          "note": "snoop usa -o para archivo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-tcpdump",
+          "note": "-i any no selecciona eth1; -w guarda",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-tcpdump",
+          "note": "-i eth1 -w fichero.out",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-snoop",
+          "note": "any no selecciona eth1",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:16",
+      "unit": "kb-apache-virtualhost",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-58f3bcc167b2df539e8fb301a6e932098dba7dd3877a2a4e5384bcf3aee82af9",
+      "note": "VirtualHost configura sitios virtuales Apache; ServerName distingue dominio.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-apache-virtualhost",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "No directiva estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "No directiva estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-apache-virtualhost",
+          "note": "VirtualHost configura hosts virtuales",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No directiva estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:17",
+      "unit": "kb-vlan-8021q",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b",
+      "note": "Tagged incorpora etiqueta 802.1Q; untagged no; trunk puede transportar ambos.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-vlan-8021q",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-vlan-untagged",
+          "note": "Sin etiqueta en enlace",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-vlan-tagged",
+          "note": "Trama etiquetada 802.1Q",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-vlan-vid",
+          "note": "Identificador no modo puerto",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-vlan-trunk",
+          "note": "Enlace múltiples VLAN, puede incluir nativa sin etiqueta",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:18",
+      "unit": "kb-ccn-ada",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b",
+      "note": "ADA según banco plataforma análisis malware CCN-CERT; catálogo pendiente.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ccn-ada",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "Nombre no acreditado en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Nombre no acreditado en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ccn-ada",
+          "note": "Análisis avanzado malware; verificar ficha oficial",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Nombre no acreditado en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:19",
+      "unit": "kb-waf",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-779a95479384afbd1cc1229a3ec9ca268290a4aa6da246a1eccd50cdc44a3a10",
+      "note": "WAF filtra tráfico de aplicaciones web HTTP(S), no sustituye firewall general.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-waf",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "No módulo estándar en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-waf",
+          "note": "Filtra tráfico HTTP de aplicaciones",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "No módulo estándar en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No denominación estándar en contexto",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:20",
+      "unit": "kb-windows-route",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-06cd0ae75da21e2c959511bb4c8468dc54f32fa94f2551ce3afd2b06954e943e",
+      "note": "route print muestra tabla rutas Windows.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-windows-routing",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-linux-routing",
+          "note": "No comando Windows estándar",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-linux-routing",
+          "note": "ip route ls Linux",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-windows-route",
+          "note": "route print Windows",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "Sintaxis no estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:1",
+      "unit": "kb-windows-gpresult",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-5aed889c601805c1404365cffc6f786be9825e52695872e36a2e104d75991c82",
+      "note": "gpresult muestra RSoP; no limitar a AD DS, distinguir herramienta específica.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ad-ds",
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": null,
+          "note": "No comando estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "No comando estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-windows-gpresult",
+          "note": "RSoP usuario y equipo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No comando estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:2",
+      "unit": "kb-vpn-pptp",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1b6cfd893a1de69b9bc2c9cd397ec51b428c1583136682a75016420979cb811f",
+      "note": "RFC2637 PPTP, informativa, protocolo histórico inseguro.",
+      "origin": "direct",
+      "source": "https://www.rfc-editor.org/info/rfc2637/",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-pptp",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-vpn-l2tp",
+          "note": "RFC2661 L2TP",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-vpn-pptp",
+          "note": "RFC2637 PPTP; legado inseguro",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ppp",
+          "note": "RFC1661 PPP",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ipv6-ppp",
+          "note": "RFC2472 IPv6 sobre PPP; actualizado por RFC5072",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:3",
+      "unit": "kb-poe",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-a3b6bdb964fe95e7d21c19dd4ae3b0bcc01c1c0b76249d1a663ff8f886210c02",
+      "note": "IEEE 802.3bt PoE++ tipos 3 y 4; distinguir 802.3at tipo 2.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-poe",
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-poe",
+          "note": "Power over Ethernet",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-poe-plus",
+          "note": "802.3at PoE+",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-poe-plus",
+          "note": "25.5 W en dispositivo tipo 2",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-poe-plusplus",
+          "note": "802.3bt tipos 3 y 4",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:4",
+      "unit": "kb-oracle-rman",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1ea412c9f719d32c09ee8d542100d6b3a28fe0f233299205d237fd2ab76cc01a",
+      "note": "RMAN utilidad backup y recuperación Oracle; comando BACKUP DATABASE dentro de RMAN.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-oracle-rman",
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-oracle-rman",
+          "note": "Recovery Manager",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "No comando Oracle estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "No comando Oracle estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No comando Oracle estándar",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:5",
+      "unit": "kb-ipv4-limites",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": true,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-78bc067fb0d73cac8ad4b9440885b7795539d9ade067de188b5afda54537d722",
+      "note": "Si subred 10.20.30.128/26, broadcast .191, último host .190; enunciado truncado, verificar original.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "originalUnit": "kb-ipv4-limites",
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ipv4-limites",
+          "note": ".191 broadcast si /26 red .128",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-ipv4-limites",
+          "note": ".190 último host si /26 red .128",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ipv4-limites",
+          "note": ".193 siguiente subred",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ipv4-limites",
+          "note": ".192 siguiente dirección red",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "primary technical sources not independently retrieved",
+    "Wi-Fi 6E ambiguity",
+    "AutoFirma 1.8.2 version-specific digest support",
+    "CCN ADA official documentation",
+    "reserve5 scenario subnet mask not in extracted stem",
+    "canonical IDs and current validity"
+  ],
+  "production": false
+}
