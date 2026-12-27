@@ -1,5 +1,5 @@
 {
-  "status": "partial-audit-draft",
+  "status": "partial-audit-draft-post-freeze",
   "date": "2026-12-27",
   "route": "Temario prospectivo TAI 2026",
   "files": [
@@ -84,10 +84,25 @@
         "p-ccn-series800",
         "p-ccn-updates"
       ]
+    },
+    {
+      "file": "retrospective-05-videoconference.md",
+      "keys": [
+        "p-vc-equipment",
+        "p-vc-codecs",
+        "p-vc-sip-h323",
+        "p-vc-rtp-rtcp",
+        "p-vc-webrtc",
+        "p-vc-nat",
+        "p-vc-topology",
+        "p-vc-security",
+        "p-vc-qos",
+        "p-vc-reunete"
+      ]
     }
   ],
   "counts": {
-    "candidate": 49,
+    "candidate": 59,
     "reuse": 3
   },
   "duplicateKeys": [],
@@ -226,6 +241,24 @@
       "document": "docs/tai-kb/prospective-20-ai-act.md",
       "newUnits": 0,
       "status": "partial-normative-audit",
+      "date": "2026-12-27"
+    },
+    {
+      "stage": "RETROSPECTIVE-05",
+      "keys": [
+        "p-vc-equipment",
+        "p-vc-codecs",
+        "p-vc-sip-h323",
+        "p-vc-rtp-rtcp",
+        "p-vc-webrtc",
+        "p-vc-nat",
+        "p-vc-topology",
+        "p-vc-security",
+        "p-vc-qos",
+        "p-vc-reunete"
+      ],
+      "newUnits": 10,
+      "status": "partial-primary-audit",
       "date": "2026-12-27"
     }
   ],
