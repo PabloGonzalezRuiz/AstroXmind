@@ -1,0 +1,13 @@
+# PROSPECTIVE-12 — 27-12-2026
+Estado parcial. BOE febrero https://boe.es/diario_boe/txt.php?id=BOE-A-2026-4529 confirmado; búsqueda de cambios posteriores sin resultado concluyente, no certificar vigencia. Anuncio CV marzo https://laadministracionaldia.inap.es/noticia.asp?id=1519649 recuperado, PDF oficial actualizado no recuperado.
+## Segunda tanda (cinco vocalías)
+Fuente secundaria curricular 2024 https://es.scribd.com/document/828784199/2024-CVCOMISIONPERMANENTEDESELECCIONvf-20240828-QBLCN7QG14-154AB89SD658 ; pertenencia febrero cotejada BOE.
+- Cristina Barra Arias: perfil GSI, nubeSARA, IaaS/PaaS, virtualización VMware, almacenamiento bloque/fichero/objetos S3, backup. Cruce p-cloud-service, p-cloud-characteristics, p-cloud-deployment. Prioridad alta de investigación; no atribución de preguntas. Propuesta ampliación: distinguir almacenamiento bloque, fichero, objeto y virtualización de nube; verificar fuente técnica oficial antes de incorporar.
+- Beatriz Blanco Carpintero: perfil superior TIC, experiencia BI y desarrollo, coordinación selección INAP; artículo CNIS sobre pruebas selectivas durante pandemia mencionado en CV, no recuperado original. Cruce p-bi, p-dimensional; no inferir experiencia OLAP específica.
+- David Úcar Rivases: perfil jurídico/administrativo según copia CV, no evidencia técnica nueva.
+- Andrés Daniel Pérez Arce: nombramiento enero a propuesta DG Función Pública; perfil técnico no resuelto.
+- José Fernando Plou Mateo: vocal 2023 y febrero 2026; perfil técnico no resuelto.
+## Revisión anterior
+Javier Guerra Casanova: resumen académico https://documat.unirioja.es/servlet/tesis?codigo=87742&info=resumen confirma SVM, HMM, DTW, Needleman-Wunsch, acelerómetros en firma aérea. Bibliografía https://dblp1.uni-trier.de/pid/83/8460.html y https://www.csauthors.net/javier-guerra-casanova/ . Identidad vocal-investigador no acreditada. Propuesta de extensión p-ml-tasks: SVM clasificador supervisado que busca frontera de margen máximo; kernels permiten fronteras no lineales. HMM estados latentes y observaciones; DTW alineamiento temporal; prioridad menor por especialización, fuentes técnicas específicas pendientes. No crear nodos nuevos ni asignar 👤. Otros cuatro perfiles previos sin nueva evidencia en esta búsqueda; no declarar revisión exhaustiva.
+## Resultado
+10 vocalías cribadas entre 11 y 12, 5 nuevas en esta tanda; dos conexiones profesionales cloud/BI secundarias, no marcadores personales acreditados. Mantener inventario 52. Pendiente PDF oficial, adscripción TAI, publicaciones originales, FOCYL, verificar ampliaciones propuestas. Sin Codex, API de pago ni producción.
