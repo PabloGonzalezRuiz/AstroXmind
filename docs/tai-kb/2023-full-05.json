@@ -1,0 +1,1069 @@
+{
+  "status": "editorial-reviewed-definitive-copy",
+  "sources": [
+    {
+      "p": "2023-full-01.json",
+      "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+    },
+    {
+      "p": "cross-2024-2026-01.json",
+      "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+    }
+  ],
+  "originalBank": "libfile_6403827cbb4c8191926f364ccab961aa",
+  "definitive": {
+    "url": "https://www.baquedano.es/TAI_sol_1_libre_AGE_2022.pdf",
+    "lines": "64–83",
+    "authenticated": false
+  },
+  "questions": [
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:61",
+      "unit": "kb-os-kernel",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-cde623622b4773d2ff84610dead253aea78aa07d61824dead8b7a9e161986fd0",
+      "note": "Kernel núcleo del SO, no del procesador; gestiona recursos, procesos y llamadas al sistema. Multitarea no implica paralelismo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-os-kernel",
+          "note": "Gestiona recursos hardware",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-os-kernel",
+          "note": "Planifica multitarea, no implica paralelismo",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-os-kernel",
+          "note": "Núcleo del SO, no del procesador",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-os-kernel",
+          "note": "Media peticiones de procesos",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:62",
+      "unit": "kb-unix-init",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-aead37b8e2ec1ac122dd1c7a64cec00ee56d863f174bf3ea83b32eb39fa2da67",
+      "note": "UID usuario, GID grupo, root administrador; init inicia servicios del sistema, no sesión de usuario.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-unix-gid",
+          "note": "Identificador grupo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-unix-uid",
+          "note": "Identificador usuario",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-unix-root",
+          "note": "Cuenta privilegiada",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-unix-init",
+          "note": "Inicialización sistema, no usuario",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:63",
+      "unit": "kb-virtualization",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-928c19223e717e566c19c1720406ff2b7f330ef0630b276545f8cab8044f5d45",
+      "note": "Virtualización permite varios SO y consolidación; no exige necesariamente inversión adicional específica.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-virtualization",
+          "note": "Facilita despliegue",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-virtualization",
+          "note": "Hardware específico adicional no obligatorio",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-virtualization",
+          "note": "Varios sistemas invitados",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-virtualization",
+          "note": "Consolidación recursos",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:64",
+      "unit": "kb-backup-differential",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-e198fbde704b484f69a74596ca4e5229209cbffed96c5e22a0fbd6d11342a9c1",
+      "note": "Diferencial copia cambios desde última completa; incremental desde última copia pertinente. Mantener separado de regla 3-2-1.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-backup-mirror",
+          "note": "Espejo puede propagar borrados",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-backup-differential",
+          "note": "Cambios desde última completa",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-backup-incremental",
+          "note": "Cambios desde última copia pertinente",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-backup-full",
+          "note": "Copia completa",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:65",
+      "unit": "kb-kubernetes-objects",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4",
+      "note": "metadata contiene name, UID y namespace cuando procede; spec estado deseado, kind tipo, apiVersion versión.",
+      "origin": "direct",
+      "source": "https://kubernetes.io/docs/concepts/overview/working-with-objects/",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-k8s-objects",
+          "note": "Tipo recurso",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-k8s-objects",
+          "note": "Estado deseado",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-k8s-objects",
+          "note": "Versión API",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-k8s-metadata",
+          "note": "Nombre namespace UID; distinguir identidad",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:66",
+      "unit": "kb-mail-protocols",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340",
+      "note": "SMTP envío; IMAP y POP3 acceso; Outlook cliente/servicio, no protocolo.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-mail-imap-pop",
+          "note": "IMAP",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-mail-smtp",
+          "note": "SMTP envío",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-outlook",
+          "note": "Cliente/servicio no protocolo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-mail-imap-pop",
+          "note": "POP3",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:67",
+      "unit": "kb-cmip",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e",
+      "note": "CMIP protocolo de gestión de red OSI; distinguir SNMP.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-mail-smtp",
+          "note": "Correo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-dns",
+          "note": "Resolución nombres",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ftp-transfer",
+          "note": "Transferencia archivos",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-cmip",
+          "note": "Gestión OSI; histórico",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:68",
+      "unit": "kb-snmp",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8",
+      "note": "GetBulkRequest SNMPv2 recupera múltiples variables eficientemente; no disponible en v1.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-snmp",
+          "note": "GET consulta",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-snmp-getbulk",
+          "note": "GETBULK recupera múltiples valores",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-snmp",
+          "note": "GETNEXT sucesor",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-snmp",
+          "note": "RESPONSE respuesta",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:69",
+      "unit": "kb-ecdsa",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea",
+      "note": "ECDSA algoritmo de firma digital de curva elíptica, no cifrado.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ecdsa",
+          "note": "Firma curva elíptica",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-network-cabling",
+          "note": "No cableado",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": null,
+          "note": "No organismo",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "No protocolo enlace",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:70",
+      "unit": "kb-signature-pades",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-aec27300bf80a272e66d3056ac8d8554d9aea6da3c31ec282ab425e9ad605af7",
+      "note": "PAdES firma PDF; XAdES XML; CAdES CMS. Cofirma firmantes al mismo nivel. Detached externo, enveloping contenido dentro de firma, enveloped firma dentro del documento.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-signature-cosign",
+          "note": "Firmantes mismo nivel",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-signature-xades",
+          "note": "XML",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-signature-xades",
+          "note": "Detached enveloping enveloped",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-signature-pades",
+          "note": "PDF Advanced Electronic Signatures; no Office",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:71",
+      "unit": "kb-osi-layers",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a",
+      "note": "Router capa 3; bridge y switch convencional capa 2; hub capa 1. Existen switches multicapa.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-network-routing",
+          "note": "Router capa 3",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-network-bridge",
+          "note": "Bridge capa 2",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-network-switching",
+          "note": "Switch típico capa 2; multicapa existe",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-network-hub",
+          "note": "Hub capa 1",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:72",
+      "unit": "kb-plastic-fiber",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-23ffc2e64784806643a4b8e49686d3e3b1ce59730bc99ba433f26291f62ec850",
+      "note": "POF suele tener núcleo mayor que fibra de vidrio convencional; presenta atenuación, por lo que b también falsa.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-fiber-pof",
+          "note": "PMMA típico",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-fiber-pof",
+          "note": "Sin pérdidas es técnicamente falso",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-fiber-pof",
+          "note": "Núcleo típicamente mayor",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-fiber-pof",
+          "note": "Flexibilidad depende instalación",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:73",
+      "unit": "kb-ipv6-multicast",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e",
+      "note": "Multicast IPv6 FF00::/8; ::1 loopback, FC00::/7 ULA, 224/4 multicast IPv4.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ipv6-loopback",
+          "note": "Loopback",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-ipv4-multicast",
+          "note": "Multicast IPv4",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ipv6-multicast",
+          "note": "FF00::/8",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-ipv6-ula",
+          "note": "Unique local",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:74",
+      "unit": "kb-osi-layers",
+      "answer": "c",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1",
+      "note": "Servicio confirmado Request, Indication, Response, Confirm; no confirmado Request e Indication. Nivel N presta servicio a N+1.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "c",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "c",
+      "definitiveAnswer": "c",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-tcpip-layers",
+          "note": "Correspondencia incorrecta",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-osi-layers",
+          "note": "Servicio capa inferior a superior",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-osi-primitives",
+          "note": "Request indication response confirm",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-osi-primitives",
+          "note": "No confirmado normalmente request indication",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:75",
+      "unit": "kb-itu",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32",
+      "note": "ITU organismo especializado ONU en telecomunicaciones.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-icann",
+          "note": "Nombres y números Internet",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-itu",
+          "note": "Organismo especializado ONU",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-ieee",
+          "note": "Asociación técnica",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-tia",
+          "note": "Asociación industrial",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:76",
+      "unit": "kb-tls-certificate",
+      "answer": "a",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f",
+      "note": "TLS 1.3 clave pública verifica firma CertificateVerify; datos cifrados con claves simétricas derivadas. A provisional tiene justificación incorrecta.",
+      "origin": "direct",
+      "source": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "sourceStatus": "primary-consulted",
+      "templateAnswer": "a",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "a",
+      "definitiveAnswer": "a",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-tls-certificate",
+          "note": "Clave pública autentica firma; no descifra tráfico TLS moderno",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-tls-certificate",
+          "note": "Privada servidor no se entrega",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-tls-certificate",
+          "note": "No se entrega privada",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-tls-certificate",
+          "note": "Cliente no entrega privada",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:77",
+      "unit": "kb-captive-portal",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c",
+      "note": "Portal cautivo controla acceso a red mediante interfaz web.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-ransomware",
+          "note": "No portal cautivo",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": null,
+          "note": "Entorno pruebas no definición",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-wcag",
+          "note": "Accesibilidad no definición",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-captive-portal",
+          "note": "Control acceso red",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:78",
+      "unit": "kb-vpn-protocols",
+      "answer": "d",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-dfb4ff37a85e96dd75d404e96bfd0d78bd9ff79127408384f0b48d523f83305d",
+      "note": "KSEC 1.1 no protocolo VPN reconocido; PPTP/MPPE obsoleto e inseguro; IPsec y L2TP/IPsec distinguir túnel y cifrado.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "d",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "d",
+      "definitiveAnswer": "d",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-vpn-pptp",
+          "note": "PPTP/MPPE legado inseguro",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-vpn-ipsec",
+          "note": "IPsec",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-vpn-l2tp",
+          "note": "L2TP con IPsec",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": null,
+          "note": "KSEC 1.1 no protocolo acreditado",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:79",
+      "unit": "kb-csma-cd",
+      "answer": "b",
+      "answerStatus": "definitive-copy",
+      "reserve": false,
+      "action": "new-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-041ef89b35b82e3ea8768d6d9a694d1313051245ab87d74b38d09107e9d11d1a",
+      "note": "CSMA/CD acceso múltiple con escucha de portadora y detección de colisiones; Ethernet compartida half duplex, no full duplex.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": "b",
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-csma-cd",
+          "note": "Expansión incorrecta",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-csma-cd",
+          "note": "Carrier sense multiple access collision detection",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-csma-cd",
+          "note": "No acceso único",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-csma-cd",
+          "note": "No acceso único",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:80",
+      "unit": "kb-network-switching",
+      "answer": "b",
+      "answerStatus": "annulled-definitive-copy",
+      "reserve": false,
+      "action": "reuse-or-expand-candidate",
+      "uidSource": "bank.json by exact id; UID not embedded",
+      "reviewRequired": true,
+      "uid": "q-0e618eb45f65641aba88edc57b80e4c4857f955caf864041ae7683edfd7ea4df",
+      "note": "Banco B hub incorrecto técnicamente: switch/bridge filtra por MAC y separa segmentos; hub repite señales. A defendible.",
+      "origin": "direct",
+      "source": null,
+      "sourceStatus": "pending",
+      "templateAnswer": "b",
+      "templateMatch": true,
+      "reuse": true,
+      "validity": "pending",
+      "activeWeight": 0,
+      "provisionalAnswer": "b",
+      "definitiveAnswer": null,
+      "options": [
+        {
+          "letter": "a",
+          "unit": "kb-network-switching",
+          "note": "Filtrado por MAC",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "unit": "kb-network-hub",
+          "note": "Repite señal",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "unit": "kb-network-routing",
+          "note": "Separa redes IP",
+          "reuse": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "unit": "kb-network-gateway",
+          "note": "Interconexión genérica",
+          "reuse": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "Q72 two technically questionable options",
+    "Q76 TLS wording inaccurate",
+    "Q80 official annulment rationale unknown",
+    "primary technical sources and current validity pending",
+    "semantic links pending"
+  ],
+  "production": false
+}
