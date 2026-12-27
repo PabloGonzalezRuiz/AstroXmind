@@ -1,0 +1,1310 @@
+{
+  "status": "selected-reviewed-crossmatches",
+  "rows": [
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "gsiUid": "q-ac7844d7e77108e73c8210cfb58e81a29bfada9677a4622f2f61493aae274d0a",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "c",
+      "gsiCorrect": "No será superior a 5 años.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:12"
+      ],
+      "taiUids": [
+        "q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c"
+      ],
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:12",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "gsi-one-day-before",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ley6-2020-art4"
+      ],
+      "note": "Certificados cualificados: máximo 5 años.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "gsiUid": "q-ac7844d7e77108e73c8210cfb58e81a29bfada9677a4622f2f61493aae274d0a",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "c",
+      "gsiCorrect": "No será superior a 5 años.",
+      "taiIds": [
+        "Interna-2023-PI-single:primera parte:0:2"
+      ],
+      "taiUids": [
+        "q-e7b35eac22ff13ad325475fbf9115262d17df2de47e732daeb75cfdf3de611e0"
+      ],
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:2",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-one-day-before",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ley6-2020-art4"
+      ],
+      "note": "Mismo límite; distinto turno TAI.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "gsiUid": "q-ac7844d7e77108e73c8210cfb58e81a29bfada9677a4622f2f61493aae274d0a",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "c",
+      "gsiCorrect": "No será superior a 5 años.",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:14"
+      ],
+      "taiUids": [
+        "q-141d9f2f8e7f7d132c03e94d29f03cdf064060bd7480394cbe1c7eec869c43c9",
+        "q-88ea679e35d0e0f5e61a4d625c4ee91c35ad3a8a68aa3cda3085b8dfc16dd861"
+      ],
+      "taiAnswers": [
+        "No podrá ser superior a cinco años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:14",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-dnie-certificados-vigencia"
+      ],
+      "note": "Límite de 5 años; GSI certificados cualificados en general, TAI certificados incorporados al DNIe. No equiparar automáticamente ámbitos normativos.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "gsiUid": "q-ac7844d7e77108e73c8210cfb58e81a29bfada9677a4622f2f61493aae274d0a",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "c",
+      "gsiCorrect": "No será superior a 5 años.",
+      "taiIds": [
+        "Interna-2024-PI-A:primera parte:0:5",
+        "Interna-2024-PI-B:primera parte:0:6"
+      ],
+      "taiUids": [
+        "q-6b77b920d3c106e3b9baeae8bd3af8d3b33e738c18d226ef9014723c3774f970",
+        "q-a8874a98098a44d0caddc532d9019eb851fd91e2b5276f6cfbd693754302a73b"
+      ],
+      "taiAnswers": [
+        "No podrá ser superior a cinco años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:5",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:6",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-dnie-certificados-vigencia"
+      ],
+      "note": "Mismo valor en ámbito DNIe; no equivalencia normativa completa.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-L:0:45",
+      "gsiUid": "q-1fb4a3b06282df5633d36ed2cc22778185332ace62a0908e229d3956a4f79d11",
+      "gsiPdf": "2023-L-test.pdf",
+      "page": 5,
+      "gsiLetter": "b",
+      "gsiCorrect": "Atomicidad, Consistencia, Aislamiento y Duración o persistencia.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:33"
+      ],
+      "taiUids": [
+        "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a"
+      ],
+      "taiAnswers": [
+        "Atomicidad, Consistencia, Aislamiento y Durabilidad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:33",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "gsi-one-day-before",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-sql-transactions"
+      ],
+      "note": "ACID: persistencia/duración frente a durabilidad.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:22",
+      "gsiUid": "q-95dd0fc7afdd583e2cc5d33c84ca182acdd2a6f0e259d4f3510c9ca84a6870a0",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 3,
+      "gsiLetter": "a",
+      "gsiCorrect": "Atomicidad, Consistencia, Aislamiento y Durabilidad.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:33"
+      ],
+      "taiUids": [
+        "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a"
+      ],
+      "taiAnswers": [
+        "Atomicidad, Consistencia, Aislamiento y Durabilidad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:33",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-sql-transactions"
+      ],
+      "note": "ACID, mismas cuatro propiedades; distractores diferentes.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-L:0:82",
+      "gsiUid": "q-19d34279796a7cf0ed8827daa7c3705f936cc9559ff5b82f16b85f0ed4df56e6",
+      "gsiPdf": "2024-L-test.pdf",
+      "page": 8,
+      "gsiLetter": "a",
+      "gsiCorrect": "Ocupa el lugar de un sistema operativo host y programa los recursos de las máquinas virtuales directamente en el hardware.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:65"
+      ],
+      "taiUids": [
+        "q-5c0f4bd7b715df000f11807cd95aaa794bedbd825826f8b5f3046aa95b8d5c2c",
+        "q-a52d94bcdb88e469ca26a5b276d311f695379f6d7bc9dec9f9a3330cd1cf12d5"
+      ],
+      "taiAnswers": [
+        "Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:65",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-hypervisor-types"
+      ],
+      "note": "Hipervisor tipo 1 directamente sobre hardware, sin SO anfitrión.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-L:0:80",
+      "gsiUid": "q-415a37a10ccea4369c8e618cd32219cba2540fe0ee693540ef7cbe30f2f32381",
+      "gsiPdf": "2024-L-test.pdf",
+      "page": 8,
+      "gsiLetter": "a",
+      "gsiCorrect": "Muestra una tolerancia de fallo de 1 disco.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:26"
+      ],
+      "taiUids": [
+        "q-a83eb301e1c5a759692562bdd27592cd34fc21cef9aaccfd13f54b25cbd0acd6",
+        "q-eff531953cb416520d9b51f912cebd74aeeebafb01cffe983b94272fb1ecc4cb"
+      ],
+      "taiAnswers": [
+        "Un fallo de dispositivo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:26",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-raid-levels"
+      ],
+      "note": "RAID 5 tolera un fallo de disco.",
+      "method": "term-RAID",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:70",
+      "gsiUid": "q-b9934a4ba7d4ea3a7a2932e9b1f2280ee45c09354e578d28ce3879f4efc2b056",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 7,
+      "gsiLetter": "a",
+      "gsiCorrect": "Muestra una tolerancia de fallo de 1 disco.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:26"
+      ],
+      "taiUids": [
+        "q-a83eb301e1c5a759692562bdd27592cd34fc21cef9aaccfd13f54b25cbd0acd6",
+        "q-eff531953cb416520d9b51f912cebd74aeeebafb01cffe983b94272fb1ecc4cb"
+      ],
+      "taiAnswers": [
+        "Un fallo de dispositivo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:26",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-raid-levels"
+      ],
+      "note": "Mismo cuestionario GSI en ambos turnos: no son dos hechos independientes.",
+      "method": "term-RAID",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-L:1:3",
+      "gsiUid": "q-69d59b3d938bf4bc998e0464986039c79e37bae87cee963d3ce2e8360945292d",
+      "gsiPdf": "2023-L-test.pdf",
+      "page": 10,
+      "gsiLetter": "a",
+      "gsiCorrect": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea\nparte son plenamente aplicables en Internet.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-d6c3a03e7528d28dc248a5028e4bbc77401350161a5551361c7166d666a574bb",
+        "q-bc17af1d54af4f24a9a0e21c98d02e5292a5091c91c3ee61e2eeefd3e92eef63"
+      ],
+      "taiAnswers": [
+        "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:15",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-lo3-2018-art79"
+      ],
+      "note": "Aplicación de derechos y libertades en Internet; TAI añade colaboración de prestadores.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:34",
+      "gsiUid": "q-b56eef84f8242bdfeef26fc33f5adb41ac0af54ddd29f4d4a32c1b196a07e9eb",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 4,
+      "gsiLetter": "c",
+      "gsiCorrect": "Juniper.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:58"
+      ],
+      "taiUids": [
+        "q-4ca393dff04d4b85fb09ea05a1b07b977777bf6063fd010236804a58bdddec50",
+        "q-1da90c8958b77d10634016b8d4928d9b27262452af366aefb99b6a5e3626a6c2"
+      ],
+      "taiAnswers": [
+        "OneTrust."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:58",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-testing-tools"
+      ],
+      "note": "Identificar herramienta que NO es de pruebas; Cucumber distractor compartido, respuesta cambia Juniper/OneTrust.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:34",
+      "gsiUid": "q-b56eef84f8242bdfeef26fc33f5adb41ac0af54ddd29f4d4a32c1b196a07e9eb",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 4,
+      "gsiLetter": "c",
+      "gsiCorrect": "Juniper.",
+      "taiIds": [
+        "Interna-2026-PI-A:primera parte:0:28",
+        "Interna-2026-PI-B:primera parte:0:30"
+      ],
+      "taiUids": [
+        "q-c0157d34bd15e5719125272e8dc5b8cf40e89391aaf1a11ac0a4e4d63d734355",
+        "q-4736f9dce5471768da68de2cd6c4e4d5470f12b734f975211f2be95f1e25d0ff"
+      ],
+      "taiAnswers": [
+        "OneTrust."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:28",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:30",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-testing-tools"
+      ],
+      "note": "Mismo enunciado TAI en libre/PI; opciones distintas de GSI.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-L:0:80",
+      "gsiUid": "q-ec0d71373be5f5e908c63ab5511a800ac9dba81e297988759b309b10c762bf31",
+      "gsiPdf": "2023-L-test.pdf",
+      "page": 8,
+      "gsiLetter": "a",
+      "gsiCorrect": "PUE de 1,3",
+      "taiIds": [
+        "Interna-2024-PI-A:primera parte:0:42",
+        "Interna-2024-PI-B:primera parte:0:41"
+      ],
+      "taiUids": [
+        "q-ce8414494ae2e713af72049c003fd0f593f3907994b47629392af7070afd8a70",
+        "q-e20823227acedd79bd5a9e6c721d92992d78fbafd6f6183e64f5f224b1427c66"
+      ],
+      "taiAnswers": [
+        "Sirve para comparar el total de energía consumida por el CPD con la cantidad de energía que realmente consume el equipamiento de TI (tecnologías de la información)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:42",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:41",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-cpd-pue"
+      ],
+      "note": "PUE: valor eficiente frente a definición de métrica.",
+      "method": "term-PUE",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:1:2",
+      "gsiUid": "q-fca82cc8e53484b5f1c3e1cac9c8bd08a61611aded64a2f533c31778fbbf4a7c",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 10,
+      "gsiLetter": "a",
+      "gsiCorrect": "PUE de 1,3",
+      "taiIds": [
+        "Interna-2024-PI-A:primera parte:0:42",
+        "Interna-2024-PI-B:primera parte:0:41"
+      ],
+      "taiUids": [
+        "q-ce8414494ae2e713af72049c003fd0f593f3907994b47629392af7070afd8a70",
+        "q-e20823227acedd79bd5a9e6c721d92992d78fbafd6f6183e64f5f224b1427c66"
+      ],
+      "taiAnswers": [
+        "Sirve para comparar el total de energía consumida por el CPD con la cantidad de energía que realmente consume el equipamiento de TI (tecnologías de la información)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:42",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:41",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-cpd-pue"
+      ],
+      "note": "Igual pregunta GSI en libre y reserva PI; no contar como dos conceptos.",
+      "method": "term-PUE",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:80",
+      "gsiUid": "q-150e9e504c37dcf7e0925f1879d5315a038ddaa2af9f2c88b259a174fcc444a6",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 8,
+      "gsiLetter": "d",
+      "gsiCorrect": "4.096 hosts y una máscara 255.255.240.0",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ipv4-limites"
+      ],
+      "note": "Direccionamiento IPv4/CIDR; preguntas diferentes. Plantilla GSI dice hosts pero /20 son 4096 direcciones, habitualmente 4094 utilizables. Revisar, no incorporar ese literal como conocimiento.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:78",
+      "gsiUid": "q-3b24da5b85ca263b2ba6727385951c6deeffe824a4d4ad4ef892515186d7e1b2",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 8,
+      "gsiLetter": "b",
+      "gsiCorrect": "1024 direcciones y una máscara 255.255.252.0",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "same-day",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ipv4-limites"
+      ],
+      "note": "Máscara y número de direcciones vs pertenencia a subred.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-L:0:34",
+      "gsiUid": "q-21e13aca02d494e2619d121aa2a509d7e3a792380e113c57db62b05471cf6954",
+      "gsiPdf": "2026-L-test.pdf",
+      "page": 4,
+      "gsiLetter": "d",
+      "gsiCorrect": "El valor de la máscara de red es 255.255.128.0 y el de la wildcard es 0.0.127.255, perteneciendo a una red clase B.",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ipv4-limites"
+      ],
+      "note": "IPv4, máscaras y segmentación; distinta operación.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:56",
+      "gsiUid": "q-18dac8aa3e89b21926b3ee62270e3f1445c65b123f8aad476fde36fd3444dc2b",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 6,
+      "gsiLetter": "b",
+      "gsiCorrect": "Common Language Runtime (CLR).",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:48"
+      ],
+      "taiUids": [
+        "q-353bdfc502a8bc240e147c8fcfbc2887e2c288ff04edcc4e885e74cdbf91de93",
+        "q-2ab63d909e4734f78da75f63f1c595ceb5829661ec2a7ac45166f63c23b16ce4"
+      ],
+      "taiAnswers": [
+        "CLR (Common Language Runtime)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:48",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "same-day",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-dotnet-runtime"
+      ],
+      "note": "CLR, funciones distintas del mismo componente.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:56",
+      "gsiUid": "q-18dac8aa3e89b21926b3ee62270e3f1445c65b123f8aad476fde36fd3444dc2b",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 6,
+      "gsiLetter": "b",
+      "gsiCorrect": "Common Language Runtime (CLR).",
+      "taiIds": [
+        "Interna-2026-PI-A:primera parte:0:26",
+        "Interna-2026-PI-B:primera parte:0:27"
+      ],
+      "taiUids": [
+        "q-12564200e874f00fb70a7933a16459448e541261c95bc17ace18b40dd8077c5f",
+        "q-2bb0b88296778962c02ba46ee05578ab261c298f5cd955c2105d120e5634e04d"
+      ],
+      "taiAnswers": [
+        "CLR (Common Language Runtime)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:26",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:27",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "same-day",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-dotnet-runtime"
+      ],
+      "note": "CLR, mismo enunciado TAI en libre/PI.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-L:0:73",
+      "gsiUid": "q-a3490153a243f6a55ac3a008116dd39a9074e490e6faf46145f55a26d7bd5d49",
+      "gsiPdf": "2026-L-test.pdf",
+      "page": 8,
+      "gsiLetter": "a",
+      "gsiCorrect": "Neo4j.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:36"
+      ],
+      "taiUids": [
+        "q-045a6ab26173dedfabc81863846634810667aa564452a7efd1c4e0e8490f82df",
+        "q-b13f661bf228ad6032211c8d65da8e55cd41015094b107d9e10002bc7cb763c7"
+      ],
+      "taiAnswers": [
+        "Neo4j."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:36",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "same-day",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-nosql-types"
+      ],
+      "note": "Neo4j: grafo frente a lenguaje Cypher; mismo producto, hechos diferentes.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-L:0:70",
+      "gsiUid": "q-51477d866a86d9759b411dd068bd19c6b9dcbf09ea1edda289ed6dbd6431480f",
+      "gsiPdf": "2024-L-test.pdf",
+      "page": 7,
+      "gsiLetter": "b",
+      "gsiCorrect": "Un estándar que define las pautas para hacer que el contenido web sea accesible.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:20"
+      ],
+      "taiUids": [
+        "q-40494eaab281df2ef7e9561588d9ce0852763f141527e0790782ef91683cd573"
+      ],
+      "taiAnswers": [
+        "Unas pautas de accesibilidad de contenidos web promovidas por el W3C."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:20",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-fact",
+      "existingTaiUnitCandidates": [
+        "kb-wcag"
+      ],
+      "note": "WCAG: pautas de accesibilidad de contenido web.",
+      "method": "term-WCAG",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "gsiUid": "q-670338a025dd97bc1531296edd1c0283457a72b0db9f323f47b28b4764a65633",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "d",
+      "gsiCorrect": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c"
+      ],
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:13",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-derechos-digitales"
+      ],
+      "note": "Título X LOPDGDD: derecho digital vs NO derecho; no identidad de respuesta.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "gsiUid": "q-670338a025dd97bc1531296edd1c0283457a72b0db9f323f47b28b4764a65633",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "d",
+      "gsiCorrect": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiIds": [
+        "Interna-2023-PI-single:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-a8dcdf1a6282fafbceb343da6aebdf6303a4e592c58602201726744c24181135"
+      ],
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:3",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-derechos-digitales"
+      ],
+      "note": "Mismo tema y patrón positivo/negativo invertido.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:71",
+      "gsiUid": "q-88575e83c0e4f08599b1c66382dc8bae5a0a1eeb878acd24d43723f6524a91ad",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 7,
+      "gsiLetter": "b",
+      "gsiCorrect": "NAS se refiere a un protocolo de acceso a datos almacenados en equipos remotos, mientras SAN se refiere a una arquitectura\ncompleta de almacenamiento, definida desde la propia capa física.",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:61"
+      ],
+      "taiUids": [
+        "q-4bb6647f9a9848aec5e536cfea2b6b291284813fe98b4c14e0e303780d7750f2",
+        "q-5d5c0d61c364d6fd2de1a881a751044890913720a8dac6710adb7132880cfb70"
+      ],
+      "taiAnswers": [
+        "NAS es un dispositivo de almacenamiento compartido basado en archivos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:61",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "same-day",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-storage-san-nas"
+      ],
+      "note": "NAS/SAN; terminología literal GSI discutible (NAS no es protocolo en sí). No certificar.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "gsiUid": "q-c4c8bb2c5f0ccaab5f5020c3ff61a0a878e7c000ae330d85d2eb6b205fe1e6ea",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "a",
+      "gsiCorrect": "Crecimiento orgánico.",
+      "taiIds": [
+        "Interna-2024-PI-A:primera parte:0:4",
+        "Interna-2024-PI-B:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-3f1f0d8ee4f46ec63ed139d3b0d988501634d94956eb9e74760b2f250330d7a7",
+        "q-1947f29decbf0669935dd768679ab692da6481453f463cfcba1814ec1995a0b4"
+      ],
+      "taiAnswers": [
+        "Crecimiento de la producción y reducción del paro."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:4",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:7",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-ods-17-list"
+      ],
+      "note": "Identificación de objetivo NO ODS; distractor correcto distinto.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-L:0:1",
+      "gsiUid": "q-0cd135c7ec6f99a4968409878c8f8b415d3ce9ac59a6938fd2c3a39109bf8cd6",
+      "gsiPdf": "2026-L-test.pdf",
+      "page": 1,
+      "gsiLetter": "d",
+      "gsiCorrect": "Autorizar la celebración de tratados internacionales que impliquen obligaciones financieras para la Hacienda Pública.",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:1"
+      ],
+      "taiUids": [
+        "q-c09f65709563d8965d70d36effb5d7aa45eb60efbb694e8b65119d2ac22620aa",
+        "q-f9cfe62bab9a9c38dd1af788e11da200b48847ea030c49da1ecdf26d800b3281"
+      ],
+      "taiAnswers": [
+        "Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:1",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "same-question-pattern",
+      "existingTaiUnitCandidates": [
+        "kb-ce-art62"
+      ],
+      "note": "Funciones del Rey art. 62, identificar excepción distinta.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:20",
+      "gsiUid": "q-6afc58a5efd7400d34b28baeab1afcdc0487af96dab06b71621bc5f63584b6a3",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 3,
+      "gsiLetter": "c",
+      "gsiCorrect": "Puentes.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:71"
+      ],
+      "taiUids": [
+        "q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a"
+      ],
+      "taiAnswers": [
+        "Enrutadores (Routers)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:71",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-osi-layers"
+      ],
+      "note": "Dispositivos OSI: puente capa 2 frente a router capa 3.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:11",
+      "gsiUid": "q-045e95b22d5d4f57bb94a4e6eef1a28aa824539b8be5e3ff9dd7624dd7e9c031",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 2,
+      "gsiLetter": "b",
+      "gsiCorrect": "Enlace a datos.",
+      "taiIds": [
+        "Interna-2026-PI-A:primera parte:0:39",
+        "Interna-2026-PI-B:primera parte:0:39"
+      ],
+      "taiUids": [
+        "q-170ef0c329c43cc4f48f9e1158f1b82899b042034af5a1b4f8b4bbfd00efc855",
+        "q-b8e51b55fdfaf2a53a4a7e27ccb2872b489b76d08bf4044d174b6a5306f8b2c6"
+      ],
+      "taiAnswers": [
+        "Subcapa de Control de Enlace Lógico (LLC)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-ieee-802-llc"
+      ],
+      "note": "Capa enlace de datos vs subcapa LLC; misma materia, no misma respuesta.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-L:0:86",
+      "gsiUid": "q-935ad816eacf59a687d4d2be141cb5d2ea97b1fd2caa5a5416e37a9ab567ae04",
+      "gsiPdf": "2023-L-test.pdf",
+      "page": 9,
+      "gsiLetter": "c",
+      "gsiCorrect": "Una alerta asíncrona, sin solicitud de un agente SNMP.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:68"
+      ],
+      "taiUids": [
+        "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8"
+      ],
+      "taiAnswers": [
+        "GET BULK"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:68",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "gsi-one-day-before",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-snmp"
+      ],
+      "note": "SNMP TRAP y recuperación voluminosa son mensajes distintos.",
+      "method": "term-SNMP",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-L:0:31",
+      "gsiUid": "q-456bc2ba82bb4db343b88e80f7843ce482c8c1717a2bec656bcd4b95c01e40bf",
+      "gsiPdf": "2024-L-test.pdf",
+      "page": 4,
+      "gsiLetter": "b",
+      "gsiCorrect": "SNMP (Simple Network Management Protocol).",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:68"
+      ],
+      "taiUids": [
+        "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8"
+      ],
+      "taiAnswers": [
+        "GET BULK"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:68",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-snmp"
+      ],
+      "note": "SNMP monitorización vs mensaje específico.",
+      "method": "term-SNMP",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:84",
+      "gsiUid": "q-d5fd9d2b9f413c607508a3f68845623a566619b0fc771646aebb11a8a708a49d",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 8,
+      "gsiLetter": "d",
+      "gsiCorrect": "TRAP",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:68"
+      ],
+      "taiUids": [
+        "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8"
+      ],
+      "taiAnswers": [
+        "GET BULK"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:68",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-snmp"
+      ],
+      "note": "SNMP TRAP vs otro mensaje.",
+      "method": "term-SNMP",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-PI:0:21",
+      "gsiUid": "q-1c0ffab35bf42f00a9be101a481524b5eccbbe228b42e30d1b0d830752c2695b",
+      "gsiPdf": "2024-PI-test.pdf",
+      "page": 3,
+      "gsiLetter": "a",
+      "gsiCorrect": "Es una clase de almacenamiento de datos no volátil, donde se almacena toda la información relevante a la configuración del\nclúster de Kubernetes.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:66"
+      ],
+      "taiUids": [
+        "q-de2cfbb1369b5c9823993df21635c12383495cc18a7a1226d237e58527ee5442",
+        "q-0e82267e6377c98d06137c9fe3da2e752d8d22325580d2a4f802ed9b69bf91e4"
+      ],
+      "taiAnswers": [
+        "kube-scheduler"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:66",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "related-fact",
+      "existingTaiUnitCandidates": [
+        "kb-kubernetes-control-plane"
+      ],
+      "note": "Kubernetes etcd y plano de control: materia compartida; comprobar qué componente pide TAI.",
+      "method": "term-Kubernetes",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2023-PI:0:9",
+      "gsiUid": "q-51c3ed3aa8d9a3148435f4c0c4f1d761ee23c2e1946fca3132f4f3df3b4c437f",
+      "gsiPdf": "2023-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "b",
+      "gsiCorrect": "Diferenciación de responsabilidades.",
+      "taiIds": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:19"
+      ],
+      "taiUids": [
+        "q-bf539405141cf417f87a0f106a0f8177a31d5f832e7bb0251512e1081fc5c240",
+        "q-34ae3e7514e4637ef41d0b93278b4a054f82885e87991f04e0ef5a8d79f32fbd"
+      ],
+      "taiAnswers": [
+        "Compromiso de la seguridad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:19",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "chronology": "gsi-earlier-year",
+      "classification": "reject",
+      "existingTaiUnitCandidates": [],
+      "note": "ENS en común, pero principio y definición de compromiso son hechos distintos; no reutilizar unidad.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-L:0:72",
+      "gsiUid": "q-361791abd238496fb1ad0babaf1875324c307145672ef842809a7b549c15f785",
+      "gsiPdf": "2026-L-test.pdf",
+      "page": 7,
+      "gsiLetter": "c",
+      "gsiCorrect": "Que cualquier persona puede percibir, entender, navegar e interactuar con el sitio web.",
+      "taiIds": [
+        "Libre-2023-2023Libre1:primera parte:0:76"
+      ],
+      "taiUids": [
+        "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f"
+      ],
+      "taiAnswers": [
+        "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:76",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "reject",
+      "existingTaiUnitCandidates": [],
+      "note": "Accesibilidad web no equivale a certificados TLS.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2026-PI:0:8",
+      "gsiUid": "q-1212d16ff9b4c0dbf351f50fc2d797ec5256a025b3e6c905da0226dccb00f252",
+      "gsiPdf": "2026-PI-test.pdf",
+      "page": 1,
+      "gsiLetter": "b",
+      "gsiCorrect": "Los tribunales que actúen en ejercicio de su función judicial.",
+      "taiIds": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-873e229123b816f7af84b7696e8b9a8ac349a2019ea10df4f6126817bcef8559",
+        "q-3370d5dd3821a3131a6cdb88902820873e5b89c4208cee0f409d3a0207e9dfb3"
+      ],
+      "taiAnswers": [
+        "Minimización de datos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "reject",
+      "existingTaiUnitCandidates": [],
+      "note": "RGPD art. 37 (DPD) frente a art. 5 (minimización).",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    },
+    {
+      "gsi": "GSI-2024-L:0:86",
+      "gsiUid": "q-69de73f8ca6bdb5e5bb00a38f80128413c1e529b85ca0f356fdb42bee7a7f33b",
+      "gsiPdf": "2024-L-test.pdf",
+      "page": 9,
+      "gsiLetter": null,
+      "gsiCorrect": null,
+      "taiIds": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73"
+      ],
+      "taiUids": [
+        "q-20f11d8126fc51d766f34ae2895779ba0d4e6af952e14417f0d39b99de09c1b7"
+      ],
+      "taiAnswers": [
+        "IGRP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "chronology": "tai-earlier-year",
+      "classification": "reject",
+      "existingTaiUnitCandidates": [],
+      "note": "GSI anulada; no reutilizar respuesta.",
+      "method": "lexical",
+      "status": "reviewed-exam-evidence-not-certified-source-or-author"
+    }
+  ]
+}
