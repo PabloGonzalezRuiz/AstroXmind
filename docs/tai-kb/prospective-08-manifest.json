@@ -165,6 +165,24 @@
         "MAGERIT 4 diff"
       ],
       "date": "2026-12-27"
+    },
+    {
+      "stage": "16",
+      "keys": [
+        "p-ai-risk"
+      ],
+      "crossReferences": [
+        "p-ai-ens",
+        "p-ccn-series800"
+      ],
+      "newUnits": 0,
+      "status": "official-diff-partial",
+      "pending": [
+        "full books",
+        "historical TAI GSI mapping",
+        "PILAR v4 compatibility"
+      ],
+      "date": "2026-12-27"
     }
   ]
 }
