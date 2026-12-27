@@ -198,5 +198,12 @@
       "status": "partial-primary-audit",
       "date": "2026-12-27"
     }
-  ]
+  ],
+  "audit18": {
+    "status": "partial-inventory-verified",
+    "route": "prospective-18-route.json",
+    "audit": "prospective-18-audit.md",
+    "uniqueReferences": 52,
+    "semanticDedupPending": true
+  }
 }
