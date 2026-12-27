@@ -1,0 +1,1012 @@
+{
+  "status": "editorial-reviewed-not-importable",
+  "sources": [
+    {
+      "p": "2024-full-01.json",
+      "sha": "9d4e120701ea04556eecbc8423bcae08f50bf32b"
+    },
+    {
+      "p": "distractors-close.json",
+      "sha": "376fa91d485d9e293c87d5d2ba8d9e44eb493ae5"
+    },
+    {
+      "p": "validity-10-manifest.json",
+      "sha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+    }
+  ],
+  "library": {
+    "bank": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "zip": "libfile_13671ee8d6fc819187272f0fbabbd4a6"
+  },
+  "questions": [
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:61",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-storage-san-nas",
+      "action": "new",
+      "note": "NAS comparte archivos; SAN proporciona normalmente almacenamiento por bloques.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "SAN no necesariamente barato",
+          "unit": "kb-san",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Storage Area Network",
+          "unit": "kb-san",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "NAS archivos compartidos",
+          "unit": "kb-storage-san-nas",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Network Attached Storage",
+          "unit": "kb-nas",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:60",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-backup-321",
+      "action": "expand",
+      "note": "Backups pueden almacenarse en medios y ubicaciones distintos; snapshot no equivale necesariamente a copia independiente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Capacidad depende de retención",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Ambos automatizables",
+          "unit": "kb-backup-snapshot",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Backup en medios y ubicaciones distintos",
+          "unit": "kb-backup-321",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Snapshot estado puntual",
+          "unit": "kb-backup-snapshot",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:63",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:64",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-mail-imap-pop",
+      "action": "new",
+      "note": "IMAP permite consultar y sincronizar mensajes en servidor; POP3 orientado a descarga. IMAP también transfiere datos al cliente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "IMAP acceso y sincronización remota; descarga datos al visualizar",
+          "unit": "kb-mail-imap-pop",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Complejidad no ventaja",
+          "unit": "kb-mail-imap-pop3",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Requiere autenticación normalmente",
+          "unit": "kb-mail-imap-pop3",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "POP3 descarga; IMAP sincroniza",
+          "unit": "kb-mail-imap-pop3",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:64",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:63",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-docker-lifecycle",
+      "action": "expand",
+      "note": "Docker, containerd y Podman son tecnologías de contenedores; distinguir motor, runtime y orquestación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Docker containerd Podman",
+          "unit": "kb-docker-lifecycle",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "nginx servidor/proxy",
+          "unit": "kb-nginx",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Ubuntu distribución",
+          "unit": "kb-linux-distributions",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Debian distribución",
+          "unit": "kb-linux-distributions",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:65",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:66",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-poe",
+      "action": "new",
+      "note": "PoE transmite datos y alimentación; IEEE 802.3bt es posterior a 802.3at. Pasivo no sigue negociación IEEE.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Energía y datos",
+          "unit": "kb-poe",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Activo negocia, pasivo no necesariamente",
+          "unit": "kb-poe",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Pasivo no IEEE PoE",
+          "unit": "kb-poe",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "802.3bt posterior a at",
+          "unit": "kb-poe",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:66",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:65",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ieee-80211",
+      "action": "new",
+      "note": "IEEE 802.11 define redes locales inalámbricas WLAN.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "WLAN",
+          "unit": "kb-ieee-80211",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "MAN familia 802.16",
+          "unit": "kb-ieee-80211",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "No definición 802.11",
+          "unit": "kb-ieee-80211",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "802.11 incluye seguridad pero no definición general",
+          "unit": "kb-ieee-80211",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:67",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:69",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ccn-lucia",
+      "action": "new",
+      "note": "LUCIA: ticketing de incidentes de seguridad en ámbito ENS según examen; vigencia pendiente.",
+      "reserve": false,
+      "match": "contextual-verified",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "ATENEA formación/desafíos, verificar fuente",
+          "unit": "kb-ccn-atenea",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "MÓNICA SIEM",
+          "unit": "kb-ccn-monica",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "LUCIA tickets",
+          "unit": "kb-ccn-lucia",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "INES estado seguridad",
+          "unit": "kb-ccn-ines",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:68",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:68",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-signature-cades",
+      "action": "new",
+      "note": "CAdES usa CMS binario; adecuado para archivos grandes, incluso firma con contenido encapsulado. Distinguir XAdES y PAdES.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "CAdES CMS binario; tamaño depende estructura",
+          "unit": "kb-signature-cades",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "OOXML firma Office",
+          "unit": "kb-signature-ooxml",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "XAdES XML",
+          "unit": "kb-signature-xades",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "PAdES PDF",
+          "unit": "kb-signature-pades",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:69",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:67",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-network-attack-types",
+      "action": "new",
+      "note": "Escaneo de puertos identifica servicios; sniffing captura tráfico, spoofing suplanta origen, DDoS usa múltiples fuentes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Sniffing captura",
+          "unit": "kb-sniffing",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Spoofing suplantación",
+          "unit": "kb-spoofing",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "DDoS múltiples orígenes",
+          "unit": "kb-ddos",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Escaneo reconocimiento; también legítimo autorizado",
+          "unit": "kb-network-attack-types",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:70",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:71",
+      "answer": null,
+      "answerStatus": "annulled-both-local-templates",
+      "unit": null,
+      "action": "annulled",
+      "note": "Cable Ethernet: antecedente sin frecuencia.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "annulled",
+      "activeWeight": 0,
+      "distractorStatus": "pending-original-options",
+      "answerB": null,
+      "options": [
+        {
+          "letter": "a",
+          "note": "Cat6A 10GbE",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Cat8 25/40GbE",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Cat6 10GbE distancia limitada",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Cat5e típicamente 1GbE; pregunta anulada",
+          "unit": null,
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:71",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:70",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-lpwan",
+      "action": "new",
+      "note": "LoRaWAN, Sigfox y NB-IoT son LPWAN; BLE no se clasifica como LPWAN.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "LoRaWAN LPWAN",
+          "unit": "kb-lpwan",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "BLE no LPWAN en clasificación habitual",
+          "unit": "kb-lpwan",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Sigfox LPWAN",
+          "unit": "kb-lpwan",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "NB-IoT LPWAN",
+          "unit": "kb-lpwan",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:74",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-osi-layers",
+      "action": "expand",
+      "note": "ISO/IEC 7498-1:1994 según examen; siete capas; encaminamiento en red, MAC/LLC en enlace.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Omite enlace",
+          "unit": "kb-osi-layers",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "ISO/IEC 7498-1:1994; edición actual pendiente",
+          "unit": "kb-osi-layers",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Enrutamiento capa red",
+          "unit": "kb-osi-layers",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "MAC LLC enlace",
+          "unit": "kb-osi-layers",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:73",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:73",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-tcpip-layers",
+      "action": "new",
+      "note": "ICMP pertenece a capa Internet; TCP/UDP transporte, Telnet aplicación.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Modelo habitual cuatro capas",
+          "unit": "kb-tcpip-layers",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "TCP UDP transporte",
+          "unit": "kb-tcpip-layers",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Telnet aplicación",
+          "unit": "kb-linux-telnet",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "ICMP Internet",
+          "unit": "kb-tcpip-layers",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ipv4-limites",
+      "action": "reuse",
+      "note": "/26 bloques de 64: .71 pertenece a .64/26 y .133 a .128/26. Clases históricas, no CIDR moderno.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Clase B histórica",
+          "unit": "kb-ipv4-classful",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "/26: .64 y .128 redes distintas",
+          "unit": "kb-ipv4-limites",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Clase A histórica /8",
+          "unit": "kb-ipv4-classful",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Clase C histórica 254 hosts",
+          "unit": "kb-ipv4-classful",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:75",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:77",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-http-status",
+      "action": "expand",
+      "note": "403 Forbidden: servidor entiende petición pero rehúsa autorizarla; 401 requiere credenciales válidas.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": true,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "401 credenciales",
+          "unit": "kb-http-status",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "403 rechazo autorización",
+          "unit": "kb-http-status",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "405 método no permitido",
+          "unit": "kb-http-status",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "407 autenticación proxy",
+          "unit": "kb-http-status",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:76",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:76",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ietf",
+      "action": "new",
+      "note": "IETF desarrolla estándares técnicos de Internet; distinguir IANA, ICANN e IGF.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "IETF estándares",
+          "unit": "kb-ietf",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "IANA funciones",
+          "unit": "kb-iana",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "ICANN coordinación",
+          "unit": "kb-icann",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "IGF foro",
+          "unit": "kb-igf",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:77",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:75",
+      "answer": "a",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ftp-transfer",
+      "action": "new",
+      "note": "FTP ASCII para texto plano con conversiones de representación; binario preserva bytes.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "a",
+      "options": [
+        {
+          "letter": "a",
+          "note": "ASCII texto",
+          "unit": "kb-ftp-transfer",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Multimedia no tipo FTP estándar",
+          "unit": "kb-ftp-transfer",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Binario cualquier fichero",
+          "unit": "kb-ftp-transfer",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Imágenes binario",
+          "unit": "kb-ftp-transfer",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:78",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:80",
+      "answer": "c",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-social-engineering",
+      "action": "new",
+      "note": "Vishing por voz, smishing por SMS, whaling dirigido a altos cargos; pharming redirige a sitios falsos.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "c",
+      "options": [
+        {
+          "letter": "a",
+          "note": "Pharming redirección",
+          "unit": "kb-pharming",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "Smishing SMS",
+          "unit": "kb-smishing",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "Vishing voz",
+          "unit": "kb-social-engineering",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Whaling objetivo alto perfil",
+          "unit": "kb-whaling",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:79",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:79",
+      "answer": "d",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-honeypot",
+      "action": "new",
+      "note": "Honeypot: señuelo para observar actividad atacante; distinguir IDS, IPS y SIEM.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "d",
+      "options": [
+        {
+          "letter": "a",
+          "note": "IPS prevención",
+          "unit": "kb-ips",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "SIEM correlación",
+          "unit": "kb-siem",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "IDS detección",
+          "unit": "kb-ids",
+          "reuse2026": true,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "Honeypot señuelo",
+          "unit": "kb-honeypot",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    },
+    {
+      "A": "Libre-2024-2024Libre1Mod1:primera parte:0:80",
+      "B": "Libre-2024-2024Libre1Mod2:primera parte:0:78",
+      "answer": "b",
+      "answerStatus": "definitive-both-local-templates",
+      "unit": "kb-ccn-emma",
+      "action": "new",
+      "note": "EMMA: visibilidad y control de red según examen; comprobar catálogo CCN vigente.",
+      "reserve": false,
+      "match": "exact",
+      "status": "bank-checked",
+      "reuse2026": false,
+      "validity": "pending",
+      "activeWeight": null,
+      "distractorStatus": "pending-original-options",
+      "answerB": "b",
+      "options": [
+        {
+          "letter": "a",
+          "note": "CARMEN APT",
+          "unit": "kb-ccn-carmen",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "b",
+          "note": "EMMA respuesta histórica; vigencia pendiente",
+          "unit": "kb-ccn-emma",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "c",
+          "note": "MÓNICA SIEM",
+          "unit": "kb-ccn-monica",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        },
+        {
+          "letter": "d",
+          "note": "OLVIDO borrado seguro",
+          "unit": "kb-ccn-olvido",
+          "reuse2026": false,
+          "linkStatus": "editorial-candidate"
+        }
+      ]
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "questions": [
+        67,
+        80
+      ],
+      "url": "https://www.ccn-cert.cni.es/es/soluciones-seguridad.html",
+      "match": "functional",
+      "limitation": "EMMA not listed; current status unresolved"
+    },
+    {
+      "question": 67,
+      "url": "https://www.ccn-cert.cni.es/es/series-ccn-stic/documentos-publicos/ix-jornadas-stic-ccn-cert/1240-m2-01-actualizacion-ens-minhap-dtic/file.html#page=9",
+      "match": "pre-exam historical LUCIA INES CARMEN"
+    },
+    {
+      "question": 68,
+      "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/estrategias/pae-interoperabilidad-inicio/normas-tecnicas/Guia_NTI_politica_firma_electr_PDF_2ed_2017.pdf#page=32",
+      "match": "conceptual"
+    }
+  ],
+  "excelAudit": {
+    "conflicts": [
+      {
+        "A": 75,
+        "excel": "a",
+        "definitive": "b"
+      },
+      {
+        "A": 78,
+        "excel": "b",
+        "definitive": "c"
+      },
+      {
+        "A": 80,
+        "excel": "c",
+        "definitive": "b"
+      }
+    ],
+    "confirmed": [
+      79
+    ]
+  },
+  "limitations": [
+    "B option text not independently compared",
+    "Semantic keys and current versions pending; no tribunal attribution",
+    "Excel partial comparison"
+  ],
+  "production": false
+}
