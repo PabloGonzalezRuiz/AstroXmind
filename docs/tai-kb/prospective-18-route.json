@@ -1,0 +1,95 @@
+{
+  "status": "draft-not-importable",
+  "groups": [
+    {
+      "topic": "I.7",
+      "keys": [
+        "p-ai-act",
+        "p-ai-oversight",
+        "p-ai-privacy"
+      ]
+    },
+    {
+      "topic": "I.8",
+      "keys": [
+        "p-ccn-series800",
+        "p-ccn-updates",
+        "p-ai-ens",
+        "p-ai-risk",
+        "p-ai-hallucination",
+        "p-ai-injection",
+        "p-ai-agency"
+      ]
+    },
+    {
+      "topic": "II.6 IA",
+      "keys": [
+        "p-ml-paradigms",
+        "p-ml-tasks",
+        "p-ml-splits",
+        "p-ml-generalization",
+        "p-ml-metrics",
+        "p-genai",
+        "p-transformer",
+        "p-llm",
+        "p-tokens",
+        "p-embeddings",
+        "p-rag",
+        "p-finetuning",
+        "p-prompts",
+        "p-agents",
+        "kb-python-tensorflow",
+        "p-pytorch",
+        "p-sklearn",
+        "p-ml-training",
+        "p-mlops",
+        "p-ml-drift",
+        "p-ml-monitoring"
+      ]
+    },
+    {
+      "topic": "II.6 BI",
+      "keys": [
+        "p-bi",
+        "p-oltp-olap",
+        "kb-sql-transactions",
+        "p-olap-storage",
+        "p-etl-elt",
+        "p-data-warehouse",
+        "p-data-mart-lake",
+        "p-dimensional",
+        "p-star-snowflake",
+        "kb-kimball-outrigger",
+        "p-fact-types",
+        "p-scd",
+        "p-olap-cube",
+        "p-kpi-dashboard",
+        "p-powerbi"
+      ]
+    },
+    {
+      "topic": "III.9",
+      "keys": [
+        "p-dev-methods",
+        "p-scrum",
+        "p-ci"
+      ]
+    },
+    {
+      "topic": "IV.3",
+      "keys": [
+        "p-cloud-characteristics",
+        "p-cloud-service",
+        "p-cloud-deployment"
+      ]
+    }
+  ],
+  "counts": {
+    "references": 52,
+    "candidates": 49,
+    "reuse": 3
+  },
+  "canonicalIdsPending": true,
+  "frequencyChanges": false,
+  "production": false
+}
