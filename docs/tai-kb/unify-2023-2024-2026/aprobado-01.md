@@ -76,3 +76,7 @@ Plan de examen propuesto: 65 min teórico, 40 min práctico (incluye escaneo de 
 ## Gate y continuación
 
 TAI-KB-APROBADO-02: obtener definitiva A/B y enunciados faltantes, cerrar mapeos y trazabilidad fuente/fragmento, reconciliar vigencia exacta de IA y demás novedades, construir tarjetas y casos originales para diagnóstico y medir tiempo/aciertos. No activar rutas oficiales ni publicar conocimiento sin las garantías pendientes. El JSON contiene 145 filas históricas más seis claves de margen, trazabilidad por pregunta, nueve módulos, puentes, auditoría de sensibilidad y orden. El proyecto de validación completa continúa separado. Sin Codex, API de pago o producción.
+
+## Preferencia posterior de Pablo
+
+Sistemas (II+IV) como preparación principal, Desarrollo (II+III) como plan B si falta tiempo o el diagnóstico personal lo aconseja. [Investigación de redes y laboratorio offline](systems-first.md), [datos](systems-first.json). No modificar requisitos de novedades ni catalogación histórica.
