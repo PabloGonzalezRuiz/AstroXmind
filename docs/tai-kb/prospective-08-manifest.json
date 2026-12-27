@@ -183,6 +183,20 @@
         "PILAR v4 compatibility"
       ],
       "date": "2026-12-27"
+    },
+    {
+      "stage": "17",
+      "keys": [
+        "p-ai-risk"
+      ],
+      "crossReferences": [
+        "p-ai-ens",
+        "p-ccn-series800"
+      ],
+      "document": "docs/tai-kb/prospective-17-magerit.md",
+      "newUnits": 0,
+      "status": "partial-primary-audit",
+      "date": "2026-12-27"
     }
   ]
 }
