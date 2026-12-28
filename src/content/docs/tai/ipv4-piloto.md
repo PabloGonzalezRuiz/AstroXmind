@@ -176,3 +176,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-tls13](doc:Fuentes.RFC8446) — TLS 1.3.
 - [kb-vpn-protocols](doc:Fuentes.RFC4301) — Protocolos VPN.
 - [kb-windows-sfc](doc:Fuentes.Microsoft.SFC) — System File Checker.
+
+## Ampliación D18
+
+- [kb-bus-termination](doc:Fuentes.Network.Topology) — Terminación de bus.
+- [kb-itu](doc:Fuentes.ITU) — Sectores.
+- [kb-network-star](doc:Fuentes.Network.Topology) — Estrella.
+- [kb-plastic-fiber](doc:Fuentes.IEC.POF) — Fibra óptica plástica.
+- [p-vc-equipment](doc:Fuentes.Videoconference.Equipment) — Equipamiento (prospectivo; sin frecuencia histórica).
+- [p-vc-codecs](doc:Fuentes.Videoconference.Equipment) — Códecs (prospectivo; sin frecuencia histórica).
+- [p-vc-webrtc](doc:Fuentes.RFC8825) — WebRTC (prospectivo; sin frecuencia histórica).
+- [p-vc-security](doc:Fuentes.RFC8825) — Seguridad de videoconferencias (prospectivo; sin frecuencia histórica).
+- [p-vc-reunete](doc:Fuentes.AGE.Reunete) — Servicio REÚNETE (prospectivo; sin frecuencia histórica).
+- [p-cloud-characteristics](doc:Fuentes.NIST.SP800145) — Essential Characteristics (prospectivo; sin frecuencia histórica).
