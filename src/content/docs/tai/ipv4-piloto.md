@@ -29,6 +29,13 @@ Recorrido parcial de seis unidades de conocimiento con 22 registros históricos 
 - [Códigos HTTP](doc:Fuentes.RFC9110) — 15. Status Codes.
 - [Redirecciones HTTPS](doc:Fuentes.RFC9110) — 15.4 Redirection 3xx.
 
+## Ampliación estratégica D03
+
+- [kb-dhcp-relay](doc:Fuentes.RFC1542) — 4. BOOTP Relay Agents.
+- [kb-osi-layers](doc:Fuentes.ITU.X200) — 6. Introduction to the specific OSI layers.
+- [kb-vlan-8021q](doc:Fuentes.IEEE8021Q) — Etiquetado VLAN — localizador editorial provisional.
+- [kb-windows-dns-flush](doc:Fuentes.Microsoft.Ipconfig) — Parameters.
+
 ## Trazabilidad
 
 Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaciones permanecen allí, incluida una anulada. No equivalen a 22 preguntas distintas ni a cobertura certificada.
