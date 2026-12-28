@@ -150,3 +150,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-sql-server-ml](doc:Fuentes.Microsoft.SQLML) — Machine Learning Services.
 - [kb-sql-transactions](doc:Fuentes.PostgreSQL.SQL) — Transacciones.
 - [kb-sql-trigger](doc:Fuentes.PostgreSQL.SQL) — Triggers.
+
+## Ampliación D16
+
+- [kb-abstract-data-type](doc:Fuentes.NIST.DADS) — Tipos abstractos de datos.
+- [kb-arrays](doc:Fuentes.NIST.DADS) — Arrays.
+- [kb-cisc](doc:Fuentes.Computer.Architecture) — CISC.
+- [kb-cpu-alu](doc:Fuentes.Computer.Architecture) — ALU.
+- [kb-cpu-cache](doc:Fuentes.Computer.Architecture) — Caché.
+- [kb-dijkstra](doc:Fuentes.NIST.DADS) — Dijkstra.
+- [kb-flynn](doc:Fuentes.Computer.Architecture) — Taxonomía de Flynn.
+- [kb-queue](doc:Fuentes.NIST.DADS) — Colas.
+- [kb-red-black-tree](doc:Fuentes.NIST.DADS) — Árbol rojo-negro.
+- [kb-tree-234](doc:Fuentes.NIST.DADS) — Árbol 2-3-4.
