@@ -43,10 +43,50 @@
         "W02–W60"
       ],
       "next": "W02"
+    },
+    {
+      "task": "W02",
+      "status": "passed",
+      "parentCommit": "c6ccd2013e9b53a0b313b01eaa57575d272566c3",
+      "commitMessage": "tai(wiki-final): W02 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 2700,
+        "references": 193
+      },
+      "evidence": {
+        "audit": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
+        "auditCommit": "36437f63d9c8c7e112b15e957c90c72b875173c2",
+        "historicalCatalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+        "libraryBank": {
+          "id": "libfile_6403827cbb4c8191926f364ccab961aa",
+          "version": 2,
+          "sha256": "7c1f991e80315f19ac461477ff8f758b10f7389e74ca7d9851117e714d6b2323"
+        },
+        "templateZip": {
+          "id": "libfile_61ca6ee2b2148191988722837850b196",
+          "sha256": "3ea8c82ceefb83d73f93754fa0c491ac27c74bdbf4df6de61ac4e9db2093c685",
+          "fivePdfHashes": "match audit exactly"
+        },
+        "accept01": {
+          "id": "libfile_82ca2b79084c8191b79096f07112d186",
+          "sha256": "a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f",
+          "readOnly": true
+        },
+        "uidCheck": "675 exact IDs and UIDs; all stems and four options in bank; no regeneration"
+      },
+      "remaining": [
+        "W03–W60; four A/B alternative mappings unresolved; prior audit FAIL"
+      ],
+      "next": "W03"
     }
   ],
   "remaining": [
-    "W02–W60"
+    "W03–W60; four A/B alternative mappings unresolved; prior audit FAIL"
   ],
-  "next": "W02"
+  "next": "W03"
 }
