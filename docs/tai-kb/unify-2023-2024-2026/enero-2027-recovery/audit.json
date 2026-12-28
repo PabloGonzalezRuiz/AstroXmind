@@ -1,0 +1,83 @@
+{
+  "sheets": 168,
+  "nodes": 19785,
+  "links": 13785,
+  "uniqueDestinations": 4486,
+  "sha256": "a13a02fdee4789d46d87b4c1f99f90d9208ec836c27c1ffdac6f3cbacbf0c277",
+  "bytes": 2565628,
+  "unitKeys": 832,
+  "originalUnits": 163,
+  "addedCatalogKeys": 669,
+  "strategicCore": 197,
+  "strategyNonReview": 173,
+  "strategyReview": 24,
+  "noveltyReferences": 48,
+  "recoveredNewCoreFacts": 34,
+  "catalogEvidence": {
+    "direct_explanation": 230,
+    "alternative_explanation": 523,
+    "no_explanation": 20,
+    "core_added_explanation": 34
+  },
+  "gsiLinkedRows": 28,
+  "gsiClassifications": {
+    "same-fact": 11,
+    "related-fact": 15,
+    "same-question-pattern": 6,
+    "reject": 4
+  },
+  "tribunalSourceRecords": 21,
+  "sourceCommit": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "priorCommit": "b5989c08623e62ce6f07f80ad8102a875dcf9fee",
+  "originalV3SHA256": "b0da4d944960931614696924c940823595a4ceab9568e9ef1a983b8acee65a8c",
+  "status": "recovered-candidate-not-certified-not-importable",
+  "examMetrics": {
+    "new_groups": 260,
+    "groups_with_primary": 401,
+    "occurrences": 675,
+    "options_with_destination": 2359,
+    "options_context_only": 80,
+    "options_explained": 2652,
+    "reused_groups": 145,
+    "options_pending_destination": 112,
+    "groups_missing_primary": 4,
+    "options_no_independent_unit": 229
+  },
+  "optionPendingReasons": {
+    "unlinked-review-pending": 61,
+    "editorial-candidate": 43,
+    "unresolved-model-equivalence": 8
+  },
+  "inverseUnits": 786,
+  "inverseEdges": 2808,
+  "gsiPendingDestinations": 4,
+  "questionsByAnswerStatus": {
+    "provisional-only": 39,
+    "annulment-reported-prior-batches": 6,
+    "definitive-copy-transcribed-prior-batch": 90,
+    "definitive-local-template-A-and-B": 20,
+    "definitive-both-local-templates": 111,
+    "annulled-both-local-templates": 4,
+    "provisional-A": 115,
+    "provisional-A-verified-local-PDF": 20
+  },
+  "questionsMissingStem": 0,
+  "questionsMappingConflict": 27,
+  "certifiedActive": 0,
+  "physicalXMindTest": "not-run",
+  "priorNativeReaderTest": "V3 exact hash verified; V4 native client/reader not rerun",
+  "bankExactUidIdOptionsMatched": 675,
+  "bankSourceSha256": "7c1f991e80315f19ac461477ff8f758b10f7389e74ca7d9851117e714d6b2323",
+  "bankRecoveredOccurrenceStems": 270,
+  "bankRecoveredGroupStems": 135,
+  "originalExamArchive": {
+    "filename": "00_ExamenesOficialesTAI.zip",
+    "entries": 72,
+    "2026": [
+      "2026Libre1Mod1.pdf",
+      "2026Libre1Mod2.pdf",
+      "2026Libre1Mod1(RESPUESTAS).pdf"
+    ],
+    "definitive2026InArchive": false
+  }
+}

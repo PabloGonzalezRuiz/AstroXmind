@@ -44,3 +44,8 @@ Fuente contrastada: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 (a
 - rebuild.mjs: generador determinista offline; usa Node estándar, verifica SHA Git de los ocho archivos originales indicados en catalog-index.json. Recuperar cada archivo de su ref indicado (los tres consolidated-* pertenecen a la rama previa). Ejecutar `node rebuild.mjs /ruta/entradas /ruta/salida-nueva`. Comparar los JSON generados byte por byte. La función de construcción y sus invariantes se ejecutaron dos veces con salida idéntica en la sesión; el envoltorio CLI no se ejecutó en esta sesión.
 
 Siguiente: TAI-KB-UNIFY-VALIDATE-01. Resolver primero plantillas definitivas y anomalías directas, verificar proposición vigente y epígrafe por relación empezando por los 277 candidatos fundamentales de alcance curricular, después revisar el resto y certificar recorridos; contrastar asociaciones ambiguas y reconciliar IDs canónicos antes de importar. Sin Codex, sin API de pago y sin producción.
+
+
+## Prioridad exclusiva 28-12-2026 · recuperación Enero 2027
+
+[Inventario, carencias y resultado](enero-2027-recovery/README.md) · [auditoría](enero-2027-recovery/audit.json). Primero XMind estratégico único (197 referencias del plan, 163+34) y estudio; después recorridos de examen y navegación inversa. Se han materializado candidatos con 405 grupos, 675 ocurrencias y 270 enunciados recuperados por UID. No certificado: definitivo 2026 y destinos pendientes. Aplazar planificador, convergencia importación/navegación y demás desarrollo. Sin cambios de producción. Siguiente imprescindible: aceptación física XMind y definitivas, no refactorización.
