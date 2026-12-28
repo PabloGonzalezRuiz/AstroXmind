@@ -512,6 +512,12 @@
     "Fuentes.RFC5280",
     "Fuentes.RFC8446",
     "Fuentes.RFC4301",
-    "Fuentes.Microsoft.SFC"
+    "Fuentes.Microsoft.SFC",
+    "Fuentes.ITU",
+    "Fuentes.IEC.POF",
+    "Fuentes.Videoconference.Equipment",
+    "Fuentes.RFC8825",
+    "Fuentes.AGE.Reunete",
+    "Fuentes.NIST.SP800145"
   ]
 }
