@@ -327,5 +327,25 @@
     "Question and option text not independently checked",
     "No build or rendered anchor test",
     "No production publication"
-  ]
+  ],
+  "certification": {
+    "status": "blocked",
+    "linuxSource": "https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in",
+    "verifiedCommands": [
+      "ip route show",
+      "ip route get",
+      "ip route add",
+      "ip route del",
+      "ip route replace",
+      "ip route add default via"
+    ],
+    "pending": [
+      "canonical source skeletons",
+      "stable navigation identities",
+      "original question and option comparison",
+      "semantic duplicate audit",
+      "build and rendered navigation"
+    ],
+    "advance": false
+  }
 }
