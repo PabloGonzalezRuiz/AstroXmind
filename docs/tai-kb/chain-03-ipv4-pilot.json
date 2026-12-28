@@ -43,7 +43,10 @@
         "additionalHeadings": [
           "Packet Generation",
           "Packet Reception"
-        ]
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     },
     {
@@ -114,7 +117,10 @@
             "heading": "2.1 Addressing",
             "anchorCandidate": "21-addressing"
           }
-        ]
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     },
     {
@@ -167,7 +173,10 @@
         "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
         "heading": "2.2.5.2 IP Addressing and Routing",
         "anchorCandidate": "2252-ip-addressing-and-routing",
-        "additionalHeadings": []
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     },
     {
@@ -269,7 +278,10 @@
         "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
         "heading": "4.2.3.1 IP Broadcast Addresses",
         "anchorCandidate": "4231-ip-broadcast-addresses",
-        "additionalHeadings": []
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     },
     {
@@ -333,7 +345,10 @@
         "path": "src/content/docs/fuentes/tecnologia/iproute2-ip-route.md",
         "heading": "DESCRIPTION",
         "anchorCandidate": "description",
-        "additionalHeadings": []
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     },
     {
@@ -371,7 +386,10 @@
         "anchorCandidate": "3312-gateway-selection",
         "additionalHeadings": [
           "3.3.1.1 Local/Remote Decision"
-        ]
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
       }
     }
   ],
@@ -436,6 +454,17 @@
         "rendered anchors",
         "iproute2 revision"
       ]
+    },
+    "identityCheck": {
+      "task": "LITE-C01",
+      "registryCommit": "30a9b6bdeca85f245e9906f3ad15717b66fab053",
+      "issued": 453,
+      "unique": 453,
+      "previousPreserved": 448,
+      "newDocuments": 5,
+      "primaryHeadingsVerified": 6,
+      "scope": "registry and five source frontmatters; repository-wide live frontmatter scan not performed",
+      "blockIds": "not assigned"
     }
   }
 }
