@@ -166,7 +166,7 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 
 ## Ampliación D17
 
-- [kb-cpd-tia942](doc:Fuentes.TIA.942) — Clasificación de centros de datos.
+- [kb-cpd-tia942](doc:Fuentes.TIA942) — Clasificación de centros de datos.
 - [kb-lpwan](doc:Fuentes.RFC8376) — LPWAN.
 - [kb-network-switching](doc:Fuentes.Cisco.Switching) — Conmutación y seguridad de puertos.
 - [kb-pharming](doc:Fuentes.NIST.CSRC.Glossary) — Pharming.
