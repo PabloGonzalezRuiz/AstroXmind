@@ -163,3 +163,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-queue](doc:Fuentes.NIST.DADS) — Colas.
 - [kb-red-black-tree](doc:Fuentes.NIST.DADS) — Árbol rojo-negro.
 - [kb-tree-234](doc:Fuentes.NIST.DADS) — Árbol 2-3-4.
+
+## Ampliación D17
+
+- [kb-cpd-tia942](doc:Fuentes.TIA.942) — Clasificación de centros de datos.
+- [kb-lpwan](doc:Fuentes.RFC8376) — LPWAN.
+- [kb-network-switching](doc:Fuentes.Cisco.Switching) — Conmutación y seguridad de puertos.
+- [kb-pharming](doc:Fuentes.NIST.CSRC.Glossary) — Pharming.
+- [kb-poe](doc:Fuentes.IEEE8023) — Power over Ethernet.
+- [kb-switch-port-security](doc:Fuentes.Cisco.Switching) — Conmutación y seguridad de puertos.
+- [kb-tls-certificate](doc:Fuentes.RFC5280) — Certificados TLS.
+- [kb-tls13](doc:Fuentes.RFC8446) — TLS 1.3.
+- [kb-vpn-protocols](doc:Fuentes.RFC4301) — Protocolos VPN.
+- [kb-windows-sfc](doc:Fuentes.Microsoft.SFC) — System File Checker.
