@@ -50,3 +50,11 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-ftp-transfer](doc:Fuentes.RFC959) — 3.2 Establishing Data Connections.
 - [kb-sftp-ftps](doc:Fuentes.RFC4217) — 3. Overview.
 - [kb-ssh-scp](doc:Fuentes.RFC4251) — 1. Introduction.
+
+## Ampliación D06
+
+- [kb-firewalld-zones](doc:Fuentes.Firewalld.Zones) — Description.
+- [kb-sip-nat](doc:Fuentes.RFC3581) — 3. Client Behavior.
+- [kb-ssh-scp](doc:Fuentes.OpenSSH.Scp) — DESCRIPTION.
+- [kb-sftp-ftps](doc:Fuentes.OpenSSH.Sftp) — DESCRIPTION.
+- [kb-squid](doc:Fuentes.Squid.Config) — http_access — localizador editorial.
