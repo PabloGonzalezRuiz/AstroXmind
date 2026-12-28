@@ -492,6 +492,13 @@
     "Fuentes.Checkmk",
     "Fuentes.Mail.Protocols",
     "Fuentes.RFC3411",
-    "Fuentes.SNIA.Storage"
+    "Fuentes.SNIA.Storage",
+    "Fuentes.NIST.FIPS186",
+    "Fuentes.NIST.FIPS180",
+    "Fuentes.Microsoft.MDM",
+    "Fuentes.NIST.SP80063B",
+    "Fuentes.ETSI.CAdES",
+    "Fuentes.ETSI.PAdES",
+    "Fuentes.NIST.NVD"
   ]
 }
