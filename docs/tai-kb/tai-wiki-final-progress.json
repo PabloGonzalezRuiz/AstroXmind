@@ -83,10 +83,49 @@
         "W03–W60; four A/B alternative mappings unresolved; prior audit FAIL"
       ],
       "next": "W03"
+    },
+    {
+      "task": "W03",
+      "status": "inventoried",
+      "parentCommit": "d96f0374f6faa44a57b16c12807fdc814b5791a0",
+      "commitMessage": "tai(wiki-final): W03 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "alternatives": 1620,
+        "references": 193
+      },
+      "evidence": {
+        "candidate": "docs/tai-kb/tai-wiki-estrategico-04-candidate.json",
+        "referenceMethods": {
+          "stableAnchor": 124,
+          "aliasBeforeHeading": 62,
+          "wholeArticle": 7
+        },
+        "documents": 106,
+        "auditScope": "193 existing structurally resolved; S=179 context supported, W=8 read external route, not independent certification; 1269 U pending; other review codes retained",
+        "reuseSources": [
+          "historical catalog index and shards at 12b6c063",
+          "2023-full-close.json",
+          "2024-full-close.json",
+          "distractors-close.json",
+          "validity-10-manifest.json",
+          "prospective-21-freeze.json",
+          "retrospective-cover-06-route.json",
+          "tribunal-sources.json"
+        ],
+        "fullyCertifiedSemanticReferences": "not claimed"
+      },
+      "remaining": [
+        "W04–W60; no regeneration of evidenced content"
+      ],
+      "next": "W04"
     }
   ],
   "remaining": [
-    "W03–W60; four A/B alternative mappings unresolved; prior audit FAIL"
+    "W04–W60; no regeneration of evidenced content"
   ],
-  "next": "W03"
+  "next": "W04"
 }
