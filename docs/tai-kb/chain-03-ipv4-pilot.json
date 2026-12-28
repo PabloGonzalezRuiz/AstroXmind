@@ -466,5 +466,23 @@
       "scope": "registry and five source frontmatters; repository-wide live frontmatter scan not performed",
       "blockIds": "not assigned"
     }
+  },
+  "studyRoute": {
+    "task": "LITE-C02",
+    "documentId": "TAI.IPv4Piloto",
+    "path": "src/content/docs/tai/ipv4-piloto.md",
+    "keys": [
+      "kb-ipv4-cidr",
+      "kb-ipv4-capacidad",
+      "kb-ipv4-limites",
+      "kb-network-gateway",
+      "kb-arp",
+      "kb-linux-routing"
+    ],
+    "linkCount": 7,
+    "relationshipCount": 22,
+    "status": "document-links-unrendered",
+    "routeCommit": "0dafab76bfdaff20422969008bd763273900b223",
+    "registryCommit": "7e1e9b7efc296f1248e7d129ec58cba779716f1c"
   }
 }
