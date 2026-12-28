@@ -499,6 +499,10 @@
     "Fuentes.NIST.SP80063B",
     "Fuentes.ETSI.CAdES",
     "Fuentes.ETSI.PAdES",
-    "Fuentes.NIST.NVD"
+    "Fuentes.NIST.NVD",
+    "Fuentes.Database.Theory",
+    "Fuentes.MySQL.Accounts",
+    "Fuentes.PostgreSQL.SQL",
+    "Fuentes.Microsoft.SQLML"
   ]
 }
