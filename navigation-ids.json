@@ -474,6 +474,9 @@
     "Fuentes.Squid.Config",
     "Fuentes.RFC8952",
     "Fuentes.NIST.CSRC.Glossary",
-    "Fuentes.RFCEditor.Process"
+    "Fuentes.RFCEditor.Process",
+    "Fuentes.IEEE8023",
+    "Fuentes.IEEE80211",
+    "Fuentes.Network.Topology"
   ]
 }
