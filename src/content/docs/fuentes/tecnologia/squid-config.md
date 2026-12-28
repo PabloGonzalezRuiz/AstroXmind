@@ -1,0 +1,14 @@
+---
+navigation:
+  id: Fuentes.Squid.Config
+  parent: Fuentes
+  order: 42040
+title: "Squid — configuración"
+slug: fuentes/tecnologia/squid-config
+---
+
+[Fuente original](https://www.squid-cache.org/Doc/config/). Síntesis parcial ampliable. Contraste de examen y versión pendiente.
+
+## http_access — localizador editorial
+
+Squid actúa como proxy HTTP y puede almacenar respuestas en caché conforme a sus reglas. acl define criterios y http_access controla acceso. El proxy inverso y el filtrado de acceso no equivalen necesariamente a un WAF.
