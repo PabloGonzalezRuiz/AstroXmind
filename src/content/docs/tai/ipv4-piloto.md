@@ -137,3 +137,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-signature-pades](doc:Fuentes.ETSI.PAdES) — PAdES.
 - [kb-social-engineering](doc:Fuentes.NIST.CSRC.Glossary) — Ingeniería social.
 - [kb-vulnerability-nvd](doc:Fuentes.NIST.NVD) — NVD y CVE.
+
+## Ampliación D15
+
+- [kb-db-anomalies](doc:Fuentes.Database.Theory) — Anomalías y normalización.
+- [kb-mysql-accounts](doc:Fuentes.MySQL.Accounts) — Administración de cuentas.
+- [kb-nosql-types](doc:Fuentes.Database.Theory) — Tipos NoSQL.
+- [kb-object-db-types](doc:Fuentes.Database.Theory) — Bases de datos de objetos.
+- [kb-object-identity](doc:Fuentes.Database.Theory) — Identidad de objeto.
+- [kb-oql](doc:Fuentes.Database.Theory) — OQL.
+- [kb-sql-command-types](doc:Fuentes.PostgreSQL.SQL) — Tipos de comandos.
+- [kb-sql-server-ml](doc:Fuentes.Microsoft.SQLML) — Machine Learning Services.
+- [kb-sql-transactions](doc:Fuentes.PostgreSQL.SQL) — Transacciones.
+- [kb-sql-trigger](doc:Fuentes.PostgreSQL.SQL) — Triggers.
