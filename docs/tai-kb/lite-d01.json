@@ -93,7 +93,16 @@
         "documentId": "Fuentes.RFC1542",
         "path": "src/content/docs/fuentes/tecnologia/rfc-1542.md",
         "heading": "4. BOOTP Relay Agents",
-        "source": "https://www.rfc-editor.org/rfc/rfc1542.html"
+        "source": "https://www.rfc-editor.org/rfc/rfc1542.html",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.RFC2131",
+            "path": "src/content/docs/fuentes/tecnologia/rfc-2131.md",
+            "heading": "4. DHCP client-server interaction",
+            "source": "https://datatracker.ietf.org/doc/html/rfc2131"
+          }
+        ]
       }
     },
     {
@@ -1162,8 +1171,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "Microsoft Learn route"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.Route",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "heading": "Syntax",
+        "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008"
       }
     }
   ],
@@ -1225,5 +1237,22 @@
       "kb-windows-route"
     ],
     "blocker": "Microsoft Learn route page not accessible in source retrieval; no destination asserted"
+  },
+  "d04": {
+    "status": "physical-integration-complete-semantic-pending",
+    "sources": [
+      {
+        "id": "Fuentes.Microsoft.Route",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "commit": "7c6f81c33229af1b5b5d8e063fe7e26cf8ffc3d6"
+      },
+      {
+        "id": "Fuentes.RFC2131",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-2131.md",
+        "commit": "898676a28389e21585e5bce2f5178a0172a34c25"
+      }
+    ],
+    "ieeeReview": "IEEE 802.1Q-2022 edition identified; exact tag-format clause not verified; retain editorial locator",
+    "remaining": []
   }
 }
