@@ -466,6 +466,11 @@
     "Fuentes.RFC2131",
     "Fuentes.RFC959",
     "Fuentes.RFC4217",
-    "Fuentes.RFC4251"
+    "Fuentes.RFC4251",
+    "Fuentes.Firewalld.Zones",
+    "Fuentes.RFC3581",
+    "Fuentes.OpenSSH.Scp",
+    "Fuentes.OpenSSH.Sftp",
+    "Fuentes.Squid.Config"
   ]
 }
