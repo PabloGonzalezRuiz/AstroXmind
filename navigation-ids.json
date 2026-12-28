@@ -457,6 +457,10 @@
     "TAI.IPv4Piloto",
     "Fuentes.RFC8200",
     "Fuentes.RFC4291",
-    "Fuentes.RFC9110"
+    "Fuentes.RFC9110",
+    "Fuentes.RFC1542",
+    "Fuentes.ITU.X200",
+    "Fuentes.IEEE8021Q",
+    "Fuentes.Microsoft.Ipconfig"
   ]
 }
