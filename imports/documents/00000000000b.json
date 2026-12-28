@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2007-19814.pdf",
+    "bytes": 185369,
+    "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "receipt": "000000000002.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-28T12:20:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "### Artículo 4. Régimen administrativo de la reutilización.\n\n1\\. Los documentos de los sujetos previstos en el artículo 2 serán reutilizables en los términos previstos en esta ley. Dichos sujetos velarán porque los documentos a los que se aplica esta normativa puedan ser reutilizados para fines comerciales o no comerciales de conformidad con alguna o algunas de las siguientes modalidades:\n\na) Reutilización de documentos puestos a disposición del público sin sujeción a condiciones.\n\nb) Reutilización de documentos puestos a disposición del público con sujeción a condiciones establecidas en licencias-tipo.\n\nc) Reutilización de documentos previa solicitud, conforme al procedimiento previsto en el artículo 10 o, en su caso, en la normativa autonómica, pudiendo incorporar en estos supuestos condiciones establecidas en una licencia.\n\nd) Acuerdos exclusivos conforme el procedimiento previsto en el artículo 6.\n\n2\\. La reutilización de documentos no estará sujeta a condiciones a menos que estas sean objetivas, proporcionadas, no discriminatorias y estén justificadas por un objetivo de interés público. En los supuestos de sujeción, las condiciones se fijarán en una licencia.\n\nLos sujetos previstos en el artículo 2 podrán facilitar licencias-tipo para la reutilización de documentos, las cuales deberán estar disponibles en formato digital y ser procesables electrónicamente.\n\n3\\. Las condiciones incorporadas en las licencias habrán de respetar los siguientes criterios:\n\na) Deberán ser claras, justas y transparentes.\n\nb) No deberán restringir las posibilidades de reutilización ni limitar la competencia.\n\nc) No deberán ser discriminatorias para categorías comparables de reutilización, incluida la reutilización transfronteriza.\n\n4\\. Los sujetos a que se refieren los párrafos a) y b) del artículo 2 no ejercerán el derecho del fabricante de una base de datos previsto en el artículo 133 de la Ley 5/1998, de 6 de marzo, de incorporación al Derecho español de la Directiva 96/9/CE, del Parlamento Europeo y del Consejo, sobre la protección jurídica de las bases de datos, para evitar la reutilización de documentos o restringir la reutilización más allá de los límites establecidos en esta Ley.\n\n5\\. Los sujetos previstos en el artículo 2 crearán dispositivos y sistemas de gestión documental que permitan a los ciudadanos una recuperación eficaz de la información, disponible en línea y que enlacen con los dispositivos y sistemas de gestión puestos a disposición por otras Administraciones. Asimismo, facilitarán herramientas informáticas que permitan el acceso en línea a los listados de los documentos que puedan ser ampliamente reutilizables y la búsqueda de los documentos disponibles para su reutilización, con los metadatos pertinentes de conformidad con lo establecido en las normas técnicas de interoperabilidad, accesibles, siempre que sea posible y apropiado, en línea y en formato legible por máquina.\n\nLos sujetos previstos en los párrafos a) y b) del artículo 2 promoverán la creación de sistemas que permitan la conservación de los documentos disponibles para su reutilización.\n\nLa Administración General del Estado mantendrá el catálogo nacional de información pública reutilizable en el que se pondrán a disposición los conjuntos de datos relativos a los documentos a los que aplica la presente Ley, en formatos accesibles, fáciles de localizar y reutilizables. Este catálogo dará cobertura, al menos, al ámbito de la Administración General del Estado y a sus organismos y entidades de derecho público vinculados o dependientes. Los posibles catálogos de información pública reutilizable establecidos por el resto de sujetos previstos en el artículo 2 deberán interoperar con el catálogo nacional cumpliendo las Normas Técnicas de Interoperabilidad que se establezcan al respecto.\n\nLos catálogos de información pública reutilizable proporcionarán información sobre los derechos previstos en esta ley y ofrecerán la ayuda pertinente.\n\nEn la medida de lo posible, se facilitará la búsqueda multilingüe de los documentos, en particular permitiendo la agregación de metadatos a escala de la Unión Europea.\n\n6\\. La reutilización de documentos que contengan datos de carácter personal se regirá por lo dispuesto en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.\n\n7\\. La utilización de los conjuntos de datos se realizará por parte de los usuarios o agentes de la reutilización bajo su responsabilidad y riesgo, correspondiéndoles en exclusiva a ellos responder frente a terceros por daños que pudieran derivarse de ella.\n\nLos sujetos previstos en el artículo 2 no serán responsables del uso que de su información hagan los agentes reutilizadores ni tampoco de los daños sufridos o pérdidas económicas que, de forma directa o indirecta, produzcan o puedan producir perjuicios económicos, materiales o sobre datos, provocados por el uso de la información reutilizada.\n\n8\\. La puesta a disposición de un documento para su reutilización no supone renuncia al derecho a su explotación, ni es impedimento para la modificación de los datos que en el mismo consten como consecuencia del ejercicio de funciones o competencias de dicho sujeto.\n\n9\\. Igualmente, no se podrá indicar, de ningún modo, que los sujetos previstos en el artículo 2 pertenecientes al ámbito estatal titulares de la información reutilizada participan, patrocinan o apoyan la reutilización que se lleve a cabo de ella.\n\n",
+      "sha256": "44e434ae255119c7e14a93548b623c18cc99cc503b096fc03204ee86ef393c37"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2007-19814",
+    "unit": "s000009",
+    "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+    "unitHash": "293dca6a6d3a6cb0a4ab85812fbc76b9874df2d36485d6d350c409c25a76062c"
+  },
+  "documentId": "00000000000b",
+  "baseRevision": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "aliases": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  }
+}

@@ -285,3 +285,40 @@ test('forward recovery of compatible block content preserves body identities and
  const later=applyContentPlan(current,expanded,'1'.repeat(40));
  assert.throws(()=>planDocumentNavigationRestore(later,historical,['A'],{includeBlocks:true}),/mismas identidades/);
 });
+
+test('EL-INT-04 explicit source-backed extension transition, same anchor and block, atomic rename, history and rejection',async()=>{
+ const {planLegislativeTransition}=await import('../src/lib/navigation/legislative-transition.mjs');
+ const {saveLegislativeTransition}=await import('../src/lib/navigation/document-persist.mjs');
+ const {sealImportRecord,makeOriginal,corpusMarker}=await import('../src/lib/navigation/document-import-format.mjs');
+ const {readContentBlocks,renderContentBlocks,contentAnchors}=await import('../src/lib/navigation/document-blocks.mjs');
+ const snap=fixture(),id='00000000000f',path=dir+'estudio-documentos/'+id+'.md',heading='### Artículo 1. Objeto.',literal='Texto literal.',raw=heading+'\n\n'+literal+'\n\n';
+ const original=await makeOriginal('BOE-A-2000-1.pdf',new TextEncoder().encode('original de prueba'));
+ const record=await sealImportRecord({original,method:'pdf-text',created:'2026-12-28T12:00:00.000Z',blocks:[{id:'b1',kind:'markdown',markdown:raw}],corpus:{norm:'BOE-A-2000-1',unit:'s1',version:'a'.repeat(64)}});
+ const body=renderContentBlocks([{id:id+':b1',kind:'markdown',markdown:raw}],path);
+ const header=nav('"'+id+'"','Root',30).replace('title: "'+id+'"','title: Artículo 1. Objeto.').replace('---\n','---\n# astroxmind-import: imports/documents/'+id+'.json | original-sha256: '+original.sha256+'\n'+corpusMarker(record.corpus)).trimEnd()+'\n';
+ snap.documents.push({path,source:header+body,sha:gitSha(header+body)});
+ const receiptSource=JSON.stringify({...record,documentId:id});
+ const extraFiles=[{path:'imports/documents/'+id+'.json',source:receiptSource,sha:gitSha(receiptSource)}];
+ const proposal={documentId:id,sourcePath:path,blockId:'b1',managedBlockId:id+':b1',blockSha256:record.blocks[0].sha256,receiptMarkdown:raw,originalSha256:original.sha256,corpus:record.corpus,source:literal,pmd:'- **Artículo 1 — OBJETO.** [role=heading; readable=true; numbering=none]\n  - Texto literal. [numbering=none]'};
+ const plan=await planLegislativeTransition(snap,[proposal]);assert.equal(plan.files.length,1);const f=plan.files[0];assert.equal(f.previousPath,path);assert.equal(f.path,path+'x');
+ assert.equal(plan.index.nodes[id].url,documentSnapshot(snap).index.nodes[id].url);
+ const blocks=readContentBlocks(splitDocumentSource(f.markdown).body,f.path,id);assert.equal(blocks[1].id,id+':b1');assert.equal(blocks[1].kind,'treetable');assert.deepEqual(contentAnchors(blocks),contentAnchors(readContentBlocks(body,path,id)));
+ const after={...snap,documents:snap.documents.map(d=>d.path===path?{path:f.path,source:f.markdown,sha:gitSha(f.markdown)}:d)};
+ assert.equal((await planLegislativeTransition(after,[proposal])).files.length,0);
+ const historic={...snap,revision:'9'.repeat(40),tree:'8'.repeat(40)};
+ const recovery=await planLegislativeTransition(after,[proposal],{historical:historic});assert.equal(recovery.files[0].path,path);assert.equal(splitDocumentSource(recovery.files[0].markdown).body,body);
+ await assert.rejects(planLegislativeTransition(snap,[{...proposal,pmd:proposal.pmd.replace('literal.','alterado.')}]),/no fiel/);
+ await assert.rejects(planLegislativeTransition(snap,[{...proposal,blockSha256:'0'.repeat(64)}]),/huella/);
+ const changed={...after,documents:after.documents.map(d=>d.path===f.path?{...d,source:d.source.replace('Texto literal.','Texto distinto.')}:d)};
+ await assert.rejects(planLegislativeTransition(changed,[proposal],{historical:historic}),/bloques/);
+ for(const scenario of [{},{failAt:'tree'},{failAt:'commit'},{failAt:'verify'},{retainRenameSource:true},{raceAtPatch:true}]){
+  const mock=mockGit(snap,{...scenario,extraFiles}),read=await readDocumentSnapshot(win,snap.target,{request:mock.request}),reviewed=await planLegislativeTransition(read,[proposal]);
+  if(Object.keys(scenario).length){await assert.rejects(saveLegislativeTransition(win,snap.target,read,[proposal],reviewed,{request:mock.request}));if(!scenario.raceAtPatch)assert.equal(mock.patches,0);}
+  else{await saveLegislativeTransition(win,snap.target,read,[proposal],reviewed,{request:mock.request});assert.equal(mock.patches,1);assert.equal(mock.written.size,2);assert.equal(mock.written.get(path),null);assert.match(mock.written.get(path+'x'),/<TreeTable>/);await assert.rejects(saveLegislativeTransition(win,snap.target,read,[proposal],reviewed,{request:mock.request}),/obsoleta/);}
+ }
+ const mock=mockGit(after,{extraFiles,historical:historic});
+ const read=await readDocumentSnapshot(win,snap.target,{request:mock.request}),old=await readHistoricalDocumentSnapshot(win,snap.target,read,historic.revision,{request:mock.request});
+ const reviewed=await planLegislativeTransition(read,[proposal],{historical:old});
+ await saveLegislativeTransition(win,snap.target,read,[proposal],reviewed,{request:mock.request,history:{snapshot:old,ids:[id],includeBlocks:true}});
+ assert.equal(mock.patches,1);assert.equal(mock.written.get(path+'x'),null);assert.equal(splitDocumentSource(mock.written.get(path)).body,body);
+});

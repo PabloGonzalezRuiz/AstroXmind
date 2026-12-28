@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2007-19814.pdf",
+    "bytes": 185369,
+    "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "receipt": "000000000002.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-28T12:20:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## Disposición adicional quinta. Reglamento (UE) 2022/868 del Parlamento Europeo y del Consejo, de 30 de mayo de 2022, relativo a la gobernanza europea de datos y por el que se modifica el Reglamento (UE) 2018/1724 (Reglamento de Gobernanza de Datos).\n\nCon relación a la reutilización de determinadas categorías de datos protegidos a que se refiere el capítulo II del Reglamento (UE) 2022/868 del Parlamento Europeo y del Consejo, de 30 de mayo de 2022, relativo a la gobernanza europea de datos y por el que se modifica el Reglamento (UE) 2018/1724 (Reglamento de Gobernanza de Datos) que obren en poder de los sujetos previstos en los párrafos a) y b) de esta ley, sin perjuicio de la aplicación directa de los preceptos de dicho Reglamento, se aplicarán asimismo las siguientes previsiones:\n\na) El régimen sancionador previsto en el artículo 11 de esta ley, en el ámbito de la Administración General del Estado, y a tal efecto:\n\n1.º Se considerará infracción muy grave de las previstas en el artículo 11.1 el incumplimiento de las condiciones de acceso a los datos protegidos o de las condiciones impuestas para preservar la seguridad e integridad del entorno de tratamiento seguro utilizado.\n\n2.º Se considerarán infracciones graves de las previstas en el artículo 11.2, las siguientes:\n\ni. El incumplimiento por el reutilizador de su compromiso formal de confidencialidad que prohíba la divulgación de la información contenida en las categorías de datos protegidos.\n\nii. La reidentificación por el reutilizador de los interesados a quienes se refieran los datos protegidos.\n\niii. La falta de notificación de los incidentes de seguridad o cualquier otra violación de la seguridad de los datos protegidos reutilizados que den lugar o conlleven riesgo de reidentificación de los interesados.\n\nb) Los sujetos previstos en los párrafos a) y b) del artículo 2 que permitan la reutilización de las categorías de datos protegidos podrán exigir el pago de una tasa por la misma, que se calculará en función de los costes relacionados con la tramitación de las solicitudes de reutilización de las categorías de datos enumeradas en el artículo 3.1 del Reglamento y se limitará a los costes necesarios en relación con:\n\ni. La reproducción, la entrega y la difusión de los datos;\n\nii. La adquisición de derechos;\n\niii. La anonimización u otras formas de preparación de los datos personales y de los datos comerciales confidenciales con arreglo a lo dispuesto en el artículo 5.3 del Reglamento;\n\niv. El mantenimiento del entorno de tratamiento seguro;\n\nv. La adquisición, por parte de terceros ajenos al sector público, del derecho de terceros de permitir la reutilización de conformidad con el capítulo II del Reglamento, y\n\nvi. La asistencia a los reutilizadores en la obtención del consentimiento de los interesados y del permiso de los titulares de datos cuyos derechos e intereses puedan verse afectados por la reutilización.\n\nEl establecimiento y la regulación de los elementos esenciales de dicha tasa deberá ajustarse a lo previsto en la Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos y demás normativa tributaria aplicable. En todo caso deberá ser transparente, no discriminatoria y proporcionada, estar justificada objetivamente y respetar las restantes condiciones contempladas en el artículo 6 del Reglamento.\n\nc) Con relación al procedimiento de tramitación de solicitudes de datos protegidos se aplicará lo dispuesto en el artículo 5 del Reglamento y el artículo 10 de la ley, con las siguientes especialidades:\n\ni. El plazo para resolver el procedimiento será de dos meses a contar desde la recepción de la solicitud por el órgano competente.\n\nii. Cuando la solicitud sea excepcionalmente extensa o compleja, el órgano competente para dictar resolución podrá ampliar el plazo para resolver hasta un máximo de 30 días previa notificación al interesado en los términos previstos en el artículo 32 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las administraciones públicas.\n\nContra la resolución que se dicte concediendo o denegando la reutilización, el interesado podrá interponer los recursos que procedan en vía administrativa y jurisdiccional, de conformidad con lo establecido en la Ley 39/2015, de 1 de octubre, y en la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.\n\nSi en el plazo máximo previsto para resolver y notificar no se hubiese dictado resolución expresa, el solicitante podrá entender desestimada su solicitud.\n\nLos sujetos previstos en los párrafos a) y b) del artículo 2 comunicarán al Ministerio de Asuntos Económicos y Transformación Digital la identidad de los organismos competentes para prestar asistencia designados, en su caso, en virtud del artículo 5.1 del Reglamento, con objeto de dar cumplimiento a las previsiones de notificación a la Comisión previstas en el artículo 7.5 del mismo. Asimismo, comunicarán toda modificación posterior de la identidad de dichos organismos competentes.\n\n",
+      "sha256": "6e262b8c6fdc35881c050df7d2af76f7b6e3bb441ccc46596099e4d7b760b2db"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2007-19814",
+    "unit": "s000023",
+    "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+    "unitHash": "4970d30380e3770660a8ffd72bb2412cebe28d27260bef747745ee8994bbc8ad"
+  },
+  "documentId": "000000000019",
+  "baseRevision": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "aliases": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2007-19814.pdf",
+    "bytes": 185369,
+    "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "receipt": "000000000002.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-28T12:20:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "## Disposición adicional tercera. Transferencia para Reutilización Pública de Microdatos de Encuestas correspondientes a Investigaciones Sociológicas.\n\n1\\. Los proyectos de investigación, análisis, o diagnóstico social que vayan a ser desarrollados por los sujetos relacionados en el artículo 2.a), b), c) y d) siempre que impliquen la realización de encuestas cuantitativas en el ámbito de las ciencias sociales con toma de datos, deberán incorporar en su diseño un plan para la inclusión de la documentación y microdatos anonimizados de dicha encuesta en un Banco de Datos específico, creado en el Centro de Investigaciones Sociológicas. Este Plan se depositará en el mencionado Banco de Datos en los 12 meses posteriores a la aprobación del proyecto, y los microdatos anonimizados que integren el estudio deberán transferirse en un periodo no superior a cuatro años desde la aprobación del proyecto. Este plazo podrá ser ampliado excepcionalmente por causas derivadas del desarrollo y conclusión del proyecto.\n\n2\\. No obstante lo dispuesto en el apartado anterior, quedan excluidas de tal obligación:\n\na) Las encuestas realizadas por Agencias Estatales, las entidades públicas empresariales, las sociedades mercantiles estatales, las fundaciones públicas y las entidades de Derecho Público con independencia funcional o con una especial autonomía reconocida por la Ley cuando actúen en régimen de derecho privado.\n\nb) Las realizadas por la Sociedad Estatal de Participaciones Industriales, o cualquiera de las empresas o fundaciones de su Grupo, el Instituto Nacional de Estadística (INE) y los organismos similares de las Comunidades Autónomas.\n\nc) Las encuestas que conformen las estadísticas de carácter oficial incluidas en los correspondientes Planes Estadísticos Nacionales y sujetas a la Ley 12/1989, de 9 de mayo, de la Función Estadística Pública, así como las estadísticas europeas sujetas a su normativa específica. No obstante, en este caso, el INE impulsará, como coordinador del Sistema Estadístico de la Administración del Estado, que se dé la publicidad debida a los microdatos de estas encuestas con finalidad estadística elaboradas por estos organismos.\n\n3\\. No serán objeto de transferencia los microdatos obtenidos de registros administrativos de datos, así como los utilizados para las encuestas que sean determinantes o indispensables para la política estratégica interna de las entidades que las lleven a cabo en los términos que se determine reglamentariamente.\n\n4\\. Las empresas, equipos de investigación particulares y personas físicas o jurídicas que realicen asimismo este tipo de proyectos a través encuestas cuantitativas en el ámbito de las ciencias sociales con toma de datos, y que reciban ayudas o subvenciones públicas, siempre que las mismas supongan más del 50% de los fondos con que se financien sus proyectos de investigación, estarán igualmente sometidas a la presentación del plan y a la obligación de transferir los datos para la obtención de la misma. En la normativa reguladora del régimen subvencional de ayudas públicas para este tipo de proyectos y en sus sucesivas convocatorias, especialmente aquellas derivadas del Plan Nacional de I+D+i y el Plan Nacional de la Ciencia, se harán constar estas obligaciones. No obstante, respecto de estos sujetos será aplicable la misma posibilidad de exclusión cuando la publicación de los microdatos pudiera causar un perjuicio competitivo irreparable en su posicionamiento empresarial en el mercado.\n\n5\\. El incumplimiento de esta obligación por parte de los equipos investigadores responsables, especialmente en el marco de los Planes Nacionales de Investigación Científica, Desarrollo e Innovación Tecnológica, supondrá causa de exclusión a la hora de solicitar nuevas ayudas de financiación pública, de acuerdo con los procedimientos sancionadores previstos en la Ley 38/2003, de 17 de noviembre, General de Subvenciones.\n\n",
+      "sha256": "83b5e30454c51b02928566076455e24bd0f2f382458245247f98b2f753ee9c4e"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2007-19814",
+    "unit": "s000021",
+    "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+    "unitHash": "3aa38a749df84244f91627fb9d6f817310a4514f121ee08b525aedde79bbe60d"
+  },
+  "documentId": "000000000017",
+  "baseRevision": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "aliases": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  }
+}

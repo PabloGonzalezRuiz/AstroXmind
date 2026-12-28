@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2007-19814.pdf",
+    "bytes": 185369,
+    "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "receipt": "000000000002.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-28T12:20:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "### Artículo 5. Formatos disponibles para la reutilización.\n\n1\\. La elaboración y la puesta a disposición de los documentos incluidos en el ámbito de aplicación de la presente Ley se efectuará, en la medida de lo posible, conforme al principio de documentos abiertos desde el diseño y por defecto.\n\n2\\. Los sujetos previstos en el artículo 2 promoverán que la puesta a disposición de los documentos para su reutilización, así como que la tramitación de solicitudes de reutilización se realice por medios electrónicos y mediante plataforma multicanal cuando ello sea compatible con los medios técnicos de que disponen.\n\n3\\. Los sujetos previstos en el artículo 2 facilitarán sus documentos en cualquier formato o lengua preexistente, pero también procurarán, siempre que ello sea posible y apropiado, proporcionarlos en formato abierto, accesible, legible por máquina conforme a lo previsto en el apartado anterior y conjuntamente con sus metadatos, con los niveles más elevados de precisión y desagregación, fáciles de localizar y reutilizables. Tanto el formato como los metadatos, en la medida de lo posible, deben cumplir estándares y normas formales abiertas. Esto no implicará que estén obligados a crear documentos, adaptarlos o facilitar extractos de documentos, cuando ello suponga un esfuerzo desproporcionado que conlleve algo más que una simple manipulación.\n\n4\\. Los sujetos previstos en el artículo 2 pondrán a disposición los datos dinámicos de los que dispongan para su reutilización inmediatamente después de su recopilación, a través de interfaces de programación de aplicaciones (API) adecuadas y, cuando proceda, en forma de descarga masiva.\n\nCuando la puesta a disposición de datos dinámicos para su reutilización inmediatamente después de su recopilación pueda superar sus capacidades financieras o técnicas suponiendo un esfuerzo desproporcionado, esos datos dinámicos se pondrán a disposición para su reutilización en un plazo o con restricciones técnicas temporales que no perjudiquen indebidamente su potencial económico y social.\n\n5\\. Los conjuntos de datos de alto valor, conforme al artículo 3 ter, que obren en poder de los sujetos previstos en el artículo 2 se pondrán a disposición para su reutilización en un formato legible por máquina, a través de interfaces de programación de aplicaciones adecuadas y, cuando proceda, en forma de descarga masiva.\n\n6\\. Con arreglo a la presente Ley, no podrá exigirse a los sujetos previstos en el artículo 2 que mantengan la producción y el almacenamiento de un determinado tipo de documento con vistas a su reutilización.\n\n7\\. Sin perjuicio de las definiciones establecidas en el Anexo, la puesta a disposición de los documentos para su reutilización por medios electrónicos por parte de los sujetos previstos en el artículo 2 debe realizarse en los términos establecidos por las normas reguladoras de la Administración electrónica, la interoperabilidad y los datos abiertos.\n\n8\\. Con arreglo a lo establecido en el texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, los medios electrónicos de puesta a disposición de los documentos a que se refiere el apartado 2 de este artículo serán accesibles a las personas con discapacidad, de acuerdo con las normas técnicas existentes en la materia.\n\nAsimismo, los sujetos previstos en el artículo 2 adoptarán, en lo posible, las medidas adecuadas para facilitar que aquellos documentos destinados a personas con discapacidad estén disponibles en formatos que tengan en cuenta las posibilidades de reutilización por parte de dichas personas.\n\nNo regirá esta obligación en los supuestos en los que dicha adecuación no constituya un ajuste razonable, entendiéndose por tal lo dispuesto en el artículo 7 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.\n\n",
+      "sha256": "1a07ee3e5bc7d8a7ac6d3933ed9107d9d04606d66c180bb3d6b709edb6144be3"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2007-19814",
+    "unit": "s000010",
+    "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+    "unitHash": "b79b11a87a9e4ac9f3578e36963e334ddfad99f985ee7b59e3550de52d30c73e"
+  },
+  "documentId": "00000000000c",
+  "baseRevision": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "aliases": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  }
+}

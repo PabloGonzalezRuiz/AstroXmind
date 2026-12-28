@@ -98,7 +98,7 @@ function protectedIds(entries){
  }
  return protectedSet;
 }
-function assertDocumentScope(base,entries,changes){
+export function assertDocumentScope(base,entries,changes){
  const prior=new Map(base.entries.map(e=>[e.navigation.id,e]));
  const oldProtected=protectedIds(base.entries),newProtected=protectedIds(entries);
  // Reparenting or reordering a branch also changes the position of every

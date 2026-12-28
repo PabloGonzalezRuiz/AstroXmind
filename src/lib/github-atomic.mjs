@@ -44,6 +44,13 @@ export async function commitGitFiles(win,request,snapshot,files,{message,progres
  for(const f of files){
   if(!safeGitPath(f.path)||paths.has(f.path)||typeof f.markdown!=='string')throw Error('Ruta o contenido duplicado/inválido en el plan Git.');
   paths.add(f.path);
+  if(f.previousPath!==undefined){
+   if(!/^dev\/nav-sandbox-[A-Za-z0-9][A-Za-z0-9_-]*$/.test(target)||!validSha(f.previousSha)||
+      !/^src\/content\/docs\/estudio-documentos\/[a-f0-9]{12}\.mdx?$/.test(f.path)||
+      ![f.path+'x',f.path.slice(0,-1)].includes(f.previousPath)||!f.previousPath.endsWith('.md')&&!f.previousPath.endsWith('.mdx')||
+      paths.has(f.previousPath))throw Error('Transición de extensión Git no admitida.');
+   paths.add(f.previousPath);
+  }
  }
  for(const path of paths){
   const segments=path.split('/');
@@ -51,14 +58,25 @@ export async function commitGitFiles(win,request,snapshot,files,{message,progres
  }
  if(!files.length)return {unchanged:true,count:0};
  if(await readGitHead(request,target)!==snapshot.commit)throw Error('GitHub cambió durante la preparación. No se ha guardado nada.');
+ const renames=files.filter(f=>f.previousPath);
+ if(renames.length){
+  const prior=await request(api+'/git/trees/'+snapshot.tree+'?recursive=1');
+  if(prior.sha!==snapshot.tree||prior.truncated!==false||!Array.isArray(prior.tree))throw Error('Árbol de origen de transición no verificable.');
+  const entries=new Map(prior.tree.map(e=>[e.path,e]));
+  for(const f of renames)if(entries.get(f.previousPath)?.sha!==f.previousSha||entries.get(f.previousPath)?.mode!=='100644'||entries.has(f.path))throw Error('Origen o destino de transición divergente.');
+ }
  progress('Preparando un único commit para '+files.length+' archivos…');
- const tree=await request(api+'/git/trees','POST',{base_tree:snapshot.tree,tree:files.map(d=>({path:d.path,mode:'100644',type:'blob',content:d.markdown}))});
+ const tree=await request(api+'/git/trees','POST',{base_tree:snapshot.tree,tree:files.flatMap(d=>[...(d.previousPath?[{path:d.previousPath,mode:'100644',type:'blob',sha:null}]:[]),{path:d.path,mode:'100644',type:'blob',content:d.markdown}])});
  if(!validSha(tree.sha))throw Error('No se pudo comprobar el árbol preparado.');
  const commit=await request(api+'/git/commits','POST',{tree:tree.sha,parents:[snapshot.commit],message});
  if(!validSha(commit.sha)||commit.tree?.sha!==tree.sha||commit.parents?.length!==1||commit.parents[0].sha!==snapshot.commit)throw Error('No se pudo verificar el commit preparado.');
  for(const d of files){
   const file=await request(contentsUrl(d.path)+'?ref='+commit.sha);
   if(decodeGithubFile(win,file)!==d.markdown)throw Error('El commit preparado no coincide con los documentos.');
+ }
+ if(renames.length){
+  const next=await request(api+'/git/trees/'+tree.sha+'?recursive=1');
+  if(next.sha!==tree.sha||next.truncated!==false||!Array.isArray(next.tree)||renames.some(f=>next.tree.some(e=>e.path===f.previousPath)||!next.tree.some(e=>e.path===f.path&&e.type==='blob'&&e.mode==='100644')))throw Error('El árbol preparado no representa la transición de extensión.');
  }
  if(await readGitHead(request,target)!==snapshot.commit)throw Error('GitHub cambió durante la preparación. No se ha guardado nada.');
  progress('Publicando el commit de rama en GitHub…');

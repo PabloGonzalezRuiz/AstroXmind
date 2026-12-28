@@ -4,7 +4,8 @@ import {assertSemanticRecords} from '../semantic-core.mjs';
 import {assertMirrorTransition} from '../leg-approval.mjs';
 import {isDocumentPath,contentDirectory} from './document-source.mjs';
 import {documentSnapshot,planDocumentTransaction,planDocumentNavigationRestore,ledgerPath} from './document-transaction.mjs';
-import {verifyImportEvidence} from './document-import-format.mjs';
+import {verifyImportEvidence,validateImportRecord} from './document-import-format.mjs';
+import {planLegislativeTransition} from './legislative-transition.mjs';
 import {stampPageRevision} from '../wiki-editor-pat.mjs';
 
 export function assertNavigationSandbox(target){
@@ -79,7 +80,38 @@ async function verifySnapshotBytes(snapshot,entries){
   if(entries.get(d.path)!==d.sha||await gitBlobSha(d.source)!==d.sha)throw Error('Instantánea documental alterada.');
  }
 }
-export async function saveDocumentTransaction(win,target,snapshot,changes,reviewed,{request,progress=()=>{},history}={}){
+// The ordinary circuit still rejects extension changes. Only this explicit
+// legislative call can request the rigorously checked paired rename.
+export async function saveLegislativeTransition(win,target,snapshot,proposals,reviewed,options={}){
+ return saveDocumentTransaction(win,target,snapshot,proposals,reviewed,{...options,legislative:true});
+}
+async function verifyLegislativeReceipts(win,request,revision,occupied,proposals){
+ const records=new Map();
+ async function receipt(id){
+  if(!/^[a-f0-9]{12}$/.test(id))throw Error('Identidad del recibo legislativo inválida.');
+  if(!records.has(id)){
+   const path='imports/documents/'+id+'.json',entry=occupied.get(path);
+   if(entry?.type!=='blob'||entry.mode!=='100644')throw Error('Recibo legislativo inexistente o inválido.');
+   records.set(id,JSON.parse(await readFile(win,request,revision,path,entry.sha)));
+  }
+  return records.get(id);
+ }
+ for(const p of proposals){
+  const r=await receipt(p.documentId),b=r.blocks?.[0];
+  if(r.documentId!==p.documentId||r.blocks?.length!==1||b?.kind!=='markdown'||b.id!==p.blockId||b.sha256!==p.blockSha256||b.markdown!==p.receiptMarkdown||
+     JSON.stringify(r.corpus)!==JSON.stringify(p.corpus)||r.original?.sha256!==p.originalSha256)throw Error('Recibo legislativo no coincide con la propuesta.');
+  let original=r.original;
+  if(original.receipt){
+   const match=/^([a-f0-9]{12})\.json$/.exec(original.receipt);
+   if(!match)throw Error('Recibo original compartido inválido.');
+   const owner=await receipt(match[1]);
+   if(owner.documentId!==match[1]||owner.original?.receipt||owner.original?.sha256!==original.sha256||owner.original?.bytes!==original.bytes||owner.original?.name!==original.name)throw Error('Recibo original compartido divergente.');
+   validateImportRecord(owner);await verifyImportEvidence(owner);original=owner.original;
+  }
+  const full={...r,original};validateImportRecord(full);await verifyImportEvidence(full);
+ }
+}
+export async function saveDocumentTransaction(win,target,snapshot,changes,reviewed,{request,progress=()=>{},history,legislative=false}={}){
  assertNavigationSandbox(target);
  if(snapshot?.target!==target)throw Error('La instantánea pertenece a otra rama de ensayo. Vuelve a revisar.');
  request??=githubAtomicClient(win);
@@ -90,7 +122,8 @@ export async function saveDocumentTransaction(win,target,snapshot,changes,review
  const {files:entries,occupied}=await inventory(request,current.tree);
  await verifySnapshotBytes(snapshot,entries);
  for(const c of changes)if(c.create?.imported)await verifyImportEvidence(c.create.imported);
- const fresh=planDocumentTransaction(snapshot,changes);let historical='';
+ const fresh=legislative?await planLegislativeTransition(snapshot,changes,{historical:history?.snapshot}):planDocumentTransaction(snapshot,changes);let historical='';
+ if(legislative)await verifyLegislativeReceipts(win,request,current.commit,occupied,changes);
  if(history){
   const old=history.snapshot;
   if(old?.target!==target)throw Error('El histórico pertenece a otra rama.');
@@ -98,13 +131,20 @@ export async function saveDocumentTransaction(win,target,snapshot,changes,review
   await assertHistoricalAncestor(request,target,snapshot,historical);
   if(await historicalTree(request,historical)!==old.tree)throw Error('Árbol histórico alterado.');
   await verifySnapshotBytes(old,(await inventory(request,old.tree)).files);
-  const restored=planDocumentNavigationRestore(snapshot,old,history.ids,{includeBlocks:history.includeBlocks===true});
-  if(JSON.stringify(restored.changes)!==JSON.stringify(changes)||JSON.stringify(restored.plan.files)!==JSON.stringify(fresh.files))throw Error('La restauración histórica cambió; vuelve a revisar.');
+  if(legislative){
+   if(history.includeBlocks!==true||JSON.stringify(history.ids)!==JSON.stringify(changes.map(c=>c.documentId)))throw Error('Selección histórica legislativa divergente.');
+   await verifyLegislativeReceipts(win,request,historical,(await inventory(request,old.tree)).occupied,changes);
+  }else{
+   const restored=planDocumentNavigationRestore(snapshot,old,history.ids,{includeBlocks:history.includeBlocks===true});
+   if(JSON.stringify(restored.changes)!==JSON.stringify(changes)||JSON.stringify(restored.plan.files)!==JSON.stringify(fresh.files))throw Error('La restauración histórica cambió; vuelve a revisar.');
+  }
  }
  // Include every Git entry, not only pages. Never replace a directory, an
  // ignored file or a non-directory ancestor when creating a page/receipt.
  for(const f of fresh.files){
-  if(f.path===ledgerPath||f.previousSha)continue;
+  if(f.previousPath){
+   if(!legislative||entries.get(f.previousPath)!==f.previousSha)throw Error('Transición de archivo no autorizada.');
+  }else if(f.path===ledgerPath||f.previousSha)continue;
   const segments=f.path.split('/');
   if(occupied.has(f.path)||[...occupied.keys()].some(p=>p.startsWith(f.path+'/'))||
      segments.slice(0,-1).some((_,i)=>{const entry=occupied.get(segments.slice(0,i+1).join('/'));return entry&&entry.type!=='tree';}))
@@ -113,7 +153,7 @@ export async function saveDocumentTransaction(win,target,snapshot,changes,review
  if(reviewed?.baseRevision!==fresh.baseRevision||JSON.stringify(reviewed.files)!==JSON.stringify(fresh.files))throw Error('El plan revisado no coincide con el candidato; volver a revisar.');
  const originals=new Map(snapshot.documents.map(d=>[d.path,d.source]));
  for(const file of fresh.files)if(file.id){
-  const previous=originals.get(file.path)??'';
+  const previous=originals.get(file.previousPath??file.path)??'';
   await assertSemanticRecords(file.markdown,previous);
   await assertMirrorTransition(file.markdown,previous,file.path,file.id);
  }
