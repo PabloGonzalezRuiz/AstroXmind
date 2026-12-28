@@ -98,3 +98,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-backup-full](doc:Fuentes.CISA.Backup) — Copia completa.
 - [kb-backup-incremental](doc:Fuentes.CISA.Backup) — Copia incremental.
 - [kb-linux-cron](doc:Fuentes.Linux.Manuals) — crontab(5).
+
+## Ampliación D12
+
+- [kb-ad-ds](doc:Fuentes.Microsoft.ADDS) — AD DS.
+- [kb-apache-virtualhost](doc:Fuentes.Apache.VirtualHost) — Virtual hosts.
+- [kb-apt](doc:Fuentes.Linux.Manuals) — apt(8).
+- [kb-docker-lifecycle](doc:Fuentes.Docker.Engine) — Ciclo de vida.
+- [kb-iisreset](doc:Fuentes.Microsoft.IISReset) — IISReset.
+- [kb-kubernetes-control-plane](doc:Fuentes.Kubernetes.Architecture) — Control plane.
+- [kb-linux-audit](doc:Fuentes.Linux.Manuals) — auditd(8).
+- [kb-linux-tail](doc:Fuentes.Linux.Manuals) — tail(1).
+- [kb-systemd-services](doc:Fuentes.Linux.Manuals) — systemctl(1).
+- [kb-windows-local-users](doc:Fuentes.Microsoft.LocalUsers) — Usuarios locales.
