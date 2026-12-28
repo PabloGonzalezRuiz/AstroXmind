@@ -20,3 +20,22 @@ Un hipervisor permite ejecutar máquinas virtuales aisladas. KVM proporciona vir
 ## Tipos de hipervisor
 
 Tipo 1: se ejecuta directamente sobre la plataforma; tipo 2: sobre un sistema operativo anfitrión. La clasificación de implementaciones híbridas requiere contexto. Referencia candidata: https://www.redhat.com/en/topics/virtualization/what-is-a-hypervisor.
+
+<h2 id="ref-kb-os-threads">Procesos e hilos</h2>
+
+- Proceso
+  - espacio de direcciones y recursos propios
+- hilos del mismo proceso comparten memoria y recursos, pero tienen pila y contexto de ejecución propios.
+- Concurrencia no implica paralelismo físico
+- sincronización para acceso compartido.
+
+[Referencia 1](https://man7.org/linux/man-pages/man7/pthreads.7.html) | [Referencia 2](https://docs.kernel.org/) · Conocimiento histórico; relación con exámenes candidata.
+
+<h2 id="ref-kb-unix-init">UNIX/Linux: init, UID y GID</h2>
+
+- init (PID 1 tradicional) inicializa servicios y sistema
+- systemd es una implementación moderna frecuente.
+- UID identifica usuario, GID grupo
+- root normalmente UID 0. init no equivale al inicio de sesión.
+
+[Referencia 1](https://man7.org/linux/man-pages/man1/systemd.1.html) | [Referencia 2](https://docs.kernel.org/) · Conocimiento histórico; relación con exámenes candidata.
