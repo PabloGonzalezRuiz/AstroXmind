@@ -14,11 +14,11 @@ Un prefijo /n indica n bits de red de los 32 de IPv4. /26 equivale a 255.255.255
 
 ## kb-ipv4-capacidad
 
-Un prefijo /n contiene 2^(32-n) direcciones; en una subred convencional se restan red y broadcast para obtener hosts utilizables. /26: 64 direcciones, 62 hosts. /31 punto a punto y /32 requieren tratamiento especial; pendiente de contraste específico.
+Un prefijo /n contiene 2^(32-n) direcciones; en una subred convencional se restan red y broadcast para obtener hosts utilizables. /26: 64 direcciones, 62 hosts. En enlaces punto a punto /31, ambas direcciones pueden utilizarse como extremos según RFC 3021 §2.1; /32 representa una sola dirección, no una subred convencional con hosts y broadcast.
 
 ## kb-linux-routing
 
-El principio de encaminamiento es seleccionar el prefijo coincidente más largo (RFC 1812 §2.2.5.2). Comandos y particularidades de Linux pendientes de cotejo con documentación del producto; no se certifica cobertura de esta unidad.
+El principio de encaminamiento es seleccionar el prefijo coincidente más largo (RFC 1812 §2.2.5.2). En Linux, ip route show consulta rutas; ip route get resuelve la ruta a un destino; add, del y replace gestionan entradas. Fuente: manual ip-route(8) de iproute2. Cobertura de preguntas pendiente de contraste.
 
 ## kb-network-gateway
 
@@ -33,3 +33,6 @@ ARP resuelve una dirección IPv4 del siguiente salto en una dirección de enlace
 - [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html)
 - [RFC 1122](https://www.rfc-editor.org/rfc/rfc1122.html)
 - [RFC 826](https://www.rfc-editor.org/info/rfc826/)
+
+- [RFC 3021](https://www.rfc-editor.org/rfc/rfc3021.html)
+- [iproute2: ip-route(8)](https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in)
