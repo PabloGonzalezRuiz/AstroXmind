@@ -503,6 +503,8 @@
     "Fuentes.Database.Theory",
     "Fuentes.MySQL.Accounts",
     "Fuentes.PostgreSQL.SQL",
-    "Fuentes.Microsoft.SQLML"
+    "Fuentes.Microsoft.SQLML",
+    "Fuentes.NIST.DADS",
+    "Fuentes.Computer.Architecture"
   ]
 }
