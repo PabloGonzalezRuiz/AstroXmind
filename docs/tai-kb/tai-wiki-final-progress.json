@@ -1,0 +1,52 @@
+{
+  "task": "TAI-WIKI-FINAL",
+  "base": "36437f63d9c8c7e112b15e957c90c72b875173c2",
+  "branch": "lab/chain-03-ipv4",
+  "pr": 257,
+  "status": "in-progress-not-accepted",
+  "constraints": {
+    "production": false,
+    "xmindGenerated": false,
+    "paidApi": false,
+    "codexDelegation": false,
+    "newEngine": false
+  },
+  "checkpoints": [
+    {
+      "task": "W01",
+      "status": "passed",
+      "parentCommit": "36437f63d9c8c7e112b15e957c90c72b875173c2",
+      "commitMessage": "tai(wiki-final): W01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 0,
+        "alternatives": 0,
+        "references": 0
+      },
+      "evidence": {
+        "prState": "open draft; not merged",
+        "branch": "lab/chain-03-ipv4",
+        "head": "36437f63d9c8c7e112b15e957c90c72b875173c2",
+        "ci": {
+          "id": 52405657661,
+          "conclusion": "success"
+        },
+        "wiki": {
+          "id": 52405657674,
+          "conclusion": "success"
+        },
+        "localCheckout": "clean HEAD exact"
+      },
+      "remaining": [
+        "W02–W60"
+      ],
+      "next": "W02"
+    }
+  ],
+  "remaining": [
+    "W02–W60"
+  ],
+  "next": "W02"
+}
