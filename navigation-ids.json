@@ -488,6 +488,10 @@
     "Fuentes.Docker.Engine",
     "Fuentes.Microsoft.IISReset",
     "Fuentes.Kubernetes.Architecture",
-    "Fuentes.Microsoft.LocalUsers"
+    "Fuentes.Microsoft.LocalUsers",
+    "Fuentes.Checkmk",
+    "Fuentes.Mail.Protocols",
+    "Fuentes.RFC3411",
+    "Fuentes.SNIA.Storage"
   ]
 }
