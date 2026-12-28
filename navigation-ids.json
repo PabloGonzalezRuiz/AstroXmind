@@ -461,6 +461,8 @@
     "Fuentes.RFC1542",
     "Fuentes.ITU.X200",
     "Fuentes.IEEE8021Q",
-    "Fuentes.Microsoft.Ipconfig"
+    "Fuentes.Microsoft.Ipconfig",
+    "Fuentes.Microsoft.Route",
+    "Fuentes.RFC2131"
   ]
 }
