@@ -303,7 +303,12 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Firewalld.Zones",
+        "path": "src/content/docs/fuentes/tecnologia/firewalld-zones.md",
+        "heading": "Description",
+        "source": "https://firewalld.org/documentation/man-pages/firewalld.zones",
+        "sourceReview": "official-page-reviewed"
       }
     },
     {
@@ -630,7 +635,17 @@
         "status": "incorporated-unverified",
         "documentId": "Fuentes.RFC4217",
         "path": "src/content/docs/fuentes/tecnologia/rfc-4217.md",
-        "heading": "3. Overview"
+        "heading": "3. Overview",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.OpenSSH.Sftp",
+            "path": "src/content/docs/fuentes/tecnologia/openssh-sftp.md",
+            "heading": "DESCRIPTION",
+            "source": "https://man.openbsd.org/sftp",
+            "sourceReview": "official-locator-candidate"
+          }
+        ]
       }
     },
     {
@@ -718,7 +733,12 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC3581",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-3581.md",
+        "heading": "3. Client Behavior",
+        "source": "https://www.rfc-editor.org/rfc/rfc3581.html",
+        "sourceReview": "official-locator-candidate"
       }
     },
     {
@@ -806,7 +826,12 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Squid.Config",
+        "path": "src/content/docs/fuentes/tecnologia/squid-config.md",
+        "heading": "http_access — localizador editorial",
+        "source": "https://www.squid-cache.org/Doc/config/",
+        "sourceReview": "official-locator-candidate"
       }
     },
     {
@@ -904,7 +929,17 @@
         "status": "incorporated-unverified",
         "documentId": "Fuentes.RFC4251",
         "path": "src/content/docs/fuentes/tecnologia/rfc-4251.md",
-        "heading": "1. Introduction"
+        "heading": "1. Introduction",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.OpenSSH.Scp",
+            "path": "src/content/docs/fuentes/tecnologia/openssh-scp.md",
+            "heading": "DESCRIPTION",
+            "source": "https://man.openbsd.org/scp",
+            "sourceReview": "official-locator-candidate"
+          }
+        ]
       }
     },
     {
@@ -996,5 +1031,46 @@
       }
     }
   ],
-  "status": "partial"
+  "status": "partial",
+  "d06": {
+    "status": "partial",
+    "sources": [
+      {
+        "id": "Fuentes.Firewalld.Zones",
+        "key": "kb-firewalld-zones",
+        "heading": "Description",
+        "commit": "33d58ecc5780e33b3249edf2ad3ce59898fe34aa"
+      },
+      {
+        "id": "Fuentes.RFC3581",
+        "key": "kb-sip-nat",
+        "heading": "3. Client Behavior",
+        "commit": "47b8c7f193d76b5ad812bea23f3d379f7d9af85a"
+      },
+      {
+        "id": "Fuentes.OpenSSH.Scp",
+        "key": "kb-ssh-scp",
+        "heading": "DESCRIPTION",
+        "commit": "c8d8eeb0a7d47b79a0d5a48a0e9593f580113e8d"
+      },
+      {
+        "id": "Fuentes.OpenSSH.Sftp",
+        "key": "kb-sftp-ftps",
+        "heading": "DESCRIPTION",
+        "commit": "63c3bca85982d7d016fd191bdfb07aff0ff199db"
+      },
+      {
+        "id": "Fuentes.Squid.Config",
+        "key": "kb-squid",
+        "heading": "http_access — localizador editorial",
+        "commit": "6e92c7c0a601d8cb00f5328df08eb42ca70ffc7e"
+      }
+    ],
+    "remaining": [
+      "kb-captive-portal",
+      "kb-dmz",
+      "kb-ietf",
+      "kb-waf"
+    ]
+  }
 }
