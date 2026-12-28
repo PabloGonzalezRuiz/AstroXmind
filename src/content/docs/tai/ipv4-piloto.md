@@ -1,0 +1,23 @@
+---
+navigation:
+  id: TAI.IPv4Piloto
+  parent: doc-000001
+  order: 10010
+title: "TAI · Recorrido piloto IPv4"
+slug: tai/ipv4-piloto
+---
+
+Recorrido parcial de seis unidades de conocimiento con 22 registros históricos de relación con exámenes de 2023, 2024 y 2026. Los enlaces abren las fuentes documentales; se indica el apartado exacto en texto mientras se valida el soporte de anclas. No se duplica contenido ni se certifican respuestas oficiales.
+
+## Redes y comunicaciones
+
+- [CIDR y máscaras](doc:Fuentes.RFC1812) — 2.2.5.2 IP Addressing and Routing.
+- [Capacidad de subred](doc:Fuentes.RFC1812) — 2.2.5.2 IP Addressing and Routing. [Complemento /31](doc:Fuentes.RFC3021) — 2.1 Addressing.
+- [Límites de subred y broadcast](doc:Fuentes.RFC1812) — 4.2.3.1 IP Broadcast Addresses.
+- [Puertas de enlace](doc:Fuentes.RFC1122) — 3.3.1.2 Gateway Selection. 3.3.1.1 Local/Remote Decision.
+- [Resolución ARP](doc:Fuentes.RFC826) — The Problem. Packet Generation. Packet Reception.
+- [Enrutamiento Linux](doc:Fuentes.Iproute2.IpRoute) — DESCRIPTION.
+
+## Trazabilidad
+
+Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaciones permanecen allí, incluida una anulada. No equivalen a 22 preguntas distintas ni a cobertura certificada.
