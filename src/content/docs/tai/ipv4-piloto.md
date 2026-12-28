@@ -111,3 +111,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-linux-tail](doc:Fuentes.Linux.Manuals) — tail(1).
 - [kb-systemd-services](doc:Fuentes.Linux.Manuals) — systemctl(1).
 - [kb-windows-local-users](doc:Fuentes.Microsoft.LocalUsers) — Usuarios locales.
+
+## Ampliación D13
+
+- [kb-checkmk](doc:Fuentes.Checkmk) — Monitorización.
+- [kb-hypervisor-types](doc:Fuentes.Linux.Kernel) — Tipos de hipervisor.
+- [kb-kubernetes-objects](doc:Fuentes.Kubernetes.Architecture) — Objetos Kubernetes.
+- [kb-mail-imap-pop](doc:Fuentes.Mail.Protocols) — IMAP y POP3.
+- [kb-mail-ports](doc:Fuentes.Mail.Protocols) — Puertos.
+- [kb-mail-protocols](doc:Fuentes.Mail.Protocols) — Protocolos de correo.
+- [kb-snmp](doc:Fuentes.RFC3411) — Arquitectura SNMP.
+- [kb-storage-san-nas](doc:Fuentes.SNIA.Storage) — SAN y NAS.
+- [kb-tcpdump](doc:Fuentes.Linux.Manuals) — tcpdump(8).
+- [kb-thin-provisioning](doc:Fuentes.Linux.Raid) — Thin provisioning.
