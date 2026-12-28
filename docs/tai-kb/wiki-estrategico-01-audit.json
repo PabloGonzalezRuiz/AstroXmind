@@ -1,0 +1,3315 @@
+{
+  "task": "TAI-WIKI-ESTRATEGICO-01",
+  "status": "editorial-reconciliation-audit-not-runtime",
+  "program": "BOE-A-2026-24839",
+  "canonicalRouteSource": "docs/tai-kb/unify-2023-2024-2026/aprobado-01.json#routes.recommended",
+  "sourceCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+  "acceptSha256": "a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f",
+  "auditMain": "15cf170462259773c76f94c93b06c159950ce805",
+  "auditDataRepo": "23fe29a5f34c4b08064990e2e6c6248f975fb370",
+  "displayName": "TAI · Aprobado estratégico",
+  "rule": "Read-only derived snapshot; not a runtime route or an importable manifest; no inference of new IDs. P0 orientation only; in subsequent phases de-duplicate by first study appearance.",
+  "counts": {
+    "candidate193": 193,
+    "historical": 147,
+    "novelty": 48,
+    "overlap": 2,
+    "sourceMapKnown": 159,
+    "recoveredAdditional": 34,
+    "documentIdentitiesVerified": 7,
+    "pending": 186,
+    "excluded": 4
+  },
+  "stages": [
+    {
+      "id": "P0",
+      "title": "Diagnóstico inicial",
+      "keys": [],
+      "modules": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09"
+      ],
+      "rule": "Run diagnostics, start orientation on all novelty modules; detailed sessions distributed later."
+    },
+    {
+      "id": "P1",
+      "title": "Redes y comunicaciones",
+      "keys": [
+        "kb-ipv4-limites",
+        "kb-vlan-8021q",
+        "kb-ipv4-capacidad",
+        "kb-linux-routing",
+        "kb-osi-layers",
+        "kb-arp",
+        "kb-ieee-80211",
+        "kb-ipv4-cidr",
+        "kb-tcpip-layers",
+        "kb-dhcp-relay",
+        "kb-ethernet-link-speed",
+        "kb-firewalld-zones",
+        "kb-https-redirect",
+        "kb-network-gateway",
+        "kb-sftp-ftps",
+        "kb-sip-nat",
+        "kb-squid",
+        "kb-ssh-scp",
+        "kb-waf",
+        "kb-windows-dns-flush",
+        "kb-windows-route",
+        "kb-http-status",
+        "kb-bus-termination",
+        "kb-captive-portal",
+        "kb-csma-cd",
+        "kb-dmz",
+        "kb-ethernet-jumbo",
+        "kb-ftp-transfer",
+        "kb-ietf",
+        "kb-ipv6-hop",
+        "kb-ipv6-multicast",
+        "kb-itu",
+        "kb-lpwan",
+        "kb-network-attack-types",
+        "kb-network-star",
+        "kb-network-switching",
+        "kb-pharming",
+        "kb-plastic-fiber",
+        "kb-poe",
+        "kb-switch-port-security",
+        "kb-tls-certificate",
+        "kb-tls13",
+        "kb-vpn-protocols",
+        "p-vc-equipment",
+        "p-vc-codecs",
+        "p-vc-webrtc",
+        "p-vc-security",
+        "p-vc-reunete"
+      ],
+      "modules": [
+        "N09"
+      ],
+      "rule": "Study each module once; crosslinks and retrieval practice only."
+    },
+    {
+      "id": "P2",
+      "title": "Administración real de sistemas",
+      "keys": [
+        "kb-docker-lifecycle",
+        "kb-ad-ds",
+        "kb-backup-321",
+        "kb-mail-ports",
+        "kb-linux-tcp-diagnostics",
+        "kb-kubernetes-control-plane",
+        "kb-mail-imap-pop",
+        "kb-social-engineering",
+        "kb-apache-virtualhost",
+        "kb-apt",
+        "kb-checkmk",
+        "kb-hash-integrity",
+        "kb-iisreset",
+        "kb-linux-audit",
+        "kb-linux-fsck",
+        "kb-linux-tar",
+        "kb-linux-uname",
+        "kb-mdm-enrollment",
+        "kb-powershell-copy",
+        "kb-systemd-services",
+        "kb-tcpdump",
+        "kb-thin-provisioning",
+        "kb-windows-local-users",
+        "kb-kubernetes-objects",
+        "kb-backup-differential",
+        "kb-cpd-tia942",
+        "kb-ecdsa",
+        "kb-honeypot",
+        "kb-hypervisor-types",
+        "kb-linux-cron",
+        "kb-linux-tail",
+        "kb-mail-protocols",
+        "kb-password-strength",
+        "kb-signature-cades",
+        "kb-signature-pades",
+        "kb-snmp",
+        "kb-storage-san-nas",
+        "kb-virtualization",
+        "kb-vulnerability-nvd",
+        "kb-windows-sfc",
+        "p-cloud-characteristics",
+        "p-cloud-service",
+        "p-cloud-deployment",
+        "p-ccn-series800",
+        "p-ccn-updates"
+      ],
+      "modules": [
+        "N08",
+        "N06"
+      ],
+      "rule": "Study each module once; crosslinks and retrieval practice only."
+    },
+    {
+      "id": "P3",
+      "title": "Base tecnológica y datos",
+      "keys": [
+        "kb-sql-command-types",
+        "kb-mysql-accounts",
+        "kb-os-kernel",
+        "kb-raid-levels",
+        "kb-sql-transactions",
+        "kb-sql-trigger",
+        "kb-ssd",
+        "kb-nosql-types",
+        "kb-abstract-data-type",
+        "kb-android-kernel",
+        "kb-android-ndk",
+        "kb-arrays",
+        "kb-cisc",
+        "kb-cpu-alu",
+        "kb-cpu-cache",
+        "kb-csv",
+        "kb-db-anomalies",
+        "kb-dijkstra",
+        "kb-filesystem-interoperability",
+        "kb-flynn",
+        "kb-hdmi-bandwidth",
+        "kb-hexadecimal",
+        "kb-ios-sandbox",
+        "kb-ipp",
+        "kb-json-types",
+        "kb-kimball-outrigger",
+        "kb-object-db-types",
+        "kb-object-identity",
+        "kb-oql",
+        "kb-os-threads",
+        "kb-pdf-standards",
+        "kb-queue",
+        "kb-red-black-tree",
+        "kb-sata",
+        "kb-sql-server-ml",
+        "kb-system-bus",
+        "kb-tree-234",
+        "kb-unix-init",
+        "kb-usb",
+        "p-ml-paradigms",
+        "p-ml-tasks",
+        "p-ml-splits",
+        "p-ml-generalization",
+        "p-ml-metrics",
+        "p-ml-training",
+        "p-genai",
+        "p-transformer",
+        "p-llm",
+        "p-tokens",
+        "p-embeddings",
+        "p-rag",
+        "p-finetuning",
+        "p-prompts",
+        "p-agents",
+        "p-ai-ens",
+        "p-ai-risk",
+        "p-ai-hallucination",
+        "p-ai-injection",
+        "p-ai-agency",
+        "p-ai-oversight",
+        "p-ai-privacy",
+        "p-bi",
+        "p-oltp-olap",
+        "p-olap-storage",
+        "p-etl-elt",
+        "p-data-warehouse",
+        "p-data-mart-lake",
+        "p-dimensional",
+        "p-star-snowflake",
+        "p-olap-cube",
+        "p-kpi-dashboard"
+      ],
+      "modules": [
+        "N01",
+        "N02",
+        "N03",
+        "N05"
+      ],
+      "rule": "Study each module once; crosslinks and retrieval practice only."
+    },
+    {
+      "id": "P4",
+      "title": "Normativa y administración; novedades",
+      "keys": [
+        "kb-ccn-ada",
+        "kb-ce-art54",
+        "kb-ce-art78",
+        "kb-ccn-elena",
+        "kb-ccn-emma",
+        "kb-ccn-lucia",
+        "kb-ce-art159",
+        "kb-ce-art66",
+        "kb-ce-art68",
+        "kb-ce-art71",
+        "kb-ce-art77",
+        "kb-eni-da1",
+        "kb-ens-art13",
+        "kb-ens-compromiso",
+        "kb-ens-criptografia",
+        "kb-ley39-2015-art11",
+        "kb-ley39-2015-art44",
+        "kb-lo3-1981-art3",
+        "kb-nti-intermediacion",
+        "p-ai-act",
+        "p-dev-methods",
+        "p-scrum",
+        "p-ci"
+      ],
+      "modules": [
+        "N04",
+        "N06",
+        "N07"
+      ],
+      "rule": "Study each module once; crosslinks and retrieval practice only."
+    },
+    {
+      "id": "P5",
+      "title": "Seis refuerzos baratos y simulacros",
+      "keys": [
+        "kb-mfa",
+        "kb-security-dimensions",
+        "kb-dotnet-runtime",
+        "kb-uml",
+        "kb-version-control-tools",
+        "kb-wcag"
+      ],
+      "modules": [],
+      "rule": "Add six historical margin knowledge points; repeat full simulations."
+    }
+  ],
+  "references": [
+    {
+      "key": "kb-ipv4-limites",
+      "epigraph": "IV.7",
+      "title": "IPv4: límites de red y broadcast",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "02631869aa19cb614e1026d5d9",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-vlan-8021q",
+      "epigraph": "IV.10",
+      "title": "VLAN IEEE 802.1Q",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "cc590ac2a7a832676190354d35",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ipv4-capacidad",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-linux-routing",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-osi-layers",
+      "epigraph": "IV.7",
+      "title": "Modelo OSI: siete capas y servicios",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "29966c3e69dca5a4122d490aaf",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-arp",
+      "epigraph": "IV.7",
+      "title": "ARP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "7e01a6aa7d353da85490f9ebb1",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ieee-80211",
+      "epigraph": "IV.6",
+      "title": "IEEE 802.11 y generaciones Wi-Fi",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b9b922ffcad62455ce4a2e13bb",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ipv4-cidr",
+      "epigraph": "IV.7",
+      "title": "IPv4: CIDR y máscaras",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "bb412e5863cbf469724325b9ab",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-tcpip-layers",
+      "epigraph": "IV.7",
+      "title": "Modelo TCP/IP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d57a505b5916db25253f9cee42",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-dhcp-relay",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ethernet-link-speed",
+      "epigraph": "IV.10",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-firewalld-zones",
+      "epigraph": "IV.9",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-https-redirect",
+      "epigraph": "IV.8",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-network-gateway",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-sftp-ftps",
+      "epigraph": "IV.8",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-sip-nat",
+      "epigraph": "IV.6",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-squid",
+      "epigraph": "IV.9",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ssh-scp",
+      "epigraph": "IV.9",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-waf",
+      "epigraph": "IV.9",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-windows-dns-flush",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-windows-route",
+      "epigraph": "IV.7",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-http-status",
+      "epigraph": "IV.8",
+      "title": "HTTP: códigos de estado",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "1505738da86ffb65c52dcf6f59",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-bus-termination",
+      "epigraph": "IV.6",
+      "title": "Terminación de bus",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6815915df3564e8bef1f23eb11",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-captive-portal",
+      "epigraph": "IV.9",
+      "title": "Portal cautivo",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d8e4eb0b46a030c138819e2346",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-csma-cd",
+      "epigraph": "IV.10",
+      "title": "CSMA/CD",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "66450cb57adc213af0766dcd5a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-dmz",
+      "epigraph": "IV.9",
+      "title": "DMZ y segmentación",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5b395b384c469a81bcebcc620f",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ethernet-jumbo",
+      "epigraph": "IV.10",
+      "title": "Ethernet: jumbo frames",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "954631216ec77e4ad371ff4528",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ftp-transfer",
+      "epigraph": "IV.8",
+      "title": "FTP: modos y tipos de transferencia",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3c9c7412f436b02ce44a33c18e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ietf",
+      "epigraph": "IV.8",
+      "title": "IETF y RFC",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "f425fa6a6c7829c874d0c3191b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ipv6-hop",
+      "epigraph": "IV.7",
+      "title": "IPv6: Hop Limit",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "defb0e5795e0a14289525eaf15",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-ipv6-multicast",
+      "epigraph": "IV.7",
+      "title": "Direccionamiento IPv6",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d327b225a2ec2f807c1a2357fc",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-itu",
+      "epigraph": "IV.6",
+      "title": "ITU / UIT",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "70045efdba98f5042c46411360",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-lpwan",
+      "epigraph": "IV.6",
+      "title": "LPWAN: redes de baja potencia y largo alcance",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "fb45aaa8356e52fda8124247cd",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-network-attack-types",
+      "epigraph": "IV.9",
+      "title": "Tipos de ataques de red",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "541d9c4021ff900824e4648baa",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-network-star",
+      "epigraph": "IV.10",
+      "title": "Topologías de red",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "09b55131ae5676dbe60a29c4a5",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-network-switching",
+      "epigraph": "IV.10",
+      "title": "Conmutación de circuitos y paquetes",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c9078ab983805a7c3fd9beb204",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-pharming",
+      "epigraph": "IV.9",
+      "title": "Pharming",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3d2ef88c3cea32c1602b7a6f6b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-plastic-fiber",
+      "epigraph": "IV.6",
+      "title": "Fibra óptica plástica (POF)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9bf17fb7b76d657a2ffdcd8399",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-poe",
+      "epigraph": "IV.6",
+      "title": "Power over Ethernet (PoE)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "1c269846a0880c713f066fab34",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-switch-port-security",
+      "epigraph": "IV.9",
+      "title": "Seguridad de puerto de switch",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "17905a09114e1cc4c3563e8deb",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-tls-certificate",
+      "epigraph": "IV.8",
+      "title": "TLS: certificados y claves",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5b4d83d7258f8687de8e1ff5cc",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-tls13",
+      "epigraph": "IV.8",
+      "title": "TLS 1.3",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ebbae4ac7c5013c8c3cb4bca29",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-vpn-protocols",
+      "epigraph": "IV.9",
+      "title": "VPN: IPsec, TLS, L2TP y PPTP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "56c5fcc567d0e558dbf1dd31a8",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P1"
+    },
+    {
+      "key": "p-vc-equipment",
+      "epigraph": "II.2",
+      "title": "Equipamiento de videoconferencia",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "18ece7f8b1c61053129318e212",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N09"
+      ],
+      "phase": "P1"
+    },
+    {
+      "key": "p-vc-codecs",
+      "epigraph": "II.2",
+      "title": "Códecs de audio y vídeo",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "1f1da8c7998cd69e6256943e4a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N09"
+      ],
+      "phase": "P1"
+    },
+    {
+      "key": "p-vc-webrtc",
+      "epigraph": "II.2",
+      "title": "WebRTC",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "61259811357c3592086f8220e3",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N09"
+      ],
+      "phase": "P1"
+    },
+    {
+      "key": "p-vc-security",
+      "epigraph": "II.2",
+      "title": "Seguridad de videoconferencias",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2ee9ac9c9f114652ba1cfe999d",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N09"
+      ],
+      "phase": "P1"
+    },
+    {
+      "key": "p-vc-reunete",
+      "epigraph": "II.2",
+      "title": "REÚNETE (AGE)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4da60d0df4caf9cdd24402c84b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N09"
+      ],
+      "phase": "P1"
+    },
+    {
+      "key": "kb-docker-lifecycle",
+      "epigraph": "IV.3",
+      "title": "Contenedores: Docker, containerd y Podman",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d752fa3a0cefd09f023eb5337e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-ad-ds",
+      "epigraph": "IV.4",
+      "title": "Active Directory Domain Services",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5bf89ca213c533e58f6bb6d798",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-backup-321",
+      "epigraph": "IV.2",
+      "title": "Copias de seguridad: regla 3-2-1",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d8dbc5261038fbba088b5d96ec",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-mail-ports",
+      "epigraph": "IV.3",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-tcp-diagnostics",
+      "epigraph": "IV.4",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-kubernetes-control-plane",
+      "epigraph": "IV.3",
+      "title": "Kubernetes: plano de control",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5d612231c62b55dbc939548dc5",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-mail-imap-pop",
+      "epigraph": "IV.3",
+      "title": "Correo: IMAP frente a POP3",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "01122cf05852deb7d1e85cf5a2",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-social-engineering",
+      "epigraph": "IV.5",
+      "title": "Ingeniería social",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b5786425709ba4351a30a1749e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-apache-virtualhost",
+      "epigraph": "IV.3",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-apt",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-checkmk",
+      "epigraph": "IV.4",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-hash-integrity",
+      "epigraph": "IV.5",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-iisreset",
+      "epigraph": "IV.3",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-audit",
+      "epigraph": "IV.5",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-fsck",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-tar",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-uname",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-mdm-enrollment",
+      "epigraph": "IV.4",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-powershell-copy",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-systemd-services",
+      "epigraph": "IV.1",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-tcpdump",
+      "epigraph": "IV.4",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-thin-provisioning",
+      "epigraph": "IV.2",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-windows-local-users",
+      "epigraph": "IV.4",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-kubernetes-objects",
+      "epigraph": "IV.3",
+      "title": "Kubernetes: recursos y manifiestos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b04fa756a36f806abd1c1f0f9d",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-backup-differential",
+      "epigraph": "IV.2",
+      "title": "Copias completas, diferenciales e incrementales",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d5bc75799a261df658dda8d123",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-cpd-tia942",
+      "epigraph": "IV.5",
+      "title": "CPD y norma TIA-942",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b0c3e9aa240d8142b091861c0a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-ecdsa",
+      "epigraph": "IV.5",
+      "title": "ECDSA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9c7cf2d3c613b012605dcb5086",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-honeypot",
+      "epigraph": "IV.5",
+      "title": "Honeypot",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5600f7ca0b50fb5784c77f255c",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-hypervisor-types",
+      "epigraph": "IV.2",
+      "title": "Hipervisores tipo 1 y tipo 2",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5487ef2226fb8ba1906dfc62cc",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-cron",
+      "epigraph": "IV.1",
+      "title": "Linux: cron y crontab",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "79f61c744f454fa197315eac74",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-linux-tail",
+      "epigraph": "IV.1",
+      "title": "Linux: tail",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "622af36a3ac4034602ebe8360b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-mail-protocols",
+      "epigraph": "IV.3",
+      "title": "Protocolos de correo",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "bd8848e8ce9fdadf39f11cadc9",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-password-strength",
+      "epigraph": "IV.5",
+      "title": "Fortaleza de contraseñas",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6c6c6b95de3f0b02d40b9ec4b2",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-signature-cades",
+      "epigraph": "IV.5",
+      "title": "Firma CAdES",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6087eab490791127a506688732",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-signature-pades",
+      "epigraph": "IV.5",
+      "title": "Firma PAdES, XAdES y modalidades",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "454d9ac58be3da097e328d810b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-snmp",
+      "epigraph": "IV.4",
+      "title": "SNMP y MIB",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ef7fdecc88f808c5fd2dd1a506",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-storage-san-nas",
+      "epigraph": "IV.2",
+      "title": "Almacenamiento DAS, NAS y SAN",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ce1325e52d6a260b1c3b3a4de9",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-virtualization",
+      "epigraph": "IV.2",
+      "title": "Virtualización de máquinas",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "a42bf96e18bb933e44bbdb44a2",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-vulnerability-nvd",
+      "epigraph": "IV.5",
+      "title": "Vulnerabilidades: CVE, NVD y CVSS",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "e7417965461b6bd849e186ece7",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-windows-sfc",
+      "epigraph": "IV.1",
+      "title": "Windows: System File Checker",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "167cfdca4bd882a4d1fb4e489b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P2"
+    },
+    {
+      "key": "p-cloud-characteristics",
+      "epigraph": "IV.3",
+      "title": "Computación en la nube: características",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b835ae27fb21244b43ef438d94",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N08"
+      ],
+      "phase": "P2"
+    },
+    {
+      "key": "p-cloud-service",
+      "epigraph": "IV.3",
+      "title": "Modelos IaaS, PaaS y SaaS",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c8a409dd1e25b16874fab233a4",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N08"
+      ],
+      "phase": "P2"
+    },
+    {
+      "key": "p-cloud-deployment",
+      "epigraph": "IV.3",
+      "title": "Nube pública, privada e híbrida",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b5dbddddae1edc5ecc9432d132",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N08"
+      ],
+      "phase": "P2"
+    },
+    {
+      "key": "p-ccn-series800",
+      "epigraph": "I.8",
+      "title": "Guías CCN-STIC serie 800 y ENS",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ba22d540ffc2d7e7f0c42eaef8",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N06"
+      ],
+      "phase": "P2"
+    },
+    {
+      "key": "p-ccn-updates",
+      "epigraph": "I.8",
+      "title": "Vigencia y consulta de guías CCN",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b92da4de2953c806ceb9aa2704",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N06"
+      ],
+      "phase": "P2"
+    },
+    {
+      "key": "kb-sql-command-types",
+      "epigraph": "III.3",
+      "title": "SQL: grupos de sentencias",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "1f2ab740bd101d537fcab8419a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-mysql-accounts",
+      "epigraph": "III.3",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-os-kernel",
+      "epigraph": "II.4",
+      "title": "Núcleo del sistema operativo",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "7ba8b4f3a9a41dedb6ba447fd0",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-raid-levels",
+      "epigraph": "II.2",
+      "title": "Niveles RAID",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2ec91b1fce8e957ec9d0437d98",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-sql-transactions",
+      "epigraph": "III.3",
+      "title": "Transacciones y ACID",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "0e2840ab4306505bdc40db8cd3",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-sql-trigger",
+      "epigraph": "III.3",
+      "title": "SQL: disparadores (triggers)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8ada8543974f55b2786c5ae43e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-ssd",
+      "epigraph": "II.2",
+      "title": "SSD: almacenamiento no volátil",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "582931cb9fbed1987d8ac73bdb",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-nosql-types",
+      "epigraph": "II.5",
+      "title": "Bases de datos NoSQL",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "697504ece9b5ec1fbab6bcfb21",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-abstract-data-type",
+      "epigraph": "II.3",
+      "title": "Tipos abstractos de datos (TAD)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ffd02a6f4b948f6f6e22c2c863",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-android-kernel",
+      "epigraph": "II.4",
+      "title": "Android: núcleo Linux",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3f07eda3cf43ceeaa7098ac63f",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-android-ndk",
+      "epigraph": "II.4",
+      "title": "Android NDK",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9e3673fb706326b90dcffdb62a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-arrays",
+      "epigraph": "II.3",
+      "title": "Arrays / vectores",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "fed55ba87e894b7b46eba01005",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-cisc",
+      "epigraph": "II.1",
+      "title": "Arquitecturas CISC y RISC",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2ed6dda38cd1fc6b756a2e6afd",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-cpu-alu",
+      "epigraph": "II.1",
+      "title": "CPU y ALU",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "1201d7b0abef6a8076a57536a1",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-cpu-cache",
+      "epigraph": "II.1",
+      "title": "Jerarquía de memoria y caché",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "32c4501ef8cc7134c912dfb733",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-csv",
+      "epigraph": "II.3",
+      "title": "CSV (RFC 4180)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "765c3e505f46b485bb6c724ec0",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-db-anomalies",
+      "epigraph": "II.5",
+      "title": "Anomalías de concurrencia",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d138c533002c0c492562f0d6cb",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-dijkstra",
+      "epigraph": "II.3",
+      "title": "Dijkstra y grafos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8ecebc6dd79dc30f7145312a89",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-filesystem-interoperability",
+      "epigraph": "II.3",
+      "title": "Sistemas de archivos e interoperabilidad",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4825d528603acbf7df225922b6",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-flynn",
+      "epigraph": "II.1",
+      "title": "Taxonomía de Flynn",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8e39e1dd7e14948e76531cf0fa",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-hdmi-bandwidth",
+      "epigraph": "II.2",
+      "title": "HDMI y ancho de banda",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "edf1950b96dda36253c7abb704",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-hexadecimal",
+      "epigraph": "II.1",
+      "title": "Numeración hexadecimal",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "f4b9dcb95e159ab543896a6378",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-ios-sandbox",
+      "epigraph": "II.4",
+      "title": "iOS: sandboxing",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9044d6ae215512df697888c67d",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-ipp",
+      "epigraph": "II.2",
+      "title": "IPP: impresión en red",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "fdb2d363164ec9a11869c2efac",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-json-types",
+      "epigraph": "II.3",
+      "title": "JSON: tipos y sintaxis",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "87340c0475171fefd00c6f4adf",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-kimball-outrigger",
+      "epigraph": "II.6",
+      "title": "Dimensión outrigger (Kimball)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "cb0ced2a91d8aa64dcd52a7682",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-object-db-types",
+      "epigraph": "II.5",
+      "title": "SGBD orientados a objetos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "aa0614b53f82c3b467b66eeed2",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-object-identity",
+      "epigraph": "II.5",
+      "title": "Identidad de objetos (OID)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d6b96de12e844d61cb1e80179b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-oql",
+      "epigraph": "II.5",
+      "title": "OQL",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "51f4042ba1f27d5e74469e6ffb",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-os-threads",
+      "epigraph": "II.4",
+      "title": "Procesos e hilos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9285080aeffebf37181cbe297e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-pdf-standards",
+      "epigraph": "II.3",
+      "title": "Familias PDF",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "057aee1b0c56616e085bab747a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-queue",
+      "epigraph": "II.3",
+      "title": "Colas FIFO",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "84e801152ae46a771fc1641801",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-red-black-tree",
+      "epigraph": "II.3",
+      "title": "Árbol rojinegro",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2e581c71643f55f5c379c4ee2e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-sata",
+      "epigraph": "II.2",
+      "title": "SATA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "55412d0233ad79893d6fa1c6c7",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-sql-server-ml",
+      "epigraph": "II.6",
+      "title": "SQL Server Machine Learning Services",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5cd9c9547ea93e394ebb56bd58",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-system-bus",
+      "epigraph": "II.1",
+      "title": "Bus del sistema",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ff05ad55b7e2b93f7e3254be18",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-tree-234",
+      "epigraph": "II.3",
+      "title": "Árbol 2-3-4",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b552672f969508ad3a29c72ec8",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-unix-init",
+      "epigraph": "II.4",
+      "title": "UNIX/Linux: init, UID y GID",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8caa087db6ff103421d3ff98c5",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-usb",
+      "epigraph": "II.2",
+      "title": "USB: versiones y conectores",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2f8f4c1c9467d438679107b60c",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-paradigms",
+      "epigraph": "II.6",
+      "title": "IA, aprendizaje automático y profundo",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4d29977d9499364c2cdc3ef575",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-tasks",
+      "epigraph": "II.6",
+      "title": "Tareas de aprendizaje automático",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6cc2dd866caeef14c33d6a9393",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-splits",
+      "epigraph": "II.6",
+      "title": "Entrenamiento, validación y prueba",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b3d382bd0111879d7d88924c6f",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-generalization",
+      "epigraph": "II.6",
+      "title": "Generalización y sobreajuste",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "00365766c0b7ebb3c630e53c65",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-metrics",
+      "epigraph": "II.6",
+      "title": "Métricas de aprendizaje",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4390c61903e54b2fc072da690a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ml-training",
+      "epigraph": "II.6",
+      "title": "Entrenamiento, inferencia y redes neuronales",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "e7ae05011085e072df216f50d0",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N01"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-genai",
+      "epigraph": "II.6",
+      "title": "IA generativa",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "50f37a9e05faf6fe94e053048a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-transformer",
+      "epigraph": "II.6",
+      "title": "Transformers y atención",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "082e4fe4d7d28c67d76e6472de",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-llm",
+      "epigraph": "II.6",
+      "title": "Grandes modelos de lenguaje (LLM)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4078a6a8bac0b1ede151f5cb61",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-tokens",
+      "epigraph": "II.6",
+      "title": "Tokenización y ventana de contexto",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b7669a031039f6a2f0a21a74c8",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-embeddings",
+      "epigraph": "II.6",
+      "title": "Embeddings",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c8a5db9641700e2bbfe7f7f5f6",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-rag",
+      "epigraph": "II.6",
+      "title": "RAG: generación aumentada por recuperación",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "0ce03d1d6af0ce9078726f6f9f",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-finetuning",
+      "epigraph": "II.6",
+      "title": "Ajuste fino (fine-tuning)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8025d678cf99bb5feafdc24b80",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-prompts",
+      "epigraph": "II.6",
+      "title": "Diseño de instrucciones (prompts)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "df72763cfca6670eef7ff10252",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-agents",
+      "epigraph": "II.6",
+      "title": "Agentes de IA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "50da42663a4602acbb3753ec94",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N02"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-ens",
+      "epigraph": "II.6",
+      "title": "IA y Esquema Nacional de Seguridad",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "b594b64babbfe1e9235d41e116",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-risk",
+      "epigraph": "II.6",
+      "title": "Riesgos de IA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "40d062ee06791ad24869d68099",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-hallucination",
+      "epigraph": "II.6",
+      "title": "Alucinaciones y verificación",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "bfbe1f7630710e916f8f629dd4",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-injection",
+      "epigraph": "II.6",
+      "title": "Inyección de instrucciones y seguridad",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "08af04c48a29e1523480bd5103",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-agency",
+      "epigraph": "II.6",
+      "title": "Autonomía excesiva y acciones",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "7ca450e9d6c97e66a16d31d78f",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-oversight",
+      "epigraph": "II.6",
+      "title": "Supervisión humana de IA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3a83a7e43505f722e48f87c631",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-ai-privacy",
+      "epigraph": "II.6",
+      "title": "IA y protección de datos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6d8a197fa8532bf866fe49d626",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N03"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-bi",
+      "epigraph": "II.6",
+      "title": "Inteligencia de negocio (BI)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3199b4edc9424d888659dff292",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-oltp-olap",
+      "epigraph": "II.6",
+      "title": "OLTP frente a OLAP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d3c9eccb8ef1164014623647e6",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-olap-storage",
+      "epigraph": "II.6",
+      "title": "MOLAP, ROLAP y HOLAP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "525f29ea7f5110316541d083a2",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-etl-elt",
+      "epigraph": "II.6",
+      "title": "ETL y ELT",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "79ba5aa6efeb4d5c597ed9e46e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-data-warehouse",
+      "epigraph": "II.6",
+      "title": "Data warehouse",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "75de7e2d7db59d81cf32407b2e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-data-mart-lake",
+      "epigraph": "II.6",
+      "title": "Data mart, data lake y lakehouse",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2149a2693764f294b3aa17bec1",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-dimensional",
+      "epigraph": "II.6",
+      "title": "Modelado dimensional",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3bd6fdfd90fbfc8a00c393b1c5",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-star-snowflake",
+      "epigraph": "II.6",
+      "title": "Esquema estrella y copo de nieve",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "48b33ba4a4ff152b7d88d185cf",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-olap-cube",
+      "epigraph": "II.6",
+      "title": "Cubos y operaciones OLAP",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "7a258641a9b1a1860d23b8ad3b",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "p-kpi-dashboard",
+      "epigraph": "II.6",
+      "title": "KPI y cuadros de mando",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c5dea228342d04466b4053797a",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N05"
+      ],
+      "phase": "P3"
+    },
+    {
+      "key": "kb-ccn-ada",
+      "epigraph": "I.8",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art54",
+      "epigraph": "I.2",
+      "title": "Defensor del Pueblo (CE, art. 54)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "5ff707997e5295563fc51f3042",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0630-articulo-054",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art78",
+      "epigraph": "I.2",
+      "title": "Diputaciones Permanentes (CE, art. 78)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "9ee3d70a0020f9714675b92bea",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIII.CapituloI.Articulo078",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0910-articulo-078",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ccn-elena",
+      "epigraph": "I.8",
+      "title": "CCN: ELENA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "245f00fa5d16bf09228dbfef92",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ccn-emma",
+      "epigraph": "I.8",
+      "title": "CCN: EMMA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c332a7a7f0fb4e0de772e21c08",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ccn-lucia",
+      "epigraph": "I.8",
+      "title": "CCN: LUCIA",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c71a13e83f81aa6b623856614c",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art159",
+      "epigraph": "I.2",
+      "title": "Tribunal Constitucional (CE, art. 159)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "324599e47de7ad12a8d3d12a58",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIX.Articulo159",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/1830-articulo-159",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art66",
+      "epigraph": "I.2",
+      "title": "Cortes Generales (CE, art. 66)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "37d9dcb8b3d8f94bee1e9f70e2",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIII.CapituloI.Articulo066",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0790-articulo-066",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art68",
+      "epigraph": "I.2",
+      "title": "Congreso y circunscripción (CE, art. 68)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "6dabf45698cba18946ce6b8f6c",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIII.CapituloI.Articulo068",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0810-articulo-068",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art71",
+      "epigraph": "I.2",
+      "title": "Prerrogativas parlamentarias (CE, art. 71)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d794a2a9af722cf702621d0d46",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIII.CapituloI.Articulo071",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0840-articulo-071",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ce-art77",
+      "epigraph": "I.2",
+      "title": "Peticiones a las Cámaras (CE, art. 77)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "46cd473da96908b825f1a426aa",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "existing-article-document-identity-verified-build-pending",
+        "documentId": "Constitucion1978.TituloIII.CapituloI.Articulo077",
+        "source": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0900-articulo-077",
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-eni-da1",
+      "epigraph": "I.8",
+      "title": "ENI: normas técnicas (RD 4/2010, DA 1.ª)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "30741c93a722e29b397b02a9ad",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ens-art13",
+      "epigraph": "I.8",
+      "title": "ENS: responsable del sistema (RD 311/2022, art. 13)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c9698a0b9cd252061308f96127",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ens-compromiso",
+      "epigraph": "I.8",
+      "title": "ENS: compromiso de la seguridad",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d6436be1090451e40532ec3183",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ens-criptografia",
+      "epigraph": "I.8",
+      "title": "ENS: criptografía y dimensiones",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ed9097e9f51a5ef1a7e0118624",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ley39-2015-art11",
+      "epigraph": "I.8",
+      "title": "Identificación y firma (Ley 39/2015, art. 11)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2571e7aed5acd7047b26bf4ba7",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-ley39-2015-art44",
+      "epigraph": "I.8",
+      "title": "Notificación infructuosa (Ley 39/2015, art. 44)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "d3d4bbf5d4ecbaee24a11193f7",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-lo3-1981-art3",
+      "epigraph": "I.2",
+      "title": "Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "936cb007c188ddefed15e270a8",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-nti-intermediacion",
+      "epigraph": "I.8",
+      "title": "NTI de protocolos de intermediación de datos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "a6bc829cdc5acdec1bf03d7bc2",
+      "primarySourceReviewed": true,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P4"
+    },
+    {
+      "key": "p-ai-act",
+      "epigraph": "I.7",
+      "title": "Reglamento europeo de IA y adaptación española",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "c16a76b84be2a989e70b8dcd13",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N04"
+      ],
+      "phase": "P4"
+    },
+    {
+      "key": "p-dev-methods",
+      "epigraph": "III.9",
+      "title": "Metodologías de desarrollo clásicas y ágiles",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "ed2ae2d998a3b0ca79d453c265",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N07"
+      ],
+      "phase": "P4"
+    },
+    {
+      "key": "p-scrum",
+      "epigraph": "III.9",
+      "title": "Scrum",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3935731d89ac7a8325fe53a933",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N07"
+      ],
+      "phase": "P4"
+    },
+    {
+      "key": "p-ci",
+      "epigraph": "III.9",
+      "title": "CI, entrega y despliegue continuos",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "4e374dd464ffd31e8eba9d58b3",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [
+        "N07"
+      ],
+      "phase": "P4"
+    },
+    {
+      "key": "kb-mfa",
+      "epigraph": "I.9",
+      "title": "Autenticación multifactor (MFA)",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "3f004cc9160e4265c299aac197",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    },
+    {
+      "key": "kb-security-dimensions",
+      "epigraph": "III.8",
+      "title": null,
+      "sourceKind": "recovered-accept-01",
+      "xmindPriorTopicId": null,
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    },
+    {
+      "key": "kb-dotnet-runtime",
+      "epigraph": "III.5",
+      "title": ".NET y CLR",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "2b2c90f60c07e6690a0ae6cf0c",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    },
+    {
+      "key": "kb-uml",
+      "epigraph": "III.4",
+      "title": "UML y diagramas de interacción",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "8c119b7545e5ad5b6dd7ba6e2e",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    },
+    {
+      "key": "kb-version-control-tools",
+      "epigraph": "III.9",
+      "title": "Control de versiones y herramientas de pruebas",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "e76cc0c29e1d615a27376de762",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    },
+    {
+      "key": "kb-wcag",
+      "epigraph": "III.8",
+      "title": "WCAG: accesibilidad web",
+      "sourceKind": "original-v3-unit-map",
+      "xmindPriorTopicId": "730cdb71edf3eaf4f443473998",
+      "primarySourceReviewed": false,
+      "navigation": {
+        "status": "pending-reconciliation",
+        "documentId": null,
+        "anchor": null
+      },
+      "moduleIds": [],
+      "phase": "P5"
+    }
+  ],
+  "excluded": [
+    {
+      "key": "kb-cmip",
+      "reason": "Reconocimiento histórico de gestión de red; no memorizar detalles de tecnología antigua salvo necesidad; prioridad menor."
+    },
+    {
+      "key": "kb-lightning",
+      "reason": "Reconocimiento de conector propietario histórico; no asumir que es la interfaz de dispositivos modernos. Prioridad menor."
+    },
+    {
+      "key": "kb-macos-versions",
+      "reason": "Histórico: la pregunta «más reciente» se refería a septiembre 2023. No memorizar Ventura como última versión actual. Excluir esa proposición del estudio activo."
+    },
+    {
+      "key": "kb-object-db-matisse",
+      "reason": "Ejemplo de producto histórico; priorizar características de objetos y objeto-relacional. Vigencia del producto no comprobada; mantener separado."
+    }
+  ],
+  "production": false
+}
