@@ -1,0 +1,1002 @@
+{
+  "task": "LITE-D14",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "status": "physical-integration-complete-semantic-pending",
+  "strategicStages": [
+    "P1",
+    "P2"
+  ],
+  "rows": [
+    {
+      "key": "kb-ecdsa",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-ecdsa",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:69",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:11",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-ecdsa",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.FIPS186",
+        "path": "src/content/docs/fuentes/tecnologia/nist-fips186.md",
+        "heading": "ECDSA"
+      }
+    },
+    {
+      "key": "kb-hash-integrity",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-hash-integrity",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:16",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:16",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-hash-integrity",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.FIPS180",
+        "path": "src/content/docs/fuentes/tecnologia/nist-fips180.md",
+        "heading": "Integridad mediante hash"
+      }
+    },
+    {
+      "key": "kb-honeypot",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-honeypot",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:79",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-honeypot",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "Honeypot"
+      }
+    },
+    {
+      "key": "kb-mdm-enrollment",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-mdm-enrollment",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:14",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:14",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.4",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-mdm-enrollment",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.MDM",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-mdm.md",
+        "heading": "Inscripción MDM"
+      }
+    },
+    {
+      "key": "kb-network-attack-types",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-network-attack-types",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:69",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.9",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-network-attack-types",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "Tipos de ataques de red"
+      }
+    },
+    {
+      "key": "kb-password-strength",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-password-strength",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:69",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:69",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-password-strength",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.SP80063B",
+        "path": "src/content/docs/fuentes/tecnologia/nist-sp800-63b.md",
+        "heading": "Contraseñas"
+      }
+    },
+    {
+      "key": "kb-signature-cades",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-signature-cades",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:68",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-signature-cades",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ETSI.CAdES",
+        "path": "src/content/docs/fuentes/tecnologia/etsi-cades.md",
+        "heading": "CAdES"
+      }
+    },
+    {
+      "key": "kb-signature-pades",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-signature-pades",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-signature-pades",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:70",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:68",
+          "role": "alternative",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-signature-pades",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ETSI.PAdES",
+        "path": "src/content/docs/fuentes/tecnologia/etsi-pades.md",
+        "heading": "PAdES"
+      }
+    },
+    {
+      "key": "kb-social-engineering",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-social-engineering",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:78",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:4",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-social-engineering",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "Ingeniería social"
+      }
+    },
+    {
+      "key": "kb-vulnerability-nvd",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-vulnerability-nvd",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:68",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-vulnerability-nvd",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.NVD",
+        "path": "src/content/docs/fuentes/tecnologia/nist-nvd.md",
+        "heading": "NVD y CVE"
+      }
+    }
+  ]
+}
