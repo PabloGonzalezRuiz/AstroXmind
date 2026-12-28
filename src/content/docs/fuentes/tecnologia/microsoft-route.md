@@ -1,0 +1,20 @@
+---
+navigation:
+  id: Fuentes.Microsoft.Route
+  parent: Fuentes
+  order: 41030
+title: "Microsoft Learn — route"
+slug: fuentes/tecnologia/microsoft-route
+---
+
+Fuente oficial: [original](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008). Síntesis didáctica parcial; contraste de examen pendiente.
+
+## Syntax
+
+### Parameters
+
+`route print` muestra rutas; `route add` añade, `route change` modifica y `route delete` elimina. `/p` con add conserva la ruta tras reiniciar TCP/IP. La métrica menor prevalece entre rutas con igual coincidencia de destino. `if` identifica la interfaz.
+
+## Examples
+
+`route add 0.0.0.0 mask 0.0.0.0 192.0.2.1` configura una ruta por defecto (ejemplo editorial).
