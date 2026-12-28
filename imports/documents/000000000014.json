@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original": {
+    "name": "BOE-A-2007-19814.pdf",
+    "bytes": 185369,
+    "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "receipt": "000000000002.json"
+  },
+  "method": "pdf-text",
+  "created": "2026-12-28T12:20:00.000Z",
+  "warning": "MVP-01: Markdown preprocesado; revisar procedencia y jerarquía.",
+  "blocks": [
+    {
+      "id": "b1",
+      "kind": "markdown",
+      "markdown": "### Artículo 11. Régimen sancionador.\n\n1\\. En el ámbito de la Administración General del Estado, se considerarán infracciones muy graves a lo previsto en esta ley:\n\na) La desnaturalización del sentido de la información para cuya reutilización se haya concedido una licencia;\n\nb) La alteración muy grave del contenido de la información para cuya reutilización se haya concedido una licencia.\n\n2\\. Se considerarán infracciones graves:\n\na) La reutilización de documentación sin haber obtenido la correspondiente licencia en los casos en que ésta sea requerida;\n\nb) La reutilización de la información para una finalidad distinta a la que se concedió;\n\nc) La alteración grave del contenido de la información para cuya reutilización se haya concedido una licencia;\n\nd) El incumplimiento grave de otras condiciones impuestas en la correspondiente licencia o en la normativa reguladora aplicable.\n\n3\\. Se considerarán infracciones leves:\n\na) La falta de mención de la fecha de la última actualización de la información;\n\nb) La alteración leve del contenido de la información para cuya reutilización se haya concedido una licencia;\n\nc) La ausencia de cita de la fuente de acuerdo con lo previsto en el artículo 8 de esta ley;\n\nd) El incumplimiento leve de otras condiciones impuestas en la correspondiente licencia o en la normativa reguladora aplicable.\n\n4\\. Por la comisión de las infracciones recogidas en este artículo, se impondrán las siguientes sanciones:\n\na) Sanción de multa de 50.001 a 100.000 euros por la comisión de infracciones muy graves;\n\nb) Sanción de multa de 10.001 a 50.000 euros por la comisión de infracciones graves;\n\nc) Sanción de multa de 1.000 a 10.000 euros. Por la comisión de infracciones leves.\n\nPor la comisión de infracciones muy graves y graves recogidas, además de las sanciones previstas en las letras a) y b), se podrá sancionar con la prohibición de reutilizar documentos sometidos a licencia durante un periodo de tiempo entre 1 y 5 años y con la revocación de la licencia concedida.\n\n5\\. Las sanciones se graduarán atendiendo a la naturaleza de la información reutilizada, al volumen de dicha información, a los beneficios obtenidos, al grado de intencionalidad, a los daños y perjuicios causados, en particular a los que se refieren a la protección de datos de carácter personal, a la reincidencia y a cualquier otra circunstancia que sea relevante para determinar el grado de antijuridicidad y de culpabilidad presentes en la concreta actuación infractora.\n\n6\\. La potestad sancionadora se ejercerá, en todo lo no previsto en la presente ley, de conformidad con lo dispuesto en el Capítulo III de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. Su ejercicio corresponderá a los órganos competentes que la tengan atribuida por razón de la materia.\n\n7\\. El régimen sancionador previsto en esta ley se entiende sin perjuicio de la responsabilidad civil o penal en que pudiera incurrirse, que se hará efectiva de acuerdo con las correspondientes normas legales.\n\n",
+      "sha256": "f273c70fe3cf1fc1e270b78e0fbc072efabffad903183f06492cfb85d5f53e10"
+    }
+  ],
+  "corpus": {
+    "norm": "BOE-A-2007-19814",
+    "unit": "s000018",
+    "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+    "unitHash": "30071058523f4cb626b645cf0e221ee80883dd4c50326ea28220903b06429a30"
+  },
+  "documentId": "000000000014",
+  "baseRevision": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "aliases": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  }
+}
