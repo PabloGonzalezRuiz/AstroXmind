@@ -91,3 +91,10 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-linux-tar](doc:Fuentes.Linux.Manuals) — tar(1).
 - [kb-linux-uname](doc:Fuentes.Linux.Manuals) — uname(1).
 - [kb-powershell-copy](doc:Fuentes.Microsoft.CopyItem) — Copy-Item.
+
+## Ampliación D11
+
+- [kb-backup-differential](doc:Fuentes.CISA.Backup) — Copia diferencial.
+- [kb-backup-full](doc:Fuentes.CISA.Backup) — Copia completa.
+- [kb-backup-incremental](doc:Fuentes.CISA.Backup) — Copia incremental.
+- [kb-linux-cron](doc:Fuentes.Linux.Manuals) — crontab(5).
