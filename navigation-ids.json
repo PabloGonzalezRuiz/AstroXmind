@@ -505,6 +505,13 @@
     "Fuentes.PostgreSQL.SQL",
     "Fuentes.Microsoft.SQLML",
     "Fuentes.NIST.DADS",
-    "Fuentes.Computer.Architecture"
+    "Fuentes.Computer.Architecture",
+    "Fuentes.TIA.942",
+    "Fuentes.RFC8376",
+    "Fuentes.Cisco.Switching",
+    "Fuentes.RFC5280",
+    "Fuentes.RFC8446",
+    "Fuentes.RFC4301",
+    "Fuentes.Microsoft.SFC"
   ]
 }
