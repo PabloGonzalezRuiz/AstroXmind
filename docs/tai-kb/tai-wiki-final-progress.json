@@ -122,10 +122,55 @@
         "W04–W60; no regeneration of evidenced content"
       ],
       "next": "W04"
+    },
+    {
+      "task": "W04",
+      "status": "inventoried",
+      "parentCommit": "b67e397212debe01bfe5dc90722f5258f4fe0232",
+      "commitMessage": "tai(wiki-final): W04 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "alternatives": 1620,
+        "references": 193
+      },
+      "evidence": {
+        "matrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json questions/options; exact IDs and option letters retained there, no duplicate matrix",
+        "structural": {
+          "route-linked-candidate": 483,
+          "outside-strategic-route": 882,
+          "no-canonical-option-key": 171,
+          "existing-wiki-outside-route": 27,
+          "explicitly-excluded": 9,
+          "annulled": 48
+        },
+        "review": {
+          "U": 1269,
+          "S": 179,
+          "X": 48,
+          "P": 45,
+          "F": 43,
+          "C": 12,
+          "A": 10,
+          "W": 8,
+          "H": 6
+        },
+        "missingDirectLinks": {
+          "selected": 185,
+          "distractors": 904
+        },
+        "warning": "F=no development in examined destinations, not global absence. Classify remaining against full canonical inventory W13–17; do not infer missing content from links."
+      },
+      "remaining": [
+        "W05–W60; real content absence not yet proven; preserve all 193 references"
+      ],
+      "next": "W05"
     }
   ],
   "remaining": [
-    "W04–W60; no regeneration of evidenced content"
+    "W05–W60; real content absence not yet proven; preserve all 193 references"
   ],
-  "next": "W04"
+  "next": "W05"
 }
