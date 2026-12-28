@@ -28,3 +28,7 @@ Recurso señuelo monitorizado para detectar y estudiar actividad hostil; debe ai
 ## Tipos de ataques de red
 
 DoS afecta disponibilidad; interceptación afecta confidencialidad; suplantación afecta autenticidad; modificación afecta integridad. Las categorías pueden solaparse.
+
+## Pharming
+
+Redirección fraudulenta hacia un sitio falso, por ejemplo mediante manipulación de resolución DNS. A diferencia del phishing, no exige necesariamente que la víctima pulse un enlace engañoso.
