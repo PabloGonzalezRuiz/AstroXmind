@@ -101,14 +101,20 @@
           "activeWeight": null
         }
       ],
-      "status": "partial-content-gap",
+      "status": "candidate-destination",
       "canonicalId": null,
       "destination": {
-        "documentId": "Fuentes.RFC3021",
-        "path": "src/content/docs/fuentes/tecnologia/rfc-3021.md",
-        "heading": "2.1 Addressing",
-        "anchorCandidate": "21-addressing",
-        "additionalHeadings": []
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "2.2.5.2 IP Addressing and Routing",
+        "anchorCandidate": "2252-ip-addressing-and-routing",
+        "additionalDestinations": [
+          {
+            "documentId": "Fuentes.RFC3021",
+            "heading": "2.1 Addressing",
+            "anchorCandidate": "21-addressing"
+          }
+        ]
       }
     },
     {
@@ -387,7 +393,6 @@
       "ip route add default via"
     ],
     "pending": [
-      "capacity content gap",
       "deduplication and global identity check",
       "original question and option comparison",
       "build and rendered navigation"
@@ -411,6 +416,26 @@
       "Global ID uniqueness and rendered anchors unverified",
       "iproute2 source revision not pinned"
     ],
-    "decision": "Keep canonicalId null until block identity validated; documentId is candidate document destination; preserve all historical links including annulled."
+    "decision": "Keep canonicalId null until block identity validated; documentId is candidate document destination; preserve all historical links including annulled.",
+    "editorialClosure": {
+      "task": "LITE-B02",
+      "commits": [
+        "40bddd0808ef7b9c67485bba00f237fe33f694ae",
+        "4b533ee4069f743a6324be0846484634d4d6018e",
+        "3a18eacf9921935955ca4b36a2312c36b2036116"
+      ],
+      "resolved": [
+        "general capacity and /32",
+        "ARP definition overlap",
+        "default route overlap"
+      ],
+      "pending": [
+        "legacy pilot overlap",
+        "global identity uniqueness",
+        "original question and option comparison",
+        "rendered anchors",
+        "iproute2 revision"
+      ]
+    }
   }
 }
