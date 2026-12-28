@@ -484,5 +484,47 @@
     "status": "document-links-unrendered",
     "routeCommit": "0dafab76bfdaff20422969008bd763273900b223",
     "registryCommit": "7e1e9b7efc296f1248e7d129ec58cba779716f1c"
+  },
+  "staticAudit": {
+    "task": "LITE-C03",
+    "head": "170398be7612b4a0f89ef4573e54425b2b8546b4",
+    "checks": {
+      "documents": 5,
+      "keys": 6,
+      "relations": 22,
+      "historicalExact": true,
+      "registryCount": 454,
+      "registryUnique": 454,
+      "oldIdsPreserved": true,
+      "localIdsUnique": true,
+      "registered": true,
+      "allDocLinksResolveLocally": true,
+      "headings": true,
+      "routeLinks": 7,
+      "allKeysInRoute": true,
+      "legacyPilotExists": true
+    },
+    "workflows": [
+      ".github/workflows/ci-run-index.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/constitution-batch-verify.yml",
+      ".github/workflows/dependency-audit-index.yml",
+      ".github/workflows/dependency-audit.yml",
+      ".github/workflows/json05-lab-regression.yml",
+      ".github/workflows/leg-mirror-acceptance.yml",
+      ".github/workflows/leg-mirror.yml",
+      ".github/workflows/security-upgrade-candidate.yml",
+      ".github/workflows/security-upgrade-run-index.yml",
+      ".github/workflows/semantic-agent.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml"
+    ],
+    "findings": [
+      "Legacy pilot duplicates canonical material and remains under src/content/docs; archive before CI candidate",
+      "No rendered anchors or global frontmatter scan",
+      "Original question texts and official answers not compared",
+      "iproute2 revision unpinned"
+    ],
+    "next": "Archive legacy pilot outside content tree; inspect workflow triggers and open isolated draft PR for CI only if safe; no merge."
   }
 }
