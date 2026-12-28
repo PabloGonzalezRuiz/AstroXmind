@@ -18,6 +18,10 @@ Recorrido parcial de seis unidades de conocimiento con 22 registros históricos 
 - [Resolución ARP](doc:Fuentes.RFC826) — The Problem. Packet Generation. Packet Reception.
 - [Enrutamiento Linux](doc:Fuentes.Iproute2.IpRoute) — DESCRIPTION.
 
+## Ampliación estratégica D01
+
+- [Modelo TCP/IP](doc:Fuentes.RFC1122) — 1.1.3 Internet Protocol Suite (cinco relaciones históricas adicionales, pendientes de contraste).
+
 ## Trazabilidad
 
 Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaciones permanecen allí, incluida una anulada. No equivalen a 22 preguntas distintas ni a cobertura certificada.
