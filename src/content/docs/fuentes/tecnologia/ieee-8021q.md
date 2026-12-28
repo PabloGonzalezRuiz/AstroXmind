@@ -12,3 +12,13 @@ Fuente: [documentación oficial](https://www.ieee802.org/1/pages/802.1Q.html). E
 ## Etiquetado VLAN — localizador editorial provisional
 
 La etiqueta ocupa cuatro octetos: TPID 0x8100, PCP de 3 bits, DEI de 1 bit y VID de 12 bits. VID 0 indica etiquetado de prioridad; 1–4094 identifican VLAN y 4095 está reservado. [Material público IEEE de 2009](https://www.ieee802.org/1/files/public/docs2009/ba-cgunther-vlan-tagging-0309.pdf) usa la denominación histórica CFI; edición normativa y apartado exacto pendientes.
+
+<h2 id="ref-kb-vlan-8021q-examen">Contraste de estudio y exámenes</h2>
+
+### VLAN etiquetada, sin etiqueta y puerto de acceso
+
+- **Tagged:** la trama Ethernet transporta la etiqueta 802.1Q con el VID. En una VLAN untagged la trama transmitida no incluye esa etiqueta; la pertenencia se determina por la configuración del puerto. Un trunk transporta varias VLAN; normalmente usa etiquetas, pero la VLAN nativa puede ir sin etiqueta.
+- **Cisco:** en modo configuración de la interfaz, `switchport access vlan 1` selecciona la VLAN 1 para ese puerto de acceso, no el puerto número 1, ni cambia todos los puertos. El modo access se configura mediante `switchport mode access` cuando procede.
+- **Prioridad:** PCP tiene tres bits (ocho valores); VID identifica la VLAN, TPID identifica la etiqueta y DEI indica elegibilidad de descarte (CFI es la denominación histórica del bit).
+
+[IEEE 802.1Q](https://www.ieee802.org/1/pages/802.1Q.html) · [Cisco — VLAN commands, switchport access vlan](https://www.cisco.com/c/en/us/td/docs/switches/campus-lan-switches-access/Catalyst-1200-and-1300-Switches/cli/C1300-cli/vlan-commands.html).

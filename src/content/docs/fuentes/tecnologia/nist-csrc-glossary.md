@@ -32,3 +32,14 @@ DoS afecta disponibilidad; interceptación afecta confidencialidad; suplantació
 ## Pharming
 
 Redirección fraudulenta hacia un sitio falso, por ejemplo mediante manipulación de resolución DNS. A diferencia del phishing, no exige necesariamente que la víctima pulse un enlace engañoso.
+
+<h2 id="ref-kb-network-attack-types-examen">Contraste de estudio y exámenes</h2>
+
+### Reconocimiento y distinción entre técnicas
+
+- **Escaneo de puertos:** comprobar qué puertos/servicios están accesibles para identificar la superficie de exposición. Es una técnica de reconocimiento que también puede utilizarse de forma autorizada en auditorías.
+- **Sniffing:** observación o captura del tráfico que circula por una red.
+- **Spoofing:** suplantación o falsificación de una identidad o dirección de origen; no es la captura de tráfico.
+- **DDoS:** denegación de servicio distribuida, con múltiples orígenes para afectar la disponibilidad del objetivo; no se define como un único origen contra múltiples objetivos.
+
+[NIST CSRC: port scan](https://csrc.nist.gov/glossary/term/port_scan) · [NIST CSRC: distributed denial of service](https://csrc.nist.gov/glossary/term/distributed_denial_of_service) · [RFC 4949, glosario de seguridad](https://www.rfc-editor.org/rfc/rfc4949.html).
