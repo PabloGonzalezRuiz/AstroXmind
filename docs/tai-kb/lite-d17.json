@@ -93,7 +93,7 @@
       },
       "integration": {
         "status": "incorporated-unverified",
-        "documentId": "Fuentes.TIA.942",
+        "documentId": "Fuentes.TIA942",
         "path": "src/content/docs/fuentes/tecnologia/tia-942.md",
         "heading": "Clasificación de centros de datos"
       }
@@ -1114,5 +1114,11 @@
         "heading": "System File Checker"
       }
     }
-  ]
+  ],
+  "identityCorrection": {
+    "previous": "Fuentes.TIA.942",
+    "current": "Fuentes.TIA942",
+    "reason": "Invalid unpublished navigation ID; semantic segment must start with a letter",
+    "ciRun": 52389574588
+  }
 }
