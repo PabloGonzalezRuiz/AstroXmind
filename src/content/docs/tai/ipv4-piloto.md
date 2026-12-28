@@ -58,3 +58,10 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-ssh-scp](doc:Fuentes.OpenSSH.Scp) — DESCRIPTION.
 - [kb-sftp-ftps](doc:Fuentes.OpenSSH.Sftp) — DESCRIPTION.
 - [kb-squid](doc:Fuentes.Squid.Config) — http_access — localizador editorial.
+
+## Ampliación D07
+
+- [kb-captive-portal](doc:Fuentes.RFC8952) — 1. Introduction.
+- [kb-dmz](doc:Fuentes.NIST.CSRC.Glossary) — DMZ.
+- [kb-waf](doc:Fuentes.NIST.CSRC.Glossary) — WAF.
+- [kb-ietf](doc:Fuentes.RFCEditor.Process) — The IETF process.
