@@ -448,6 +448,11 @@
     "doc-000231",
     "doc-000232",
     "doc-000233",
-    "Aurora.Biologia"
+    "Aurora.Biologia",
+    "Fuentes.RFC1812",
+    "Fuentes.RFC1122",
+    "Fuentes.RFC826",
+    "Fuentes.RFC3021",
+    "Fuentes.Iproute2.IpRoute"
   ]
 }
