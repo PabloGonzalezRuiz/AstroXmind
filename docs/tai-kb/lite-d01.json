@@ -221,8 +221,10 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "RFC 9110"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC9110",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "heading": "15. Status Codes"
       }
     },
     {
@@ -324,8 +326,10 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "RFC 9110"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC9110",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "heading": "15.4 Redirection 3xx"
       }
     },
     {
@@ -413,8 +417,10 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "RFC 8200"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8200",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8200.md",
+        "heading": "3. IPv6 Header Format"
       }
     },
     {
@@ -502,8 +508,10 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "RFC 4291"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC4291",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4291.md",
+        "heading": "2.7 Multicast Addresses"
       }
     },
     {
@@ -1148,5 +1156,29 @@
     }
   ],
   "sourceCommit": "cff102a7f54e9095d2d696537701dad605f6b94a",
-  "routeCommit": "ac8196d176cf3b9f76ed92b0e10762b8a7a8e770"
+  "routeCommit": "ac8196d176cf3b9f76ed92b0e10762b8a7a8e770",
+  "d02": {
+    "status": "partial",
+    "newSources": [
+      {
+        "id": "Fuentes.RFC8200",
+        "commit": "0bc172806cf9494e067a38d65882d658e219b7ea"
+      },
+      {
+        "id": "Fuentes.RFC4291",
+        "commit": "5136105203baeacde4af894b9fb7cecdb2b75c54"
+      },
+      {
+        "id": "Fuentes.RFC9110",
+        "commit": "f6b16c08def8b78d7a9b3b299b0df99a28ca4451"
+      }
+    ],
+    "remaining": [
+      "kb-dhcp-relay",
+      "kb-osi-layers",
+      "kb-vlan-8021q",
+      "kb-windows-dns-flush",
+      "kb-windows-route"
+    ]
+  }
 }
