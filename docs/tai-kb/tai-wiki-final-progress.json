@@ -193,12 +193,49 @@
         "W06–W60; root children pending until W08"
       ],
       "next": "W06"
+    },
+    {
+      "task": "W06",
+      "status": "navigation-source-created",
+      "parentCommit": "9bba5dcaabf124d38b577dc70a7e1b6f5da6129d",
+      "commitMessage": "tai(wiki-final): W06 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/convocatorias/2023/index.md",
+        "src/content/docs/tai/convocatorias/2023/examen.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md",
+        "src/content/docs/tai/convocatorias/2023/teoria-reservas.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i-reservas.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii-reservas.md",
+        "navigation-ids.json"
+      ],
+      "processed": {
+        "questions": 135,
+        "occurrences": 135,
+        "alternatives": 540,
+        "references": 193
+      },
+      "evidence": {
+        "year": 2023,
+        "catalog": "12b6c063",
+        "source": "bank exact UID and audited definitive answer; no forced A/B mapping",
+        "staticPageCount": 8,
+        "linkedOptionsOccurrences": 176,
+        "unlinkedValidOptionsOccurrences": 340,
+        "rendered": "pending grouped check"
+      },
+      "remaining": [
+        "W07–W60; semantic review and actual rendered navigation pending"
+      ],
+      "next": "W07"
     }
   ],
   "remaining": [
-    "W06–W60; root children pending until W08"
+    "W07–W60; semantic review and actual rendered navigation pending"
   ],
-  "next": "W06",
+  "next": "W07",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",

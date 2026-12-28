@@ -1,0 +1,614 @@
+---
+navigation:
+  id: TAI.Examen.Y2023.S5
+  parent: TAI.Examen.Y2023
+  order: 40
+title: "2023 · Supuesto II"
+slug: tai/convocatorias/2023/supuesto-ii
+---
+
+[Examen](doc:TAI.Examen.Y2023) · [Convocatoria](doc:TAI.Convocatoria.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+CPS: copia definitiva conservada en espejo (antiguo enlace INAP inaccesible). [Plantilla definitiva](https://temariotai.com/examenes/2022_RESPUESTAS.pdf).
+
+**Estado de revisión:** destino candidato ≠ conocimiento certificado. La ausencia de enlace no prueba ausencia de contenido. Las anuladas se conservan como historia, sin respuesta correcta oficial.
+
+## Contexto original del supuesto
+
+**Modelo Único.** Texto extraído del banco; comprobar figuras o código con el PDF original.
+
+<p>La Subdirección General de Informática del Organismo en el que recientemente Vd. ha tomado posesión y a través de su departamento<br />
+de Sistemas, Comunicaciones y Seguridad, ha decidido acometer un cambio de diseño en la infraestructura de la red informática del<br />
+departamento y Vd. debe colaborar en su implantación.<br />
+Se parte de la situación inicial donde hay una única red con el siguiente direccionamiento IP 10.20.30.0/24 donde residen:<br />
+•<br />
+Los equipos informáticos de los usuarios<br />
+•<br />
+Las aplicaciones informáticas<br />
+•<br />
+Las Bases de Datos Oracle y MySql<br />
+•<br />
+La conexión a Internet del departamento<br />
+Todo reside en la misma red según el modelo que llamaremos Modelo A:<br />
+Después de varios estudios se concluye que se debe realizar una segmentación de la red actual en cuatro subredes:<br />
+●<br />
+Primera Subred para los PCs de usuario<br />
+●<br />
+Segunda Subred para las Bases de Datos<br />
+●<br />
+Tercera Subred para las Aplicaciones<br />
+●<br />
+Cuarta Subred para utilizarla como DMZ<br />
+Se instalará una pareja de Firewalls o Cortafuegos formando un clúster donde se implementarán las reglas necesarias para las<br />
+conectividades y encaminamientos entre Subredes.<br />
+El modelo al que llamaremos Modelo B pasa a ser el siguiente:<br />
+Nota aclaratoria: los PCs de Usuario tienen sistema operativo Windows 10 y tanto los servidores para Aplicaciones, Base de Datos y<br />
+DMZ tienen sistema operativo Linux RedHat RHEL7.4</p>
+
+## Índice de preguntas
+
+- [Único 1](doc:TAI.Examen.Y2023.S5#ref-q-3b20a1ce61927d5c2452a49a4ae31155a0c3ca8d2b8058ba98c5400caabfcdbc)
+- [Único 2](doc:TAI.Examen.Y2023.S5#ref-q-24d345078908476c5aa9fa8e44ee9f46ff283bcdaac91a4f68612a12abf6a50c)
+- [Único 3](doc:TAI.Examen.Y2023.S5#ref-q-eb1d19532e8090a21f504859326e9ae77ccdad89ead3ff6a65c79710ef042c65)
+- [Único 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986)
+- [Único 5](doc:TAI.Examen.Y2023.S5#ref-q-ae76bf73ae96729b76e45fae6efa8f3134a0a048ac9eba46d95f172031604c8b)
+- [Único 6](doc:TAI.Examen.Y2023.S5#ref-q-5e75d10c102256d8a427bb2384cb76eaf3332a0e42dcbb12138b421544606cf5)
+- [Único 7](doc:TAI.Examen.Y2023.S5#ref-q-bbca7cd98b6fb3843ebc15fcb724021ebc706e0fcd12197b8c9a0a9cafdc4cd1)
+- [Único 8](doc:TAI.Examen.Y2023.S5#ref-q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873)
+- [Único 9](doc:TAI.Examen.Y2023.S5#ref-q-5ffbf9e1d0777873052c979eb24d6f1ee1ed812165a44754808055b6e862aabd)
+- [Único 10](doc:TAI.Examen.Y2023.S5#ref-q-4c8a91ab3977188b4f4fe87e993ec055502858be08e380618110de8b580ce114)
+- [Único 11](doc:TAI.Examen.Y2023.S5#ref-q-7315db8abc3ed5e5cb0365c8fbc3cb291c587d39fc1b9edee3bd97360c3dfd3e)
+- [Único 12](doc:TAI.Examen.Y2023.S5#ref-q-22f7cc61e7391b9d4eeda65fa61ab91c32c4796d975c0c4e19e13c081c915c99)
+- [Único 13](doc:TAI.Examen.Y2023.S5#ref-q-306e1eb970eadf18bde4ee0809f2dde1c46efca25100b4780eff803e31954ab5)
+- [Único 14](doc:TAI.Examen.Y2023.S5#ref-q-d7fd9398f55b7f9ac4563460230f9611c1631728cdc0d4f25e230831984b75fa)
+- [Único 15](doc:TAI.Examen.Y2023.S5#ref-q-4f9b58ecf9d2af7324ad6db4fa121a30492350267c8faac1a3b63fbbad6679fc)
+- [Único 16](doc:TAI.Examen.Y2023.S5#ref-q-58f3bcc167b2df539e8fb301a6e932098dba7dd3877a2a4e5384bcf3aee82af9)
+- [Único 17](doc:TAI.Examen.Y2023.S5#ref-q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b)
+- [Único 18](doc:TAI.Examen.Y2023.S5#ref-q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b)
+- [Único 19](doc:TAI.Examen.Y2023.S5#ref-q-779a95479384afbd1cc1229a3ec9ca268290a4aa6da246a1eccd50cdc44a3a10)
+- [Único 20](doc:TAI.Examen.Y2023.S5#ref-q-06cd0ae75da21e2c959511bb4c8468dc54f32fa94f2551ce3afd2b06954e943e)
+
+## Lote 1 · grupos 1–5
+
+<h3 id="ref-q-3b20a1ce61927d5c2452a49a4ae31155a0c3ca8d2b8058ba98c5400caabfcdbc">Modelo Único · Pregunta 1 · Definitiva CPS: B</h3>
+
+<p>En los PCs de los usuarios hay que purgar la memoria caché de la resolución DNS. ¿Cuál de los siguientes comandos<br />
+habría que lanzar desde la consola de PowerShell?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-3b20a1ce61927d5c2452a49a4ae31155a0c3ca8d2b8058ba98c5400caabfcdbc</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:1</code>.
+
+<p><strong>A) Distractor.</strong> ipconfig /dnsflush</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> ipconfig /flushdns</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Windows: vaciar caché DNS](doc:Fuentes.Microsoft.Ipconfig#ref-kb-windows-dns-flush).
+
+<p><strong>C) Distractor.</strong> ifconifg --erase dnscache</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> ifconifg --clean dnscache</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-24d345078908476c5aa9fa8e44ee9f46ff283bcdaac91a4f68612a12abf6a50c">Modelo Único · Pregunta 2 · Definitiva CPS: A</h3>
+
+<p>En todos los PCs de usuario existe un usuario local llamado Infocentro utilizado para labores de mantenimiento. ¿Qué<br />
+comando utilizaríamos desde la línea de comandos de Windows PowerShell para ver más información sobre este usuario?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-24d345078908476c5aa9fa8e44ee9f46ff283bcdaac91a4f68612a12abf6a50c</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:2</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> net user Infocentro</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Windows: usuarios locales](doc:Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste).
+
+<p><strong>B) Distractor.</strong> netuser Infocentro</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> info user Infocentro</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> infouser Infocentro</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-eb1d19532e8090a21f504859326e9ae77ccdad89ead3ff6a65c79710ef042c65">Modelo Único · Pregunta 3 · Definitiva CPS: C</h3>
+
+<p>En el contexto de la administración del almacenamiento, ¿qué es el “Thin Provisioning”?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-eb1d19532e8090a21f504859326e9ae77ccdad89ead3ff6a65c79710ef042c65</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:3</code>.
+
+<p><strong>A) Distractor.</strong> Es un mecanismo de despliegue de discos en red para clientes ligeros.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+
+<p><strong>B) Distractor.</strong> Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Es un método de virtualización de almacenamiento que permite asignar el espacio de almacenamiento de una manera flexible<br />
+bajo demanda.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+
+<p><strong>D) Distractor.</strong> Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el<br />
+cliente lo descarta.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986">Modelo Único · Pregunta 4 · Definitiva CPS: A</h3>
+
+<p>En uno de los servidores de la Subred de Aplicaciones del Modelo B se va a instalar un software de monitorización para<br />
+Linux. Indique de entre los siguientes, cuál cumpliría esa función:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:4</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Check_MK</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Checkmk: monitorización](doc:Fuentes.Checkmk#ref-kb-checkmk).
+
+<p><strong>B) Distractor.</strong> Reddis</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) Distractor.</strong> Jenkins</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> Nagstamon</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-ae76bf73ae96729b76e45fae6efa8f3134a0a048ac9eba46d95f172031604c8b">Modelo Único · Pregunta 5 · Definitiva CPS: B</h3>
+
+<p>¿Qué máscara deberá tener la red 10.20.30.0 del modelo A para que haya cuatro subredes como en el Modelo B?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-ae76bf73ae96729b76e45fae6efa8f3134a0a048ac9eba46d95f172031604c8b</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:5</code>.
+
+<p><strong>A) Distractor.</strong> 255.255.255.194</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> 255.255.255.192</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+
+<p><strong>C) Distractor.</strong> 255.255.255.196</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+
+<p><strong>D) Distractor.</strong> 255.255.255.190</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 2 · grupos 6–10
+
+<h3 id="ref-q-5e75d10c102256d8a427bb2384cb76eaf3332a0e42dcbb12138b421544606cf5">Modelo Único · Pregunta 6 · Definitiva CPS: B</h3>
+
+<p>Necesitamos borrar la caché de las direcciones físicas (Mac Address) en uno de los servidores que ofrece la aplicación<br />
+de Intranet de la Subred de Aplicaciones del Modelo B. ¿Cuál de los siguientes comandos utilizaría?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-5e75d10c102256d8a427bb2384cb76eaf3332a0e42dcbb12138b421544606cf5</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:6</code>.
+
+<p><strong>A) Distractor.</strong> ip delete cache</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> arp -d</p>
+
+⚠ Destino candidato · contraste pendiente: [ARP](doc:Fuentes.RFC826#ref-kb-arp-examen).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) Distractor.</strong> iptables -d mac</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> ip flush</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-bbca7cd98b6fb3843ebc15fcb724021ebc706e0fcd12197b8c9a0a9cafdc4cd1">Modelo Único · Pregunta 7 · Definitiva CPS: C</h3>
+
+<p>Si tenemos en cuenta que la primera subred para PCs de Usuario del Modelo B es la 10.20.30.0/26, ¿cuáles son las<br />
+direcciones de Red y Broadcast?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 12. UID: <code>q-bbca7cd98b6fb3843ebc15fcb724021ebc706e0fcd12197b8c9a0a9cafdc4cd1</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:7</code>.
+
+<p><strong>A) Distractor.</strong> 10.20.30.0 y 10.20.30.255</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+
+<p><strong>B) Distractor.</strong> 10.20.30.1 y 10.20.30.62</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: capacidad de subred y hosts útiles](doc:Fuentes.RFC1812#ref-kb-ipv4-capacidad).
+
+<p><strong>C) ✅ Respuesta oficial.</strong> 10.20.30.0 y 10.20.30.63</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+
+<p><strong>D) Distractor.</strong> 10.20.30.64 y 10.20.30.127</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873">Modelo Único · Pregunta 8 · Definitiva CPS: D</h3>
+
+<p>Para optimizar el acceso a Internet, se opta por instalar un servidor proxy-caché que soporte los protocolos HTTP, HTTP/2,<br />
+HTTPS. ¿Cuál de las siguientes soluciones puede realizar dicha función?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:8</code>.
+
+<p><strong>A) Distractor.</strong> INFLUXDB</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) Distractor.</strong> GRAFANA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) Distractor.</strong> CHECK_MK</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Checkmk: monitorización](doc:Fuentes.Checkmk#ref-kb-checkmk).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> SQUID</p>
+
+⚠ Destino candidato · contraste pendiente: [Squid: control de acceso HTTP](doc:Fuentes.Squid.Config#ref-kb-squid).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-5ffbf9e1d0777873052c979eb24d6f1ee1ed812165a44754808055b6e862aabd">Modelo Único · Pregunta 9 · Definitiva CPS: C</h3>
+
+<p>Una vez implementado "teletrabajo" mediante VPN, se quiere dotar de mayor seguridad mediante el envío de un código<br />
+por SMS al teléfono móvil del trabajador. ¿Cómo se denomina a este tipo de validación?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-5ffbf9e1d0777873052c979eb24d6f1ee1ed812165a44754808055b6e862aabd</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:9</code>.
+
+<p><strong>A) Distractor.</strong> Factor electrónico de autenticación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Autenticación electrónica de usuarios.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Doble factor de autenticación.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste).
+
+<p><strong>D) Distractor.</strong> Factor único de autenticación.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-4c8a91ab3977188b4f4fe87e993ec055502858be08e380618110de8b580ce114">Modelo Único · Pregunta 10 · Definitiva CPS: C</h3>
+
+<p>En la subred de DMZ del Modelo B se quiere implementar un servicio de correo seguro. Cuáles, de entre los siguientes,<br />
+son los puertos seguros para los protocolos POP, SMTP e IMAP:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-4c8a91ab3977188b4f4fe87e993ec055502858be08e380618110de8b580ce114</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:10</code>.
+
+<p><strong>A) Distractor.</strong> POP:993 / SMTP:465 / IMAP:995</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+
+<p><strong>B) Distractor.</strong> POP:995 / SMTP:495 / IMAP:963</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+
+<p><strong>C) ✅ Respuesta oficial.</strong> POP:995 / SMTP:465 / IMAP:993</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+
+<p><strong>D) Distractor.</strong> POP:965 / SMTP:495 / IMAP:993</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 3 · grupos 11–15
+
+<h3 id="ref-q-7315db8abc3ed5e5cb0365c8fbc3cb291c587d39fc1b9edee3bd97360c3dfd3e">Modelo Único · Pregunta 11 · Definitiva CPS: C</h3>
+
+<p>Para la aplicacion AutoFirma 1.8.2 de las estaciones de trabajo de la organizacion, ¿qué algoritmo de huella para la firma<br />
+se permite de los siguientes?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-7315db8abc3ed5e5cb0365c8fbc3cb291c587d39fc1b9edee3bd97360c3dfd3e</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:11</code>.
+
+<p><strong>A) Distractor.</strong> ECDSA</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa).
+
+<p><strong>B) Distractor.</strong> MD5</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> SHA384</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> DSA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-22f7cc61e7391b9d4eeda65fa61ab91c32c4796d975c0c4e19e13c081c915c99">Modelo Único · Pregunta 12 · Definitiva CPS: D</h3>
+
+<p>En la organización se están planteando instalar puntos de acceso WiFi. ¿Cuál de estos estándares puede funcionar a 2,4<br />
+GHz, 5 GHz y 6 GHz?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-22f7cc61e7391b9d4eeda65fa61ab91c32c4796d975c0c4e19e13c081c915c99</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:12</code>.
+
+<p><strong>A) Distractor.</strong> No existe la banda de los 6 GHz</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> 802.11ax</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) Distractor.</strong> 802.11ac</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> 802.11be</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [IEEE 802.11 y generaciones Wi-Fi](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-306e1eb970eadf18bde4ee0809f2dde1c46efca25100b4780eff803e31954ab5">Modelo Único · Pregunta 13 · Definitiva CPS: D</h3>
+
+<p>Desde su equipo en la subred de PCs de Usuarios del Modelo B y como administrador de los equipos del resto de<br />
+subredes, necesita conectarse mediante SSH y SCP. ¿Qué puerto o puertos estándares deberían tener abiertos en el<br />
+firewall para realizar esta labor?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-306e1eb970eadf18bde4ee0809f2dde1c46efca25100b4780eff803e31954ab5</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:13</code>.
+
+<p><strong>A) Distractor.</strong> Puerto 21 para SSH y 22 para SCP.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+
+<p><strong>B) Distractor.</strong> Puerto 22 para SSH y 21 para SCP.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+
+<p><strong>C) Distractor.</strong> Puerto 21 tanto para SSH como SCP.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Puerto 22 tanto para SSH como SCP.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-d7fd9398f55b7f9ac4563460230f9611c1631728cdc0d4f25e230831984b75fa">Modelo Único · Pregunta 14 · Definitiva CPS: B</h3>
+
+<p>Si hubiese instalado un IIS, ¿qué comando utilizaría para reiniciarlo?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-d7fd9398f55b7f9ac4563460230f9611c1631728cdc0d4f25e230831984b75fa</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:14</code>.
+
+<p><strong>A) Distractor.</strong> IIS RESET</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> IISRESET</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Windows IIS: IISReset](doc:Fuentes.Microsoft.IISReset#ref-kb-iisreset).
+
+<p><strong>C) Distractor.</strong> RESET IIS</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> RESETIIS</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-4f9b58ecf9d2af7324ad6db4fa121a30492350267c8faac1a3b63fbbad6679fc">Modelo Único · Pregunta 15 · Definitiva CPS: C</h3>
+
+<p>En uno de los servidores de la Subred de Aplicaciones del Modelo B se necesita realizar una captura del tráfico que pasa<br />
+por la interfaz de red eth1 y guardarlo en fichero.out para su posterior análisis, ¿cuál de las siguientes sentencias es la<br />
+correcta?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-4f9b58ecf9d2af7324ad6db4fa121a30492350267c8faac1a3b63fbbad6679fc</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:15</code>.
+
+<p><strong>A) Distractor.</strong> snoop -d eth1 -w fichero.out</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> tcpdump -i any -o fichero.out</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump).
+
+<p><strong>C) ✅ Respuesta oficial.</strong> tcpdump -i eth1 -w fichero.out</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump).
+
+<p><strong>D) Distractor.</strong> snoop -d any -o fichero.out</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 4 · grupos 16–20
+
+<h3 id="ref-q-58f3bcc167b2df539e8fb301a6e932098dba7dd3877a2a4e5384bcf3aee82af9">Modelo Único · Pregunta 16 · Definitiva CPS: C</h3>
+
+<p>En el servidor de la Subred de Aplicaciones que sirve las páginas de la intranet en el dominio intranet.sgi.es y que utiliza<br />
+Apache 2.4, quieren servir páginas de otros dominios. ¿Cuál de las siguientes directivas debe utilizar?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-58f3bcc167b2df539e8fb301a6e932098dba7dd3877a2a4e5384bcf3aee82af9</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:16</code>.
+
+<p><strong>A) Distractor.</strong> VirtualMachine</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> VirtualDomain</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> VirtualHost</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Apache: VirtualHost](doc:Fuentes.Apache.VirtualHost#ref-kb-apache-virtualhost).
+
+<p><strong>D) Distractor.</strong> VirtualIp</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b">Modelo Único · Pregunta 17 · Definitiva CPS: B</h3>
+
+<p>Se quiere crear una nueva vLAN en el organismo. ¿Qué opción de las vLAN hace que las tramas Ethernet incorporen la<br />
+etiqueta "vLAN ID"?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:17</code>.
+
+<p><strong>A) Distractor.</strong> untagged</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> tagged</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [VLAN IEEE 802.1Q](doc:Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen).
+
+<p><strong>C) Distractor.</strong> id</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> trunk</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b">Modelo Único · Pregunta 18 · Definitiva CPS: C</h3>
+
+<p>Indique qué herramienta desarrollada por el CCN-CERT, es una plataforma de análisis avanzado de malware:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:18</code>.
+
+<p><strong>A) Distractor.</strong> NADA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> CADA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> ADA</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [CCN: ADA, análisis de malware](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste).
+
+<p><strong>D) Distractor.</strong> SADA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-779a95479384afbd1cc1229a3ec9ca268290a4aa6da246a1eccd50cdc44a3a10">Modelo Único · Pregunta 19 · Definitiva CPS: B</h3>
+
+<p>En el clúster de Firewalls del modelo B se quiere implementar un módulo de seguridad para filtrar y monitorear el tráfico<br />
+HTTP desde Internet a nuestros servidores WEB. ¿Cuál de los siguientes módulos debe implementarse para cumplir esta<br />
+función?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-779a95479384afbd1cc1229a3ec9ca268290a4aa6da246a1eccd50cdc44a3a10</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:19</code>.
+
+<p><strong>A) Distractor.</strong> WAT - Web Administration Tool</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> WAF - Web Application Firewall</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [WAF: cortafuegos de aplicaciones web](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-waf).
+
+<p><strong>C) Distractor.</strong> VFN - Virtual Firewall Network</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> WFL7 - Web Firewall Layer 7</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-06cd0ae75da21e2c959511bb4c8468dc54f32fa94f2551ce3afd2b06954e943e">Modelo Único · Pregunta 20 · Definitiva CPS: C</h3>
+
+<p>En la Subred de PCs de Usuario del Modelo B, los PCs tienen el sistema operativo Windows 10. Necesitamos saber la<br />
+tabla de enrutamiento de los equipos. ¿Cuál de los siguientes comandos permite ver esa información?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 13. UID: <code>q-06cd0ae75da21e2c959511bb4c8468dc54f32fa94f2551ce3afd2b06954e943e</code>. ID original: <code>Libre-2023-2023Libre1:supuesto ii:0:20</code>.
+
+<p><strong>A) Distractor.</strong> route show</p>
+
+⚠ Destino candidato · contraste pendiente: [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> ip route ls</p>
+
+⚠ Destino candidato · contraste pendiente: [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> route print</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Windows: tabla de rutas](doc:Fuentes.Microsoft.Route#ref-kb-windows-route).
+
+<p><strong>D) Distractor.</strong> ip route print</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+

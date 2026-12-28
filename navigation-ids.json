@@ -554,6 +554,14 @@
     "Fuentes.Desarrollo.Herramientas",
     "Fuentes.W3C.WCAG",
     "TAI.AprobadoEstrategico",
-    "TAI.Convocatorias"
+    "TAI.Convocatorias",
+    "TAI.Convocatoria.Y2023",
+    "TAI.Examen.Y2023",
+    "TAI.Examen.Y2023.S1",
+    "TAI.Examen.Y2023.S2",
+    "TAI.Examen.Y2023.S3",
+    "TAI.Examen.Y2023.S4",
+    "TAI.Examen.Y2023.S5",
+    "TAI.Examen.Y2023.S6"
   ]
 }

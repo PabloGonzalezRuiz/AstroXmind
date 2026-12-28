@@ -1,0 +1,2253 @@
+---
+navigation:
+  id: TAI.Examen.Y2023.S1
+  parent: TAI.Examen.Y2023
+  order: 0
+title: "2023 · Teoría ordinaria"
+slug: tai/convocatorias/2023/teoria
+---
+
+[Examen](doc:TAI.Examen.Y2023) · [Convocatoria](doc:TAI.Convocatoria.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+CPS: copia definitiva conservada en espejo (antiguo enlace INAP inaccesible). [Plantilla definitiva](https://temariotai.com/examenes/2022_RESPUESTAS.pdf).
+
+**Estado de revisión:** destino candidato ≠ conocimiento certificado. La ausencia de enlace no prueba ausencia de contenido. Las anuladas se conservan como historia, sin respuesta correcta oficial.
+
+## Índice de preguntas
+
+- [Único 1](doc:TAI.Examen.Y2023.S1#ref-q-81789520f222d637ea42acccd8a1c83a44e6c357d5a8c34ac3b1ed85b8f0f28b)
+- [Único 2](doc:TAI.Examen.Y2023.S1#ref-q-bced487d1329c252af93fa415dacc296e26c010f2d51343594c3bd615461cef9)
+- [Único 3](doc:TAI.Examen.Y2023.S1#ref-q-efd73057ea36905d89de267ee146b12b139dd1944e3604f90c06f26b3c9a1561)
+- [Único 4](doc:TAI.Examen.Y2023.S1#ref-q-736fa8bb9a0620173d259c79311e36190860f9fb3ebd75fb0812f47c899ff48a)
+- [Único 5](doc:TAI.Examen.Y2023.S1#ref-q-84d3f7cff9954da502e42412fa9ceb97302b621da0bdbb855e9d305663180d88)
+- [Único 6](doc:TAI.Examen.Y2023.S1#ref-q-6d726c0f7b89ca034e98923d1a2b27dda82c75694357505069cd122259110703)
+- [Único 7](doc:TAI.Examen.Y2023.S1#ref-q-111442a216847fb01de365ba7ff257d0e80b6b681bb4d5d45c2afdabba5d1435)
+- [Único 8](doc:TAI.Examen.Y2023.S1#ref-q-3df5ad3838e2c6de187763e4600c3c1ca89868c17d9bf5a465bf9c801216eab9)
+- [Único 9](doc:TAI.Examen.Y2023.S1#ref-q-c6496ee035425cf808b3c06c50f7c909aec52d8742414ddb73f29e4ad19fb865)
+- [Único 10](doc:TAI.Examen.Y2023.S1#ref-q-ef45debf3cf37ab33c552a3433087e8dc45c3b7d7033fd95978468b58a9f4308)
+- [Único 11](doc:TAI.Examen.Y2023.S1#ref-q-4ea391818991fe064645a51f8e84557d53cc92d737956630c7d9a8b158d486be)
+- [Único 12](doc:TAI.Examen.Y2023.S1#ref-q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c)
+- [Único 13](doc:TAI.Examen.Y2023.S1#ref-q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c)
+- [Único 14](doc:TAI.Examen.Y2023.S1#ref-q-60770f6196ee15a4921d407c800bf2b15ae4bc3e0f33bea562dcbdedbf3d0d56)
+- [Único 15](doc:TAI.Examen.Y2023.S1#ref-q-f5922b044d0056c741d963a769bca4b045c3d8a8193e3c242f24303c3be1a315)
+- [Único 16](doc:TAI.Examen.Y2023.S1#ref-q-f9df42fe1f47331d3de8dcb4a85d2733a71a58aa623df1e8e951e035014e24e0)
+- [Único 17](doc:TAI.Examen.Y2023.S1#ref-q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff)
+- [Único 18](doc:TAI.Examen.Y2023.S1#ref-q-4d0722eb1ca1d99030549599601818278565d6635c21a455178634b8819ef7cc)
+- [Único 19](doc:TAI.Examen.Y2023.S1#ref-q-998b356c5a5cfd0b50c29d70839603f291fbd3959e68c59507a26c98fd7c1181)
+- [Único 20](doc:TAI.Examen.Y2023.S1#ref-q-40494eaab281df2ef7e9561588d9ce0852763f141527e0790782ef91683cd573)
+- [Único 21](doc:TAI.Examen.Y2023.S1#ref-q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee)
+- [Único 22](doc:TAI.Examen.Y2023.S1#ref-q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9)
+- [Único 23](doc:TAI.Examen.Y2023.S1#ref-q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08)
+- [Único 24](doc:TAI.Examen.Y2023.S1#ref-q-dea37fc634a7750ba608c5b44a8e4ba97c5046e5026b9dc464add10663c85959)
+- [Único 25](doc:TAI.Examen.Y2023.S1#ref-q-74e83ea5ad311f63adc12ba2712538bca8d138a2fe0d85f31c16116cbccf38c9)
+- [Único 26](doc:TAI.Examen.Y2023.S1#ref-q-e931a35e64f117e5a691d35a2a0348bfd167b5ca18a4cb559920cbe349936009)
+- [Único 27](doc:TAI.Examen.Y2023.S1#ref-q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e)
+- [Único 28](doc:TAI.Examen.Y2023.S1#ref-q-33b171a6f2f80594545ffac47bd7287c936cbdd314eae0c75e6f67efa5aafdd6)
+- [Único 29](doc:TAI.Examen.Y2023.S1#ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f)
+- [Único 30](doc:TAI.Examen.Y2023.S1#ref-q-5ec10d0d60737ab2c8d7452a6771c6a4e1723db9e29f5ea590f6a9a053b21d37)
+- [Único 31](doc:TAI.Examen.Y2023.S1#ref-q-ecdf738b1ed3d872bd3c5b04b67e182e7576722a4abd7700c5b437d4248e77db)
+- [Único 32](doc:TAI.Examen.Y2023.S1#ref-q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f)
+- [Único 33](doc:TAI.Examen.Y2023.S1#ref-q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a)
+- [Único 34](doc:TAI.Examen.Y2023.S1#ref-q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb)
+- [Único 35](doc:TAI.Examen.Y2023.S1#ref-q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73)
+- [Único 36](doc:TAI.Examen.Y2023.S1#ref-q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7)
+- [Único 37](doc:TAI.Examen.Y2023.S1#ref-q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe)
+- [Único 38](doc:TAI.Examen.Y2023.S1#ref-q-29f99052bfeb25fdf0911d02bd59fa624ef02bf7a65088cc30831e7865542ae4)
+- [Único 39](doc:TAI.Examen.Y2023.S1#ref-q-0714f8d462500d24dcb19120a1d0f5164653402157a7e6e5339aab319d792409)
+- [Único 40](doc:TAI.Examen.Y2023.S1#ref-q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2)
+- [Único 41](doc:TAI.Examen.Y2023.S1#ref-q-31ed362c79539e19997797d8e485a8636fbbc3d31c668c7cbb042f4b1fdcad92)
+- [Único 42](doc:TAI.Examen.Y2023.S1#ref-q-06e5335c524784682ad974bdd18bf5358931f5104c408e2f0827cf892bd13250)
+- [Único 43](doc:TAI.Examen.Y2023.S1#ref-q-2634022223d37764bf37c7ab179326970f0767e80a5816432ccd69a7099c412f)
+- [Único 44](doc:TAI.Examen.Y2023.S1#ref-q-3375f3523d2d4476fd045ff5536dd1c55638fc0e9b4f65b35a104ec6f4f311e6)
+- [Único 45](doc:TAI.Examen.Y2023.S1#ref-q-a1446dd5671443ba0e654c663dc3c2cc05937d8f8c9bb0a4085b0f769c5a9988)
+- [Único 46](doc:TAI.Examen.Y2023.S1#ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10)
+- [Único 47](doc:TAI.Examen.Y2023.S1#ref-q-18c6e7de9d33d3bbee072b48640324623f9c93db1ea06b67d3006d4327f1ff72)
+- [Único 48](doc:TAI.Examen.Y2023.S1#ref-q-dc58c425b3b25a93dc516afbc9227c32e13853d5ca84c263154da9f4f1c3eea1)
+- [Único 49](doc:TAI.Examen.Y2023.S1#ref-q-ce99bcf2a9e3f1b1c598a9e3a2f98d0529162eff7e158e0177aa0529041989a0)
+- [Único 50](doc:TAI.Examen.Y2023.S1#ref-q-46c4bcf829f97c49e6bc408350bb4fdd5fba4c84b10102a8eb10e3a84f4501b4)
+- [Único 51](doc:TAI.Examen.Y2023.S1#ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f)
+- [Único 52](doc:TAI.Examen.Y2023.S1#ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb)
+- [Único 53](doc:TAI.Examen.Y2023.S1#ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c)
+- [Único 54](doc:TAI.Examen.Y2023.S1#ref-q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d)
+- [Único 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645)
+- [Único 56](doc:TAI.Examen.Y2023.S1#ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd)
+- [Único 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92)
+- [Único 58](doc:TAI.Examen.Y2023.S1#ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c)
+- [Único 59](doc:TAI.Examen.Y2023.S1#ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde)
+- [Único 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3)
+- [Único 61](doc:TAI.Examen.Y2023.S1#ref-q-cde623622b4773d2ff84610dead253aea78aa07d61824dead8b7a9e161986fd0)
+- [Único 62](doc:TAI.Examen.Y2023.S1#ref-q-aead37b8e2ec1ac122dd1c7a64cec00ee56d863f174bf3ea83b32eb39fa2da67)
+- [Único 63](doc:TAI.Examen.Y2023.S1#ref-q-928c19223e717e566c19c1720406ff2b7f330ef0630b276545f8cab8044f5d45)
+- [Único 64](doc:TAI.Examen.Y2023.S1#ref-q-e198fbde704b484f69a74596ca4e5229209cbffed96c5e22a0fbd6d11342a9c1)
+- [Único 65](doc:TAI.Examen.Y2023.S1#ref-q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4)
+- [Único 66](doc:TAI.Examen.Y2023.S1#ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340)
+- [Único 67](doc:TAI.Examen.Y2023.S1#ref-q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e)
+- [Único 68](doc:TAI.Examen.Y2023.S1#ref-q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8)
+- [Único 69](doc:TAI.Examen.Y2023.S1#ref-q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea)
+- [Único 70](doc:TAI.Examen.Y2023.S1#ref-q-aec27300bf80a272e66d3056ac8d8554d9aea6da3c31ec282ab425e9ad605af7)
+- [Único 71](doc:TAI.Examen.Y2023.S1#ref-q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a)
+- [Único 72](doc:TAI.Examen.Y2023.S1#ref-q-23ffc2e64784806643a4b8e49686d3e3b1ce59730bc99ba433f26291f62ec850)
+- [Único 73](doc:TAI.Examen.Y2023.S1#ref-q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e)
+- [Único 74](doc:TAI.Examen.Y2023.S1#ref-q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1)
+- [Único 75](doc:TAI.Examen.Y2023.S1#ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32)
+- [Único 76](doc:TAI.Examen.Y2023.S1#ref-q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f)
+- [Único 77](doc:TAI.Examen.Y2023.S1#ref-q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c)
+- [Único 78](doc:TAI.Examen.Y2023.S1#ref-q-dfb4ff37a85e96dd75d404e96bfd0d78bd9ff79127408384f0b48d523f83305d)
+- [Único 79](doc:TAI.Examen.Y2023.S1#ref-q-041ef89b35b82e3ea8768d6d9a694d1313051245ab87d74b38d09107e9d11d1a)
+- [Único 80](doc:TAI.Examen.Y2023.S1#ref-q-0e618eb45f65641aba88edc57b80e4c4857f955caf864041ae7683edfd7ea4df)
+
+## Lote 1 · grupos 1–5
+
+<h3 id="ref-q-81789520f222d637ea42acccd8a1c83a44e6c357d5a8c34ac3b1ed85b8f0f28b">Modelo Único · Pregunta 1 · Definitiva CPS: D</h3>
+
+<p>De acuerdo con el artículo 64 de la Constitución Española de 1978 (en adelante CE), los actos del Rey, excepto la propuesta<br />
+y el nombramiento del Presidente del Gobierno, y la disolución de las Cámaras prevista en el artículo 99, serán refrendados<br />
+por:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-81789520f222d637ea42acccd8a1c83a44e6c357d5a8c34ac3b1ed85b8f0f28b</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:1</code>.
+
+<p><strong>A) Distractor.</strong> Los Presidentes del Congreso y el Senado.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+
+<p><strong>B) Distractor.</strong> Los Ministros o los Secretarios de Estado en función de la materia.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+
+<p><strong>C) Distractor.</strong> El Presidente del Gobierno y, en su caso, por los Presidentes del Congreso y el Senado.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> El Presidente del Gobierno y, en su caso, por los Ministros competentes.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-bced487d1329c252af93fa415dacc296e26c010f2d51343594c3bd615461cef9">Modelo Único · Pregunta 2 · Definitiva CPS: D</h3>
+
+<p>La suspensión de los derechos y libertades se encuentra regulada en la CE en:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-bced487d1329c252af93fa415dacc296e26c010f2d51343594c3bd615461cef9</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:2</code>.
+
+<p><strong>A) Distractor.</strong> En el Capítulo III del Título I.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+
+<p><strong>B) Distractor.</strong> En sus artículos 52 y 53.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+
+<p><strong>C) Distractor.</strong> En el artículo 58.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> En el Capítulo V del Título I.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-efd73057ea36905d89de267ee146b12b139dd1944e3604f90c06f26b3c9a1561">Modelo Único · Pregunta 3 · Definitiva CPS: A</h3>
+
+<p>Según el artículo 68 de la CE, ¿cuál es la circunscripción electoral en nuestro sistema electoral?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-efd73057ea36905d89de267ee146b12b139dd1944e3604f90c06f26b3c9a1561</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:3</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> La provincia.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+
+<p><strong>B) Distractor.</strong> El municipio.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+
+<p><strong>C) Distractor.</strong> La Comunidad Autónoma.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+
+<p><strong>D) Distractor.</strong> Distrito Municipal.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-736fa8bb9a0620173d259c79311e36190860f9fb3ebd75fb0812f47c899ff48a">Modelo Único · Pregunta 4 · Definitiva CPS: C</h3>
+
+<p>Según el artículo 18 de la ley 50/1997, de 27 de noviembre, del Gobierno que regula el funcionamiento del Consejo de<br />
+Ministros, ¿quién actúa como Secretario de este órgano colegiado?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-736fa8bb9a0620173d259c79311e36190860f9fb3ebd75fb0812f47c899ff48a</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:4</code>.
+
+<p><strong>A) Distractor.</strong> El Vicepresidente Primero.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> El Ministro portavoz del Gobierno.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> El Ministro de la Presidencia.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> El Ministro de Justicia.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-84d3f7cff9954da502e42412fa9ceb97302b621da0bdbb855e9d305663180d88">Modelo Único · Pregunta 5 · Definitiva CPS: D</h3>
+
+<p>De acuerdo con el artículo 78 de la CE, expirado el mandato de las Cortes Generales o en caso de disolución de las<br />
+mismas, las Diputaciones Permanentes seguirán ejerciendo sus funciones hasta:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-84d3f7cff9954da502e42412fa9ceb97302b621da0bdbb855e9d305663180d88</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:5</code>.
+
+<p><strong>A) Distractor.</strong> La celebración de las elecciones.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+
+<p><strong>B) Distractor.</strong> La proclamación de los resultados electorales definitivos.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+
+<p><strong>C) Distractor.</strong> La elección de los nuevos presidentes de cada una de las Cámaras de las Cortes Generales.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> La constitución de las nuevas Cortes Generales.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 2 · grupos 6–10
+
+<h3 id="ref-q-6d726c0f7b89ca034e98923d1a2b27dda82c75694357505069cd122259110703">Modelo Único · Pregunta 6 · Definitiva CPS: D</h3>
+
+<p>Según establece el artículo 24 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y<br />
+buen gobierno, el plazo máximo para resolver y notificar la resolución de una reclamación ante el Consejo de<br />
+Transparencia y Buen Gobierno será de:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-6d726c0f7b89ca034e98923d1a2b27dda82c75694357505069cd122259110703</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:6</code>.
+
+<p><strong>A) Distractor.</strong> Un mes, transcurrido el cual, la reclamación se entenderá estimada.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Un mes, transcurrido el cual, la reclamación se entenderá desestimada.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Tres meses, transcurrido el cual, la reclamación se entenderá estimada.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-111442a216847fb01de365ba7ff257d0e80b6b681bb4d5d45c2afdabba5d1435">Modelo Único · Pregunta 7 · Definitiva CPS: A</h3>
+
+<p>Señale cuál de los siguientes NO es un compromiso del IV Plan de Gobierno Abierto de España:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-111442a216847fb01de365ba7ff257d0e80b6b681bb4d5d45c2afdabba5d1435</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:7</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Participación de los jóvenes en políticas públicas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Protección de denunciantes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Huella normativa.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Reforma del marco regulatorio.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-3df5ad3838e2c6de187763e4600c3c1ca89868c17d9bf5a465bf9c801216eab9">Modelo Único · Pregunta 8 · Definitiva CPS: D</h3>
+
+<p>Conforme establece el artículo 18 de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de<br />
+las Administraciones Públicas, todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad<br />
+en el sector público o el ejercicio de actividades privadas se inscribirán:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-3df5ad3838e2c6de187763e4600c3c1ca89868c17d9bf5a465bf9c801216eab9</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:8</code>.
+
+<p><strong>A) Distractor.</strong> En el Registro Central de Personal.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> En la Oficina de Conflicto de Intereses.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> En la Unidad de Personal del Ministerio u Organismo correspondiente.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> En los Registros de Personal correspondientes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-c6496ee035425cf808b3c06c50f7c909aec52d8742414ddb73f29e4ad19fb865">Modelo Único · Pregunta 9 · Definitiva CPS: D</h3>
+
+<p>De acuerdo con el artículo 30 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención<br />
+a las personas en situación de dependencia, el grado de dependencia será revisable:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-c6496ee035425cf808b3c06c50f7c909aec52d8742414ddb73f29e4ad19fb865</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:9</code>.
+
+<p><strong>A) Distractor.</strong> A instancia del interesado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> A instancia de los representantes del interesado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> De oficio por las Administraciones Públicas competentes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Todas las respuestas anteriores son correctas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-ef45debf3cf37ab33c552a3433087e8dc45c3b7d7033fd95978468b58a9f4308">Modelo Único · Pregunta 10 · Definitiva CPS: C</h3>
+
+<p>Conforme el artículo 49 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, para<br />
+impulsar la adopción voluntaria de planes de igualdad, el Gobierno establecerá:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-ef45debf3cf37ab33c552a3433087e8dc45c3b7d7033fd95978468b58a9f4308</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:10</code>.
+
+<p><strong>A) Distractor.</strong> Medidas de acción positiva, especialmente dirigidas a las pequeñas y las medianas empresas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Medidas de fomento, especialmente dirigidas a las empresas de 50 o más trabajadores.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Medidas de acción positiva, dirigidas a cualquier empresa, sea de capital público o privado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 3 · grupos 11–15
+
+<h3 id="ref-q-4ea391818991fe064645a51f8e84557d53cc92d737956630c7d9a8b158d486be">Modelo Único · Pregunta 11 · Definitiva CPS: A</h3>
+
+<p>Con carácter general el documento nacional de identidad tendrá un período de validez, a contar desde la fecha de la<br />
+expedición o de cada una de sus renovaciones, de:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 1. UID: <code>q-4ea391818991fe064645a51f8e84557d53cc92d737956630c7d9a8b158d486be</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:11</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Dos años cuando el solicitante no haya cumplido los cinco años de edad.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la<br />
+expedición o renovación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Permanente cuando el titular haya cumplido los sesenta años.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c">Modelo Único · Pregunta 12 · Definitiva CPS: A</h3>
+
+<p>De acuerdo con el artículo 4 de la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios<br />
+electrónicos de confianza, el periodo de vigencia de los certificados cualificados:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:12</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> No será superior a 5 años.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> No será superior a 3 años.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Es ilimitado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> No será superior a 6 años.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c">Modelo Único · Pregunta 13 · Definitiva CPS: D</h3>
+
+<p>Indique según el título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de<br />
+los derechos digitales, ¿cuál de los siguientes NO es un derecho digital?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:13</code>.
+
+<p><strong>A) Distractor.</strong> Derecho al testamento digital.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Derecho al olvido en servicios de redes sociales y servicios equivalentes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Derecho a la desconexión digital en el ámbito laboral.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Derecho a la igualdad y a la no discriminación en el entorno digital.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-60770f6196ee15a4921d407c800bf2b15ae4bc3e0f33bea562dcbdedbf3d0d56">Modelo Único · Pregunta 14 · Definitiva CPS: A</h3>
+
+<p>Según establece el artículo 34 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía<br />
+de los derechos digitales, los responsables y encargados de tratamiento comunicarán a la Agencia Española de<br />
+Protección de Datos, las designaciones, nombramientos y ceses de los delegados de protección de datos en el plazo de:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-60770f6196ee15a4921d407c800bf2b15ae4bc3e0f33bea562dcbdedbf3d0d56</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:14</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> 10 días.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> 15 días.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> 1 mes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> 3 meses.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-f5922b044d0056c741d963a769bca4b045c3d8a8193e3c242f24303c3be1a315">Modelo Único · Pregunta 15 · Definitiva CPS: D</h3>
+
+<p>Según el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿cuál de las<br />
+siguientes medidas de seguridad afecta a la dimensión de Confidencialidad?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-f5922b044d0056c741d963a769bca4b045c3d8a8193e3c242f24303c3be1a315</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:15</code>.
+
+<p><strong>A) Distractor.</strong> Bloqueo de puesto de trabajo.</p>
+
+⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> Firma electrónica.</p>
+
+⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> Registro de la actividad.</p>
+
+⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Criptografía.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 4 · grupos 16–20
+
+<h3 id="ref-q-f9df42fe1f47331d3de8dcb4a85d2733a71a58aa623df1e8e951e035014e24e0">Modelo Único · Pregunta 16 · Definitiva CPS: D</h3>
+
+<p>Señale la respuesta correcta sobre lo que establece la Norma Técnica de Interoperabilidad de Protocolos de<br />
+Intermediación de Datos:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-f9df42fe1f47331d3de8dcb4a85d2733a71a58aa623df1e8e951e035014e24e0</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:16</code>.
+
+<p><strong>A) Distractor.</strong> Las tecnologías utilizadas para los intercambios se implementarán en base a estándares según lo establecido en la Norma<br />
+Técnica de Interoperabilidad de Catálogo de estándares.</p>
+
+⚠ Destino candidato · contraste pendiente: [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>B) Distractor.</strong> De forma general en servicios de intercambio se utilizará la versión 2.0 del protocolo SCSP (Sustitución de Certificados en<br />
+Soporte Papel).</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+
+<p><strong>C) Distractor.</strong> Emisores y Requirentes no mantendrán trazabilidad de los intercambios de datos producidos.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Los intercambios de información se podrán implementar a través de servicios web.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff">Modelo Único · Pregunta 17 · Definitiva CPS: B</h3>
+
+<p>Señale qué afirmación es correcta con respecto a las soluciones de Ciberseguridad proporcionadas por el Centro<br />
+Criptológico Nacional (CCN):</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:17</code>.
+
+<p><strong>A) Distractor.</strong> CLARA, protección y trazabilidad del dato.</p>
+
+⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> ELENA, Simulador de Técnicas de Cibervigilancia.</p>
+
+⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> GLORIA, Gestión de eventos e información de seguridad.</p>
+
+⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> MONICA, Gestor de logs para responder ante incidentes y amenazas.</p>
+
+⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-4d0722eb1ca1d99030549599601818278565d6635c21a455178634b8819ef7cc">Modelo Único · Pregunta 18 · Definitiva CPS: B</h3>
+
+<p>Señale la respuesta correcta referente a los servicios comunes en materia de administración electrónica:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-4d0722eb1ca1d99030549599601818278565d6635c21a455178634b8819ef7cc</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:18</code>.
+
+<p><strong>A) Distractor.</strong> SERVINOMINA realiza la gestión completa de las fases de nómina: cálculo, contabilidad y pago.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> CIRCAB poderosa herramienta de trabajo en grupo para intercambio de información y trabajo colaborativo.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> eVISOR permite a un empleado público la consulta de sus nóminas correspondientes a los cinco últimos años.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> ENVIA es una aplicación que hace posible el envío de ficheros de gran volumen entre usuarios.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-998b356c5a5cfd0b50c29d70839603f291fbd3959e68c59507a26c98fd7c1181">Modelo Único · Pregunta 19 · Definitiva CPS: B</h3>
+
+<p>La CE regula la institución del Defensor del Pueblo como:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-998b356c5a5cfd0b50c29d70839603f291fbd3959e68c59507a26c98fd7c1181</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:19</code>.
+
+<p><strong>A) Distractor.</strong> Alto comisionado del Congreso de los Diputados.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Alto comisionado de las Cortes Generales.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+
+<p><strong>C) Distractor.</strong> Alto comisionado del Poder judicial.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+
+<p><strong>D) Distractor.</strong> Alto comisionado del Gobierno de la nación.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-40494eaab281df2ef7e9561588d9ce0852763f141527e0790782ef91683cd573">Modelo Único · Pregunta 20 · Definitiva CPS: A</h3>
+
+<p>¿Qué es WCAG?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-40494eaab281df2ef7e9561588d9ce0852763f141527e0790782ef91683cd573</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:20</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Unas pautas de accesibilidad de contenidos web promovidas por el W3C.</p>
+
+⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+<p><strong>B) Distractor.</strong> Una librería de Java EE para la creación de aplicaciones web creada por Oracle.</p>
+
+⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+<p><strong>C) Distractor.</strong> Un componente del ecosistema Hadoop para el manejo de Big Data.</p>
+
+⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+<p><strong>D) Distractor.</strong> Un framework javascript especialmente indicado para trabajar con bases de datos no relacionales.</p>
+
+⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 5 · grupos 21–25
+
+<h3 id="ref-q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee">Modelo Único · Pregunta 21 · Definitiva CPS: D</h3>
+
+<p>¿Cuál de los siguientes es el nombre de un conector usado para carga y datos creado por el fabricante Apple?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:21</code>.
+
+<p><strong>A) Distractor.</strong> USB-Tipo C</p>
+
+⚠ Destino candidato · contraste pendiente: [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> iUSB</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) Distractor.</strong> iFirewire</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Lightning</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9">Modelo Único · Pregunta 22 · Definitiva CPS: A</h3>
+
+<p>Con respecto a las sentencias del lenguaje SQL, indique la respuesta INCORRECTA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:22</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+
+<p><strong>B) Distractor.</strong> La sentencia INSERT agrega uno o más registros a una tabla en una base de datos relacional.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> La sentencia UPDATE modifica los valores de un conjunto de registros existentes en una tabla.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> La sentencia GRANT se utiliza para dar permisos a un usuario.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08">Modelo Único · Pregunta 23 · Definitiva CPS: B</h3>
+
+<p>Cuál de los siguientes son los objetos básicos de Kubernetes:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 2. UID: <code>q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:23</code>.
+
+<p><strong>A) Distractor.</strong> Pod, State, Volume, Namespace.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Pod, Service, Volume, Namespace.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+<p><strong>C) Distractor.</strong> Job, Service, Volume, Namespace.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> Job, Pod, Volume, Deployment.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-dea37fc634a7750ba608c5b44a8e4ba97c5046e5026b9dc464add10663c85959">Modelo Único · Pregunta 24 · Definitiva CPS: B</h3>
+
+<p>La ALU es una parte de:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-dea37fc634a7750ba608c5b44a8e4ba97c5046e5026b9dc464add10663c85959</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:24</code>.
+
+<p><strong>A) Distractor.</strong> La memoria.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> La CPU.</p>
+
+⚠ Destino candidato · contraste pendiente: [CPU y ALU](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> El bus de operaciones.</p>
+
+⚠ Destino candidato · contraste pendiente: [Bus del sistema](doc:Fuentes.Computer.Architecture#ref-kb-system-bus).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> El multiplexor de entrada.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-74e83ea5ad311f63adc12ba2712538bca8d138a2fe0d85f31c16116cbccf38c9">Modelo Único · Pregunta 25 · Definitiva CPS: A</h3>
+
+<p>Señale la respuesta correcta sobre el modelo CISC:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-74e83ea5ad311f63adc12ba2712538bca8d138a2fe0d85f31c16116cbccf38c9</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:25</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> La microprogramación es una característica esencial.</p>
+
+⚠ Destino candidato · contraste pendiente: [Arquitecturas CISC y RISC](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>B) Distractor.</strong> Plantea un conjunto reducido de instrucciones para reducir el número de ciclos de reloj de ejecución de cada una de ellas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Implementa las instrucciones directamente en hardware.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> Está muy extendido en el mercado de procesadores para smartphone y tablets por su bajo consumo y buen rendimiento.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 6 · grupos 26–30
+
+<h3 id="ref-q-e931a35e64f117e5a691d35a2a0348bfd167b5ca18a4cb559920cbe349936009">Modelo Único · Pregunta 26 · Definitiva CPS: D</h3>
+
+<p>En relación con los sistemas RAID señale la respuesta INCORRECTA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-e931a35e64f117e5a691d35a2a0348bfd167b5ca18a4cb559920cbe349936009</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:26</code>.
+
+<p><strong>A) Distractor.</strong> El RAID 1+0 exige un mínimo de 4 discos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> RAID 6 amplía el RAID 5 agregando un bloque de paridad.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> RAID 5 necesitará un mínimo de 3 discos para ser implementado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e">Modelo Único · Pregunta 27 · Definitiva CPS: A</h3>
+
+<p>¿Cuál de las siguientes es una tecnología de almacenamiento en disco mediante bus serie?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:27</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> SATA</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SATA](doc:Fuentes.SATAIO#ref-kb-sata).
+
+<p><strong>B) Distractor.</strong> ATA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> SCSI</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> DLT</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-33b171a6f2f80594545ffac47bd7287c936cbdd314eae0c75e6f67efa5aafdd6">Modelo Único · Pregunta 28 · Definitiva CPS: A</h3>
+
+<p>Respecto a la norma USB indique la respuesta INCORRECTA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-33b171a6f2f80594545ffac47bd7287c936cbdd314eae0c75e6f67efa5aafdd6</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:28</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> USB Type-C es lo mismo que USB 3.1</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+
+<p><strong>B) Distractor.</strong> La diferencia entre USB 3.1 Gen 1 y USB 3.1 Gen 2 se reduce solamente a la velocidad.</p>
+
+⚠ Destino candidato · contraste pendiente: [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) Distractor.</strong> USB 3.2 permite velocidades de hasta 20 Gbps.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+
+<p><strong>D) Distractor.</strong> Los dispositivos USB 2.0 pueden lograr una velocidad de transferencia máxima hasta de 480 Mbps.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f">Modelo Único · Pregunta 29 · Definitiva CPS: C</h3>
+
+<p>En teoría de grafos, el algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los<br />
+vértices en un grafo que tiene pesos en cada arista se denomina:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:29</code>.
+
+<p><strong>A) Distractor.</strong> Algoritmo de Kruskal.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) Distractor.</strong> Algoritmo de Prim.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Algoritmo de Dijkstra.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Dijkstra y grafos](doc:Fuentes.NIST.DADS#ref-kb-dijkstra).
+
+<p><strong>D) Distractor.</strong> Algoritmo de Floyd-Warshall.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-5ec10d0d60737ab2c8d7452a6771c6a4e1723db9e29f5ea590f6a9a053b21d37">Modelo Único · Pregunta 30 · Definitiva CPS: D</h3>
+
+<p>Con respecto a los estándares PDF, señale que afirmación NO es correcta:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-5ec10d0d60737ab2c8d7452a6771c6a4e1723db9e29f5ea590f6a9a053b21d37</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:30</code>.
+
+<p><strong>A) Distractor.</strong> PDF/UA Es el estándar global para la accesibilidad de PDF.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> PDF/A proporciona las especificaciones para crear, ver e imprimir documentos digitales para conservarlos a largo plazo.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> PDF/E proporciona especificaciones para crear, ver e imprimir documentos utilizados en flujos de trabajo de ingeniería.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> PDF/I proporciona especificaciones para crear, ver e imprimir páginas finales listas para imprimir o listas para la prensa.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Familias PDF](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 7 · grupos 31–35
+
+<h3 id="ref-q-ecdf738b1ed3d872bd3c5b04b67e182e7576722a4abd7700c5b437d4248e77db">Modelo Único · Pregunta 31 · Definitiva CPS: D</h3>
+
+<p>¿Cuál de las versiones siguientes es la más reciente del sistema operativo macOS?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-ecdf738b1ed3d872bd3c5b04b67e182e7576722a4abd7700c5b437d4248e77db</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:31</code>.
+
+<p><strong>A) Distractor.</strong> macOS Sierra</p>
+
+⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+
+<p><strong>B) Distractor.</strong> macOS Monterey</p>
+
+⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+
+<p><strong>C) Distractor.</strong> macOS Big Sur</p>
+
+⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> macOS Ventura</p>
+
+⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f">Modelo Único · Pregunta 32 · Definitiva CPS: C</h3>
+
+<p>Cuál de las siguientes afirmaciones NO es correcta:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:32</code>.
+
+<p><strong>A) Distractor.</strong> En Windows de 64 bits, un proceso de 64 bits no puede cargar una biblioteca de vínculos dinámicos (DLL) de 32 bits.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> En Windows de 64 bits, un proceso de 32 bits no puede cargar un archivo DLL de 64 bits.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo<br />
+equipo.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits tanto en el<br />
+mismo equipo como entre equipos distintos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a">Modelo Único · Pregunta 33 · Definitiva CPS: A</h3>
+
+<p>Las bases de datos relacionales ofrecen propiedades ACID. Dicho acrónimo se refiere a:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:33</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Atomicidad, Consistencia, Aislamiento y Durabilidad.</p>
+
+⚠ Destino candidato · apartado inexacto: [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+<p><strong>B) Distractor.</strong> Atomicidad, Coherencia, Integridad y Distribución.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Disponibilidad, Coherencia, Intensidad y Durabilidad.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Atomicidad, Consistencia, Aislamiento y Disponibilidad.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb">Modelo Único · Pregunta 34 · Definitiva CPS: B</h3>
+
+<p>Entre las características obligatorias de un sistema gestor de bases de datos orientadas a objetos, NO se encuentra:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:34</code>.
+
+<p><strong>A) Distractor.</strong> Debe permitir construir objetos complejos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> El conjunto de tipos de datos debe ser fijo, consiguiendo así mayor eficiencia en las búsquedas.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SGBD orientados a objetos](doc:Fuentes.Database.Theory#ref-kb-object-db-types-contraste).
+
+<p><strong>C) Distractor.</strong> Todos los objetos deben tener un identificador que sea independiente de los valores de sus atributos.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Identidad de objetos (OID)](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste).
+
+<p><strong>D) Distractor.</strong> El esquema de una BDOO incluye únicamente un conjunto de clases (o de tipos).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73">Modelo Único · Pregunta 35 · Definitiva CPS: B</h3>
+
+<p>Señale qué es el Machine Learning Services para SQL Server:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 3. UID: <code>q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:35</code>.
+
+<p><strong>A) Distractor.</strong> Es un conjunto de tecnologías destinadas a la copia y distribución de datos y objetos de base de datos desde una base de<br />
+datos a otra, para luego sincronizar ambas bases de datos y mantener su coherencia.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml).
+
+<p><strong>C) Distractor.</strong> Es un producto de calidad de datos basado en conocimiento.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> Es el servicio principal para almacenar, procesar y proteger los datos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 8 · grupos 36–40
+
+<h3 id="ref-q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7">Modelo Único · Pregunta 36 · Definitiva CPS: C</h3>
+
+<p>Señale la respuesta correcta relativa al Modelo Entidad/Relación Extendido según establece METRICA v3:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:36</code>.
+
+<p><strong>A) Distractor.</strong> Un atributo se define sobre diversos dominios.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> El dominio no tiene existencia propia y depende de las entidades, las relaciones o los atributos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> La entidad es aquel objeto, real o abstracto, acerca del cual se desea almacenar información en la base de datos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> La clave candidata es el conjunto de atributos que garantizan la unicidad de las ocurrencias e identifican la ocurrencia<br />
+unívocamente.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe">Modelo Único · Pregunta 37 · Anulada por CPS</h3>
+
+<p>La arquitectura ANSI/SPARC define para un sistema de gestión de bases de datos tres niveles de abstracción. Indicar la<br />
+afirmación INCORRECTA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:37</code>.
+
+**Histórica · anulada.** No se atribuye acierto oficial.
+
+<p><strong>A) Alternativa histórica.</strong> El nivel externo contiene las vistas externas de la base de datos y permite a cada tipo de usuario ver sólo aquella parte del<br />
+esquema que le interesa.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>B) Alternativa histórica.</strong> El nivel físico define cómo se almacenan los datos y los métodos de acceso.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>C) Alternativa histórica.</strong> El nivel contextual define el formato de los campos.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>D) Alternativa histórica.</strong> El nivel interno también recibe el nombre de nivel lógico.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-29f99052bfeb25fdf0911d02bd59fa624ef02bf7a65088cc30831e7865542ae4">Modelo Único · Pregunta 38 · Definitiva CPS: C</h3>
+
+<p>Cuál de las siguientes afirmaciones es FALSA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-29f99052bfeb25fdf0911d02bd59fa624ef02bf7a65088cc30831e7865542ae4</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:38</code>.
+
+<p><strong>A) Distractor.</strong> Un intérprete es un programa que ejecuta directamente las instrucciones escritas en un lenguaje de programación dado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Un compilador es un programa que transforma el código fuente de un programa a su equivalente en otro lenguaje de<br />
+programación de más bajo nivel.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Un transpilador es un programa que hace de intérprete y de compilador al mismo tiempo.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Un compilador cruzado o cross compiler es un compilador capaz de crear código ejecutable para otra plataforma distinta a<br />
+aquélla en la que se ejecuta.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-0714f8d462500d24dcb19120a1d0f5164653402157a7e6e5339aab319d792409">Modelo Único · Pregunta 39 · Definitiva CPS: C</h3>
+
+<p>C++ permite especificar más de una función con el mismo nombre en el mismo ámbito. ¿Cómo se denominan estas<br />
+funciones?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-0714f8d462500d24dcb19120a1d0f5164653402157a7e6e5339aab319d792409</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:39</code>.
+
+<p><strong>A) Distractor.</strong> Funciones dobles.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Funciones repetidas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Funciones sobrecargadas.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> En C++ no se puede nombrar más de una función con el mismo nombre.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2">Modelo Único · Pregunta 40 · Definitiva CPS: A</h3>
+
+<p>Indica, de las siguientes afirmaciones, cuál es verdadera:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:40</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Un array o vector es un tipo de dato estructurado que permite almacenar un conjunto de datos homogéneo donde cada<br />
+elemento se almacena de forma consecutiva en memoria.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Arrays / vectores](doc:Fuentes.NIST.DADS#ref-kb-arrays).
+
+<p><strong>B) Distractor.</strong> Bytecode es el código binario obtenido tras el proceso de compilación (Java).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) Distractor.</strong> C++ es un lenguaje de segunda generación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> En C++ la declaración del array: «int vector2[] = {1,2,3,4,10,9,80,70,19};», es incorrecta.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 9 · grupos 41–45
+
+<h3 id="ref-q-31ed362c79539e19997797d8e485a8636fbbc3d31c668c7cbb042f4b1fdcad92">Modelo Único · Pregunta 41 · Definitiva CPS: B</h3>
+
+<p>Señale la respuesta correcta sobre los tipos de controladores (drivers) JDBC:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-31ed362c79539e19997797d8e485a8636fbbc3d31c668c7cbb042f4b1fdcad92</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:41</code>.
+
+<p><strong>A) Distractor.</strong> Los drivers tipo 1 utilizan Java puro para implementar un protocolo de red de proveedores del Sistema Gestor de Base de<br />
+Datos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Los drivers tipo 3 utilizan un protocolo de red y middleware para comunicarse con un servidor.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Según la tecnología utilizada para conectarse a la base de datos, los drivers JDBC se categorizan en 3 tipos diferentes.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Los drivers tipo 2 son controladores "puente", que utilizan otra tecnología (por ejemplo ODBC) para comunicarse con la base<br />
+de datos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-06e5335c524784682ad974bdd18bf5358931f5104c408e2f0827cf892bd13250">Modelo Único · Pregunta 42 · Definitiva CPS: B</h3>
+
+<p>Señale la respuesta INCORRECTA. Los tipos más corrientes de anomalías de base de datos son:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-06e5335c524784682ad974bdd18bf5358931f5104c408e2f0827cf892bd13250</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:42</code>.
+
+<p><strong>A) Distractor.</strong> Lecturas no repetibles.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Lecturas hundidas.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste).
+
+<p><strong>C) Distractor.</strong> Lecturas sucias.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+<p><strong>D) Distractor.</strong> Lecturas fantasma.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-2634022223d37764bf37c7ab179326970f0767e80a5816432ccd69a7099c412f">Modelo Único · Pregunta 43 · Definitiva CPS: B</h3>
+
+<p>En SQL, ¿cómo se pueden eliminar los datos en una tabla, pero no la propia definición de la tabla?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-2634022223d37764bf37c7ab179326970f0767e80a5816432ccd69a7099c412f</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:43</code>.
+
+<p><strong>A) Distractor.</strong> DROP TABLE</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> DELETE</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+
+<p><strong>C) Distractor.</strong> REMOVE</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> ERASE</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-3375f3523d2d4476fd045ff5536dd1c55638fc0e9b4f65b35a104ec6f4f311e6">Modelo Único · Pregunta 44 · Definitiva CPS: B</h3>
+
+<p>¿Cuál de los siguientes términos hace referencia a patrones generales de software para asignación de responsabilidades<br />
+en el diseño orientado a objetos?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-3375f3523d2d4476fd045ff5536dd1c55638fc0e9b4f65b35a104ec6f4f311e6</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:44</code>.
+
+<p><strong>A) Distractor.</strong> OOD</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> GRASP</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Booch</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Fan-In &amp; Fan-Out</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-a1446dd5671443ba0e654c663dc3c2cc05937d8f8c9bb0a4085b0f769c5a9988">Modelo Único · Pregunta 45 · Anulada por CPS</h3>
+
+<p>Según METRICA v3, la relación jerárquica entre un objeto que representa la totalidad de ese objeto y las partes que lo<br />
+componen, es una relación entre clases de tipo:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-a1446dd5671443ba0e654c663dc3c2cc05937d8f8c9bb0a4085b0f769c5a9988</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:45</code>.
+
+**Histórica · anulada.** No se atribuye acierto oficial.
+
+<p><strong>A) Alternativa histórica.</strong> Herencia.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>B) Alternativa histórica.</strong> Composición.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>C) Alternativa histórica.</strong> Asociación.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>D) Alternativa histórica.</strong> Agregación.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 10 · grupos 46–50
+
+<h3 id="ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10">Modelo Único · Pregunta 46 · Definitiva CPS: A</h3>
+
+<p>Según METRICA v3, ¿cuál es diagrama que describe en detalle un determinado escenario de un caso de uso?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:46</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Diagrama de Interacción.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+
+<p><strong>B) Distractor.</strong> Diagrama de representación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) Distractor.</strong> Diagrama de flujo de datos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> Diagrama de casos de uso.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-18c6e7de9d33d3bbee072b48640324623f9c93db1ea06b67d3006d4327f1ff72">Modelo Único · Pregunta 47 · Definitiva CPS: D</h3>
+
+<p>Indique cuál de las siguientes NO es una librería de Java proporcionada por la Apache Foundation:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-18c6e7de9d33d3bbee072b48640324623f9c93db1ea06b67d3006d4327f1ff72</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:47</code>.
+
+<p><strong>A) Distractor.</strong> Log4J</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> httpclient</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> commons-io</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Mockete</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-dc58c425b3b25a93dc516afbc9227c32e13853d5ca84c263154da9f4f1c3eea1">Modelo Único · Pregunta 48 · Definitiva CPS: B</h3>
+
+<p>Seleccione la respuesta correcta sobre .NET:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 4. UID: <code>q-dc58c425b3b25a93dc516afbc9227c32e13853d5ca84c263154da9f4f1c3eea1</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:48</code>.
+
+<p><strong>A) Distractor.</strong> .NET es un marco multiplataforma gratuito de Google para compilar aplicaciones y servicios en la nube.</p>
+
+⚠ Destino candidato · contraste pendiente: [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> .NET es un proyecto de código abierto.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
+
+<p><strong>C) Distractor.</strong> .NET sirve exclusivamente para desarrollar aplicaciones móviles.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> .NET admite un amplio rango de lenguajes de programación, a excepción de C#</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-ce99bcf2a9e3f1b1c598a9e3a2f98d0529162eff7e158e0177aa0529041989a0">Modelo Único · Pregunta 49 · Definitiva CPS: D</h3>
+
+<p>Señale la respuesta INCORRECTA referente al objeto POCO en .NET:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-ce99bcf2a9e3f1b1c598a9e3a2f98d0529162eff7e158e0177aa0529041989a0</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:49</code>.
+
+<p><strong>A) Distractor.</strong> Es una estructura de datos de .NET que solo contiene propiedades o campos públicos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Es el acrónimo de Plain Old CLR Object.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> No hereda de otra clase o implementa una interfaz.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Podrá contener miembros como: métodos. eventos y delegados.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-46c4bcf829f97c49e6bc408350bb4fdd5fba4c84b10102a8eb10e3a84f4501b4">Modelo Único · Pregunta 50 · Anulada por CPS</h3>
+
+<p>Cuál de las siguientes afirmaciones sobre REST es FALSA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-46c4bcf829f97c49e6bc408350bb4fdd5fba4c84b10102a8eb10e3a84f4501b4</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:50</code>.
+
+**Histórica · anulada.** No se atribuye acierto oficial.
+
+<p><strong>A) Alternativa histórica.</strong> REST es el acrónimo de Representational State Transfer.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>B) Alternativa histórica.</strong> Los objetos en REST siempre se manipulan a partir de la URI.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>C) Alternativa histórica.</strong> URI son las siglas de Unique Resource Identifier.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>D) Alternativa histórica.</strong> Utiliza un protocolo cliente/servidor sin estado.</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 11 · grupos 51–55
+
+<h3 id="ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f">Modelo Único · Pregunta 51 · Definitiva CPS: C</h3>
+
+<p>Señale cuál es un estándar OASIS que define los mecanismos para establecer y compartir contextos de seguridad, y para<br />
+obtener claves de contextos de seguridad:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:51</code>.
+
+<p><strong>A) Distractor.</strong> WS-Addressing</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> WS-Federation</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> WS-SecureConversation</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> WS-Policy</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb">Modelo Único · Pregunta 52 · Definitiva CPS: A</h3>
+
+<p>Señale la afirmación correcta con respecto a WSIL:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:52</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Es un método alternativo al descubrimiento de servicios Web.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Define el modelo de programación y la arquitectura de ejecución para desplegar y buscar servicios Web en el entorno Java<br />
+EE.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Define un modo de publicar y encontrar información sobre servicios Web.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Es una organización diseñada para promover la interoperatividad de servicios Web entre plataformas, sistemas operativos y<br />
+lenguajes de programación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c">Modelo Único · Pregunta 53 · Definitiva CPS: C</h3>
+
+<p>¿Cuál es el motor web desarrollado por The Mozilla Foundation?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:53</code>.
+
+<p><strong>A) Distractor.</strong> WebKit</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Firefox</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Gecko</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Edge</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d">Modelo Único · Pregunta 54 · Definitiva CPS: C</h3>
+
+<p>¿Qué término está relacionado con XML-binary Optimized Packaging (XOP)?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:54</code>.
+
+<p><strong>A) Distractor.</strong> Reconstituted XML Infoset</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> XOP Header</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> XOP Package</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Optimized Document</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645">Modelo Único · Pregunta 55 · Definitiva CPS: D</h3>
+
+<p>¿Cuál de los siguientes NO es un framework para javascript?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:55</code>.
+
+<p><strong>A) Distractor.</strong> Angular</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Bootstrap</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> React</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> JDBC</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 12 · grupos 56–60
+
+<h3 id="ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd">Modelo Único · Pregunta 56 · Definitiva CPS: B</h3>
+
+<p>Para detectar, eliminar y/o mitigar las debilidades de una aplicación se pueden realizar diferentes análisis de seguridad<br />
+durante el ciclo de vida del desarrollo de software, entre los que NO se encuentra:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:56</code>.
+
+<p><strong>A) Distractor.</strong> SAST (Static Application Security Testing).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> S-SDLC (Secure Software Development Liability Control).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> DAST (Dynamic Application Security Testing).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> SCA (Software Composition Analysis).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92">Modelo Único · Pregunta 57 · Definitiva CPS: D</h3>
+
+<p>El principio de la accesibilidad web que exige que los componentes y la navegación de la interfaz de usuario se puedan<br />
+utilizar por cualquier persona usuaria es:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:57</code>.
+
+<p><strong>A) Distractor.</strong> La perceptibilidad.</p>
+
+⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> La comprensibilidad.</p>
+
+⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> La robustez.</p>
+
+⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> La operabilidad.</p>
+
+⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c">Modelo Único · Pregunta 58 · Definitiva CPS: D</h3>
+
+<p>Según METRICA v3, ¿qué tipo de pruebas son las que tienen como objetivo verificar el correcto ensamblaje entre los<br />
+distintos componentes para comprobar que interactúan correctamente a través de sus interfaces, cubren la funcionalidad<br />
+establecida y se ajustan a los requisitos no funcionales especificados?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:58</code>.
+
+<p><strong>A) Distractor.</strong> Pruebas del sistema.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Pruebas de implantación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Pruebas de regresión.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Pruebas de integración.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde">Modelo Único · Pregunta 59 · Definitiva CPS: D</h3>
+
+<p>Según establece METRICA v3, ¿qué participantes están presentes en la tarea de “Elaboración de los Manuales de<br />
+Usuario”?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:59</code>.
+
+<p><strong>A) Distractor.</strong> Usuarios Expertos.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Consultor de Sistemas de Información.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Equipo de Formación.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Equipo de Proyecto.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3">Modelo Único · Pregunta 60 · Definitiva CPS: A</h3>
+
+<p>¿Cuál de las siguientes herramientas NO es un software para el control de versiones?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:60</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> JMeter</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+
+<p><strong>B) Distractor.</strong> Subversion</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+
+<p><strong>C) Distractor.</strong> Mercurial</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+
+<p><strong>D) Distractor.</strong> GIT</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 13 · grupos 61–65
+
+<h3 id="ref-q-cde623622b4773d2ff84610dead253aea78aa07d61824dead8b7a9e161986fd0">Modelo Único · Pregunta 61 · Definitiva CPS: C</h3>
+
+<p>Señale la respuesta INCORRECTA sobre el kernel de un Sistema Operativo:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 5. UID: <code>q-cde623622b4773d2ff84610dead253aea78aa07d61824dead8b7a9e161986fd0</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:61</code>.
+
+<p><strong>A) Distractor.</strong> Controla todas las funciones importantes del hardware.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+
+<p><strong>B) Distractor.</strong> Se encarga del procesamiento paralelo de tareas (multitasking).</p>
+
+⚠ Destino candidato · contraste pendiente: [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Es el núcleo del procesador.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+
+<p><strong>D) Distractor.</strong> Recibe peticiones de servicio de los procesos y los comunica con el hardware.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-aead37b8e2ec1ac122dd1c7a64cec00ee56d863f174bf3ea83b32eb39fa2da67">Modelo Único · Pregunta 62 · Definitiva CPS: D</h3>
+
+<p>En un sistema UNIX, cuál es la respuesta INCORRECTA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-aead37b8e2ec1ac122dd1c7a64cec00ee56d863f174bf3ea83b32eb39fa2da67</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:62</code>.
+
+<p><strong>A) Distractor.</strong> El GID es el número de identificación de grupo.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> El UID es el número de identificación de usuario.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> El administrador del sistema se denomina root.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> El proceso init se refiere al proceso de arranque de un usuario.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-928c19223e717e566c19c1720406ff2b7f330ef0630b276545f8cab8044f5d45">Modelo Único · Pregunta 63 · Definitiva CPS: B</h3>
+
+<p>Respecto a la virtualización de máquinas, indique la opción FALSA:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-928c19223e717e566c19c1720406ff2b7f330ef0630b276545f8cab8044f5d45</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:63</code>.
+
+<p><strong>A) Distractor.</strong> Facilita el despliegue de entornos.</p>
+
+⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Requiere aumentar la inversión en hardware específico para la virtualización.</p>
+
+⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> Posibilita la ejecución de varios sistemas operativos en una única máquina física.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
+
+<p><strong>D) Distractor.</strong> Permite un aprovechamiento mayor de la capacidad del hardware.</p>
+
+⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-e198fbde704b484f69a74596ca4e5229209cbffed96c5e22a0fbd6d11342a9c1">Modelo Único · Pregunta 64 · Definitiva CPS: B</h3>
+
+<p>Una copia de seguridad (backup) diferencial:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-e198fbde704b484f69a74596ca4e5229209cbffed96c5e22a0fbd6d11342a9c1</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:64</code>.
+
+<p><strong>A) Distractor.</strong> Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de<br />
+seguridad.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup<br />
+completo.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Copias completas, diferenciales e incrementales](doc:Fuentes.CISA.Backup#ref-kb-backup-differential).
+
+<p><strong>C) Distractor.</strong> Realiza una copia sólo de los datos modificados desde el último backup (sea completo o incremental).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Realiza una copia integral de los datos, copiando todos los contenidos de los sistemas a mantener.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4">Modelo Único · Pregunta 65 · Definitiva CPS: D</h3>
+
+<p>¿En qué campo del objeto de Kubernetes hay que incluir los valores que permiten identificar unívocamente al objeto?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:65</code>.
+
+<p><strong>A) Distractor.</strong> kind</p>
+
+⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> spec</p>
+
+⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>C) Distractor.</strong> apiVersion</p>
+
+⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> metadata</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 14 · grupos 66–70
+
+<h3 id="ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340">Modelo Único · Pregunta 66 · Definitiva CPS: C</h3>
+
+<p>¿Cuál de los siguientes NO es un protocolo de correo electrónico?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:66</code>.
+
+<p><strong>A) Distractor.</strong> IMAP</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: IMAP frente a POP3](doc:Fuentes.Mail.Protocols#ref-kb-mail-imap-pop).
+
+<p><strong>B) Distractor.</strong> SMTP</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Outlook</p>
+
+⚠ Destino candidato · contraste pendiente: [Protocolos de correo](doc:Fuentes.Mail.Protocols#ref-kb-mail-protocols).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) Distractor.</strong> POP3</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Correo: IMAP frente a POP3](doc:Fuentes.Mail.Protocols#ref-kb-mail-imap-pop).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e">Modelo Único · Pregunta 67 · Definitiva CPS: D</h3>
+
+<p>De los siguientes protocolos, ¿cuál se utiliza para administrar dispositivos de una red?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:67</code>.
+
+<p><strong>A) Distractor.</strong> SMTP</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> DNS</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> FTP</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> CMIP</p>
+
+⚠ Registro histórico separado: kb-cmip. Vigencia/exclusión pendiente de contraste.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8">Modelo Único · Pregunta 68 · Definitiva CPS: B</h3>
+
+<p>¿Cuál es el comando usado por el administrador SNMP que se utiliza para recuperar datos voluminosos de una tabla MIB<br />
+grande?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:68</code>.
+
+<p><strong>A) Distractor.</strong> GET</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> GET BULK</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+
+<p><strong>C) Distractor.</strong> GET NEXT</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+
+<p><strong>D) Distractor.</strong> GET RESPONSE</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea">Modelo Único · Pregunta 69 · Definitiva CPS: A</h3>
+
+<p>¿Qué es ECDSA?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:69</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Un algoritmo de firma.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa).
+
+<p><strong>B) Distractor.</strong> Un estándar estadounidense de cableado.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Un organismo regulador internacional.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) Distractor.</strong> Un protocolo de nivel de enlace.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-aec27300bf80a272e66d3056ac8d8554d9aea6da3c31ec282ab425e9ad605af7">Modelo Único · Pregunta 70 · Definitiva CPS: D</h3>
+
+<p>Seleccione la respuesta INCORRECTA sobre la firma electrónica:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-aec27300bf80a272e66d3056ac8d8554d9aea6da3c31ec282ab425e9ad605af7</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:70</code>.
+
+<p><strong>A) Distractor.</strong> Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el<br />
+que se firma.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>B) Distractor.</strong> Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según<br />
+en qué sitio del propio fichero de firma se guarde el documento original.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación<br />
+abierta que se aplica en Open Office.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Firma PAdES, XAdES y modalidades](doc:Fuentes.ETSI.PAdES#ref-kb-signature-pades-contraste).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 15 · grupos 71–75
+
+<h3 id="ref-q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a">Modelo Único · Pregunta 71 · Definitiva CPS: A</h3>
+
+<p>¿Cuál de estos equipos de interconexión trabaja a nivel de red (nivel 3 del modelo OSI)?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:71</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> Enrutadores (Routers).</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+
+<p><strong>B) Distractor.</strong> Puentes (Bridges).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> Conmutadores (Switches).</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Conmutación de circuitos y paquetes](doc:Fuentes.Cisco.Switching#ref-kb-network-switching-contraste).
+
+<p><strong>D) Distractor.</strong> Concentradores (Hubs).</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-23ffc2e64784806643a4b8e49686d3e3b1ce59730bc99ba433f26291f62ec850">Modelo Único · Pregunta 72 · Definitiva CPS: C</h3>
+
+<p>Cuál es la respuesta INCORRECTA acerca de la fibra óptica plástica (POF):</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-23ffc2e64784806643a4b8e49686d3e3b1ce59730bc99ba433f26291f62ec850</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:72</code>.
+
+<p><strong>A) Distractor.</strong> Está hecha esencialmente de plástico, construida de polimetilmetacrilato envuelto en polímeros fluoruros.</p>
+
+⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> Permite aprovechar todo el ancho de banda y hacerlo sin pérdidas.</p>
+
+⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Ofrece un núcleo conductor menor que el de la fibra tradicional.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
+
+<p><strong>D) Distractor.</strong> Es muy flexible, lo que hace que se pueda usar sin problema en instalaciones donde los tubos son antiguos.</p>
+
+⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e">Modelo Único · Pregunta 73 · Definitiva CPS: C</h3>
+
+<p>¿Cuál es el prefijo de dirección de Multicast en IPv6?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:73</code>.
+
+<p><strong>A) Distractor.</strong> ::1/128</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) Distractor.</strong> 224.0.0.0/4</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) ✅ Respuesta oficial.</strong> FF00::/8</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Direccionamiento IPv6](doc:Fuentes.RFC4291#ref-kb-ipv6-multicast).
+
+<p><strong>D) Distractor.</strong> FC00::/7</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1">Modelo Único · Pregunta 74 · Definitiva CPS: C</h3>
+
+<p>Seleccione la respuesta correcta sobre los niveles y servicios del modelo OSI:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:74</code>.
+
+<p><strong>A) Distractor.</strong> El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles:<br />
+TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Modelo TCP/IP](doc:Fuentes.RFC1122#ref-kb-tcpip-layers-contraste).
+
+<p><strong>B) Distractor.</strong> Las entidades en un nivel N+1 ofrecen servicios que son utilizados por las entidades del nivel N.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+
+<p><strong>C) ✅ Respuesta oficial.</strong> Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+
+<p><strong>D) Distractor.</strong> Un servicio no confirmado utiliza 3 de las 4 primitivas: Request, Indication, Response.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32">Modelo Único · Pregunta 75 · Definitiva CPS: B</h3>
+
+<p>¿Cuál de los siguientes organismos está especializado en telecomunicaciones de la Organización de las Naciones Unidas<br />
+(ONU), encargado de regular las telecomunicaciones a nivel internacional entre las distintas administraciones y empresas<br />
+operadoras?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 6. UID: <code>q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:75</code>.
+
+<p><strong>A) Distractor.</strong> ICANN</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) ✅ Respuesta oficial.</strong> ITU</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [ITU / UIT](doc:Fuentes.ITU#ref-kb-itu).
+
+<p><strong>C) Distractor.</strong> IEEE</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>D) Distractor.</strong> TIA</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Lote 16 · grupos 76–80
+
+<h3 id="ref-q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f">Modelo Único · Pregunta 76 · Definitiva CPS: A</h3>
+
+<p>¿Qué parte de un certificado de sitio web necesita un navegador para establecer una conexión segura HTTPS?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 7. UID: <code>q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:76</code>.
+
+<p><strong>A) ✅ Respuesta oficial.</strong> La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.</p>
+
+⚠ Destino candidato · contraste pendiente: [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+
+⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+
+<p><strong>B) Distractor.</strong> La clave privada del certificado del sitio web, para que el navegador cifre los mensajes que envía al sitio web.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+
+<p><strong>C) Distractor.</strong> Las claves pública y privada del certificado del sitio web, para poder cifrar y descifrar los mensajes que se intercambia con el<br />
+sitio web.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+
+<p><strong>D) Distractor.</strong> Ninguna. Es el sitio web el que debe recibir las claves pública y privada del certificado de la persona que navega.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c">Modelo Único · Pregunta 77 · Definitiva CPS: D</h3>
+
+<p>¿Qué es un portal cautivo?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 7. UID: <code>q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:77</code>.
+
+<p><strong>A) Distractor.</strong> Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>B) Distractor.</strong> Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en<br />
+producción.</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+
+<p><strong>C) Distractor.</strong> Un sitio web que no cumple los criterios del nivel AA de WCAG.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+
+<p><strong>D) ✅ Respuesta oficial.</strong> Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [Portal cautivo](doc:Fuentes.RFC8952#ref-kb-captive-portal).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-dfb4ff37a85e96dd75d404e96bfd0d78bd9ff79127408384f0b48d523f83305d">Modelo Único · Pregunta 78 · Definitiva CPS: D</h3>
+
+<p>Entre los protocolos que puede usar una VPN para proporcionar cifrado NO se encuentra:</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 7. UID: <code>q-dfb4ff37a85e96dd75d404e96bfd0d78bd9ff79127408384f0b48d523f83305d</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:78</code>.
+
+<p><strong>A) Distractor.</strong> PPTP/MPPE</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>B) Distractor.</strong> IPSec</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+<p><strong>C) Distractor.</strong> L2TP/IPSec</p>
+
+⚠ Destino exacto pendiente de reconciliación.
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+<p><strong>D) ✅ Respuesta oficial.</strong> KSEC 1.1</p>
+
+⚠ Destino candidato · contraste pendiente: [VPN: IPsec, TLS, L2TP y PPTP](doc:Fuentes.RFC4301#ref-kb-vpn-protocols).
+
+⚠ Revisión previa: Parcial o insuficiente.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-041ef89b35b82e3ea8768d6d9a694d1313051245ab87d74b38d09107e9d11d1a">Modelo Único · Pregunta 79 · Definitiva CPS: B</h3>
+
+<p>¿Qué significa CSMA/CD?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 7. UID: <code>q-041ef89b35b82e3ea8768d6d9a694d1313051245ab87d74b38d09107e9d11d1a</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:79</code>.
+
+<p><strong>A) Distractor.</strong> Acceso múltiple por servicio de portadora y múltiples colisiones.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+
+<p><strong>B) ✅ Respuesta oficial.</strong> Acceso múltiple con detección de portadora y detección de colisiones.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+
+<p><strong>C) Distractor.</strong> Acceso único con múltiples colisiones y detección de portadora.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+
+<p><strong>D) Distractor.</strong> Acceso único de múltiples portadoras y detección de colisiones.</p>
+
+Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-q-0e618eb45f65641aba88edc57b80e4c4857f955caf864041ae7683edfd7ea4df">Modelo Único · Pregunta 80 · Anulada por CPS</h3>
+
+<p>¿Qué dispositivo tiene como objetivo principal filtrar el tráfico de una LAN para que el trafico local continúe siendo local<br />
+pero permitiendo conectividad a otros segmentos?</p>
+
+Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, página 7. UID: <code>q-0e618eb45f65641aba88edc57b80e4c4857f955caf864041ae7683edfd7ea4df</code>. ID original: <code>Libre-2023-2023Libre1:primera parte:0:80</code>.
+
+**Histórica · anulada.** No se atribuye acierto oficial.
+
+<p><strong>A) Alternativa histórica.</strong> Switch</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>B) Alternativa histórica.</strong> Hub</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>C) Alternativa histórica.</strong> Router</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+<p><strong>D) Alternativa histórica.</strong> Gateway</p>
+
+Sin relación activa de acierto para pregunta anulada.
+
+[Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+
