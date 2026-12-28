@@ -44,3 +44,7 @@ start y stop controlan la ejecución; enable y disable configuran activación au
 ## tail(1)
 
 Muestra las últimas diez líneas por defecto; -n selecciona cantidad y -f sigue el crecimiento del archivo. Referencia candidata: https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html.
+
+## tcpdump(8)
+
+Captura paquetes mediante filtros; -i selecciona interfaz, -n evita resolución, -w guarda captura y -r lee una captura. Referencia candidata: https://www.tcpdump.org/manpages/tcpdump.1.html.
