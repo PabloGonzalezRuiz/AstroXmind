@@ -28,3 +28,8 @@ ZIP CRC, JSON válido, 168 hojas únicas, 19,785 nodos con ID único, 13,785 enl
 2. Obtener las plantillas definitivas oficiales A/B de 2026 y verificar 39 provisionales 2023. Cotejar 4 grupos sin primario, 112 alternativas pendientes, 80 solo contexto y 27 conflictos; mantener los 20 candidatos sin explicación fuera del estudio hasta tener fuente. Reconciliar las 24 referencias de revisión del núcleo y la vigencia normativa/técnica; enlazar los cuatro casos GSI pendientes solo si existe destino real.
 3. No importar en AstroXmind ni activar pesos hasta cerrar identidades, fuentes y vigencia. Mantener el temario activo y archivo histórico separados.
 4. Prioridad exclusiva: estudio XMind; segunda: enlaces de examen y navegación inversa. Se aplaza el resto. Sin delegar a Codex, sin APIs de pago y sin cambios de código o contenidos de producción.
+
+
+## TAI-ENERO-ACCEPT-01 · 28/12/2026
+
+[Informe de aceptación](accept-01/README.md) · [resultado determinista](accept-01/accept-01.json). La carencia de plantillas definitivas queda cerrada: 2023 copia CPS; 2024 originales locales; 2026 originales INAP A y B y nota de corte. 193 referencias de estudio candidato, 4 históricas/baja prioridad, 168 hojas, 19.788 tópicos únicos, 13.785 enlaces sin ruptura. Archivo privado `TAI-Enero-2027-Estrategico-ACCEPT-01.xmind` en Library, SHA-256 a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f. Pendiente imprescindible: abrir físicamente Windows/TCL y (si disponible) lector fijado. Solo después, destinos semánticos pendientes. No certificar ni importar a producción. Los estados de plantilla del informe de recuperación anterior son históricos.
