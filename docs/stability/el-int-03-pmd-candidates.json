@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "scope": "EL-INT-03: propuestas aisladas, no autorizadas para persistencia",
+  "sourceHead": "06148be72bdc938f63bb1cf944b84a50cd11077f",
+  "profile": "compact-legislative",
+  "promptSha256": "2b9e5cc710dff4d54ed977ee3fc8a759d4173f9b881b8131df358184ab1ec99c",
+  "method": "manual-conservative, no external calls",
+  "candidates": [
+    {
+      "documentId": "000000000005",
+      "title": "Artículo 1. Objeto.",
+      "sourcePath": "src/content/docs/estudio-documentos/000000000005.md",
+      "receipt": "imports/documents/000000000005.json",
+      "original": {
+        "name": "BOE-A-2007-19814.pdf",
+        "bytes": 185369,
+        "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+        "receipt": "000000000002.json"
+      },
+      "blockId": "b1",
+      "managedBlockId": "000000000005:b1",
+      "blockSha256": "d6d474672c94cb03cec1e8ad45e587a0cba291c8e32ab21fc42a8a9305375595",
+      "corpus": {
+        "norm": "BOE-A-2007-19814",
+        "unit": "s000003",
+        "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+        "unitHash": "c954e5c458eeb4bcffe6422d62dda690d093e9032c2331f80cc69ec575eced22"
+      },
+      "source": "La presente ley tiene por objeto la regulación básica del régimen jurídico aplicable a la reutilización de los documentos elaborados o custodiados por los sujetos incluidos en el ámbito subjetivo de aplicación regulado en el artículo 2, así como de los datos de investigación de acuerdo con las condiciones establecidas en el artículo 3.bis.\n\nLa aplicación de esta ley se hará sin perjuicio del régimen aplicable al derecho de acceso a los documentos y a las especialidades previstas en su normativa reguladora.",
+      "pmd": "- **Artículo 1 — OBJETO.** [role=heading; readable=true; numbering=none]\n  - La presente ley tiene por objeto la regulación básica del régimen jurídico aplicable a la reutilización de los documentos elaborados o custodiados por los sujetos incluidos en el ámbito subjetivo de aplicación regulado en el artículo 2, así como de los datos de investigación de acuerdo con las condiciones establecidas en el artículo 3.bis. [numbering=none]\n  - La aplicación de esta ley se hará sin perjuicio del régimen aplicable al derecho de acceso a los documentos y a las especialidades previstas en su normativa reguladora. [numbering=none]",
+      "validation": {
+        "sourceHash": "bfc19268bef8abdc9633919d07e77e583f0acde58df7a8428c4f4ff17f1abb2b",
+        "bodyHash": "1a882366adb1531ca21e5694cf259799d6b4cb7ec66c2b5338e7f2687880570c",
+        "provenance": {
+          "title": "Artículo 1",
+          "documentId": "000000000005",
+          "blockId": "b1",
+          "sourcePath": "src/content/docs/estudio-documentos/000000000005.md",
+          "receipt": "imports/documents/000000000005.json",
+          "sourceRevision": "06148be72bdc938f63bb1cf944b84a50cd11077f",
+          "originalSha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+          "blockSha256": "d6d474672c94cb03cec1e8ad45e587a0cba291c8e32ab21fc42a8a9305375595"
+        },
+        "engines": {
+          "generator": {
+            "name": "ChatGPT",
+            "version": null,
+            "type": "IA generativa",
+            "execution": "manual",
+            "function": "Proponer estructura semántica"
+          },
+          "validator": {
+            "name": "AstroXmind · renderLab",
+            "version": "2",
+            "type": "Algoritmo determinista",
+            "function": "Comprobar texto leído, sintaxis, cabecera y numeración original"
+          }
+        },
+        "review": "draft",
+        "mode": "review-only",
+        "structure": true,
+        "faithful": true,
+        "numbering": true,
+        "header": true,
+        "htmlSha256": "f0a448fb04ac66c391b50a48c29340a18d3c8622174f7409ea596bf75b72bfea",
+        "mdxRoundtrip": true,
+        "existingMarkdownWriteRejected": true
+      },
+      "status": "draft"
+    },
+    {
+      "documentId": "000000000006",
+      "title": "Artículo 2. Ámbito subjetivo de aplicación.",
+      "sourcePath": "src/content/docs/estudio-documentos/000000000006.md",
+      "receipt": "imports/documents/000000000006.json",
+      "original": {
+        "name": "BOE-A-2007-19814.pdf",
+        "bytes": 185369,
+        "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+        "receipt": "000000000002.json"
+      },
+      "blockId": "b1",
+      "managedBlockId": "000000000006:b1",
+      "blockSha256": "47cc8d8f106cd11882dfc287fb9d87e712b2cae90d079e7b08fddbbe1704a715",
+      "corpus": {
+        "norm": "BOE-A-2007-19814",
+        "unit": "s000004",
+        "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+        "unitHash": "20def6376269332181b853724506105ae98785c20e70a39cbd465f7ca9f5dcb0"
+      },
+      "source": "La presente Ley se aplica a:\n\na) La Administración General del Estado, las Administraciones de las Comunidades Autónomas y las Entidades que integran la Administración Local.\n\nb) Los organismos y entidades del sector público institucional creados para satisfacer necesidades de interés general, que no tengan carácter industrial o mercantil.\n\nc) Las sociedades mercantiles pertenecientes al sector público institucional que:\n\n1.º Lleven a cabo su actividad en los ámbitos definidos en la Directiva 2014/25/UE del Parlamento Europeo y del Consejo, de 26 de febrero de 2014, relativa a la contratación por entidades que operan en los sectores del agua, la energía, los transportes y los servicios postales y por la que se deroga la Directiva 2004/17/CE Texto pertinente a efectos del EEE.\n\n2.º Actúen como operadores de servicio público con arreglo al artículo 2 del Reglamento (CE) n.º 1370/2007 del Parlamento Europeo y del Consejo, de 23 de octubre de 2007, sobre los servicios públicos de transporte de viajeros por ferrocarril y carretera y por el que se derogan los Reglamentos (CEE) n.º 1191/69 y (CEE) n.º 1107/70 del Consejo.\n\n3.º Actúen como compañías aéreas que cumplen obligaciones de servicio público con arreglo al artículo 16 del Reglamento (CE) n.º 1008/2008 del Parlamento Europeo y del Consejo, de 24 de septiembre de 2008, sobre normas comunes para la explotación de servicios aéreos en la Comunidad.\n\n4.º Actúen como armadores comunitarios que cumplen obligaciones de servicio público con arreglo al artículo 4 del Reglamento (CEE) n.º 3577/92 del Consejo, de 7 de diciembre de 1992, por el que se aplica el principio de libre prestación de servicios a los transportes marítimos dentro de los Estados miembros (cabotaje marítimo).",
+      "pmd": "- **Artículo 2 — ÁMBITO SUBJETIVO DE APLICACIÓN.** [role=heading; readable=true; numbering=none]\n  - La presente Ley se aplica a: [numbering=none]\n    - a\\) [numberingOrigin=original; numbering=none]\n      - La Administración General del Estado, las Administraciones de las Comunidades Autónomas y las Entidades que integran la Administración Local. [numbering=none]\n    - b\\) [numberingOrigin=original; numbering=none]\n      - Los organismos y entidades del sector público institucional creados para satisfacer necesidades de interés general, que no tengan carácter industrial o mercantil. [numbering=none]\n    - c\\) [numberingOrigin=original; numbering=none]\n      - Las sociedades mercantiles pertenecientes al sector público institucional que: [numbering=none]\n        - 1\\.º [numberingOrigin=original; numbering=none]\n          - Lleven a cabo su actividad en los ámbitos definidos en la Directiva 2014/25/UE del Parlamento Europeo y del Consejo, de 26 de febrero de 2014, relativa a la contratación por entidades que operan en los sectores del agua, la energía, los transportes y los servicios postales y por la que se deroga la Directiva 2004/17/CE Texto pertinente a efectos del EEE. [numbering=none]\n        - 2\\.º [numberingOrigin=original; numbering=none]\n          - Actúen como operadores de servicio público con arreglo al artículo 2 del Reglamento (CE) n.º 1370/2007 del Parlamento Europeo y del Consejo, de 23 de octubre de 2007, sobre los servicios públicos de transporte de viajeros por ferrocarril y carretera y por el que se derogan los Reglamentos (CEE) n.º 1191/69 y (CEE) n.º 1107/70 del Consejo. [numbering=none]\n        - 3\\.º [numberingOrigin=original; numbering=none]\n          - Actúen como compañías aéreas que cumplen obligaciones de servicio público con arreglo al artículo 16 del Reglamento (CE) n.º 1008/2008 del Parlamento Europeo y del Consejo, de 24 de septiembre de 2008, sobre normas comunes para la explotación de servicios aéreos en la Comunidad. [numbering=none]\n        - 4\\.º [numberingOrigin=original; numbering=none]\n          - Actúen como armadores comunitarios que cumplen obligaciones de servicio público con arreglo al artículo 4 del Reglamento (CEE) n.º 3577/92 del Consejo, de 7 de diciembre de 1992, por el que se aplica el principio de libre prestación de servicios a los transportes marítimos dentro de los Estados miembros (cabotaje marítimo). [numbering=none]",
+      "validation": {
+        "sourceHash": "80f342794a893766fe33d5fd478f930d8cf36f945648d55251965ddfe1bbed80",
+        "bodyHash": "24a4b6fa386b95de894503b61049dfe68283cf17cd6bee465c9899f26770a1c0",
+        "provenance": {
+          "title": "Artículo 2",
+          "documentId": "000000000006",
+          "blockId": "b1",
+          "sourcePath": "src/content/docs/estudio-documentos/000000000006.md",
+          "receipt": "imports/documents/000000000006.json",
+          "sourceRevision": "06148be72bdc938f63bb1cf944b84a50cd11077f",
+          "originalSha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+          "blockSha256": "47cc8d8f106cd11882dfc287fb9d87e712b2cae90d079e7b08fddbbe1704a715"
+        },
+        "engines": {
+          "generator": {
+            "name": "ChatGPT",
+            "version": null,
+            "type": "IA generativa",
+            "execution": "manual",
+            "function": "Proponer estructura semántica"
+          },
+          "validator": {
+            "name": "AstroXmind · renderLab",
+            "version": "2",
+            "type": "Algoritmo determinista",
+            "function": "Comprobar texto leído, sintaxis, cabecera y numeración original"
+          }
+        },
+        "review": "draft",
+        "mode": "review-only",
+        "structure": true,
+        "faithful": true,
+        "numbering": true,
+        "header": true,
+        "htmlSha256": "a36b582b9c434ff6bea354f9e3d156523df86a2e07b0eca7b34ffe4647a9a485",
+        "mdxRoundtrip": true,
+        "existingMarkdownWriteRejected": true
+      },
+      "status": "draft"
+    },
+    {
+      "documentId": "000000000008",
+      "title": "Artículo 3.bis. Datos de investigación.",
+      "sourcePath": "src/content/docs/estudio-documentos/000000000008.md",
+      "receipt": "imports/documents/000000000008.json",
+      "original": {
+        "name": "BOE-A-2007-19814.pdf",
+        "bytes": 185369,
+        "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+        "receipt": "000000000002.json"
+      },
+      "blockId": "b1",
+      "managedBlockId": "000000000008:b1",
+      "blockSha256": "c0301d1011e98ba42aeccde369f7159155cc3a34cf55b4ad5487251207fe01fa",
+      "corpus": {
+        "norm": "BOE-A-2007-19814",
+        "unit": "s000006",
+        "version": "ce2a8ac75f32684364e7ecefaa3e6e7a360dfba5add4f51c64a07b82c3b24f22",
+        "unitHash": "66dc49430e8c429d8e1d538f7ab833752cf4e4a027b4b1e449cd4568d769babe"
+      },
+      "source": "1. Las entidades incluidas en el ámbito de aplicación del artículo 2 de la presente Ley y que realicen actividades de investigación o financien la investigación adoptarán medidas para apoyar que los datos de investigaciones financiadas públicamente sean plenamente reutilizables, interoperables y de acceso abierto, teniendo en cuenta las limitaciones que pudieran derivarse de los derechos de propiedad intelectual e industrial, la protección de datos personales y la confidencialidad, la seguridad y los intereses comerciales legítimos.\n\n2. Sin perjuicio de lo previsto en el artículo 3.3.e) y de los intereses comerciales legítimos, las actividades de transferencia de conocimientos y los derechos de propiedad intelectual preexistentes, los datos de investigación serán reutilizables para fines comerciales o no comerciales, de conformidad con lo dispuesto en la presente Ley, cuando sean financiados con fondos públicos y cuando los investigadores, las universidades o las organizaciones que realizan actividades de investigación o que financien la investigación ya hubieran puesto tales datos a disposición del público a través de un repositorio institucional o temático y, en todo caso, con pleno respeto a la normativa vigente en materia de propiedad intelectual.",
+      "pmd": "- **Artículo 3.bis — DATOS DE INVESTIGACIÓN.** [role=heading; readable=true; numbering=none]\n  - 1\\. [numberingOrigin=original; numbering=none]\n    - Las entidades incluidas en el ámbito de aplicación del artículo 2 de la presente Ley y que realicen actividades de investigación o financien la investigación adoptarán medidas para apoyar que los datos de investigaciones financiadas públicamente sean plenamente reutilizables, interoperables y de acceso abierto, teniendo en cuenta las limitaciones que pudieran derivarse de los derechos de propiedad intelectual e industrial, la protección de datos personales y la confidencialidad, la seguridad y los intereses comerciales legítimos. [numbering=none]\n  - 2\\. [numberingOrigin=original; numbering=none]\n    - Sin perjuicio de lo previsto en el artículo 3.3.e) y de los intereses comerciales legítimos, las actividades de transferencia de conocimientos y los derechos de propiedad intelectual preexistentes, los datos de investigación serán reutilizables para fines comerciales o no comerciales, de conformidad con lo dispuesto en la presente Ley, cuando sean financiados con fondos públicos y cuando los investigadores, las universidades o las organizaciones que realizan actividades de investigación o que financien la investigación ya hubieran puesto tales datos a disposición del público a través de un repositorio institucional o temático y, en todo caso, con pleno respeto a la normativa vigente en materia de propiedad intelectual. [numbering=none]",
+      "validation": {
+        "sourceHash": "96c0a156e3890c699431b91bade0abc7e700366ef1f58631cba60a4f2a2619df",
+        "bodyHash": "005062c718cec8c0a8bf74845a563a475db63e1af4e357776f20e6332e792267",
+        "provenance": {
+          "title": "Artículo 3.bis",
+          "documentId": "000000000008",
+          "blockId": "b1",
+          "sourcePath": "src/content/docs/estudio-documentos/000000000008.md",
+          "receipt": "imports/documents/000000000008.json",
+          "sourceRevision": "06148be72bdc938f63bb1cf944b84a50cd11077f",
+          "originalSha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+          "blockSha256": "c0301d1011e98ba42aeccde369f7159155cc3a34cf55b4ad5487251207fe01fa"
+        },
+        "engines": {
+          "generator": {
+            "name": "ChatGPT",
+            "version": null,
+            "type": "IA generativa",
+            "execution": "manual",
+            "function": "Proponer estructura semántica"
+          },
+          "validator": {
+            "name": "AstroXmind · renderLab",
+            "version": "2",
+            "type": "Algoritmo determinista",
+            "function": "Comprobar texto leído, sintaxis, cabecera y numeración original"
+          }
+        },
+        "review": "draft",
+        "mode": "review-only",
+        "structure": true,
+        "faithful": true,
+        "numbering": true,
+        "header": true,
+        "htmlSha256": "0e19f7cbb889353907ebc265120adc0d919cb91af519ae323c9c7b5854bf2268",
+        "mdxRoundtrip": true,
+        "existingMarkdownWriteRejected": true
+      },
+      "status": "draft"
+    }
+  ]
+}
