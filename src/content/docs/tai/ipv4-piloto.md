@@ -78,3 +78,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-wifi7](doc:Fuentes.IEEE80211) — Wi-Fi 7.
 - [kb-network-topology-bus](doc:Fuentes.Network.Topology) — Bus.
 - [kb-network-topology-ring](doc:Fuentes.Network.Topology) — Anillo.
+
+## Ampliación D10
+
+- [kb-backup-321](doc:Fuentes.CISA.Backup) — Regla 3-2-1.
+- [kb-os-kernel](doc:Fuentes.Linux.Kernel) — Núcleo.
+- [kb-virtualization](doc:Fuentes.Linux.Kernel) — Virtualización.
+- [kb-raid-levels](doc:Fuentes.Linux.Raid) — Niveles RAID.
+- [kb-raid6](doc:Fuentes.Linux.Raid) — RAID 6.
+- [kb-linux-tcp-diagnostics](doc:Fuentes.Linux.Manuals) — ss(8).
+- [kb-linux-fsck](doc:Fuentes.Linux.Manuals) — fsck(8).
+- [kb-linux-tar](doc:Fuentes.Linux.Manuals) — tar(1).
+- [kb-linux-uname](doc:Fuentes.Linux.Manuals) — uname(1).
+- [kb-powershell-copy](doc:Fuentes.Microsoft.CopyItem) — Copy-Item.
