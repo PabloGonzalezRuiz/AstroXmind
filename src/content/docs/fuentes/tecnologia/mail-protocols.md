@@ -9,13 +9,19 @@ slug: fuentes/tecnologia/mail-protocols
 
 [Fuente candidata](https://www.rfc-editor.org/). Síntesis parcial ampliable; localizadores editoriales y contraste de examen pendientes.
 
+<span id="ref-kb-mail-ports"></span>
+
 ## Puertos
 
 SMTP 25 (transferencia), submission 587, submissions TLS implícito 465; IMAP 143/993; POP3 110/995. Referencias candidatas RFC 5321, 6409, 8314, 9051 y 1939.
 
+<span id="ref-kb-mail-imap-pop"></span>
+
 ## IMAP y POP3
 
 IMAP gestiona mensajes y carpetas en servidor y sincroniza clientes; POP3 recupera mensajes y puede conservar copias en servidor según configuración.
+
+<span id="ref-kb-mail-protocols"></span>
 
 ## Protocolos de correo
 

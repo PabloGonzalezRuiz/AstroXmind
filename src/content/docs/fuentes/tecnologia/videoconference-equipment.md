@@ -9,9 +9,13 @@ slug: fuentes/tecnologia/videoconference-equipment
 
 [Fuente candidata](https://www.itu.int/). Síntesis parcial ampliable; localizadores y contraste de fuente pendientes.
 
+<span id="ref-p-vc-equipment"></span>
+
 ## Equipamiento
 
 Cámara, micrófono, altavoces o auriculares, pantalla, terminal o aplicación y conectividad. La cancelación de eco y el ancho de banda influyen en la calidad.
+
+<span id="ref-p-vc-codecs"></span>
 
 ## Códecs
 

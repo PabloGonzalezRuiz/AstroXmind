@@ -9,13 +9,19 @@ slug: fuentes/tecnologia/linux-kernel
 
 [Fuente candidata](https://docs.kernel.org/). Síntesis parcial ampliable; localizadores editoriales y contraste de examen pendientes.
 
+<span id="ref-kb-os-kernel"></span>
+
 ## Núcleo
 
 Gestiona CPU, memoria, dispositivos y llamadas al sistema; separa espacio de usuario y núcleo. Linux es un núcleo monolítico modular.
 
+<span id="ref-kb-virtualization"></span>
+
 ## Virtualización
 
 Un hipervisor permite ejecutar máquinas virtuales aisladas. KVM proporciona virtualización asistida por hardware en Linux; los contenedores comparten el núcleo del anfitrión.
+
+<span id="ref-kb-hypervisor-types"></span>
 
 ## Tipos de hipervisor
 

@@ -17,6 +17,8 @@ Tres copias de los datos, en dos tipos de soporte, una fuera de la ubicación pr
 
 Copia todos los datos seleccionados; restauración desde esa copia.
 
+<span id="ref-kb-backup-differential"></span>
+
 ## Copia diferencial
 
 Copia cambios desde la última copia completa; restauración con la completa y la última diferencial.

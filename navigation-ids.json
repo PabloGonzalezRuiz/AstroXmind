@@ -552,6 +552,7 @@
     "Fuentes.Microsoft.DotNet",
     "Fuentes.OMG.UML",
     "Fuentes.Desarrollo.Herramientas",
-    "Fuentes.W3C.WCAG"
+    "Fuentes.W3C.WCAG",
+    "TAI.AprobadoEstrategico"
   ]
 }

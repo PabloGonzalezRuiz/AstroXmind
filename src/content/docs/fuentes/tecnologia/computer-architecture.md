@@ -13,6 +13,8 @@ slug: fuentes/tecnologia/computer-architecture
 
 Conjunto de instrucciones complejo, típicamente con instrucciones de longitud variable; distinguir ISA de microarquitectura.
 
+<span id="ref-kb-cpu-alu"></span>
+
 ## ALU
 
 Unidad aritmético-lógica: operaciones aritméticas y lógicas sobre operandos.
@@ -20,6 +22,8 @@ Unidad aritmético-lógica: operaciones aritméticas y lógicas sobre operandos.
 ## Caché
 
 Memoria rápida que explota localidad temporal y espacial; niveles L1, L2 y L3 según diseño.
+
+<span id="ref-kb-flynn"></span>
 
 ## Taxonomía de Flynn
 

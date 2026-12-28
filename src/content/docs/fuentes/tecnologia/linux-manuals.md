@@ -17,13 +17,19 @@ ss muestra sockets; -t selecciona TCP, -l escucha, -n evita resolución de nombr
 
 Comprueba y, según opciones y sistema de archivos, repara sistemas de archivos. Evitar reparación sobre sistemas montados en escritura.
 
+<span id="ref-kb-linux-tar"></span>
+
 ## tar(1)
 
 -c crea, -x extrae, -t lista, -f indica archivo, -z usa gzip. tar agrupa archivos; compresión es opcional.
 
+<span id="ref-kb-linux-uname"></span>
+
 ## uname(1)
 
 -a muestra información general, -r versión de lanzamiento del núcleo, -s nombre del núcleo, -m arquitectura.
+
+<span id="ref-kb-linux-cron"></span>
 
 ## crontab(5)
 
@@ -33,17 +39,25 @@ Programación periódica: minuto, hora, día del mes, mes y día de la semana, s
 
 `apt update` actualiza índices; `apt upgrade` actualiza paquetes instalados; `apt install` instala paquetes. Referencia candidata: https://manpages.debian.org/apt. La referencia histórica `kb-apt` del examen de 2024 alude en realidad a [amenaza avanzada persistente](doc:Fuentes.CCN.Soluciones#ref-kb-apt-contraste), no a esta herramienta.
 
+<span id="ref-kb-linux-audit"></span>
+
 ## auditd(8)
 
 Demonio que recibe eventos del subsistema de auditoría Linux y los registra; auditctl gestiona reglas y ausearch consulta eventos. Referencia candidata: https://man7.org/linux/man-pages/man8/auditd.8.html.
+
+<span id="ref-kb-systemd-services"></span>
 
 ## systemctl(1)
 
 start y stop controlan la ejecución; enable y disable configuran activación automática; status consulta estado; daemon-reload recarga definiciones de unidades. Referencia candidata: https://www.freedesktop.org/software/systemd/man/latest/systemctl.html.
 
+<span id="ref-kb-linux-tail"></span>
+
 ## tail(1)
 
 Muestra las últimas diez líneas por defecto; -n selecciona cantidad y -f sigue el crecimiento del archivo. Referencia candidata: https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html.
+
+<span id="ref-kb-tcpdump"></span>
 
 ## tcpdump(8)
 

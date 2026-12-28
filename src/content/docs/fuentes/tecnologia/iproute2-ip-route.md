@@ -17,6 +17,8 @@ ip-route — gestión de las tablas de encaminamiento IP en Linux.
 
 `ip route` seguido de una operación y sus argumentos.
 
+<span id="ref-kb-linux-routing"></span>
+
 ## DESCRIPTION
 
 ### ip route add — add new route

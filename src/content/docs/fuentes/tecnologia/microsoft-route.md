@@ -9,6 +9,8 @@ slug: fuentes/tecnologia/microsoft-route
 
 Fuente oficial: [original](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008). Síntesis didáctica parcial; contraste de examen pendiente.
 
+<span id="ref-kb-windows-route"></span>
+
 ## Syntax
 
 ### Parameters

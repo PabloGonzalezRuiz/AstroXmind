@@ -9,9 +9,13 @@ slug: fuentes/tecnologia/nist-csrc-glossary
 
 [Fuente original](https://csrc.nist.gov/glossary). Esqueleto parcial ampliable; síntesis didáctica. Contraste de examen pendiente.
 
+<span id="ref-kb-dmz"></span>
+
 ## DMZ
 
 Red perimetral que separa redes con distinto nivel de confianza; permite exponer servicios bajo políticas de filtrado sin acceso directo general a la red interna. [Entrada oficial](https://csrc.nist.gov/glossary/term/dmz).
+
+<span id="ref-kb-waf"></span>
 
 ## WAF
 
@@ -21,6 +25,8 @@ Web Application Firewall. Control especializado en tráfico de aplicaciones web,
 
 Manipulación de personas para obtener información o inducir acciones; phishing, vishing y smishing emplean canales distintos. Verificar solicitudes por un canal independiente.
 
+<span id="ref-kb-honeypot"></span>
+
 ## Honeypot
 
 Recurso señuelo monitorizado para detectar y estudiar actividad hostil; debe aislarse y no sustituye controles preventivos.
@@ -28,6 +34,8 @@ Recurso señuelo monitorizado para detectar y estudiar actividad hostil; debe ai
 ## Tipos de ataques de red
 
 DoS afecta disponibilidad; interceptación afecta confidencialidad; suplantación afecta autenticidad; modificación afecta integridad. Las categorías pueden solaparse.
+
+<span id="ref-kb-pharming"></span>
 
 ## Pharming
 

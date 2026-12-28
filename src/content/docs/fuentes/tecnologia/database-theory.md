@@ -25,6 +25,8 @@ Persisten objetos con identidad y estado; los sistemas objeto-relacionales ampl√
 
 OID distingue objetos independientemente de sus valores; dos objetos con estado igual pueden tener identidad diferente.
 
+<span id="ref-kb-oql"></span>
+
 ## OQL
 
 Object Query Language: lenguaje declarativo de consulta de objetos asociado a ODMG; admite navegaci√≥n por propiedades y colecciones.

@@ -17,9 +17,13 @@ Los nodos comparten un medio troncal; una avería del troncal puede afectar a to
 
 Cada nodo se conecta con dos vecinos formando un circuito; la tolerancia a fallos depende de la implementación.
 
+<span id="ref-kb-network-star"></span>
+
 ## Estrella
 
 Cada equipo se conecta a un dispositivo central; un fallo de enlace afecta normalmente a un equipo, mientras que el fallo del centro puede afectar a toda la red.
+
+<span id="ref-kb-bus-termination"></span>
 
 ## Terminación de bus
 

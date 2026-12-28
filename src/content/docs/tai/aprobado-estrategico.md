@@ -1,0 +1,221 @@
+---
+navigation:
+  id: TAI.AprobadoEstrategico
+  parent: doc-000001
+  order: 10020
+title: "TAI · Aprobado estratégico"
+description: "Temario mínimo prioritario para enero de 2027."
+slug: tai/aprobado-estrategico
+---
+
+**Recorrido candidato de estudio · 193 referencias del temario mínimo.** Enlaces al contenido canónico existente, sin duplicarlo. Revisión semántica y vigencia pendientes en parte del conjunto: no es garantía de aprobado. Las novedades prospectivas (46) están marcadas; no son preguntas históricas. Los contenidos históricos excluidos del recorrido permanecen en sus fuentes.
+
+Abre cada referencia para estudiar el apartado correspondiente. Las referencias entrantes y el retorno de lectura permiten volver a este índice mediante la navegación habitual de AstroXmind.
+
+## Redes y comunicaciones (48)
+
+- [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites)
+- [VLAN IEEE 802.1Q](doc:Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen)
+- [IPv4: capacidad de subred y hosts útiles](doc:Fuentes.RFC1812#ref-kb-ipv4-capacidad)
+- [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing) — contraste pendiente
+- [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen)
+- [ARP](doc:Fuentes.RFC826#ref-kb-arp-examen)
+- [IEEE 802.11 y generaciones Wi-Fi](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste)
+- [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr)
+- [Modelo TCP/IP](doc:Fuentes.RFC1122#ref-kb-tcpip-layers-contraste)
+- [DHCP: agente relay](doc:Fuentes.RFC1542#ref-kb-dhcp-relay-examen)
+- [Ethernet: velocidades y señalización del enlace](doc:Fuentes.IEEE8023#ref-kb-ethernet-link-speed-contraste) — contraste pendiente
+- [firewalld: zonas y reglas](doc:Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste)
+- [HTTP a HTTPS: redirección](doc:Fuentes.RFC9110#ref-kb-https-redirect-contraste) — contraste pendiente
+- [Puerta de enlace y selección de rutas](doc:Fuentes.RFC1122#ref-kb-network-gateway-contraste)
+- [SFTP, FTPS y FTP](doc:Fuentes.RFC4217#ref-kb-sftp-ftps-examen)
+- [SIP: NAT y rport](doc:Fuentes.RFC3581#ref-kb-sip-nat)
+- [Squid: control de acceso HTTP](doc:Fuentes.Squid.Config#ref-kb-squid)
+- [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste)
+- [WAF: cortafuegos de aplicaciones web](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-waf)
+- [Windows: vaciar caché DNS](doc:Fuentes.Microsoft.Ipconfig#ref-kb-windows-dns-flush)
+- [Windows: tabla de rutas](doc:Fuentes.Microsoft.Route#ref-kb-windows-route)
+- [HTTP: códigos de estado](doc:Fuentes.RFC9110#ref-kb-http-status-contraste)
+- [Terminación de bus](doc:Fuentes.Network.Topology#ref-kb-bus-termination)
+- [Portal cautivo](doc:Fuentes.RFC8952#ref-kb-captive-portal)
+- [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd)
+- [DMZ y segmentación](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-dmz)
+- [Ethernet: jumbo frames](doc:Fuentes.IEEE8023#ref-kb-ethernet-jumbo)
+- [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer)
+- [IETF y RFC](doc:Fuentes.RFCEditor.Process#ref-kb-ietf)
+- [IPv6: Hop Limit](doc:Fuentes.RFC8200#ref-kb-ipv6-hop)
+- [Direccionamiento IPv6](doc:Fuentes.RFC4291#ref-kb-ipv6-multicast)
+- [ITU / UIT](doc:Fuentes.ITU#ref-kb-itu)
+- [LPWAN: redes de baja potencia y largo alcance](doc:Fuentes.RFC8376#ref-kb-lpwan)
+- [Tipos de ataques de red](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-network-attack-types-examen)
+- [Topologías de red](doc:Fuentes.Network.Topology#ref-kb-network-star)
+- [Conmutación de circuitos y paquetes](doc:Fuentes.Cisco.Switching#ref-kb-network-switching-contraste)
+- [Pharming](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-pharming)
+- [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber) — contraste pendiente
+- [Power over Ethernet (PoE)](doc:Fuentes.IEEE8023#ref-kb-poe-contraste)
+- [Seguridad de puerto de switch](doc:Fuentes.Cisco.Switching#ref-kb-switch-port-security-contraste)
+- [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen)
+- [TLS 1.3](doc:Fuentes.RFC8446#ref-kb-tls13-examen)
+- [VPN: IPsec, TLS, L2TP y PPTP](doc:Fuentes.RFC4301#ref-kb-vpn-protocols)
+- [Equipamiento de videoconferencia](doc:Fuentes.Videoconference.Equipment#ref-p-vc-equipment) — novedad / prospectivo
+- [Códecs de audio y vídeo](doc:Fuentes.Videoconference.Equipment#ref-p-vc-codecs) — novedad / prospectivo
+- [WebRTC](doc:Fuentes.RFC8825#ref-p-vc-webrtc) — novedad / prospectivo
+- [Seguridad de videoconferencias](doc:Fuentes.RFC8825#ref-p-vc-security) — novedad / prospectivo
+- [REÚNETE (AGE)](doc:Fuentes.AGE.Reunete#ref-p-vc-reunete-contraste) — novedad / prospectivo
+
+## Administración real de sistemas (45)
+
+- [Contenedores: Docker, containerd y Podman](doc:Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste)
+- [Active Directory Domain Services](doc:Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen)
+- [Copias de seguridad: regla 3-2-1](doc:Fuentes.CISA.Backup#ref-kb-backup-321-contraste)
+- [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports)
+- [Linux: diagnóstico TCP y sockets](doc:Fuentes.Linux.Manuals#ref-kb-linux-tcp-diagnostics-contraste)
+- [Kubernetes: plano de control](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-service-protocols)
+- [Correo: IMAP frente a POP3](doc:Fuentes.Mail.Protocols#ref-kb-mail-imap-pop)
+- [Ingeniería social](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-social-engineering-contraste)
+- [Apache: VirtualHost](doc:Fuentes.Apache.VirtualHost#ref-kb-apache-virtualhost)
+- [APT: amenaza avanzada persistente](doc:Fuentes.CCN.Soluciones#ref-kb-apt-contraste)
+- [Checkmk: monitorización](doc:Fuentes.Checkmk#ref-kb-checkmk)
+- [Integridad mediante hash](doc:Fuentes.NIST.FIPS180#ref-kb-hash-integrity)
+- [Windows IIS: IISReset](doc:Fuentes.Microsoft.IISReset#ref-kb-iisreset)
+- [Linux: auditd](doc:Fuentes.Linux.Manuals#ref-kb-linux-audit)
+- [Linux: fsck](doc:Fuentes.Linux.Manuals#ref-kb-linux-fsck-contraste)
+- [Linux: tar](doc:Fuentes.Linux.Manuals#ref-kb-linux-tar)
+- [Linux: uname](doc:Fuentes.Linux.Manuals#ref-kb-linux-uname)
+- [Inscripción MDM](doc:Fuentes.Microsoft.MDM#ref-kb-mdm-enrollment)
+- [PowerShell: Copy-Item](doc:Fuentes.Microsoft.CopyItem#ref-kb-powershell-copy)
+- [Linux: systemctl](doc:Fuentes.Linux.Manuals#ref-kb-systemd-services)
+- [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump)
+- [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning)
+- [Windows: usuarios locales](doc:Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste)
+- [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste)
+- [Copias completas, diferenciales e incrementales](doc:Fuentes.CISA.Backup#ref-kb-backup-differential)
+- [CPD y norma TIA-942](doc:Fuentes.TIA942#ref-kb-cpd-tia942-contraste)
+- [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa)
+- [Honeypot](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-honeypot)
+- [Hipervisores tipo 1 y tipo 2](doc:Fuentes.Linux.Kernel#ref-kb-hypervisor-types)
+- [Linux: cron y crontab](doc:Fuentes.Linux.Manuals#ref-kb-linux-cron)
+- [Linux: tail](doc:Fuentes.Linux.Manuals#ref-kb-linux-tail)
+- [Protocolos de correo](doc:Fuentes.Mail.Protocols#ref-kb-mail-protocols)
+- [Fortaleza de contraseñas](doc:Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste)
+- [Firma CAdES](doc:Fuentes.ETSI.CAdES#ref-kb-signature-cades)
+- [Firma PAdES, XAdES y modalidades](doc:Fuentes.ETSI.PAdES#ref-kb-signature-pades-contraste)
+- [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen)
+- [Almacenamiento DAS, NAS y SAN](doc:Fuentes.SNIA.Storage#ref-kb-storage-san-nas)
+- [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization)
+- [Vulnerabilidades: CVE, NVD y CVSS](doc:Fuentes.NIST.NVD#ref-kb-vulnerability-nvd)
+- [Windows: System File Checker](doc:Fuentes.Microsoft.SFC#ref-kb-windows-sfc)
+- [Computación en la nube: características](doc:Fuentes.NIST.SP800145#ref-p-cloud-characteristics) — novedad / prospectivo
+- [Modelos IaaS, PaaS y SaaS](doc:Fuentes.NIST.SP800145#ref-p-cloud-service) — novedad / prospectivo
+- [Nube pública, privada e híbrida](doc:Fuentes.NIST.SP800145#ref-p-cloud-deployment) — novedad / prospectivo
+- [Guías CCN-STIC serie 800 y ENS](doc:Fuentes.CCN.STIC800#ref-p-ccn-series800-contraste) — novedad / prospectivo
+- [Vigencia y consulta de guías CCN](doc:Fuentes.CCN.STIC800#ref-p-ccn-updates) — novedad / prospectivo
+
+## Base tecnológica y datos (71)
+
+- [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
+- [MySQL: administración de cuentas](doc:Fuentes.MySQL.Accounts#ref-kb-mysql-accounts-contraste)
+- [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel)
+- [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
+- [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste)
+- [SQL: disparadores (triggers)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-trigger-contraste)
+- [SSD: almacenamiento no volátil](doc:Fuentes.SNIA.SSD#ref-kb-ssd)
+- [Bases de datos NoSQL](doc:Fuentes.Database.Theory#ref-kb-nosql-types-contraste)
+- [Tipos abstractos de datos (TAD)](doc:Fuentes.NIST.DADS#ref-kb-abstract-data-type-contraste)
+- [Android: núcleo Linux](doc:Fuentes.Android.Architecture#ref-kb-android-kernel)
+- [Android NDK](doc:Fuentes.Android.NDK#ref-kb-android-ndk)
+- [Arrays / vectores](doc:Fuentes.NIST.DADS#ref-kb-arrays)
+- [Arquitecturas CISC y RISC](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste)
+- [CPU y ALU](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu)
+- [Jerarquía de memoria y caché](doc:Fuentes.Computer.Architecture#ref-kb-cpu-cache-contraste)
+- [CSV (RFC 4180)](doc:Fuentes.RFC4180#ref-kb-csv)
+- [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste)
+- [Dijkstra y grafos](doc:Fuentes.NIST.DADS#ref-kb-dijkstra)
+- [Sistemas de archivos e interoperabilidad](doc:Fuentes.Microsoft.FileSystems#ref-kb-filesystem-interoperability)
+- [Taxonomía de Flynn](doc:Fuentes.Computer.Architecture#ref-kb-flynn)
+- [HDMI y ancho de banda](doc:Fuentes.HDMI.Specification#ref-kb-hdmi-bandwidth)
+- [Numeración hexadecimal](doc:Fuentes.Computer.Architecture#ref-kb-hexadecimal)
+- [iOS: sandboxing](doc:Fuentes.Apple.PlatformSecurity#ref-kb-ios-sandbox)
+- [IPP: impresión en red](doc:Fuentes.RFC8011#ref-kb-ipp)
+- [JSON: tipos y sintaxis](doc:Fuentes.RFC8259#ref-kb-json-types)
+- [Dimensión outrigger (Kimball)](doc:Fuentes.Kimball.DimensionalModeling#ref-kb-kimball-outrigger)
+- [SGBD orientados a objetos](doc:Fuentes.Database.Theory#ref-kb-object-db-types-contraste)
+- [Identidad de objetos (OID)](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste)
+- [OQL](doc:Fuentes.Database.Theory#ref-kb-oql)
+- [Procesos e hilos](doc:Fuentes.Linux.Kernel#ref-kb-os-threads)
+- [Familias PDF](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards)
+- [Colas FIFO](doc:Fuentes.NIST.DADS#ref-kb-queue-contraste)
+- [Árbol rojinegro](doc:Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste)
+- [SATA](doc:Fuentes.SATAIO#ref-kb-sata)
+- [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml)
+- [Bus del sistema](doc:Fuentes.Computer.Architecture#ref-kb-system-bus)
+- [Árbol 2-3-4](doc:Fuentes.NIST.DADS#ref-kb-tree-234-contraste)
+- [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init)
+- [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb)
+- [IA, aprendizaje automático y profundo](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-paradigms) — novedad / prospectivo
+- [Tareas de aprendizaje automático](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-tasks) — novedad / prospectivo
+- [Entrenamiento, validación y prueba](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-splits) — novedad / prospectivo
+- [Generalización y sobreajuste](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-generalization) — novedad / prospectivo
+- [Métricas de aprendizaje](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-metrics) — novedad / prospectivo
+- [Entrenamiento, inferencia y redes neuronales](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-training) — novedad / prospectivo
+- [IA generativa](doc:Fuentes.Google.LLM#ref-p-genai) — novedad / prospectivo
+- [Transformers y atención](doc:Fuentes.Google.LLM#ref-p-transformer) — novedad / prospectivo
+- [Grandes modelos de lenguaje (LLM)](doc:Fuentes.Google.LLM#ref-p-llm) — novedad / prospectivo
+- [Tokenización y ventana de contexto](doc:Fuentes.Google.LLM#ref-p-tokens) — novedad / prospectivo
+- [Embeddings](doc:Fuentes.Google.LLM#ref-p-embeddings) — novedad / prospectivo
+- [RAG: generación aumentada por recuperación](doc:Fuentes.Google.LLM#ref-p-rag) — novedad / prospectivo
+- [Ajuste fino (fine-tuning)](doc:Fuentes.Google.LLM#ref-p-finetuning) — novedad / prospectivo
+- [Diseño de instrucciones (prompts)](doc:Fuentes.Google.LLM#ref-p-prompts) — novedad / prospectivo
+- [Agentes de IA](doc:Fuentes.Google.LLM#ref-p-agents) — novedad / prospectivo
+- [IA y Esquema Nacional de Seguridad](doc:Fuentes.CCN.IAENS#ref-p-ai-ens) — novedad / prospectivo
+- [Riesgos de IA](doc:Fuentes.AEPD.IAGenerativa#ref-p-ai-risk) — novedad / prospectivo
+- [Alucinaciones y verificación](doc:Fuentes.AEPD.IAGenerativa#ref-p-ai-hallucination) — novedad / prospectivo
+- [Inyección de instrucciones y seguridad](doc:Fuentes.OWASP.GenAI#ref-p-ai-injection) — novedad / prospectivo
+- [Autonomía excesiva y acciones](doc:Fuentes.OWASP.GenAI#ref-p-ai-agency) — novedad / prospectivo
+- [Supervisión humana de IA](doc:Fuentes.BOE.RIA2024#ref-p-ai-oversight) — novedad / prospectivo
+- [IA y protección de datos](doc:Fuentes.AEPD.IAGenerativa#ref-p-ai-privacy) — novedad / prospectivo
+- [Inteligencia de negocio (BI)](doc:Fuentes.IBM.DataWarehouse#ref-p-bi) — novedad / prospectivo
+- [OLTP frente a OLAP](doc:Fuentes.IBM.DataWarehouse#ref-p-oltp-olap) — novedad / prospectivo
+- [MOLAP, ROLAP y HOLAP](doc:Fuentes.Microsoft.OLAPStorage#ref-p-olap-storage) — novedad / prospectivo
+- [ETL y ELT](doc:Fuentes.IBM.DataWarehouse#ref-p-etl-elt) — novedad / prospectivo
+- [Data warehouse](doc:Fuentes.IBM.DataWarehouse#ref-p-data-warehouse) — novedad / prospectivo
+- [Data mart, data lake y lakehouse](doc:Fuentes.IBM.DataWarehouse#ref-p-data-mart-lake) — novedad / prospectivo
+- [Modelado dimensional](doc:Fuentes.Kimball.DimensionalModeling#ref-p-dimensional) — novedad / prospectivo
+- [Esquema estrella y copo de nieve](doc:Fuentes.Kimball.DimensionalModeling#ref-p-star-snowflake) — novedad / prospectivo
+- [Cubos y operaciones OLAP](doc:Fuentes.Kimball.DimensionalModeling#ref-p-olap-cube) — novedad / prospectivo
+- [KPI y cuadros de mando](doc:Fuentes.IBM.DataWarehouse#ref-p-kpi-dashboard) — novedad / prospectivo
+
+## Normativa y administración; novedades (23)
+
+- [CCN: ADA, análisis de malware](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste)
+- [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054)
+- [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078)
+- [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena)
+- [CCN: EMMA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-emma)
+- [CCN: LUCIA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-lucia)
+- [Tribunal Constitucional (CE, art. 159)](doc:Constitucion1978.TituloIX.Articulo159)
+- [Cortes Generales (CE, art. 66)](doc:Constitucion1978.TituloIII.CapituloI.Articulo066)
+- [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068)
+- [Prerrogativas parlamentarias (CE, art. 71)](doc:Constitucion1978.TituloIII.CapituloI.Articulo071)
+- [Peticiones a las Cámaras (CE, art. 77)](doc:Constitucion1978.TituloIII.CapituloI.Articulo077)
+- [ENI: normas técnicas (RD 4/2010, DA 1.ª)](doc:Fuentes.BOE.RD4de2010#ref-kb-eni-da1)
+- [ENS: responsable del sistema (RD 311/2022, art. 13)](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-art13)
+- [ENS: compromiso de la seguridad](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-compromiso)
+- [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia)
+- [Identificación y firma (Ley 39/2015, art. 11)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art11)
+- [Notificación infructuosa (Ley 39/2015, art. 44)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art44)
+- [Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)](doc:Fuentes.BOE.LO3de1981#ref-kb-lo3-1981-art3)
+- [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion)
+- [Reglamento europeo de IA y adaptación española](doc:Fuentes.BOE.RIA2024#ref-p-ai-act-contraste) — novedad / prospectivo — contraste pendiente
+- [Metodologías de desarrollo clásicas y ágiles](doc:Fuentes.Scrum.Guide#ref-p-dev-methods) — novedad / prospectivo
+- [Scrum](doc:Fuentes.Scrum.Guide#ref-p-scrum) — novedad / prospectivo
+- [CI, entrega y despliegue continuos](doc:Fuentes.GitHub.Actions#ref-p-ci) — novedad / prospectivo
+
+## Seis refuerzos baratos y simulacros (6)
+
+- [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste)
+- [ENS: dimensiones de seguridad](doc:Fuentes.BOE.RD311de2022#ref-kb-security-dimensions)
+- [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime)
+- [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
+- [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
+- [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)

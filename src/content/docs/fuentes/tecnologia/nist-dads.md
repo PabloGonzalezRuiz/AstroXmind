@@ -13,6 +13,8 @@ slug: fuentes/tecnologia/nist-dads
 
 Definen operaciones y comportamiento independientemente de la representación concreta.
 
+<span id="ref-kb-arrays"></span>
+
 ## Arrays
 
 Colección indexada; en representación contigua de elementos de tamaño fijo, acceso por índice en O(1).
@@ -28,6 +30,8 @@ FIFO: inserción al final y extracción al principio.
 ## Árbol 2-3-4
 
 Árbol B de orden cuatro; nodos con una a tres claves y hojas a igual profundidad.
+
+<span id="ref-kb-dijkstra"></span>
 
 ## Dijkstra
 
