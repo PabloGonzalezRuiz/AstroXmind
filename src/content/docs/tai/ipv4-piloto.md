@@ -124,3 +124,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-storage-san-nas](doc:Fuentes.SNIA.Storage) — SAN y NAS.
 - [kb-tcpdump](doc:Fuentes.Linux.Manuals) — tcpdump(8).
 - [kb-thin-provisioning](doc:Fuentes.Linux.Raid) — Thin provisioning.
+
+## Ampliación D14
+
+- [kb-ecdsa](doc:Fuentes.NIST.FIPS186) — ECDSA.
+- [kb-hash-integrity](doc:Fuentes.NIST.FIPS180) — Integridad mediante hash.
+- [kb-honeypot](doc:Fuentes.NIST.CSRC.Glossary) — Honeypot.
+- [kb-mdm-enrollment](doc:Fuentes.Microsoft.MDM) — Inscripción MDM.
+- [kb-network-attack-types](doc:Fuentes.NIST.CSRC.Glossary) — Tipos de ataques de red.
+- [kb-password-strength](doc:Fuentes.NIST.SP80063B) — Contraseñas.
+- [kb-signature-cades](doc:Fuentes.ETSI.CAdES) — CAdES.
+- [kb-signature-pades](doc:Fuentes.ETSI.PAdES) — PAdES.
+- [kb-social-engineering](doc:Fuentes.NIST.CSRC.Glossary) — Ingeniería social.
+- [kb-vulnerability-nvd](doc:Fuentes.NIST.NVD) — NVD y CVE.
