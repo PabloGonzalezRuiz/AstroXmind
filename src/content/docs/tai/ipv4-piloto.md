@@ -39,3 +39,8 @@ Recorrido parcial de seis unidades de conocimiento con 22 registros históricos 
 ## Trazabilidad
 
 Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaciones permanecen allí, incluida una anulada. No equivalen a 22 preguntas distintas ni a cobertura certificada.
+
+## Ampliación D04
+
+- [Enrutamiento Windows](doc:Fuentes.Microsoft.Route) — Syntax.
+- [DHCP: respuesta del servidor al relay](doc:Fuentes.RFC2131) — 4.1.
