@@ -89,8 +89,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "RFC 1542 / RFC 2131"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC1542",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1542.md",
+        "heading": "4. BOOTP Relay Agents",
+        "source": "https://www.rfc-editor.org/rfc/rfc1542.html"
       }
     },
     {
@@ -667,8 +670,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "ISO/IEC 7498-1"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ITU.X200",
+        "path": "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "heading": "6. Introduction to the specific OSI layers",
+        "source": "https://www.itu.int/rec/T-REC-X.200-199407-I/en"
       }
     },
     {
@@ -961,8 +967,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "IEEE 802.1Q"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.IEEE8021Q",
+        "path": "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+        "heading": "Etiquetado VLAN — localizador editorial provisional",
+        "source": "https://www.ieee802.org/1/pages/802.1Q.html"
       }
     },
     {
@@ -1044,8 +1053,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review",
-        "sourceCandidate": "Microsoft Learn ipconfig"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.Ipconfig",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md",
+        "heading": "Parameters",
+        "source": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig"
       }
     },
     {
@@ -1180,5 +1192,38 @@
       "kb-windows-dns-flush",
       "kb-windows-route"
     ]
+  },
+  "d03": {
+    "status": "partial",
+    "newSources": [
+      {
+        "id": "Fuentes.RFC1542",
+        "commit": "b730777f62d15b93448a7d59b1f169dc7a28f0ff",
+        "key": "kb-dhcp-relay",
+        "heading": "4. BOOTP Relay Agents"
+      },
+      {
+        "id": "Fuentes.ITU.X200",
+        "commit": "e7f2b2b09593cdb7ec8b267685cb3e31e1dda23b",
+        "key": "kb-osi-layers",
+        "heading": "6. Introduction to the specific OSI layers"
+      },
+      {
+        "id": "Fuentes.IEEE8021Q",
+        "commit": "37e9f6ce823e96dd44493969f491cee75f99a5c2",
+        "key": "kb-vlan-8021q",
+        "heading": "Etiquetado VLAN — localizador editorial provisional"
+      },
+      {
+        "id": "Fuentes.Microsoft.Ipconfig",
+        "commit": "86515659fe1f33bbc1ee51c94e6e91d08d457df8",
+        "key": "kb-windows-dns-flush",
+        "heading": "Parameters"
+      }
+    ],
+    "remaining": [
+      "kb-windows-route"
+    ],
+    "blocker": "Microsoft Learn route page not accessible in source retrieval; no destination asserted"
   }
 }
