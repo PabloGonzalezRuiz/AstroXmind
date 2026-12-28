@@ -1,8 +1,8 @@
 {
-  "status": "sandbox-partial-not-certified",
+  "status": "five-source-reconciled-not-certified",
   "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
   "document": "src/content/docs/fuentes/tecnologia/ipv4-piloto.md",
-  "sourceArchitecture": "Editorial synthesis; canonical RFC skeletons and stable navigation identities pending reconciliation",
+  "sourceArchitecture": "Five partial source skeletons; document IDs assigned, anchor candidates unrendered; legacy pilot retained",
   "rows": [
     {
       "key": "kb-arp",
@@ -33,8 +33,18 @@
           "activeWeight": null
         }
       ],
-      "status": "draft",
-      "canonicalId": null
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC826",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-826.md",
+        "heading": "The Problem",
+        "anchorCandidate": "the-problem",
+        "additionalHeadings": [
+          "Packet Generation",
+          "Packet Reception"
+        ]
+      }
     },
     {
       "key": "kb-ipv4-capacidad",
@@ -91,8 +101,15 @@
           "activeWeight": null
         }
       ],
-      "status": "draft",
-      "canonicalId": null
+      "status": "partial-content-gap",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC3021",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-3021.md",
+        "heading": "2.1 Addressing",
+        "anchorCandidate": "21-addressing",
+        "additionalHeadings": []
+      }
     },
     {
       "key": "kb-ipv4-cidr",
@@ -137,8 +154,15 @@
           "activeWeight": null
         }
       ],
-      "status": "draft",
-      "canonicalId": null
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "2.2.5.2 IP Addressing and Routing",
+        "anchorCandidate": "2252-ip-addressing-and-routing",
+        "additionalHeadings": []
+      }
     },
     {
       "key": "kb-ipv4-limites",
@@ -232,8 +256,15 @@
           "activeWeight": null
         }
       ],
-      "status": "draft",
-      "canonicalId": null
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "4.2.3.1 IP Broadcast Addresses",
+        "anchorCandidate": "4231-ip-broadcast-addresses",
+        "additionalHeadings": []
+      }
     },
     {
       "key": "kb-linux-routing",
@@ -289,8 +320,15 @@
           "activeWeight": null
         }
       ],
-      "status": "partial",
-      "canonicalId": null
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.Iproute2.IpRoute",
+        "path": "src/content/docs/fuentes/tecnologia/iproute2-ip-route.md",
+        "heading": "DESCRIPTION",
+        "anchorCandidate": "description",
+        "additionalHeadings": []
+      }
     },
     {
       "key": "kb-network-gateway",
@@ -318,8 +356,17 @@
           "activeWeight": null
         }
       ],
-      "status": "draft",
-      "canonicalId": null
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1122",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1122.md",
+        "heading": "3.3.1.2 Gateway Selection",
+        "anchorCandidate": "3312-gateway-selection",
+        "additionalHeadings": [
+          "3.3.1.1 Local/Remote Decision"
+        ]
+      }
     }
   ],
   "limitations": [
@@ -340,12 +387,30 @@
       "ip route add default via"
     ],
     "pending": [
-      "canonical source skeletons",
-      "stable navigation identities",
+      "capacity content gap",
+      "deduplication and global identity check",
       "original question and option comparison",
-      "semantic duplicate audit",
       "build and rendered navigation"
     ],
     "advance": false
+  },
+  "reconciliation": {
+    "task": "LITE-B01",
+    "sourceHead": "b7c202041413892aa0bab4433f405df18840d3c8",
+    "documents": 5,
+    "keys": 6,
+    "links": 22,
+    "duplicates": [
+      "ARP definition RFC1812/RFC826",
+      "default route RFC1812/RFC1122",
+      "legacy pilot overlaps all five sources"
+    ],
+    "gaps": [
+      "General 2^(32-n) capacity, conventional usable hosts and /32 missing from canonical sources",
+      "Original question and option texts not checked",
+      "Global ID uniqueness and rendered anchors unverified",
+      "iproute2 source revision not pinned"
+    ],
+    "decision": "Keep canonicalId null until block identity validated; documentId is candidate document destination; preserve all historical links including annulled."
   }
 }
