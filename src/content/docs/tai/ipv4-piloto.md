@@ -44,3 +44,9 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 
 - [Enrutamiento Windows](doc:Fuentes.Microsoft.Route) — Syntax.
 - [DHCP: respuesta del servidor al relay](doc:Fuentes.RFC2131) — 4.1.
+
+## Ampliación D05
+
+- [kb-ftp-transfer](doc:Fuentes.RFC959) — 3.2 Establishing Data Connections.
+- [kb-sftp-ftps](doc:Fuentes.RFC4217) — 3. Overview.
+- [kb-ssh-scp](doc:Fuentes.RFC4251) — 1. Introduction.
