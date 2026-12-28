@@ -482,6 +482,12 @@
     "Fuentes.Linux.Kernel",
     "Fuentes.Linux.Raid",
     "Fuentes.Linux.Manuals",
-    "Fuentes.Microsoft.CopyItem"
+    "Fuentes.Microsoft.CopyItem",
+    "Fuentes.Microsoft.ADDS",
+    "Fuentes.Apache.VirtualHost",
+    "Fuentes.Docker.Engine",
+    "Fuentes.Microsoft.IISReset",
+    "Fuentes.Kubernetes.Architecture",
+    "Fuentes.Microsoft.LocalUsers"
   ]
 }
