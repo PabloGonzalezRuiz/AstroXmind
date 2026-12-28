@@ -28,3 +28,19 @@ Comprueba y, según opciones y sistema de archivos, repara sistemas de archivos.
 ## crontab(5)
 
 Programación periódica: minuto, hora, día del mes, mes y día de la semana, seguidos del comando. En crontab del sistema puede existir un campo de usuario adicional. `crontab -e` edita la tabla del usuario. Referencia candidata: https://man7.org/linux/man-pages/man5/crontab.5.html.
+
+## apt(8)
+
+`apt update` actualiza índices; `apt upgrade` actualiza paquetes instalados; `apt install` instala paquetes. Referencia candidata: https://manpages.debian.org/apt.
+
+## auditd(8)
+
+Demonio que recibe eventos del subsistema de auditoría Linux y los registra; auditctl gestiona reglas y ausearch consulta eventos. Referencia candidata: https://man7.org/linux/man-pages/man8/auditd.8.html.
+
+## systemctl(1)
+
+start y stop controlan la ejecución; enable y disable configuran activación automática; status consulta estado; daemon-reload recarga definiciones de unidades. Referencia candidata: https://www.freedesktop.org/software/systemd/man/latest/systemctl.html.
+
+## tail(1)
+
+Muestra las últimas diez líneas por defecto; -n selecciona cantidad y -f sigue el crecimiento del archivo. Referencia candidata: https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html.
