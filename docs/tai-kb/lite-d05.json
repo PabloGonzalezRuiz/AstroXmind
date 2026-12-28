@@ -88,7 +88,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8952",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8952.md",
+        "heading": "1. Introduction",
+        "source": "https://www.rfc-editor.org/rfc/rfc8952.html"
       }
     },
     {
@@ -176,7 +180,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "DMZ",
+        "source": "https://csrc.nist.gov/glossary"
       }
     },
     {
@@ -530,7 +538,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFCEditor.Process",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-editor-process.md",
+        "heading": "The IETF process",
+        "source": "https://www.rfc-editor.org/authors/rfc-how-to/"
       }
     },
     {
@@ -1027,7 +1039,11 @@
         }
       },
       "integration": {
-        "status": "pending-source-review"
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "WAF",
+        "source": "https://csrc.nist.gov/glossary"
       }
     }
   ],
@@ -1072,5 +1088,35 @@
       "kb-ietf",
       "kb-waf"
     ]
+  },
+  "d07": {
+    "status": "physical-integration-complete-semantic-pending",
+    "sources": [
+      {
+        "id": "Fuentes.RFC8952",
+        "key": "kb-captive-portal",
+        "heading": "1. Introduction",
+        "commit": "e332690128334ce9035b0d2bac2d966d0181754a"
+      },
+      {
+        "id": "Fuentes.NIST.CSRC.Glossary",
+        "key": "kb-dmz",
+        "heading": "DMZ",
+        "commit": "a0e8bf2a7c3fbb0ed62d4ec48c6e6eac08ab7557"
+      },
+      {
+        "id": "Fuentes.NIST.CSRC.Glossary",
+        "key": "kb-waf",
+        "heading": "WAF",
+        "commit": "a0e8bf2a7c3fbb0ed62d4ec48c6e6eac08ab7557"
+      },
+      {
+        "id": "Fuentes.RFCEditor.Process",
+        "key": "kb-ietf",
+        "heading": "The IETF process",
+        "commit": "1157121ba8567cd3224c6c58bd21ce51103aa7b6"
+      }
+    ],
+    "remaining": []
   }
 }
