@@ -167,10 +167,42 @@
         "W05–W60; real content absence not yet proven; preserve all 193 references"
       ],
       "next": "W05"
+    },
+    {
+      "task": "W05",
+      "status": "local-navigation-root",
+      "parentCommit": "604dbce303fdab6c41f9e929917e189a8c2f83ca",
+      "commitMessage": "tai(wiki-final): W05 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias.md",
+        "navigation-ids.json"
+      ],
+      "processed": {
+        "questions": 0,
+        "alternatives": 0,
+        "references": 193
+      },
+      "evidence": {
+        "root": "TAI.Convocatorias",
+        "parent": "TAI.AprobadoEstrategico",
+        "mechanism": "NAV-01/NAV-03 existing Markdown pages; roots linked once all children created"
+      },
+      "remaining": [
+        "W06–W60; root children pending until W08"
+      ],
+      "next": "W06"
     }
   ],
   "remaining": [
-    "W05–W60; real content absence not yet proven; preserve all 193 references"
+    "W06–W60; root children pending until W08"
   ],
-  "next": "W05"
+  "next": "W06",
+  "remoteCheckpoints": {
+    "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
+    "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
+    "W03": "277ce7b9816a1df38fa4ab064a5c3fef5a800232",
+    "W04": "604dbce303fdab6c41f9e929917e189a8c2f83ca"
+  }
 }

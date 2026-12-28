@@ -12,6 +12,8 @@ slug: tai/aprobado-estrategico
 
 Abre cada referencia para estudiar el apartado correspondiente. Las referencias entrantes y el retorno de lectura permiten volver a este índice mediante la navegación habitual de AstroXmind.
 
+**Exámenes oficiales:** [Convocatorias y exámenes 2023, 2024 y 2026](doc:TAI.Convocatorias). Índice histórico en revisión; los enlaces candidatos no acreditan todavía suficiencia semántica.
+
 ## Redes y comunicaciones (48)
 
 - [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites)
