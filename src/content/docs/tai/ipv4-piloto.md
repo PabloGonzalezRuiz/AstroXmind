@@ -65,3 +65,16 @@ Manifiesto de laboratorio: `docs/tai-kb/chain-03-ipv4-pilot.json`. Las 22 relaci
 - [kb-dmz](doc:Fuentes.NIST.CSRC.Glossary) — DMZ.
 - [kb-waf](doc:Fuentes.NIST.CSRC.Glossary) — WAF.
 - [kb-ietf](doc:Fuentes.RFCEditor.Process) — The IETF process.
+
+## Ampliación D09
+
+- [kb-csma-cd](doc:Fuentes.IEEE8023) — CSMA/CD.
+- [kb-ethernet-jumbo](doc:Fuentes.IEEE8023) — Jumbo frames.
+- [kb-ethernet-link-speed](doc:Fuentes.IEEE8023) — Velocidades Ethernet.
+- [kb-ieee-80211](doc:Fuentes.IEEE80211) — Familia 802.11.
+- [kb-wifi-6ghz](doc:Fuentes.IEEE80211) — Banda de 6 GHz.
+- [kb-wifi5](doc:Fuentes.IEEE80211) — Wi-Fi 5.
+- [kb-wifi6e](doc:Fuentes.IEEE80211) — Wi-Fi 6E.
+- [kb-wifi7](doc:Fuentes.IEEE80211) — Wi-Fi 7.
+- [kb-network-topology-bus](doc:Fuentes.Network.Topology) — Bus.
+- [kb-network-topology-ring](doc:Fuentes.Network.Topology) — Anillo.
