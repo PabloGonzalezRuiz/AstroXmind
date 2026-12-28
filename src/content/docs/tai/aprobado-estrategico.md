@@ -2,7 +2,7 @@
 navigation:
   id: TAI.AprobadoEstrategico
   parent: doc-000001
-  order: 1
+  order: 10000
 title: "TAI · Aprobado estratégico"
 description: "Temario mínimo prioritario para enero de 2027."
 slug: tai/aprobado-estrategico
