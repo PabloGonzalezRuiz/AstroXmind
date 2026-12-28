@@ -1,0 +1,331 @@
+{
+  "status": "sandbox-partial-not-certified",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "document": "src/content/docs/fuentes/tecnologia/ipv4-piloto.md",
+  "sourceArchitecture": "Editorial synthesis; canonical RFC skeletons and stable navigation identities pending reconciliation",
+  "rows": [
+    {
+      "key": "kb-arp",
+      "anchor": "kb-arp",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:6",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:58",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "draft",
+      "canonicalId": null
+    },
+    {
+      "key": "kb-ipv4-capacidad",
+      "anchor": "kb-ipv4-capacidad",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "draft",
+      "canonicalId": null
+    },
+    {
+      "key": "kb-ipv4-cidr",
+      "anchor": "kb-ipv4-cidr",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:5",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "draft",
+      "canonicalId": null
+    },
+    {
+      "key": "kb-ipv4-limites",
+      "anchor": "kb-ipv4-limites",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "alternative",
+          "options": [
+            "a",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:1:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:1:5",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "draft",
+      "canonicalId": null
+    },
+    {
+      "key": "kb-linux-routing",
+      "anchor": "kb-linux-routing",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:20",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "partial",
+      "canonicalId": null
+    },
+    {
+      "key": "kb-network-gateway",
+      "anchor": "kb-network-gateway",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:80",
+          "role": "annulled",
+          "options": [
+            "d"
+          ],
+          "status": "annulled"
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "draft",
+      "canonicalId": null
+    }
+  ],
+  "limitations": [
+    "No exhaustive semantic duplicate check",
+    "Question and option text not independently checked",
+    "No build or rendered anchor test",
+    "No production publication"
+  ]
+}
