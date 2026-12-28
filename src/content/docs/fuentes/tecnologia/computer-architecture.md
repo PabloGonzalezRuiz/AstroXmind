@@ -47,3 +47,15 @@ SISD, SIMD, MISD y MIMD según flujos de instrucciones y datos.
   - CPU, memoria y periféricos
 
 [Referencia 1](https://openstax.org/books/introduction-computer-science/pages/1-introduction) · Conocimiento histórico; relación con exámenes candidata.
+
+<h2 id="ref-kb-cisc-contraste">CISC frente a RISC: microprogramación</h2>
+
+CISC se asocia históricamente a instrucciones complejas y, en muchos procesadores, a decodificación mediante microprogramas. RISC favorece un conjunto regular y sencillo de instrucciones. La microprogramación es la respuesta CPS 2023; es una característica típica histórica, no una condición necesaria de toda ISA CISC ni prueba de ausencia de microcódigo en RISC. Distinguir arquitectura de instrucciones e implementación.
+
+Fuentes: [Referencia 1](https://cs.ucf.edu/courses/cda5106/summer02/papers/risc-patterson.pdf) · [Referencia 2](https://homepage.cs.uiowa.edu/~jones/arch/cisc/).
+
+<h2 id="ref-kb-cpu-cache-contraste">Niveles de caché</h2>
+
+L1 normalmente es la caché más pequeña y rápida, próxima a la ejecución de cada núcleo (a menudo separada para datos e instrucciones). L2 mayor y más lenta; L3 suele ser compartida y de mayor capacidad. La organización efectiva depende del procesador.
+
+Fuentes: [Referencia 1](https://openstax.org/books/introduction-computer-science/pages/1-introduction).

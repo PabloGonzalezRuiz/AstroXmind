@@ -43,3 +43,9 @@ Redirección fraudulenta hacia un sitio falso, por ejemplo mediante manipulació
 - **DDoS:** denegación de servicio distribuida, con múltiples orígenes para afectar la disponibilidad del objetivo; no se define como un único origen contra múltiples objetivos.
 
 [NIST CSRC: port scan](https://csrc.nist.gov/glossary/term/port_scan) · [NIST CSRC: distributed denial of service](https://csrc.nist.gov/glossary/term/distributed_denial_of_service) · [RFC 4949, glosario de seguridad](https://www.rfc-editor.org/rfc/rfc4949.html).
+
+<h2 id="ref-kb-social-engineering-contraste">Vishing y acceso físico indebido</h2>
+
+Vishing: suplantación e ingeniería social mediante llamada de voz; smishing usa mensajes de texto y phishing otros canales electrónicos. Tailgating/piggybacking: acceso físico no autorizado siguiendo a un individuo habilitado al cruzar el control de acceso; los términos se utilizan a menudo como sinónimos, aunque algunas taxonomías diferencian entre consentimiento y ausencia de consentimiento. En el supuesto II de 2024 la CPS acepta ambos.
+
+Fuentes: [Referencia 1](https://www.cisa.gov/sites/default/files/2024-08/ISC-Managing-Risk-of-Adverse-Involuntary-Employee-Separations_508__2024-05-30.pdf).

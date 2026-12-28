@@ -31,7 +31,7 @@ Programación periódica: minuto, hora, día del mes, mes y día de la semana, s
 
 ## apt(8)
 
-`apt update` actualiza índices; `apt upgrade` actualiza paquetes instalados; `apt install` instala paquetes. Referencia candidata: https://manpages.debian.org/apt.
+`apt update` actualiza índices; `apt upgrade` actualiza paquetes instalados; `apt install` instala paquetes. Referencia candidata: https://manpages.debian.org/apt. La referencia histórica `kb-apt` del examen de 2024 alude en realidad a [amenaza avanzada persistente](doc:Fuentes.CCN.Soluciones#ref-kb-apt-contraste), no a esta herramienta.
 
 ## auditd(8)
 
@@ -48,3 +48,17 @@ Muestra las últimas diez líneas por defecto; -n selecciona cantidad y -f sigue
 ## tcpdump(8)
 
 Captura paquetes mediante filtros; -i selecciona interfaz, -n evita resolución, -w guarda captura y -r lee una captura. Referencia candidata: https://www.tcpdump.org/manpages/tcpdump.1.html.
+
+<h2 id="ref-kb-linux-tcp-diagnostics-contraste">Sondas de TCP y sockets en escucha</h2>
+
+- `ss -ltn`: sockets TCP que escuchan, números sin resolución de nombre; `-p` muestra procesos cuando permitido.
+- `nc -vz 10.30.20.30 3306`: prueba conexión TCP (Ncat/Netcat; modo sin transferencia de aplicación, verbose) a un destino autorizado. No necesita cliente MySQL; ICMP ping no prueba el puerto TCP.
+- `route -n` consulta rutas; `arp -an` consulta caché ARP; `hostnamectl` describe/configura hostname, no lista sockets.
+
+Fuentes: [Referencia 1](https://nmap.org/book/ncat-man.html) · [Referencia 2](https://man7.org/linux/man-pages/man8/ss.8.html).
+
+<h2 id="ref-kb-linux-fsck-contraste">fsck: reparación automática</h2>
+
+En la situación de examen de 2023, partición /dev/sda8 no montada, `fsck -y /dev/sda8` expresa aceptar automáticamente las reparaciones si el comprobador del sistema de archivos admite la opción. No aplicar indiscriminadamente: confirmar dispositivo, tipo de sistema de archivos, estado desmontado y copia de seguridad antes de reparar.
+
+Fuentes: [Referencia 1](https://man7.org/linux/man-pages/man8/fsck.8.html).

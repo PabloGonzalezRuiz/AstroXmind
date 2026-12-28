@@ -1,0 +1,213 @@
+# TAI · Aprobado estratégico — índice candidato reparado
+
+**Inspección, no recorrido habilitado.** 193 referencias físicas, 56 referencias con reparaciones específicas. No implica certificación final. Los enlaces apuntan a archivos canónicos; los localizadores son candidatos, aún no comprobados en HTML de la wiki.
+
+Auditoría: [checkpoint de reparación](tai-final-02-fix-checkpoint.json) · [informe](tai-final-02-fix-checkpoint.md) · [auditoría anterior](tai-final-02-audit.json).
+
+## P1
+
+- [IPv4: límites de red y broadcast](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-limites` · localizador: `4231-ip-broadcast-addresses`
+- [VLAN IEEE 802.1Q](../../src/content/docs/fuentes/tecnologia/ieee-8021q.md) — `kb-vlan-8021q` · localizador: `ref-kb-vlan-8021q-examen` · **reparación registrada**
+- [kb-ipv4-capacidad](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-capacidad` · localizador: `2252-ip-addressing-and-routing`
+- [kb-linux-routing](../../src/content/docs/fuentes/tecnologia/iproute2-ip-route.md) — `kb-linux-routing` · localizador: `description` · pendiente de contraste
+- [Modelo OSI: siete capas y servicios](../../src/content/docs/fuentes/tecnologia/itu-x200.md) — `kb-osi-layers` · localizador: `ref-kb-osi-layers-examen` · **reparación registrada**
+- [ARP](../../src/content/docs/fuentes/tecnologia/rfc-826.md) — `kb-arp` · localizador: `ref-kb-arp-examen` · **reparación registrada**
+- [IEEE 802.11 y generaciones Wi-Fi](../../src/content/docs/fuentes/tecnologia/ieee-80211.md) — `kb-ieee-80211` · localizador: `ref-kb-ieee-80211-contraste` · **reparación registrada**
+- [IPv4: CIDR y máscaras](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-cidr` · localizador: `2252-ip-addressing-and-routing`
+- [Modelo TCP/IP](../../src/content/docs/fuentes/tecnologia/rfc-1122.md) — `kb-tcpip-layers` · localizador: `ref-kb-tcpip-layers-contraste` · **reparación registrada**
+- [kb-dhcp-relay](../../src/content/docs/fuentes/tecnologia/rfc-1542.md) — `kb-dhcp-relay` · localizador: `ref-kb-dhcp-relay-examen` · **reparación registrada**
+- [kb-ethernet-link-speed](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-ethernet-link-speed` · localizador: `ref-kb-ethernet-link-speed-contraste` · **reparación registrada** · pendiente de contraste
+- [kb-firewalld-zones](../../src/content/docs/fuentes/tecnologia/firewalld-zones.md) — `kb-firewalld-zones` · localizador: `ref-kb-firewalld-zones-contraste` · **reparación registrada**
+- [kb-https-redirect](../../src/content/docs/fuentes/tecnologia/rfc-9110.md) — `kb-https-redirect` · localizador: `ref-kb-https-redirect-contraste` · **reparación registrada** · pendiente de contraste
+- [kb-network-gateway](../../src/content/docs/fuentes/tecnologia/rfc-1122.md) — `kb-network-gateway` · localizador: `ref-kb-network-gateway-contraste` · **reparación registrada**
+- [kb-sftp-ftps](../../src/content/docs/fuentes/tecnologia/rfc-4217.md) — `kb-sftp-ftps` · localizador: `ref-kb-sftp-ftps-examen` · **reparación registrada**
+- [kb-sip-nat](../../src/content/docs/fuentes/tecnologia/rfc-3581.md) — `kb-sip-nat` · localizador: `3. Client Behavior`
+- [kb-squid](../../src/content/docs/fuentes/tecnologia/squid-config.md) — `kb-squid` · localizador: `http_access — localizador editorial`
+- [kb-ssh-scp](../../src/content/docs/fuentes/tecnologia/rfc-4251.md) — `kb-ssh-scp` · localizador: `ref-kb-ssh-scp-contraste` · **reparación registrada**
+- [kb-waf](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-waf` · localizador: `WAF`
+- [kb-windows-dns-flush](../../src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md) — `kb-windows-dns-flush` · localizador: `Parameters`
+- [kb-windows-route](../../src/content/docs/fuentes/tecnologia/microsoft-route.md) — `kb-windows-route` · localizador: `Syntax`
+- [HTTP: códigos de estado](../../src/content/docs/fuentes/tecnologia/rfc-9110.md) — `kb-http-status` · localizador: `ref-kb-http-status-contraste` · **reparación registrada**
+- [Terminación de bus](../../src/content/docs/fuentes/tecnologia/network-topology.md) — `kb-bus-termination` · localizador: `Terminación de bus`
+- [Portal cautivo](../../src/content/docs/fuentes/tecnologia/rfc-8952.md) — `kb-captive-portal` · localizador: `1. Introduction`
+- [CSMA/CD](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-csma-cd` · localizador: `CSMA/CD`
+- [DMZ y segmentación](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-dmz` · localizador: `DMZ`
+- [Ethernet: jumbo frames](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-ethernet-jumbo` · localizador: `Jumbo frames`
+- [FTP: modos y tipos de transferencia](../../src/content/docs/fuentes/tecnologia/rfc-959.md) — `kb-ftp-transfer` · localizador: `3.2 Establishing Data Connections`
+- [IETF y RFC](../../src/content/docs/fuentes/tecnologia/rfc-editor-process.md) — `kb-ietf` · localizador: `The IETF process`
+- [IPv6: Hop Limit](../../src/content/docs/fuentes/tecnologia/rfc-8200.md) — `kb-ipv6-hop` · localizador: `3. IPv6 Header Format`
+- [Direccionamiento IPv6](../../src/content/docs/fuentes/tecnologia/rfc-4291.md) — `kb-ipv6-multicast` · localizador: `2.7 Multicast Addresses`
+- [ITU / UIT](../../src/content/docs/fuentes/tecnologia/itu.md) — `kb-itu` · localizador: `Sectores`
+- [LPWAN: redes de baja potencia y largo alcance](../../src/content/docs/fuentes/tecnologia/rfc-8376.md) — `kb-lpwan` · localizador: `LPWAN`
+- [Tipos de ataques de red](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-network-attack-types` · localizador: `ref-kb-network-attack-types-examen` · **reparación registrada**
+- [Topologías de red](../../src/content/docs/fuentes/tecnologia/network-topology.md) — `kb-network-star` · localizador: `Estrella`
+- [Conmutación de circuitos y paquetes](../../src/content/docs/fuentes/tecnologia/cisco-switching.md) — `kb-network-switching` · localizador: `ref-kb-network-switching-contraste` · **reparación registrada**
+- [Pharming](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-pharming` · localizador: `Pharming`
+- [Fibra óptica plástica (POF)](../../src/content/docs/fuentes/tecnologia/iec-pof.md) — `kb-plastic-fiber` · localizador: `Fibra óptica plástica` · pendiente de contraste
+- [Power over Ethernet (PoE)](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-poe` · localizador: `ref-kb-poe-contraste` · **reparación registrada**
+- [Seguridad de puerto de switch](../../src/content/docs/fuentes/tecnologia/cisco-switching.md) — `kb-switch-port-security` · localizador: `ref-kb-switch-port-security-contraste` · **reparación registrada**
+- [TLS: certificados y claves](../../src/content/docs/fuentes/tecnologia/rfc-5280.md) — `kb-tls-certificate` · localizador: `ref-kb-tls-certificate-examen` · **reparación registrada**
+- [TLS 1.3](../../src/content/docs/fuentes/tecnologia/rfc-8446.md) — `kb-tls13` · localizador: `ref-kb-tls13-examen` · **reparación registrada**
+- [VPN: IPsec, TLS, L2TP y PPTP](../../src/content/docs/fuentes/tecnologia/rfc-4301.md) — `kb-vpn-protocols` · localizador: `Protocolos VPN`
+- [Equipamiento de videoconferencia](../../src/content/docs/fuentes/tecnologia/videoconference-equipment.md) — `p-vc-equipment` · localizador: `Equipamiento`
+- [Códecs de audio y vídeo](../../src/content/docs/fuentes/tecnologia/videoconference-equipment.md) — `p-vc-codecs` · localizador: `Códecs`
+- [WebRTC](../../src/content/docs/fuentes/tecnologia/rfc-8825.md) — `p-vc-webrtc` · localizador: `WebRTC`
+- [Seguridad de videoconferencias](../../src/content/docs/fuentes/tecnologia/rfc-8825.md) — `p-vc-security` · localizador: `Seguridad de videoconferencias`
+- [REÚNETE (AGE)](../../src/content/docs/fuentes/tecnologia/reunete.md) — `p-vc-reunete` · localizador: `ref-p-vc-reunete-contraste` · **reparación registrada**
+
+## P2
+
+- [Contenedores: Docker, containerd y Podman](../../src/content/docs/fuentes/tecnologia/docker-engine.md) — `kb-docker-lifecycle` · localizador: `ref-kb-docker-lifecycle-contraste` · **reparación registrada**
+- [Active Directory Domain Services](../../src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md) — `kb-ad-ds` · localizador: `ref-kb-ad-ds-examen` · **reparación registrada**
+- [Copias de seguridad: regla 3-2-1](../../src/content/docs/fuentes/tecnologia/cisa-backup.md) — `kb-backup-321` · localizador: `ref-kb-backup-321-contraste` · **reparación registrada**
+- [kb-mail-ports](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-ports` · localizador: `Puertos`
+- [kb-linux-tcp-diagnostics](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tcp-diagnostics` · localizador: `ref-kb-linux-tcp-diagnostics-contraste` · **reparación registrada**
+- [Kubernetes: plano de control](../../src/content/docs/fuentes/tecnologia/kubernetes-architecture.md) — `kb-kubernetes-control-plane` · localizador: `ref-kb-kubernetes-service-protocols` · **reparación registrada**
+- [Correo: IMAP frente a POP3](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-imap-pop` · localizador: `IMAP y POP3`
+- [Ingeniería social](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-social-engineering` · localizador: `ref-kb-social-engineering-contraste` · **reparación registrada**
+- [kb-apache-virtualhost](../../src/content/docs/fuentes/tecnologia/apache-virtualhost.md) — `kb-apache-virtualhost` · localizador: `Virtual hosts`
+- [kb-apt](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-apt` · localizador: `ref-kb-apt-contraste` · **reparación registrada**
+- [kb-checkmk](../../src/content/docs/fuentes/tecnologia/checkmk.md) — `kb-checkmk` · localizador: `Monitorización`
+- [kb-hash-integrity](../../src/content/docs/fuentes/tecnologia/nist-fips180.md) — `kb-hash-integrity` · localizador: `Integridad mediante hash`
+- [kb-iisreset](../../src/content/docs/fuentes/tecnologia/microsoft-iisreset.md) — `kb-iisreset` · localizador: `IISReset`
+- [kb-linux-audit](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-audit` · localizador: `auditd(8)`
+- [kb-linux-fsck](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-fsck` · localizador: `ref-kb-linux-fsck-contraste` · **reparación registrada**
+- [kb-linux-tar](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tar` · localizador: `tar(1)`
+- [kb-linux-uname](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-uname` · localizador: `uname(1)`
+- [kb-mdm-enrollment](../../src/content/docs/fuentes/tecnologia/microsoft-mdm.md) — `kb-mdm-enrollment` · localizador: `Inscripción MDM`
+- [kb-powershell-copy](../../src/content/docs/fuentes/tecnologia/microsoft-copy-item.md) — `kb-powershell-copy` · localizador: `Copy-Item`
+- [kb-systemd-services](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-systemd-services` · localizador: `systemctl(1)`
+- [kb-tcpdump](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-tcpdump` · localizador: `tcpdump(8)`
+- [kb-thin-provisioning](../../src/content/docs/fuentes/tecnologia/linux-raid.md) — `kb-thin-provisioning` · localizador: `Thin provisioning`
+- [kb-windows-local-users](../../src/content/docs/fuentes/tecnologia/microsoft-local-users.md) — `kb-windows-local-users` · localizador: `ref-kb-windows-local-users-contraste` · **reparación registrada**
+- [Kubernetes: recursos y manifiestos](../../src/content/docs/fuentes/tecnologia/kubernetes-architecture.md) — `kb-kubernetes-objects` · localizador: `ref-kb-kubernetes-objects-contraste` · **reparación registrada**
+- [Copias completas, diferenciales e incrementales](../../src/content/docs/fuentes/tecnologia/cisa-backup.md) — `kb-backup-differential` · localizador: `Copia diferencial`
+- [CPD y norma TIA-942](../../src/content/docs/fuentes/tecnologia/tia-942.md) — `kb-cpd-tia942` · localizador: `ref-kb-cpd-tia942-contraste` · **reparación registrada**
+- [ECDSA](../../src/content/docs/fuentes/tecnologia/nist-fips186.md) — `kb-ecdsa` · localizador: `ECDSA`
+- [Honeypot](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-honeypot` · localizador: `Honeypot`
+- [Hipervisores tipo 1 y tipo 2](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-hypervisor-types` · localizador: `Tipos de hipervisor`
+- [Linux: cron y crontab](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-cron` · localizador: `crontab(5)`
+- [Linux: tail](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tail` · localizador: `tail(1)`
+- [Protocolos de correo](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-protocols` · localizador: `Protocolos de correo`
+- [Fortaleza de contraseñas](../../src/content/docs/fuentes/tecnologia/nist-sp800-63b.md) — `kb-password-strength` · localizador: `ref-kb-password-strength-contraste` · **reparación registrada**
+- [Firma CAdES](../../src/content/docs/fuentes/tecnologia/etsi-cades.md) — `kb-signature-cades` · localizador: `CAdES`
+- [Firma PAdES, XAdES y modalidades](../../src/content/docs/fuentes/tecnologia/etsi-pades.md) — `kb-signature-pades` · localizador: `ref-kb-signature-pades-contraste` · **reparación registrada**
+- [SNMP y MIB](../../src/content/docs/fuentes/tecnologia/rfc-3411.md) — `kb-snmp` · localizador: `ref-kb-snmp-examen` · **reparación registrada**
+- [Almacenamiento DAS, NAS y SAN](../../src/content/docs/fuentes/tecnologia/snia-storage.md) — `kb-storage-san-nas` · localizador: `SAN y NAS`
+- [Virtualización de máquinas](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-virtualization` · localizador: `Virtualización`
+- [Vulnerabilidades: CVE, NVD y CVSS](../../src/content/docs/fuentes/tecnologia/nist-nvd.md) — `kb-vulnerability-nvd` · localizador: `NVD y CVE`
+- [Windows: System File Checker](../../src/content/docs/fuentes/tecnologia/microsoft-sfc.md) — `kb-windows-sfc` · localizador: `System File Checker`
+- [Computación en la nube: características](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-characteristics` · localizador: `Essential Characteristics`
+- [Modelos IaaS, PaaS y SaaS](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-service` · localizador: `ref-p-cloud-service`
+- [Nube pública, privada e híbrida](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-deployment` · localizador: `ref-p-cloud-deployment`
+- [Guías CCN-STIC serie 800 y ENS](../../src/content/docs/fuentes/tecnologia/ccn-stic-serie-800.md) — `p-ccn-series800` · localizador: `ref-p-ccn-series800-contraste` · **reparación registrada**
+- [Vigencia y consulta de guías CCN](../../src/content/docs/fuentes/tecnologia/ccn-stic-serie-800.md) — `p-ccn-updates` · localizador: `ref-p-ccn-updates`
+
+## P3
+
+- [SQL: grupos de sentencias](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-command-types` · localizador: `ref-kb-sql-command-types-contraste` · **reparación registrada**
+- [kb-mysql-accounts](../../src/content/docs/fuentes/tecnologia/mysql-accounts.md) — `kb-mysql-accounts` · localizador: `ref-kb-mysql-accounts-contraste` · **reparación registrada**
+- [Núcleo del sistema operativo](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-os-kernel` · localizador: `Núcleo`
+- [Niveles RAID](../../src/content/docs/fuentes/tecnologia/linux-raid.md) — `kb-raid-levels` · localizador: `ref-kb-raid-levels-contraste` · **reparación registrada**
+- [Transacciones y ACID](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-transactions` · localizador: `ref-kb-sql-transactions-contraste` · **reparación registrada**
+- [SQL: disparadores (triggers)](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-trigger` · localizador: `ref-kb-sql-trigger-contraste` · **reparación registrada**
+- [SSD: almacenamiento no volátil](../../src/content/docs/fuentes/tecnologia/snia-ssd.md) — `kb-ssd` · localizador: `ref-kb-ssd`
+- [Bases de datos NoSQL](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-nosql-types` · localizador: `ref-kb-nosql-types-contraste` · **reparación registrada**
+- [Tipos abstractos de datos (TAD)](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-abstract-data-type` · localizador: `ref-kb-abstract-data-type-contraste` · **reparación registrada**
+- [Android: núcleo Linux](../../src/content/docs/fuentes/tecnologia/android-architecture.md) — `kb-android-kernel` · localizador: `ref-kb-android-kernel`
+- [Android NDK](../../src/content/docs/fuentes/tecnologia/android-ndk.md) — `kb-android-ndk` · localizador: `ref-kb-android-ndk`
+- [Arrays / vectores](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-arrays` · localizador: `Arrays`
+- [Arquitecturas CISC y RISC](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cisc` · localizador: `ref-kb-cisc-contraste` · **reparación registrada**
+- [CPU y ALU](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cpu-alu` · localizador: `ALU`
+- [Jerarquía de memoria y caché](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cpu-cache` · localizador: `ref-kb-cpu-cache-contraste` · **reparación registrada**
+- [CSV (RFC 4180)](../../src/content/docs/fuentes/tecnologia/rfc-4180.md) — `kb-csv` · localizador: `ref-kb-csv`
+- [Anomalías de concurrencia](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-db-anomalies` · localizador: `ref-kb-db-anomalies-contraste` · **reparación registrada**
+- [Dijkstra y grafos](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-dijkstra` · localizador: `Dijkstra`
+- [Sistemas de archivos e interoperabilidad](../../src/content/docs/fuentes/tecnologia/microsoft-file-systems.md) — `kb-filesystem-interoperability` · localizador: `ref-kb-filesystem-interoperability`
+- [Taxonomía de Flynn](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-flynn` · localizador: `Taxonomía de Flynn`
+- [HDMI y ancho de banda](../../src/content/docs/fuentes/tecnologia/hdmi-specification.md) — `kb-hdmi-bandwidth` · localizador: `ref-kb-hdmi-bandwidth`
+- [Numeración hexadecimal](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-hexadecimal` · localizador: `ref-kb-hexadecimal`
+- [iOS: sandboxing](../../src/content/docs/fuentes/tecnologia/apple-platform-security.md) — `kb-ios-sandbox` · localizador: `ref-kb-ios-sandbox`
+- [IPP: impresión en red](../../src/content/docs/fuentes/tecnologia/rfc-8011.md) — `kb-ipp` · localizador: `ref-kb-ipp`
+- [JSON: tipos y sintaxis](../../src/content/docs/fuentes/tecnologia/rfc-8259.md) — `kb-json-types` · localizador: `ref-kb-json-types`
+- [Dimensión outrigger (Kimball)](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `kb-kimball-outrigger` · localizador: `ref-kb-kimball-outrigger`
+- [SGBD orientados a objetos](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-object-db-types` · localizador: `ref-kb-object-db-types-contraste` · **reparación registrada**
+- [Identidad de objetos (OID)](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-object-identity` · localizador: `ref-kb-object-identity-contraste` · **reparación registrada**
+- [OQL](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-oql` · localizador: `OQL`
+- [Procesos e hilos](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-os-threads` · localizador: `ref-kb-os-threads`
+- [Familias PDF](../../src/content/docs/fuentes/tecnologia/pdf-association-standards.md) — `kb-pdf-standards` · localizador: `ref-kb-pdf-standards`
+- [Colas FIFO](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-queue` · localizador: `ref-kb-queue-contraste` · **reparación registrada**
+- [Árbol rojinegro](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-red-black-tree` · localizador: `ref-kb-red-black-tree-contraste` · **reparación registrada**
+- [SATA](../../src/content/docs/fuentes/tecnologia/sata-io.md) — `kb-sata` · localizador: `ref-kb-sata`
+- [SQL Server Machine Learning Services](../../src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md) — `kb-sql-server-ml` · localizador: `Machine Learning Services`
+- [Bus del sistema](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-system-bus` · localizador: `ref-kb-system-bus`
+- [Árbol 2-3-4](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-tree-234` · localizador: `ref-kb-tree-234-contraste` · **reparación registrada**
+- [UNIX/Linux: init, UID y GID](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-unix-init` · localizador: `ref-kb-unix-init`
+- [USB: versiones y conectores](../../src/content/docs/fuentes/tecnologia/usb-if.md) — `kb-usb` · localizador: `ref-kb-usb`
+- [IA, aprendizaje automático y profundo](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-paradigms` · localizador: `ref-p-ml-paradigms`
+- [Tareas de aprendizaje automático](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-tasks` · localizador: `ref-p-ml-tasks`
+- [Entrenamiento, validación y prueba](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-splits` · localizador: `ref-p-ml-splits`
+- [Generalización y sobreajuste](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-generalization` · localizador: `ref-p-ml-generalization`
+- [Métricas de aprendizaje](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-metrics` · localizador: `ref-p-ml-metrics`
+- [Entrenamiento, inferencia y redes neuronales](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-training` · localizador: `ref-p-ml-training`
+- [IA generativa](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-genai` · localizador: `ref-p-genai`
+- [Transformers y atención](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-transformer` · localizador: `ref-p-transformer`
+- [Grandes modelos de lenguaje (LLM)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-llm` · localizador: `ref-p-llm`
+- [Tokenización y ventana de contexto](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-tokens` · localizador: `ref-p-tokens`
+- [Embeddings](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-embeddings` · localizador: `ref-p-embeddings`
+- [RAG: generación aumentada por recuperación](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-rag` · localizador: `ref-p-rag`
+- [Ajuste fino (fine-tuning)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-finetuning` · localizador: `ref-p-finetuning`
+- [Diseño de instrucciones (prompts)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-prompts` · localizador: `ref-p-prompts`
+- [Agentes de IA](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-agents` · localizador: `ref-p-agents`
+- [IA y Esquema Nacional de Seguridad](../../src/content/docs/fuentes/tecnologia/ccn-ia-ens.md) — `p-ai-ens` · localizador: `ref-p-ai-ens`
+- [Riesgos de IA](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-risk` · localizador: `ref-p-ai-risk`
+- [Alucinaciones y verificación](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-hallucination` · localizador: `ref-p-ai-hallucination`
+- [Inyección de instrucciones y seguridad](../../src/content/docs/fuentes/tecnologia/owasp-genai.md) — `p-ai-injection` · localizador: `ref-p-ai-injection`
+- [Autonomía excesiva y acciones](../../src/content/docs/fuentes/tecnologia/owasp-genai.md) — `p-ai-agency` · localizador: `ref-p-ai-agency`
+- [Supervisión humana de IA](../../src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md) — `p-ai-oversight` · localizador: `ref-p-ai-oversight`
+- [IA y protección de datos](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-privacy` · localizador: `ref-p-ai-privacy`
+- [Inteligencia de negocio (BI)](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-bi` · localizador: `ref-p-bi`
+- [OLTP frente a OLAP](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-oltp-olap` · localizador: `ref-p-oltp-olap`
+- [MOLAP, ROLAP y HOLAP](../../src/content/docs/fuentes/tecnologia/microsoft-olap-storage.md) — `p-olap-storage` · localizador: `ref-p-olap-storage`
+- [ETL y ELT](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-etl-elt` · localizador: `ref-p-etl-elt`
+- [Data warehouse](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-data-warehouse` · localizador: `ref-p-data-warehouse`
+- [Data mart, data lake y lakehouse](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-data-mart-lake` · localizador: `ref-p-data-mart-lake`
+- [Modelado dimensional](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-dimensional` · localizador: `ref-p-dimensional`
+- [Esquema estrella y copo de nieve](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-star-snowflake` · localizador: `ref-p-star-snowflake`
+- [Cubos y operaciones OLAP](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-olap-cube` · localizador: `ref-p-olap-cube`
+- [KPI y cuadros de mando](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-kpi-dashboard` · localizador: `ref-p-kpi-dashboard`
+
+## P4
+
+- [kb-ccn-ada](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-ada` · localizador: `ref-kb-ccn-ada-contraste` · **reparación registrada**
+- [Defensor del Pueblo (CE, art. 54)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx) — `kb-ce-art54`
+- [Diputaciones Permanentes (CE, art. 78)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx) — `kb-ce-art78`
+- [CCN: ELENA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-elena` · localizador: `ref-kb-ccn-elena`
+- [CCN: EMMA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-emma` · localizador: `ref-kb-ccn-emma`
+- [CCN: LUCIA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-lucia` · localizador: `ref-kb-ccn-lucia`
+- [Tribunal Constitucional (CE, art. 159)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx) — `kb-ce-art159`
+- [Cortes Generales (CE, art. 66)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx) — `kb-ce-art66`
+- [Congreso y circunscripción (CE, art. 68)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx) — `kb-ce-art68`
+- [Prerrogativas parlamentarias (CE, art. 71)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx) — `kb-ce-art71`
+- [Peticiones a las Cámaras (CE, art. 77)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx) — `kb-ce-art77`
+- [ENI: normas técnicas (RD 4/2010, DA 1.ª)](../../src/content/docs/fuentes/legislacion/rd-4-2010.md) — `kb-eni-da1` · localizador: `ref-kb-eni-da1`
+- [ENS: responsable del sistema (RD 311/2022, art. 13)](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-art13` · localizador: `ref-kb-ens-art13`
+- [ENS: compromiso de la seguridad](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-compromiso` · localizador: `ref-kb-ens-compromiso` · **reparación registrada**
+- [ENS: criptografía y dimensiones](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-criptografia` · localizador: `ref-kb-ens-criptografia`
+- [Identificación y firma (Ley 39/2015, art. 11)](../../src/content/docs/fuentes/legislacion/ley-39-2015.md) — `kb-ley39-2015-art11` · localizador: `ref-kb-ley39-2015-art11`
+- [Notificación infructuosa (Ley 39/2015, art. 44)](../../src/content/docs/fuentes/legislacion/ley-39-2015.md) — `kb-ley39-2015-art44` · localizador: `ref-kb-ley39-2015-art44`
+- [Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)](../../src/content/docs/fuentes/legislacion/lo-3-1981.md) — `kb-lo3-1981-art3` · localizador: `ref-kb-lo3-1981-art3`
+- [NTI de protocolos de intermediación de datos](../../src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md) — `kb-nti-intermediacion` · localizador: `ref-kb-nti-intermediacion`
+- [Reglamento europeo de IA y adaptación española](../../src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md) — `p-ai-act` · localizador: `ref-p-ai-act-contraste` · **reparación registrada** · pendiente de contraste
+- [Metodologías de desarrollo clásicas y ágiles](../../src/content/docs/fuentes/tecnologia/scrum-guide.md) — `p-dev-methods` · localizador: `ref-p-dev-methods`
+- [Scrum](../../src/content/docs/fuentes/tecnologia/scrum-guide.md) — `p-scrum` · localizador: `ref-p-scrum`
+- [CI, entrega y despliegue continuos](../../src/content/docs/fuentes/tecnologia/github-actions.md) — `p-ci` · localizador: `ref-p-ci`
+
+## P5
+
+- [Autenticación multifactor (MFA)](../../src/content/docs/fuentes/tecnologia/nist-sp800-63b.md) — `kb-mfa` · localizador: `ref-kb-mfa-contraste` · **reparación registrada**
+- [kb-security-dimensions](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-security-dimensions` · localizador: `ref-kb-security-dimensions`
+- [.NET y CLR](../../src/content/docs/fuentes/tecnologia/microsoft-dotnet.md) — `kb-dotnet-runtime` · localizador: `ref-kb-dotnet-runtime`
+- [UML y diagramas de interacción](../../src/content/docs/fuentes/tecnologia/omg-uml.md) — `kb-uml` · localizador: `ref-kb-uml-contraste` · **reparación registrada**
+- [Control de versiones y herramientas de pruebas](../../src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md) — `kb-version-control-tools` · localizador: `ref-kb-version-control-tools`
+- [WCAG: accesibilidad web](../../src/content/docs/fuentes/tecnologia/w3c-wcag.md) — `kb-wcag` · localizador: `ref-kb-wcag-contraste` · **reparación registrada**

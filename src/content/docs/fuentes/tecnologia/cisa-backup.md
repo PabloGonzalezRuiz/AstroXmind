@@ -26,3 +26,9 @@ Copia cambios desde la última copia completa; restauración con la completa y l
 Copia cambios desde la última copia pertinente; restauración convencional con la completa y la cadena de incrementales.
 
 Localizador editorial; referencia complementaria candidata: https://www.ibm.com/think/topics/backup-and-recovery.
+
+<h2 id="ref-kb-backup-321-contraste">Snapshot frente a copia de seguridad</h2>
+
+Snapshot: representación del estado de datos o volúmenes en un instante, a menudo con cambios diferenciales o copy-on-write; puede depender del almacenamiento original. Backup: copia individualizable destinada a recuperación ante pérdida y debe conservarse de forma independiente y probarse. Un snapshot sin copia independiente no sustituye la estrategia 3-2-1; no todos los snapshots son réplicas completas.
+
+Fuentes: [Referencia 1](https://www.cisa.gov/news-events/news/options-backing-your-data) · [Referencia 2](https://cloud.ibm.com/docs/vpc?topic=vpc-fs-snapshots-faqs).

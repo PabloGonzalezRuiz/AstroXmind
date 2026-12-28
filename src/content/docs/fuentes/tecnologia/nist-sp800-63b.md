@@ -31,3 +31,15 @@ La longitud y evitar valores comprometidos son esenciales. SP 800-63B-4 exige m�
   - Huella + iris no son dos factores distintos
 
 [Referencia 1](https://pages.nist.gov/800-63-4/sp800-63b.html) · Conocimiento histórico; relación con exámenes candidata.
+
+<h2 id="ref-kb-password-strength-contraste">Frases de contraseña y recomendaciones históricas</h2>
+
+La CPS de 2026, teoría, pregunta 69, seleccionó construir frases cortas sin sentido como recomendación CCN-CERT. El principio es evitar datos personales o secuencias previsibles y emplear contraseñas suficientemente largas/únicas; no equivale a fijar un mínimo universal de siete caracteres. Diferenciar la letra histórica y el criterio de longitud del NIST SP 800-63B-4.
+
+Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional-de-seguridad/534-ccn-stic-821-normas-de-seguridad-en-el-ens-anexo-v/file.html) · [Referencia 2](https://pages.nist.gov/800-63-4/sp800-63b.html).
+
+<h2 id="ref-kb-mfa-contraste">MFA: factores y autenticación por SMS</h2>
+
+La combinación de contraseña (conocimiento) con código recibido en dispositivo bajo control (posesión) puede ser doble factor. Dos modalidades biométricas pertenecen ambas a inherencia y no constituyen dos factores diferentes. NIST restringe la autenticación fuera de banda mediante red telefónica (incluido SMS) por riesgos de SIM swap y otros; debe distinguirse el concepto examinado de la recomendación de seguridad real.
+
+Fuentes: [Referencia 1](https://pages.nist.gov/800-63-4/sp800-63b.html).

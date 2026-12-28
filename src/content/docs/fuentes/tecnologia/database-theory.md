@@ -28,3 +28,31 @@ OID distingue objetos independientemente de sus valores; dos objetos con estado 
 ## OQL
 
 Object Query Language: lenguaje declarativo de consulta de objetos asociado a ODMG; admite navegación por propiedades y colecciones.
+
+<h2 id="ref-kb-nosql-types-contraste">Bases de datos NoSQL y Cypher</h2>
+
+Neo4j es una base de datos de grafos de propiedades; utiliza Cypher, lenguaje declarativo de consulta de patrones de nodos y relaciones. Diferenciar el modelo de grafos de documentos, clave-valor y familias de columnas.
+
+Fuentes: [Referencia 1](https://neo4j.com/docs/cypher-manual/current/introduction/).
+
+<h2 id="ref-kb-db-anomalies-contraste">Anomalías de concurrencia y normalización</h2>
+
+No confundir anomalías de modificación del diseño relacional con fenómenos de lectura por concurrencia:
+- Lectura sucia: datos de una transacción aún no confirmada.
+- Lectura no repetible: releer la misma fila produce datos distintos por cambios confirmados de otra transacción.
+- Lectura fantasma: repetir una consulta por criterio devuelve un conjunto de filas diferente.
+- “Lecturas hundidas” no es uno de estos fenómenos (alternativa no correcta del examen). Véase [aislamiento](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+Fuentes: [Referencia 1](https://www.postgresql.org/docs/current/transaction-iso.html).
+
+<h2 id="ref-kb-object-db-types-contraste">Requisitos de bases de datos orientadas a objetos</h2>
+
+En el manifiesto OODBMS de Atkinson et al. (1989), requisitos obligatorios incluyen objetos complejos, identidad, encapsulación, tipos o clases, herencia, extensibilidad, persistencia, consultas, concurrencia y recuperación. Los tipos no deben ser un conjunto fijo; la extensibilidad es esencial. Una identidad de objeto es independiente de valores de atributos.
+
+Fuentes: [Referencia 1](https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/Manifesto.html).
+
+<h2 id="ref-kb-object-identity-contraste">Identidad de objeto (OID) generada por el sistema</h2>
+
+El OID identifica un objeto aunque cambien sus atributos o coincidan sus valores con los de otro; es generado/gestionado por el sistema y no deriva necesariamente del estado del objeto ni de una variable del programa. La exposición del identificador depende de la implementación.
+
+Fuentes: [Referencia 1](https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/Manifesto.html).

@@ -12,3 +12,9 @@ slug: fuentes/tecnologia/microsoft-local-users
 ## Usuarios locales
 
 Get-LocalUser consulta cuentas locales; New-LocalUser crea; Add-LocalGroupMember añade miembros a grupos locales. No equivale a administrar cuentas de dominio.
+
+<h2 id="ref-kb-windows-local-users-contraste">Consulta de cuenta local mediante net user</h2>
+
+En Windows 10/11, `net user Infocentro` muestra detalles de la cuenta local indicada. `net user` sin nombre lista cuentas; `/domain` opera sobre el dominio. PowerShell también ofrece `Get-LocalUser`, pero la respuesta histórica concreta es `net user Infocentro`.
+
+Fuentes: [Referencia 1](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/net-user).

@@ -26,3 +26,9 @@ Pod: unidad de ejecución; Deployment: gestión declarativa de réplicas y actua
 - **Relación histórica:** la pregunta de protocolos del supuesto II de 2024 no trata del plano de control. Su destino preciso es esta sección de objetos; la relación anterior se conserva en auditoría. La pregunta de 2026 sobre asignar un Pod a un nodo pertenece a Control plane: kube-scheduler decide la asignación según recursos y restricciones, etcd almacena estado, kube-apiserver da acceso a la API, kube-controller-manager ejecuta controladores.
 
 [Kubernetes — Protocols for Services](https://kubernetes.io/docs/reference/networking/service-protocols/) · [Arquitectura de clúster](https://kubernetes.io/docs/concepts/architecture/).
+
+<h2 id="ref-kb-kubernetes-objects-contraste">Recursos básicos Kubernetes e identidad</h2>
+
+Pod (unidad de ejecución), Service (acceso a cargas), Volume (almacenamiento asociado a un Pod) y Namespace (ámbito lógico) son los conceptos del ítem histórico que los denomina objetos básicos. Un volumen puede ser un campo del Pod; PersistentVolume es un objeto API independiente. En manifiestos, `apiVersion`, `kind`, `metadata` y normalmente `spec` describen el recurso; metadata incluye name, namespace cuando procede y UID asignado por el sistema. Los nombres se contextualizan por recurso y namespace.
+
+Fuentes: [Referencia 1](https://kubernetes.io/docs/concepts/overview/working-with-objects/) · [Referencia 2](https://kubernetes.io/docs/concepts/storage/volumes/).

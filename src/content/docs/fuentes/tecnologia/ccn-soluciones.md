@@ -37,3 +37,15 @@ slug: fuentes/tecnologia/ccn-soluciones
 - Confirmar denominación y función en el catálogo vigente.
 
 [Referencia 1](https://www.ccn-cert.cni.es/es/pdf/guias/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/988-ccn-stic-817-gestion-de-ciberincidentes/file.html) | [Referencia 2](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) · Conocimiento histórico; relación con exámenes candidata.
+
+<h2 id="ref-kb-apt-contraste">APT: amenazas avanzadas persistentes (CCN)</h2>
+
+No confundir con el homónimo `apt` de Debian, que administra paquetes. En CCN-STIC 401, apartado 2.47, APT (Advanced Persistent Threat) se refiere a campañas de intrusión selectivas y sostenidas de espionaje o sabotaje, patrocinadas o dirigidas por Estados u organizaciones adversarias con fines que exceden el beneficio delictivo inmediato. La persistencia y el nivel de recursos permiten operaciones prolongadas. CLAUDIA se menciona en el supuesto II de 2024 como solución de detección de malware complejo. El destino histórico a la utilidad Linux queda conservado únicamente como antecedente de la clasificación errónea.
+
+Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/publico/seriesCCN-STIC/series/400-Guias_Generales/401-glosario_abreviaturas/topics/47.html).
+
+<h2 id="ref-kb-ccn-ada-contraste">ADA: plataforma CCN de análisis de malware</h2>
+
+La ficha oficial identifica ADA como plataforma de análisis avanzado de muestras de malware. Integra análisis dinámico en sandbox mediante MARTA y análisis estático mediante MARÍA; reúne informes y resultados en una interfaz. No confundir con ELENA (formación), EMMA (control de red) o LUCIA (incidentes).
+
+Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.html) · [Referencia 2](https://www.ccn-cert.cni.es/en/documentos-publicos/5696-datasheet-ada/file.html).
