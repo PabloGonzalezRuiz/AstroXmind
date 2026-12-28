@@ -149,3 +149,24 @@ Continuar las tandas de distractores sin ampliar su alcance ni ralentizarlas por
 ### TAI-KB-QUESTION-GENERATOR — fase futura
 
 Objetivo explícito: aprender y reproducir las técnicas de elaboración de preguntas del tribunal, incluidos enunciados, distractores, selección de fuentes, granularidad y dificultad. Tras completar las convocatorias y la investigación retrospectiva de fuentes, diseñar un generador de preguntas nuevas fundamentadas en fuentes verificadas, con respuesta y justificación, etiquetadas inequívocamente como sintéticas. Evaluar con exámenes históricos reservados, evitando contaminación y duplicación literal. Durante las tandas actuales registrar únicamente indicios oportunistas; no alterar prioridades ni iniciar implementación.
+
+
+## CHAIN-01-LITE — fuentes canónicas incrementales (2026-12-28)
+Estado: diseño y auditoría documental parcial; no integración ni publicación. Prioridad: incorporar conocimiento real antes de ampliar recorridos. Programa BOE-A-2026-24839, anexo V. El catálogo recuperado registra 832 claves (786 históricas, 46 prospectivas), no unidades certificadas. El manifiesto wiki-estrategico-01-audit.json registra 193 candidatos activos, 7 identidades documentales y 186 pendientes; no equivalen a 186 ausencias. Cuatro excluidas. Se han leído directamente los siete documentos constitucionales de la rama base; evidencia de blobs:
+- kb-ce-art54: src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx (041da8859610237bbb248c1a9a87b3ec4eef50a2)
+- kb-ce-art78: src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx (60f81c6618f629049e917e0867edf9ebbb38a447)
+- kb-ce-art159: src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx (fb2697a7e22756826372942508204eff0bdee0cf)
+- kb-ce-art66: src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx (8634b2e8adcb76b12db02d6c1ec47391143633e1)
+- kb-ce-art68: src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx (49760e5b467ebc8a00d1ad3319d1180c074e6a12)
+- kb-ce-art71: src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx (74e9e1b24f228f2d6e8e5e8b52da78243312d4d8)
+- kb-ce-art77: src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx (c13b413955e261f0bf61b1d5c177a2d95f81bcfa)
+
+### Contrato editorial (sin nuevo motor)
+- Fuente canónica independiente de convocatoria: ley/edición, libro/edición, estándar/version o documentación técnica/version; conservar jerarquía original comprobada, procedencia y localizador. Si no se conoce, mantener candidato pendiente; no inventar capítulos ni atribuciones.
+- Incorporar únicamente el fragmento necesario y sus ancestros; marcar alcance parcial en inventario editorial, sin fingir completitud ni rellenar huecos con texto inventado. No crear nodos vacíos masivamente. Distinguir literal de explicación editorial; respetar derechos de reproducción.
+- Buscar primero identidad existente y equivalencia semántica. Reutilizar si completo, enriquecer si parcial, crear con mecanismo vigente solo si ausencia demostrada. Conservar IDs, URL, anclas, originales e historial. No duplicar fuentes por año ni recorrido.
+- Registrar por clave: fuente/versión, localizador, ID/ancla real, evidencia, estado completo/parcial/ausente/no comprobado, vigencia, UID/modelo/opción y estado de respuesta. Distractores falsos: explicación en opción, no afirmación canónica. Cobertura de examen y completitud de fuente son métricas independientes; denominador documental desconocido se marca desconocido.
+- Ampliación posterior: reconciliar por identidad y localizador, conservar nodos existentes y añadir hermanos/descendientes; verificar referencias, idempotencia y ausencia de duplicados antes de publicar.
+
+### Siguiente CHAIN-02-LITE
+Inventariar físicamente fuentes de ambos repositorios y cotejar las 832 claves, empezando por las 193 estratégicas; verificar texto y anclas de los siete artículos y resolver por tandas las técnicas (p. ej. IPv4, RAID). No declarar ausencia por falta de ID. Preparar manifiesto editorial de operaciones reutilizar/enriquecer/crear/pendiente; piloto aislado posterior, sin producción, Codex, API de pago ni motores nuevos. Auditoría global de AstroXmind-Datos y cotejo semántico exhaustivo todavía pendientes.
