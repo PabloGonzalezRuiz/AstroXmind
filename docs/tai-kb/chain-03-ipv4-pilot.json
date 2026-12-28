@@ -1,7 +1,7 @@
 {
   "status": "five-source-reconciled-not-certified",
   "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
-  "document": "src/content/docs/fuentes/tecnologia/ipv4-piloto.md",
+  "document": "docs/tai-kb/archive/ipv4-piloto.md",
   "sourceArchitecture": "Five partial source skeletons; document IDs assigned, anchor candidates unrendered; legacy pilot retained",
   "rows": [
     {
@@ -525,6 +525,14 @@
       "Original question texts and official answers not compared",
       "iproute2 revision unpinned"
     ],
-    "next": "Archive legacy pilot outside content tree; inspect workflow triggers and open isolated draft PR for CI only if safe; no merge."
+    "next": "Draft PR CI; no merge"
+  },
+  "archive": {
+    "originalPath": "src/content/docs/fuentes/tecnologia/ipv4-piloto.md",
+    "path": "docs/tai-kb/archive/ipv4-piloto.md",
+    "originalBlob": "234b207f9bea2ba77a5ae79cf39965f5de7e92f3",
+    "archiveCommit": "8e4645440edd25ab35de56755f928dd5bc2e0c10",
+    "removalCommit": "6885066bee41886ec2294aaab57d6e77cb6bc952",
+    "verifiedExact": true
   }
 }
