@@ -46,3 +46,7 @@ Cambio de motor, catálogo de copias y reconstrucción legislativa quedan pendie
 [Contrato de intercambio documental](44-tree-table-roundtrip.md#xmind-universal-01--intercambio-documental-21-12-2026): ramas anidadas, puntos de entrada por tabla, documentos con varias tablas y actualización atómica de tablas existentes. Mantener el índice como control de identidad y el BOE inalterado. Validación automática y aceptación física separadas.
 
 **Siguiente: XMIND-RAMA-CREACION-01.** Diseñar la edición del árbol de navegación desde XMind, creación de nuevos documentos/hojas e inserción ordenada entre hermanos. Probar primero en datos sintéticos, con reserva de IDs, vista previa y commit atómico; no inventar artículos legales ni eliminar documentos implícitamente.
+
+## DOC-IMPORT-CONVERGENCE-01 · Requisito diferido (28-12-2026)
+
+Al retomar DOC-IMPORT-LAB, convergencia total entre árbol de importación y árbol lateral de la wiki: compartir modelo de nodos, identidad, edición y mecanismos de procesamiento. Tras importar, permitir desde la wiki seleccionar fragmentos, artículos o ramas, cambiar estructura semántica, prompt/perfil y representación, reprocesar y ajustar manualmente. Conservar fuente original, IDs, trazabilidad e historial; revisar cambios antes de persistir y reutilizar mecanismos existentes. No crear dos editores independientes ni iniciar implementación antes de cerrar las prioridades de Enero Lite.
