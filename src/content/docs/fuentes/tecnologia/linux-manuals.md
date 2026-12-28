@@ -24,3 +24,7 @@ Comprueba y, según opciones y sistema de archivos, repara sistemas de archivos.
 ## uname(1)
 
 -a muestra información general, -r versión de lanzamiento del núcleo, -s nombre del núcleo, -m arquitectura.
+
+## crontab(5)
+
+Programación periódica: minuto, hora, día del mes, mes y día de la semana, seguidos del comando. En crontab del sistema puede existir un campo de usuario adicional. `crontab -e` edita la tabla del usuario. Referencia candidata: https://man7.org/linux/man-pages/man5/crontab.5.html.
