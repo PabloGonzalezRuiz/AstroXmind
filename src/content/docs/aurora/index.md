@@ -10,4 +10,5 @@ Aquí encontrarás todos los documentos de estudio de Aurora.
 
 - [Apuntes República y Guerra Civil](./republica-y-guerra-civil/)
 - [Apuntes Lengua](./apuntes-lengua/)
+- [Apuntes Biología](./apuntes-biologia/)
 - [Preguntas online](./preguntas-online/)
