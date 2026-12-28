@@ -477,6 +477,11 @@
     "Fuentes.RFCEditor.Process",
     "Fuentes.IEEE8023",
     "Fuentes.IEEE80211",
-    "Fuentes.Network.Topology"
+    "Fuentes.Network.Topology",
+    "Fuentes.CISA.Backup",
+    "Fuentes.Linux.Kernel",
+    "Fuentes.Linux.Raid",
+    "Fuentes.Linux.Manuals",
+    "Fuentes.Microsoft.CopyItem"
   ]
 }
