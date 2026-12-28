@@ -16,3 +16,11 @@ Los nodos comparten un medio troncal; una avería del troncal puede afectar a to
 ## Anillo
 
 Cada nodo se conecta con dos vecinos formando un circuito; la tolerancia a fallos depende de la implementación.
+
+## Estrella
+
+Cada equipo se conecta a un dispositivo central; un fallo de enlace afecta normalmente a un equipo, mientras que el fallo del centro puede afectar a toda la red.
+
+## Terminación de bus
+
+En un bus coaxial clásico se colocan terminadores de impedancia adecuada en ambos extremos para evitar reflexiones de señal. No se aplica como regla general a Ethernet conmutada de par trenzado.
