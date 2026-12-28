@@ -471,6 +471,9 @@
     "Fuentes.RFC3581",
     "Fuentes.OpenSSH.Scp",
     "Fuentes.OpenSSH.Sftp",
-    "Fuentes.Squid.Config"
+    "Fuentes.Squid.Config",
+    "Fuentes.RFC8952",
+    "Fuentes.NIST.CSRC.Glossary",
+    "Fuentes.RFCEditor.Process"
   ]
 }
