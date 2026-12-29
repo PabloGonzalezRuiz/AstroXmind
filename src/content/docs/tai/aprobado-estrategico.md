@@ -351,3 +351,4 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Versiones UML · ✅ 2023 supuesto I P7](doc:Fuentes.OMG.UML#ref-uml-2023-si7)
 - [Diagramas de componentes · ✅ 2023 supuesto I P8](doc:Fuentes.OMG.UML#ref-uml-2023-si8)
 - [Aplicaciones .NET MAUI · ✅ 2023 supuesto I P9](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9)
+- [JDBC: JNDI y DataSource · ✅ 2023 supuesto I P11](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11)
