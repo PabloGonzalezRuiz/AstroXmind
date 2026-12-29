@@ -203,7 +203,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [ENI: normas técnicas (RD 4/2010, DA 1.ª)](doc:Fuentes.BOE.RD4de2010#ref-kb-eni-da1)
 - [ENS: responsable del sistema (RD 311/2022, art. 13)](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-art13)
 - [ENS: compromiso de la seguridad](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-compromiso)
-- [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia)
+- [ENS: criptografía y dimensiones · ✅ 2023 P15 y distractores](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia)
 - [Identificación y firma (Ley 39/2015, art. 11)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art11)
 - [Notificación infructuosa (Ley 39/2015, art. 44)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art44)
 - [Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)](doc:Fuentes.BOE.LO3de1981#ref-kb-lo3-1981-art3)
@@ -228,6 +228,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 
 - [IV Plan de Gobierno Abierto (histórico) · ✅ 2023 P7 · histórico, no priorizar](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv)
 
+- [RD 1553/2005, art. 6.1: validez DNI · ✅ 2023 P11 · norma derogada, no priorizar](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -249,3 +251,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Ley 53/1984 — Incompatibilidades · ✅ 2023 P8](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18)
 - [Ley 39/2006 — Autonomía y dependencia · ✅ 2023 P9](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30)
 - [LO 3/2007 — Igualdad efectiva · ✅ 2023 P10](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49)
+- [RD 255/2025, art. 7.1: validez DNI · ✅ relación 2023 P11 · actualización vigente](doc:Fuentes.BOE.RD255de2025#ref-kb-dni-validez)
+- [Ley 6/2020, art. 4: vigencia certificados cualificados · ✅ 2023 P12](doc:Fuentes.BOE.L6de2020#ref-kb-ley6-2020-art4)
+- [LO 3/2018, título X: derechos digitales · ✅ 2023 P13 y distractores reales](doc:Fuentes.BOE.LO3de2018#ref-kb-derechos-digitales)
+- [Carta de Derechos Digitales: igualdad digital · contexto 2023 P13, marco no normativo](doc:Fuentes.CartaDerechosDigitales#ref-carta-igualdad-digital)
+- [LO 3/2018, art. 34.3: comunicación del DPD · ✅ 2023 P14](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34)

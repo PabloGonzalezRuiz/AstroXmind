@@ -361,20 +361,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Dos años cuando el solicitante no haya cumplido los cinco años de edad.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica). Correcta en 2023: 2 años para menores de 5; se mantiene en el [art. 7.1.a del decreto vigente](doc:Fuentes.BOE.RD255de2025#ref-kb-dni-validez).
 
 <p><strong>B) Distractor.</strong> Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la<br />
 expedición o renovación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica). Alterada: desde 5 y antes de 30 eran 5 años, no 4; se mantiene en la norma actual.
 
 <p><strong>C) Distractor.</strong> Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica). Alterada: desde 30 y antes de 70 eran 10 años, no 9; se mantiene en la norma actual.
 
 <p><strong>D) Distractor.</strong> Permanente cuando el titular haya cumplido los sesenta años.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica). Alterada: en 2023 la permanencia empezaba a los 70, no a los 60. Para nuevas expediciones consulte la [regla vigente desde 70](doc:Fuentes.BOE.RD255de2025#ref-kb-dni-validez).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -387,19 +387,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> No será superior a 5 años.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L6de2020#ref-kb-ley6-2020-art4). Correcta: cinco años como máximo conforme al artículo 4.2.
 
 <p><strong>B) Distractor.</strong> No será superior a 3 años.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L6de2020#ref-kb-ley6-2020-art4). Alterada: tres años pueden caber dentro del máximo, pero no constituyen el límite de este precepto.
 
 <p><strong>C) Distractor.</strong> Es ilimitado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L6de2020#ref-kb-ley6-2020-art4). Alterada: está limitado a cinco años; no es ilimitado.
 
 <p><strong>D) Distractor.</strong> No será superior a 6 años.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L6de2020#ref-kb-ley6-2020-art4). Alterada: seis años supera el límite legal.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -412,19 +412,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Derecho al testamento digital.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-lo3-2018-art96). Distractor real: el testamento digital se regula en el art. 96; no responde a la pregunta negativa.
 
 <p><strong>B) Distractor.</strong> Derecho al olvido en servicios de redes sociales y servicios equivalentes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-lo3-2018-art94). Distractor real: coincide con la materia del art. 94; no responde al NO.
 
 <p><strong>C) Distractor.</strong> Derecho a la desconexión digital en el ámbito laboral.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-lo3-2018-art88). Distractor real: coincide con la materia del art. 88; no responde al NO.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Derecho a la igualdad y a la no discriminación en el entorno digital.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-kb-derechos-digitales). Respuesta oficial a pregunta negativa: no es rúbrica propia del título X; sí es apartado VIII de la [Carta de Derechos Digitales](doc:Fuentes.CartaDerechosDigitales#ref-carta-igualdad-digital). La igualdad no queda negada por esta distinción.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -438,19 +438,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> 10 días.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34). Correcta: diez días conforme al art. 34.3.
 
 <p><strong>B) Distractor.</strong> 15 días.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34). Alterada: no fija quince días para esa comunicación.
 
 <p><strong>C) Distractor.</strong> 1 mes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34). Alterada: un mes corresponde a otro supuesto (art. 37.2), no a la comunicación de designaciones, nombramientos o ceses.
 
 <p><strong>D) Distractor.</strong> 3 meses.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34). Alterada: el art. 34.3 no establece tres meses.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -463,25 +463,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Bloqueo de puesto de trabajo.</p>
 
-⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia). Distractor real: mp.eq.2, autenticidad (A).
 
 <p><strong>B) Distractor.</strong> Firma electrónica.</p>
 
-⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia). Distractor real: mp.info.3, integridad y autenticidad (I y A).
 
 <p><strong>C) Distractor.</strong> Registro de la actividad.</p>
 
-⚠ Destino candidato · contraste pendiente: [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia). Distractor real: op.exp.8, trazabilidad (T).
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Criptografía.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [ENS: criptografía y dimensiones](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia). Correcta: mp.si.2, confidencialidad e integridad (C e I).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

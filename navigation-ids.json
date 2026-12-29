@@ -584,6 +584,11 @@
     "Fuentes.GobiernoAbierto.IVPlan",
     "Fuentes.BOE.L53de1984",
     "Fuentes.BOE.L39de2006",
-    "Fuentes.BOE.LO3de2007"
+    "Fuentes.BOE.LO3de2007",
+    "Fuentes.BOE.RD1553de2005",
+    "Fuentes.BOE.RD255de2025",
+    "Fuentes.BOE.L6de2020",
+    "Fuentes.CartaDerechosDigitales",
+    "Fuentes.BOE.LO3de2018"
   ]
 }
