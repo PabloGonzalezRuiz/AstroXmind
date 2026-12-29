@@ -385,3 +385,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [SSH y SCP · ✅ 2023 supuesto II P13](doc:Fuentes.RFC4251#ref-ssh-2023-sii13)
 - [IISRESET · ✅ 2023 supuesto II P14](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14)
 - [tcpdump · ✅ 2023 supuesto II P15](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15)
+- [VirtualHost · ✅ 2023 supuesto II P16](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16)
+- [VLAN tagged · ✅ 2023 supuesto II P17](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17)
+- [ADA · ✅ 2023 supuesto II P18](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18)
+- [WAF · ✅ 2023 supuesto II P19](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19)
+- [Tabla de rutas · ✅ 2023 supuesto II P20](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20)
