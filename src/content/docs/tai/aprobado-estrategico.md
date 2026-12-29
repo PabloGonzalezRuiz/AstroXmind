@@ -363,3 +363,6 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [SNMP GetBulk · ✅ 2023 P68](doc:Fuentes.RFC3411#ref-snmp-2023-p68)
 - [Java: visibilidad · ✅ 2023 supuesto I P2](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2)
 - [Java: colecciones · ✅ 2023 supuesto I P3](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3)
+- [Redes SOHO · ✅ 2023 reserva 1](doc:Fuentes.Network.Topology#ref-soho-2023-r1)
+- [Oracle PL/SQL · ✅ 2023 supuesto I P5](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5)
+- [RD 1112/2018 · ✅ 2023 supuesto I P10](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10)
