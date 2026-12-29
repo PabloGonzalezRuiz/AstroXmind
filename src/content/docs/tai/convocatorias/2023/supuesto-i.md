@@ -71,19 +71,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ‘1’ en el recuadro “SR&gt;T” y ‘1’ en el recuadro “T&gt;SR”.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> ‘1’ en el recuadro “SR&gt;T” y ‘0..N’ en el recuadro “T&gt;SR”.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ‘0..N’ en el recuadro “SR&gt;T” y ‘1’ en el recuadro “T&gt;SR”.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> ‘1..N’ en el recuadro “SR&gt;T” y ‘0..N’ en el recuadro “T&gt;SR”.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -144,21 +144,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ALTER TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-⚠ Destino candidato · contraste pendiente: [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> INSERT TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> DROP TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
