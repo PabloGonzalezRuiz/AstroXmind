@@ -111,7 +111,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Derecho a la propiedad privada.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033](doc:Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033). Derecho de propiedad reconocido en la sección segunda, no en la primera (arts. 15–29).
 
 <p><strong>C) Distractor.</strong> Derecho a la producción y creación literaria, artística, científica y técnica.</p>
 
@@ -136,7 +136,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Derecho a la propiedad privada.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033](doc:Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033). Derecho de propiedad reconocido en la sección segunda, no en la primera (arts. 15–29).
 
 <p><strong>C) Distractor.</strong> Derecho a la producción y creación literaria, artística, científica y técnica.</p>
 
@@ -209,20 +209,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Alternativa alterada: art. 62.c no añade la autorización previa de las Cortes Generales.
 
 <p><strong>B) Distractor.</strong> Convocar y disolver las Cortes Generales y convocar elecciones en los términos previstos en la Constitución.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.b.
 
 <p><strong>C) Distractor.</strong> Proponer el candidato a Presidente de Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones en los términos<br />
 previstos en la Constitución.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.d.
 
 <p><strong>D) Distractor.</strong> Nombrar y separar a los miembros del Gobierno, a propuesta de su Presidente.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.e.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -235,20 +235,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Alternativa alterada: art. 62.c no añade la autorización previa de las Cortes Generales.
 
 <p><strong>B) Distractor.</strong> Convocar y disolver las Cortes Generales y convocar elecciones en los términos previstos en la Constitución.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.b.
 
 <p><strong>C) Distractor.</strong> Proponer el candidato a Presidente de Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones en los términos<br />
 previstos en la Constitución.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.d.
 
 <p><strong>D) Distractor.</strong> Nombrar y separar a los miembros del Gobierno, a propuesta de su Presidente.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo062](doc:Constitucion1978.TituloII.Articulo062).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo062). Coincide con art. 62.e.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -513,22 +513,22 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 <p><strong>A) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad jurídica del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: responsabilidad política, no jurídica.
 
 <p><strong>B) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría simple<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: mayoría absoluta, no simple.
 
 <p><strong>C) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad civil del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: responsabilidad política, no civil.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Coincide con el art. 113.1.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -541,22 +541,22 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 <p><strong>A) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad jurídica del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: responsabilidad política, no jurídica.
 
 <p><strong>B) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría simple<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: mayoría absoluta, no simple.
 
 <p><strong>C) Distractor.</strong> El Congreso de los Diputados puede exigir la responsabilidad civil del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Alternativa alterada: responsabilidad política, no civil.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta<br />
 de la moción de censura.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloV.Articulo113](doc:Constitucion1978.TituloV.Articulo113).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloV.Articulo113). Coincide con el art. 113.1.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

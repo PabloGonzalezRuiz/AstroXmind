@@ -221,3 +221,16 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
 - [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
 - [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
+
+## Ampliación histórica contrastada
+
+Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
+
+- [CE art. 64: refrendo · ✅ 2023](doc:Constitucion1978.TituloII.Articulo064)
+- [CE art. 55: suspensión de derechos · ✅ 2023](doc:Constitucion1978.TituloI.CapituloV.Articulo055)
+- [CE art. 33: propiedad y herencia · ✅ 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033)
+- [CE art. 62: funciones del Rey · ✅ 2024](doc:Constitucion1978.TituloII.Articulo062)
+- [CE art. 113: moción de censura · ✅ 2024](doc:Constitucion1978.TituloV.Articulo113)
+- [CE art. 57: sucesión · ✅ 2026](doc:Constitucion1978.TituloII.Articulo057)
+- [CE art. 9: principios constitucionales · ✅ 2026](doc:Constitucion1978.TituloPreliminar.Articulo009)
+- [CE art. 99: investidura · ✅ 2026 / distractor](doc:Constitucion1978.TituloIV.Articulo099)

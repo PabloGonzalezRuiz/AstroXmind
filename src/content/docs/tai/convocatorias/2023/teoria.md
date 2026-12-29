@@ -108,19 +108,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Los Presidentes del Congreso y el Senado.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo064). No son los presidentes de ambas Cámaras.
 
 <p><strong>B) Distractor.</strong> Los Ministros o los Secretarios de Estado en función de la materia.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo064). No atribuye el refrendo a secretarios de Estado.
 
 <p><strong>C) Distractor.</strong> El Presidente del Gobierno y, en su caso, por los Presidentes del Congreso y el Senado.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo064). No corresponde a ambos presidentes de las Cámaras.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El Presidente del Gobierno y, en su caso, por los Ministros competentes.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloII.Articulo064](doc:Constitucion1978.TituloII.Articulo064).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo064). Regla general del apartado 1; la excepción corresponde al presidente del Congreso.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -132,19 +132,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> En el Capítulo III del Título I.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloV.Articulo055). El capítulo que regula la suspensión es el V, no el III.
 
 <p><strong>B) Distractor.</strong> En sus artículos 52 y 53.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloV.Articulo055). Los arts. 52 y 53 no son el artículo de suspensión.
 
 <p><strong>C) Distractor.</strong> En el artículo 58.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloV.Articulo055). El art. 58 no regula esta suspensión.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> En el Capítulo V del Título I.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Documento canónico Constitucion1978.TituloI.CapituloV.Articulo055](doc:Constitucion1978.TituloI.CapituloV.Articulo055).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloV.Articulo055). Art. 55, situado en el capítulo V del título I.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

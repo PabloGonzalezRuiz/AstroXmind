@@ -106,19 +106,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En la misma línea, el grado más lejano al más próximo.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Regla inversa: grado más próximo al más remoto.
 
 <p><strong>B) Distractor.</strong> En el mismo grado, la línea anterior a las posteriores.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). La prioridad de la línea anterior no se formula como regla dentro del mismo grado.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> En la misma línea, el grado más próximo al más remoto.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Coincide con el art. 57.1.
 
 <p><strong>D) Distractor.</strong> En el mismo grado, la línea posterior a las anteriores.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Regla alterada: línea anterior a posteriores, no posterior a anteriores.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -130,19 +130,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En la misma línea, el grado más lejano al más próximo.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Regla inversa: grado más próximo al más remoto.
 
 <p><strong>B) Distractor.</strong> En el mismo grado, la línea anterior a las posteriores.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). La prioridad de la línea anterior no se formula como regla dentro del mismo grado.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> En la misma línea, el grado más próximo al más remoto.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Coincide con el art. 57.1.
 
 <p><strong>D) Distractor.</strong> En el mismo grado, la línea posterior a las anteriores.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloII.Articulo057](doc:Constitucion1978.TituloII.Articulo057).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloII.Articulo057). Regla alterada: línea anterior a posteriores, no posterior a anteriores.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -154,19 +154,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Regla alterada: el art. 9.3 garantiza la irretroactividad en ese supuesto.
 
 <p><strong>B) Distractor.</strong> La retroactividad de disposiciones sancionadoras favorables.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). No figura como principio en la enumeración del art. 9.3; distinguir otras normas sobre efectos favorables.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> La interdicción de la arbitrariedad de los poderes públicos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Coincide con art. 9.3.
 
 <p><strong>D) Distractor.</strong> La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Regla alterada: no favorables o restrictivas de derechos individuales.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -178,19 +178,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Regla alterada: el art. 9.3 garantiza la irretroactividad en ese supuesto.
 
 <p><strong>B) Distractor.</strong> La retroactividad de disposiciones sancionadoras favorables.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). No figura como principio en la enumeración del art. 9.3; distinguir otras normas sobre efectos favorables.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> La interdicción de la arbitrariedad de los poderes públicos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Coincide con art. 9.3.
 
 <p><strong>D) Distractor.</strong> La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloPreliminar.Articulo009](doc:Constitucion1978.TituloPreliminar.Articulo009).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloPreliminar.Articulo009). Regla alterada: no favorables o restrictivas de derechos individuales.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -363,19 +363,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Mayoría simple del Congreso de los Diputados.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). Mayoría simple sólo en la segunda votación.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Mayoría absoluta del Congreso de los Diputados.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). Mayoría absoluta del Congreso en la primera votación.
 
 <p><strong>C) Distractor.</strong> Mayoría absoluta del Senado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). La confianza corresponde al Congreso, no al Senado.
 
 <p><strong>D) Distractor.</strong> Mayoría de dos tercios del Congreso de los Diputados.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). El precepto no exige dos tercios.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -388,19 +388,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Mayoría simple del Congreso de los Diputados.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). Mayoría simple sólo en la segunda votación.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Mayoría absoluta del Congreso de los Diputados.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). Mayoría absoluta del Congreso en la primera votación.
 
 <p><strong>C) Distractor.</strong> Mayoría absoluta del Senado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). La confianza corresponde al Congreso, no al Senado.
 
 <p><strong>D) Distractor.</strong> Mayoría de dos tercios del Congreso de los Diputados.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIV.Articulo099). El precepto no exige dos tercios.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

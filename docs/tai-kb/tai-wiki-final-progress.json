@@ -461,12 +461,47 @@
         "W13–W60; semantic review and additional content pending"
       ],
       "next": "W13"
+    },
+    {
+      "task": "W13",
+      "status": "partial-eight-existing-canonical-destinations",
+      "parentCommit": "fa18116c2d7c710df4bad90af9a6c863b1b38523",
+      "commitMessage": "tai(wiki-final): W13 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md",
+        "src/content/docs/tai/convocatorias/2024/teoria.md",
+        "src/content/docs/tai/convocatorias/2026/teoria.md"
+      ],
+      "processed": {
+        "questions": 8,
+        "referencesAdded": 8
+      },
+      "evidence": {
+        "referencesAdded": [
+          "kb-ce-art64",
+          "kb-ce-art55",
+          "kb-ce-art33",
+          "kb-ce-art62",
+          "kb-ce-art113",
+          "kb-ce-art57",
+          "kb-ce-art9",
+          "kb-ce-art99"
+        ],
+        "evidence": "artículos existentes: texto consolidado y posición canónica contrastados con enunciados y letras CPS; no modificación del literal ni TreeTable",
+        "scope": "ocho destinos identificados explícitamente en auditoría, no prueba de ausencia de otros destinos; más en W15"
+      },
+      "remaining": [
+        "W14–W60; completar restantes claves fuera del recorrido"
+      ],
+      "next": "W14"
     }
   ],
   "remaining": [
-    "W13–W60; semantic review and additional content pending"
+    "W14–W60; completar restantes claves fuera del recorrido"
   ],
-  "next": "W13",
+  "next": "W14",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
