@@ -360,3 +360,6 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Material Design · ✅ 2023 supuesto I P18](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18)
 - [CSRF · ✅ 2023 supuesto I P19](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19)
 - [Jenkins y pipelines · ✅ 2023 supuesto I P20](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20)
+- [SNMP GetBulk · ✅ 2023 P68](doc:Fuentes.RFC3411#ref-snmp-2023-p68)
+- [Java: visibilidad · ✅ 2023 supuesto I P2](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2)
+- [Java: colecciones · ✅ 2023 supuesto I P3](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3)
