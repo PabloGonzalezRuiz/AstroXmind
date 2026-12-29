@@ -3902,7 +3902,8 @@
         "W13–17 ongoing per lot; P54 ambiguous A/C, preserve CPS C; P55 broad wording, P52 imprecise and exact JSR109; W43 historical exclusions pending",
         "W19–W60; prior CHAIN-LITE candidate links outside lot not certified; grouped build + semantic and human acceptance pending"
       ],
-      "next": "W18-L12"
+      "next": "W18-L12",
+      "commit": "6aa9642b98805c6a8862b3032c92dd013e157119"
     }
   ],
   "remaining": [
@@ -3940,7 +3941,8 @@
     "W18-L07": "9057886479d723303676f925486cc6ebb4e1895b",
     "W18-L08": "c25a0f91e33c1264c2eaa3ec0b1900c475612d68",
     "W18-L09": "37e19e12e674d033c779f22eae8a1a5dfe284aa0",
-    "W18-L10": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434"
+    "W18-L10": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434",
+    "W18-L11": "6aa9642b98805c6a8862b3032c92dd013e157119"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
