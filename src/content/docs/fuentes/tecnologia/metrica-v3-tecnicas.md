@@ -62,3 +62,7 @@ Caso particular de agregación con propiedad más fuerte. UML: rombo relleno en 
 <h3 id="ref-metrica-diagrama-representacion">Diagrama de representación</h3>
 
 ⚠ 2023 P46 B. Es una práctica **real** de MÉTRICA v3 (p.131): representación gráfica libre de una situación concreta para la que no hay una técnica/práctica específica. Se describe lo representado y, si hace falta, la notación utilizada. Ejemplo del manual: mapa de navegación entre pantallas de una aplicación. No es el nombre de la técnica que desarrolla un escenario de caso de uso. [MÉTRICA v3, p.131](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=132). [Volver a la pregunta 46](doc:TAI.Examen.Y2023.S1#ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-theory-2023-p58">Integración en MÉTRICA v3</h2>
+
+✅ 2023 P58 D. Las pruebas de integración verifican el ensamblaje e interfaces entre componentes; las de sistema comprueban el sistema integrado, las de implantación su operación en el entorno previsto y las de regresión efectos no deseados de cambios. [MÉTRICA v3, Técnicas, p. 144](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=145).
