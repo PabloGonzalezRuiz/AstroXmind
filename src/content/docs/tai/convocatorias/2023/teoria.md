@@ -1870,19 +1870,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Enrutadores (Routers).</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-osi-2023-p71). Correcta CPS: router toma decisiones de encaminamiento de paquetes entre redes mediante direcciones de capa 3.
 
 <p><strong>B) Distractor.</strong> Puentes (Bridges).</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-kb-network-bridge). Real: bridge o puente enlaza segmentos y filtra/reenvía tramas por MAC, capa 2.
 
 <p><strong>C) Distractor.</strong> Conmutadores (Switches).</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-network-switch-layer2). Real: switch Ethernet convencional es un puente multipuerto de capa 2; existen switches multicapa con función de enrutamiento, no inferir que todos sean solo capa 2.
 
 <p><strong>D) Distractor.</strong> Concentradores (Hubs).</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-kb-network-hub). Real: hub es repetidor multipuerto de capa física, replica señales a los demás puertos sin filtrar MAC.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1894,19 +1894,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Está hecha esencialmente de plástico, construida de polimetilmetacrilato envuelto en polímeros fluoruros.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEC.POF#ref-pof-material). Real para POF convencional PMMA: núcleo de polimetilmetacrilato y revestimiento de polímero fluorado, no todas las POF tienen esta composición.
 
 <p><strong>B) Distractor.</strong> Permite aprovechar todo el ancho de banda y hacerlo sin pérdidas.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEC.POF#ref-pof-loss-bandwidth). Afirmación técnicamente falsa si se toma literalmente: la POF tiene atenuación, ancho de banda finito y dependiente de longitud; discrepancia con pregunta negativa de respuesta única, CPS marca C. No memorizar B como verdadera.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Ofrece un núcleo conductor menor que el de la fibra tradicional.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEC.POF#ref-pof-2023-p72). Correcta CPS (INCORRECTA): núcleo habitual PMMA 980 µm, mucho mayor que 50/62,5 µm de fibra de vidrio multimodo convencional. No generalizar a todas las variantes.
 
 <p><strong>D) Distractor.</strong> Es muy flexible, lo que hace que se pueda usar sin problema en instalaciones donde los tubos son antiguos.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEC.POF#ref-pof-bending). Real como ventaja relativa de manejo/flexibilidad, pero «sin problema» es excesivo: radio de curvatura mínimo y condiciones de instalación dependen del producto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1918,19 +1918,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ::1/128</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4291#ref-kb-ipv6-loopback). Real: ::1/128 es loopback unicast IPv6, paquete al mismo nodo, no sale al enlace.
 
 <p><strong>B) Distractor.</strong> 224.0.0.0/4</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1112#ref-kb-ipv4-multicast). Real: 224.0.0.0/4 (224–239) es bloque multicast IPv4, no IPv6; no todas las direcciones se asignan a grupos.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> FF00::/8</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4291#ref-ipv6-2023-p73). Correcta CPS: FF00::/8 identifica multicast IPv6 (ocho primeros bits a 1).
 
 <p><strong>D) Distractor.</strong> FC00::/7</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4193#ref-kb-ipv6-ula). Real: FC00::/7 es unique local unicast IPv6; FD00::/8 corresponde a L=1 asignado localmente, no multicast.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1943,19 +1943,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles:<br />
 TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1122#ref-kb-tcpip-layers-contraste). Alterada: OSI tiene siete capas; TCP/IP en RFC1122 tiene aplicación, transporte, Internet y enlace, no dos agrupaciones TCP/IP propuestas.
 
 <p><strong>B) Distractor.</strong> Las entidades en un nivel N+1 ofrecen servicios que son utilizados por las entidades del nivel N.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-osi-service-direction). Alterada: N ofrece servicio a N+1, N utiliza el de N−1. El enunciado invierte proveedor y usuario.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-osi-2023-p74). Correcta CPS: patrón confirmado entre dos usuarios Request, Indication, Response, Confirm; no significa que toda confirmación local requiera necesariamente esas cuatro interacciones.
 
 <p><strong>D) Distractor.</strong> Un servicio no confirmado utiliza 3 de las 4 primitivas: Request, Indication, Response.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-osi-nonconfirmed). Alterada: patrón básico no confirmado entre dos usuarios Request e Indication, no Response. En X.210 lo definitorio es ausencia de confirmación explícita al iniciador.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1969,19 +1969,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ICANN</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU#ref-kb-icann). Real: ICANN coordina identificadores únicos de Internet (DNS, direcciones y parámetros IANA), no agencia de ONU.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ITU</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU#ref-itu-2023-p75). Correcta CPS: UIT/ITU, organismo especializado ONU para telecomunicaciones/TIC; radiocomunicaciones, normalización, desarrollo.
 
 <p><strong>C) Distractor.</strong> IEEE</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU#ref-kb-ieee). Real: IEEE, organización técnica y profesional con IEEE SA de normalización; no organismo especializado ONU.
 
 <p><strong>D) Distractor.</strong> TIA</p>
 
-[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU#ref-kb-tia). Real: TIA, asociación sectorial y desarrolladora de normas acreditada ANSI; no organismo especializado ONU.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

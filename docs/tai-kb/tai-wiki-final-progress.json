@@ -5124,14 +5124,476 @@
       ],
       "next": "W18-L15",
       "commit": "fafefb2efdb480e8b6d02594501d70b70723a0df"
+    },
+    {
+      "task": "W18-L15",
+      "status": "five-questions-source-contrast-complete-with-explicit-P72-discrepancy-pending-grouped-build",
+      "parentCommit": "b0e57661d5cbcd4b475fa2c86122ebb1549c21a0",
+      "commitMessage": "tai(wiki-final): W18-L15 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/cisco-ettf/devices/1-original.md",
+        "semantic/sources/cisco-switching/mac-layer3/1-original.md",
+        "semantic/sources/corning-fiber/core-diameters/1-original.md",
+        "semantic/sources/icann/mission/1-original.md",
+        "semantic/sources/iec-60793-2-40/scope/1-original.md",
+        "semantic/sources/ieee-computer-society/history/1-original.md",
+        "semantic/sources/ieee-sa/mission/1-original.md",
+        "semantic/sources/itu/agency/1-original.md",
+        "semantic/sources/itu-x200/layer-services/1-original.md",
+        "semantic/sources/itu-x200/routing/1-original.md",
+        "semantic/sources/itu-x210/primitives/1-original.md",
+        "semantic/sources/rfc-1112/host-groups/1-original.md",
+        "semantic/sources/rfc-1122/application-layer/1-original.md",
+        "semantic/sources/rfc-4193/prefix/1-original.md",
+        "semantic/sources/rfc-4291/address-types/1-original.md",
+        "semantic/sources/savovic-2014/abstract/1-original.md",
+        "semantic/sources/tia/about/1-original.md",
+        "semantic/sources/toray-raytela/pg-fb1000/1-original.md",
+        "semantic/sources/toray-raytela/product/1-original.md",
+        "src/content/docs/fuentes/tecnologia/iec-pof.md",
+        "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "src/content/docs/fuentes/tecnologia/itu.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1112.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1122.md",
+        "src/content/docs/fuentes/tecnologia/rfc-4193.md",
+        "src/content/docs/fuentes/tecnologia/rfc-4291.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "technicalDiscrepancies": 1,
+        "referencesAdded": 14,
+        "activeOrContextReferencesAdded": 14,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 2,
+        "priorDistinctRouteTargets": 410,
+        "newDistinctRouteTargets": 424
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:71",
+          "Libre-2023-2023Libre1:primera parte:0:72",
+          "Libre-2023-2023Libre1:primera parte:0:73",
+          "Libre-2023-2023Libre1:primera parte:0:74",
+          "Libre-2023-2023Libre1:primera parte:0:75"
+        ],
+        "letters": [
+          "a",
+          "c",
+          "c",
+          "c",
+          "b"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 71–75; A C C C B; each unique match"
+        },
+        "priorEvidence": "W18-L14 retained; five existing source documents reused, two new partial canonical RFC documents for missing exact destinations; source snippets retained.",
+        "catalogRelevantKeysPresent": [
+          "kb-icann",
+          "kb-ieee",
+          "kb-ipv4-multicast",
+          "kb-ipv6-loopback",
+          "kb-ipv6-multicast",
+          "kb-ipv6-ula",
+          "kb-itu",
+          "kb-network-bridge",
+          "kb-network-hub",
+          "kb-network-routing",
+          "kb-network-switching",
+          "kb-osi-layers",
+          "kb-osi-primitives",
+          "kb-plastic-fiber",
+          "kb-tcpip-layers",
+          "kb-tia"
+        ],
+        "catalogFrequency": {
+          "kb-icann": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ieee": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv4-multicast": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv6-loopback": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv6-multicast": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv6-ula": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-itu": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-network-bridge": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-network-hub": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-network-routing": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-network-switching": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-osi-layers": {
+            "directOrdinary": 4,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-osi-primitives": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-plastic-fiber": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tcpip-layers": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tia": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; kb-fiber-pof alias retained; no new historical key. P71/P74 share kb-osi-layers, evidence separate by question.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, IV.7 medios/cableado, IV.8–10 redes, IV.7–12 context for standards bodies.",
+        "semanticDestinations": {
+          "P71": {
+            "key": "kb-osi-layers",
+            "canonicalDestination": "Fuentes.ITU.X200#ref-osi-2023-p71",
+            "exactOptionDestinations": {
+              "a": "Fuentes.ITU.X200#ref-osi-2023-p71",
+              "b": "Fuentes.ITU.X200#ref-kb-network-bridge",
+              "c": "Fuentes.ITU.X200#ref-network-switch-layer2",
+              "d": "Fuentes.ITU.X200#ref-kb-network-hub"
+            },
+            "sources": [
+              {
+                "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.200-199407-I%21%21PDF-E&lang=e&type=items",
+                "scope": "X.200 §7.5.4.2.1 network-layer routing and relay",
+                "originalPath": "semantic/sources/itu-x200/routing/1-original.md",
+                "sha256": "56bb74228ea00f87cfc865d2c008ac5bbb6fcf77bdd8af7ff9513add5f0152a7"
+              },
+              {
+                "url": "https://www.cisco.com/c/en/us/td/docs/solutions/Verticals/EttF/EttFDIG.pdf",
+                "scope": "Cisco Ethernet-to-the-Factory 1.2 Figure 1-7 and accompanying text: router/network, bridge/data link, repeater/physical.",
+                "originalPath": "semantic/sources/cisco-ettf/devices/1-original.md",
+                "sha256": "de40f4aad3618251b13ecdb27c94a3f7b2458f9e5ba15b871caa0678d5febdd6"
+              },
+              {
+                "url": "https://www.cisco.com/c/dam/en_us/about/ac123/iqmagazine/docs/iQ_Hispanic.pdf",
+                "scope": "Cisco magazine, p.18: conventional switches use MAC addresses and multilayer switches add router functions.",
+                "originalPath": "semantic/sources/cisco-switching/mac-layer3/1-original.md",
+                "sha256": "9714515a6ffec5e5e3c937d340272dde9869edcf7e301d14c1d4d4384d490912"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS: router toma decisiones de encaminamiento de paquetes entre redes mediante direcciones de capa 3.",
+              "b": "Real: bridge o puente enlaza segmentos y filtra/reenvía tramas por MAC, capa 2.",
+              "c": "Real: switch Ethernet convencional es un puente multipuerto de capa 2; existen switches multicapa con función de enrutamiento, no inferir que todos sean solo capa 2.",
+              "d": "Real: hub es repetidor multipuerto de capa física, replica señales a los demás puertos sin filtrar MAC."
+            },
+            "program2026": "IV.8–10, previous OSI comparison retained; switch multilayer caveat."
+          },
+          "P72": {
+            "key": "kb-plastic-fiber",
+            "canonicalDestination": "Fuentes.IEC.POF#ref-pof-2023-p72",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEC.POF#ref-pof-material",
+              "b": "Fuentes.IEC.POF#ref-pof-loss-bandwidth",
+              "c": "Fuentes.IEC.POF#ref-pof-2023-p72",
+              "d": "Fuentes.IEC.POF#ref-pof-bending"
+            },
+            "sources": [
+              {
+                "url": "https://webstore.iec.ch/en/publication/64304",
+                "scope": "IEC 60793-2-40:2021 public scope, category A4; full paid standard not accessed.",
+                "originalPath": "semantic/sources/iec-60793-2-40/scope/1-original.md",
+                "sha256": "eaeae80dde8fb2c803ef2b73ba8884c05d3fd10abf9f33022ecfcb912ab8b926"
+              },
+              {
+                "url": "https://www.electronics.toray/en/products/raytela/",
+                "scope": "Toray product page, PMMA and available sizes.",
+                "originalPath": "semantic/sources/toray-raytela/product/1-original.md",
+                "sha256": "d3df1f2d4d2e5f060b353c679f1691f95c9b570a84349fa025e036f95650202c"
+              },
+              {
+                "url": "https://www.lasercomponents.com/fileadmin/user_upload/home/Datasheets/toray/pof-catalogue.pdf#page=6",
+                "scope": "Manufacturer catalog Toray RAYTELA, distributor-hosted copy p.6; table row transcribed in table order: core/cladding μm, spool m, attenuation at 650 nm dB/m, allowable bend radius mm. PMMA/fluorinated polymer cross-section.",
+                "originalPath": "semantic/sources/toray-raytela/pg-fb1000/1-original.md",
+                "sha256": "4bab9c8430518745ca3b487a1ed2eb2cc3e2a670d173280bd0baeae0b48bfa3b"
+              },
+              {
+                "url": "https://www.corning.com/catalog/coc/documents/brochures/LAN-737-EN.pdf#page=3",
+                "scope": "Corning optical fiber brochure, conventional glass multimode core sizes; single-mode core 8.3 µm in cited product example.",
+                "originalPath": "semantic/sources/corning-fiber/core-diameters/1-original.md",
+                "sha256": "0eb2d1526c2324cdc71bfc597f54f9f99c911db86a06fda8c3ce4232022a10c7"
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25402786/",
+                "scope": "Primary experimental research abstract, DOI 10.1364/AO.53.006999, measurement of bandwidth and mode-dependent attenuation.",
+                "originalPath": "semantic/sources/savovic-2014/abstract/1-original.md",
+                "sha256": "d9d5e5b2da65fc488b5f246656f9435f8a5a2eafdb651b1b89cae5637377a82b"
+              }
+            ],
+            "distinction": {
+              "a": "Real para POF convencional PMMA: núcleo de polimetilmetacrilato y revestimiento de polímero fluorado, no todas las POF tienen esta composición.",
+              "b": "Afirmación técnicamente falsa si se toma literalmente: la POF tiene atenuación, ancho de banda finito y dependiente de longitud; discrepancia con pregunta negativa de respuesta única, CPS marca C. No memorizar B como verdadera.",
+              "c": "Correcta CPS (INCORRECTA): núcleo habitual PMMA 980 µm, mucho mayor que 50/62,5 µm de fibra de vidrio multimodo convencional. No generalizar a todas las variantes.",
+              "d": "Real como ventaja relativa de manejo/flexibilidad, pero «sin problema» es excesivo: radio de curvatura mínimo y condiciones de instalación dependen del producto."
+            },
+            "program2026": "IV.7. Existing alias kb-fiber-pof retained. Source contrast completed; CPS single answer C retained; B false literally, human review of discrepancy at W24/W56 mandatory, not unqualified certification. IEC public scope only."
+          },
+          "P73": {
+            "key": "kb-ipv6-multicast",
+            "canonicalDestination": "Fuentes.RFC4291#ref-ipv6-2023-p73",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC4291#ref-kb-ipv6-loopback",
+              "b": "Fuentes.RFC1112#ref-kb-ipv4-multicast",
+              "c": "Fuentes.RFC4291#ref-ipv6-2023-p73",
+              "d": "Fuentes.RFC4193#ref-kb-ipv6-ula"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4291.html",
+                "scope": "RFC 4291 §2.4 table; §2.5.3 loopback, §2.7 multicast.",
+                "originalPath": "semantic/sources/rfc-4291/address-types/1-original.md",
+                "sha256": "65629a1161e005219096bfdd0b959db7b0402209364a2595b6e53fb24c2bd731"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1112.html",
+                "scope": "RFC 1112 §4 host group addresses; 1110 first four bits yields /4.",
+                "originalPath": "semantic/sources/rfc-1112/host-groups/1-original.md",
+                "sha256": "13c4ad1e9f61333d0119a8363de1fc54c5c6eecffa1ce66b45bc962ee8bcff3b"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4193.html",
+                "scope": "RFC 4193 §3.1, L=1 locally assigned, L=0 may be defined in future; §4.3 routing.",
+                "originalPath": "semantic/sources/rfc-4193/prefix/1-original.md",
+                "sha256": "f2c06dc13c20d20e18b8f9615780fb39ef76658c4ba3ed67229a23c9f886302e"
+              }
+            ],
+            "distinction": {
+              "a": "Real: ::1/128 es loopback unicast IPv6, paquete al mismo nodo, no sale al enlace.",
+              "b": "Real: 224.0.0.0/4 (224–239) es bloque multicast IPv4, no IPv6; no todas las direcciones se asignan a grupos.",
+              "c": "Correcta CPS: FF00::/8 identifica multicast IPv6 (ocho primeros bits a 1).",
+              "d": "Real: FC00::/7 es unique local unicast IPv6; FD00::/8 corresponde a L=1 asignado localmente, no multicast."
+            },
+            "program2026": "IV.8–10. RFC4291 retained; two minimal canonical RFC nodes for previously missing sources, no historical key changes."
+          },
+          "P74": {
+            "key": "kb-osi-layers",
+            "canonicalDestination": "Fuentes.ITU.X200#ref-osi-2023-p74",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC1122#ref-kb-tcpip-layers-contraste",
+              "b": "Fuentes.ITU.X200#ref-osi-service-direction",
+              "c": "Fuentes.ITU.X200#ref-osi-2023-p74",
+              "d": "Fuentes.ITU.X200#ref-osi-nonconfirmed"
+            },
+            "sources": [
+              {
+                "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.200-199407-I%21%21PDF-E&lang=e&type=items",
+                "scope": "X.200 §5.3.3.1.1 uses lower-layer services to offer upper-layer service; total source quote budget within 25 words across two extracts.",
+                "originalPath": "semantic/sources/itu-x200/layer-services/1-original.md",
+                "sha256": "aa0d4e3eff240677d6b194bc20ec430304fae095d69376f2beb358b6c68be59c"
+              },
+              {
+                "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.210-199311-I%21%21PDF-E&lang=e&type=items",
+                "scope": "X.210 §6.3.2 and definitions §§3.3.17–18, Figure D.2 confirmed and nonconfirmed peer patterns.",
+                "originalPath": "semantic/sources/itu-x210/primitives/1-original.md",
+                "sha256": "fee6a395dedcab003b55134b951ad88a2920dc64d0f20cfe205cb1b65864a3b4"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1122.html",
+                "scope": "RFC1122 §1.1.3 four layers (application, transport, Internet, link); no two-layer model.",
+                "originalPath": "semantic/sources/rfc-1122/application-layer/1-original.md",
+                "sha256": "2d71c6aa5a61a5ece065a1b6acfa816aebb77adb82e4d7e5a1088c0504eae302"
+              }
+            ],
+            "distinction": {
+              "a": "Alterada: OSI tiene siete capas; TCP/IP en RFC1122 tiene aplicación, transporte, Internet y enlace, no dos agrupaciones TCP/IP propuestas.",
+              "b": "Alterada: N ofrece servicio a N+1, N utiliza el de N−1. El enunciado invierte proveedor y usuario.",
+              "c": "Correcta CPS: patrón confirmado entre dos usuarios Request, Indication, Response, Confirm; no significa que toda confirmación local requiera necesariamente esas cuatro interacciones.",
+              "d": "Alterada: patrón básico no confirmado entre dos usuarios Request e Indication, no Response. En X.210 lo definitorio es ausencia de confirmación explícita al iniciador."
+            },
+            "program2026": "IV.8; shared OSI key with P71, evidence separated; existing RFC1122 exact route reused."
+          },
+          "P75": {
+            "key": "kb-itu",
+            "canonicalDestination": "Fuentes.ITU#ref-itu-2023-p75",
+            "exactOptionDestinations": {
+              "a": "Fuentes.ITU#ref-kb-icann",
+              "b": "Fuentes.ITU#ref-itu-2023-p75",
+              "c": "Fuentes.ITU#ref-kb-ieee",
+              "d": "Fuentes.ITU#ref-kb-tia"
+            },
+            "sources": [
+              {
+                "url": "https://www.itu.int/en/ITU-D/Conferences/TDAG/Pages/ITU-D-Delegate-Guide-WhatisITU.aspx",
+                "scope": "ITU-D delegate guide and sectors R/T/D.",
+                "originalPath": "semantic/sources/itu/agency/1-original.md",
+                "sha256": "b794952b26d14da22118d59e31fa6ef77a761f6da53bff35c64e839ae306f035"
+              },
+              {
+                "url": "https://www.icann.org/resources/pages/about-icann",
+                "scope": "ICANN primary official profile: identifiers names, numbers, IANA functions.",
+                "originalPath": "semantic/sources/icann/mission/1-original.md",
+                "sha256": "c9dbf3a0b5334bb66751ab7fd305bf482cd926086a1ea05d66d53681a085205b"
+              },
+              {
+                "url": "https://standards.ieee.org/about/",
+                "scope": "IEEE SA official profile; standards development.",
+                "originalPath": "semantic/sources/ieee-sa/mission/1-original.md",
+                "sha256": "4bd483f0077e48e08cd8042103460baa43bc0aa915472fe40d57ccaebb9c1af5"
+              },
+              {
+                "url": "https://www.computer.org/about/cs-history",
+                "scope": "IEEE Computer Society history, acronym expansion.",
+                "originalPath": "semantic/sources/ieee-computer-society/history/1-original.md",
+                "sha256": "f1ef92b07e343d505cd0a48c08a5e1ab58003311232566317ce1d96999dc6614"
+              },
+              {
+                "url": "https://tiaonline.org/about-tia/",
+                "scope": "TIA official description.",
+                "originalPath": "semantic/sources/tia/about/1-original.md",
+                "sha256": "1c30492ca62051a217d1e772b9a5e7953736535c93029fdbd2979e76366ef06b"
+              }
+            ],
+            "distinction": {
+              "a": "Real: ICANN coordina identificadores únicos de Internet (DNS, direcciones y parámetros IANA), no agencia de ONU.",
+              "b": "Correcta CPS: UIT/ITU, organismo especializado ONU para telecomunicaciones/TIC; radiocomunicaciones, normalización, desarrollo.",
+              "c": "Real: IEEE, organización técnica y profesional con IEEE SA de normalización; no organismo especializado ONU.",
+              "d": "Real: TIA, asociación sectorial y desarrolladora de normas acreditada ANSI; no organismo especializado ONU."
+            },
+            "program2026": "IV.7–12 context; actual organizations, comparative canon reused, no duplication of IEEE/TIA individual standard nodes."
+          }
+        },
+        "route": "410 prior distinct targets retained; 14 exact new references, 424 distinct. Twenty alternatives linked individually, prior and later question groups unchanged. P72 B explicitly flagged technically false despite CPS C on negative item; not certified true; retain issue for W24/W56. Public IEC scope only; manufacturer data and experimental paper corroborate.",
+        "execution": "Codex startup failed read-only filesystem/state DB, zero events. No quota exhaustion proven; manual only. No production/merge/paid API/new engines/XMind.",
+        "verification": "Focused literal and UID equality, earlier and later question blocks unchanged byte-for-byte; all previous checkpoints preserved; navigation ID ledger append-only (RFC1112 and RFC4193); each exact option anchor occurs once; source snippets hashes checked; all 410 prior distinct route targets preserved, 424 now. git diff --check OK; npm run navigation:check valid 394 documents; npm run semantic:check OK. Grouped build and human acceptance pending; P72 B documented conflict, not certified true."
+      },
+      "remaining": [
+        "W18-L16 P76–80; W18 closure; W19–W60",
+        "W24/W56: P72 B literal technical conflict with negative unique-answer question; official C retained; human acceptance pending, do not mark B true.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside lot not certified; grouped build and acceptance pending"
+      ],
+      "next": "W18-L16"
     }
   ],
   "remaining": [
-    "W18-L15 onwards; P71–75 next",
-    "W13–17 ongoing per lot; preserve original snippets; prior CHAIN-LITE candidate links outside lot not certified",
-    "W19–W60; grouped build and human acceptance pending; W43 final CMIP curricular review"
+    "W18-L16 P76–80; W18 closure; W19–W60",
+    "W24/W56: P72 B literal technical conflict with negative unique-answer question; official C retained; human acceptance pending, do not mark B true.",
+    "W13–17 ongoing per lot; original snippets retained; other candidate links outside lot not certified; grouped build and acceptance pending"
   ],
-  "next": "W18-L15",
+  "next": "W18-L16",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -5169,8 +5631,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L15",
-    "exactScope": "2023 teoría ordinaria, preguntas 71–75 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD",
+    "task": "W18-L16",
+    "exactScope": "2023 teoría ordinaria, preguntas 76–80 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD; cierre teoría W18 antes W19 reservas.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

@@ -605,6 +605,8 @@
     "Fuentes.Apache.JavaLibraries",
     "Fuentes.Fielding.REST",
     "Fuentes.RFC3986",
-    "Fuentes.RFC1034"
+    "Fuentes.RFC1034",
+    "Fuentes.RFC1112",
+    "Fuentes.RFC4193"
   ]
 }

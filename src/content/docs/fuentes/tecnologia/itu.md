@@ -17,4 +17,16 @@ Organismo especializado de Naciones Unidas en telecomunicaciones y TIC. UIT-R: r
 
 <h2 id="ref-itu-2023-p75">Organismos de telecomunicaciones</h2>
 
-✅ 2023 P75 B. UIT/ITU es el organismo especializado de Naciones Unidas en tecnologías de información y comunicación. ICANN coordina identificadores de Internet; IEEE desarrolla estándares técnicos y es una asociación profesional; TIA es una asociación sectorial y desarrolla estándares de telecomunicaciones. [ITU](https://www.itu.int/) · [ICANN](https://www.icann.org/) · [IEEE](https://www.ieee.org/) · [TIA](https://tiaonline.org/).
+✅ 2023 P75 B. International Telecommunication Union (ITU, UIT) es el organismo especializado de la ONU en telecomunicaciones y TIC. UIT-R coordina espectro radioeléctrico y órbitas; UIT-T elabora recomendaciones de normalización; UIT-D promueve cooperación y desarrollo. Estados miembros y entidades sectoriales colaboran; no equivale a regulador nacional de cada operador. [ITU-D: guía oficial](https://www.itu.int/en/ITU-D/Conferences/TDAG/Pages/ITU-D-Delegate-Guide-WhatisITU.aspx). IV.7–12 (contexto normativo). [Volver a la pregunta 75](doc:TAI.Examen.Y2023.S1#ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-icann">ICANN — coordinación de identificadores de Internet</h3>
+
+⚠ P75 A. Internet Corporation for Assigned Names and Numbers, entidad sin ánimo de lucro, coordina identificadores únicos: zona raíz DNS, recursos numéricos y parámetros de protocolo mediante funciones IANA. No es agencia especializada ONU. [ICANN: perfil oficial](https://www.icann.org/resources/pages/about-icann) · [DNS](doc:Fuentes.RFC1034#ref-kb-dns). [Volver a la pregunta 75](doc:TAI.Examen.Y2023.S1#ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-ieee">IEEE — asociación técnica y normalización</h3>
+
+⚠ P75 C. Institute of Electrical and Electronics Engineers, organización profesional y técnica; IEEE Standards Association desarrolla normas mediante consenso. Ejemplos: [Ethernet IEEE 802.3](doc:Fuentes.IEEE8023#ref-kb-csma-cd), [Wi-Fi IEEE 802.11](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste). No es agencia especializada ONU. [IEEE SA](https://standards.ieee.org/about/) · [IEEE CS: historia](https://www.computer.org/about/cs-history). [Volver a la pregunta 75](doc:TAI.Examen.Y2023.S1#ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-tia">TIA — asociación sectorial y normas</h3>
+
+⚠ P75 D. Telecommunications Industry Association, asociación sectorial acreditada por ANSI, desarrolla normas de infraestructura digital; ejemplos [TIA-942 para CPD](doc:Fuentes.TIA942#ref-kb-cpd-tia942-contraste) y TIA-568 para cableado estructurado. No es agencia especializada ONU. [TIA: perfil oficial](https://tiaonline.org/about-tia/). [Volver a la pregunta 75](doc:TAI.Examen.Y2023.S1#ref-q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
