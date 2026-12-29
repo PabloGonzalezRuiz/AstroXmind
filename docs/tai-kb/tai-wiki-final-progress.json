@@ -6054,7 +6054,8 @@
         "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
         "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content."
       ],
-      "next": "W19-L01"
+      "next": "W19-L01",
+      "commit": "5618a85e1b19d7c50dd9a12059202c2f02144ba5"
     }
   ],
   "remaining": [
@@ -6098,7 +6099,8 @@
     "W18-L12": "ef1619dabfa69a8afd21a26c63d0a9babb6b1cdd",
     "W18-L13": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d",
     "W18-L14": "fafefb2efdb480e8b6d02594501d70b70723a0df",
-    "W18-L15": "9f44a2fcefbc7a9755984e029c53abb9c87172a8"
+    "W18-L15": "9f44a2fcefbc7a9755984e029c53abb9c87172a8",
+    "W18-L16": "5618a85e1b19d7c50dd9a12059202c2f02144ba5"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
