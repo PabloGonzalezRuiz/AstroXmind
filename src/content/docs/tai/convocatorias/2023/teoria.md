@@ -1799,19 +1799,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> GET</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> GET BULK</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> GET NEXT</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> GET RESPONSE</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SNMP y MIB](doc:Fuentes.RFC3411#ref-kb-snmp-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
