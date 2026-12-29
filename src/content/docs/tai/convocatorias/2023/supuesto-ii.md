@@ -333,19 +333,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ECDSA</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69). Algoritmo de firma de curvas elípticas, no hash.
 
 <p><strong>B) Distractor.</strong> MD5</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS180#ref-kb-md5). Hash real de 128 bits, no permitido en el desplegable 1.8.2 y no apto para firma.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> SHA384</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11). SHA384 consta literalmente en el código de preferencias de v1.8.2, huella SHA-2 de 384 bits.
 
 <p><strong>D) Distractor.</strong> DSA</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-kb-dsa). Firma DSA, no huella; FIPS 186-5 solo permite verificar firmas anteriores.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -358,19 +358,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> No existe la banda de los 6 GHz</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12). La banda de 6 GHz existe, con regulación local.
 
 <p><strong>B) Distractor.</strong> 802.11ax</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12). 802.11ax también soporta 6 GHz en Wi-Fi 6E: respuesta técnicamente defendible, aunque CPS D.
 
 <p><strong>C) Distractor.</strong> 802.11ac</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12). 802.11ac / Wi-Fi 5 opera en 5 GHz.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 802.11be</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12). 802.11be / Wi-Fi 7 admite 2,4/5/6 GHz, según producto/regulación; letra CPS.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -384,19 +384,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Puerto 21 para SSH y 22 para SCP.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4251#ref-ssh-2023-sii13). SSH 21 incorrecto, SCP 22 correcto.
 
 <p><strong>B) Distractor.</strong> Puerto 22 para SSH y 21 para SCP.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4251#ref-ssh-2023-sii13). SSH 22 correcto, SCP 21 incorrecto.
 
 <p><strong>C) Distractor.</strong> Puerto 21 tanto para SSH como SCP.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4251#ref-ssh-2023-sii13). 21 es control FTP, no SSH ni SCP.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Puerto 22 tanto para SSH como SCP.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4251#ref-ssh-2023-sii13). Ambos sobre SSH TCP 22 por defecto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -408,19 +408,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> IIS RESET</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14). Nombre separado incorrectamente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> IISRESET</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14). IISRESET es el ejecutable; /restart reinicia el servicio.
 
 <p><strong>C) Distractor.</strong> RESET IIS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14). Orden y tokens incorrectos.
 
 <p><strong>D) Distractor.</strong> RESETIIS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14). Nombre invertido, no ejecutable documentado.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -434,19 +434,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> snoop -d eth1 -w fichero.out</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15). snoop real Solaris, -w no es su opción de fichero.
 
 <p><strong>B) Distractor.</strong> tcpdump -i any -o fichero.out</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15). any no restringe eth1 y -o no es escritura de tcpdump.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> tcpdump -i eth1 -w fichero.out</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15). -i eth1 selecciona interfaz, -w fichero.out guarda paquetes.
 
 <p><strong>D) Distractor.</strong> snoop -d any -o fichero.out</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15). snoop -o sí guarda captura, pero -d any no selecciona eth1 y el supuesto usa Linux.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

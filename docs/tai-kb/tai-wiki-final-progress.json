@@ -9538,10 +9538,336 @@
       ],
       "next": "W22-L03",
       "commit": "9563c1dc8953b5a6a8392c69e796ce88804a05b9"
+    },
+    {
+      "task": "W22-L03",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "6fea9e9ea1d53290c66999871e35d4397d0d8b78",
+      "commitMessage": "tai(wiki-final): W22-L03 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/autofirma-v1-8-2/preferences-general/1-original.md",
+        "semantic/sources/autofirma-v1-8-2/preferences-manager/1-original.md",
+        "semantic/sources/hpe-aruba/wifi-generations/1-original.md",
+        "semantic/sources/microsoft-iis/restart/1-original.md",
+        "semantic/sources/microsoft-iis/restart-caveat/1-original.md",
+        "semantic/sources/nist-fips180/sha384/1-original.md",
+        "semantic/sources/nist-fips186/dsa-legacy/1-original.md",
+        "semantic/sources/openssh-scp/transport/1-original.md",
+        "semantic/sources/oracle-solaris-snoop/syntax/1-original.md",
+        "semantic/sources/rfc-4253/tcp-port/1-original.md",
+        "semantic/sources/rfc-6151/signature/1-original.md",
+        "semantic/sources/rfc-959/ftp-control/1-original.md",
+        "semantic/sources/tcpdump/write-file/1-original.md",
+        "semantic/sources/wifi-alliance/wfa101082-2021/1-original.md",
+        "src/content/docs/fuentes/tecnologia/ieee-80211.md",
+        "src/content/docs/fuentes/tecnologia/linux-manuals.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-iisreset.md",
+        "src/content/docs/fuentes/tecnologia/nist-fips180.md",
+        "src/content/docs/fuentes/tecnologia/nist-fips186.md",
+        "src/content/docs/fuentes/tecnologia/rfc-4251.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 2,
+        "activeOrContextReferencesAdded": 2,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 6,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 486,
+        "newDistinctRouteTargets": 488
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:11",
+          "Libre-2023-2023Libre1:supuesto ii:0:12",
+          "Libre-2023-2023Libre1:supuesto ii:0:13",
+          "Libre-2023-2023Libre1:supuesto ii:0:14",
+          "Libre-2023-2023Libre1:supuesto ii:0:15"
+        ],
+        "letters": [
+          "c",
+          "d",
+          "d",
+          "b",
+          "c"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout, right column Supuesto II; exact scope and letters checked against bank"
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf",
+          "verification": "Original questionnaire mirror checked, pp.12–14 as relevant; literals, UIDs and provenance unchanged."
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+        "catalogRelevantKeysPresent": [
+          "kb-autofirma-digest",
+          "kb-ieee-80211",
+          "kb-iisreset",
+          "kb-ssh-scp",
+          "kb-tcpdump"
+        ],
+        "catalogFrequency": {
+          "kb-autofirma-digest": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ieee-80211": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-iisreset": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ssh-scp": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tcpdump": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "semanticDestinations": {
+          "11": {
+            "key": "kb-autofirma-digest",
+            "canonicalDestination": "Fuentes.NIST.FIPS180#ref-hash-2023-sii11",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69",
+              "b": "Fuentes.NIST.FIPS180#ref-kb-md5",
+              "c": "Fuentes.NIST.FIPS180#ref-hash-2023-sii11",
+              "d": "Fuentes.NIST.FIPS186#ref-kb-dsa"
+            },
+            "sources": [
+              {
+                "url": "https://github.com/ctt-gob-es/clienteafirma/blob/b614eff7a4494359c85dc65afbf2480a6098dfc8/afirma-simple/src/main/java/es/gob/afirma/standalone/ui/preferences/PreferencesPanelGeneral.java#L330-L339",
+                "scope": "Exact ordered strings from repository tag (indentation normalized); pinned commit checked using git show",
+                "originalPath": "semantic/sources/autofirma-v1-8-2/preferences-general/1-original.md",
+                "sha256": "8d4eae4a96d83277be5d439b8de8514f934cdcc0a431e35f26269d2d01b54acf"
+              },
+              {
+                "url": "https://github.com/ctt-gob-es/clienteafirma/blob/b614eff7a4494359c85dc65afbf2480a6098dfc8/afirma-simple/src/main/java/es/gob/afirma/standalone/ui/preferences/PreferencesManager.java#L137-L145",
+                "scope": "Tagged source describes preference signatureHashAlgorithm",
+                "originalPath": "semantic/sources/autofirma-v1-8-2/preferences-manager/1-original.md",
+                "sha256": "7b0e76d753381bec36ae5aeb07e2336075e6689894def37fc8e141932cdbc439"
+              },
+              {
+                "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf",
+                "scope": "FIPS 180-4 §6.5",
+                "originalPath": "semantic/sources/nist-fips180/sha384/1-original.md",
+                "sha256": "61052c92e8e5e0c0b743c1b712cbc10a549d7876e04c65a69a6a9464b25419fd"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc6151.html",
+                "scope": "RFC 6151 §2",
+                "originalPath": "semantic/sources/rfc-6151/signature/1-original.md",
+                "sha256": "aaef0176b48ea29669b7e06a6d36eef25c803ca4911af8e7ac3bc53c9bbae2cb"
+              },
+              {
+                "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf",
+                "scope": "FIPS 186-5 change summary",
+                "originalPath": "semantic/sources/nist-fips186/dsa-legacy/1-original.md",
+                "sha256": "492af40ea4fcd8ff1cfa39bad23f59bd13e9abc6ecb24a4f6a0e291a294b5505"
+              }
+            ],
+            "distinction": {
+              "a": "Algoritmo de firma de curvas elípticas, no hash.",
+              "b": "Hash real de 128 bits, no permitido en el desplegable 1.8.2 y no apto para firma.",
+              "c": "SHA384 consta literalmente en el código de preferencias de v1.8.2, huella SHA-2 de 384 bits.",
+              "d": "Firma DSA, no huella; FIPS 186-5 solo permite verificar firmas anteriores."
+            },
+            "program2026": "IV.12; historical software version directly contrasted"
+          },
+          "12": {
+            "key": "kb-ieee-80211",
+            "canonicalDestination": "Fuentes.IEEE80211#ref-wifi-2023-sii12",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEEE80211#ref-wifi-2023-sii12",
+              "b": "Fuentes.IEEE80211#ref-wifi-2023-sii12",
+              "c": "Fuentes.IEEE80211#ref-wifi-2023-sii12",
+              "d": "Fuentes.IEEE80211#ref-wifi-2023-sii12"
+            },
+            "sources": [
+              {
+                "url": "https://api.cert.wi-fi.org/api/certificate/download/public?variantId=99362#page=1",
+                "scope": "Certificate dated January 8, 2021; Wi-Fi 6E and 2.4/5/6 capabilities",
+                "originalPath": "semantic/sources/wifi-alliance/wfa101082-2021/1-original.md",
+                "sha256": "c8d8f73518fb1838bc8c145eb9e2e9b38f7e0a1f8383df651a8d56833c9a5692"
+              },
+              {
+                "url": "https://arubanetworking.hpe.com/techdocs/aos/wifi-design-deploy/generations/overview/",
+                "scope": "Table, normalized spaces; ac and ax rows checked",
+                "originalPath": "semantic/sources/hpe-aruba/wifi-generations/1-original.md",
+                "sha256": "8bd59390bb8ed8e73938b5ad58f2fe1fc1d160ea84595f4a4e6835cd155b46bc"
+              }
+            ],
+            "distinction": {
+              "a": "La banda de 6 GHz existe, con regulación local.",
+              "b": "802.11ax también soporta 6 GHz en Wi-Fi 6E: respuesta técnicamente defendible, aunque CPS D.",
+              "c": "802.11ac / Wi-Fi 5 opera en 5 GHz.",
+              "d": "802.11be / Wi-Fi 7 admite 2,4/5/6 GHz, según producto/regulación; letra CPS."
+            },
+            "program2026": "IV.8; qualified B not uniquely false"
+          },
+          "13": {
+            "key": "kb-ssh-scp",
+            "canonicalDestination": "Fuentes.RFC4251#ref-ssh-2023-sii13",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC4251#ref-ssh-2023-sii13",
+              "b": "Fuentes.RFC4251#ref-ssh-2023-sii13",
+              "c": "Fuentes.RFC4251#ref-ssh-2023-sii13",
+              "d": "Fuentes.RFC4251#ref-ssh-2023-sii13"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4253.html#section-4.1",
+                "scope": "§4.1",
+                "originalPath": "semantic/sources/rfc-4253/tcp-port/1-original.md",
+                "sha256": "126dea235488def32be2301292bf0e7a101ec472a9b9b15b1dd96769416456b3"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc959.html#section-8",
+                "scope": "§8",
+                "originalPath": "semantic/sources/rfc-959/ftp-control/1-original.md",
+                "sha256": "c7f9cdbd616cf2dc52caa0baa7931541e03f07955d4ba5a724b58023adb5b451"
+              },
+              {
+                "url": "https://man.openbsd.org/scp.1",
+                "scope": "Modern scp; historical scp also uses SSH",
+                "originalPath": "semantic/sources/openssh-scp/transport/1-original.md",
+                "sha256": "953200da6e53b653a344951bcf847a4d69a9639d7a77f5d1b7a63b0dbdfe5d69"
+              }
+            ],
+            "distinction": {
+              "a": "SSH 21 incorrecto, SCP 22 correcto.",
+              "b": "SSH 22 correcto, SCP 21 incorrecto.",
+              "c": "21 es control FTP, no SSH ni SCP.",
+              "d": "Ambos sobre SSH TCP 22 por defecto."
+            },
+            "program2026": "IV.3/IV.9"
+          },
+          "14": {
+            "key": "kb-iisreset",
+            "canonicalDestination": "Fuentes.Microsoft.IISReset#ref-iis-2023-sii14",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.IISReset#ref-iis-2023-sii14",
+              "b": "Fuentes.Microsoft.IISReset#ref-iis-2023-sii14",
+              "c": "Fuentes.Microsoft.IISReset#ref-iis-2023-sii14",
+              "d": "Fuentes.Microsoft.IISReset#ref-iis-2023-sii14"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/jj635851(v=ws.11)",
+                "scope": "Historical Microsoft IIS 8 documentation",
+                "originalPath": "semantic/sources/microsoft-iis/restart/1-original.md",
+                "sha256": "d70dbbf90c797c1d34299dc3c7857b398e1e335e0ac319933dd25030da4b6a8e"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/troubleshoot/developer/webapps/iis/www-administration-management/using-iisreset-restart-iis-result-error",
+                "scope": "Microsoft troubleshooting recommendation; NET STOP/START",
+                "originalPath": "semantic/sources/microsoft-iis/restart-caveat/1-original.md",
+                "sha256": "e489e7706a22bf70b97155730249cacde027c48505f4ed66bc3607cb9ed89e21"
+              }
+            ],
+            "distinction": {
+              "a": "Nombre separado incorrectamente.",
+              "b": "IISRESET es el ejecutable; /restart reinicia el servicio.",
+              "c": "Orden y tokens incorrectos.",
+              "d": "Nombre invertido, no ejecutable documentado."
+            },
+            "program2026": "IV.1/IV.3"
+          },
+          "15": {
+            "key": "kb-tcpdump",
+            "canonicalDestination": "Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15",
+              "b": "Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15",
+              "c": "Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15",
+              "d": "Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15"
+            },
+            "sources": [
+              {
+                "url": "https://man7.org/linux/man-pages/man8/tcpdump.8.html",
+                "scope": "tcpdump -w, -i, -r",
+                "originalPath": "semantic/sources/tcpdump/write-file/1-original.md",
+                "sha256": "c05adecec98cc44100a6743080b4da72373d5702116e5aad045d4fed2f2223c0"
+              },
+              {
+                "url": "https://docs.oracle.com/cd/E88353_01/html/E72487/snoop-8.html",
+                "scope": "Solaris snoop synopsis; obsolete per Oracle",
+                "originalPath": "semantic/sources/oracle-solaris-snoop/syntax/1-original.md",
+                "sha256": "bf7e355c9c502f2de08b464835d56c3b906af1ce30ac1ea9e7798ffbd6d589d6"
+              }
+            ],
+            "distinction": {
+              "a": "snoop real Solaris, -w no es su opción de fichero.",
+              "b": "any no restringe eth1 y -o no es escritura de tcpdump.",
+              "c": "-i eth1 selecciona interfaz, -w fichero.out guarda paquetes.",
+              "d": "snoop -o sí guarda captura, pero -d any no selecciona eth1 y el supuesto usa Linux."
+            },
+            "program2026": "IV.1/IV.8–9"
+          }
+        },
+        "route": "486 targets preserved; 488 now.",
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero events W22-L02. Manual, no production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, anchor exactness, direct returns, old route and source hashes validated; unrelated groups untouched; grouped build/render and acceptance pending. P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración. navigation:check y semantic:check completados con exit 0.",
+        "additional": []
+      },
+      "remaining": [
+        "W22-L04: 2023 supuesto II ordinario, preguntas 16–20; W25–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+        "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
+        "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
+        "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración."
+      ],
+      "next": "W22-L04"
     }
   ],
   "remaining": [
-    "W22-L03: 2023 supuesto II ordinario, preguntas 11–15; W25–W60",
+    "W22-L04: 2023 supuesto II ordinario, preguntas 16–20; W25–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
@@ -9551,9 +9877,10 @@
     "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
     "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
     "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
-    "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido."
+    "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
+    "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración."
   ],
-  "next": "W22-L03",
+  "next": "W22-L04",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -9601,8 +9928,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W22-L03",
-    "exactScope": "2023 supuesto II ordinario, preguntas 11–15",
+    "task": "W22-L04",
+    "exactScope": "2023 supuesto II ordinario, preguntas 16–20",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
