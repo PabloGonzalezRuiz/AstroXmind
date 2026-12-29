@@ -1876,19 +1876,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Enrutadores (Routers).</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Puentes (Bridges).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Conmutadores (Switches).</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Conmutación de circuitos y paquetes](doc:Fuentes.Cisco.Switching#ref-kb-network-switching-contraste).
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Concentradores (Hubs).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p71) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1900,25 +1900,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Está hecha esencialmente de plástico, construida de polimetilmetacrilato envuelto en polímeros fluoruros.</p>
 
-⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Permite aprovechar todo el ancho de banda y hacerlo sin pérdidas.</p>
 
-⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Ofrece un núcleo conductor menor que el de la fibra tradicional.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
+[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Es muy flexible, lo que hace que se pueda usar sin problema en instalaciones donde los tubos son antiguos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.IEC.POF#ref-pof-2023-p72) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1930,25 +1924,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ::1/128</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> 224.0.0.0/4</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> FF00::/8</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Direccionamiento IPv6](doc:Fuentes.RFC4291#ref-kb-ipv6-multicast).
+[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> FC00::/7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.RFC4291#ref-ipv6-2023-p73) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1961,19 +1949,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> El modelo OSI se compone de 7 niveles, pero se pude asimilar a un modelo de referencia simplificado de solamente 2 niveles:<br />
 TCP (Niveles 1 a 4) e IP (Niveles 5, 6 y 7).</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Modelo TCP/IP](doc:Fuentes.RFC1122#ref-kb-tcpip-layers-contraste).
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Las entidades en un nivel N+1 ofrecen servicios que son utilizados por las entidades del nivel N.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Modelo OSI: siete capas y servicios](doc:Fuentes.ITU.X200#ref-kb-osi-layers-examen).
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Un servicio no confirmado utiliza 3 de las 4 primitivas: Request, Indication, Response.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ITU.X200#ref-osi-2023-p74) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1987,25 +1975,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ICANN</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ITU</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [ITU / UIT](doc:Fuentes.ITU#ref-kb-itu).
+[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> IEEE</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> TIA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.ITU#ref-itu-2023-p75) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
