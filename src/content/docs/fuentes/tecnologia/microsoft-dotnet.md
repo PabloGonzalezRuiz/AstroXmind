@@ -33,3 +33,7 @@ slug: fuentes/tecnologia/microsoft-dotnet
 - POCO significa *Plain Old CLR Object*; también se usa la expansión *plain old class object*.
 
 **Matiz importante:** no es una restricción del lenguaje C# ni de todos los POCO del mundo .NET. La propia documentación de [Entity Framework](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/terminology) utiliza POCO para entidades independientes de su infraestructura de persistencia, y [EF Core/DDD](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-implementation-entity-framework-core) admite que esas entidades encapsulen comportamiento mediante métodos y campos privados. En ese uso más amplio D no es universalmente falsa. El enunciado y alternativas reproducen de cerca la definición estricta del glosario; se conserva respuesta oficial D sin enseñar una generalización errónea. III.5. [Volver a la pregunta 49](doc:TAI.Examen.Y2023.S1#ref-q-ce99bcf2a9e3f1b1c598a9e3a2f98d0529162eff7e158e0177aa0529041989a0) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-dotnet-2023-si9">Aplicaciones de escritorio .NET</h2>
+
+✅ 2023 supuesto I P9 A. .NET MAUI permite interfaces nativas multiplataforma; Blazor Hybrid integra componentes Razor en una aplicación nativa mediante WebView, por lo que también permite aplicaciones de escritorio híbridas. JavaFX pertenece al ecosistema Java; WebView es un componente de visualización web. [MAUI](https://learn.microsoft.com/dotnet/maui/what-is-maui).
