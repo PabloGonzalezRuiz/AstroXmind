@@ -25,6 +25,13 @@ Hosts y servicios se supervisan mediante agentes, SNMP y comprobaciones activas 
 
 IV.1/IV.2. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
+⚠ 2023 supuesto II P8 C. Checkmk monitoriza hosts y servicios; no realiza la función de proxy-caché HTTP solicitada. [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S5#ref-q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+
 <h2 id="ref-kb-nagstamon">Nagstamon · cliente de monitorización de estados</h2>
 
 ⚠ 2023 supuesto II P4 D · distractor real, formulación amplia. Monitor de escritorio que conecta con servidores de monitorización (p. ej. Nagios, Icinga, Checkmk, Zabbix), resume estados de hosts/servicios y muestra avisos. Funciona en entornos de escritorio Linux, además de otros sistemas. No constituye por sí mismo el servidor que ejecuta comprobaciones de infraestructura. [Descripción oficial](https://nagstamon.de/). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-grafana">Grafana · visualización y observabilidad</h2>
+
+⚠ 2023 supuesto II P8 B. Consulta y visualiza métricas, logs y trazas de fuentes diversas y permite alertas y dashboards. [Grafana OSS](https://grafana.com/docs/grafana/latest/introduction/). No es el proxy-caché solicitado. [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S5#ref-q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

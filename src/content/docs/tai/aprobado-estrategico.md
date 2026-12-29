@@ -535,3 +535,5 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [JSON.stringify · distractor 2023 supuesto I reserva 5](doc:Fuentes.RFC8259#ref-kb-json-stringify)
 - [Redis · distractor 2023 supuesto II P4 (literal Reddis)](doc:Fuentes.Database.Theory#ref-kb-redis)
 - [Nagstamon · distractor 2023 supuesto II P4 (cliente de monitorización)](doc:Fuentes.Checkmk#ref-kb-nagstamon)
+- [InfluxDB · distractor 2023 supuesto II P8](doc:Fuentes.Database.Theory#ref-kb-influxdb)
+- [Grafana · distractor 2023 supuesto II P8](doc:Fuentes.Checkmk#ref-kb-grafana)

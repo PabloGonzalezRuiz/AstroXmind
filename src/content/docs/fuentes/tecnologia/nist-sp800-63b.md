@@ -47,3 +47,5 @@ Fuentes: [Referencia 1](https://pages.nist.gov/800-63-4/sp800-63b.html).
 <h2 id="ref-mfa-2023-sii9">Doble factor y SMS</h2>
 
 ✅ 2023 supuesto II P9 C. Contraseña más código SMS combina conocimiento y posesión cuando se verifica independientemente. SMS solo no implica MFA; es un mecanismo restringido y menos resistente al phishing. A y B no identifican dos factores; D designa uno.
+
+Véase [MFA y factores](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste). C presupone que SMS se añade al factor previo (p. ej. contraseña); ni SMS aislado ni dos contraseñas bastan. NIST 800-63B-4 §3.1.3.3 restringe PSTN y exige alternativas; vigilar cambio de SIM o portabilidad. A y B son expresiones genéricas, no identifican dos factores; D es lo contrario. IV.6. [Volver a la pregunta 9](doc:TAI.Examen.Y2023.S5#ref-q-5ffbf9e1d0777873052c979eb24d6f1ee1ed812165a44754808055b6e862aabd) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

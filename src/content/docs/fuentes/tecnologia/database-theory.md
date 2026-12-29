@@ -93,3 +93,7 @@ El mapeo externo/conceptual e interno/conceptual favorece independencia de datos
 <h2 id="ref-kb-redis">Redis · almacén de datos en memoria</h2>
 
 ⚠ 2023 supuesto II P4 B. El literal oficial «Reddis» se conserva; la documentación del producto **Redis** acredita un almacén de estructuras de datos en memoria, útil como base de datos NoSQL clave-valor/caché y mensajería, con opciones de persistencia en disco. No equivale al servidor de monitorización solicitado. [Redis: introducción](https://redis.io/docs/latest/get-started/) · [tipos NoSQL](doc:Fuentes.Database.Theory#ref-kb-nosql-types-contraste). No afirmar que no exista alguna herramienta externa con nombre parecido. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-influxdb">InfluxDB · datos de series temporales</h2>
+
+⚠ 2023 supuesto II P8 A. Base de datos optimizada para mediciones por tiempo (métricas, sensores, eventos); permite almacenar, consultar y procesar series temporales. [InfluxDB v2](https://docs.influxdata.com/influxdb/v2/). Puede alimentar paneles de Grafana, no sustituye al proxy-caché HTTP. [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S5#ref-q-1f79967e5d043e588ae0277a4ee92e13b7208d3ce8f97f2c40e076eb0e9cd873) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

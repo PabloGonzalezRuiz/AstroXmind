@@ -9218,10 +9218,329 @@
       ],
       "next": "W22-L02",
       "commit": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac"
+    },
+    {
+      "task": "W22-L02",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "2473bfc9e4637ab4dd71d275c9aecfd7ca690bdb",
+      "commitMessage": "tai(wiki-final): W22-L02 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/grafana/overview/1-original.md",
+        "semantic/sources/influxdb-v2/write-query/1-original.md",
+        "semantic/sources/iproute2/neigh-flush/1-original.md",
+        "semantic/sources/iptables/name/1-original.md",
+        "semantic/sources/linux-arp/delete/1-original.md",
+        "semantic/sources/nist-sp80063b4/pstn/1-original.md",
+        "semantic/sources/rfc-8314/imaps/1-original.md",
+        "semantic/sources/rfc-8314/pop3s/1-original.md",
+        "semantic/sources/rfc-8314/submissions/1-original.md",
+        "semantic/sources/squid-http2/status/1-original.md",
+        "src/content/docs/fuentes/tecnologia/checkmk.md",
+        "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "src/content/docs/fuentes/tecnologia/mail-protocols.md",
+        "src/content/docs/fuentes/tecnologia/nist-sp800-63b.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "src/content/docs/fuentes/tecnologia/rfc-826.md",
+        "src/content/docs/fuentes/tecnologia/squid-config.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 2,
+        "activeOrContextReferencesAdded": 2,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 7,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 484,
+        "newDistinctRouteTargets": 486
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:6",
+          "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "Libre-2023-2023Libre1:supuesto ii:0:8",
+          "Libre-2023-2023Libre1:supuesto ii:0:9",
+          "Libre-2023-2023Libre1:supuesto ii:0:10"
+        ],
+        "letters": [
+          "b",
+          "c",
+          "d",
+          "c",
+          "c"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout, right column Supuesto II; exact scope and letters checked against bank"
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf",
+          "verification": "Original questionnaire mirror checked, pp.12–14 as relevant; literals, UIDs and provenance unchanged."
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+        "catalogRelevantKeysPresent": [
+          "kb-arp",
+          "kb-ipv4-limites",
+          "kb-mail-ports",
+          "kb-mfa",
+          "kb-squid"
+        ],
+        "catalogFrequency": {
+          "kb-arp": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv4-limites": {
+            "directOrdinary": 4,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-mail-ports": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-mfa": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-squid": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "semanticDestinations": {
+          "6": {
+            "key": "kb-arp",
+            "canonicalDestination": "Fuentes.RFC826#ref-arp-2023-sii6",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC826#ref-arp-2023-sii6",
+              "b": "Fuentes.RFC826#ref-arp-2023-sii6",
+              "c": "Fuentes.RFC826#ref-arp-2023-sii6",
+              "d": "Fuentes.RFC826#ref-arp-2023-sii6"
+            },
+            "sources": [
+              {
+                "url": "https://man7.org/linux/man-pages/man8/arp.8.html",
+                "scope": "Linux net-tools syntax",
+                "originalPath": "semantic/sources/linux-arp/delete/1-original.md",
+                "sha256": "7219e07308300d912697d28439e65e9447460d37256113c4074f11de0523e13d"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man8/ip-neighbour.8.html",
+                "scope": "iproute2 neighbor management",
+                "originalPath": "semantic/sources/iproute2/neigh-flush/1-original.md",
+                "sha256": "39bd155542ac7dd885d11114539a75071c46fc999b7bbd501015d2d8e7cfe986"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man8/iptables.8.html",
+                "scope": "Packet filtering rather than ARP",
+                "originalPath": "semantic/sources/iptables/name/1-original.md",
+                "sha256": "b885208032d041e70a5eb8a891b2848af74fcd529e24ab979aed7df346bd28a7"
+              }
+            ],
+            "distinction": {
+              "a": "Forma no documentada para borrar ARP; ip neigh del/flush son operaciones específicas.",
+              "b": "arp -d identifica borrado de entrada(s), requiere argumento según sistema; en Linux arp -d HOST.",
+              "c": "iptables gestiona reglas de filtrado; -d significa destino, no eliminar vecinos.",
+              "d": "ip flush no selecciona objeto neigh ni alcance: forma incompleta."
+            },
+            "program2026": "IV.1/IV.9"
+          },
+          "7": {
+            "key": "kb-ipv4-limites",
+            "canonicalDestination": "Fuentes.RFC1812#ref-cidr-2023-sii7",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC1812#ref-cidr-2023-sii7",
+              "b": "Fuentes.RFC1812#ref-cidr-2023-sii7",
+              "c": "Fuentes.RFC1812#ref-cidr-2023-sii7",
+              "d": "Fuentes.RFC1812#ref-cidr-2023-sii7"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1812.html#section-2.2.5.2",
+                "scope": "W22-L01",
+                "originalPath": "semantic/sources/rfc-1812/contiguous-prefix/1-original.md",
+                "sha256": "5fa75247954c3ffec9d0d012e616c80fd0f28f3b23bc46b7c30e453fdee98571",
+                "reused": true
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4632.html#section-3.1",
+                "scope": "W22-L01",
+                "originalPath": "semantic/sources/rfc-4632/prefix-size-table/1-original.md",
+                "sha256": "ee1dccaeb4a65cb826ba95289f42cce31aee7891cc6723df7b2c3848aceb9f11",
+                "reused": true
+              }
+            ],
+            "distinction": {
+              "a": "Broadcast .255 corresponde al /24, no al /26.",
+              "b": "Son primer y último host usable, no red y broadcast.",
+              "c": "Red .0, broadcast .63 (64 direcciones).",
+              "d": "Red/broadcast de segunda subred .64/26."
+            },
+            "program2026": "IV.8–9"
+          },
+          "8": {
+            "key": "kb-squid",
+            "canonicalDestination": "Fuentes.Squid.Config#ref-squid-2023-sii8",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Database.Theory#ref-kb-influxdb",
+              "b": "Fuentes.Checkmk#ref-kb-grafana",
+              "c": "Fuentes.Checkmk#ref-checkmk-2023-sii4",
+              "d": "Fuentes.Squid.Config#ref-squid-2023-sii8"
+            },
+            "sources": [
+              {
+                "url": "https://wiki.squid-cache.org/Features/HTTP2",
+                "scope": "Official project wiki, version TBC; native HTTP/2 not established",
+                "originalPath": "semantic/sources/squid-http2/status/1-original.md",
+                "sha256": "fda70cb55c80c6f074cae583f1ed82af2c79f6d91657fe54970ec2262bf33344"
+              },
+              {
+                "url": "https://docs.influxdata.com/influxdb/v2/",
+                "scope": "InfluxData v2 reference",
+                "originalPath": "semantic/sources/influxdb-v2/write-query/1-original.md",
+                "sha256": "7907c94842f117238dd809f74e5a569e8bd0195bea1bb6b89dc6d610e078ced7"
+              },
+              {
+                "url": "https://grafana.com/docs/grafana/latest/introduction/",
+                "scope": "Official Grafana overview",
+                "originalPath": "semantic/sources/grafana/overview/1-original.md",
+                "sha256": "d3ef052eab95f37edf1982b50095c0597cd09ba65189998948f826ebe1f233aa"
+              },
+              {
+                "url": "https://docs.checkmk.com/latest/en/agent_linux.html",
+                "scope": "W22-L01",
+                "originalPath": "semantic/sources/checkmk/linux-agent/1-original.md",
+                "sha256": "2ff955e497d8a4ea71c6b16bcc2054111bba1503a3d568151251de4070835d70",
+                "reused": true
+              }
+            ],
+            "distinction": {
+              "a": "InfluxDB: base de datos de series temporales.",
+              "b": "Grafana: consulta, dashboards y alertas.",
+              "c": "Checkmk: plataforma de monitorización, no proxy.",
+              "d": "Squid es el proxy-caché; soporte nativo HTTP/2 no demostrado, tunneling HTTPS no equivale a cachear HTTP/2."
+            },
+            "program2026": "II.5/IV.2–3/9; HTTP2 qualification"
+          },
+          "9": {
+            "key": "kb-mfa",
+            "canonicalDestination": "Fuentes.NIST.SP80063B#ref-mfa-2023-sii9",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.SP80063B#ref-mfa-2023-sii9",
+              "b": "Fuentes.NIST.SP80063B#ref-mfa-2023-sii9",
+              "c": "Fuentes.NIST.SP80063B#ref-mfa-2023-sii9",
+              "d": "Fuentes.NIST.SP80063B#ref-mfa-2023-sii9"
+            },
+            "sources": [
+              {
+                "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+                "scope": "§3.1.3.3 and alternatives; distinct categories §3",
+                "originalPath": "semantic/sources/nist-sp80063b4/pstn/1-original.md",
+                "sha256": "1bafa66af5f4563a1a10b64aa337db26e5d2abfb16548b32c958351b7117f945"
+              }
+            ],
+            "distinction": {
+              "a": "Expresión genérica, no especifica factores distintos.",
+              "b": "Autenticación electrónica puede ser de uno o más factores, no identifica el segundo.",
+              "c": "Doble factor si SMS complementa un factor previo independiente.",
+              "d": "Factor único no describe dos factores."
+            },
+            "program2026": "IV.6"
+          },
+          "10": {
+            "key": "kb-mail-ports",
+            "canonicalDestination": "Fuentes.Mail.Protocols#ref-mail-2023-sii10",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Mail.Protocols#ref-mail-2023-sii10",
+              "b": "Fuentes.Mail.Protocols#ref-mail-2023-sii10",
+              "c": "Fuentes.Mail.Protocols#ref-mail-2023-sii10",
+              "d": "Fuentes.Mail.Protocols#ref-mail-2023-sii10"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8314.html#section-3.1",
+                "scope": "POP3S",
+                "originalPath": "semantic/sources/rfc-8314/pop3s/1-original.md",
+                "sha256": "8be1a017ffa8a3da49eb8e5498642719275cc06b597e1c7e056a942d2953f38d"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8314.html#section-3.2",
+                "scope": "IMAPS",
+                "originalPath": "semantic/sources/rfc-8314/imaps/1-original.md",
+                "sha256": "d0c9ab5d2bb22d4a0d63d45781151aa8d01651cca79a3e7ddadf7624bee3dd65"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8314.html#section-3.3",
+                "scope": "SMTP submission",
+                "originalPath": "semantic/sources/rfc-8314/submissions/1-original.md",
+                "sha256": "14d7712b3435b5b0a64105b74564aad507662d23c433caa6bf1f159dc5d2d5c5"
+              }
+            ],
+            "distinction": {
+              "a": "Intercambia POP3S 995 e IMAPS 993; SMTP 465 sí.",
+              "b": "POP 995 correcto; SMTP 495 e IMAP 963 no.",
+              "c": "POP3S 995, submissions 465, IMAPS 993, TLS implícito.",
+              "d": "IMAP 993 correcto; POP 965 y SMTP 495 no."
+            },
+            "program2026": "IV.3/IV.6"
+          }
+        },
+        "route": "484 targets preserved; 486 now.",
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero events W22-L02. Manual, no production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, anchor exactness, direct returns, old route and source hashes validated; unrelated groups untouched; grouped build/render and acceptance pending. P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido. navigation:check y semantic:check completados con exit 0.",
+        "additional": []
+      },
+      "remaining": [
+        "W22-L03: 2023 supuesto II ordinario, preguntas 11–15; W25–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+        "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
+        "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido."
+      ],
+      "next": "W22-L03"
     }
   ],
   "remaining": [
-    "W22-L02: 2023 supuesto II ordinario 6–10; W22–W60",
+    "W22-L03: 2023 supuesto II ordinario, preguntas 11–15; W25–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
@@ -9230,9 +9549,10 @@
     "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
     "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
     "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
-    "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23."
+    "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
+    "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido."
   ],
-  "next": "W22-L02",
+  "next": "W22-L03",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -9279,8 +9599,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W22-L02",
-    "exactScope": "2023 supuesto II ordinario, preguntas 6–10 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S5; contrastar texto y definitiva CPS y reutilizar destinos ya trabajados en W18–W22, especialmente /26 y las figuras originales pp. 11–12 contrastadas en W22-L01. Continuar W22-L03, 11–15.",
+    "task": "W22-L03",
+    "exactScope": "2023 supuesto II ordinario, preguntas 11–15",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

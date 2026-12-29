@@ -206,19 +206,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ip delete cache</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC826#ref-arp-2023-sii6). Forma no documentada para borrar ARP; ip neigh del/flush son operaciones específicas.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> arp -d</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC826#ref-arp-2023-sii6). arp -d identifica borrado de entrada(s), requiere argumento según sistema; en Linux arp -d HOST.
 
 <p><strong>C) Distractor.</strong> iptables -d mac</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC826#ref-arp-2023-sii6). iptables gestiona reglas de filtrado; -d significa destino, no eliminar vecinos.
 
 <p><strong>D) Distractor.</strong> ip flush</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC826#ref-arp-2023-sii6). ip flush no selecciona objeto neigh ni alcance: forma incompleta.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -231,19 +231,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 10.20.30.0 y 10.20.30.255</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii7). Broadcast .255 corresponde al /24, no al /26.
 
 <p><strong>B) Distractor.</strong> 10.20.30.1 y 10.20.30.62</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii7). Son primer y último host usable, no red y broadcast.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 10.20.30.0 y 10.20.30.63</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii7). Red .0, broadcast .63 (64 direcciones).
 
 <p><strong>D) Distractor.</strong> 10.20.30.64 y 10.20.30.127</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii7). Red/broadcast de segunda subred .64/26.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -256,19 +256,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> INFLUXDB</p>
 
-[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-influxdb). InfluxDB: base de datos de series temporales.
 
 <p><strong>B) Distractor.</strong> GRAFANA</p>
 
-[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Checkmk#ref-kb-grafana). Grafana: consulta, dashboards y alertas.
 
 <p><strong>C) Distractor.</strong> CHECK_MK</p>
 
-[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4). Checkmk: plataforma de monitorización, no proxy.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> SQUID</p>
 
-[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Squid.Config#ref-squid-2023-sii8). Squid es el proxy-caché; soporte nativo HTTP/2 no demostrado, tunneling HTTPS no equivale a cachear HTTP/2.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -281,19 +281,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Factor electrónico de autenticación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9). Expresión genérica, no especifica factores distintos.
 
 <p><strong>B) Distractor.</strong> Autenticación electrónica de usuarios.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9). Autenticación electrónica puede ser de uno o más factores, no identifica el segundo.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Doble factor de autenticación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9). Doble factor si SMS complementa un factor previo independiente.
 
 <p><strong>D) Distractor.</strong> Factor único de autenticación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9). Factor único no describe dos factores.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -306,19 +306,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> POP:993 / SMTP:465 / IMAP:995</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10). Intercambia POP3S 995 e IMAPS 993; SMTP 465 sí.
 
 <p><strong>B) Distractor.</strong> POP:995 / SMTP:495 / IMAP:963</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10). POP 995 correcto; SMTP 495 e IMAP 963 no.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> POP:995 / SMTP:465 / IMAP:993</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10). POP3S 995, submissions 465, IMAPS 993, TLS implícito.
 
 <p><strong>D) Distractor.</strong> POP:965 / SMTP:495 / IMAP:993</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10). IMAP 993 correcto; POP 965 y SMTP 495 no.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
