@@ -57,3 +57,7 @@ Redirección fraudulenta hacia un sitio falso, por ejemplo mediante manipulació
 Vishing: suplantación e ingeniería social mediante llamada de voz; smishing usa mensajes de texto y phishing otros canales electrónicos. Tailgating/piggybacking: acceso físico no autorizado siguiendo a un individuo habilitado al cruzar el control de acceso; los términos se utilizan a menudo como sinónimos, aunque algunas taxonomías diferencian entre consentimiento y ausencia de consentimiento. En el supuesto II de 2024 la CPS acepta ambos.
 
 Fuentes: [Referencia 1](https://www.cisa.gov/sites/default/files/2024-08/ISC-Managing-Risk-of-Adverse-Involuntary-Employee-Separations_508__2024-05-30.pdf).
+
+<h2 id="ref-waf-2023-sii19">Cortafuegos de aplicaciones web</h2>
+
+✅ 2023 supuesto II P19 B. WAF filtra y monitoriza tráfico HTTP de aplicaciones web. WAT, VFN y WFL7 no son denominaciones equivalentes normalizadas; un WAF opera en capa de aplicación.
