@@ -2637,7 +2637,8 @@
         "W13–17 ongoing per lot; Q37 annulled, reason not documented; Q40 B technically ambiguous, CPS A preserved; no attribution of tribunal source beyond explicit MÉTRICA",
         "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
       ],
-      "next": "W18-L09"
+      "next": "W18-L09",
+      "commit": "c25a0f91e33c1264c2eaa3ec0b1900c475612d68"
     }
   ],
   "remaining": [
@@ -2672,7 +2673,8 @@
     "W18-L04": "1063715ed341075947d7ef0193bfe02082230ccb",
     "W18-L05": "9ca0c7f1bb2346c8b9811f04e48e5e1217bb91ee",
     "W18-L06": "d54bd04a487e556c487c2c5eba831e8f430a8e91",
-    "W18-L07": "9057886479d723303676f925486cc6ebb4e1895b"
+    "W18-L07": "9057886479d723303676f925486cc6ebb4e1895b",
+    "W18-L08": "c25a0f91e33c1264c2eaa3ec0b1900c475612d68"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
