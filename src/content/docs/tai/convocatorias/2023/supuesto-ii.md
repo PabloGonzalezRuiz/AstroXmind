@@ -461,19 +461,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> VirtualMachine</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> VirtualDomain</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> VirtualHost</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Apache: VirtualHost](doc:Fuentes.Apache.VirtualHost#ref-kb-apache-virtualhost).
+[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> VirtualIp</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -486,19 +486,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> untagged</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> tagged</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [VLAN IEEE 802.1Q](doc:Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen).
+[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> id</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> trunk</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -510,19 +510,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> NADA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> CADA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ADA</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [CCN: ADA, análisis de malware](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste).
+[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> SADA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -536,19 +536,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WAT - Web Administration Tool</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> WAF - Web Application Firewall</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [WAF: cortafuegos de aplicaciones web](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-waf).
+[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> VFN - Virtual Firewall Network</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> WFL7 - Web Firewall Layer 7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -561,23 +561,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> route show</p>
 
-⚠ Destino candidato · contraste pendiente: [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> ip route ls</p>
 
-⚠ Destino candidato · contraste pendiente: [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> route print</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Windows: tabla de rutas](doc:Fuentes.Microsoft.Route#ref-kb-windows-route).
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> ip route print</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
