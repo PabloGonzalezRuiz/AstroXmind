@@ -5122,7 +5122,8 @@
         "W13–17 ongoing per lot; preserve original snippets; prior CHAIN-LITE candidate links outside lot not certified",
         "W19–W60; grouped build and human acceptance pending; W43 final CMIP curricular review"
       ],
-      "next": "W18-L15"
+      "next": "W18-L15",
+      "commit": "fafefb2efdb480e8b6d02594501d70b70723a0df"
     }
   ],
   "remaining": [
@@ -5163,7 +5164,8 @@
     "W18-L10": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434",
     "W18-L11": "6aa9642b98805c6a8862b3032c92dd013e157119",
     "W18-L12": "ef1619dabfa69a8afd21a26c63d0a9babb6b1cdd",
-    "W18-L13": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d"
+    "W18-L13": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d",
+    "W18-L14": "fafefb2efdb480e8b6d02594501d70b70723a0df"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
