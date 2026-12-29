@@ -438,12 +438,35 @@
         "1490 distractor occurrences missing candidate destinations; linked ones not all semantically sufficient; W12–W60"
       ],
       "next": "W12"
+    },
+    {
+      "task": "W12",
+      "status": "passed-existing-linked-returns",
+      "parentCommit": "e955b07d796ecfdec8169103215247109640686f",
+      "commitMessage": "tai(wiki-final): W12 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 2700,
+        "references": 844
+      },
+      "evidence": {
+        "rendered": "844 candidate canonical link occurrences with corresponding exact incoming citation; 675/675 return links to exam and strategic route; 193/193 prior route references; zero errors",
+        "limit": "no human Desktop/TCL acceptance; missing options have no canonical return until reconciled"
+      },
+      "remaining": [
+        "W13–W60; semantic review and additional content pending"
+      ],
+      "next": "W13"
     }
   ],
   "remaining": [
-    "1490 distractor occurrences missing candidate destinations; linked ones not all semantically sufficient; W12–W60"
+    "W13–W60; semantic review and additional content pending"
   ],
-  "next": "W12",
+  "next": "W13",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
