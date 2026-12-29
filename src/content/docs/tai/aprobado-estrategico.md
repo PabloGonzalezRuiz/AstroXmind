@@ -241,6 +241,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [macOS: cronología Sierra a Ventura · ✅ 2023 P31 · histórico, no priorizar](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions)
 - [SQL Server: DQS · distractor 2023 P35 · retirado en 2025, histórico](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-dqs)
 
+- [ANSI/SPARC: tres esquemas · 2023 P37 ANULADA, sin peso de respuesta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -290,3 +292,15 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [BDOO: esquema de clases y tipos · distractor 2023 P34 (matiz)](doc:Fuentes.Database.Theory#ref-kb-object-db-schema)
 - [SQL Server: replicación · distractor 2023 P35](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-replication)
 - [SQL Server: motor de base de datos · distractor 2023 P35](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-engine)
+- [MÉTRICA v3: entidad · ✅ 2023 P36](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-er-entity)
+- [MÉTRICA v3: atributo · distractor 2023 P36](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-er-attributes)
+- [MÉTRICA v3: dominio · distractor 2023 P36](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-domain)
+- [MÉTRICA v3: identificador y clave candidata · distractor 2023 P36](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-key)
+- [Intérprete · distractor 2023 P38](doc:Fuentes.Programming.Languages#ref-kb-interpreter)
+- [Compilador · distractor 2023 P38](doc:Fuentes.Programming.Languages#ref-kb-compiler)
+- [Transpilador · ✅ 2023 P38 (negativa)](doc:Fuentes.Programming.Languages#ref-kb-transpiler)
+- [Compilador cruzado · distractor 2023 P38](doc:Fuentes.Programming.Languages#ref-kb-cross-compiler)
+- [C++: sobrecarga · ✅ 2023 P39](doc:Fuentes.CPP.Language#ref-kb-oop-overloading)
+- [C++: tamaño de array inferido · distractor 2023 P40](doc:Fuentes.CPP.Language#ref-kb-collection-array)
+- [Java: bytecode · distractor ambiguo 2023 P40](doc:Fuentes.Oracle.JVMS#ref-kb-java-bytecode)
+- [Generaciones de lenguajes · distractor 2023 P40](doc:Fuentes.Programming.Languages#ref-kb-language-generations)

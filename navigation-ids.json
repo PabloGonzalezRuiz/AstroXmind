@@ -595,6 +595,10 @@
     "Fuentes.T10.SCSI",
     "Fuentes.Quantum.DLT",
     "Fuentes.Apple.MacOSVersions",
-    "Fuentes.Microsoft.WindowsInterop"
+    "Fuentes.Microsoft.WindowsInterop",
+    "Fuentes.METRICA.V3.Tecnicas",
+    "Fuentes.Programming.Languages",
+    "Fuentes.CPP.Language",
+    "Fuentes.Oracle.JVMS"
   ]
 }

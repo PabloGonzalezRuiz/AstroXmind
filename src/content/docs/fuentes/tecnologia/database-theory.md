@@ -74,3 +74,15 @@ El OID identifica un objeto aunque cambien sus atributos o coincidan sus valores
 Fuentes: [Referencia 1](https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/Manifesto.html).
 
 ⚠ Distractor 2023 P34 C (requisito real): el objeto tiene identidad independiente de su valor, diferenciando identidad de igualdad de estado. [Object identity en el manifiesto](https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/node4.html). [Volver a la pregunta 34](doc:TAI.Examen.Y2023.S1#ref-q-3ffe94f7907ac1931b199318dafaf766f444d05b028b4d1db9f01ce12863d7fb) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-ansi-sparc">Arquitectura de tres esquemas ANSI/SPARC</h2>
+
+⚠ 2023 P37 ANULADA. Sin respuesta oficial ni peso histórico de respuesta correcta; se conserva el contraste conceptual. [Informe del grupo ANSI/X3/SPARC NBSIR 85-3173, §2.2 y 4.1.1](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3173.pdf#page=19).
+
+| Nivel | Función |
+| --- | --- |
+| Externo | Vistas de los usuarios o aplicaciones; seleccionan la información que necesitan. |
+| Conceptual (lógico global) | Estructura común de datos, relaciones y restricciones, independiente de vistas particulares y almacenamiento. |
+| Interno (físico) | Representación almacenada y mecanismos de acceso, orientados a eficiencia. |
+
+El mapeo externo/conceptual e interno/conceptual favorece independencia de datos. «Contextual» no es un cuarto nivel ni el nombre del conceptual; «interno» no equivale al esquema lógico global. Tanto C como D son cuestionables en la formulación ofrecida. No se presupone que ese sea el motivo administrativo de la anulación. II.5, III.1; referencia de contexto, no respuesta puntuable. [Volver a la pregunta 37](doc:TAI.Examen.Y2023.S1#ref-q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

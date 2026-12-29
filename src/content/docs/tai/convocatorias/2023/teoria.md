@@ -985,20 +985,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Un atributo se define sobre diversos dominios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-er-attributes). Alterada: un atributo se define sobre un dominio, no diversos.
 
 <p><strong>B) Distractor.</strong> El dominio no tiene existencia propia y depende de las entidades, las relaciones o los atributos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-domain). Alterada: el dominio existe independientemente de entidades, relaciones y atributos.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> La entidad es aquel objeto, real o abstracto, acerca del cual se desea almacenar información en la base de datos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-er-entity). Correcta CPS; coincide con la definición de entidad en MÉTRICA v3.
 
 <p><strong>D) Distractor.</strong> La clave candidata es el conjunto de atributos que garantizan la unicidad de las ocurrencias e identifican la ocurrencia<br />
 unívocamente.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-key). Incompleta: unicidad también corresponde a superclave; para clave candidata se exige además minimalidad por inclusión. MÉTRICA denomina identificador principal al conjunto mínimo.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1014,19 +1014,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Alternativa histórica.</strong> El nivel externo contiene las vistas externas de la base de datos y permite a cada tipo de usuario ver sólo aquella parte del<br />
 esquema que le interesa.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc). Compatible con el nivel externo; vistas de usuario/aplicación.
 
 <p><strong>B) Alternativa histórica.</strong> El nivel físico define cómo se almacenan los datos y los métodos de acceso.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc). Compatible con nivel interno/físico: almacenamiento y acceso.
 
 <p><strong>C) Alternativa histórica.</strong> El nivel contextual define el formato de los campos.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc). Alterada: los tres niveles son externo, conceptual e interno; no existe nivel contextual en esta arquitectura.
 
 <p><strong>D) Alternativa histórica.</strong> El nivel interno también recibe el nombre de nivel lógico.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc). Alterada: interno corresponde a almacenamiento físico; conceptual al modelo lógico global. Pregunta anulada; ninguna letra oficial.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1038,21 +1038,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Un intérprete es un programa que ejecuta directamente las instrucciones escritas en un lenguaje de programación dado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-interpreter). Definición real simplificada: la interpretación ejecuta instrucciones; puede usar código intermedio compilado.
 
 <p><strong>B) Distractor.</strong> Un compilador es un programa que transforma el código fuente de un programa a su equivalente en otro lenguaje de<br />
 programación de más bajo nivel.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-compiler). Definición convencional: traducción a código destino de menor nivel habitual, no requisito universal de compilación.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Un transpilador es un programa que hace de intérprete y de compilador al mismo tiempo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-transpiler). Respuesta CPS por ser falsa: transpilador traduce fuente a fuente, no se define como intérprete y compilador simultáneo.
 
 <p><strong>D) Distractor.</strong> Un compilador cruzado o cross compiler es un compilador capaz de crear código ejecutable para otra plataforma distinta a<br />
 aquélla en la que se ejecuta.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-cross-compiler). Real: host y target distintos; no confundir host con build.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1065,19 +1065,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Funciones dobles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CPP.Language#ref-kb-oop-overloading). Denominación inventada para la regla de C++; funciones sobrecargadas.
 
 <p><strong>B) Distractor.</strong> Funciones repetidas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CPP.Language#ref-kb-oop-overloading). Denominación inventada como término técnico de esta regla; no confundir con definiciones duplicadas.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Funciones sobrecargadas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CPP.Language#ref-kb-oop-overloading). Correcta: sobrecarga, mismo nombre y firmas diferenciables.
 
 <p><strong>D) Distractor.</strong> En C++ no se puede nombrar más de una función con el mismo nombre.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CPP.Language#ref-kb-oop-overloading). Alterada: C++ sí lo permite por sobrecarga; no basta con cambiar solo el tipo de retorno.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1090,25 +1090,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) ✅ Respuesta oficial.</strong> Un array o vector es un tipo de dato estructurado que permite almacenar un conjunto de datos homogéneo donde cada<br />
 elemento se almacena de forma consecutiva en memoria.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Arrays / vectores](doc:Fuentes.NIST.DADS#ref-kb-arrays).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.DADS#ref-kb-arrays). Correcta CPS: array convencional de elementos homogéneos almacenados contiguamente.
 
 <p><strong>B) Distractor.</strong> Bytecode es el código binario obtenido tras el proceso de compilación (Java).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-kb-java-bytecode). Ambigua: javac produce bytecode en formato binario class; no equivale necesariamente a código máquina nativo ni todo el class es bytecode. Oracle confirma la lectura técnicamente válida; CPS A, sin motivo oficial localizado.
 
 <p><strong>C) Distractor.</strong> C++ es un lenguaje de segunda generación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-language-generations). Alterada: 2GL es ensamblador; C++ es de alto nivel, habitualmente 3GL.
 
 <p><strong>D) Distractor.</strong> En C++ la declaración del array: «int vector2[] = {1,2,3,4,10,9,80,70,19};», es incorrecta.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CPP.Language#ref-kb-collection-array). Alterada: lista de nueve inicializadores permite inferir el tamaño, declaración válida en C++.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

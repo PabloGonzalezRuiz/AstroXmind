@@ -2266,14 +2266,386 @@
       ],
       "next": "W18-L08",
       "commit": "9057886479d723303676f925486cc6ebb4e1895b"
+    },
+    {
+      "task": "W18-L08",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "9d446feaa7f69321662a8693946b402069bd3c81",
+      "commitMessage": "tai(wiki-final): W18-L08 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/cpp-language/array-aggregate-init/1-original.md",
+        "semantic/sources/cpp-language/array-contiguity/1-original.md",
+        "semantic/sources/cpp-language/overloading/1-original.md",
+        "semantic/sources/database-theory/ansi-sparc-three-schema/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/clave-minimal/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/mer-entidad-atributo-dominio/1-original.md",
+        "semantic/sources/oracle-jvms/class-file-bytecode/1-original.md",
+        "semantic/sources/oracle-jvms/javac/1-original.md",
+        "semantic/sources/programming-languages/gcc-host-target/1-original.md",
+        "semantic/sources/programming-languages/ibm-compilation-classification/1-original.md",
+        "semantic/sources/programming-languages/python-interpreter/1-original.md",
+        "semantic/sources/programming-languages/typescript-transpile/1-original.md",
+        "src/content/docs/fuentes/tecnologia/cpp-language.md",
+        "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md",
+        "src/content/docs/fuentes/tecnologia/nist-dads.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jvms.md",
+        "src/content/docs/fuentes/tecnologia/programming-languages.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "annulledAlternatives": 4,
+        "referencesAdded": 13,
+        "activeOrContextReferencesAdded": 12,
+        "historicalOrPendingReferencesAdded": 1,
+        "canonicalDocumentsReused": 2,
+        "canonicalDocumentsAdded": 4
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:36",
+          "Libre-2023-2023Libre1:primera parte:0:37",
+          "Libre-2023-2023Libre1:primera parte:0:38",
+          "Libre-2023-2023Libre1:primera parte:0:39",
+          "Libre-2023-2023Libre1:primera parte:0:40"
+        ],
+        "letters": [
+          "c",
+          "ANULADA",
+          "c",
+          "c",
+          "a"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 36–40; Q37 ANULADA"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; all 14 relevant keys reused, existing database-theory and NIST DADS reused; four missing partial canonical source documents added. No duplicate array concept.",
+        "catalogRelevantKeysPresent": [
+          "kb-ansi-sparc",
+          "kb-arrays",
+          "kb-collection-array",
+          "kb-compiler",
+          "kb-cross-compiler",
+          "kb-er-attributes",
+          "kb-er-entity",
+          "kb-interpreter",
+          "kb-java-bytecode",
+          "kb-language-generations",
+          "kb-oop-overloading",
+          "kb-relational-domain",
+          "kb-relational-key",
+          "kb-transpiler"
+        ],
+        "catalogFrequency": {
+          "kb-ansi-sparc": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-arrays": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-collection-array": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-compiler": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-cross-compiler": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-er-attributes": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-er-entity": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-interpreter": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-java-bytecode": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-language-generations": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-oop-overloading": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-relational-domain": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-relational-key": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-transpiler": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, II.3, II.5, III.1, III.2, III.4, III.5. Q37 annulled and without positive exam priority. Bytecode P40B ambiguous, no false certainty.",
+        "semanticDestinations": {
+          "kb-er-entity": {
+            "canonicalDestination": "Fuentes.METRICA.V3.Tecnicas#ref-kb-er-entity",
+            "exactOptionDestinations": {
+              "a": "Fuentes.METRICA.V3.Tecnicas#ref-kb-er-attributes",
+              "b": "Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-domain",
+              "c": "Fuentes.METRICA.V3.Tecnicas#ref-kb-er-entity",
+              "d": "Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-key"
+            },
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ada7d91fa-d6bd-467c-be32-a72e27c603b3/METRICA_V3_Tecnicas.pdf#page=63",
+                "scope": "MÉTRICA V3 Técnicas y Prácticas, pp. 61–63, extractos puntuales del epígrafe Modelo entidad/relación extendido, no documento completo.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/mer-entidad-atributo-dominio/1-original.md",
+                "sha256": "6e55af7c950dfecee7be84defd02187d255dde8aff6971a4ab8aa4e11854a4d4"
+              },
+              {
+                "url": "https://eecs.csuohio.edu/~sschung/cis430/Fundamentals-of-Database-Systems-Pearson-2015-Ramez-Elmasri-Shamkant-B.-Navathe.pdf",
+                "scope": "Elmasri y Navathe, 7.ª ed., cap. 5, §5.2.2, distinción formal de clave/superclave; fuente didáctica original de autores, no literal de MÉTRICA.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/clave-minimal/1-original.md",
+                "sha256": "2acc0962f75e09404078b499a98b71f7ec663bfa5b2744893da3082ca98f285b"
+              }
+            ],
+            "distinction": {
+              "a": "Alterada: un atributo se define sobre un dominio, no diversos.",
+              "b": "Alterada: el dominio existe independientemente de entidades, relaciones y atributos.",
+              "c": "Correcta CPS; coincide con la definición de entidad en MÉTRICA v3.",
+              "d": "Incompleta: unicidad también corresponde a superclave; para clave candidata se exige además minimalidad por inclusión. MÉTRICA denomina identificador principal al conjunto mínimo."
+            },
+            "program2026": "III.1 explícito; fuente citada por el propio examen, no inferencia de uso por tribunal."
+          },
+          "kb-ansi-sparc": {
+            "canonicalDestination": "Fuentes.Database.Theory#ref-kb-ansi-sparc",
+            "sources": [
+              {
+                "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir85-3173.pdf#page=19",
+                "scope": "NBSIR 85-3173, ANSI/X3/SPARC DAFTG (1985), §2.2, fig. 2.1, §2.3 and §4.1.1; wording from labels/caption; primary task-group report.",
+                "originalPath": "semantic/sources/database-theory/ansi-sparc-three-schema/1-original.md",
+                "sha256": "b7cac9f795c35e8e20d196431a34eefcdc9dfb30bcbc3506cc8faa20b1706730"
+              }
+            ],
+            "distinction": {
+              "a": "Compatible con el nivel externo; vistas de usuario/aplicación.",
+              "b": "Compatible con nivel interno/físico: almacenamiento y acceso.",
+              "c": "Alterada: los tres niveles son externo, conceptual e interno; no existe nivel contextual en esta arquitectura.",
+              "d": "Alterada: interno corresponde a almacenamiento físico; conceptual al modelo lógico global. Pregunta anulada; ninguna letra oficial."
+            },
+            "program2026": "II.5 y III.1; contexto de arquitectura, anulación sin peso válido, motivo oficial no localizado."
+          },
+          "kb-transpiler": {
+            "canonicalDestination": "Fuentes.Programming.Languages#ref-kb-transpiler",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Programming.Languages#ref-kb-interpreter",
+              "b": "Fuentes.Programming.Languages#ref-kb-compiler",
+              "c": "Fuentes.Programming.Languages#ref-kb-transpiler",
+              "d": "Fuentes.Programming.Languages#ref-kb-cross-compiler"
+            },
+            "sources": [
+              {
+                "url": "https://www.ibm.com/docs/zosbasics/com.ibm.zos.zappldev/zappldev_book.pdf#page=26",
+                "scope": "IBM Designing and developing applications for z/OS pp. 17–18, classification and compiled/interpreted trade-offs. IBM lists OO as separate category; do not identify list numbering as generation.",
+                "originalPath": "semantic/sources/programming-languages/ibm-compilation-classification/1-original.md",
+                "sha256": "7e9fd611ba6aaef45d9cd66803b1c518e585382ded2b39441a7fdd28d53b8534"
+              },
+              {
+                "url": "https://docs.python.org/3/glossary.html#term-interpreted",
+                "scope": "Python glossary, interpreted language; hybrid implementation allowed.",
+                "originalPath": "semantic/sources/programming-languages/python-interpreter/1-original.md",
+                "sha256": "2a589a8ce43445f095ab848de11bf32ca4ffb1f4a1c4829aee407a3a08b61a2d"
+              },
+              {
+                "url": "https://www.typescriptlang.org/_playground-handbook/js---dts-sidebars.html",
+                "scope": "TypeScript Playground Handbook, JS sidebar; downleveling or transpile example.",
+                "originalPath": "semantic/sources/programming-languages/typescript-transpile/1-original.md",
+                "sha256": "5dc76d6abf35e25208ee6baf923f0e3dd7f6a708d7a8ea2102533dd755fb7518"
+              },
+              {
+                "url": "https://gcc.gnu.org/install/configure.html",
+                "scope": "GCC installation: host/build/target; target is platform for generated code.",
+                "originalPath": "semantic/sources/programming-languages/gcc-host-target/1-original.md",
+                "sha256": "c7e05bf7e657ecf7f38c2c12567cb4bc6d62ce755a7edf4ee1b0affb18397599"
+              }
+            ],
+            "distinction": {
+              "a": "Definición real simplificada: la interpretación ejecuta instrucciones; puede usar código intermedio compilado.",
+              "b": "Definición convencional: traducción a código destino de menor nivel habitual, no requisito universal de compilación.",
+              "c": "Respuesta CPS por ser falsa: transpilador traduce fuente a fuente, no se define como intérprete y compilador simultáneo.",
+              "d": "Real: host y target distintos; no confundir host con build."
+            },
+            "program2026": "III.2 conocimiento de apoyo; B simplificación no universal, CPS C."
+          },
+          "kb-oop-overloading": {
+            "canonicalDestination": "Fuentes.CPP.Language#ref-kb-oop-overloading",
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/cpp/cpp/function-overloading",
+                "scope": "Microsoft Learn C++ Function Overloading: same scope/name, parameter differentiation and restrictions.",
+                "originalPath": "semantic/sources/cpp-language/overloading/1-original.md",
+                "sha256": "a7403285f8ad03b6c30f8d495eae1d6f295f027f2b5d7b25021f392a1c698a98"
+              }
+            ],
+            "distinction": {
+              "a": "Denominación inventada para la regla de C++; funciones sobrecargadas.",
+              "b": "Denominación inventada como término técnico de esta regla; no confundir con definiciones duplicadas.",
+              "c": "Correcta: sobrecarga, mismo nombre y firmas diferenciables.",
+              "d": "Alterada: C++ sí lo permite por sobrecarga; no basta con cambiar solo el tipo de retorno."
+            },
+            "program2026": "III.4 sobrecarga explícita."
+          },
+          "kb-arrays": {
+            "canonicalDestination": "Fuentes.NIST.DADS#ref-kb-arrays",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.DADS#ref-kb-arrays",
+              "b": "Fuentes.Oracle.JVMS#ref-kb-java-bytecode",
+              "c": "Fuentes.Programming.Languages#ref-kb-language-generations",
+              "d": "Fuentes.CPP.Language#ref-kb-collection-array"
+            },
+            "sources": [
+              {
+                "url": "https://eel.is/c%2B%2Bdraft/dcl.array",
+                "scope": "C++ working draft dcl.array, normal array contiguity; stable rule (mirror of working draft, not published ISO edition).",
+                "originalPath": "semantic/sources/cpp-language/array-contiguity/1-original.md",
+                "sha256": "caa2b914cab3f4ac2f7bc01cac0b37b3d84de3c41035f09d569cc2a58c35e617"
+              },
+              {
+                "url": "https://eel.is/c%2B%2Bdraft/dcl.init.aggr",
+                "scope": "C++ working draft dcl.init.aggr example, unknown bound inferred; actual question declaration verified locally C++17.",
+                "originalPath": "semantic/sources/cpp-language/array-aggregate-init/1-original.md",
+                "sha256": "1a80daf2d8e04f20981191b5605c625bcbac422ae179dc7736d953233bf17f13"
+              },
+              {
+                "url": "https://docs.oracle.com/javase/specs/jvms/se18/html/jvms-1.html",
+                "scope": "Oracle JVM specification Java SE 18, §1.2; class file binary format contains instructions and additional metadata; may interpret or compile.",
+                "originalPath": "semantic/sources/oracle-jvms/class-file-bytecode/1-original.md",
+                "sha256": "f31509c45e3af7c7f5bcfb3955af24952c7d9e04234b7055e5cddd1e21fe8aad"
+              },
+              {
+                "url": "https://docs.oracle.com/cd/E26098_01/user.1112/e17455/prog_java.htm",
+                "scope": "Oracle JDeveloper Programming in Java, syntax normalized from formatted text; documents Java compiler producing bytecode.",
+                "originalPath": "semantic/sources/oracle-jvms/javac/1-original.md",
+                "sha256": "41c0900e63fa801a55df3baaf57bf4f7eb43fd500b4f0e46aa4f114ae285e7e5"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS: array convencional de elementos homogéneos almacenados contiguamente.",
+              "b": "Ambigua: javac produce bytecode en formato binario class; no equivale necesariamente a código máquina nativo ni todo el class es bytecode. Oracle confirma la lectura técnicamente válida; CPS A, sin motivo oficial localizado.",
+              "c": "Alterada: 2GL es ensamblador; C++ es de alto nivel, habitualmente 3GL.",
+              "d": "Alterada: lista de nueve inicializadores permite inferir el tamaño, declaración válida en C++."
+            },
+            "program2026": "II.3, III.2, III.5. B not certified false, explicit ambiguity; no new false concept. Generation classification scoped to usual taxonomy; IBM separates OO by category."
+          }
+        },
+        "route": "247 prior targets preserved, 13 new: 12 active/context, 1 annulled history without positive weight. 260 total. Twenty option links with unchanged literal and UID; g++ C++17 -pedantic-errors syntax check for actual P40D and P39 overload passed.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "git diff --check OK; navigation:check valid 386 documents; semantic:check OK; 12/12 original excerpt SHA-256 verified; canonical/option destination anchors unique, all 247 prior targets and prior issued IDs preserved, four new IDs, 260 distinct route references; prior checkpoints unchanged; 20 alternatives linked; g++ C++17 -pedantic-errors syntax check passed. Full build and CI deferred to grouped stage, no human acceptance yet."
+      },
+      "remaining": [
+        "W18-L09 (2023 theory questions 41–45) onward",
+        "W13–17 ongoing per lot; Q37 annulled, reason not documented; Q40 B technically ambiguous, CPS A preserved; no attribution of tribunal source beyond explicit MÉTRICA",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L09"
     }
   ],
   "remaining": [
-    "W18-L08 (2023 theory questions 36–40) onward",
-    "W13–17 ongoing per lot; macOS chronology and DQS version-specific historic exclusion; Q34 D schema model limitation preserved; tribunal source match not attribution",
+    "W18-L09 (2023 theory questions 41–45) onward",
+    "W13–17 ongoing per lot; Q37 annulled, reason not documented; Q40 B technically ambiguous, CPS A preserved; no attribution of tribunal source beyond explicit MÉTRICA",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L08",
+  "next": "W18-L09",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -2304,8 +2676,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L08",
-    "exactScope": "2023 teoría ordinaria, preguntas 36–40 (cinco grupos, veinte alternativas)",
+    "task": "W18-L09",
+    "exactScope": "2023 teoría ordinaria, preguntas 41–45 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

@@ -19,6 +19,8 @@ Definen operaciones y comportamiento independientemente de la representación co
 
 Colección indexada; en representación contigua de elementos de tamaño fijo, acceso por índice en O(1).
 
+✅ 2023 P40 A. En un array tradicional de C++ todos los elementos tienen el mismo tipo y están alojados de forma contigua; los índices van de 0 a N−1. No generalizar contigüidad de objetos apuntados por referencias ni de colecciones abstractas en cualquier implementación. [C++ dcl.array](https://eel.is/c%2B%2Bdraft/dcl.array). Véase también [inicialización con dimensión inferida](doc:Fuentes.CPP.Language#ref-kb-collection-array). II.3, III.2. [Volver a la pregunta 40](doc:TAI.Examen.Y2023.S1#ref-q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 ## Colas
 
 FIFO: inserción al final y extracción al principio.
