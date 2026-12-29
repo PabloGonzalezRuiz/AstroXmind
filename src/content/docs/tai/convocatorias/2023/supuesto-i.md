@@ -320,19 +320,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> java.database</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> javax.naming y javax.sql</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> javax.io y javax.servlet</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> javax.servlet</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
