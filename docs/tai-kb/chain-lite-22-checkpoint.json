@@ -1,6 +1,6 @@
 {
-  "stage": "CHAIN-LITE-23",
-  "status": "explicit-pending-markers-cleared-candidate",
+  "stage": "CHAIN-LITE-24",
+  "status": "grouped-ci-requested-not-certified",
   "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
     {
@@ -158,5 +158,14 @@
       "exam": 4,
       "route": 0
     }
-  ]
+  ],
+  "acceptance": {
+    "required": [
+      "CI build and existing tests",
+      "semantic per-option audit",
+      "current syllabus mapping",
+      "XMind export and opening test"
+    ],
+    "production": false
+  }
 }
