@@ -29,3 +29,7 @@ Fuentes: [Referencia 1](https://www.omg.org/spec/UML/) · [Referencia 2](https:/
 <h3 id="ref-kb-uml-use-case">Diagrama de casos de uso</h3>
 
 ⚠ 2023 P46 D. Modela las funcionalidades ofrecidas desde la perspectiva del usuario y los actores externos que participan, con sus relaciones. No detalla por sí solo todos los mensajes de un escenario concreto. Una descripción textual del caso de uso puede enumerar escenarios. Ejemplo: «Presentar solicitud» y el actor solicitante; la secuencia de mensajes para una presentación concreta pertenece a interacción. [MÉTRICA v3, pp. 7–10](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=10). [Volver a la pregunta 46](doc:TAI.Examen.Y2023.S1#ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-uml-2023-si1">Supuesto I 2023: contraste</h2>
+
+2023 supuesto I P1 C según CPS. Cada solicitud corresponde a un trámite; cada trámite admite cero o muchas solicitudes. En UML la multiplicidad se coloca en el extremo de la clase cuyo número de instancias se limita. 1:1 restringe indebidamente; invertir extremos cambia el significado; exigir una solicitud mínima o admitir varios trámites por solicitud contradice el enunciado. Verificar orientación de los recuadros con figura original. [UML](https://www.omg.org/spec/UML/).
