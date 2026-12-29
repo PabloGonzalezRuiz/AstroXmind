@@ -1,6 +1,6 @@
 {
-  "stage": "CHAIN-LITE-24",
-  "status": "grouped-ci-requested-not-certified",
+  "stage": "CHAIN-LITE-25",
+  "status": "build-fix-awaiting-ci",
   "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
     {
@@ -79,7 +79,7 @@
     "PPTP historical; active syllabus review pending",
     "Q51–60 and 67 grouped anchors; per-option semantic and canonical source granularity pending; Q67 historical"
   ],
-  "next": "Grouped build and semantic audit; reconcile canonical source granularity and active syllabus",
+  "next": "Verify fix CI, resolve any subsequent build errors, locate existing XMind export artifacts and certify semantic coverage",
   "theoryVerified": [
     {
       "q": 51,
@@ -167,5 +167,30 @@
       "XMind export and opening test"
     ],
     "production": false
+  },
+  "ci": {
+    "failedRun": 52509703057,
+    "wikiFastRun": 52509703075,
+    "failedStep": "Build site",
+    "error": "TreeTable empty node",
+    "suspectedCause": "numeric markdown nested list in IV Plan",
+    "fix": "74b159153c6841e1f6f7d42634c4b56c2f1519ac"
+  },
+  "curricularAudit": {
+    "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+    "annex": "V",
+    "historical": [
+      "IV Plan 2020–2024"
+    ],
+    "review": [
+      "CMIP: IV.4/IV.7 broad scope; not explicitly named",
+      "PPTP: IV.9 VPN broad scope; obsolete security does not alone imply exclusion"
+    ],
+    "activeCandidates": [
+      "IV.4 network monitoring",
+      "IV.7 TCP/IP and OSI",
+      "IV.9 VPN security"
+    ],
+    "status": "partial"
   }
 }
