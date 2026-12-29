@@ -331,10 +331,37 @@
         "W09 repeat grouped build; W10–W60"
       ],
       "next": "W09"
+    },
+    {
+      "task": "W09-memory-fix",
+      "status": "reuse-existing-optimization-pending-build",
+      "parentCommit": "7913c0faf53b332c088970ecb617c38bdc5af776",
+      "commitMessage": "tai(wiki-final): W09-memory-fix checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "scripts/navigation-integration.mjs",
+        "scripts/reference-validation.mjs",
+        "tests/navigation-rendered.test.mjs"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 2700,
+        "references": 193
+      },
+      "evidence": {
+        "failure": "OOM in original navigation build integration at 2240 MiB after rendered pages; all DOMs retained",
+        "correction": "exact reuse of previously certified EL-INT-03 PR #251 commit 06b6c97161174e459eb8f9a172cddcc4352ba42b files navigation-integration.mjs, reference-validation.mjs, navigation-rendered.test.mjs; branch-export and document-graph already identical; no new engine, no heap increase",
+        "validation": "rebuild with 2240 MiB; compare existing IDs, references and rendered targets"
+      },
+      "remaining": [
+        "W09 build and rendered validation; W10–W60"
+      ],
+      "next": "W09"
     }
   ],
   "remaining": [
-    "W09 repeat grouped build; W10–W60"
+    "W09 build and rendered validation; W10–W60"
   ],
   "next": "W09",
   "remoteCheckpoints": {
