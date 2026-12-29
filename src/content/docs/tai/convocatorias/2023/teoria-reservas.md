@@ -129,19 +129,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> PIN, PBC, USB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> PIN, NFC, USB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> PIN, USB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> PIN, PBC, NFC, USB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
