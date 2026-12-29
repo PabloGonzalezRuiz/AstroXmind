@@ -206,23 +206,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ip delete cache</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> arp -d</p>
 
-⚠ Destino candidato · contraste pendiente: [ARP](doc:Fuentes.RFC826#ref-kb-arp-examen).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> iptables -d mac</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> ip flush</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC826#ref-arp-2023-sii6) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -235,19 +231,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 10.20.30.0 y 10.20.30.255</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> 10.20.30.1 y 10.20.30.62</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: capacidad de subred y hosts útiles](doc:Fuentes.RFC1812#ref-kb-ipv4-capacidad).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 10.20.30.0 y 10.20.30.63</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> 10.20.30.64 y 10.20.30.127</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii7) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -260,25 +256,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> INFLUXDB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> GRAFANA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> CHECK_MK</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Checkmk: monitorización](doc:Fuentes.Checkmk#ref-kb-checkmk).
+[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> SQUID</p>
 
-⚠ Destino candidato · contraste pendiente: [Squid: control de acceso HTTP](doc:Fuentes.Squid.Config#ref-kb-squid).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Squid.Config#ref-squid-2023-sii8) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -291,19 +281,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Factor electrónico de autenticación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Autenticación electrónica de usuarios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Doble factor de autenticación.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste).
+[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Factor único de autenticación.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste).
+[Contraste de la alternativa](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -316,19 +306,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> POP:993 / SMTP:465 / IMAP:995</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> POP:995 / SMTP:495 / IMAP:963</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> POP:995 / SMTP:465 / IMAP:993</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> POP:965 / SMTP:495 / IMAP:993</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: puertos y protocolos](doc:Fuentes.Mail.Protocols#ref-kb-mail-ports).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
