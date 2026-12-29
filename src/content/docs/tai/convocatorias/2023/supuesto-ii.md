@@ -79,19 +79,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ipconfig /dnsflush</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1). Sintaxis alterada: /dnsflush invierte el nombre del parámetro; no figura en la sintaxis documentada de ipconfig.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ipconfig /flushdns</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1). ipconfig /flushdns vacía y reinicia la caché del resolvedor DNS local de Windows, incluidas entradas negativas y dinámicas.
 
 <p><strong>C) Distractor.</strong> ifconifg --erase dnscache</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1). ifconifg es una grafía alterada de ifconfig; ni el nombre ni --erase dnscache son la sintaxis documentada de ipconfig ni de ifconfig para vaciar DNS.
 
 <p><strong>D) Distractor.</strong> ifconifg --clean dnscache</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1). ifconifg está mal escrito y --clean dnscache no es un parámetro documentado de esos comandos para DNS.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -104,19 +104,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> net user Infocentro</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2). net user Infocentro: muestra información de la cuenta local especificada sin crearla ni cambiarla; /domain cambiaría el ámbito al dominio.
 
 <p><strong>B) Distractor.</strong> netuser Infocentro</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2). netuser fusiona incorrectamente net y user; no es la forma documentada del comando integrado.
 
 <p><strong>C) Distractor.</strong> info user Infocentro</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2). info user no es la sintaxis documentada de la utilidad net user para consultar cuentas Windows.
 
 <p><strong>D) Distractor.</strong> infouser Infocentro</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2). infouser es denominación alterada; no corresponde al comando documentado que consulta una cuenta local.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -128,21 +128,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Es un mecanismo de despliegue de discos en red para clientes ligeros.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3). Cliente ligero designa arquitectura cliente/servidor en la que gran parte del procesamiento se realiza en el servidor; no asignación de capacidad física de almacenamiento bajo demanda.
 
 <p><strong>B) Distractor.</strong> Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.SNIA.Storage#ref-kb-storage-san-nas). SAN es red de almacenamiento, habitualmente de bloques; agregar discos en caliente es hot-add/hot-plug si el sistema lo admite, no la definición de thin provisioning.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es un método de virtualización de almacenamiento que permite asignar el espacio de almacenamiento de una manera flexible<br />
 bajo demanda.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3). Thin provisioning asigna recursos físicos cuando se escriben datos sobre capacidad lógica provisionada; puede ofrecer tamaño lógico superior a recursos físicos disponibles si se monitoriza el pool.
 
 <p><strong>D) Distractor.</strong> Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el<br />
 cliente lo descarta.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3). Preasignar todo es la idea de thick provisioning; recuperar bloques descartados mediante discard/UNMAP puede ser posible, pero no es el mecanismo definitorio de thin provisioning ni reducción obligatoria del tamaño lógico.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -155,19 +155,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Check_MK</p>
 
-[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4). Check_MK (Checkmk): plataforma de monitorización de infraestructura y servicios, con servidor, agentes para Linux, comprobaciones y alertas. Opción CPS A.
 
 <p><strong>B) Distractor.</strong> Reddis</p>
 
-[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-redis). Reddis no es grafía acreditada del producto Redis en la documentación consultada (probable errata); Redis es un almacén de datos en memoria, no plataforma de monitorización de sistemas.
 
 <p><strong>C) Distractor.</strong> Jenkins</p>
 
-[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20). Jenkins automatiza CI/CD, construcción, pruebas y despliegue; puede integrarse con monitorización pero no es la plataforma solicitada.
 
 <p><strong>D) Distractor.</strong> Nagstamon</p>
 
-[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Checkmk#ref-kb-nagstamon). Nagstamon sí es software relacionado con monitorización y funciona en escritorios Linux; cliente de estados/avisos consulta servidores de monitorización, no equivale al servidor que realiza comprobaciones. No presentar D como ajena a monitorización.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -179,19 +179,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 255.255.255.194</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii5). 194 = 11000010 en binario: uno no contiguo después de ceros; no máscara CIDR válida.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> 255.255.255.192</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii5). 192 = 11000000; /24 + 2 bits = /26; cuatro subredes de 64 direcciones y 62 hosts convencionales.
 
 <p><strong>C) Distractor.</strong> 255.255.255.196</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii5). 196 = 11000100: unos separados por ceros; no máscara CIDR válida.
 
 <p><strong>D) Distractor.</strong> 255.255.255.190</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-cidr-2023-sii5). 190 = 10111110: unos no contiguos; no máscara CIDR válida.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

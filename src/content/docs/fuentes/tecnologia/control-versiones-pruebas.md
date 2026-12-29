@@ -88,6 +88,8 @@ No equivale a [WCAG 2.1](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste) (criterios 
 
 Distinguir [RabbitMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq) y [Kafka](doc:Fuentes.Desarrollo.Herramientas#ref-kb-apache-kafka) (mensajería y eventos) de [Subversion](doc:Fuentes.Desarrollo.Herramientas#ref-subversion) (versionado). III.9. [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
+⚠ 2023 supuesto II P4 C. Jenkins automatiza pipelines; no es plataforma de monitorización de infraestructura como Checkmk, aunque pueda integrarse con ella. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-bootstrap-2023-sir4">Bootstrap y herramientas</h2>
 

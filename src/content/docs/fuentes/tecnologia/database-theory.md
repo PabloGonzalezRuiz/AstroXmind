@@ -89,3 +89,7 @@ Fuentes: [Referencia 1](https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifes
 | Interno (físico) | Representación almacenada y mecanismos de acceso, orientados a eficiencia. |
 
 El mapeo externo/conceptual e interno/conceptual favorece independencia de datos. «Contextual» no es un cuarto nivel ni el nombre del conceptual; «interno» no equivale al esquema lógico global. Tanto C como D son cuestionables en la formulación ofrecida. No se presupone que ese sea el motivo administrativo de la anulación. II.5, III.1; referencia de contexto, no respuesta puntuable. [Volver a la pregunta 37](doc:TAI.Examen.Y2023.S1#ref-q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-redis">Redis · almacén de datos en memoria</h2>
+
+⚠ 2023 supuesto II P4 B. El literal oficial «Reddis» se conserva; la documentación del producto **Redis** acredita un almacén de estructuras de datos en memoria, útil como base de datos NoSQL clave-valor/caché y mensajería, con opciones de persistencia en disco. No equivale al servidor de monitorización solicitado. [Redis: introducción](https://redis.io/docs/latest/get-started/) · [tipos NoSQL](doc:Fuentes.Database.Theory#ref-kb-nosql-types-contraste). No afirmar que no exista alguna herramienta externa con nombre parecido. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S5#ref-q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

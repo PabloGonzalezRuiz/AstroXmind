@@ -8788,10 +8788,439 @@
       ],
       "next": "W22-L01",
       "commit": "436668678246c776b1b8df272847e72f73a70b6a"
+    },
+    {
+      "task": "W22-L01",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "8a5e06612e8fbb481d1768b7b940c752cb367a60",
+      "commitMessage": "tai(wiki-final): W22-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/checkmk/linux-agent/1-original.md",
+        "semantic/sources/checkmk/rhel-install/1-original.md",
+        "semantic/sources/checkmk/werk-13689-2022/1-original.md",
+        "semantic/sources/ibm-redbooks/thin-client/1-original.md",
+        "semantic/sources/linux-dm-thin/pool-exhaustion/1-original.md",
+        "semantic/sources/linux-net-tools/ifconfig/1-original.md",
+        "semantic/sources/microsoft-dnsclient/clear-cache/1-original.md",
+        "semantic/sources/microsoft-ipconfig/flushdns/1-original.md",
+        "semantic/sources/microsoft-localaccounts/get-localuser/1-original.md",
+        "semantic/sources/microsoft-net-user/command-description/1-original.md",
+        "semantic/sources/nagstamon/about/1-original.md",
+        "semantic/sources/redhat-lvm/rhel10-thin/1-original.md",
+        "semantic/sources/redhat-lvm/rhel7-thin/1-original.md",
+        "semantic/sources/redis/data-store/1-original.md",
+        "semantic/sources/rfc-1812/contiguous-prefix/1-original.md",
+        "semantic/sources/rfc-4632/prefix-size-table/1-original.md",
+        "semantic/sources/snia-hot-swap/definition/1-original.md",
+        "semantic/sources/snia-nas/definition/1-original.md",
+        "semantic/sources/snia-san/definition/1-original.md",
+        "semantic/sources/snia-thin-provisioning/definition/1-original.md",
+        "semantic/sources/tai-2023-libre/sii-context-prefix/1-original.md",
+        "src/content/docs/fuentes/tecnologia/checkmk.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "src/content/docs/fuentes/tecnologia/linux-raid.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-local-users.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "src/content/docs/fuentes/tecnologia/snia-storage.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 2,
+        "activeOrContextReferencesAdded": 2,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 8,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 482,
+        "newDistinctRouteTargets": 484,
+        "qualificationCases": 1,
+        "diagramVerificationResolved": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:1",
+          "Libre-2023-2023Libre1:supuesto ii:0:2",
+          "Libre-2023-2023Libre1:supuesto ii:0:3",
+          "Libre-2023-2023Libre1:supuesto ii:0:4",
+          "Libre-2023-2023Libre1:supuesto ii:0:5"
+        ],
+        "letters": [
+          "b",
+          "a",
+          "c",
+          "a",
+          "b"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; right column Supuesto II ordinary 1–5, B A C A B."
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf",
+          "pages": [
+            11,
+            12
+          ],
+          "verification": "Visual inspection of mirror of original exam 2022-TAI-L pp11–12: all five questions and alternatives checked against existing literal; model A 10.20.30.0/24, model B 4 segments ordered by textual premise; original Windows10/RHEL7.4 context. No local PDF full hash asserted; external mirror not binary copy; existing bank UIDs and provenance unchanged."
+        },
+        "priorEvidence": "W18–W21 retained. Eight canonical docs reused; original SAN/NAS and Jenkins links and subnet anchor reused; no new docs/IDs. Redis prior historical NoSQL evidence docs/tai-kb/lote-19-nosql-objetos-movil.md; retain catalog key and do not duplicate future.",
+        "catalogRelevantKeysPresent": [
+          "kb-checkmk",
+          "kb-ipv4-cidr",
+          "kb-jenkins",
+          "kb-nagstamon",
+          "kb-redis",
+          "kb-san",
+          "kb-thin-provisioning",
+          "kb-windows-dns-flush",
+          "kb-windows-local-users"
+        ],
+        "catalogFrequency": {
+          "kb-checkmk": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ipv4-cidr": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jenkins": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-nagstamon": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-redis": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-san": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-thin-provisioning": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-windows-dns-flush": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-windows-local-users": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; original catalog and relations immutable.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, II.2/II.5, IV.1–2/8–9.",
+        "semanticDestinations": {
+          "SII1": {
+            "key": "kb-windows-dns-flush",
+            "canonicalDestination": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1",
+              "b": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1",
+              "c": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1",
+              "d": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig",
+                "scope": "Microsoft command reference: /flushdns vs /displaydns /renew; Windows 10 and 11 listed.",
+                "originalPath": "semantic/sources/microsoft-ipconfig/flushdns/1-original.md",
+                "sha256": "2aaf078ca588e52a042ae68c6dc5163728830bd865907cd92af58dff1debd052"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/powershell/module/dnsclient/clear-dnsclientcache",
+                "scope": "Microsoft DnsClient Clear-DnsClientCache equivalent native PowerShell command.",
+                "originalPath": "semantic/sources/microsoft-dnsclient/clear-cache/1-original.md",
+                "sha256": "e0504b248c470172bb510abfa67cce03c9802f0e813c6776909bceb83faaf60d"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man8/ifconfig.8.html",
+                "scope": "Linux net-tools documentation, not a DNS resolver command; exact C/D misspelled.",
+                "originalPath": "semantic/sources/linux-net-tools/ifconfig/1-original.md",
+                "sha256": "f9669ee353e996395a58ec8ac9dcb8e5dc6a4c34500c6f373ef841316cb5e390"
+              }
+            ],
+            "distinction": {
+              "a": "Sintaxis alterada: /dnsflush invierte el nombre del parámetro; no figura en la sintaxis documentada de ipconfig.",
+              "b": "ipconfig /flushdns vacía y reinicia la caché del resolvedor DNS local de Windows, incluidas entradas negativas y dinámicas.",
+              "c": "ifconifg es una grafía alterada de ifconfig; ni el nombre ni --erase dnscache son la sintaxis documentada de ipconfig ni de ifconfig para vaciar DNS.",
+              "d": "ifconifg está mal escrito y --clean dnscache no es un parámetro documentado de esos comandos para DNS."
+            },
+            "program2026": "IV.1/IV.9. Existing route target kept; commands are contrasts of documented syntax, no invented commands."
+          },
+          "SII2": {
+            "key": "kb-windows-local-users",
+            "canonicalDestination": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2",
+              "b": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2",
+              "c": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2",
+              "d": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/net-user",
+                "scope": "Microsoft net user syntax, parameters and applies-to Windows 10/11.",
+                "originalPath": "semantic/sources/microsoft-net-user/command-description/1-original.md",
+                "sha256": "45265ffca93cc70ac5039f6829f51f618a0d5b4386bec332c4a48cd63c0cde95"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/get-localuser",
+                "scope": "Microsoft.LocalAccounts module, -Name; not available in 32-bit PowerShell on 64-bit OS.",
+                "originalPath": "semantic/sources/microsoft-localaccounts/get-localuser/1-original.md",
+                "sha256": "0ff019271b962ace35e34bab73e71e8c163183612eb6b20315a53c76ff511aec"
+              }
+            ],
+            "distinction": {
+              "a": "net user Infocentro: muestra información de la cuenta local especificada sin crearla ni cambiarla; /domain cambiaría el ámbito al dominio.",
+              "b": "netuser fusiona incorrectamente net y user; no es la forma documentada del comando integrado.",
+              "c": "info user no es la sintaxis documentada de la utilidad net user para consultar cuentas Windows.",
+              "d": "infouser es denominación alterada; no corresponde al comando documentado que consulta una cuenta local."
+            },
+            "program2026": "IV.1. Existing unit retained; no Windows commands actually executed on local Linux workspace."
+          },
+          "SII3": {
+            "key": "kb-thin-provisioning",
+            "canonicalDestination": "Fuentes.Linux.Raid#ref-thin-2023-sii3",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Raid#ref-thin-2023-sii3",
+              "b": "Fuentes.SNIA.Storage#ref-kb-storage-san-nas",
+              "c": "Fuentes.Linux.Raid#ref-thin-2023-sii3",
+              "d": "Fuentes.Linux.Raid#ref-thin-2023-sii3"
+            },
+            "sources": [
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/thin-provisioning",
+                "scope": "SNIA vendor-neutral definition; thin vs preallocated capacity.",
+                "originalPath": "semantic/sources/snia-thin-provisioning/definition/1-original.md",
+                "sha256": "a6e41f709a88743d93984dfcc48098b8b7a5bbdcb20e0b36336decf158047e7e"
+              },
+              {
+                "url": "https://docs.kernel.org/admin-guide/device-mapper/thin-provisioning.html",
+                "scope": "Linux device-mapper thin provisioning pool risks, not RAID level.",
+                "originalPath": "semantic/sources/linux-dm-thin/pool-exhaustion/1-original.md",
+                "sha256": "47744f79f9e3b851333c063c9edd03059f43508cac1bd3a9040785fead02991c"
+              },
+              {
+                "url": "https://docs.redhat.com/en-us/documentation/red_hat_enterprise_linux/7/pdf/logical_volume_manager_administration/Red_Hat_Enterprise_Linux-7-Logical_Volume_Manager_Administration-en-US.pdf#page=64",
+                "scope": "RHEL 7 LVM §4.4.5 archival product documentation, not current deployment guidance.",
+                "originalPath": "semantic/sources/redhat-lvm/rhel7-thin/1-original.md",
+                "sha256": "e124c73ef50fb9994495e433dab6f1288f2a785ee9292d733eab2e9c9f5c90cd"
+              },
+              {
+                "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/configuring_and_managing_logical_volumes/basic-logical-volume-management",
+                "scope": "RHEL 10 §4.2.5.1/4.2.5 thin volumes; discard caveat.",
+                "originalPath": "semantic/sources/redhat-lvm/rhel10-thin/1-original.md",
+                "sha256": "6e98fc5b5172e9ee2a6087a09fa96c8791f556f88b8377d86daeee53c4a08e13"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/storage-area-network",
+                "scope": "SNIA storage-area network; usually block services, not necessarily.",
+                "originalPath": "semantic/sources/snia-san/definition/1-original.md",
+                "sha256": "fb15165e2c2afd9268e81d67788ed375aec34ebc955eeb80b9d80d1d2f444f80"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/network-attached-storage",
+                "scope": "SNIA NAS; NFS and SMB examples.",
+                "originalPath": "semantic/sources/snia-nas/definition/1-original.md",
+                "sha256": "fdfb82a633f62c3e79973c5382d0d52cd434bf0466c9338c257bdd826ff90bf7"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/hot-swap",
+                "scope": "SNIA hot swap definition; distinct from hot-add and allocation.",
+                "originalPath": "semantic/sources/snia-hot-swap/definition/1-original.md",
+                "sha256": "2a504d2018f28f8239f1ce36ea966b435badd48d1713346ec29af7e374aa2d29"
+              },
+              {
+                "url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246775.pdf#page=59",
+                "scope": "IBM Redbooks thin-client client/server example.",
+                "originalPath": "semantic/sources/ibm-redbooks/thin-client/1-original.md",
+                "sha256": "9bebf043052d23ff6048d6e0f70f21e1168832d3767f171afd2e519d1fe0c0a3"
+              }
+            ],
+            "distinction": {
+              "a": "Cliente ligero designa arquitectura cliente/servidor en la que gran parte del procesamiento se realiza en el servidor; no asignación de capacidad física de almacenamiento bajo demanda.",
+              "b": "SAN es red de almacenamiento, habitualmente de bloques; agregar discos en caliente es hot-add/hot-plug si el sistema lo admite, no la definición de thin provisioning.",
+              "c": "Thin provisioning asigna recursos físicos cuando se escriben datos sobre capacidad lógica provisionada; puede ofrecer tamaño lógico superior a recursos físicos disponibles si se monitoriza el pool.",
+              "d": "Preasignar todo es la idea de thick provisioning; recuperar bloques descartados mediante discard/UNMAP puede ser posible, pero no es el mecanismo definitorio de thin provisioning ni reducción obligatoria del tamaño lógico."
+            },
+            "program2026": "II.2/IV.2. Existing SAN/NAS canonical target reused; distinguish physical addition/swap, thin client and thick provisioning; RHEL7 historical context, not deployment guidance."
+          },
+          "SII4": {
+            "key": "kb-checkmk",
+            "canonicalDestination": "Fuentes.Checkmk#ref-checkmk-2023-sii4",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Checkmk#ref-checkmk-2023-sii4",
+              "b": "Fuentes.Database.Theory#ref-kb-redis",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20",
+              "d": "Fuentes.Checkmk#ref-kb-nagstamon"
+            },
+            "sources": [
+              {
+                "url": "https://docs.checkmk.com/latest/en/agent_linux.html",
+                "scope": "Checkmk Linux agent and server-side monitoring.",
+                "originalPath": "semantic/sources/checkmk/linux-agent/1-original.md",
+                "sha256": "2ff955e497d8a4ea71c6b16bcc2054111bba1503a3d568151251de4070835d70"
+              },
+              {
+                "url": "https://docs.checkmk.com/latest/en/install_packages_redhat.html",
+                "scope": "Checkmk server installation RHEL guide, current versions—not RHEL 7.4 support claim.",
+                "originalPath": "semantic/sources/checkmk/rhel-install/1-original.md",
+                "sha256": "4b7c9a85a39ade77eeb7113cdd012b1ba2bce9712da5443d3d06473e3d14b46e"
+              },
+              {
+                "url": "https://checkmk.com/werk/13689",
+                "scope": "Official 2022 release note, historic Linux support/check_mk notation.",
+                "originalPath": "semantic/sources/checkmk/werk-13689-2022/1-original.md",
+                "sha256": "6c9a773eda23d52dd7ae5470dd0d60c64f18d9686b6c9cc95f14dde919ff8ad3"
+              },
+              {
+                "url": "https://redis.io/docs/latest/get-started/",
+                "scope": "Official Redis overview; focus on store/cache, not modern-only capabilities as 2023 exam facts.",
+                "originalPath": "semantic/sources/redis/data-store/1-original.md",
+                "sha256": "2d48bad5e68526360232c8d3b7f21733960a5c3f34c498f05fce87d6f3b0f2bb"
+              },
+              {
+                "url": "https://nagstamon.de/",
+                "scope": "Nagstamon official description: connects to existing monitoring servers; Linux desktop support.",
+                "originalPath": "semantic/sources/nagstamon/about/1-original.md",
+                "sha256": "48d57587da70f226410a99fa6a5cdeee206378e8063fd1f66be01abb76cbf3c7"
+              },
+              {
+                "url": "https://www.jenkins.io/doc/book/pipeline/jenkinsfile/",
+                "scope": "Existing W20-L04 source and canonical Jenkins knowledge reused.",
+                "originalPath": "semantic/sources/jenkins-pipeline/jenkinsfile/1-original.md",
+                "sha256": "3e08e3325ae14201a66599a7558dcad56ea80e4a75fc02469af594e35333a0f6",
+                "reused": true
+              }
+            ],
+            "distinction": {
+              "a": "Check_MK (Checkmk): plataforma de monitorización de infraestructura y servicios, con servidor, agentes para Linux, comprobaciones y alertas. Opción CPS A.",
+              "b": "Reddis no es grafía acreditada del producto Redis en la documentación consultada (probable errata); Redis es un almacén de datos en memoria, no plataforma de monitorización de sistemas.",
+              "c": "Jenkins automatiza CI/CD, construcción, pruebas y despliegue; puede integrarse con monitorización pero no es la plataforma solicitada.",
+              "d": "Nagstamon sí es software relacionado con monitorización y funciona en escritorios Linux; cliente de estados/avisos consulta servidores de monitorización, no equivale al servidor que realiza comprobaciones. No presentar D como ajena a monitorización."
+            },
+            "program2026": "IV.1–2 and II.5 context; genuine qualification Nagstamon monitoring client vs server; Redis spelling likely altered, not universal nonexistence; no current RHEL7.4 support asserted."
+          },
+          "SII5": {
+            "key": "kb-ipv4-cidr",
+            "canonicalDestination": "Fuentes.RFC1812#ref-cidr-2023-sii5",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC1812#ref-cidr-2023-sii5",
+              "b": "Fuentes.RFC1812#ref-cidr-2023-sii5",
+              "c": "Fuentes.RFC1812#ref-cidr-2023-sii5",
+              "d": "Fuentes.RFC1812#ref-cidr-2023-sii5"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1812.html#section-2.2.5.2",
+                "scope": "RFC 1812 section 2.2.5.2 IPv4 addressing and routing, prefix contiguity.",
+                "originalPath": "semantic/sources/rfc-1812/contiguous-prefix/1-original.md",
+                "sha256": "5fa75247954c3ffec9d0d012e616c80fd0f28f3b23bc46b7c30e453fdee98571"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4632.html#section-3.1",
+                "scope": "RFC 4632 §3.1 prefix table: /26 has 64 addresses; /24 256.",
+                "originalPath": "semantic/sources/rfc-4632/prefix-size-table/1-original.md",
+                "sha256": "ee1dccaeb4a65cb826ba95289f42cce31aee7891cc6723df7b2c3848aceb9f11"
+              },
+              {
+                "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=11",
+                "scope": "Visual inspection of mirror of original official 2022-TAI-L exam p11 Model A and p12 Model B: four subnets, Windows10 and RHEL7.4. Short literal only, no reconstruction of figures; bank and mirror context agree.",
+                "originalPath": "semantic/sources/tai-2023-libre/sii-context-prefix/1-original.md",
+                "sha256": "8dbd57f7f5b8f63b3e9b09fd24125114ea9f8c444e438085528c824854a94b20"
+              }
+            ],
+            "distinction": {
+              "a": "194 = 11000010 en binario: uno no contiguo después de ceros; no máscara CIDR válida.",
+              "b": "192 = 11000000; /24 + 2 bits = /26; cuatro subredes de 64 direcciones y 62 hosts convencionales.",
+              "c": "196 = 11000100: unos separados por ceros; no máscara CIDR válida.",
+              "d": "190 = 10111110: unos no contiguos; no máscara CIDR válida."
+            },
+            "program2026": "IV.8–9. Original case p11 and p12 visually verified, /24 premise resolved; CIDR prefixes contiguous, exact calculations checked."
+          }
+        },
+        "route": "482 distinct targets retained; 2 knowledge/context targets added Redis and Nagstamon, 484 total. Existing SAN/NAS and Jenkins route labels record extra historical occurrence without duplicating destinations.",
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero JSONL events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors and direct returns, prior route targets, source hashes and 20 links verified; unrelated groups unchanged; official questionnaire mirror screenshots 11/12 visually read; Python ipaddress confirms 4 /26s, host count, masks and invalid noncontiguous alternatives; Windows commands checked against docs only not executed; navigation/semantic tests next; grouped build/render and acceptance pending. navigation:check valid 396 documents; semantic:check OK; git diff --check OK; earlier checkpoints and remote bindings unchanged; navigation ledger byte-identical; full build/render and CI grouped at acceptance gate."
+      },
+      "remaining": [
+        "W22-L02: 2023 supuesto II ordinario 6–10; W22–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+        "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23."
+      ],
+      "next": "W22-L02"
     }
   ],
   "remaining": [
-    "W22-L01: 2023 supuesto II ordinario 1–5; W22–W60",
+    "W22-L02: 2023 supuesto II ordinario 6–10; W22–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
@@ -8799,9 +9228,10 @@
     "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
     "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
     "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
-    "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador."
+    "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+    "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23."
   ],
-  "next": "W22-L01",
+  "next": "W22-L02",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -8847,8 +9277,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W22-L01",
-    "exactScope": "2023 supuesto II ordinario, preguntas 1–5 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S5; contrastar texto y definitiva CPS y reutilizar destinos ya trabajados en W18–W21. Continuar W22-L02, 6–10.",
+    "task": "W22-L02",
+    "exactScope": "2023 supuesto II ordinario, preguntas 6–10 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S5; contrastar texto y definitiva CPS y reutilizar destinos ya trabajados en W18–W22, especialmente /26 y las figuras originales pp. 11–12 contrastadas en W22-L01. Continuar W22-L03, 11–15.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
