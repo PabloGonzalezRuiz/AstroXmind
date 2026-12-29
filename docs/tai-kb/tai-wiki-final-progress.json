@@ -4714,7 +4714,8 @@
         "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
         "W19–W60; grouped build + semantic and human acceptance pending"
       ],
-      "next": "W18-L14"
+      "next": "W18-L14",
+      "commit": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d"
     }
   ],
   "remaining": [
@@ -4754,7 +4755,8 @@
     "W18-L09": "37e19e12e674d033c779f22eae8a1a5dfe284aa0",
     "W18-L10": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434",
     "W18-L11": "6aa9642b98805c6a8862b3032c92dd013e157119",
-    "W18-L12": "ef1619dabfa69a8afd21a26c63d0a9babb6b1cdd"
+    "W18-L12": "ef1619dabfa69a8afd21a26c63d0a9babb6b1cdd",
+    "W18-L13": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
