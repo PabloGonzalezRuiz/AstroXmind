@@ -1,5 +1,5 @@
 {
-  "stage": "CHAIN-LITE-26",
+  "stage": "CHAIN-LITE-27",
   "status": "build-fix-awaiting-ci",
   "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
@@ -179,14 +179,12 @@
       {
         "id": 52510448111,
         "status": "in_progress",
-        "conclusion": null,
-        "name": "AstroXmind · CI"
+        "conclusion": null
       },
       {
         "id": 52510447999,
         "status": "completed",
-        "conclusion": "success",
-        "name": "Wiki · Build"
+        "conclusion": "success"
       }
     ]
   },
@@ -219,6 +217,11 @@
     "baseArtifact": "TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
     "sha256": "a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f",
     "status": "reproduction recovered; private binary and inputs not located in title search; no new export",
-    "next": "Recover private binary or exact V3 and bank inputs, reuse existing scripts; overlay verified canonical content, preserve IDs; validate physical opening"
+    "next": "Recover private binary or exact V3 and bank inputs, reuse existing scripts; overlay verified canonical content, preserve IDs; validate physical opening",
+    "previousDelivery": {
+      "date": "2026-12-28",
+      "originalPath": "/workspace/scratch/d404e61d6010/accept/out/TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
+      "status": "historical path recovered; not accessible in current runtime; library search returned reports only"
+    }
   }
 }
