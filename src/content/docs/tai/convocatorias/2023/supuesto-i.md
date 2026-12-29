@@ -446,27 +446,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WebView</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Mobile push</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> CDMA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Wi-Fi</p>
 
-⚠ Destino candidato · contraste pendiente: [IEEE 802.11 y generaciones Wi-Fi](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -478,19 +470,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> XML</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> SGML</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> XSL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CSS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
