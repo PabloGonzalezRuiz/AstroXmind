@@ -31,19 +31,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Small Own, Home Own.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Small Office, Home Own.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Small Office, Home Office.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Small Office, House Office.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
