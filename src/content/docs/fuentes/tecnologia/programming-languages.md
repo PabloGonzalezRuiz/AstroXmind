@@ -41,3 +41,7 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 <h2 id="ref-css-2023-si17">CSS y marcado</h2>
 
 ✅ 2023 supuesto I P17 D. CSS define la presentación de documentos web, incluido el color de botones. XML y SGML son lenguajes de marcado; XSL permite transformar o presentar XML, no es la opción habitual para estilizar un botón HTML. [W3C CSS](https://www.w3.org/Style/CSS/).
+
+<h2 id="ref-php-2023-sir3">PHP: sesión</h2>
+
+✅ 2023 supuesto I reserva 3 A. `$_SESSION` es una variable superglobal de sesión, no una variable de entorno en sentido estricto. `$SESSION`, `$_GLOBAL` y `$GLOBAL` no son superglobales estándar; `$GLOBALS` sí existe con otra función. [PHP](https://www.php.net/manual/en/reserved.variables.session.php).
