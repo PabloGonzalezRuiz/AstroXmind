@@ -36,7 +36,18 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 
 <h2 id="ref-backend-2023-r4">Contraste de reserva 2023</h2>
 
-2023 reserva 4 A. Go es un lenguaje de propósito general usado en servicios backend. Sass es un lenguaje de hojas de estilo que compila a CSS; XML es un lenguaje de marcado; Angular es un framework web, no un lenguaje. [Go](https://go.dev/) · [Sass](https://sass-lang.com/) · [Angular](https://angular.dev/) · [XML](https://www.w3.org/TR/xml/).
+✅ 2023 reserva 4 A. Go es un lenguaje de propósito general utilizado en servicios backend; incluye biblioteca estándar HTTP, concurrencia y compilación nativa. [Go: desarrollo web](https://go.dev/solutions/webdev). Programa III.2/III.8. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S2#ref-q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sass">Sass</h3>
+
+⚠ 2023 R4 B. Lenguaje de hojas de estilo que se compila a CSS, con variables, anidación, mixins y funciones; aporta organización de estilos, no lógica de aplicación del servidor. [Sass](https://sass-lang.com/documentation/). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S2#ref-q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-xml">XML</h3>
+
+⚠ 2023 R4 C. Extensible Markup Language es un lenguaje de marcado de datos estructurados derivado de SGML, útil para intercambio de datos y documentos. Aunque se use en servidor, no es un lenguaje para programar lógica backend. [W3C XML](https://www.w3.org/XML/) · [Recomendación XML 1.0](https://www.w3.org/TR/xml/). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S2#ref-q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+[Angular, framework web](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular).
+
 
 <h2 id="ref-css-2023-si17">CSS y marcado</h2>
 

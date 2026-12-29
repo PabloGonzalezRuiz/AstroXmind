@@ -6056,15 +6056,492 @@
       ],
       "next": "W19-L01",
       "commit": "5618a85e1b19d7c50dd9a12059202c2f02144ba5"
+    },
+    {
+      "task": "W19-L01",
+      "status": "five-reserve-questions-source-contrast-complete-W19-coverage-closed-pending-grouped-build-and-audit",
+      "parentCommit": "1077767fb771b116c4f73dfb33eb6a50e6bf3556",
+      "commitMessage": "tai(wiki-final): W19-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/angular/framework-overview/1-original.md",
+        "semantic/sources/broadband-forum-tr181/wps-config-methods/1-original.md",
+        "semantic/sources/cert-wps/pin-risk/1-original.md",
+        "semantic/sources/cisco-soho/definition/1-original.md",
+        "semantic/sources/go-language/web-development/1-original.md",
+        "semantic/sources/go-penpoint/1991-press-release/1-original.md",
+        "semantic/sources/microsoft-sql-ml/2022-r-python/1-original.md",
+        "semantic/sources/microsoft-sql-ml/microsoftml-version/1-original.md",
+        "semantic/sources/microsoft-sql-ml/r-defaults-v15/1-original.md",
+        "semantic/sources/microsoft-sql-ml/revoscalepy/1-original.md",
+        "semantic/sources/microsoft-sql-ml/sqlrutils-reference/1-original.md",
+        "semantic/sources/samsung-one-ui/android-base/1-original.md",
+        "semantic/sources/sass-language/definition/1-original.md",
+        "semantic/sources/vivo-originos/2020-launch/1-original.md",
+        "semantic/sources/vivo-originos/android-base/1-original.md",
+        "semantic/sources/w3c-xml/definition/1-original.md",
+        "semantic/sources/wi-fi-alliance-wsc/certification-example/1-original.md",
+        "semantic/sources/wi-fi-alliance-wsc/usb-deprecated/1-original.md",
+        "semantic/sources/xiaomi-miui/hyperos-transition/1-original.md",
+        "semantic/sources/xiaomi-miui/pad6-android/1-original.md",
+        "src/content/docs/fuentes/tecnologia/android-architecture.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/ieee-80211.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md",
+        "src/content/docs/fuentes/tecnologia/network-topology.md",
+        "src/content/docs/fuentes/tecnologia/programming-languages.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria-reservas.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 12,
+        "activeOrContextReferencesAdded": 7,
+        "historicalOrPendingReferencesAdded": 5,
+        "canonicalDocumentsReused": 6,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 432,
+        "newDistinctRouteTargets": 444
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:1:1",
+          "Libre-2023-2023Libre1:primera parte:1:2",
+          "Libre-2023-2023Libre1:primera parte:1:3",
+          "Libre-2023-2023Libre1:primera parte:1:4",
+          "Libre-2023-2023Libre1:primera parte:1:5"
+        ],
+        "letters": [
+          "c",
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; center column Preguntas de reserva primera parte 1–5, C B C A D."
+        },
+        "priorEvidence": "W18-L16 retained. Existing six canonical documents reused; no new docs/IDs. Angular certified section unchanged except appended reserve relationship.",
+        "catalogRelevantKeysPresent": [
+          "kb-android-customization",
+          "kb-android-miui",
+          "kb-android-one-ui",
+          "kb-android-originos",
+          "kb-angular",
+          "kb-go",
+          "kb-penpoint-os",
+          "kb-sass",
+          "kb-soho",
+          "kb-sql-server-microsoftml",
+          "kb-sql-server-revoscalepy",
+          "kb-sql-server-revoscaler",
+          "kb-sql-server-sqlrutils",
+          "kb-wps",
+          "kb-xml"
+        ],
+        "catalogFrequency": {
+          "kb-android-customization": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-android-miui": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-android-one-ui": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-android-originos": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-angular": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-go": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-penpoint-os": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sass": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-soho": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-server-microsoftml": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-server-revoscalepy": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-server-revoscaler": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-server-sqlrutils": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-wps": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-xml": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; immutable original catalog and relations.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, II.1/6, III.2/8, IV.8–12; scope contextual not explicit requirement of specific brands.",
+        "semanticDestinations": {
+          "R1": {
+            "key": "kb-soho",
+            "canonicalDestination": "Fuentes.Network.Topology#ref-soho-2023-r1",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Network.Topology#ref-soho-2023-r1",
+              "b": "Fuentes.Network.Topology#ref-soho-2023-r1",
+              "c": "Fuentes.Network.Topology#ref-soho-2023-r1",
+              "d": "Fuentes.Network.Topology#ref-soho-2023-r1"
+            },
+            "sources": [
+              {
+                "url": "https://www.cisco.com/web/offer/powernow/docs/netinfra/Access_Router_Guide_10_021.pdf#page=5",
+                "scope": "Cisco Access Router Guide, Cisco SOHO Series, p. 5.",
+                "originalPath": "semantic/sources/cisco-soho/definition/1-original.md",
+                "sha256": "c80045638962c11d63dd2b89f6a0a3d9d44275c26f52b1a7e72890d5b9d231ef"
+              }
+            ],
+            "distinction": {
+              "a": "Expansión inventada: Own sustituye Office en ambos términos.",
+              "b": "Expansión alterada: Home Own no es Home Office.",
+              "c": "Terminología correcta: Small Office/Home Office, redes de pequeña oficina u oficina doméstica.",
+              "d": "Expansión alterada: House Office no es Home Office."
+            },
+            "program2026": "IV.8–10 contexto de redes de pequeña escala; sin nuevos nodos para nombres inventados."
+          },
+          "R2": {
+            "key": "kb-android-customization",
+            "canonicalDestination": "Fuentes.Android.Architecture#ref-android-2023-r2",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Android.Architecture#ref-kb-android-miui",
+              "b": "Fuentes.Android.Architecture#ref-android-2023-r2",
+              "c": "Fuentes.Android.Architecture#ref-kb-android-one-ui",
+              "d": "Fuentes.Android.Architecture#ref-kb-android-originos"
+            },
+            "sources": [
+              {
+                "url": "https://www.mi.com/global/support/article/KA-40089/",
+                "scope": "Xiaomi Pad 6 original installed version.",
+                "originalPath": "semantic/sources/xiaomi-miui/pad6-android/1-original.md",
+                "sha256": "154e647d948c4e8301462300ca9caa4c044e7d00886540bade2f2023d2bff426"
+              },
+              {
+                "url": "https://c.mi.com/global/post/671997",
+                "scope": "Xiaomi Community release announcement; eligible devices, not universal.",
+                "originalPath": "semantic/sources/xiaomi-miui/hyperos-transition/1-original.md",
+                "sha256": "9d8131d38e77c50fca86d15ddabf744b7b76660e1f8adf0e09dda509173baec0"
+              },
+              {
+                "url": "https://www.samsung.com/es/mobile-phone-buying-guide/what-is-one-ui/",
+                "scope": "Samsung España, definición oficial.",
+                "originalPath": "semantic/sources/samsung-one-ui/android-base/1-original.md",
+                "sha256": "5a5b54a28690cbf7adc256acf76c2cb2d5f06b627c35282163fee9af9eb3c09c"
+              },
+              {
+                "url": "https://shop.vivo.com/in/compare?spuId=10260",
+                "scope": "Official vivo product comparison; Android base shown explicitly.",
+                "originalPath": "semantic/sources/vivo-originos/android-base/1-original.md",
+                "sha256": "ea34fd1096fbb4e2d9ab81a9a4626147c21487414377242a0838e98f6fc2231b"
+              },
+              {
+                "url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/en/resource/pdf/481e18edf6e7e2672d6d8271b9b45de1.pdf#page=8",
+                "scope": "vivo sustainability report timeline, 2020; historical launch.",
+                "originalPath": "semantic/sources/vivo-originos/2020-launch/1-original.md",
+                "sha256": "90f1be320d54e06382dfa5bbf5994129444cd284e1665f634d22d946f77649da"
+              },
+              {
+                "url": "https://www.penbasedcomputing.com/timeline/go-announces-penpoint-operating-system-for-mobile-pen-based-computing/",
+                "scope": "GO Corp 22 January 1991 original press release reproduced by Pen-Based Computing History Museum.",
+                "originalPath": "semantic/sources/go-penpoint/1991-press-release/1-original.md",
+                "sha256": "7e45e7f0c5c8e8e74dd021313807a750d4b3e11cfaab38fda36ad724e71e70e4"
+              }
+            ],
+            "distinction": {
+              "a": "Distractor real histórico: MIUI es la personalización Android de Xiaomi; algunos dispositivos elegibles han pasado a HyperOS.",
+              "b": "Respuesta negativa: PenPoint OS fue un sistema operativo propio de GO para ordenadores con lápiz (1991), anterior a Android; no una capa Android.",
+              "c": "Distractor real: One UI es la interfaz de Samsung sobre Android.",
+              "d": "Distractor real: OriginOS es el entorno móvil de vivo sobre Android; distinguirlo de PenPoint."
+            },
+            "program2026": "II.1 contexto; PenPoint/MIUI histórico de producto, sin peso activo; One UI/OriginOS reales, marcas como contraste sin afirmar exigibilidad curricular específica."
+          },
+          "R3": {
+            "key": "kb-sql-server-revoscaler",
+            "canonicalDestination": "Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-revoscalepy",
+              "b": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-microsoftml",
+              "c": "Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3",
+              "d": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-sqlrutils"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/machine-learning/package-management/r-package-information?view=sql-server-ver15",
+                "scope": "Microsoft package table SQL Server 2019; excerpts (ellipsis).",
+                "originalPath": "semantic/sources/microsoft-sql-ml/r-defaults-v15/1-original.md",
+                "sha256": "97307024f5b63c5903b686f848d1fb4405de24e66b9d6691343ba9e58ccbc4ce"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/machine-learning/python/ref-py-revoscalepy",
+                "scope": "Microsoft package reference.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/revoscalepy/1-original.md",
+                "sha256": "c673450be94bdf67d9903dda8cc2646f82d76cd967bee55965545f6eefa60e39"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/machine-learning/install/sql-machine-learning-services-windows-install-sql-2022?view=sql-server-ver16",
+                "scope": "Microsoft SQL Server 2022 Windows separate R/Python runtime and package installation.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/2022-r-python/1-original.md",
+                "sha256": "00ef76e13a10f661a0cc79e2891aab15684d45ff647b90c45a4e9e3080c7cbd6"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/machine-learning/deploy/modify-r-python-code-to-run-in-sql-server?view=sql-server-ver17",
+                "scope": "MicrosoftML applicability 2016, 2017, 2019; absent in 2022.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/microsoftml-version/1-original.md",
+                "sha256": "f74d64ddfb8a5bf0c67cf3fdf4946f1f24a414b302a7bcbbf8f18c3c6de55219"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/previous-versions/sql/machine-learning/r/ref-r-sqlrutils",
+                "scope": "Archived Microsoft package reference; historical availability, not general current package guarantee.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/sqlrutils-reference/1-original.md",
+                "sha256": "daff20f8927f37db336584b4fd943a04de2f5f51b5fab99816a5435906217ea6"
+              }
+            ],
+            "distinction": {
+              "a": "Distractor real: revoscalepy es el paquete Python, no R; también ofrece manipulación y análisis escalable.",
+              "b": "Distractor real histórico: MicrosoftML aporta algoritmos ML; no es el paquete R de análisis general descrito. No aparece en SQL Server 2022.",
+              "c": "RevoScaleR ofrece funciones rx para transformar datos, resumir, visualizar, modelar y efectuar cálculos escalables en R; diferencia con Python y MicrosoftML.",
+              "d": "Distractor real: sqlrutils permite incorporar scripts R a procedimientos almacenados T-SQL; referencia archivada, no asumir instalación actual."
+            },
+            "program2026": "II.6/III.3 contexto; R/Python documentados para SQL Server 2022; MicrosoftML ausente desde versión 2022 según guía, sqlrutils versión actual no acreditada; conservar ambos en histórico."
+          },
+          "R4": {
+            "key": "kb-go",
+            "canonicalDestination": "Fuentes.Programming.Languages#ref-backend-2023-r4",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Programming.Languages#ref-backend-2023-r4",
+              "b": "Fuentes.Programming.Languages#ref-kb-sass",
+              "c": "Fuentes.Programming.Languages#ref-kb-xml",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-angular"
+            },
+            "sources": [
+              {
+                "url": "https://go.dev/solutions/webdev",
+                "scope": "Go official web development documentation.",
+                "originalPath": "semantic/sources/go-language/web-development/1-original.md",
+                "sha256": "873970c15dc8886a94640ba23507bd52c831ec7f27ebad6da9a652cbd59b903f"
+              },
+              {
+                "url": "https://sass-lang.com/documentation/",
+                "scope": "Sass official reference.",
+                "originalPath": "semantic/sources/sass-language/definition/1-original.md",
+                "sha256": "f78c231dad352ebb4b2e10984127f62021e4a3b76097aa47d26e0893dd1a7e4e"
+              },
+              {
+                "url": "https://www.w3.org/XML/",
+                "scope": "W3C XML Activity.",
+                "originalPath": "semantic/sources/w3c-xml/definition/1-original.md",
+                "sha256": "0ae4ee6adda50c92e26d2d532aa041e86edae0ff521c61d871914c26238fff17"
+              },
+              {
+                "url": "https://angular.dev/overview",
+                "scope": "Official Angular overview; supports SSR but is not a language.",
+                "originalPath": "semantic/sources/angular/framework-overview/1-original.md",
+                "sha256": "eada7dcc5192e59b131f3b8530af16e51ddba141f8c7c929e0e5057b62576c82"
+              }
+            ],
+            "distinction": {
+              "a": "Go es un lenguaje de programación de propósito general empleado para servicios web y backend.",
+              "b": "Sass es un lenguaje de hojas de estilo que se compila a CSS, no un lenguaje de lógica backend.",
+              "c": "XML es marcado para representar/intercambiar datos; puede procesarse en servidor, pero no es lenguaje de programación backend.",
+              "d": "Angular es un framework web, no un lenguaje de programación; disponer de renderizado en servidor no cambia esa clasificación."
+            },
+            "program2026": "III.2/III.8. Angular anchor W18-L11 reused; only new reserve relation and contrast added."
+          },
+          "R5": {
+            "key": "kb-wps",
+            "canonicalDestination": "Fuentes.IEEE80211#ref-wps-2023-r5",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEEE80211#ref-wps-2023-r5",
+              "b": "Fuentes.IEEE80211#ref-wps-2023-r5",
+              "c": "Fuentes.IEEE80211#ref-wps-2023-r5",
+              "d": "Fuentes.IEEE80211#ref-wps-2023-r5"
+            },
+            "sources": [
+              {
+                "url": "https://usp-data-models.broadband-forum.org/tr-181-2-15-0-usp.html",
+                "scope": "TR-181 2.15 Device.WiFi.AccessPoint.{i}.WPS.ConfigMethodsSupported; selected enumeration and version note.",
+                "originalPath": "semantic/sources/broadband-forum-tr181/wps-config-methods/1-original.md",
+                "sha256": "7b137623bd9cc246106adcf87096f60830e3549289d0bc31af75020d2cb5107d"
+              },
+              {
+                "url": "https://manualzz.com/doc/35202355/wi-fi-alliance-2.0.5-wi-fi-simple-configuration-technical...",
+                "scope": "Original Wi-Fi Alliance WSC technical specification reproduced by third-party mirror; body v2.0.4 §§10–11, Annex G; mirror title says 2.0.5. Official BBF confirms historical distinction.",
+                "originalPath": "semantic/sources/wi-fi-alliance-wsc/usb-deprecated/1-original.md",
+                "sha256": "d683a3f953e51d4376a66dedb623f4dcf7218ffb7af8ed856b7e01f22ae36351"
+              },
+              {
+                "url": "https://api.cert.wi-fi.org/api/certificate/download/public?variantId=138023#page=3",
+                "scope": "Wi-Fi Alliance certificate WFA134222 p.3, actual supported methods for one product.",
+                "originalPath": "semantic/sources/wi-fi-alliance-wsc/certification-example/1-original.md",
+                "sha256": "680219edd61ed74cfbd9bad4a712bb5b5804a482ae51c2c61f989bda87a1feba"
+              },
+              {
+                "url": "https://www.kb.cert.org/vuls/id/723755/",
+                "scope": "CERT VU#723755 vulnerability note.",
+                "originalPath": "semantic/sources/cert-wps/pin-risk/1-original.md",
+                "sha256": "532158938a9eecfc4d7fdf742304123f9ee50c9694cd1f5d9370b2b4bf7095ff"
+              }
+            ],
+            "distinction": {
+              "a": "Enumeración histórica incompleta: falta NFC. USB ya es legado desde WPS 2.x.",
+              "b": "Enumeración histórica incompleta: falta PBC (pulsador). USB es legado.",
+              "c": "Enumeración histórica incompleta: omite PBC y NFC; USB pertenece a WPS 1.0.",
+              "d": "Plantilla CPS: PIN, PBC, NFC y USB en la clasificación histórica. No todos son obligatorios; USB está obsoleto en 2.x y la lista no debe interpretarse como enumeración universal y vigente."
+            },
+            "program2026": "IV.8–12 WPS concept context; historical 4-way answer not current exhaustive list. USB deprecated since WPS 2.x. Official BBF and WFA certificate; WSC original text mirrored with inconsistent title/version, not treated as latest edition."
+          }
+        },
+        "route": "432 previously distinct targets preserved; 7 active/context and 5 historic-only added, 444 total. No duplicate documents or identities; WPS USB legacy; PenPoint historic; sqlrutils version pending.",
+        "W19Closure": {
+          "reserveQuestions": 5,
+          "alternatives": 20,
+          "officialAnswers": 5,
+          "annulled": [],
+          "combinedTheoryQuestions": 85,
+          "combinedTheoryAlternatives": 340,
+          "combinedTheoryOfficialAnswers": 81,
+          "combinedTheoryAnnulled": [
+            37,
+            45,
+            50,
+            80
+          ],
+          "allOptionsHaveExactDocLinks": true,
+          "reserveReturnLinks": true,
+          "scope": "W19 structural and source contrast; W24 audit and grouped build pending. Historical answers not assumed current."
+        },
+        "execution": "Codex startup failed read-only state DB/filesystem, zero events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors, prior route targets, source hashes and 20 reserve links and returns verified; navigation/semantic tests next; grouped build and acceptance pending. navigation:check valid 395 documents; semantic:check OK; git diff --check OK; all prior checkpoint data and remote bindings unchanged; navigation ledger byte-identical. Full build/CI intentionally grouped at stage gate."
+      },
+      "remaining": [
+        "W20-L01: 2023 supuesto I ordinario 1–5; W20–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending"
+      ],
+      "next": "W20-L01"
     }
   ],
   "remaining": [
-    "W19-L01: 2023 reservas teóricas 1–5; W20–W60",
-    "W24/W56: P72 B and P76 A explicit technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
-    "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
-    "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content."
+    "W20-L01: 2023 supuesto I ordinario 1–5; W20–W60",
+    "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+    "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+    "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+    "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending"
   ],
-  "next": "W19-L01",
+  "next": "W20-L01",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -6104,8 +6581,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W19-L01",
-    "exactScope": "2023 reservas teóricas, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar candidatos previos del HEAD; TAI.Examen.Y2023.S2. W18 cerrada en cobertura estructural, pendiente auditoría W24 y build agrupado.",
+    "task": "W20-L01",
+    "exactScope": "2023 supuesto I ordinario, preguntas 1–5 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

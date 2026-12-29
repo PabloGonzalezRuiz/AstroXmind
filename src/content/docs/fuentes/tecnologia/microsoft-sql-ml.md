@@ -33,4 +33,16 @@ Las descripciones coinciden estrechamente con las introducciones oficiales de la
 
 <h2 id="ref-sqlml-2023-r3">Contraste de reserva 2023</h2>
 
-2023 reserva 3 C. RevoScaleR proporciona análisis escalable en R; revoscalepy es su contraparte Python. MicrosoftML aporta algoritmos de aprendizaje automático; sqlrutils integra scripts R en procedimientos T-SQL. MicrosoftML y sqlrutils se documentan para SQL Server 2016–2019; desde 2022 los runtimes se instalan separadamente. [Microsoft Learn](https://learn.microsoft.com/es-es/sql/machine-learning/sql-server-machine-learning-services).
+✅ 2023 reserva 3 C. **RevoScaleR** es el paquete R de Microsoft para análisis de datos escalable: importación, transformación y manipulación, resumen estadístico, visualización y modelado mediante funciones rx, con contextos de cómputo y procesamiento paralelo. [Microsoft: paquetes R](https://learn.microsoft.com/en-us/sql/machine-learning/package-management/r-package-information?view=sql-server-ver15). SQL Server 2022 documenta la instalación separada de RevoScaleR y del runtime R; no afirmar instalación de serie. [Instalación 2022](https://learn.microsoft.com/en-us/sql/machine-learning/install/sql-machine-learning-services-windows-install-sql-2022?view=sql-server-ver16). Programa II.6 (analítica y ML) y III.3 (contexto de datos). [Volver a la pregunta 3](doc:TAI.Examen.Y2023.S2#ref-q-849f73e0b3c8f9a138111ad9355854e284fe66646f7b96b7454c17084ac421b7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sql-server-revoscalepy">revoscalepy (Python)</h3>
+
+⚠ 2023 R3 A. Paquete Python de Microsoft para análisis escalable, transformaciones, visualización y contextos remotos. El enunciado pide un paquete **R**. [Microsoft](https://learn.microsoft.com/en-us/sql/machine-learning/python/ref-py-revoscalepy); instalación separada documentada para 2022. [Volver a la pregunta 3](doc:TAI.Examen.Y2023.S2#ref-q-849f73e0b3c8f9a138111ad9355854e284fe66646f7b96b7454c17084ac421b7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sql-server-microsoftml">MicrosoftML (legado)</h3>
+
+⚠ 2023 R3 B · histórico, no priorizar como paquete vigente. Añade algoritmos ML en R; Microsoft lo documenta para 2016/2017/2019 y señala su ausencia en SQL Server 2022. [Microsoft](https://learn.microsoft.com/en-us/sql/machine-learning/deploy/modify-r-python-code-to-run-in-sql-server?view=sql-server-ver17). [Volver a la pregunta 3](doc:TAI.Examen.Y2023.S2#ref-q-849f73e0b3c8f9a138111ad9355854e284fe66646f7b96b7454c17084ac421b7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sql-server-sqlrutils">sqlrutils</h3>
+
+⚠ 2023 R3 D · contexto histórico. Herramientas R para incorporar scripts dentro de procedimientos almacenados T-SQL y registrarlos en la base de datos. [Referencia archivada de Microsoft](https://learn.microsoft.com/en-us/previous-versions/sql/machine-learning/r/ref-r-sqlrutils). La guía de instalación de 2022 no acredita disponibilidad de este paquete; vigencia exacta pendiente, no extrapolar. [Volver a la pregunta 3](doc:TAI.Examen.Y2023.S2#ref-q-849f73e0b3c8f9a138111ad9355854e284fe66646f7b96b7454c17084ac421b7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

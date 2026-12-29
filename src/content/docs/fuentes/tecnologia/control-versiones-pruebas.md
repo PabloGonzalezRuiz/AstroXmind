@@ -172,6 +172,8 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 
 ⚠ P55 A. Framework web para construir aplicaciones mediante componentes y herramientas integradas. [Documentación Angular](https://angular.dev/docs). [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
+⚠ 2023 R4 D · distractor también en reserva. Angular es un framework web; el renderizado en servidor (SSR) no lo convierte en un lenguaje de programación backend. [Descripción oficial](https://angular.dev/overview). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S2#ref-q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 <h3 id="ref-kb-react">React</h3>
 
 ⚠ P55 C. Biblioteca JavaScript para construir y renderizar interfaces de usuario mediante componentes; no un framework completo según la propia documentación. [React: descripción de UI](https://react.dev/learn/describing-the-ui). [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

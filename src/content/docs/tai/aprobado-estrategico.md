@@ -257,6 +257,12 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [PPTP/MPPE · distractor 2023 P78 A · legado, no priorizar](doc:Fuentes.RFC4301#ref-kb-vpn-pptp)
 - [Dispositivos de red · 2023 P80 ANULADA, sin peso de respuesta](doc:Fuentes.ITU.X200#ref-network-devices-2023-p80)
 
+- [PenPoint frente a Android · ✅ 2023 R2 (histórico)](doc:Fuentes.Android.Architecture#ref-android-2023-r2)
+- [MIUI · distractor 2023 R2 (histórico)](doc:Fuentes.Android.Architecture#ref-kb-android-miui)
+- [MicrosoftML · distractor 2023 R3 (legado)](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-microsoftml)
+- [sqlrutils · distractor 2023 R3 (vigencia pendiente)](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-sqlrutils)
+- [WPS · ✅ 2023 R5 (USB obsoleto, respuesta histórica)](doc:Fuentes.IEEE80211#ref-wps-2023-r5)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -419,7 +425,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Firefox · distractor 2023 P53](doc:Fuentes.Desarrollo.Herramientas#ref-kb-firefox)
 - [Edge · distractor 2023 P53](doc:Fuentes.Desarrollo.Herramientas#ref-kb-edge)
 - [XOP: Infoset reconstruido · alternativa real ambigua 2023 P54](doc:Fuentes.Desarrollo.Herramientas#ref-xop-reconstituted-infoset)
-- [Angular · distractor 2023 P55](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular)
+- [Angular · distractor 2023 P55 y R4](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular)
 - [React · distractor 2023 P55 (biblioteca)](doc:Fuentes.Desarrollo.Herramientas#ref-kb-react)
 - [Frontend web vs JDBC · contraste 2023 P55](doc:Fuentes.Desarrollo.Herramientas#ref-kb-js-frameworks)
 - [SAST · distractor 2023 P56](doc:Fuentes.Desarrollo.Herramientas#ref-kb-sast)
@@ -480,3 +486,10 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Preproducción frente a portal cautivo · distractor 2023 P77](doc:Fuentes.RFC8952#ref-staging-contrast)
 - [IPsec: AH/ESP · distractor 2023 P78](doc:Fuentes.RFC4301#ref-kb-vpn-ipsec)
 - [L2TP/IPsec · distractor 2023 P78 (vigencia de producto variable)](doc:Fuentes.RFC4301#ref-kb-vpn-l2tp)
+- [One UI · distractor real 2023 R2 (contexto)](doc:Fuentes.Android.Architecture#ref-kb-android-one-ui)
+- [OriginOS · distractor real 2023 R2 (contexto)](doc:Fuentes.Android.Architecture#ref-kb-android-originos)
+- [RevoScaleR · ✅ 2023 R3](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3)
+- [revoscalepy · distractor 2023 R3](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-revoscalepy)
+- [Sass · distractor 2023 R4](doc:Fuentes.Programming.Languages#ref-kb-sass)
+- [XML · distractor 2023 R4](doc:Fuentes.Programming.Languages#ref-kb-xml)
+- [WPS · concepto y vigencia (2023 R5)](doc:Fuentes.IEEE80211#ref-kb-wps)

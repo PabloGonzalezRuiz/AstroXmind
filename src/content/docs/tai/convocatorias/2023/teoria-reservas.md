@@ -31,19 +31,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Small Own, Home Own.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Network.Topology#ref-soho-2023-r1). Expansión inventada: Own sustituye Office en ambos términos.
 
 <p><strong>B) Distractor.</strong> Small Office, Home Own.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Network.Topology#ref-soho-2023-r1). Expansión alterada: Home Own no es Home Office.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Small Office, Home Office.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Network.Topology#ref-soho-2023-r1). Terminología correcta: Small Office/Home Office, redes de pequeña oficina u oficina doméstica.
 
 <p><strong>D) Distractor.</strong> Small Office, House Office.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Network.Topology#ref-soho-2023-r1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Network.Topology#ref-soho-2023-r1). Expansión alterada: House Office no es Home Office.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -56,19 +56,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> MIUI</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Android.Architecture#ref-kb-android-miui). Distractor real histórico: MIUI es la personalización Android de Xiaomi; algunos dispositivos elegibles han pasado a HyperOS.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> PenPoint OS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Android.Architecture#ref-android-2023-r2). Respuesta negativa: PenPoint OS fue un sistema operativo propio de GO para ordenadores con lápiz (1991), anterior a Android; no una capa Android.
 
 <p><strong>C) Distractor.</strong> One UI</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Android.Architecture#ref-kb-android-one-ui). Distractor real: One UI es la interfaz de Samsung sobre Android.
 
 <p><strong>D) Distractor.</strong> OriginOS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Android.Architecture#ref-kb-android-originos). Distractor real: OriginOS es el entorno móvil de vivo sobre Android; distinguirlo de PenPoint.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -81,19 +81,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Revoscalepy</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-revoscalepy). Distractor real: revoscalepy es el paquete Python, no R; también ofrece manipulación y análisis escalable.
 
 <p><strong>B) Distractor.</strong> Microsoftml</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-microsoftml). Distractor real histórico: MicrosoftML aporta algoritmos ML; no es el paquete R de análisis general descrito. No aparece en SQL Server 2022.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Revoscaler</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3). RevoScaleR ofrece funciones rx para transformar datos, resumir, visualizar, modelar y efectuar cálculos escalables en R; diferencia con Python y MicrosoftML.
 
 <p><strong>D) Distractor.</strong> SqlRutils</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-sqlrutils). Distractor real: sqlrutils permite incorporar scripts R a procedimientos almacenados T-SQL; referencia archivada, no asumir instalación actual.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -105,19 +105,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> GO</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-backend-2023-r4). Go es un lenguaje de programación de propósito general empleado para servicios web y backend.
 
 <p><strong>B) Distractor.</strong> SASS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-sass). Sass es un lenguaje de hojas de estilo que se compila a CSS, no un lenguaje de lógica backend.
 
 <p><strong>C) Distractor.</strong> XML</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-xml). XML es marcado para representar/intercambiar datos; puede procesarse en servidor, pero no es lenguaje de programación backend.
 
 <p><strong>D) Distractor.</strong> ANGULAR</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular). Angular es un framework web, no un lenguaje de programación; disponer de renderizado en servidor no cambia esa clasificación.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -129,19 +129,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> PIN, PBC, USB</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wps-2023-r5). Enumeración histórica incompleta: falta NFC. USB ya es legado desde WPS 2.x.
 
 <p><strong>B) Distractor.</strong> PIN, NFC, USB</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wps-2023-r5). Enumeración histórica incompleta: falta PBC (pulsador). USB es legado.
 
 <p><strong>C) Distractor.</strong> PIN, USB</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wps-2023-r5). Enumeración histórica incompleta: omite PBC y NFC; USB pertenece a WPS 1.0.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> PIN, PBC, NFC, USB</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wps-2023-r5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-wps-2023-r5). Plantilla CPS: PIN, PBC, NFC y USB en la clasificación histórica. No todos son obligatorios; USB está obsoleto en 2.x y la lista no debe interpretarse como enumeración universal y vigente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
