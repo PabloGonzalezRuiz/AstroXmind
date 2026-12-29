@@ -66,26 +66,86 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 
 ✅ 2023 supuesto I reserva 4 C. Bootstrap ofrece estilos CSS y componentes interactivos JavaScript para interfaces web. NumPy es cálculo numérico Python; ActiveMQ es mensajería; TensorFlow es aprendizaje automático. [Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/).
 
+⚠ 2023 P55 B. La documentación oficial lo identifica como toolkit frontend, con CSS y componentes JavaScript, no exclusivamente framework JavaScript. [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+
 <h2 id="ref-theory-2023-p60">Control de versiones frente a pruebas</h2>
 
 ✅ 2023 P60 A. JMeter realiza pruebas de carga; Subversion es control de versiones centralizado, Mercurial y Git distribuidos. [Apache JMeter](https://jmeter.apache.org/) · [Subversion](https://subversion.apache.org/) · [Mercurial](https://www.mercurial-scm.org/) · [Git](https://git-scm.com/).
 
 <h2 id="ref-theory-2023-p51">Estándares de servicios web</h2>
 
-✅ 2023 P51 C. WS-SecureConversation establece contextos de seguridad y claves derivadas; WS-Addressing direcciona mensajes, WS-Federation federa identidades y WS-Policy expresa capacidades y requisitos. [W3C Addressing](https://www.w3.org/TR/ws-addr-core/) · [OASIS Federation](https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html) · [W3C Policy](https://www.w3.org/TR/ws-policy/).
+✅ 2023 P51 C. WS-SecureConversation (OASIS 1.4) permite establecer y compartir contextos de seguridad y obtener claves asociadas. Un token de contexto de seguridad identifica el contexto; las claves derivadas permiten proteger varios mensajes con base en el contexto compartido. Se apoya en mecanismos WS-Security/WS-Trust, no se confunde con direccionamiento, federación ni políticas. [OASIS Standard, §§1–2 y claves derivadas](https://docs.oasis-open.org/ws-sx/ws-secureconversation/v1.4/os/ws-secureconversation-1.4-spec-os.html). Programa III.6. [Volver a la pregunta 51](doc:TAI.Examen.Y2023.S1#ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-ws-addressing">WS-Addressing</h3>
+
+⚠ P51 A. Referencias a extremos (endpoint references) y propiedades de direccionamiento de mensajes independientes del transporte, como destinatario y acción. [W3C WS-Addressing Core](https://www.w3.org/TR/2006/REC-ws-addr-core-20060509/). [Volver a la pregunta 51](doc:TAI.Examen.Y2023.S1#ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-ws-federation">WS-Federation</h3>
+
+⚠ P51 B. Federación entre dominios de seguridad: permite compartir y gestionar declaraciones de identidad, autenticación y autorización entre dominios. [OASIS WS-Federation 1.2](https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html). [Volver a la pregunta 51](doc:TAI.Examen.Y2023.S1#ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-ws-policy">WS-Policy</h3>
+
+⚠ P51 D. Marco para expresar capacidades, requisitos y características de un servicio mediante aserciones y alternativas de política. Puede expresar requisitos de seguridad, pero no establece por sí mismo contextos ni deriva claves. [W3C WS-Policy 1.5](https://www.w3.org/TR/ws-policy/). [Volver a la pregunta 51](doc:TAI.Examen.Y2023.S1#ref-q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p52">Descubrimiento e interoperabilidad</h2>
 
-✅ 2023 P52 A. WSIL permite descubrimiento distribuido de servicios; JSR 109 especifica servicios web empresariales Java, UDDI es registro de servicios y WS-I promueve interoperabilidad. [JSR 109](https://jcp.org/en/jsr/proposalDetails?id=109).
+✅ 2023 P52 A. WSIL (Web Services Inspection Language) describe mediante XML referencias a descripciones de servicios disponibles en un proveedor. Permite inspección distribuida, a diferencia del registro UDDI; puede enlazar descripciones WSDL y entradas UDDI. Se complementan. A debe entenderse como **alternativa al mecanismo de registro/descubrimiento UDDI**, pues WSIL es también descubrimiento. [Borrador original IBM–Microsoft](https://download.boulder.ibm.com/ibmdl/pub/software/dw/specs/ws-wsilspec/ws-wsilspec.pdf#page=1) · [IBM Redbook](https://www.redbooks.ibm.com/redbooks/pdfs/sg246461.pdf#page=183) · [Eclipse: comparación](https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cwsilud.html). III.6. [Volver a la pregunta 52](doc:TAI.Examen.Y2023.S1#ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-jsr109-web-services">JSR 109 — servicios web empresariales Java</h3>
+
+⚠ P52 B. Especificación para el modelo de programación y ejecución de servicios web en contenedores Java EE, incluidos despliegue y localización. El enunciado coincide estrechamente con la descripción de Eclipse; JSR 109 se apoya en APIs Java de servicios web (inicialmente JAX-RPC), no es sinónimo de JAX-WS ni de WSIL. Se conserva kb-jaxws como clave histórica de la alternativa, con destino exacto corregido. [JCP JSR 109 §2.1](https://jcp.org/en/jsr/proposalDetails?id=109) · [Eclipse JSR 109](https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cjsr109.html). [Volver a la pregunta 52](doc:TAI.Examen.Y2023.S1#ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-uddi">UDDI — directorio de servicios</h3>
+
+⚠ P52 C. Universal Description, Discovery, and Integration: registro para publicar y localizar información sobre proveedores y servicios, con interfaces de publicación y consulta. Tanto WSIL como UDDI permiten descubrimiento, pero UDDI se basa en registros; no generalizar que WSIL no permite encontrar información. [UDDI v3.0.2, borrador TC](https://www.oasis-open.org/committees/uddi-spec/doc/spec/v3/uddi-v3.0.2-20041019.htm) · [Eclipse comparación](https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cwsilud.html). [Volver a la pregunta 52](doc:TAI.Examen.Y2023.S1#ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-wsi">WS-I — interoperabilidad de servicios web (histórico)</h3>
+
+⚠ P52 D. Web Services Interoperability fue una organización dedicada a promover interoperabilidad mediante perfiles de especificaciones y herramientas de verificación. OASIS anunció el cese de sus operaciones al terminar 2017. Conocimiento histórico del examen y de los perfiles, no presentar a WS-I como organización activa ni recomendar una tecnología por su sola antigüedad. [Anuncio oficial OASIS](https://www.oasis-open.org/2017/12/21/oasis-announces-successful-completion-of-web-services-interoperability-ws-i-member-section/). [Volver a la pregunta 52](doc:TAI.Examen.Y2023.S1#ref-q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p53">Motores de navegador</h2>
 
-✅ 2023 P53 C. Gecko es motor de Mozilla; WebKit también es un motor, Firefox y Edge son navegadores. Conservar la pregunta literal para determinar el alcance exacto de la distinción.
+✅ 2023 P53 C. Gecko es el motor de representación del proyecto Mozilla utilizado por Firefox; interpreta contenido web y permite su presentación. Un motor no es el producto navegador completo. [Mozilla MDN](https://developer.mozilla.org/en-US/docs/Glossary/Gecko). III.6. [Volver a la pregunta 53](doc:TAI.Examen.Y2023.S1#ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-webkit">WebKit</h3>
+
+⚠ P53 A. Motor abierto de contenido web, utilizado por aplicaciones y navegadores (como Safari). Es un motor real, pero no el de Mozilla. [Proyecto WebKit](https://webkit.org/project/). [Volver a la pregunta 53](doc:TAI.Examen.Y2023.S1#ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-firefox">Firefox</h3>
+
+⚠ P53 B. Navegador de Mozilla que emplea Gecko; distingue el navegador de su motor de representación. [MDN Gecko](https://developer.mozilla.org/en-US/docs/Glossary/Gecko). [Volver a la pregunta 53](doc:TAI.Examen.Y2023.S1#ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-edge">Microsoft Edge</h3>
+
+⚠ P53 D. Navegador de Microsoft. El Edge moderno de escritorio se lanzó basado en Chromium en 2020; Chromium emplea Blink como motor de representación. No generalizar a todas las plataformas móviles. [Microsoft anuncio 2020](https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/) · [Chromium Blink](https://www.chromium.org/blink/). [Volver a la pregunta 53](doc:TAI.Examen.Y2023.S1#ref-q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p54">XOP</h2>
 
-✅ 2023 P54 C. XOP Package es término definido en XOP 1.0; Reconstituted XML Infoset también figura en §1.1, por lo que A es defendible. XOP Header y Optimized Document no son términos definidos allí. [W3C XOP](https://www.w3.org/TR/xop10/).
+✅ 2023 P54 C (plantilla CPS). XOP (XML-binary Optimized Packaging) permite empaquetar un Infoset XML separando contenido binario seleccionado de su representación base64: el XOP Document incluye referencias xop:Include a partes con los octetos. El XOP Package contiene el documento y partes separadas; puede serializarse como MIME Multipart/Related. No es por sí mismo compresión ni cifrado. «XOP Header» y «Optimized Document» no son términos definidos en §1.1; sí aparecen XOP Document y Optimized Content. No se crea conocimiento ficticio para B/D. [W3C XOP §§1.1, 3.1–3.2](https://www.w3.org/TR/xop10/). III.6. [Volver a la pregunta 54](doc:TAI.Examen.Y2023.S1#ref-q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-xop-reconstituted-infoset">Reconstituted XML Infoset</h3>
+
+⚠ P54 A: término **real** definido expresamente en §1.1. El receptor reconstruye el Infoset original sustituyendo las referencias a partes por caracteres de la representación base64 canónica del binario según §3.2. Por tanto A también está relacionada con XOP; el enunciado no distingue ambas y la CPS solo registra C. No inferir anulación o motivo del tribunal. [W3C XOP §§1.1 y 3.2](https://www.w3.org/TR/xop10/). [Volver a la pregunta 54](doc:TAI.Examen.Y2023.S1#ref-q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p56">Análisis de seguridad de aplicaciones</h2>
 
 ✅ 2023 P56 B. SAST analiza código sin ejecución, DAST analiza aplicaciones en ejecución, SCA analiza componentes y dependencias. Secure Software Development Liability Control no es la expansión estándar de SSDLC, que designa el ciclo de desarrollo seguro, no una prueba concreta.
+
+<h2 id="ref-kb-js-frameworks">Tecnologías de interfaz web: framework, toolkit y biblioteca</h2>
+
+✅ 2023 P55 D (negativa). Angular es framework; [Bootstrap](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) toolkit frontend; React biblioteca UI. JDBC es [API Java de acceso a datos](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55), ajena al conjunto frontend. La clasificación informal del examen no elimina la distinción estricta. [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+
+<h3 id="ref-kb-angular">Angular</h3>
+
+⚠ P55 A. Framework web para construir aplicaciones mediante componentes y herramientas integradas. [Documentación Angular](https://angular.dev/docs). [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-react">React</h3>
+
+⚠ P55 C. Biblioteca JavaScript para construir y renderizar interfaces de usuario mediante componentes; no un framework completo según la propia documentación. [React: descripción de UI](https://react.dev/learn/describing-the-ui). [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

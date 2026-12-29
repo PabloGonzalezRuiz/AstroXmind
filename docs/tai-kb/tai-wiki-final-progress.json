@@ -3433,14 +3433,484 @@
       ],
       "next": "W18-L11",
       "commit": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434"
+    },
+    {
+      "task": "W18-L11",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "015ae08355c9b9a8184437ac946495f640e489b9",
+      "commitMessage": "tai(wiki-final): W18-L11 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/angular/overview/1-original.md",
+        "semantic/sources/bootstrap/introduction/1-original.md",
+        "semantic/sources/chromium-blink/rendering-engine/1-original.md",
+        "semantic/sources/jsr-109/eclipse/1-original.md",
+        "semantic/sources/jsr-109/proposal/1-original.md",
+        "semantic/sources/microsoft-edge/chromium-release/1-original.md",
+        "semantic/sources/mozilla-gecko/mdn/1-original.md",
+        "semantic/sources/react/ui/1-original.md",
+        "semantic/sources/uddi/spec/1-original.md",
+        "semantic/sources/w3c-xop/terminology/1-original.md",
+        "semantic/sources/webkit/project/1-original.md",
+        "semantic/sources/ws-addressing/core/1-original.md",
+        "semantic/sources/ws-federation/standard/1-original.md",
+        "semantic/sources/ws-i/completion/1-original.md",
+        "semantic/sources/ws-policy/framework/1-original.md",
+        "semantic/sources/ws-secureconversation/standard/1-original.md",
+        "semantic/sources/wsil/draft/1-original.md",
+        "semantic/sources/wsil/redbook/1-original.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 13,
+        "activeOrContextReferencesAdded": 12,
+        "historicalOrPendingReferencesAdded": 1,
+        "canonicalDocumentsReused": 2,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 358,
+        "newDistinctRouteTargets": 371
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:51",
+          "Libre-2023-2023Libre1:primera parte:0:52",
+          "Libre-2023-2023Libre1:primera parte:0:53",
+          "Libre-2023-2023Libre1:primera parte:0:54",
+          "Libre-2023-2023Libre1:primera parte:0:55"
+        ],
+        "letters": [
+          "c",
+          "a",
+          "c",
+          "c",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 51–55; C A C C D"
+        },
+        "reconciledHead": "015ae08355c9b9a8184437ac946495f640e489b9; parallel CHAIN-LITE candidate already provided group anchors P51–55 (pending semantic certification) and 358 distinct route targets; retained all group anchors, all candidates outside scope and prior evidence files w18-l11-b1-evidence.json, w18-l11-b2-b4-evidence.json, w18-l11-q52-q55-evidence.json, w18-l11-close-evidence.json, w18-l12-evidence.json.",
+        "catalogRelevantKeysPresent": [
+          "kb-angular",
+          "kb-bootstrap",
+          "kb-edge",
+          "kb-firefox",
+          "kb-gecko",
+          "kb-jaxws",
+          "kb-jdbc-driver-types",
+          "kb-js-frameworks",
+          "kb-react",
+          "kb-uddi",
+          "kb-webkit",
+          "kb-ws-addressing",
+          "kb-ws-federation",
+          "kb-ws-policy",
+          "kb-ws-secureconversation",
+          "kb-wsi",
+          "kb-wsil",
+          "kb-xop"
+        ],
+        "catalogFrequency": {
+          "kb-angular": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-bootstrap": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-edge": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-firefox": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-gecko": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jaxws": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jdbc-driver-types": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-js-frameworks": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-react": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uddi": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-webkit": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ws-addressing": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ws-federation": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ws-policy": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ws-secureconversation": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-wsi": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-wsil": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-xop": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; exact JSR109 corrected without deleting historical kb-jaxws.",
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, III.5–6; WS-I historical closed 2017, preserve evidence and review exclusion W43; WSIL original draft; UDDI TC draft explicitly labelled; no recommendations of obsolete implementations.",
+        "semanticDestinations": {
+          "kb-ws-secureconversation": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-kb-ws-addressing",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-kb-ws-federation",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-ws-policy"
+            },
+            "sources": [
+              {
+                "url": "https://www.w3.org/TR/2006/REC-ws-addr-core-20060509/",
+                "scope": "W3C Recommendation, 2006-05-09, abstract and §§1, 3.1: transport-neutral endpoint references and message properties.",
+                "originalPath": "semantic/sources/ws-addressing/core/1-original.md",
+                "sha256": "bf2c545f52ff40bcc05c07e021920a5a83bb1e8464611dc72bc49f59e351ca27"
+              },
+              {
+                "url": "https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html",
+                "scope": "OASIS WS-Federation 1.2 §1 introduction; federation of security realms, identity and claims.",
+                "originalPath": "semantic/sources/ws-federation/standard/1-original.md",
+                "sha256": "cb9b75d2964d910fa11955d4c36f11276a25d88f98587ca856b906f13a0004ba"
+              },
+              {
+                "url": "https://docs.oasis-open.org/ws-sx/ws-secureconversation/v1.4/os/ws-secureconversation-1.4-spec-os.html",
+                "scope": "Final OASIS Standard §1 introduction, §2 Security Context Token and key derivation; supersedes committee draft cited in prior evidence.",
+                "originalPath": "semantic/sources/ws-secureconversation/standard/1-original.md",
+                "sha256": "f7e296982fc80cb12eb1689123b2cf1795bc22b7be82b6617483f4bdf9e4c79a"
+              },
+              {
+                "url": "https://www.w3.org/TR/ws-policy/",
+                "scope": "W3C Recommendation, §1 requirements/capabilities and policy assertions; not establishment of security contexts.",
+                "originalPath": "semantic/sources/ws-policy/framework/1-original.md",
+                "sha256": "980d5c915bd4f2b78ae6545c94722d44837238cb45f308466e81ee098b480f6e"
+              }
+            ],
+            "distinction": {
+              "a": "Real: WS-Addressing define direccionamiento independiente del transporte (W3C), no contextos de seguridad.",
+              "b": "Real: WS-Federation, federación de dominios de seguridad e identidades (OASIS).",
+              "c": "Correcta CPS: OASIS WS-SecureConversation establece y comparte contextos de seguridad y permite derivar claves.",
+              "d": "Real: WS-Policy expresa capacidades y requisitos mediante políticas (W3C), no negocia claves."
+            },
+            "program2026": "III.6, servicios web; preserve prior group anchor and previous evidence files."
+          },
+          "kb-wsil": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-jsr109-web-services",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-kb-uddi",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-wsi"
+            },
+            "sources": [
+              {
+                "url": "https://download.boulder.ibm.com/ibmdl/pub/software/dw/specs/ws-wsilspec/ws-wsilspec.pdf#page=1",
+                "scope": "Original IBM–Microsoft WS-Inspection 2001 draft, abstract; XML inspection of available services at provider.",
+                "originalPath": "semantic/sources/wsil/draft/1-original.md",
+                "sha256": "385d838df1bbd706247d8ce34f04ef55f5f559c400e9cb841d34827c00660467"
+              },
+              {
+                "url": "https://www.redbooks.ibm.com/redbooks/pdfs/sg246461.pdf#page=183",
+                "scope": "IBM Redbook, pp.182–183; contrast alternative/complement to UDDI.",
+                "originalPath": "semantic/sources/wsil/redbook/1-original.md",
+                "sha256": "b1746ada76b1ec086f2908fcd14ade7f339965db483ced0fa5ab904c58ec3506"
+              },
+              {
+                "url": "https://jcp.org/en/jsr/proposalDetails?id=109",
+                "scope": "Original JCP JSR 109 proposal §2.1; deployment and programming/runtime models.",
+                "originalPath": "semantic/sources/jsr-109/proposal/1-original.md",
+                "sha256": "783d6891fbd03e1b84988eeceb524aa87087352c4e542ef5c6afa0900309ec56"
+              },
+              {
+                "url": "https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cjsr109.html",
+                "scope": "Eclipse JSR 109 documentation; exact near-match to alternative B, distinct from JAX-WS.",
+                "originalPath": "semantic/sources/jsr-109/eclipse/1-original.md",
+                "sha256": "a8cc8ce0779d90848cb9a67a058badf5fe445e67b67ef4c05327540f7e00108d"
+              },
+              {
+                "url": "https://www.oasis-open.org/committees/uddi-spec/doc/spec/v3/uddi-v3.0.2-20041019.htm",
+                "scope": "OASIS TC draft, UDDI registry publication and inquiry APIs; draft label preserved.",
+                "originalPath": "semantic/sources/uddi/spec/1-original.md",
+                "sha256": "5732440c3ba10ff1afc2915a1fea7940530a2c82dabcb865aa3dea8e91a71fcc"
+              },
+              {
+                "url": "https://www.oasis-open.org/2017/12/21/oasis-announces-successful-completion-of-web-services-interoperability-ws-i-member-section/",
+                "scope": "Official OASIS announcement, 2017-12-21; WS-I lifecycle, profiles and interoperability.",
+                "originalPath": "semantic/sources/ws-i/completion/1-original.md",
+                "sha256": "9a7f4010bfd779ffb1d61362f55397e9b22ded84e3b6d7af7ad6988c7fdd74cb"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS con matiz: WSIL es en sí un método de descubrimiento distribuido, alternativo o complementario a UDDI, no alternativo al descubrimiento como actividad.",
+              "b": "Real: descripción casi literal de JSR 109; conservar kb-jaxws como relación histórica, no equivale a JAX-WS por sí solo.",
+              "c": "Real: UDDI permite publicar y buscar servicios en registros; WSIL también facilita encontrar descripciones, por lo que la frase es amplia.",
+              "d": "Real histórica: WS-I promovió interoperabilidad con perfiles; concluyó sus operaciones a finales de 2017 según OASIS."
+            },
+            "program2026": "III.6; WS-I historic ceased operations; active syllabus exclusion review deferred W43; B exact JSR 109, historic kb-jaxws retained in evidence not equated."
+          },
+          "kb-gecko": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-kb-webkit",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-kb-firefox",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-edge"
+            },
+            "sources": [
+              {
+                "url": "https://developer.mozilla.org/en-US/docs/Glossary/Gecko",
+                "scope": "Mozilla MDN Gecko glossary; used including in Firefox.",
+                "originalPath": "semantic/sources/mozilla-gecko/mdn/1-original.md",
+                "sha256": "52fa46ea713b8aba835153eac7ac4b4024fe695587b7b5f9727045b59dae35fd"
+              },
+              {
+                "url": "https://webkit.org/project/",
+                "scope": "Official WebKit project, web content engine.",
+                "originalPath": "semantic/sources/webkit/project/1-original.md",
+                "sha256": "3ae1246c6303a272bfd82c9b83b6ea15224f8dcd15a36c5ad592997957426370"
+              },
+              {
+                "url": "https://blogs.windows.com/windowsexperience/2020/01/15/new-year-new-browser-the-new-microsoft-edge-is-out-of-preview-and-now-available-for-download/",
+                "scope": "Microsoft release post 2020-01-15, Chromium-based browser.",
+                "originalPath": "semantic/sources/microsoft-edge/chromium-release/1-original.md",
+                "sha256": "e4459c0a76b227be405569022460e0a51c03557ec321a9db3e3dea65e2da787d"
+              },
+              {
+                "url": "https://www.chromium.org/blink/",
+                "scope": "Chromium project Blink documentation.",
+                "originalPath": "semantic/sources/chromium-blink/rendering-engine/1-original.md",
+                "sha256": "e16f1796fe072bbcd96821f90a0ad5d1b3bf73085d96e8c41cc04d60679aa003"
+              }
+            ],
+            "distinction": {
+              "a": "Real: WebKit es otro motor web, no el desarrollado por Mozilla.",
+              "b": "Real: Firefox es navegador que utiliza Gecko, no nombre del motor.",
+              "c": "Correcta CPS: Gecko es el motor de Mozilla.",
+              "d": "Real: Edge es navegador de Microsoft; versión de escritorio moderna basada en Chromium/Blink, no motor de Mozilla."
+            },
+            "program2026": "III.6, navegador/motor; versions distinguished."
+          },
+          "kb-xop": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-xop-reconstituted-infoset",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54"
+            },
+            "sources": [
+              {
+                "url": "https://www.w3.org/TR/xop10/",
+                "scope": "W3C XOP Recommendation §1.1 terms (selected exact term labels), §3.1 package creation and §3.2 reconstruction. XOP Header and Optimized Document are not defined terms in §1.1.",
+                "originalPath": "semantic/sources/w3c-xop/terminology/1-original.md",
+                "sha256": "720c6be7ea63fc2d49496b469cca9358e4cf25677d87bef27b3de750a5ee70f2"
+              }
+            ],
+            "distinction": {
+              "a": "Real: Reconstituted XML Infoset aparece definido en §1.1 y se reconstruye en §3.2. A también satisface literalmente el enunciado; no se altera plantilla C.",
+              "b": "No es un término definido en §1.1. No se inventa una cabecera XOP.",
+              "c": "Correcta CPS: XOP Package, término definido en §1.1, paquete con documento y partes binarias. A también está relacionado.",
+              "d": "Denominación alterada respecto a §1.1: términos XOP Document y Optimized Content, no Optimized Document."
+            },
+            "program2026": "III.6; material original confirms both A and C defined terms, preserve CPS C and flag ambiguity."
+          },
+          "kb-js-frameworks": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-kb-js-frameworks",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-kb-angular",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-kb-react",
+              "d": "Fuentes.Oracle.JDBC#ref-theory-2023-p55"
+            },
+            "sources": [
+              {
+                "url": "https://angular.dev/docs",
+                "scope": "Angular documentation overview.",
+                "originalPath": "semantic/sources/angular/overview/1-original.md",
+                "sha256": "eada7dcc5192e59b131f3b8530af16e51ddba141f8c7c929e0e5057b62576c82"
+              },
+              {
+                "url": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+                "scope": "Official Bootstrap 5.3 introduction, CSS and JavaScript components.",
+                "originalPath": "semantic/sources/bootstrap/introduction/1-original.md",
+                "sha256": "0656c26ecc69cc0fc8d15ec53dd673e24e7fe87a8b0b468e78d1453a17fc3973"
+              },
+              {
+                "url": "https://react.dev/learn/describing-the-ui",
+                "scope": "Official React learn, Describing the UI.",
+                "originalPath": "semantic/sources/react/ui/1-original.md",
+                "sha256": "9e76977bf61b15eb9bfc8f7ad7e34f9da70ef7dcf05b852df9aca826585d8e85"
+              },
+              {
+                "url": "https://docs.oracle.com/javase/7/docs/technotes/guides/jdbc/",
+                "scope": "existing Oracle JDBC API original W18-L09; reused without regeneration",
+                "originalPath": "semantic/sources/oracle-jdbc/java-api/1-original.md",
+                "sha256": "35d7a53331c26ba5e1e10272acc595392b0ef487c45b741bf1175d7a600e08ad"
+              }
+            ],
+            "distinction": {
+              "a": "Real: Angular es un framework web, con componentes.",
+              "b": "Real: Bootstrap es toolkit frontend CSS/JavaScript, no un framework exclusivamente JavaScript; reutilizado del supuesto I reserva 4.",
+              "c": "Real: React se denomina biblioteca de interfaces JavaScript, no framework estricto; redacción amplia de la pregunta.",
+              "d": "Correcta CPS al seleccionar JDBC: API Java de acceso a bases de datos; no pertenece a tecnologías frontend JavaScript."
+            },
+            "program2026": "III.5 Java and III.6 frontend; preserve JDBC earlier original and Bootstrap candidate; P55 React and Bootstrap strict classification caveat."
+          }
+        },
+        "route": "358 prior distinct targets preserved, 13 new exact targets (including 1 historical WS-I); 371 total distinct. Five existing group destinations enriched, Bootstrap and JDBC reused. P54 C official, A also defined; B/D terms not defined, no invented knowledge. P55 wording imprecise, true definitions and official D preserved. P52 A wording imprecise, exact B is JSR 109, not JAX-WS.",
+        "execution": "Codex Goals unavailable; CLI startup failed read-only state directory before any execution, verified still not writable after environment returned. Manual only; no quota exhaustion proven; no production/merge, no paid API or XMind in this task.",
+        "verification": "Focused literal and UID equality, anchor uniqueness, all exact option target links and snippet hashes passed; first 50 question blocks unchanged byte-for-byte; all 281 distinct pre-parallel targets and all 358 actual HEAD distinct targets retained; all prior checkpoints and navigation IDs ledger unchanged. npm run navigation:check valid 391 documents; npm run semantic:check OK. Grouped build and human acceptance pending. Route total 371 distinct targets (372 link rows including prior duplicate).",
+        "sourceProgramScope": "2026 scope III.5–6; WS-I historical only and review W43. Existing general source doc and exact candidate heading IDs preserved, no new navigation IDs; new source snippets trace primary origin. Fuller source consolidation possible later without duplicating nodes."
+      },
+      "remaining": [
+        "W18-L12 onwards; candidate P56–60 material unverified here",
+        "W13–17 ongoing per lot; P54 ambiguous A/C, preserve CPS C; P55 broad wording, P52 imprecise and exact JSR109; W43 historical exclusions pending",
+        "W19–W60; prior CHAIN-LITE candidate links outside lot not certified; grouped build + semantic and human acceptance pending"
+      ],
+      "next": "W18-L12"
     }
   ],
   "remaining": [
-    "W18-L11 (2023 theory questions 51–55) onward",
-    "W13–17 ongoing per lot; Q50 annulled, reason not documented; Q49 scope of POCO documented, precise glossary match no tribunal attribution; Q47 negative limited to ASF and searches",
-    "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+    "W18-L12 onwards; candidate P56–60 material unverified here",
+    "W13–17 ongoing per lot; P54 ambiguous A/C, preserve CPS C; P55 broad wording, P52 imprecise and exact JSR109; W43 historical exclusions pending",
+    "W19–W60; prior CHAIN-LITE candidate links outside lot not certified; grouped build + semantic and human acceptance pending"
   ],
-  "next": "W18-L11",
+  "next": "W18-L12",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -3474,8 +3944,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L11",
-    "exactScope": "2023 teoría ordinaria, preguntas 51–55 (cinco grupos, veinte alternativas)",
+    "task": "W18-L12",
+    "exactScope": "2023 teoría ordinaria, preguntas 56–60 (cinco grupos, veinte alternativas); reconciliar candidato previo w18-l12-evidence.json sin repetir contraste válido",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

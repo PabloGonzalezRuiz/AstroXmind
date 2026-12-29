@@ -1369,19 +1369,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WS-Addressing</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-ws-addressing). Real: WS-Addressing define direccionamiento independiente del transporte (W3C), no contextos de seguridad.
 
 <p><strong>B) Distractor.</strong> WS-Federation</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-ws-federation). Real: WS-Federation, federación de dominios de seguridad e identidades (OASIS).
 
 <p><strong>C) ✅ Respuesta oficial.</strong> WS-SecureConversation</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51). Correcta CPS: OASIS WS-SecureConversation establece y comparte contextos de seguridad y permite derivar claves.
 
 <p><strong>D) Distractor.</strong> WS-Policy</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-ws-policy). Real: WS-Policy expresa capacidades y requisitos mediante políticas (W3C), no negocia claves.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1393,21 +1393,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Es un método alternativo al descubrimiento de servicios Web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52). Correcta CPS con matiz: WSIL es en sí un método de descubrimiento distribuido, alternativo o complementario a UDDI, no alternativo al descubrimiento como actividad.
 
 <p><strong>B) Distractor.</strong> Define el modelo de programación y la arquitectura de ejecución para desplegar y buscar servicios Web en el entorno Java<br />
 EE.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-jsr109-web-services). Real: descripción casi literal de JSR 109; conservar kb-jaxws como relación histórica, no equivale a JAX-WS por sí solo.
 
 <p><strong>C) Distractor.</strong> Define un modo de publicar y encontrar información sobre servicios Web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-uddi). Real: UDDI permite publicar y buscar servicios en registros; WSIL también facilita encontrar descripciones, por lo que la frase es amplia.
 
 <p><strong>D) Distractor.</strong> Es una organización diseñada para promover la interoperatividad de servicios Web entre plataformas, sistemas operativos y<br />
 lenguajes de programación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-wsi). Real histórica: WS-I promovió interoperabilidad con perfiles; concluyó sus operaciones a finales de 2017 según OASIS.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1419,19 +1419,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WebKit</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-webkit). Real: WebKit es otro motor web, no el desarrollado por Mozilla.
 
 <p><strong>B) Distractor.</strong> Firefox</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-firefox). Real: Firefox es navegador que utiliza Gecko, no nombre del motor.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Gecko</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53). Correcta CPS: Gecko es el motor de Mozilla.
 
 <p><strong>D) Distractor.</strong> Edge</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-edge). Real: Edge es navegador de Microsoft; versión de escritorio moderna basada en Chromium/Blink, no motor de Mozilla.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1443,19 +1443,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Reconstituted XML Infoset</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-xop-reconstituted-infoset). Real: Reconstituted XML Infoset aparece definido en §1.1 y se reconstruye en §3.2. A también satisface literalmente el enunciado; no se altera plantilla C.
 
 <p><strong>B) Distractor.</strong> XOP Header</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54). No es un término definido en §1.1. No se inventa una cabecera XOP.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> XOP Package</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54). Correcta CPS: XOP Package, término definido en §1.1, paquete con documento y partes binarias. A también está relacionado.
 
 <p><strong>D) Distractor.</strong> Optimized Document</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54). Denominación alterada respecto a §1.1: términos XOP Document y Optimized Content, no Optimized Document.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1467,19 +1467,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Angular</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular). Real: Angular es un framework web, con componentes.
 
 <p><strong>B) Distractor.</strong> Bootstrap</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4). Real: Bootstrap es toolkit frontend CSS/JavaScript, no un framework exclusivamente JavaScript; reutilizado del supuesto I reserva 4.
 
 <p><strong>C) Distractor.</strong> React</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-react). Real: React se denomina biblioteca de interfaces JavaScript, no framework estricto; redacción amplia de la pregunta.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> JDBC</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55). Correcta CPS al seleccionar JDBC: API Java de acceso a bases de datos; no pertenece a tecnologías frontend JavaScript.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
