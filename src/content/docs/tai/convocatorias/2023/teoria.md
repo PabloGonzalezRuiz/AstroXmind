@@ -2001,22 +2001,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.</p>
 
-⚠ Destino candidato · contraste pendiente: [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> La clave privada del certificado del sitio web, para que el navegador cifre los mensajes que envía al sitio web.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Las claves pública y privada del certificado del sitio web, para poder cifrar y descifrar los mensajes que se intercambia con el<br />
 sitio web.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Ninguna. Es el sitio web el que debe recibir las claves pública y privada del certificado de la persona que navega.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen).
+[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2028,24 +2026,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en<br />
 producción.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Un sitio web que no cumple los criterios del nivel AA de WCAG.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Portal cautivo](doc:Fuentes.RFC8952#ref-kb-captive-portal).
+[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2057,25 +2051,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> PPTP/MPPE</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> IPSec</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> L2TP/IPSec</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> KSEC 1.1</p>
 
-⚠ Destino candidato · contraste pendiente: [VPN: IPsec, TLS, L2TP y PPTP](doc:Fuentes.RFC4301#ref-kb-vpn-protocols).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2087,19 +2075,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Acceso múltiple por servicio de portadora y múltiples colisiones.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Acceso múltiple con detección de portadora y detección de colisiones.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Acceso único con múltiples colisiones y detección de portadora.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Acceso único de múltiples portadoras y detección de colisiones.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd).
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
