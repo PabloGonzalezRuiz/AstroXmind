@@ -96,19 +96,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Se usará el modificador "public".</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Se usará el modificador "protected".</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> No se usará ningún modificador.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Se usará el modificador "private".</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -120,19 +120,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> List</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Stack</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Collection</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Set</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
