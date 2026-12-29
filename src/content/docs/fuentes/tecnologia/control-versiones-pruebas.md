@@ -69,3 +69,23 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 <h2 id="ref-theory-2023-p60">Control de versiones frente a pruebas</h2>
 
 ✅ 2023 P60 A. JMeter realiza pruebas de carga; Subversion es control de versiones centralizado, Mercurial y Git distribuidos. [Apache JMeter](https://jmeter.apache.org/) · [Subversion](https://subversion.apache.org/) · [Mercurial](https://www.mercurial-scm.org/) · [Git](https://git-scm.com/).
+
+<h2 id="ref-theory-2023-p51">Estándares de servicios web</h2>
+
+✅ 2023 P51 C. WS-SecureConversation establece contextos de seguridad y claves derivadas; WS-Addressing direcciona mensajes, WS-Federation federa identidades y WS-Policy expresa capacidades y requisitos. [W3C Addressing](https://www.w3.org/TR/ws-addr-core/) · [OASIS Federation](https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html) · [W3C Policy](https://www.w3.org/TR/ws-policy/).
+
+<h2 id="ref-theory-2023-p52">Descubrimiento e interoperabilidad</h2>
+
+✅ 2023 P52 A. WSIL permite descubrimiento distribuido de servicios; JSR 109 especifica servicios web empresariales Java, UDDI es registro de servicios y WS-I promueve interoperabilidad. [JSR 109](https://jcp.org/en/jsr/proposalDetails?id=109).
+
+<h2 id="ref-theory-2023-p53">Motores de navegador</h2>
+
+✅ 2023 P53 C. Gecko es motor de Mozilla; WebKit también es un motor, Firefox y Edge son navegadores. Conservar la pregunta literal para determinar el alcance exacto de la distinción.
+
+<h2 id="ref-theory-2023-p54">XOP</h2>
+
+✅ 2023 P54 C. XOP Package es término definido en XOP 1.0; Reconstituted XML Infoset también figura en §1.1, por lo que A es defendible. XOP Header y Optimized Document no son términos definidos allí. [W3C XOP](https://www.w3.org/TR/xop10/).
+
+<h2 id="ref-theory-2023-p56">Análisis de seguridad de aplicaciones</h2>
+
+✅ 2023 P56 B. SAST analiza código sin ejecución, DAST analiza aplicaciones en ejecución, SCA analiza componentes y dependencias. Secure Software Development Liability Control no es la expansión estándar de SSDLC, que designa el ciclo de desarrollo seguro, no una prueba concreta.
