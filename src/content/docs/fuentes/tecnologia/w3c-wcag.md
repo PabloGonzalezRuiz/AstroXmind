@@ -28,6 +28,8 @@ Las WCAG se organizan por Perceptible, Operable, Comprensible y Robusto. Los niv
 
 Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
+⚠ 2023 P77 C. WCAG AA exige satisfacer los criterios de A y AA o proporcionar versión alternativa conforme, junto a las restantes condiciones de conformidad. Incumplir ese nivel de accesibilidad no convierte una web en portal cautivo. [WCAG 2.1 §5.2.1](https://www.w3.org/TR/WCAG21/#conformance-reqs). [Volver a la pregunta 77](doc:TAI.Examen.Y2023.S1#ref-q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 <h2 id="ref-rd1112-2023-si10">Accesibilidad del sector público: normativa española</h2>
 
 ✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público. No es una orden ministerial, ley ordinaria ni ley orgánica. [Texto consolidado BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699).

@@ -58,7 +58,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Seguridad de puerto de switch](doc:Fuentes.Cisco.Switching#ref-kb-switch-port-security-contraste)
 - [TLS: certificados y claves](doc:Fuentes.RFC5280#ref-kb-tls-certificate-examen)
 - [TLS 1.3](doc:Fuentes.RFC8446#ref-kb-tls13-examen)
-- [VPN: IPsec, TLS, L2TP y PPTP](doc:Fuentes.RFC4301#ref-kb-vpn-protocols)
+- [VPN: IPsec, TLS, L2TP y PPTP (legado)](doc:Fuentes.RFC4301#ref-kb-vpn-protocols)
 - [Equipamiento de videoconferencia](doc:Fuentes.Videoconference.Equipment#ref-p-vc-equipment) — novedad / prospectivo
 - [Códecs de audio y vídeo](doc:Fuentes.Videoconference.Equipment#ref-p-vc-codecs) — novedad / prospectivo
 - [WebRTC](doc:Fuentes.RFC8825#ref-p-vc-webrtc) — novedad / prospectivo
@@ -220,7 +220,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [.NET y CLR · ✅ 2023 P48](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime)
 - [UML y diagramas de interacción · ✅ 2023 P46](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
 - [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
-- [WCAG: criterios y versiones](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
+- [WCAG: criterios y versiones · distractor 2023 P77](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
 
 ## Contexto histórico excluido de la prioridad vigente
 
@@ -253,6 +253,9 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [RFC 3986: URI · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.RFC3986#ref-kb-uri)
 
 - [CMIP · ✅ 2023 P67 · histórico, no priorizar](doc:Fuentes.RFC3411#ref-theory-2023-p67)
+
+- [PPTP/MPPE · distractor 2023 P78 A · legado, no priorizar](doc:Fuentes.RFC4301#ref-kb-vpn-pptp)
+- [Dispositivos de red · 2023 P80 ANULADA, sin peso de respuesta](doc:Fuentes.ITU.X200#ref-network-devices-2023-p80)
 
 ## Ampliación histórica contrastada
 
@@ -342,7 +345,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Multicast IPv6 · ✅ 2023 P73](doc:Fuentes.RFC4291#ref-ipv6-2023-p73)
 - [Primitivas OSI · ✅ 2023 P74](doc:Fuentes.ITU.X200#ref-osi-2023-p74)
 - [UIT: organismo especializado ONU · ✅ 2023 P75](doc:Fuentes.ITU#ref-itu-2023-p75)
-- [TLS: certificado y claves (matiz CPS) · ✅ 2023 P76](doc:Fuentes.RFC5280#ref-tls-2023-p76)
+- [TLS: clave pública · ✅ 2023 P76 según CPS · ⚠ justificación técnica incorrecta](doc:Fuentes.RFC5280#ref-tls-2023-p76)
 - [Portal cautivo · ✅ 2023 P77](doc:Fuentes.RFC8952#ref-captive-2023-p77)
 - [VPN: protocolos (negativa) · ✅ 2023 P78](doc:Fuentes.RFC4301#ref-vpn-2023-p78)
 - [CSMA/CD · ✅ 2023 P79](doc:Fuentes.IEEE8023#ref-csma-2023-p79)
@@ -471,3 +474,9 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [ICANN · distractor 2023 P75](doc:Fuentes.ITU#ref-kb-icann)
 - [IEEE · distractor 2023 P75](doc:Fuentes.ITU#ref-kb-ieee)
 - [TIA · distractor 2023 P75](doc:Fuentes.ITU#ref-kb-tia)
+- [TLS: custodia clave privada · distractor 2023 P76](doc:Fuentes.RFC5280#ref-tls-private-key)
+- [TLS: certificado de cliente · distractor 2023 P76](doc:Fuentes.RFC5280#ref-tls-client-certificate)
+- [Ransomware · distractor 2023 P77](doc:Fuentes.CISA.Ransomware#ref-kb-ransomware)
+- [Preproducción frente a portal cautivo · distractor 2023 P77](doc:Fuentes.RFC8952#ref-staging-contrast)
+- [IPsec: AH/ESP · distractor 2023 P78](doc:Fuentes.RFC4301#ref-kb-vpn-ipsec)
+- [L2TP/IPsec · distractor 2023 P78 (vigencia de producto variable)](doc:Fuentes.RFC4301#ref-kb-vpn-l2tp)

@@ -5587,14 +5587,483 @@
       ],
       "next": "W18-L16",
       "commit": "9f44a2fcefbc7a9755984e029c53abb9c87172a8"
+    },
+    {
+      "task": "W18-L16",
+      "status": "five-questions-source-contrast-complete-W18-coverage-closed-pending-grouped-build-and-audit",
+      "parentCommit": "13992f499e882a848fd75ba2559a9cb347e0f87b",
+      "commitMessage": "tai(wiki-final): W18-L16 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/cisa-ransomware/definition/1-original.md",
+        "semantic/sources/cisco-ethernet/duplex/1-original.md",
+        "semantic/sources/cisco-switching/same-port-filter/1-original.md",
+        "semantic/sources/ieee-8023/csma-expansion/1-original.md",
+        "semantic/sources/microsoft-azure-app-service/staging/1-original.md",
+        "semantic/sources/microsoft-rras/defaults-2025/1-original.md",
+        "semantic/sources/rfc-2637/abstract/1-original.md",
+        "semantic/sources/rfc-3078/mppe/1-original.md",
+        "semantic/sources/rfc-3193/l2tp-protection/1-original.md",
+        "semantic/sources/rfc-4303/esp/1-original.md",
+        "semantic/sources/rfc-5246/rsa-key-exchange/1-original.md",
+        "semantic/sources/rfc-5280/subject-public-key/1-original.md",
+        "semantic/sources/rfc-8446/certificateverify/1-original.md",
+        "semantic/sources/rfc-8952/captivity/1-original.md",
+        "semantic/sources/rfc-9846/traffic-keys/1-original.md",
+        "semantic/sources/w3c-wcag21/aa-conformance/1-original.md",
+        "src/content/docs/fuentes/tecnologia/cisa-ransomware.md",
+        "src/content/docs/fuentes/tecnologia/ieee-8023.md",
+        "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1122.md",
+        "src/content/docs/fuentes/tecnologia/rfc-4301.md",
+        "src/content/docs/fuentes/tecnologia/rfc-5280.md",
+        "src/content/docs/fuentes/tecnologia/rfc-8952.md",
+        "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "historicalAlternatives": 4,
+        "technicalDiscrepancies": 1,
+        "referencesAdded": 8,
+        "activeOrContextReferencesAdded": 6,
+        "historicalOrPendingReferencesAdded": 2,
+        "canonicalDocumentsReused": 7,
+        "canonicalDocumentsAdded": 1,
+        "priorDistinctRouteTargets": 424,
+        "newDistinctRouteTargets": 432
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:76",
+          "Libre-2023-2023Libre1:primera parte:0:77",
+          "Libre-2023-2023Libre1:primera parte:0:78",
+          "Libre-2023-2023Libre1:primera parte:0:79",
+          "Libre-2023-2023Libre1:primera parte:0:80"
+        ],
+        "letters": [
+          "a",
+          "d",
+          "d",
+          "b",
+          "ANULADA"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 76–80; A D D B ANULADA; unique matches"
+        },
+        "priorEvidence": "W18-L15 retained; seven source docs reused; one partial canonical CISA guide added; previous P71 source receipts reused for P80, no reprocessing.",
+        "catalogRelevantKeysPresent": [
+          "kb-captive-portal",
+          "kb-csma-cd",
+          "kb-network-gateway",
+          "kb-network-hub",
+          "kb-network-routing",
+          "kb-network-switching",
+          "kb-ransomware",
+          "kb-tls-certificate",
+          "kb-vpn-ipsec",
+          "kb-vpn-l2tp",
+          "kb-vpn-pptp",
+          "kb-vpn-protocols",
+          "kb-wcag"
+        ],
+        "catalogFrequency": {
+          "kb-captive-portal": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-csma-cd": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-network-gateway": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-network-hub": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-network-routing": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-network-switching": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-ransomware": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tls-certificate": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vpn-ipsec": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vpn-l2tp": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vpn-pptp": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vpn-protocols": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-wcag": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 4,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; existing historical keys and frequencies unchanged.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, IV.8–12 and III.8 WCAG.",
+        "semanticDestinations": {
+          "P76": {
+            "key": "kb-tls-certificate",
+            "canonicalDestination": "Fuentes.RFC5280#ref-tls-2023-p76",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC5280#ref-tls-2023-p76",
+              "b": "Fuentes.RFC5280#ref-tls-private-key",
+              "c": "Fuentes.RFC5280#ref-tls-private-key",
+              "d": "Fuentes.RFC5280#ref-tls-client-certificate"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc5280.html",
+                "scope": "RFC5280 §4.1.2.7 SubjectPublicKeyInfo, public not private credential.",
+                "originalPath": "semantic/sources/rfc-5280/subject-public-key/1-original.md",
+                "sha256": "7b161282e12375364aa6659aad717d95b7f98d24f31dd1e11312fffedf6a4867"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+                "scope": "RFC8446 §4.4.3; at 2023 exam, historic TLS1.3; §§5.2, 7 traffic keys.",
+                "originalPath": "semantic/sources/rfc-8446/certificateverify/1-original.md",
+                "sha256": "556a09ff06d95499033fba2b0e23aeced0b265432e2b24e6abaa5af430d550fb"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc9846.html",
+                "scope": "Current RFC9846 §§4.4.3, 5.2, 7; abstract obsoletes RFC8446 and RFC5246; traffic encryption symmetric.",
+                "originalPath": "semantic/sources/rfc-9846/traffic-keys/1-original.md",
+                "sha256": "621ecfd1baf3f38c2b4eeb8b68bba16f8689bf145f90eadeccd86079396c9452"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc5246.html",
+                "scope": "Historic TLS1.2 RSA exchange §F.1.1.2; not traffic encryption.",
+                "originalPath": "semantic/sources/rfc-5246/rsa-key-exchange/1-original.md",
+                "sha256": "5f8eb962e9c70e3c763991930f613d5561a89e8b1a1bcd38b118d8f898a155d8"
+              }
+            ],
+            "distinction": {
+              "a": "Respuesta oficial CPS A identifica correctamente la clave pública, pero la finalidad descrita es técnicamente incorrecta para el tráfico HTTPS: autentica verificando firmas; los datos se protegen con claves simétricas de tráfico. En RSA histórico el navegador cifraba el secreto premáster con pública, no descifraba mensajes del sitio.",
+              "b": "Alterada: la clave privada no está en el certificado X.509 y el navegador no la recibe.",
+              "c": "Alterada: el certificado no contiene el par de claves; la clave privada del servidor permanece bajo su control. El tráfico usa claves simétricas derivadas.",
+              "d": "Alterada: un certificado de cliente es opcional cuando se solicita autenticación mutua; en ese caso se transmite certificado con pública y prueba de posesión de privada, no la privada."
+            },
+            "program2026": "IV.12; P76 A correctly identifies public key but false rationale; retained CPS letter and explicit discrepancy for W24/W56. TLS 1.3 normative version RFC9846; existing RFC8446 identity preserved."
+          },
+          "P77": {
+            "key": "kb-captive-portal",
+            "canonicalDestination": "Fuentes.RFC8952#ref-captive-2023-p77",
+            "exactOptionDestinations": {
+              "a": "Fuentes.CISA.Ransomware#ref-kb-ransomware",
+              "b": "Fuentes.RFC8952#ref-staging-contrast",
+              "c": "Fuentes.W3C.WCAG#ref-kb-wcag-contraste",
+              "d": "Fuentes.RFC8952#ref-captive-2023-p77"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8952.html",
+                "scope": "RFC8952 §1.2 and §2; network architecture, enforcement and portal UI; informational RFC.",
+                "originalPath": "semantic/sources/rfc-8952/captivity/1-original.md",
+                "sha256": "895728c3a1a9445368ebd89270ba8229777107b743f65cdd7bc4ea35348b0aa8"
+              },
+              {
+                "url": "https://www.cisa.gov/sites/default/files/publications/Ransomware%20General%20Security%20Postcard%206.23.2021_508c.pdf",
+                "scope": "CISA ransomware postcard; payment not guarantee recovery; defensive context.",
+                "originalPath": "semantic/sources/cisa-ransomware/definition/1-original.md",
+                "sha256": "92751f0b39a067d9227926001ecf352424c74d531f806804e1eb233222444dcf"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/azure/app-service-web/web-sites-staged-publishing",
+                "scope": "Microsoft Azure App Service staging docs; example not an exam-specific product.",
+                "originalPath": "semantic/sources/microsoft-azure-app-service/staging/1-original.md",
+                "sha256": "021d5b5b4a1f75603a50db599450a84690ed5d1c7b952939eae85d7b5541de87"
+              },
+              {
+                "url": "https://www.w3.org/TR/WCAG21/#conformance-reqs",
+                "scope": "WCAG 2.1 §5.2.1 AA conformance; permitted conforming alternate version.",
+                "originalPath": "semantic/sources/w3c-wcag21/aa-conformance/1-original.md",
+                "sha256": "bb05dc69f5e128930cbdbe205631aa07fd26c8107cd52189dabd15cfec88a702"
+              }
+            ],
+            "distinction": {
+              "a": "Real concepto ransomware, definición alterada: extorsión por malware que cifra o bloquea datos/sistemas; pagar no garantiza recuperación ni es única vía. No es control legítimo de acceso a red.",
+              "b": "Real categoría genérica: entorno de preproducción/pruebas valida una aplicación antes de publicarla; acceso restringido a aplicación no equivale a controlar conectividad de red. No se nombra un producto.",
+              "c": "Real concepto WCAG AA: nivel de conformidad de accesibilidad; no cumplimiento de AA no implica que la web sea portal cautivo.",
+              "d": "Correcta CPS: portal cautivo restringe conectividad de red hasta cumplir requisitos, con interfaz web para autenticación, aceptación de condiciones u otros; puede ser inalámbrica o cableada."
+            },
+            "program2026": "IV.9/12 (portal/security) III.8 WCAG, generic staging contrast without new historical key. CISA primary source partial skeleton only."
+          },
+          "P78": {
+            "key": "kb-vpn-protocols",
+            "canonicalDestination": "Fuentes.RFC4301#ref-vpn-2023-p78",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC4301#ref-kb-vpn-pptp",
+              "b": "Fuentes.RFC4301#ref-kb-vpn-ipsec",
+              "c": "Fuentes.RFC4301#ref-kb-vpn-l2tp",
+              "d": "Fuentes.RFC4301#ref-vpn-2023-p78"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc2637.html",
+                "scope": "RFC2637 abstract, PPTP tunnel, informational RFC.",
+                "originalPath": "semantic/sources/rfc-2637/abstract/1-original.md",
+                "sha256": "04c558f2e15aa26d2fb8a2506bb249b2fc2e6ee21a5df58aac8cff8e0b02868c"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc3078.html",
+                "scope": "RFC3078 §1 encryption of PPP data, legacy informational RFC.",
+                "originalPath": "semantic/sources/rfc-3078/mppe/1-original.md",
+                "sha256": "576856afd13dab4e3693750bc46e27b9cd0df6e76643f41c0cb3c4c5282b7f33"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4303.html",
+                "scope": "RFC4303 §§1–2: confidentiality and integrity are selectable; not all IPsec encrypts.",
+                "originalPath": "semantic/sources/rfc-4303/esp/1-original.md",
+                "sha256": "6002f98bfa5b25ede20f0c2f4e3f5b4542a86fd32e9dbfd70d2a99bb75523684"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc3193.html",
+                "scope": "RFC3193 §1, protecting L2TP via IPsec.",
+                "originalPath": "semantic/sources/rfc-3193/l2tp-protection/1-original.md",
+                "sha256": "c9a02312495e45d9f728a18d3024afb9f0bc0e30cf284b331a5024d53d6e14ec"
+              },
+              {
+                "url": "https://learn.microsoft.com/es-es/windows-server/remote/remote-access/get-started-install-ras-as-vpn",
+                "scope": "Microsoft official product behavior, new configurations only; does not establish universal deprecation.",
+                "originalPath": "semantic/sources/microsoft-rras/defaults-2025/1-original.md",
+                "sha256": "bfe9a201989237e94d1f4be1c958a5de6698fec71396d61986ee586c8f18a012"
+              }
+            ],
+            "distinction": {
+              "a": "Real histórico: PPTP tuneliza PPP; MPPE es cifrado de paquetes PPP basado en RC4. No recomendado para nuevas implantaciones, conservar reconocimiento histórico.",
+              "b": "Real: IPsec protege tráfico IP mediante AH/ESP, ESP puede prestar confidencialidad si se selecciona cifrado; AH no cifra.",
+              "c": "Real: L2TP crea túnel, IPsec proporciona protección, incluido cifrado ESP según configuración; L2TP solo no cifra por sí mismo.",
+              "d": "Correcta CPS: KSEC 1.1 no se ha acreditado como protocolo VPN de cifrado. Búsqueda exacta no localiza especificación primaria y las alternativas A–C están documentadas. No se afirma inexistencia universal ni se fabrica definición."
+            },
+            "program2026": "IV.12. PPTP/MPPE historical only; L2TP/IPsec context with vendor caveat; KSEC unaccredited, no invented key or assertion of universal nonexistence."
+          },
+          "P79": {
+            "key": "kb-csma-cd",
+            "canonicalDestination": "Fuentes.IEEE8023#ref-csma-2023-p79",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEEE8023#ref-csma-2023-p79",
+              "b": "Fuentes.IEEE8023#ref-csma-2023-p79",
+              "c": "Fuentes.IEEE8023#ref-csma-2023-p79",
+              "d": "Fuentes.IEEE8023#ref-csma-2023-p79"
+            },
+            "sources": [
+              {
+                "url": "https://www.ieee802.org/3/maint/public/rev_par_responses_1025.pdf#page=6",
+                "scope": "IEEE 802.3 revision PAR scope, expansion; Cisco clarifies actual collision detection half duplex only.",
+                "originalPath": "semantic/sources/ieee-8023/csma-expansion/1-original.md",
+                "sha256": "d57b95d214849a1a0161fe2054b47d25158ea4087820137ddd39c82709259f61"
+              },
+              {
+                "url": "https://www.cisco.com/c/en/us/support/docs/interfaces-modules/port-adapters/12768-eth-collisions.html",
+                "scope": "Cisco troubleshooting Ethernet collisions, half duplex shared-medium behavior and collision detection.",
+                "originalPath": "semantic/sources/cisco-ethernet/duplex/1-original.md",
+                "sha256": "1d7c3625373c0dc190935235f9262a6424ee3de593e8dd66cfa4ab075b88d574"
+              }
+            ],
+            "distinction": {
+              "a": "Expansión alterada: Carrier Sense es detección de portadora (no servicio), Collision Detection es detección de colisiones (no múltiples colisiones).",
+              "b": "Correcta CPS: Carrier Sense Multiple Access with Collision Detection, acceso múltiple con detección de portadora y detección de colisiones.",
+              "c": "Expansión alterada: Multiple Access es acceso múltiple, no único; detecta colisiones, no define «múltiples colisiones».",
+              "d": "Expansión alterada: no acceso único ni múltiples portadoras; Multiple Access describe varias estaciones sobre medio compartido."
+            },
+            "program2026": "IV.8. Shared canonical definition; four option notes, no duplicate anchor for fake expansions."
+          },
+          "P80": {
+            "key": "kb-network-switching",
+            "canonicalDestination": null,
+            "historicalGroup": "Fuentes.ITU.X200#ref-network-devices-2023-p80",
+            "exactOptionDestinations": {
+              "a": "Fuentes.ITU.X200#ref-network-switch-layer2",
+              "b": "Fuentes.ITU.X200#ref-kb-network-hub",
+              "c": "Fuentes.ITU.X200#ref-osi-2023-p71",
+              "d": "Fuentes.RFC1122#ref-kb-network-gateway-contraste"
+            },
+            "sources": [
+              {
+                "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/cdp-lldp-mac-udld/cdp-lldp-mac-udld-configuration-guide.pdf#page=24",
+                "scope": "Cisco MAC tables, same-port filtering and flooding, exact P80 notion.",
+                "originalPath": "semantic/sources/cisco-switching/same-port-filter/1-original.md",
+                "sha256": "99da9b927f0ae7a29f419e6c1a8ce5593e8fc961731f9865fe6bea45ce2b8199"
+              },
+              {
+                "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.200-199407-I%21%21PDF-E&lang=e&type=items",
+                "scope": "X.200 §7.5.4.2.1 network-layer routing and relay",
+                "originalPath": "semantic/sources/itu-x200/routing/1-original.md",
+                "sha256": "56bb74228ea00f87cfc865d2c008ac5bbb6fcf77bdd8af7ff9513add5f0152a7"
+              },
+              {
+                "url": "https://www.cisco.com/c/en/us/td/docs/solutions/Verticals/EttF/EttFDIG.pdf",
+                "scope": "Cisco Ethernet-to-the-Factory 1.2 Figure 1-7 and accompanying text: router/network, bridge/data link, repeater/physical.",
+                "originalPath": "semantic/sources/cisco-ettf/devices/1-original.md",
+                "sha256": "de40f4aad3618251b13ecdb27c94a3f7b2458f9e5ba15b871caa0678d5febdd6"
+              },
+              {
+                "url": "https://www.cisco.com/c/dam/en_us/about/ac123/iqmagazine/docs/iQ_Hispanic.pdf",
+                "scope": "Cisco magazine, p.18: conventional switches use MAC addresses and multilayer switches add router functions.",
+                "originalPath": "semantic/sources/cisco-switching/mac-layer3/1-original.md",
+                "sha256": "9714515a6ffec5e5e3c937d340272dde9869edcf7e301d14c1d4d4384d490912"
+              }
+            ],
+            "distinction": {
+              "a": "Contexto sin acierto oficial: switch de capa 2 aprende MAC y filtra tramas cuyo destino está en puerto de entrada, reenvía hacia otros puertos pertinentes. Bridge clásico también cumple esa función.",
+              "b": "Contexto sin acierto oficial: hub de capa física repite señales a otros puertos, no filtra por MAC.",
+              "c": "Contexto sin acierto oficial: router separa redes de capa 3 y selecciona rutas; no es la función clásica de puente MAC de capa 2, aunque delimita dominios de difusión.",
+              "d": "Contexto sin acierto oficial: gateway puede conectar redes/protocolos heterogéneos, sin que filtrado de tramas en LAN sea su definición general. La CPS anuló 80, no se asigna respuesta."
+            },
+            "program2026": "IV.8–10 context; CPS annulled, no official answer/weight; four previously contrasted device anchors reused; only historical relation added, no reason for annulment inferred."
+          }
+        },
+        "route": "424 prior distinct targets retained; 6 active/context and 2 historical-only destinations; 432 distinct. Four P80 alternative targets already present, no official relation; P76 A technical rationale false, CPS retained; KSEC no substantiated specification; PPTP only historic.",
+        "W18Closure": {
+          "questions": 80,
+          "alternatives": 320,
+          "officialAnswers": 76,
+          "annulled": [
+            37,
+            45,
+            50,
+            80
+          ],
+          "allOptionsHaveDocLinks": true,
+          "noCandidatePendingLabelsInOrdinaryQuestions": true,
+          "scope": "Structural and metadata closure of 80/80; prior semantic source contrasts not redone; not global acceptance. Explicit P72 B/P76 A technical discrepancies and other prior caveats remain. W24 audit and grouped build pending.",
+          "firstOptionDestinationsResolved": 320,
+          "explicitSourceReturnGaps": {
+            "questions": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              19
+            ],
+            "alternatives": 24,
+            "destinations": [
+              "Constitucion1978.TituloII.Articulo064",
+              "Constitucion1978.TituloI.CapituloV.Articulo055",
+              "Constitucion1978.TituloIII.CapituloI.Articulo068",
+              "Fuentes.BOE.L50de1997#ref-kb-gobierno-art18",
+              "Constitucion1978.TituloIII.CapituloI.Articulo078",
+              "Constitucion1978.TituloI.CapituloIV.Articulo054"
+            ],
+            "scope": "No explicit question UID in source document text (may use existing return/navigation mechanism); audit actual return W24/W51, add editorial links only if necessary. First destination IDs/anchors of all 320 options resolved. No claim of complete return navigation."
+          }
+        },
+        "execution": "Codex startup failed read-only state DB/filesystem, zero events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literal and UID equality, earlier questions unchanged byte-for-byte; all previous checkpoints preserved; navigation ID ledger append-only (Fuentes.CISA.Ransomware); each exact option anchor occurs once; source snippets hashes checked; all 424 prior distinct route targets preserved, 432 now; all 320 ordinary theory first option destinations resolve to existing document IDs/anchors. Six prior question return gaps explicitly listed. git diff --check OK; npm run navigation:check valid 395 documents; npm run semantic:check OK. Grouped build and W24 audit/human acceptance pending."
+      },
+      "remaining": [
+        "W19-L01: 2023 reservas teóricas 1–5; W20–W60",
+        "W24/W56: P72 B and P76 A explicit technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content."
+      ],
+      "next": "W19-L01"
     }
   ],
   "remaining": [
-    "W18-L16 P76–80; W18 closure; W19–W60",
-    "W24/W56: P72 B literal technical conflict with negative unique-answer question; official C retained; human acceptance pending, do not mark B true.",
-    "W13–17 ongoing per lot; original snippets retained; other candidate links outside lot not certified; grouped build and acceptance pending"
+    "W19-L01: 2023 reservas teóricas 1–5; W20–W60",
+    "W24/W56: P72 B and P76 A explicit technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+    "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+    "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content."
   ],
-  "next": "W18-L16",
+  "next": "W19-L01",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -5633,8 +6102,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L16",
-    "exactScope": "2023 teoría ordinaria, preguntas 76–80 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD; cierre teoría W18 antes W19 reservas.",
+    "task": "W19-L01",
+    "exactScope": "2023 reservas teóricas, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar candidatos previos del HEAD; TAI.Examen.Y2023.S2. W18 cerrada en cobertura estructural, pendiente auditoría W24 y build agrupado.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

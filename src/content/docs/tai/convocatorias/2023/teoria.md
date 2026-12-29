@@ -1995,20 +1995,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC5280#ref-tls-2023-p76). Respuesta oficial CPS A identifica correctamente la clave pública, pero la finalidad descrita es técnicamente incorrecta para el tráfico HTTPS: autentica verificando firmas; los datos se protegen con claves simétricas de tráfico. En RSA histórico el navegador cifraba el secreto premáster con pública, no descifraba mensajes del sitio.
 
 <p><strong>B) Distractor.</strong> La clave privada del certificado del sitio web, para que el navegador cifre los mensajes que envía al sitio web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC5280#ref-tls-private-key). Alterada: la clave privada no está en el certificado X.509 y el navegador no la recibe.
 
 <p><strong>C) Distractor.</strong> Las claves pública y privada del certificado del sitio web, para poder cifrar y descifrar los mensajes que se intercambia con el<br />
 sitio web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC5280#ref-tls-private-key). Alterada: el certificado no contiene el par de claves; la clave privada del servidor permanece bajo su control. El tráfico usa claves simétricas derivadas.
 
 <p><strong>D) Distractor.</strong> Ninguna. Es el sitio web el que debe recibir las claves pública y privada del certificado de la persona que navega.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC5280#ref-tls-2023-p76) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC5280#ref-tls-client-certificate). Alterada: un certificado de cliente es opcional cuando se solicita autenticación mutua; en ese caso se transmite certificado con pública y prueba de posesión de privada, no la privada.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2020,20 +2020,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CISA.Ransomware#ref-kb-ransomware). Real concepto ransomware, definición alterada: extorsión por malware que cifra o bloquea datos/sistemas; pagar no garantiza recuperación ni es única vía. No es control legítimo de acceso a red.
 
 <p><strong>B) Distractor.</strong> Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en<br />
 producción.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8952#ref-staging-contrast). Real categoría genérica: entorno de preproducción/pruebas valida una aplicación antes de publicarla; acceso restringido a aplicación no equivale a controlar conectividad de red. No se nombra un producto.
 
 <p><strong>C) Distractor.</strong> Un sitio web que no cumple los criterios del nivel AA de WCAG.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste). Real concepto WCAG AA: nivel de conformidad de accesibilidad; no cumplimiento de AA no implica que la web sea portal cautivo.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8952#ref-captive-2023-p77) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8952#ref-captive-2023-p77). Correcta CPS: portal cautivo restringe conectividad de red hasta cumplir requisitos, con interfaz web para autenticación, aceptación de condiciones u otros; puede ser inalámbrica o cableada.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2045,19 +2045,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> PPTP/MPPE</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-kb-vpn-pptp). Real histórico: PPTP tuneliza PPP; MPPE es cifrado de paquetes PPP basado en RC4. No recomendado para nuevas implantaciones, conservar reconocimiento histórico.
 
 <p><strong>B) Distractor.</strong> IPSec</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-kb-vpn-ipsec). Real: IPsec protege tráfico IP mediante AH/ESP, ESP puede prestar confidencialidad si se selecciona cifrado; AH no cifra.
 
 <p><strong>C) Distractor.</strong> L2TP/IPSec</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-kb-vpn-l2tp). Real: L2TP crea túnel, IPsec proporciona protección, incluido cifrado ESP según configuración; L2TP solo no cifra por sí mismo.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> KSEC 1.1</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-vpn-2023-p78) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-vpn-2023-p78). Correcta CPS: KSEC 1.1 no se ha acreditado como protocolo VPN de cifrado. Búsqueda exacta no localiza especificación primaria y las alternativas A–C están documentadas. No se afirma inexistencia universal ni se fabrica definición.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2069,19 +2069,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Acceso múltiple por servicio de portadora y múltiples colisiones.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-csma-2023-p79). Expansión alterada: Carrier Sense es detección de portadora (no servicio), Collision Detection es detección de colisiones (no múltiples colisiones).
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Acceso múltiple con detección de portadora y detección de colisiones.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-csma-2023-p79). Correcta CPS: Carrier Sense Multiple Access with Collision Detection, acceso múltiple con detección de portadora y detección de colisiones.
 
 <p><strong>C) Distractor.</strong> Acceso único con múltiples colisiones y detección de portadora.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-csma-2023-p79). Expansión alterada: Multiple Access es acceso múltiple, no único; detecta colisiones, no define «múltiples colisiones».
 
 <p><strong>D) Distractor.</strong> Acceso único de múltiples portadoras y detección de colisiones.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-csma-2023-p79) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-csma-2023-p79). Expansión alterada: no acceso único ni múltiples portadoras; Multiple Access describe varias estaciones sobre medio compartido.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -2096,19 +2096,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Alternativa histórica.</strong> Switch</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-network-switch-layer2). Contexto sin acierto oficial: switch de capa 2 aprende MAC y filtra tramas cuyo destino está en puerto de entrada, reenvía hacia otros puertos pertinentes. Bridge clásico también cumple esa función.
 
 <p><strong>B) Alternativa histórica.</strong> Hub</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-kb-network-hub). Contexto sin acierto oficial: hub de capa física repite señales a otros puertos, no filtra por MAC.
 
 <p><strong>C) Alternativa histórica.</strong> Router</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU.X200#ref-osi-2023-p71). Contexto sin acierto oficial: router separa redes de capa 3 y selecciona rutas; no es la función clásica de puente MAC de capa 2, aunque delimita dominios de difusión.
 
 <p><strong>D) Alternativa histórica.</strong> Gateway</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1122#ref-kb-network-gateway-contraste). Contexto sin acierto oficial: gateway puede conectar redes/protocolos heterogéneos, sin que filtrado de tramas en LAN sea su definición general. La CPS anuló 80, no se asigna respuesta.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
