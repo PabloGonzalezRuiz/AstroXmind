@@ -64,19 +64,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> gpshow</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> gpprint</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> gpresult</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> gplist</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -89,19 +89,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> RFC 2661</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> RFC 2637</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> RFC 1661</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> RFC 2472</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -114,21 +114,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Las siglas corresponden a Power-of-Ethernet.</p>
 
-⚠ Destino candidato · contraste pendiente: [Power over Ethernet (PoE)](doc:Fuentes.IEEE8023#ref-kb-poe-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Como estándar, recibe la denominación IEEE 802.3at.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> La alimentación real recibida es de 25,50 Watts.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Se subdivide en dos tipos: Tipo 3 y Tipo 4.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Power over Ethernet (PoE)](doc:Fuentes.IEEE8023#ref-kb-poe-contraste).
+[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -141,19 +139,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> RMAN</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> DUMPALL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> ORACLE_BCK</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> COPYDB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -167,19 +165,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 10.20.30.191</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> 10.20.30.190</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> 10.20.30.193</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> 10.20.30.192</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
