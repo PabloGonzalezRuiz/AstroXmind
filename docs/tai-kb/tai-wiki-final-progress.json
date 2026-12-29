@@ -411,12 +411,39 @@
         "294 model-occurrence correct answers missing candidate destination; semantic review even for linked candidates; W11–W60"
       ],
       "next": "W11"
+    },
+    {
+      "task": "W11",
+      "status": "partial-coverage-not-accepted",
+      "parentCommit": "c9be353545e11e9910f485af204f28217d3de175",
+      "commitMessage": "tai(wiki-final): W11 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 1971,
+        "references": 481
+      },
+      "evidence": {
+        "countsUnit": "model occurrences, not groups",
+        "distractors": 1971,
+        "withCandidateLink": 481,
+        "withoutCandidateLink": 1490,
+        "annulledOptions": 72,
+        "policy": "No invented explanation; 4 unresolved A/B correspondences at group audit not forced. Historical exclusions separate; semantic class pending."
+      },
+      "remaining": [
+        "1490 distractor occurrences missing candidate destinations; linked ones not all semantically sufficient; W12–W60"
+      ],
+      "next": "W12"
     }
   ],
   "remaining": [
-    "294 model-occurrence correct answers missing candidate destination; semantic review even for linked candidates; W11–W60"
+    "1490 distractor occurrences missing candidate destinations; linked ones not all semantically sufficient; W12–W60"
   ],
-  "next": "W11",
+  "next": "W12",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
