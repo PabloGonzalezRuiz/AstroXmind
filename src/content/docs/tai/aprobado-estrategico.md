@@ -263,6 +263,11 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [sqlrutils · distractor 2023 R3 (vigencia pendiente)](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-sqlrutils)
 - [WPS · ✅ 2023 R5 (USB obsoleto, respuesta histórica)](doc:Fuentes.IEEE80211#ref-wps-2023-r5)
 
+- [HTTP y TLS · 2023 supuesto I P15 ANULADA, contexto sin peso](doc:Fuentes.RFC8446#ref-tls-https-2023-si15)
+- [SSL · 2023 supuesto I P15 ANULADA, legado](doc:Fuentes.RFC8446#ref-kb-ssl)
+- [STARTTLS · 2023 supuesto I P15 ANULADA, contexto sin peso](doc:Fuentes.Mail.Protocols#ref-kb-starttls)
+- [WPA2 · 2023 supuesto I P15 ANULADA, contexto sin peso](doc:Fuentes.IEEE80211#ref-kb-wpa2)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -509,3 +514,6 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [JavaFX · distractor 2023 supuesto I P9](doc:Fuentes.Microsoft.DotNet#ref-kb-javafx)
 - [WebView · distractor 2023 supuesto I P9](doc:Fuentes.Microsoft.DotNet#ref-kb-webview)
 - [RD 1112/2018 art. 1 · ✅ 2023 supuesto I P10 (fuente legal)](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018)
+- [Jakarta Authentication · distractor 2023 supuesto I P12](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-authentication)
+- [Jakarta Batch · distractor 2023 supuesto I P12](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-batch)
+- [Jakarta Connectors · distractor 2023 supuesto I P12](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-connectors)

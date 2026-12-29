@@ -7389,17 +7389,475 @@
       ],
       "next": "W20-L03",
       "commit": "4de8cd951f529111492961e685950e2bd2a1a8b0"
+    },
+    {
+      "task": "W20-L03",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "93af27d1b11a3122186b6ccaaf6e5056a7fbb4bf",
+      "commitMessage": "tai(wiki-final): W20-L03 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/jakarta-ee/authentication/1-original.md",
+        "semantic/sources/jakarta-ee/batch/1-original.md",
+        "semantic/sources/jakarta-ee/connectors/1-original.md",
+        "semantic/sources/jakarta-servlet/servlet4/1-original.md",
+        "semantic/sources/jakarta-servlet/servlet6/1-original.md",
+        "semantic/sources/microprofile/release-6/1-original.md",
+        "semantic/sources/microprofile/release-6-date/1-original.md",
+        "semantic/sources/nist-wpa2/definition/1-original.md",
+        "semantic/sources/oracle-jdbc/java-io/1-original.md",
+        "semantic/sources/oracle-jdbc/javax-naming/1-original.md",
+        "semantic/sources/oracle-jdbc/javax-sql/1-original.md",
+        "semantic/sources/rfc-2818/ssl-tls-history/1-original.md",
+        "semantic/sources/rfc-3207/starttls-extension/1-original.md",
+        "semantic/sources/rfc-6176/ssl2-prohibition/1-original.md",
+        "semantic/sources/rfc-7568/ssl3-deprecation/1-original.md",
+        "semantic/sources/rfc-9110/https-scheme/1-original.md",
+        "semantic/sources/selenium/performance-discouraged/1-original.md",
+        "semantic/sources/selenium/webdriver/1-original.md",
+        "semantic/sources/sonarqube/product-history/1-original.md",
+        "semantic/sources/sonarqube/server-9-9/1-original.md",
+        "semantic/sources/sonarqube/server-current/1-original.md",
+        "semantic/sources/w3c-webdriver/2018-recommendation/1-original.md",
+        "semantic/sources/web-responsive/media-queries/1-original.md",
+        "semantic/sources/web-speech-api/speech-synthesis/1-original.md",
+        "semantic/sources/wi-fi-alliance/wpa2-certificate/1-original.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/ieee-80211.md",
+        "src/content/docs/fuentes/tecnologia/mail-protocols.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "src/content/docs/fuentes/tecnologia/rfc-8446.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "historicalAlternatives": 4,
+        "referencesAdded": 7,
+        "activeOrContextReferencesAdded": 3,
+        "historicalOrPendingReferencesAdded": 4,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 460,
+        "newDistinctRouteTargets": 467
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto i:0:11",
+          "Libre-2023-2023Libre1:supuesto i:0:12",
+          "Libre-2023-2023Libre1:supuesto i:0:13",
+          "Libre-2023-2023Libre1:supuesto i:0:14",
+          "Libre-2023-2023Libre1:supuesto i:0:15"
+        ],
+        "letters": [
+          "b",
+          "c",
+          "b",
+          "a",
+          "ANULADA"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; right column Supuesto I 11–15, B C B A ANULADA."
+        },
+        "questionnaire": "Prior original questionnaire mirror page 9 reference; existing literal bank and UIDs unchanged. Q15 definitive annulment maintained.",
+        "priorEvidence": "W20-L02 retained. Reused five canonical documents; previous JDBC, JMeter, SAST, WCAG, Bootstrap, TLS and mail nodes linked, no certified content regenerated. No new docs/IDs.",
+        "catalogRelevantKeysPresent": [
+          "kb-jakarta-authentication",
+          "kb-jakarta-batch",
+          "kb-jakarta-connectors",
+          "kb-jdbc",
+          "kb-microprofile",
+          "kb-sonarqube",
+          "kb-ssl",
+          "kb-starttls",
+          "kb-testing-selenium",
+          "kb-tls13",
+          "kb-wpa2"
+        ],
+        "catalogFrequency": {
+          "kb-jakarta-authentication": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jakarta-batch": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jakarta-connectors": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jdbc": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-microprofile": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sonarqube": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ssl": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-starttls": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-testing-selenium": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tls13": {
+            "directOrdinary": 1,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 2,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-wpa2": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; original catalog and relations immutable.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, III.5–9 and IV.3/8–12 context.",
+        "semanticDestinations": {
+          "SI11": {
+            "key": "kb-jdbc",
+            "canonicalDestination": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11",
+              "b": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11",
+              "c": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11",
+              "d": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11"
+            },
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/package-summary.html",
+                "scope": "Java SE17 javax.sql package overview, DataSource, RowSet and pooling.",
+                "originalPath": "semantic/sources/oracle-jdbc/javax-sql/1-original.md",
+                "sha256": "72361f8664f7818654d3f41eea603a19a188fec63dcfc3bb0c1fdd33f4d561dd"
+              },
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.naming/javax/naming/package-summary.html",
+                "scope": "Java SE17 naming package overview, Context.lookup.",
+                "originalPath": "semantic/sources/oracle-jdbc/javax-naming/1-original.md",
+                "sha256": "366a4056bca3b589b51d8f81e2e588b18dc3e204620214233c9d606df0cdd4a4"
+              },
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/package-summary.html",
+                "scope": "Java SE17 java.io; all package index confirms no standard java.database or javax.io.",
+                "originalPath": "semantic/sources/oracle-jdbc/java-io/1-original.md",
+                "sha256": "1f85043e848e9162b3048fdec5940c16f56059b38fdb731faed080e115164b70"
+              },
+              {
+                "url": "https://jakarta.ee/specifications/servlet/4.0/apidocs/javax/servlet/Servlet.html",
+                "scope": "Jakarta Servlet 4, javax.servlet historical namespace.",
+                "originalPath": "semantic/sources/jakarta-servlet/servlet4/1-original.md",
+                "sha256": "2ae2bdcbd3f0f0f7ecbc7521a88c85204d9e8fdae0de8818e573084ce9599a3e"
+              },
+              {
+                "url": "https://jakarta.ee/specifications/servlet/6.0/jakarta-servlet-spec-6.0",
+                "scope": "Jakarta Servlet 6, Jakarta EE 10 namespace and responsibilities.",
+                "originalPath": "semantic/sources/jakarta-servlet/servlet6/1-original.md",
+                "sha256": "a2546c9537fc5456394075c86740847261b50bb8186253dc9c6684d4a19e4ed9"
+              }
+            ],
+            "distinction": {
+              "a": "java.database no es paquete estándar Java SE; la API básica JDBC está en java.sql (Connection, DriverManager, Statement, ResultSet).",
+              "b": "javax.naming permite localizar por nombre un DataSource mediante JNDI; javax.sql.DataSource permite obtener una conexión JDBC.",
+              "c": "javax.io es una denominación alterada: java.io es entrada/salida; javax.servlet es la API histórica de servlets web, no una API JDBC de conexión.",
+              "d": "javax.servlet es un paquete real histórico Java EE/Jakarta EE 8 para peticiones y respuestas web, no el paquete de conexión JDBC; en Jakarta EE 9+ se usa jakarta.servlet."
+            },
+            "program2026": "III.5. Same existing candidate anchor, real servlet vs altered package names; prior JDBC anchors preserved."
+          },
+          "SI12": {
+            "key": "kb-microprofile",
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-authentication",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-batch",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-connectors"
+            },
+            "sources": [
+              {
+                "url": "https://microprofile.io/releases/6-0/",
+                "scope": "Official MicroProfile 6.0 release and specification list; dated January 2023 in official release blog.",
+                "originalPath": "semantic/sources/microprofile/release-6/1-original.md",
+                "sha256": "97a7a4cc087c77de5d50a637a5bad9db78f318a33b8ea510358e6e077d86cb83"
+              },
+              {
+                "url": "https://microprofile.io/2023/01/10/microprofile-6-0-release/",
+                "scope": "Official dated 2023 announcement.",
+                "originalPath": "semantic/sources/microprofile/release-6-date/1-original.md",
+                "sha256": "fbad766e2f20106c23a0e70bdfbb81595d4033ef9a0e8baad3e481932b955a7e"
+              },
+              {
+                "url": "https://jakarta.ee/specifications/authentication/",
+                "scope": "Jakarta Authentication specification overview; identity validation in container.",
+                "originalPath": "semantic/sources/jakarta-ee/authentication/1-original.md",
+                "sha256": "0d35a5a25268be43a29e0cd8a0e2a6966dd3be28da2f3692e77b2ad7922004fd"
+              },
+              {
+                "url": "https://jakarta.ee/specifications/batch/",
+                "scope": "Jakarta Batch specification overview.",
+                "originalPath": "semantic/sources/jakarta-ee/batch/1-original.md",
+                "sha256": "8ead52fe71203184dad17b93b706963b8397b762ae86dced90b53bc228a3da7b"
+              },
+              {
+                "url": "https://jakarta.ee/specifications/connectors/",
+                "scope": "Jakarta Connectors specification overview.",
+                "originalPath": "semantic/sources/jakarta-ee/connectors/1-original.md",
+                "sha256": "a8ad876246315dfe5e38f186e34d80aa49aad1e67d66d21806ad70800d3626c4"
+              }
+            ],
+            "distinction": {
+              "a": "Jakarta Authentication define una SPI de autenticación de bajo nivel para validar credenciales y comunicar identidad al contenedor. No es el perfil de microservicios solicitado.",
+              "b": "Jakarta Batch especifica procesamiento por lotes con API Java y lenguaje XML de trabajos; no es el conjunto para microservicios.",
+              "c": "MicroProfile 6.0, ya publicado en enero de 2023, se basa en Jakarta EE 10 Core Profile y agrega especificaciones para microservicios. No es un producto de un proveedor.",
+              "d": "Jakarta Connectors define arquitectura de adaptadores para integración con sistemas de información empresariales, no el perfil de microservicios."
+            },
+            "program2026": "III.5/III.6. MicroProfile 6.0 historically aligned with Jakarta EE 10 Core Profile; three real specs contrasted."
+          },
+          "SI13": {
+            "key": "kb-testing-selenium",
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13"
+            },
+            "sources": [
+              {
+                "url": "https://www.selenium.dev/documentation/webdriver/",
+                "scope": "Official Selenium WebDriver docs.",
+                "originalPath": "semantic/sources/selenium/webdriver/1-original.md",
+                "sha256": "2002314ee6368590e3689b23afa343318c7ac52679624e8ad0d39c34bd182635"
+              },
+              {
+                "url": "https://www.w3.org/TR/2018/REC-webdriver1-20180605/",
+                "scope": "W3C 2018 Recommendation, original normative protocol.",
+                "originalPath": "semantic/sources/w3c-webdriver/2018-recommendation/1-original.md",
+                "sha256": "207b239b3aa4dcf71e12fbceeaff54d0ed110c354b116c33a531b8f406d30564"
+              },
+              {
+                "url": "https://www.selenium.dev/documentation/test_practices/discouraged/performance_testing/",
+                "scope": "Official Selenium test practices; performance testing generally discouraged.",
+                "originalPath": "semantic/sources/selenium/performance-discouraged/1-original.md",
+                "sha256": "786b607abd881d7f308c4b17f9d1528599f5871616aee31854f67495f576cb24"
+              },
+              {
+                "url": "https://webaudio.github.io/web-speech-api/",
+                "scope": "Web Speech API §4.2; distinct from Selenium, living draft.",
+                "originalPath": "semantic/sources/web-speech-api/speech-synthesis/1-original.md",
+                "sha256": "4cafeed5f6b6983540abfd78f7839305c4c8875761c17316d4a0afce5b940e3f"
+              },
+              {
+                "url": "https://web.dev/articles/responsive-web-design-basics?hl=es",
+                "scope": "Google web.dev responsive design guidance, media queries CSS.",
+                "originalPath": "semantic/sources/web-responsive/media-queries/1-original.md",
+                "sha256": "865cf49fa29c88f7e2e6c739fe62e22aa59208a4480da90795ada98f267785db"
+              }
+            ],
+            "distinction": {
+              "a": "La síntesis de voz es una funcionalidad distinta (p. ej., SpeechSynthesis); WebDriver puede automatizar comprobaciones de accesibilidad pero no genera audio ni mejora por sí mismo la página.",
+              "b": "WebDriver automatiza el control real de navegadores locales o remotos, por ejemplo abrir páginas, interactuar con elementos y comprobar resultados en pruebas.",
+              "c": "Medir rendimiento o reducir tiempos de carga requiere análisis/optimización; Selenium desaconseja usar WebDriver como herramienta principal de rendimiento.",
+              "d": "El diseño adaptable se construye con CSS, media queries y layouts flexibles; Selenium puede probarlo, no diseñarlo."
+            },
+            "program2026": "III.7–9. Shared exact Selenium contrast; reuse WCAG, JMeter and Bootstrap; no fake units for erroneous functions."
+          },
+          "SI14": {
+            "key": "kb-sonarqube",
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14"
+            },
+            "sources": [
+              {
+                "url": "https://docs.sonarsource.com/sonarqube-server/9.9",
+                "scope": "Archived official 9.9 documentation, historical product definition, no active version recommendation.",
+                "originalPath": "semantic/sources/sonarqube/server-9-9/1-original.md",
+                "sha256": "4a4620f9055e9124aabf039145e33825860cedbefee377b8a383cd986c661850"
+              },
+              {
+                "url": "https://docs.sonarsource.com/sonarqube-server/",
+                "scope": "Current official SonarQube Server documentation.",
+                "originalPath": "semantic/sources/sonarqube/server-current/1-original.md",
+                "sha256": "4f6eb33c10792ca0c951220ef9d133715669cfc92aff77815cc399251601eb3c"
+              },
+              {
+                "url": "https://www.sonarsource.com/company/history/",
+                "scope": "Official Sonar product names and history; names in B/C/D not identified as Sonar product in source.",
+                "originalPath": "semantic/sources/sonarqube/product-history/1-original.md",
+                "sha256": "5c15adc1180f58d185c01d952c3ccf644b312ee5c0bcf9fe6010796c6f52e8aa"
+              }
+            ],
+            "distinction": {
+              "a": "SonarQube analiza código estáticamente según reglas de calidad, mantenibilidad, fiabilidad y seguridad; puede integrarse en CI y aplicar quality gates.",
+              "b": "SonarCode: denominación del distractor, no identificada como nombre del producto SonarQube en el catálogo oficial consultado; no inferir que no exista alguna herramienta externa homónima.",
+              "c": "SonarCuality: denominación alterada/no acreditada del producto de Sonar; no crear contenido ficticio.",
+              "d": "SonarSrc: denominación no acreditada como producto oficial de Sonar; no atribuirle características inventadas."
+            },
+            "program2026": "III.9; true product vs non-accredited names, no invented entities; archived docs not treated as latest."
+          },
+          "SI15": {
+            "key": "kb-tls13",
+            "canonicalDestination": null,
+            "historicalGroup": "Fuentes.RFC8446#ref-tls-https-2023-si15",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC8446#ref-tls-https-2023-si15",
+              "b": "Fuentes.RFC8446#ref-kb-ssl",
+              "c": "Fuentes.Mail.Protocols#ref-kb-starttls",
+              "d": "Fuentes.IEEE80211#ref-kb-wpa2"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-4.2.2",
+                "scope": "RFC 9110 §4.2.2 HTTP over TLS URI scheme.",
+                "originalPath": "semantic/sources/rfc-9110/https-scheme/1-original.md",
+                "sha256": "a0d560dba15c6bf1d9b370d7f87e051716ffb2d615325df0719318f584f85eb0"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc2818.html",
+                "scope": "Historical RFC 2818 HTTP Over TLS, superseded by RFC 9110; SSL as historical predecessor.",
+                "originalPath": "semantic/sources/rfc-2818/ssl-tls-history/1-original.md",
+                "sha256": "432e645d7fc38170d512f9ac8bce278dee79811db40628a711297593227fca6b"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc6176.html",
+                "scope": "IETF prohibition SSLv2.",
+                "originalPath": "semantic/sources/rfc-6176/ssl2-prohibition/1-original.md",
+                "sha256": "17b02a2bd921508283a306d89d3a6ec7f5bd3c005e0642ffb15e91d05b9227a5"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc7568.html",
+                "scope": "IETF prohibition SSLv3.",
+                "originalPath": "semantic/sources/rfc-7568/ssl3-deprecation/1-original.md",
+                "sha256": "41eaf68896089b76acf95a3d6237fc5135fa7032463259a736feb2c6e1787f9e"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc3207.html",
+                "scope": "IETF SMTP STARTTLS extension, not HTTP protocol.",
+                "originalPath": "semantic/sources/rfc-3207/starttls-extension/1-original.md",
+                "sha256": "bf439cd12375ad5d1e775700fd34040abda083206500e7732d74e0d94475b9bf"
+              },
+              {
+                "url": "https://csrc.nist.gov/glossary/term/wi_fi_protected_access_2",
+                "scope": "NIST CSRC glossary, IEEE 802.11i interoperability.",
+                "originalPath": "semantic/sources/nist-wpa2/definition/1-original.md",
+                "sha256": "89426b67043184bfd56924c8575b4d45394fa7b1f7593090f0f810446bdec9d2"
+              },
+              {
+                "url": "https://api.cert.wi-fi.org/api/certificate/download/public?variantId=113859#page=3",
+                "scope": "Wi-Fi Alliance certificate page 3 shows WPA2 terminology in agile multiband; example, not universal security recommendation.",
+                "originalPath": "semantic/sources/wi-fi-alliance/wpa2-certificate/1-original.md",
+                "sha256": "324a2152ae0eec2ebbc407fd3c53f067b156050a0bb48632aec9388573b06b2f"
+              }
+            ],
+            "distinction": {
+              "a": "Contexto sin acierto oficial: TLS protege HTTP en HTTPS, según RFC 9110; reutilizar TLS 1.3. La CPS anuló la pregunta.",
+              "b": "Contexto sin acierto oficial: SSL fue predecesor histórico de TLS, utilizado con HTTP; SSL 2.0 y 3.0 están prohibidos/obsoletos. No enseñar SSL como configuración vigente.",
+              "c": "Contexto sin acierto oficial: STARTTLS es una extensión/comando de determinados protocolos, por ejemplo SMTP, para comenzar negociación TLS a partir de conexión existente, no un protocolo de protección HTTP.",
+              "d": "Contexto sin acierto oficial: WPA2 es protección/certificación de redes inalámbricas IEEE 802.11, no un protocolo de seguridad de HTTP."
+            },
+            "program2026": "IV.8–12/IV.3 context only for annulled question. Existing TLS canonical active relation remains independent; SSL deprecated; STARTTLS/WPA2 not declared obsolete as a whole; no reason for annulment inferred."
+          }
+        },
+        "route": "460 previously distinct targets preserved; 3 active/context Jakarta destinations and 4 historical-only destinations added, 467 total. SI15 annulled; 4 alternatives historical, context only; no official answer/weight.",
+        "execution": "Codex startup failed read-only state DB/filesystem, zero events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors and direct returns, prior route targets, source hashes and 20 links verified; unrelated question groups unchanged; navigation/semantic tests next; grouped build/render and acceptance pending. navigation:check valid 396 documents; semantic:check OK; git diff --check OK; all prior checkpoint data and remote bindings unchanged; navigation ledger byte-identical. Full build/render and CI intentionally grouped at stage gate."
+      },
+      "remaining": [
+        "W20-L04: 2023 supuesto I ordinario 16–20; W20–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive."
+      ],
+      "next": "W20-L04"
     }
   ],
   "remaining": [
-    "W20-L03: 2023 supuesto I ordinario 11–15; W20–W60",
+    "W20-L04: 2023 supuesto I ordinario 16–20; W20–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
     "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
-    "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical."
+    "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+    "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive."
   ],
-  "next": "W20-L03",
+  "next": "W20-L04",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -7442,8 +7900,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W20-L03",
-    "exactScope": "2023 supuesto I ordinario, preguntas 11–15 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19/W20.",
+    "task": "W20-L04",
+    "exactScope": "2023 supuesto I ordinario, preguntas 16–20 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19/W20. Cerrar cobertura ordinaria W20 antes de reservas W21.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

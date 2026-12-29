@@ -24,7 +24,18 @@ A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente O
 
 <h2 id="ref-jdbc-2023-si11">JDBC y localización de DataSource</h2>
 
-✅ 2023 supuesto I P11 B. javax.naming proporciona JNDI para localizar recursos; javax.sql proporciona DataSource y otras interfaces JDBC. java.sql contiene las interfaces JDBC básicas. java.database y javax.io no son paquetes estándar Java SE; javax.servlet gestiona aplicaciones servlet, no conexiones JDBC. [Java SE 17 javax.sql](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/package-summary.html).
+✅ 2023 supuesto I P11 B. Para localizar un recurso de conexión en una aplicación empresarial Java se puede obtener un DataSource registrado mediante JNDI y solicitar después su conexión mediante getConnection(). La API básica JDBC reside en java.sql; [cuatro tipos de controlador](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types) y [definición de JDBC](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) se reutilizan sin duplicarlas.
+
+| Paquete | Función |
+| --- | --- |
+| javax.naming | JNDI: localización y asociación de recursos por nombre (Context.lookup). |
+| javax.sql | DataSource, conexiones gestionadas y otras extensiones JDBC. |
+| java.sql | API JDBC básica: Connection, Statement, ResultSet, DriverManager. |
+| java.io | Entrada/salida, flujos, ficheros y serialización; no javax.io. |
+| javax.servlet / jakarta.servlet | API del contenedor web para tratar peticiones y respuestas; javax.servlet en versiones históricas Java EE/Jakarta EE 8 y jakarta.servlet desde Jakarta EE 9. |
+
+java.database y javax.io no figuran como paquetes estándar en el [índice Java SE 17](https://docs.oracle.com/en/java/javase/17/docs/api/allpackages-index.html). El acceso directo por DriverManager también es posible; JNDI no es obligatorio para toda conexión. [javax.naming](https://docs.oracle.com/en/java/javase/17/docs/api/java.naming/javax/naming/package-summary.html) · [javax.sql](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/package-summary.html) · [java.io](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/package-summary.html) · [Servlet 4](https://jakarta.ee/specifications/servlet/4.0/apidocs/javax/servlet/Servlet.html) · [Servlet 6](https://jakarta.ee/specifications/servlet/6.0/jakarta-servlet-spec-6.0) · [migración Jakarta](https://jakarta.ee/learn/starter-guides/a-comprehensive-beginners-guide-to-the-get-started/). III.5. [Volver a la pregunta 11](doc:TAI.Examen.Y2023.S3#ref-q-4e8f2db0cb7f46e03904095d068a9cf7a466b0f1f9cb33ea3aead119552c4fb3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-plsql-2023-si5">Oracle PL/SQL</h2>
 

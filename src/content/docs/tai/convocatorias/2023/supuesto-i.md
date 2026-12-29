@@ -320,19 +320,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> java.database</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11). java.database no es paquete estándar Java SE; la API básica JDBC está en java.sql (Connection, DriverManager, Statement, ResultSet).
 
 <p><strong>B) ✅ Respuesta oficial.</strong> javax.naming y javax.sql</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11). javax.naming permite localizar por nombre un DataSource mediante JNDI; javax.sql.DataSource permite obtener una conexión JDBC.
 
 <p><strong>C) Distractor.</strong> javax.io y javax.servlet</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11). javax.io es una denominación alterada: java.io es entrada/salida; javax.servlet es la API histórica de servlets web, no una API JDBC de conexión.
 
 <p><strong>D) Distractor.</strong> javax.servlet</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-jdbc-2023-si11). javax.servlet es un paquete real histórico Java EE/Jakarta EE 8 para peticiones y respuestas web, no el paquete de conexión JDBC; en Jakarta EE 9+ se usa jakarta.servlet.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -345,19 +345,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Jakarta Authentication</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-authentication). Jakarta Authentication define una SPI de autenticación de bajo nivel para validar credenciales y comunicar identidad al contenedor. No es el perfil de microservicios solicitado.
 
 <p><strong>B) Distractor.</strong> Jakarta Batch</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-batch). Jakarta Batch especifica procesamiento por lotes con API Java y lenguaje XML de trabajos; no es el conjunto para microservicios.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Microprofile</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12). MicroProfile 6.0, ya publicado en enero de 2023, se basa en Jakarta EE 10 Core Profile y agrega especificaciones para microservicios. No es un producto de un proveedor.
 
 <p><strong>D) Distractor.</strong> Jakarta Connectors</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-jakarta-connectors). Jakarta Connectors define arquitectura de adaptadores para integración con sistemas de información empresariales, no el perfil de microservicios.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -369,19 +369,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Mejorar la accesibilidad de las páginas web facilitando audios a partir del texto.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13). La síntesis de voz es una funcionalidad distinta (p. ej., SpeechSynthesis); WebDriver puede automatizar comprobaciones de accesibilidad pero no genera audio ni mejora por sí mismo la página.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Automatizar la ejecución de pruebas en el navegador.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13). WebDriver automatiza el control real de navegadores locales o remotos, por ejemplo abrir páginas, interactuar con elementos y comprobar resultados en pruebas.
 
 <p><strong>C) Distractor.</strong> Minimizar el tiempo de carga de la página web.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13). Medir rendimiento o reducir tiempos de carga requiere análisis/optimización; Selenium desaconseja usar WebDriver como herramienta principal de rendimiento.
 
 <p><strong>D) Distractor.</strong> Diseñar páginas web adaptables.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13). El diseño adaptable se construye con CSS, media queries y layouts flexibles; Selenium puede probarlo, no diseñarlo.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -393,19 +393,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> SonarQube</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14). SonarQube analiza código estáticamente según reglas de calidad, mantenibilidad, fiabilidad y seguridad; puede integrarse en CI y aplicar quality gates.
 
 <p><strong>B) Distractor.</strong> SonarCode</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14). SonarCode: denominación del distractor, no identificada como nombre del producto SonarQube en el catálogo oficial consultado; no inferir que no exista alguna herramienta externa homónima.
 
 <p><strong>C) Distractor.</strong> SonarCuality</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14). SonarCuality: denominación alterada/no acreditada del producto de Sonar; no crear contenido ficticio.
 
 <p><strong>D) Distractor.</strong> SonarSrc</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14). SonarSrc: denominación no acreditada como producto oficial de Sonar; no atribuirle características inventadas.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -419,19 +419,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Alternativa histórica.</strong> TLS</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8446#ref-tls-https-2023-si15). Contexto sin acierto oficial: TLS protege HTTP en HTTPS, según RFC 9110; reutilizar TLS 1.3. La CPS anuló la pregunta.
 
 <p><strong>B) Alternativa histórica.</strong> SSL</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8446#ref-kb-ssl). Contexto sin acierto oficial: SSL fue predecesor histórico de TLS, utilizado con HTTP; SSL 2.0 y 3.0 están prohibidos/obsoletos. No enseñar SSL como configuración vigente.
 
 <p><strong>C) Alternativa histórica.</strong> STARTTLS</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-kb-starttls). Contexto sin acierto oficial: STARTTLS es una extensión/comando de determinados protocolos, por ejemplo SMTP, para comenzar negociación TLS a partir de conexión existente, no un protocolo de protección HTTP.
 
 <p><strong>D) Alternativa histórica.</strong> WPA2</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-kb-wpa2). Contexto sin acierto oficial: WPA2 es protección/certificación de redes inalámbricas IEEE 802.11, no un protocolo de seguridad de HTTP.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

@@ -47,3 +47,7 @@ SMTP transporta y envía mensajes; IMAP y POP3 permiten acceso al buzón. TLS pr
 <h2 id="ref-mail-2023-sii10">Puertos de correo TLS</h2>
 
 ✅ 2023 supuesto II P10 C. POP3 TLS implícito 995, submission SMTP TLS implícito 465, IMAP TLS implícito 993. 587 admite submission con STARTTLS; 25 se usa para transporte SMTP. Los demás tríos intercambian o alteran puertos. [RFC 8314](https://www.rfc-editor.org/rfc/rfc8314).
+
+<h2 id="ref-kb-starttls">STARTTLS</h2>
+
+2023 supuesto I P15 C · alternativa histórica sin acierto oficial. STARTTLS es una extensión/comando de protocolos como SMTP que permite negociar TLS durante una conexión ya establecida; no es un algoritmo de cifrado independiente ni el mecanismo habitual de HTTPS. [RFC 3207](https://www.rfc-editor.org/rfc/rfc3207.html). Distinguir de [puertos de correo TLS](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10), especialmente TLS implícito. Se conserva aquí como contexto de pregunta anulada, sin prioridad derivada de ella. [Volver a la pregunta 15](doc:TAI.Examen.Y2023.S3#ref-q-315fe3a169eaa528b708ee3345cf6a90d41acd31f01ffafdb6e1a33862d3eaf3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

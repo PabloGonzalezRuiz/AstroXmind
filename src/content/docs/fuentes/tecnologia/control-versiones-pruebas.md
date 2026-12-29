@@ -28,21 +28,41 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 
 <h2 id="ref-microprofile-2023-si12">MicroProfile y Jakarta EE</h2>
 
-✅ 2023 supuesto I P12 C. MicroProfile reúne especificaciones para microservicios Java, alineadas con Jakarta EE Core Profile. Jakarta Authentication trata autenticación; Batch, procesamiento por lotes; Connectors, integración con sistemas empresariales.
+✅ 2023 supuesto I P12 C. **Eclipse MicroProfile** agrupa especificaciones abiertas para microservicios Java. MicroProfile 6.0 adoptó Jakarta EE 10 Core Profile como base en enero de 2023, añadiendo por ejemplo Config (configuración), Rest Client, OpenAPI (contrato de API), Fault Tolerance (resiliencia), Health (estado) y JWT Authentication. La pregunta apunta a ese conjunto y no a una especificación aislada de Jakarta. [MicroProfile 6.0](https://microprofile.io/releases/6-0/) · [anuncio 2023](https://microprofile.io/2023/01/10/microprofile-6-0-release/). No confundir la versión histórica con una aseveración de versión última. III.5/III.6. [Volver a la pregunta 12](doc:TAI.Examen.Y2023.S3#ref-q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
-[Documentación de referencia](https://microprofile.io/). Contraste primario independiente pendiente.
+<h3 id="ref-kb-jakarta-authentication">Jakarta Authentication</h3>
+
+⚠ 2023 supuesto I P12 A. SPI de bajo nivel para mecanismos de autenticación que obtienen y validan credenciales y entregan identidad autenticada al contenedor. [Especificación oficial](https://jakarta.ee/specifications/authentication/). No es MicroProfile ni equivale a todo el tratamiento de seguridad de una aplicación. [Volver a la pregunta 12](doc:TAI.Examen.Y2023.S3#ref-q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-jakarta-batch">Jakarta Batch</h3>
+
+⚠ 2023 supuesto I P12 B. API Java de procesamiento por lotes y JSL, lenguaje XML para especificar trabajos/steps reutilizables y parametrizar ejecuciones. [Especificación oficial](https://jakarta.ee/specifications/batch/). [Volver a la pregunta 12](doc:TAI.Examen.Y2023.S3#ref-q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-jakarta-connectors">Jakarta Connectors</h3>
+
+⚠ 2023 supuesto I P12 D. Arquitectura de integración de componentes Jakarta EE con sistemas de información empresariales (EIS) mediante adaptadores de recursos. [Especificación oficial](https://jakarta.ee/specifications/connectors/). [Volver a la pregunta 12](doc:TAI.Examen.Y2023.S3#ref-q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-selenium-2023-si13">Selenium WebDriver</h2>
 
-✅ 2023 supuesto I P13 B. Automatiza interacciones con navegadores para pruebas. No es una herramienta de síntesis de voz, optimización de carga ni diseño adaptable.
+✅ 2023 supuesto I P13 B. Selenium WebDriver automatiza interacciones en un navegador real local o remoto: navegación, localización de elementos, clicks, entrada de datos y comprobación de resultados. La recomendación [W3C WebDriver 2018](https://www.w3.org/TR/2018/REC-webdriver1-20180605/) define la interfaz de control de navegadores; [Selenium](https://www.selenium.dev/documentation/webdriver/) documenta su uso. Puede automatizar pruebas funcionales y de regresión.
 
-[Documentación de referencia](https://www.selenium.dev/documentation/webdriver/). Contraste primario independiente pendiente.
+| Alternativa | Contraste |
+| --- | --- |
+| A · Audio a partir de texto | Síntesis de voz (p. ej., [SpeechSynthesis](https://webaudio.github.io/web-speech-api/)); no es la función de WebDriver. Reutiliza [accesibilidad WCAG](doc:Fuentes.W3C.WCAG#ref-kb-wcag). |
+| B · Pruebas en navegador | Automatización de interacciones y verificación de resultados. |
+| C · Minimizar carga | Optimizar código, recursos y rendimiento requiere herramientas adecuadas. [Selenium desaconseja pruebas de rendimiento](https://www.selenium.dev/documentation/test_practices/discouraged/performance_testing/); [JMeter](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) mide carga, no optimiza por sí solo. |
+| D · Diseño adaptable | CSS, layouts y [media queries](https://web.dev/articles/responsive-web-design-basics?hl=es); [Bootstrap](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) es un toolkit de interfaz. WebDriver puede verificar el resultado, no producir el diseño. |
+
+III.7/III.8/III.9. [Volver a la pregunta 13](doc:TAI.Examen.Y2023.S3#ref-q-40110333845603024b7d47fc1ed2a2c5dcb5549f583b8e0f814043d2253dab3c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-sonarqube-2023-si14">SonarQube</h2>
 
-✅ 2023 supuesto I P14 A. Analiza código para detectar problemas de calidad y seguridad. SonarCode, SonarCuality y SonarSrc no identifican el producto preguntado; no se afirma inexistencia universal.
+✅ 2023 supuesto I P14 A. SonarQube realiza análisis automatizado de código para identificar problemas de calidad y seguridad sin necesidad de ejecutar el programa analizado (análisis estático). Ofrece reglas para mantenibilidad, fiabilidad y seguridad; se integra con CI y permite definir quality gates sobre resultados. Reutiliza la definición de [SAST](doc:Fuentes.Desarrollo.Herramientas#ref-kb-sast), sin confundir toda la calidad de código con seguridad exclusivamente ni afirmar que detecte todos los defectos. [Documentación oficial actual](https://docs.sonarsource.com/sonarqube-server/) · [Documentación histórica 9.9](https://docs.sonarsource.com/sonarqube-server/9.9).
 
-[Documentación de referencia](https://docs.sonarsource.com/sonarqube-server/). Contraste primario independiente pendiente.
+B (SonarCode), C (SonarCuality) y D (SonarSrc) no son denominaciones acreditadas de ese producto en el [historial oficial de nombres Sonar](https://www.sonarsource.com/company/history/). Los nombres históricamente reales incluyen SonarQube, SonarCloud y SonarLint (los dos últimos renombrados en 2024). No se declara inexistencia universal de nombres similares. III.9. [Volver a la pregunta 14](doc:TAI.Examen.Y2023.S3#ref-q-ddaed360851565e900f7c49c3765177f0f9e973b045feac7090fe59ba303e327) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-material-2023-si18">Material Design</h2>
 
