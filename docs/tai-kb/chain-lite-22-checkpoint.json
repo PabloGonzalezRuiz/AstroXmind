@@ -1,5 +1,5 @@
 {
-  "stage": "CHAIN-LITE-25",
+  "stage": "CHAIN-LITE-26",
   "status": "build-fix-awaiting-ci",
   "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
@@ -174,7 +174,21 @@
     "failedStep": "Build site",
     "error": "TreeTable empty node",
     "suspectedCause": "numeric markdown nested list in IV Plan",
-    "fix": "74b159153c6841e1f6f7d42634c4b56c2f1519ac"
+    "fix": "74b159153c6841e1f6f7d42634c4b56c2f1519ac",
+    "latest": [
+      {
+        "id": 52510448111,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "AstroXmind · CI"
+      },
+      {
+        "id": 52510447999,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Wiki · Build"
+      }
+    ]
   },
   "curricularAudit": {
     "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
@@ -192,5 +206,19 @@
       "IV.9 VPN security"
     ],
     "status": "partial"
+  },
+  "xmindRecovery": {
+    "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+    "directory": "docs/tai-kb/unify-2023-2024-2026/enero-2027-recovery",
+    "existingScripts": [
+      "assemble.py",
+      "exam_overlay.py",
+      "bank_overlay.py",
+      "accept-01/patch.py"
+    ],
+    "baseArtifact": "TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
+    "sha256": "a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f",
+    "status": "reproduction recovered; private binary and inputs not located in title search; no new export",
+    "next": "Recover private binary or exact V3 and bank inputs, reuse existing scripts; overlay verified canonical content, preserve IDs; validate physical opening"
   }
 }
