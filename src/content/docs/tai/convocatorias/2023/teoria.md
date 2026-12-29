@@ -1626,21 +1626,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Controla todas las funciones importantes del hardware.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Se encarga del procesamiento paralelo de tareas (multitasking).</p>
 
-⚠ Destino candidato · contraste pendiente: [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es el núcleo del procesador.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Recibe peticiones de servicio de los procesos y los comunica con el hardware.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel).
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1652,19 +1650,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> El GID es el número de identificación de grupo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> El UID es el número de identificación de usuario.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> El administrador del sistema se denomina root.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El proceso init se refiere al proceso de arranque de un usuario.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init).
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1676,25 +1674,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Facilita el despliegue de entornos.</p>
 
-⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Requiere aumentar la inversión en hardware específico para la virtualización.</p>
 
-⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Posibilita la ejecución de varios sistemas operativos en una única máquina física.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Permite un aprovechamiento mayor de la capacidad del hardware.</p>
 
-⚠ Destino candidato · contraste pendiente: [Virtualización de máquinas](doc:Fuentes.Linux.Kernel#ref-kb-virtualization).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1707,22 +1699,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de<br />
 seguridad.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup<br />
 completo.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Copias completas, diferenciales e incrementales](doc:Fuentes.CISA.Backup#ref-kb-backup-differential).
+[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Realiza una copia sólo de los datos modificados desde el último backup (sea completo o incremental).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Realiza una copia integral de los datos, copiando todos los contenidos de los sistemas a mantener.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1734,25 +1724,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> kind</p>
 
-⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> spec</p>
 
-⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> apiVersion</p>
 
-⚠ Destino candidato · contraste pendiente: [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> metadata</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
