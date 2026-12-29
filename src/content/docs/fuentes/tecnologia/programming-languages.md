@@ -37,3 +37,7 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 <h2 id="ref-backend-2023-r4">Contraste de reserva 2023</h2>
 
 2023 reserva 4 A. Go es un lenguaje de propósito general usado en servicios backend. Sass es un lenguaje de hojas de estilo que compila a CSS; XML es un lenguaje de marcado; Angular es un framework web, no un lenguaje. [Go](https://go.dev/) · [Sass](https://sass-lang.com/) · [Angular](https://angular.dev/) · [XML](https://www.w3.org/TR/xml/).
+
+<h2 id="ref-css-2023-si17">CSS y marcado</h2>
+
+✅ 2023 supuesto I P17 D. CSS define la presentación de documentos web, incluido el color de botones. XML y SGML son lenguajes de marcado; XSL permite transformar o presentar XML, no es la opción habitual para estilizar un botón HTML. [W3C CSS](https://www.w3.org/Style/CSS/).
