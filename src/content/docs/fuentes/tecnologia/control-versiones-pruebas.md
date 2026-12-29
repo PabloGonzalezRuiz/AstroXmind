@@ -65,3 +65,7 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 <h2 id="ref-bootstrap-2023-sir4">Bootstrap y herramientas</h2>
 
 ✅ 2023 supuesto I reserva 4 C. Bootstrap ofrece estilos CSS y componentes interactivos JavaScript para interfaces web. NumPy es cálculo numérico Python; ActiveMQ es mensajería; TensorFlow es aprendizaje automático. [Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/).
+
+<h2 id="ref-theory-2023-p60">Control de versiones frente a pruebas</h2>
+
+✅ 2023 P60 A. JMeter realiza pruebas de carga; Subversion es control de versiones centralizado, Mercurial y Git distribuidos. [Apache JMeter](https://jmeter.apache.org/) · [Subversion](https://subversion.apache.org/) · [Mercurial](https://www.mercurial-scm.org/) · [Git](https://git-scm.com/).
