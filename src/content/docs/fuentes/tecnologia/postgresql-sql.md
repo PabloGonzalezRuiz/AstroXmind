@@ -13,6 +13,8 @@ slug: fuentes/tecnologia/postgresql-sql
 
 DDL define estructuras (CREATE, ALTER, DROP); DML modifica datos (INSERT, UPDATE, DELETE); SELECT consulta; DCL gestiona permisos (GRANT, REVOKE); TCL controla transacciones. La clasificación de SELECT varía según fuente.
 
+<span id="ref-kb-sql-acid"></span>
+
 ## Transacciones
 
 ACID: atomicidad, consistencia, aislamiento y durabilidad. BEGIN inicia, COMMIT confirma, ROLLBACK revierte; SAVEPOINT permite reversión parcial.

@@ -496,12 +496,40 @@
         "W14–W60; completar restantes claves fuera del recorrido"
       ],
       "next": "W14"
+    },
+    {
+      "task": "W14",
+      "status": "partial-acid-exact-anchor",
+      "parentCommit": "def8ce2e7fd9458217dd492a1524949500d6c7c3",
+      "commitMessage": "tai(wiki-final): W14 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 1,
+        "alternatives": 4,
+        "referencesAdded": 1
+      },
+      "evidence": {
+        "reference": "kb-sql-transactions",
+        "newAnchor": "ref-kb-sql-acid",
+        "oldAnchorPreserved": "ref-kb-sql-transactions-contraste",
+        "evidence": "contenido ACID ya existente en sección Transacciones; no regenerado; se distingue de niveles de aislamiento",
+        "pending": "otros 11 códigos C requieren revisión individual; no asumir todos corregidos"
+      },
+      "remaining": [
+        "W15–W60; otros destinos C pendientes"
+      ],
+      "next": "W15"
     }
   ],
   "remaining": [
-    "W14–W60; completar restantes claves fuera del recorrido"
+    "W15–W60; otros destinos C pendientes"
   ],
-  "next": "W14",
+  "next": "W15",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",

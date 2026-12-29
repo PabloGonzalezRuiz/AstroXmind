@@ -966,19 +966,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Atomicidad, Consistencia, Aislamiento y Durabilidad.</p>
 
-⚠ Destino candidato · apartado inexacto: [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+Contraste de la definición existente: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid). Atomicidad, consistencia, aislamiento y durabilidad.
 
 <p><strong>B) Distractor.</strong> Atomicidad, Coherencia, Integridad y Distribución.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de la definición existente: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid). Expansión alterada: no son las cuatro propiedades ACID.
 
 <p><strong>C) Distractor.</strong> Disponibilidad, Coherencia, Intensidad y Durabilidad.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de la definición existente: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid). Expansión inventada; disponibilidad e intensidad no sustituyen atomicidad y aislamiento.
 
 <p><strong>D) Distractor.</strong> Atomicidad, Consistencia, Aislamiento y Disponibilidad.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de la definición existente: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid). Expansión alterada: D significa durabilidad, no disponibilidad.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

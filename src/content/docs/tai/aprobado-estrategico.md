@@ -119,7 +119,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [MySQL: administración de cuentas](doc:Fuentes.MySQL.Accounts#ref-kb-mysql-accounts-contraste)
 - [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel)
 - [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
-- [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste)
+- [Transacciones: aislamiento](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste)
 - [SQL: disparadores (triggers)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-trigger-contraste)
 - [SSD: almacenamiento no volátil](doc:Fuentes.SNIA.SSD#ref-kb-ssd)
 - [Bases de datos NoSQL](doc:Fuentes.Database.Theory#ref-kb-nosql-types-contraste)
@@ -234,3 +234,4 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [CE art. 57: sucesión · ✅ 2026](doc:Constitucion1978.TituloII.Articulo057)
 - [CE art. 9: principios constitucionales · ✅ 2026](doc:Constitucion1978.TituloPreliminar.Articulo009)
 - [CE art. 99: investidura · ✅ 2026 / distractor](doc:Constitucion1978.TituloIV.Articulo099)
+- [ACID: significado de las cuatro propiedades · ✅ 2023](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid)
