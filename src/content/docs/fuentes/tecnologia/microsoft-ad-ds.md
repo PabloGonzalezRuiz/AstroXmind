@@ -24,3 +24,7 @@ Directorio jerárquico de objetos; dominios, árboles y bosques; controladores d
 - **Replicación:** `repadmin /replsummary` resume el estado de replicación de los controladores de dominio; `dcdiag /q` muestra errores de diagnósticos; `netdom query fsmo` consulta titulares de roles FSMO; `nltest /sc_verify` se refiere al canal seguro.
 
 [Microsoft — PSO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/fine-grained-password-policies) · [dsa.msc](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization) · [gestión de grupos](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-user-management) · [instalación del rol](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-new-windows-server-2012-active-directory-forest--level-200-) · [repadmin replsummary](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/cc835092%28v%3Dws.11%29) · [dcdiag](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/dcdiag) · [netdom query](https://learn.microsoft.com/windows-server/administration/windows-commands/netdom-query).
+
+<h2 id="ref-gpresult-2023-siir1">Directivas resultantes</h2>
+
+✅ 2023 supuesto II reserva 1 C. gpresult muestra RSoP de usuario y equipo; gpshow, gpprint y gplist no son comandos Windows equivalentes. [Microsoft](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult).
