@@ -20,3 +20,7 @@ Fuente oficial: [original](https://learn.microsoft.com/en-us/windows-server/admi
 ## Examples
 
 `route add 0.0.0.0 mask 0.0.0.0 192.0.2.1` configura una ruta por defecto (ejemplo editorial).
+
+<h2 id="ref-route-2023-sii20">Tabla de rutas Windows</h2>
+
+✅ 2023 supuesto II P20 C. route print muestra la tabla de rutas Windows. ip route ls es una forma Linux de listar rutas; route show e ip route print no son los comandos Windows documentados. [Microsoft](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008).
