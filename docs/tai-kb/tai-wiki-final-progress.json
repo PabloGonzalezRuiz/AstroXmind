@@ -9536,7 +9536,8 @@
         "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
         "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido."
       ],
-      "next": "W22-L03"
+      "next": "W22-L03",
+      "commit": "9563c1dc8953b5a6a8392c69e796ce88804a05b9"
     }
   ],
   "remaining": [
@@ -9595,7 +9596,8 @@
     "W20-L03": "d643e77471d7b3b8d129cf4e6aa104f309c4d759",
     "W20-L04": "424e9a9e388a767a5de993641d5c5e72e669c1cd",
     "W21-L01": "436668678246c776b1b8df272847e72f73a70b6a",
-    "W22-L01": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac"
+    "W22-L01": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac",
+    "W22-L02": "9563c1dc8953b5a6a8392c69e796ce88804a05b9"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
