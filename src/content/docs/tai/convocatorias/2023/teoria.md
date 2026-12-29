@@ -234,19 +234,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Un mes, transcurrido el cual, la reclamación se entenderá estimada.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L19de2013#ref-kb-transparencia-art24). Alterada: un mes y estimación no son la regla de resolución de la reclamación.
 
 <p><strong>B) Distractor.</strong> Un mes, transcurrido el cual, la reclamación se entenderá desestimada.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L19de2013#ref-kb-transparencia-art24). Alterada: el silencio es desestimatorio, pero un mes es otro plazo (interposición, art. 24.2, o solicitud inicial, art. 20.1), no el de resolución.
 
 <p><strong>C) Distractor.</strong> Tres meses, transcurrido el cual, la reclamación se entenderá estimada.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L19de2013#ref-kb-transparencia-art24). Alterada: tres meses es el plazo correcto; el efecto no es estimatorio.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L19de2013#ref-kb-transparencia-art24). Correcta: plazo de tres meses y desestimación por transcurso.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -258,19 +258,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Participación de los jóvenes en políticas públicas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv). Alternativa oficial (pregunta negativa): no es un título de compromiso; existe una iniciativa relacionada, la 10.52, de Melilla.
 
 <p><strong>B) Distractor.</strong> Protección de denunciantes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv). Distractor real: es el compromiso 6; por eso no responde al NO.
 
 <p><strong>C) Distractor.</strong> Huella normativa.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv). Distractor real: es el compromiso 4; por eso no responde al NO.
 
 <p><strong>D) Distractor.</strong> Reforma del marco regulatorio.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv). Distractor real: es el compromiso 1; por eso no responde al NO.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -284,19 +284,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> En el Registro Central de Personal.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18). Alterada: Registro Central de Personal es una denominación real, pero el artículo no impone exclusivamente ese registro.
 
 <p><strong>B) Distractor.</strong> En la Oficina de Conflicto de Intereses.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18). Alterada: no atribuye la inscripción a la Oficina de Conflicto de Intereses.
 
 <p><strong>C) Distractor.</strong> En la Unidad de Personal del Ministerio u Organismo correspondiente.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18). Alterada: no dispone la inscripción en la Unidad de Personal ministerial u orgánica.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> En los Registros de Personal correspondientes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18). Correcta: Registros de Personal correspondientes, según el art. 18.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -309,19 +309,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> A instancia del interesado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30). Distractor real pero incompleto: puede instar la revisión la persona interesada.
 
 <p><strong>B) Distractor.</strong> A instancia de los representantes del interesado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30). Distractor real pero incompleto: también sus representantes.
 
 <p><strong>C) Distractor.</strong> De oficio por las Administraciones Públicas competentes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30). Distractor real pero incompleto: también cabe revisión de oficio por la Administración competente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Todas las respuestas anteriores son correctas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30). Correcta: las tres vías anteriores son verdaderas.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -334,19 +334,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Medidas de acción positiva, especialmente dirigidas a las pequeñas y las medianas empresas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49). Alterada: pymes sí, pero el art. 49 establece fomento, no la denominación de acciones positivas del art. 11.
 
 <p><strong>B) Distractor.</strong> Medidas de fomento, especialmente dirigidas a las empresas de 50 o más trabajadores.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49). Alterada: el umbral de 50 pertenece a obligación del art. 45.2, no a destinatarios preferentes del fomento voluntario.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49). Correcta: el Gobierno fomenta especialmente la adopción voluntaria en pymes, con apoyo técnico.
 
 <p><strong>D) Distractor.</strong> Medidas de acción positiva, dirigidas a cualquier empresa, sea de capital público o privado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49). Alterada: mezcla acciones positivas del art. 11 con el ámbito del distintivo del art. 50.2; no es la regla del art. 49.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

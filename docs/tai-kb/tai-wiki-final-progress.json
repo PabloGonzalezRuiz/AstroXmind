@@ -674,14 +674,210 @@
         "W19–W60 including semantic global audit, novelty/prospective review and visual acceptance"
       ],
       "next": "W18-L02"
+    },
+    {
+      "task": "W18-L02",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "610af5847bd44fba898a469e46e188ee5b5ef96d",
+      "commitMessage": "tai(wiki-final): W18-L02 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/iv-plan-gobierno-abierto/compromisos-1-4-6/1-original.md",
+        "semantic/sources/iv-plan-gobierno-abierto/iniciativa-10-52/1-original.md",
+        "semantic/sources/ley-19-2013/articulo-024-4/1-original.md",
+        "semantic/sources/ley-39-2006/articulo-030-fragmento/1-original.md",
+        "semantic/sources/ley-39-2006/articulo-030-historico-20251022/1-original.md",
+        "semantic/sources/ley-53-1984/articulo-018-fragmento/1-original.md",
+        "semantic/sources/lo-3-2007/articulo-049-fragmento/1-original.md",
+        "src/content/docs/fuentes/iv-plan-gobierno-abierto.mdx",
+        "src/content/docs/fuentes/legislacion/ley-19-2013.mdx",
+        "src/content/docs/fuentes/legislacion/ley-39-2006.mdx",
+        "src/content/docs/fuentes/legislacion/ley-53-1984.mdx",
+        "src/content/docs/fuentes/legislacion/lo-3-2007.mdx",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 5,
+        "activeReferencesAdded": 4,
+        "historicalOnlyReferencesAdded": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:6",
+          "Libre-2023-2023Libre1:primera parte:0:7",
+          "Libre-2023-2023Libre1:primera parte:0:8",
+          "Libre-2023-2023Libre1:primera parte:0:9",
+          "Libre-2023-2023Libre1:primera parte:0:10"
+        ],
+        "letters": [
+          "d",
+          "a",
+          "d",
+          "d",
+          "c"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext Primera parte 6–10"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; five exact historical keys, canonicalId null; search of current sources found no preexisting canonical pages for these laws or plan.",
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, I.4 e I.5; IV Plan only historical; scope not inferred from other bodies or promotion interna.",
+        "semanticDestinations": {
+          "kb-transparencia-art24": {
+            "canonicalId": "Fuentes.BOE.L19de2013",
+            "anchor": "ref-kb-transparencia-art24",
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a24",
+                "scope": "BOE-A-2013-12887, art. 24.4",
+                "originalPath": "semantic/sources/ley-19-2013/articulo-024-4/1-original.md",
+                "sha256": "4cabd11605f1b457523f866867b7f7a0310f2897cd3d81d79a6a70e3cf36d3d7"
+              }
+            ],
+            "catalogKey": "kb-transparencia-art24",
+            "historicalFrequency": 1,
+            "program2026": "I.4",
+            "distinction": {
+              "a": "Alterada: un mes y estimación no son la regla de resolución de la reclamación.",
+              "b": "Alterada: el silencio es desestimatorio, pero un mes es otro plazo (interposición, art. 24.2, o solicitud inicial, art. 20.1), no el de resolución.",
+              "c": "Alterada: tres meses es el plazo correcto; el efecto no es estimatorio.",
+              "d": "Correcta: plazo de tres meses y desestimación por transcurso."
+            },
+            "sourceScope": "título I, capítulo III, reclamaciones; solo apartado 4, con contexto de plazos del 24.2 y 20.1"
+          },
+          "kb-gobierno-abierto-iv": {
+            "canonicalId": "Fuentes.GobiernoAbierto.IVPlan",
+            "anchor": "ref-kb-gobierno-abierto-iv",
+            "sources": [
+              {
+                "url": "https://transparencia.gob.es/content/dam/transparencia_home/gobierno-abierto/participacion/cdp/170123IVPLANDEGOBIERNOABIERTO_ACTUALIZACION.pdf#page=48",
+                "scope": "Portal de Transparencia, versión 1/1/2023; tres títulos de la relación de compromisos, p. 48 (numeración impresa)",
+                "originalPath": "semantic/sources/iv-plan-gobierno-abierto/compromisos-1-4-6/1-original.md",
+                "sha256": "d1eb6b78ec2c551ba4bcfbd2caba2b70142448595e4a51597a5b30d4a1040dc3"
+              },
+              {
+                "url": "https://transparencia.gob.es/content/dam/transparencia_home/gobierno-abierto/participacion/cdp/170123IVPLANDEGOBIERNOABIERTO_ACTUALIZACION.pdf#page=260",
+                "scope": "Iniciativa 10.52, Melilla; rótulo original, no un compromiso nacional independiente",
+                "originalPath": "semantic/sources/iv-plan-gobierno-abierto/iniciativa-10-52/1-original.md",
+                "sha256": "21fa537d9d53fd4804a065eca342623471843da187996419b27ea002d3f54ea9"
+              }
+            ],
+            "catalogKey": "kb-gobierno-abierto-iv",
+            "historicalFrequency": 1,
+            "program2026": "historical-only; IV Plan succeeded by V (2025–2029); title not explicit in I.4",
+            "distinction": {
+              "a": "Alternativa oficial (pregunta negativa): no es un título de compromiso; existe una iniciativa relacionada, la 10.52, de Melilla.",
+              "b": "Distractor real: es el compromiso 6; por eso no responde al NO.",
+              "c": "Distractor real: es el compromiso 4; por eso no responde al NO.",
+              "d": "Distractor real: es el compromiso 1; por eso no responde al NO."
+            },
+            "sourceScope": "plan de acción, no norma; relación de diez compromisos y diferencia con las iniciativas"
+          },
+          "kb-ley53-1984-art18": {
+            "canonicalId": "Fuentes.BOE.L53de1984",
+            "anchor": "ref-kb-ley53-1984-art18",
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#adieciocho",
+                "scope": "BOE-A-1985-151, art. 18 (fragmento decisivo)",
+                "originalPath": "semantic/sources/ley-53-1984/articulo-018-fragmento/1-original.md",
+                "sha256": "f96cca64aa8f87ed02446af87827489b0c501947536cb767c5c82a23928abd3d"
+              }
+            ],
+            "catalogKey": "kb-ley53-1984-art18",
+            "historicalFrequency": 1,
+            "program2026": "I.4",
+            "distinction": {
+              "a": "Alterada: Registro Central de Personal es una denominación real, pero el artículo no impone exclusivamente ese registro.",
+              "b": "Alterada: no atribuye la inscripción a la Oficina de Conflicto de Intereses.",
+              "c": "Alterada: no dispone la inscripción en la Unidad de Personal ministerial u orgánica.",
+              "d": "Correcta: Registros de Personal correspondientes, según el art. 18."
+            },
+            "sourceScope": "capítulo V, disposiciones comunes; regla de inscripción del artículo 18, no artículo íntegro"
+          },
+          "kb-ley39-2006-art30": {
+            "canonicalId": "Fuentes.BOE.L39de2006",
+            "anchor": "ref-kb-ley39-2006-art30",
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990&p=20261003&tn=1#a30",
+                "scope": "BOE-A-2006-21990, art. 30, consolidación 03/10/2026",
+                "originalPath": "semantic/sources/ley-39-2006/articulo-030-fragmento/1-original.md",
+                "sha256": "00718dad3dbb2f230f651e6f1c85b2268c7b54f21591e8cb1be2b93d8a4c6322"
+              },
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990&p=20251022#a30",
+                "scope": "Redacción consolidada anterior a la modificación de 2026; fragmento de art. 30.1",
+                "originalPath": "semantic/sources/ley-39-2006/articulo-030-historico-20251022/1-original.md",
+                "sha256": "38a32b23d7e9cc295c9efbba7372d0eb4f214bea7a3613cf35b0a549bc19338f"
+              }
+            ],
+            "catalogKey": "kb-ley39-2006-art30",
+            "historicalFrequency": 1,
+            "program2026": "I.5",
+            "distinction": {
+              "a": "Distractor real pero incompleto: puede instar la revisión la persona interesada.",
+              "b": "Distractor real pero incompleto: también sus representantes.",
+              "c": "Distractor real pero incompleto: también cabe revisión de oficio por la Administración competente.",
+              "d": "Correcta: las tres vías anteriores son verdaderas."
+            },
+            "sourceScope": "título I, capítulo IV; fragmento sobre iniciadores de revisión y causas; redacción previa contrastada"
+          },
+          "kb-lo3-2007-art49": {
+            "canonicalId": "Fuentes.BOE.LO3de2007",
+            "anchor": "ref-kb-lo3-2007-art49",
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a49",
+                "scope": "BOE-A-2007-6115, art. 49 (fragmento decisivo)",
+                "originalPath": "semantic/sources/lo-3-2007/articulo-049-fragmento/1-original.md",
+                "sha256": "c9bcc089a4a575dc6da8d4105a131730718e0c26e5c82fae53c12a3556205244"
+              }
+            ],
+            "catalogKey": "kb-lo3-2007-art49",
+            "historicalFrequency": 1,
+            "program2026": "I.5",
+            "distinction": {
+              "a": "Alterada: pymes sí, pero el art. 49 establece fomento, no la denominación de acciones positivas del art. 11.",
+              "b": "Alterada: el umbral de 50 pertenece a obligación del art. 45.2, no a destinatarios preferentes del fomento voluntario.",
+              "c": "Correcta: el Gobierno fomenta especialmente la adopción voluntaria en pymes, con apoyo técnico.",
+              "d": "Alterada: mezcla acciones positivas del art. 11 con el ámbito del distintivo del art. 50.2; no es la regla del art. 49."
+            },
+            "sourceScope": "título IV, capítulo III; fragmento del artículo 49 y contexto de arts. 11, 45 y 50"
+          }
+        },
+        "route": "4 references active candidates, 1 historic only, 206 previous targets preserved. Existing question and alternative HTML and UIDs unchanged; exact-link count four per question.",
+        "execution": "Goal unavailable; Codex CLI authenticated but two starts failed read-only filesystem, no changes by Codex. Manually completed independent lot. No paid API.",
+        "verification": {
+          "focused": "All 206 prior strategic targets preserved; 5 new; all full exam option and heading literal HTML preserved; 20 links added; git diff --check clean.",
+          "navigation": "npm run navigation:check OK (371 documents)",
+          "semantic": "npm run semantic:check OK",
+          "build": "deferred to grouped stage; last validated candidate remains 2a4073359fd7cffba845bb6cf4de63150b3e7ec5; W18-L02 not yet compiled",
+          "ciPolicy": "[skip ci] on independent microtask checkpoint; run grouped build/CI at stage closure."
+        }
+      },
+      "remaining": [
+        "W18-L03 (2023 theory questions 11–15) onward",
+        "W13–17 ongoing per lot",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L03"
     }
   ],
   "remaining": [
-    "W18-L02 (2023 theory questions 6–10) onward",
-    "W13–17 reconcile per lot",
-    "W19–W60 including semantic global audit, novelty/prospective review and visual acceptance"
+    "W18-L03 (2023 theory questions 11–15) onward",
+    "W13–17 ongoing per lot",
+    "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L02",
+  "next": "W18-L03",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -706,8 +902,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L02",
-    "exactScope": "2023 teoría ordinaria, preguntas 6–10 (cinco grupos, veinte alternativas)",
+    "task": "W18-L03",
+    "exactScope": "2023 teoría ordinaria, preguntas 11–15 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

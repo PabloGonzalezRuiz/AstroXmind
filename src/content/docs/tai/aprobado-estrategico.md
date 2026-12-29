@@ -222,6 +222,12 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
 - [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
 
+## Contexto histórico excluido de la prioridad vigente
+
+Se conserva para responder los exámenes de su fecha; no añade peso al recorrido activo.
+
+- [IV Plan de Gobierno Abierto (histórico) · ✅ 2023 P7 · histórico, no priorizar](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -239,3 +245,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [CE art. 20: libertades de expresión y creación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020)
 - [CE art. 19: residencia y circulación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019)
 - [Ley 50/1997, art. 18.1: secretario del Consejo de Ministros · ✅ 2023](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18)
+- [Ley 19/2013 — Transparencia · ✅ 2023 P6](doc:Fuentes.BOE.L19de2013#ref-kb-transparencia-art24)
+- [Ley 53/1984 — Incompatibilidades · ✅ 2023 P8](doc:Fuentes.BOE.L53de1984#ref-kb-ley53-1984-art18)
+- [Ley 39/2006 — Autonomía y dependencia · ✅ 2023 P9](doc:Fuentes.BOE.L39de2006#ref-kb-ley39-2006-art30)
+- [LO 3/2007 — Igualdad efectiva · ✅ 2023 P10](doc:Fuentes.BOE.LO3de2007#ref-kb-lo3-2007-art49)
