@@ -196,19 +196,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Adaptador (Adapter)</p>
 
-[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6). Adapter (estructural) adapta la interfaz de la librería existente a la interfaz esperada por el cliente, permitiendo reutilización sin modificar la librería compilada.
 
 <p><strong>B) Distractor.</strong> Singleton</p>
 
-[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-pattern-singleton). Singleton (creacional) restringe la instanciación y proporciona acceso a una instancia única; no adapta interfaces incompatibles.
 
 <p><strong>C) Distractor.</strong> Chain of responsibility (Cadena de responsabilidad)</p>
 
-[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-pattern-chain). Chain of Responsibility (comportamiento) pasa una petición entre manejadores para que uno o varios puedan tratarla; no resuelve específicamente incompatibilidad de interfaz.
 
 <p><strong>D) Distractor.</strong> Iterador (Iterator)</p>
 
-[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-pattern-iterator). Iterator (comportamiento) permite recorrer los elementos de una colección sin exponer su representación interna; no adapta la API de la librería.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -220,19 +220,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> 2.5</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si7). CPS A: UML 2.5 es la familia más reciente entre las ofrecidas; estrictamente, 2.5.1 (diciembre de 2017) ya era la revisión formal vigente en el examen y sigue siendo la publicada por OMG.
 
 <p><strong>B) Distractor.</strong> 2.4.1</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si7). UML 2.4.1 (julio de 2011) es una revisión real anterior a 2.5/2.5.1.
 
 <p><strong>C) Distractor.</strong> 2.4</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si7). UML 2.4 (marzo de 2011) es una versión real anterior a 2.4.1 y 2.5.
 
 <p><strong>D) Distractor.</strong> 3.0</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si7). No consta UML 3.0 como versión formal publicada en el catálogo OMG; distractor no acreditado.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -244,20 +244,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Describe la estructura del sistema mostrando las clases del sistema, sus atributos y relaciones entre ellas.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-kb-uml-class). Definición de diagrama de clases (estructura estática: clases, atributos, operaciones, relaciones), no componentes.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Describe cómo un sistema de software se divide en componentes y muestra las dependencias entre ellos.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si8). Un diagrama de componentes modela la estructura modular del software, interfaces y relaciones de dependencia entre componentes.
 
 <p><strong>C) Distractor.</strong> Sirve para modelar el hardware utilizado en las implementaciones del sistema, los componentes implementados en el<br />
 hardware y las asociaciones entre componentes en un momento específico.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-kb-uml-deployment). Corresponde al diagrama de despliegue (nodos de ejecución y artefactos desplegados); en UML 2 se despliegan artefactos que pueden manifestar componentes.
 
 <p><strong>D) Distractor.</strong> Muestra una vista completa o parcial de la estructura de un sistema modelado en un momento específico.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-kb-uml-object). Corresponde al diagrama de objetos (instantánea de instancias y enlaces), no al diagrama de componentes; la descripción es genérica si se omite la noción de instancias.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -269,19 +269,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> .NET MAUI</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui). CPS A: .NET MAUI es un framework para aplicaciones nativas móviles y de escritorio con C# y XAML.
 
 <p><strong>B) Distractor.</strong> Blazor Hybrid</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-blazor-hybrid). Blazor Hybrid sí permite escritorio con contenedor nativo .NET (MAUI, WPF o Windows Forms), pero usa tecnologías web/Razor renderizadas en WebView para la UI. Distinción UI nativa frente a híbrida; si se interpreta nativa como contenedor, B es defendible.
 
 <p><strong>C) Distractor.</strong> JavaFX</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-javafx). JavaFX es un framework de interfaz para aplicaciones Java, no .NET.
 
 <p><strong>D) Distractor.</strong> WebView</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-webview). WebView es un control que embebe contenido web dentro de una aplicación; no es por sí solo un framework de aplicaciones de escritorio .NET.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -294,19 +294,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Orden Ministerial 1112/2018, de 7 de septiembre.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018). Rango normativo alterado: la norma del 7 de septiembre de 2018 identificada en BOE-A-2018-12699 es un Real Decreto, no una Orden Ministerial.
 
 <p><strong>B) Distractor.</strong> Ley Orgánica 1112/2018, de 7 de septiembre.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018). Rango alterado: no es Ley Orgánica. No crear una norma ficticia.
 
 <p><strong>C) Distractor.</strong> Ley 1112/2018, de 7 de septiembre.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018). Rango alterado: no es Ley ordinaria.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Real Decreto 1112/2018, de 7 de septiembre.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018). Real Decreto 1112/2018, de 7 de septiembre; su artículo 1 establece el objeto de garantizar requisitos de accesibilidad para webs y aplicaciones móviles del sector público y otros sujetos del artículo 2.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

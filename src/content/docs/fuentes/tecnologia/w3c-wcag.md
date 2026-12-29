@@ -32,7 +32,8 @@ Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
 <h2 id="ref-rd1112-2023-si10">Accesibilidad del sector público: normativa española</h2>
 
-✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público. No es una orden ministerial, ley ordinaria ni ley orgánica. [Texto consolidado BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699).
+✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre. La fuente normativa canónica se ha recuperado en [RD 1112/2018, capítulo I, art. 1](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018), con su rango, objeto y texto de referencia BOE; este apartado permanece como entrada contextual desde WCAG. [Volver a la pregunta 10](doc:TAI.Examen.Y2023.S3#ref-q-2fd757ad2cfc54323111b7951aad909e01c03439ed458df6e516e795c9b194d7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p57">Principios POUR</h2>
 

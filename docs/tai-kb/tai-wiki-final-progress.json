@@ -6929,16 +6929,476 @@
       ],
       "next": "W20-L02",
       "commit": "4a3522bf6fefc27db5ba88d1beb81620bf4247f8"
+    },
+    {
+      "task": "W20-L02",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "890e327c8746a62b6ecbdc44ea6c3306d19e4047",
+      "commitMessage": "tai(wiki-final): W20-L02 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/android-architecture/webview-control/1-original.md",
+        "semantic/sources/ibm-uml/class-diagram/1-original.md",
+        "semantic/sources/ibm-uml/component-diagram/1-original.md",
+        "semantic/sources/ibm-uml/deployment-diagram/1-original.md",
+        "semantic/sources/ibm-uml/object-diagram/1-original.md",
+        "semantic/sources/microsoft-dotnet/blazor-hybrid/1-original.md",
+        "semantic/sources/microsoft-dotnet/blazor-hybrid-2022/1-original.md",
+        "semantic/sources/microsoft-dotnet/webview-control/1-original.md",
+        "semantic/sources/omg-uml/component-definition/1-original.md",
+        "semantic/sources/omg-uml/formal-version-24/1-original.md",
+        "semantic/sources/omg-uml/formal-version-25/1-original.md",
+        "semantic/sources/omg-uml/formal-version-251/1-original.md",
+        "semantic/sources/omg-uml/instance-snapshot/1-original.md",
+        "semantic/sources/openjfx/client-platform/1-original.md",
+        "semantic/sources/rd-1112-2018/art1-objeto/1-original.md",
+        "semantic/sources/software-oo-design/gof-adapter/1-original.md",
+        "semantic/sources/software-oo-design/gof-chain/1-original.md",
+        "semantic/sources/software-oo-design/gof-companion-index/1-original.md",
+        "semantic/sources/software-oo-design/gof-iterator/1-original.md",
+        "semantic/sources/software-oo-design/gof-singleton/1-original.md",
+        "src/content/docs/fuentes/legislacion/rd-1112-2018.mdx",
+        "src/content/docs/fuentes/tecnologia/microsoft-dotnet.md",
+        "src/content/docs/fuentes/tecnologia/omg-uml.md",
+        "src/content/docs/fuentes/tecnologia/software-oo-design.md",
+        "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 10,
+        "activeOrContextReferencesAdded": 10,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 4,
+        "canonicalDocumentsAdded": 1,
+        "priorDistinctRouteTargets": 450,
+        "newDistinctRouteTargets": 460,
+        "qualificationCases": 2
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto i:0:6",
+          "Libre-2023-2023Libre1:supuesto i:0:7",
+          "Libre-2023-2023Libre1:supuesto i:0:8",
+          "Libre-2023-2023Libre1:supuesto i:0:9",
+          "Libre-2023-2023Libre1:supuesto i:0:10"
+        ],
+        "letters": [
+          "a",
+          "a",
+          "b",
+          "a",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; right column Supuesto I 6–10, A A B A D."
+        },
+        "questionnaire": "Prior W20-L01 visual evidence of page 9 of original questionnaire mirror includes Q6–10; existing literal bank and UIDs unchanged. No need to fetch PDF again.",
+        "priorEvidence": "W20-L01 retained. Reused four canonical documents, W18 MAUI original receipt; one partial canonical legislative MDX added using existing TreeTable. All prior source anchors retained; old WCAG RD anchor contextual return.",
+        "catalogRelevantKeysPresent": [
+          "kb-blazor-hybrid",
+          "kb-dotnet-maui",
+          "kb-javafx",
+          "kb-pattern-adapter",
+          "kb-pattern-chain",
+          "kb-pattern-iterator",
+          "kb-pattern-singleton",
+          "kb-rd1112-2018",
+          "kb-uml",
+          "kb-uml-class",
+          "kb-uml-component",
+          "kb-uml-deployment",
+          "kb-uml-object",
+          "kb-webview"
+        ],
+        "catalogFrequency": {
+          "kb-blazor-hybrid": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dotnet-maui": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-javafx": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-pattern-adapter": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-pattern-chain": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-pattern-iterator": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-pattern-singleton": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-rd1112-2018": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml": {
+            "directOrdinary": 4,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-class": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-component": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-deployment": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-object": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-webview": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; original catalog and relations immutable.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, III.4/5/7/8; exact accessibility scope III.8 verified.",
+        "semanticDestinations": {
+          "SI6": {
+            "key": "kb-pattern-adapter",
+            "canonicalDestination": "Fuentes.Software.OODesign#ref-pattern-2023-si6",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Software.OODesign#ref-pattern-2023-si6",
+              "b": "Fuentes.Software.OODesign#ref-kb-pattern-singleton",
+              "c": "Fuentes.Software.OODesign#ref-kb-pattern-chain",
+              "d": "Fuentes.Software.OODesign#ref-kb-pattern-iterator"
+            },
+            "sources": [
+              {
+                "url": "https://www.oreilly.com/library/view/design-patterns-elements/0201633612/ch04.html",
+                "scope": "Original GoF ch.4 publisher preview, structural Adapter.",
+                "originalPath": "semantic/sources/software-oo-design/gof-adapter/1-original.md",
+                "sha256": "f50694515ebf7abb8264aa31395b3dbcd854899c1d7f5c61982234350409625c"
+              },
+              {
+                "url": "https://www.oreilly.com/library/view/design-patterns-elements/0201633612/front.html",
+                "scope": "Original GoF front matter search excerpt, p.127.",
+                "originalPath": "semantic/sources/software-oo-design/gof-singleton/1-original.md",
+                "sha256": "4a9ad9a98c76d06c27b2daff0c2c2a69e2b32cf0fb8ec4b0b451da0d65408d5c"
+              },
+              {
+                "url": "https://www.oreilly.com/library/view/spring-5-design/9781788299459/08ca6a35-e102-41bb-8fff-f600d2e61111.xhtml",
+                "scope": "Quoted GoF intent in Spring 5 Design Patterns publisher excerpt; behavioral chain.",
+                "originalPath": "semantic/sources/software-oo-design/gof-chain/1-original.md",
+                "sha256": "dd1b3bd37a88426934f3316c4938634f52e348ac1b3cef0c38d8ff7d94e43396"
+              },
+              {
+                "url": "https://www.oreilly.com/library/view/spring-5-design/9781788299459/1f899b35-c18c-4007-8308-cd3c8dfc49f8.xhtml",
+                "scope": "Quoted GoF intent in Spring 5 Design Patterns publisher excerpt; behavioral iterator.",
+                "originalPath": "semantic/sources/software-oo-design/gof-iterator/1-original.md",
+                "sha256": "2d11d2d025f21577521703470e83c63ec3e7d01b60a4b95d0fdde6ed40b77752"
+              },
+              {
+                "url": "https://www.informit.com/store/design-patterns-smalltalk-companion-9780201184624",
+                "scope": "Publisher companion index locates GoF original pattern entries; categories creational, structural, behavioral.",
+                "originalPath": "semantic/sources/software-oo-design/gof-companion-index/1-original.md",
+                "sha256": "88216422e287d7fd1a303adcf727e61fc14d8d3eb4841b8eeeac776acd265b0a"
+              }
+            ],
+            "distinction": {
+              "a": "Adapter (estructural) adapta la interfaz de la librería existente a la interfaz esperada por el cliente, permitiendo reutilización sin modificar la librería compilada.",
+              "b": "Singleton (creacional) restringe la instanciación y proporciona acceso a una instancia única; no adapta interfaces incompatibles.",
+              "c": "Chain of Responsibility (comportamiento) pasa una petición entre manejadores para que uno o varios puedan tratarla; no resuelve específicamente incompatibilidad de interfaz.",
+              "d": "Iterator (comportamiento) permite recorrer los elementos de una colección sin exponer su representación interna; no adapta la API de la librería."
+            },
+            "program2026": "III.4, patterns, GoF original catalog and editorial reproductions of original intents. Adapter appropriate if required interface differs."
+          },
+          "SI7": {
+            "key": "kb-uml",
+            "canonicalDestination": "Fuentes.OMG.UML#ref-uml-2023-si7",
+            "exactOptionDestinations": {
+              "a": "Fuentes.OMG.UML#ref-uml-2023-si7",
+              "b": "Fuentes.OMG.UML#ref-uml-2023-si7",
+              "c": "Fuentes.OMG.UML#ref-uml-2023-si7",
+              "d": "Fuentes.OMG.UML#ref-uml-2023-si7"
+            },
+            "sources": [
+              {
+                "url": "https://www.omg.org/spec/UML/",
+                "scope": "OMG current formal catalog, no 3.0 listed.",
+                "originalPath": "semantic/sources/omg-uml/formal-version-251/1-original.md",
+                "sha256": "d72ebcd2036d408f321ce775fd202afcf4c360682f6629b56d97dbcef33f1e61"
+              },
+              {
+                "url": "https://www.omg.org/spec/UML/2.5",
+                "scope": "OMG official historical version page.",
+                "originalPath": "semantic/sources/omg-uml/formal-version-25/1-original.md",
+                "sha256": "c00a8782ce7ad707115eca1935b317bd764c166728724dd7225dff9ec7e266f9"
+              },
+              {
+                "url": "https://www.omg.org/spec/UML/2.4",
+                "scope": "OMG official historical version page.",
+                "originalPath": "semantic/sources/omg-uml/formal-version-24/1-original.md",
+                "sha256": "706e1103d7fbf0d8297bbee391f8ccfe26813326b85451afa9b9248d9622b681"
+              }
+            ],
+            "distinction": {
+              "a": "CPS A: UML 2.5 es la familia más reciente entre las ofrecidas; estrictamente, 2.5.1 (diciembre de 2017) ya era la revisión formal vigente en el examen y sigue siendo la publicada por OMG.",
+              "b": "UML 2.4.1 (julio de 2011) es una revisión real anterior a 2.5/2.5.1.",
+              "c": "UML 2.4 (marzo de 2011) es una versión real anterior a 2.4.1 y 2.5.",
+              "d": "No consta UML 3.0 como versión formal publicada en el catálogo OMG; distractor no acreditado."
+            },
+            "program2026": "III.4; historic answer preserved; exact revision 2.5.1 since 2017, no invented 3.0."
+          },
+          "SI8": {
+            "key": "kb-uml-component",
+            "canonicalDestination": "Fuentes.OMG.UML#ref-uml-2023-si8",
+            "exactOptionDestinations": {
+              "a": "Fuentes.OMG.UML#ref-kb-uml-class",
+              "b": "Fuentes.OMG.UML#ref-uml-2023-si8",
+              "c": "Fuentes.OMG.UML#ref-kb-uml-deployment",
+              "d": "Fuentes.OMG.UML#ref-kb-uml-object"
+            },
+            "sources": [
+              {
+                "url": "https://www.omg.org/spec/UML/2.4/Superstructure/PDF#page=166",
+                "scope": "OMG UML 2.4 Superstructure component definition; UML 2.5.1 official spec linked.",
+                "originalPath": "semantic/sources/omg-uml/component-definition/1-original.md",
+                "sha256": "8d70c3a1b5e30345182a845e4f9e980d8cbaf64ad9c2463543a567b35cf1282b"
+              },
+              {
+                "url": "https://www.omg.org/spec/UML/2.5.1/PDF#page=169",
+                "scope": "OMG UML 2.5.1 InstanceSpecification snapshot.",
+                "originalPath": "semantic/sources/omg-uml/instance-snapshot/1-original.md",
+                "sha256": "49fd0ba75f598179a3239ce6515dbf2b862bfc994b35658e2c11a307b9bea70e"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-component",
+                "scope": "IBM modeling documentation; exact semantic contrast.",
+                "originalPath": "semantic/sources/ibm-uml/component-diagram/1-original.md",
+                "sha256": "9a4eb806ead1e226acdac9f00ecc022715d09e45b59e4a96943b576c40435ce4"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-class",
+                "scope": "IBM class diagrams documentation.",
+                "originalPath": "semantic/sources/ibm-uml/class-diagram/1-original.md",
+                "sha256": "df8868e83ce2f1133c6f333c1fbb7329b29023d9fb8b82cbdd5341ec06e7c673"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-creating-deployment",
+                "scope": "IBM deployment diagrams documentation.",
+                "originalPath": "semantic/sources/ibm-uml/deployment-diagram/1-original.md",
+                "sha256": "95da6d0280141f4bf6537124283201c3010b18afc27769e4b517a11e3c6711c7"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/dma?topic=diagrams-object",
+                "scope": "IBM object diagrams documentation.",
+                "originalPath": "semantic/sources/ibm-uml/object-diagram/1-original.md",
+                "sha256": "c44879e0cf61929817ed8b7bc40205af59ae927a036826d5a70f806e2a7d2318"
+              }
+            ],
+            "distinction": {
+              "a": "Definición de diagrama de clases (estructura estática: clases, atributos, operaciones, relaciones), no componentes.",
+              "b": "Un diagrama de componentes modela la estructura modular del software, interfaces y relaciones de dependencia entre componentes.",
+              "c": "Corresponde al diagrama de despliegue (nodos de ejecución y artefactos desplegados); en UML 2 se despliegan artefactos que pueden manifestar componentes.",
+              "d": "Corresponde al diagrama de objetos (instantánea de instancias y enlaces), no al diagrama de componentes; la descripción es genérica si se omite la noción de instancias."
+            },
+            "program2026": "III.4; preserve exact candidate Component anchor; new specific structural diagram anchors."
+          },
+          "SI9": {
+            "key": "kb-dotnet-maui",
+            "canonicalDestination": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui",
+              "b": "Fuentes.Microsoft.DotNet#ref-kb-blazor-hybrid",
+              "c": "Fuentes.Microsoft.DotNet#ref-kb-javafx",
+              "d": "Fuentes.Microsoft.DotNet#ref-kb-webview"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui",
+                "scope": "W18 P48 original Microsoft definition retained.",
+                "originalPath": "semantic/sources/microsoft-dotnet/maui/1-original.md",
+                "sha256": "638bc9977fd6a237ab50ff1ee15c4e35e26b985de56cccd92a1237bb95a5709f",
+                "reused": true
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/hybrid/",
+                "scope": "Microsoft documentation on Razor components running in native process and web UI rendered by WebView.",
+                "originalPath": "semantic/sources/microsoft-dotnet/blazor-hybrid/1-original.md",
+                "sha256": "b73a567336102e5de1e0aa0ee7b6b4d34b2d675f2761ac768f1eadd09ef2cbb7"
+              },
+              {
+                "url": "https://devblogs.microsoft.com/dotnet/introducing-dotnet-maui-one-codebase-many-platforms/",
+                "scope": "Original Microsoft .NET MAUI release article 2022, confirms desktop support before the 2023 exam.",
+                "originalPath": "semantic/sources/microsoft-dotnet/blazor-hybrid-2022/1-original.md",
+                "sha256": "a0182809d18102517674af9b1c8096caa1457b792ccbd4f57c1bd41c37782c7a"
+              },
+              {
+                "url": "https://openjfx.io/",
+                "scope": "OpenJFX official product documentation.",
+                "originalPath": "semantic/sources/openjfx/client-platform/1-original.md",
+                "sha256": "2e0278a7d6391599cd895a3412d144806d50af64f3a923ee78cad022eb0f5da6"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/webview",
+                "scope": "Microsoft WebView control documentation.",
+                "originalPath": "semantic/sources/microsoft-dotnet/webview-control/1-original.md",
+                "sha256": "78bc0eff35a93dbf599d83db71e3ffd6191278c60e0acad70307af736a2ace97"
+              },
+              {
+                "url": "https://developer.android.com/reference/android/webkit/WebView",
+                "scope": "Android SDK WebView definition, reused later SI16.",
+                "originalPath": "semantic/sources/android-architecture/webview-control/1-original.md",
+                "sha256": "9fa9bdf1554dea7f680393a725c4e653d425acde02eed29deba3adb4ca358acf"
+              }
+            ],
+            "distinction": {
+              "a": "CPS A: .NET MAUI es un framework para aplicaciones nativas móviles y de escritorio con C# y XAML.",
+              "b": "Blazor Hybrid sí permite escritorio con contenedor nativo .NET (MAUI, WPF o Windows Forms), pero usa tecnologías web/Razor renderizadas en WebView para la UI. Distinción UI nativa frente a híbrida; si se interpreta nativa como contenedor, B es defendible.",
+              "c": "JavaFX es un framework de interfaz para aplicaciones Java, no .NET.",
+              "d": "WebView es un control que embebe contenido web dentro de una aplicación; no es por sí solo un framework de aplicaciones de escritorio .NET."
+            },
+            "program2026": "III.5/III.7. Reuse W18 P48 MAUI; explicit B ambiguity, Microsoft 2022 confirms native container and desktop support; review at W24/W56."
+          },
+          "SI10": {
+            "key": "kb-rd1112-2018",
+            "canonicalDestination": "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018",
+            "exactOptionDestinations": {
+              "a": "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018",
+              "b": "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018",
+              "c": "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018",
+              "d": "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018"
+            },
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699#ar",
+                "scope": "BOE-A-2018-12699, capítulo I, art.1.1 excerpt; consolidated text and rank/date checked.",
+                "originalPath": "semantic/sources/rd-1112-2018/art1-objeto/1-original.md",
+                "sha256": "f4ebe39b50ea1091c501816badfa0575dbff1725f37c828ad7e2cc9cee6176c3"
+              }
+            ],
+            "distinction": {
+              "a": "Rango normativo alterado: la norma del 7 de septiembre de 2018 identificada en BOE-A-2018-12699 es un Real Decreto, no una Orden Ministerial.",
+              "b": "Rango alterado: no es Ley Orgánica. No crear una norma ficticia.",
+              "c": "Rango alterado: no es Ley ordinaria.",
+              "d": "Real Decreto 1112/2018, de 7 de septiembre; su artículo 1 establece el objeto de garantizar requisitos de accesibilidad para webs y aplicaciones móviles del sector público y otros sujetos del artículo 2."
+            },
+            "preservedPriorAnchor": "Fuentes.W3C.WCAG#ref-rd1112-2023-si10",
+            "program2026": "III.8; new partial legal canonical skeleton (compact-legislative existing TreeTable), old WCAG anchor redirects contextually; no fictitious norms."
+          }
+        },
+        "route": "450 previously distinct targets preserved; 10 contextual targets added, 460 total. Existing IDs retained; one new canonical legal identity; Q7 and Q9 precise version/technical qualification.",
+        "execution": "Codex startup failed read-only state DB/filesystem, zero events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors and direct returns, prior route targets, source hashes and 20 links verified; unrelated question groups unchanged; navigation/semantic tests next; grouped build/render and acceptance pending. navigation:check valid 396 documents; semantic:check OK; git diff --check OK; all prior checkpoint data and remote bindings unchanged; navigation ledger only appended Fuentes.BOE.RD1112de2018. Full build/render and CI intentionally grouped at stage gate."
+      },
+      "remaining": [
+        "W20-L03: 2023 supuesto I ordinario 11–15; W20–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical."
+      ],
+      "next": "W20-L03"
     }
   ],
   "remaining": [
-    "W20-L02: 2023 supuesto I ordinario 6–10; W20–W60",
+    "W20-L03: 2023 supuesto I ordinario 11–15; W20–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
-    "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending"
+    "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+    "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical."
   ],
-  "next": "W20-L02",
+  "next": "W20-L03",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -6980,8 +7440,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W20-L02",
-    "exactScope": "2023 supuesto I ordinario, preguntas 6–10 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19.",
+    "task": "W20-L03",
+    "exactScope": "2023 supuesto I ordinario, preguntas 11–15 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19/W20.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

@@ -46,8 +46,31 @@ A impone una solicitud por trámite; B invierte los extremos; D impone al menos 
 
 <h2 id="ref-uml-2023-si7">Versiones UML</h2>
 
-✅ 2023 supuesto I P7 A (2.5, mejor alternativa ofrecida). La revisión formal 2.5.1 se adoptó en diciembre de 2017; 2.4 y 2.4.1 son anteriores y 3.0 no figura como versión formal. [OMG](https://www.omg.org/spec/UML/).
+✅ 2023 supuesto I P7 A según CPS. **Matiz de versión:** 2.5 fue la alternativa más reciente ofrecida; la última revisión formal que muestra OMG es 2.5.1 (diciembre de 2017), ya publicada al celebrarse el examen. No memorizar que la última versión exacta sea 2.5.
+
+| Versión | Adopción OMG |
+| --- | --- |
+| [2.4](https://www.omg.org/spec/UML/2.4) | Marzo de 2011 |
+| 2.4.1 | Julio de 2011 |
+| [2.5](https://www.omg.org/spec/UML/2.5) | Mayo de 2015 |
+| 2.5.1 | Diciembre de 2017 |
+| 3.0 | No figura como versión formal publicada en el catálogo consultado. |
+
+[Catálogo oficial OMG](https://www.omg.org/spec/UML/). Reutiliza [contexto de UML e interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste). Programa III.4. [Volver a la pregunta 7](doc:TAI.Examen.Y2023.S3#ref-q-dd615d16aba35691d6f12ab9f07c514179f70b8b562995045de105fd6a67f53c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-uml-2023-si8">Diagramas estructurales</h2>
 
-✅ 2023 supuesto I P8 B. Componentes: módulos y dependencias; clases: clases, atributos y relaciones; despliegue: nodos y artefactos desplegados; objetos: instancias y enlaces en un momento dado. [UML 2.5.1](https://www.omg.org/spec/UML/2.5.1).
+✅ 2023 supuesto I P8 B. El diagrama de componentes describe cómo se divide el software en módulos/componentes sustituibles, sus interfaces ofrecidas/requeridas y las dependencias entre ellos. Ejemplo: componente de notificaciones depende del de gestión de solicitudes mediante una interfaz. [OMG UML 2.5.1](https://www.omg.org/spec/UML/) · [IBM, diagramas de componentes](https://www.ibm.com/docs/en/dma?topic=diagrams-component). Programa III.4. [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S3#ref-q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-uml-class">Diagrama de clases</h3>
+
+⚠ 2023 supuesto I P8 A. Estructura estática: clases, atributos, operaciones y relaciones (asociación, generalización, etc.). [IBM](https://www.ibm.com/docs/en/dma?topic=diagrams-class). Véase [multiplicidades y asociación](doc:Fuentes.OMG.UML#ref-uml-2023-si1). [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S3#ref-q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-uml-deployment">Diagrama de despliegue</h3>
+
+⚠ 2023 supuesto I P8 C. Organización física/lógica de ejecución: nodos/dispositivos, entornos de ejecución, caminos de comunicación y artefactos desplegados. Los artefactos pueden manifestar componentes; no confundir estructura modular con infraestructura de ejecución. [IBM](https://www.ibm.com/docs/en/dma?topic=diagrams-creating-deployment). [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S3#ref-q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-uml-object">Diagrama de objetos</h3>
+
+⚠ 2023 supuesto I P8 D. Instantánea de instancias de clasificadores y de sus enlaces/valores en un momento determinado; una clase es el tipo, un objeto la instancia. [OMG InstanceSpecification](https://www.omg.org/spec/UML/2.5.1/PDF#page=169) · [IBM](https://www.ibm.com/docs/en/dma?topic=diagrams-object). [Volver a la pregunta 8](doc:TAI.Examen.Y2023.S3#ref-q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

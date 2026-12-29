@@ -608,6 +608,7 @@
     "Fuentes.RFC1034",
     "Fuentes.RFC1112",
     "Fuentes.RFC4193",
-    "Fuentes.CISA.Ransomware"
+    "Fuentes.CISA.Ransomware",
+    "Fuentes.BOE.RD1112de2018"
   ]
 }
