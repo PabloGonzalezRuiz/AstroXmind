@@ -50,3 +50,15 @@ Relación jerárquica todo–parte. La agregación compartida suele representars
 Caso particular de agregación con propiedad más fuerte. UML: rombo relleno en el todo; una parte-objeto pertenece como máximo a un compuesto a la vez y, mientras pertenezca a él, se destruye con él. Puede retirarse previamente si el modelo lo permite; UML no prescribe creación simultánea ni toda la semántica temporal. [OMG UML 2.5.1 §9.5.3](https://www.omg.org/spec/UML/2.5.1/PDF). No confundir con una simple asociación ni afirmar que composición y agregación sean mutuamente excluyentes en la taxonomía de MÉTRICA.
 
 [Volver a la pregunta 45](doc:TAI.Examen.Y2023.S1#ref-q-a1446dd5671443ba0e654c663dc3c2cc05937d8f8c9bb0a4085b0f769c5a9988) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Diagrama de flujo de datos
+
+<h3 id="ref-kb-dfd">DFD</h3>
+
+⚠ 2023 P46 C. Técnica para modelar procesos y cómo transforman y hacen circular los datos, con entidades externas, procesos, almacenes y flujos. Descompone sucesivamente procesos de lo general a lo detallado y mantiene consistencia entre niveles. No es un diagrama de interacción entre objetos de un escenario específico. [MÉTRICA v3, pp. 34–36](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=35). [Volver a la pregunta 46](doc:TAI.Examen.Y2023.S1#ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Prácticas
+
+<h3 id="ref-metrica-diagrama-representacion">Diagrama de representación</h3>
+
+⚠ 2023 P46 B. Es una práctica **real** de MÉTRICA v3 (p.131): representación gráfica libre de una situación concreta para la que no hay una técnica/práctica específica. Se describe lo representado y, si hace falta, la notación utilizada. Ejemplo del manual: mapa de navegación entre pantallas de una aplicación. No es el nombre de la técnica que desarrolla un escenario de caso de uso. [MÉTRICA v3, p.131](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=132). [Volver a la pregunta 46](doc:TAI.Examen.Y2023.S1#ref-q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

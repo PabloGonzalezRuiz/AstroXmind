@@ -1244,25 +1244,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Diagrama de Interacción.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-kb-uml-contraste). Correcta CPS: definición de interacción de MÉTRICA v3 p.47; objetos y mensajes de un escenario.
 
 <p><strong>B) Distractor.</strong> Diagrama de representación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-metrica-diagrama-representacion). Distractor REAL: MÉTRICA v3 p.131 llama así a una práctica de representación gráfica libre; no es interacción. No inventar ni descartar el concepto.
 
 <p><strong>C) Distractor.</strong> Diagrama de flujo de datos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-dfd). Real: DFD representa flujos, almacenes y procesos de transformación de datos, no mensajes entre objetos de un escenario.
 
 <p><strong>D) Distractor.</strong> Diagrama de casos de uso.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-kb-uml-use-case). Real: casos de uso representan actores, funcionalidades y relaciones; interacción desarrolla un escenario concreto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1274,19 +1268,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Log4J</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-log4j). Real y de ASF: Log4j, registro de eventos Java.
 
 <p><strong>B) Distractor.</strong> httpclient</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-httpclient). Real y de ASF: Apache HttpComponents Client/HttpClient, cliente HTTP Java, existencia anterior al examen confirmada por 4.5.14.
 
 <p><strong>C) Distractor.</strong> commons-io</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io). Real y de ASF: Commons IO, utilidades de entrada/salida.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Mockete</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries). Correcta CPS por ser la no acreditada en ASF: «Mockete» no localizado en catálogo oficial ni búsqueda específica. No se crea conocimiento ficticio ni se declara inexistencia universal.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1298,23 +1292,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> .NET es un marco multiplataforma gratuito de Google para compilar aplicaciones y servicios en la nube.</p>
 
-⚠ Destino candidato · contraste pendiente: [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime). Alterada: .NET es gratuito, multiplataforma y abierto, pero pertenece al ecosistema de Microsoft, no Google.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> .NET es un proyecto de código abierto.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime). Correcta CPS: .NET moderno es código abierto y multiplataforma.
 
 <p><strong>C) Distractor.</strong> .NET sirve exclusivamente para desarrollar aplicaciones móviles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui). Alterada: móvil es un caso, MAUI cubre móvil/escritorio; .NET también web, nube, desktop, IoT y otros.
 
 <p><strong>D) Distractor.</strong> .NET admite un amplio rango de lenguajes de programación, a excepción de C#</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime). Alterada: C# es lenguaje principal de .NET, no una excepción.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1326,19 +1316,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Es una estructura de datos de .NET que solo contiene propiedades o campos públicos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco). Conforme al glosario estricto: estructura simple de propiedades/campos públicos; otros usos POCO más amplios existen.
 
 <p><strong>B) Distractor.</strong> Es el acrónimo de Plain Old CLR Object.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco). Real: Plain Old CLR Object según terminología Microsoft.
 
 <p><strong>C) Distractor.</strong> No hereda de otra clase o implementa una interfaz.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco). Conforme a la definición de POCO puro del glosario, con Object implícito; no universalizar a todas las entidades EF.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Podrá contener miembros como: métodos. eventos y delegados.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco). Correcta CPS por ser INCORRECTA según glosario estricto: no añade métodos/eventos/delegados; EF/DDD admite POCO de dominio con métodos. No es prohibición universal de C#.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1352,19 +1342,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Alternativa histórica.</strong> REST es el acrónimo de Representational State Transfer.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Fielding.REST#ref-kb-rest-stateless). Real: expansión de REST, estilo arquitectónico Representational State Transfer.
 
 <p><strong>B) Alternativa histórica.</strong> Los objetos en REST siempre se manipulan a partir de la URI.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Fielding.REST#ref-kb-rest-uri). Imprecisa: identificar recurso mediante URI es distinto de manipularlo mediante representaciones; REST habla de recursos, no objetos OO necesariamente.
 
 <p><strong>C) Alternativa histórica.</strong> URI son las siglas de Unique Resource Identifier.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3986#ref-kb-uri). Alterada: RFC 3986 desarrolla Uniform Resource Identifier, no Unique. No se asigna acierto oficial porque está anulada.
 
 <p><strong>D) Alternativa histórica.</strong> Utiliza un protocolo cliente/servidor sin estado.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Fielding.REST#ref-kb-rest-stateless). Real en cuanto a restricción stateless cliente-servidor; imprecisa al llamar protocolo al estilo REST, que puede aplicarse sobre HTTP. No se presume razón de anulación.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

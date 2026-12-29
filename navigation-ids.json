@@ -601,6 +601,9 @@
     "Fuentes.CPP.Language",
     "Fuentes.Oracle.JVMS",
     "Fuentes.Oracle.JDBC",
-    "Fuentes.Software.OODesign"
+    "Fuentes.Software.OODesign",
+    "Fuentes.Apache.JavaLibraries",
+    "Fuentes.Fielding.REST",
+    "Fuentes.RFC3986"
   ]
 }

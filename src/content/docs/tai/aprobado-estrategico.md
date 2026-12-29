@@ -217,8 +217,8 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 
 - [Autenticación multifactor (MFA)](doc:Fuentes.NIST.SP80063B#ref-kb-mfa-contraste)
 - [ENS: dimensiones de seguridad](doc:Fuentes.BOE.RD311de2022#ref-kb-security-dimensions)
-- [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime)
-- [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
+- [.NET y CLR · ✅ 2023 P48](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime)
+- [UML y diagramas de interacción · ✅ 2023 P46](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
 - [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
 - [WCAG: criterios y versiones](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
 
@@ -247,6 +247,10 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [MÉTRICA v3: asociación · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-association)
 - [MÉTRICA v3: agregación · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-aggregation)
 - [MÉTRICA v3: composición · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition)
+
+- [REST: estilo y stateless · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.Fielding.REST#ref-kb-rest-stateless)
+- [REST: identificadores y representaciones · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.Fielding.REST#ref-kb-rest-uri)
+- [RFC 3986: URI · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.RFC3986#ref-kb-uri)
 
 ## Ampliación histórica contrastada
 
@@ -314,3 +318,12 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [GRASP: asignación de responsabilidades · ✅ 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-grasp)
 - [Método Booch · distractor 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-booch)
 - [Fan-in y fan-out · distractor 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-fanin-fanout)
+- [MÉTRICA v3: diagrama de representación · distractor real 2023 P46](doc:Fuentes.METRICA.V3.Tecnicas#ref-metrica-diagrama-representacion)
+- [MÉTRICA v3: DFD · distractor 2023 P46](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-dfd)
+- [UML: diagrama de casos de uso · distractor 2023 P46](doc:Fuentes.OMG.UML#ref-kb-uml-use-case)
+- [Bibliotecas Java de Apache · ✅ 2023 P47 (negativa)](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries)
+- [Apache Log4j · distractor 2023 P47](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-log4j)
+- [Apache HttpClient · distractor 2023 P47](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-httpclient)
+- [Apache Commons IO · distractor 2023 P47](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io)
+- [.NET MAUI · distractor 2023 P48](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui)
+- [.NET POCO puro y entidades EF · ✅ 2023 P49 (negativa, matiz)](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco)

@@ -3026,14 +3026,420 @@
       ],
       "next": "W18-L10",
       "commit": "37e19e12e674d033c779f22eae8a1a5dfe284aa0"
+    },
+    {
+      "task": "W18-L10",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "5a0e21f8dc4a0cdcad2d56594a4de58c4ffa05c1",
+      "commitMessage": "tai(wiki-final): W18-L10 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/apache-java-libraries/asf-release-catalog/1-original.md",
+        "semantic/sources/apache-java-libraries/commons-io/1-original.md",
+        "semantic/sources/apache-java-libraries/httpclient/1-original.md",
+        "semantic/sources/apache-java-libraries/log4j/1-original.md",
+        "semantic/sources/fielding-rest/architectural-style/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/data-flow-diagram/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/interaction/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/representation-diagram/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/use-case-diagram/1-original.md",
+        "semantic/sources/microsoft-dotnet/maui/1-original.md",
+        "semantic/sources/microsoft-dotnet/platform/1-original.md",
+        "semantic/sources/microsoft-dotnet/poco-domain/1-original.md",
+        "semantic/sources/microsoft-dotnet/poco-glossary/1-original.md",
+        "semantic/sources/microsoft-dotnet/poco-terminology/1-original.md",
+        "semantic/sources/microsoft-dotnet/runtime-intro/1-original.md",
+        "semantic/sources/rfc-3986/uri-definition/1-original.md",
+        "src/content/docs/fuentes/tecnologia/apache-java-libraries.md",
+        "src/content/docs/fuentes/tecnologia/fielding-rest.md",
+        "src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-dotnet.md",
+        "src/content/docs/fuentes/tecnologia/omg-uml.md",
+        "src/content/docs/fuentes/tecnologia/rfc-3986.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "annulledAlternatives": 4,
+        "referencesAdded": 12,
+        "activeOrContextReferencesAdded": 9,
+        "historicalOrPendingReferencesAdded": 3,
+        "canonicalDocumentsReused": 3,
+        "canonicalDocumentsAdded": 3
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:46",
+          "Libre-2023-2023Libre1:primera parte:0:47",
+          "Libre-2023-2023Libre1:primera parte:0:48",
+          "Libre-2023-2023Libre1:primera parte:0:49",
+          "Libre-2023-2023Libre1:primera parte:0:50"
+        ],
+        "letters": [
+          "a",
+          "d",
+          "b",
+          "d",
+          "ANULADA"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 46–50; P50 ANULADA"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; all 14 relevant historical keys reused, existing OMG UML, METRICA v3 and Microsoft .NET reused only filling gaps. Three new partial canonical sources Apache Java libraries, Fielding REST and RFC 3986. P46 B true official METRICA practice absent catalog option key; exact editorial anchor, no invented kb identity.",
+        "catalogRelevantKeysPresent": [
+          "kb-apache-commons-io",
+          "kb-apache-httpclient",
+          "kb-apache-java-libraries",
+          "kb-apache-log4j",
+          "kb-dfd",
+          "kb-dotnet-maui",
+          "kb-dotnet-poco",
+          "kb-dotnet-runtime",
+          "kb-rest-stateless",
+          "kb-rest-uri",
+          "kb-uml",
+          "kb-uml-interaction",
+          "kb-uml-use-case",
+          "kb-uri"
+        ],
+        "catalogFrequency": {
+          "kb-apache-commons-io": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-apache-httpclient": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-apache-java-libraries": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-apache-log4j": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dfd": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dotnet-maui": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dotnet-poco": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dotnet-runtime": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-rest-stateless": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-rest-uri": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-uml": {
+            "directOrdinary": 4,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-interaction": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-use-case": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uri": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          }
+        },
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, III.1, III.4, III.5, III.6. P50 annulled, no positive weight from it; concepts current. POCO strict glossary vs broad EF context; Apache negative bounded, not universal.",
+        "semanticDestinations": {
+          "kb-uml": {
+            "canonicalDestination": "Fuentes.OMG.UML#ref-kb-uml-contraste",
+            "exactOptionDestinations": {
+              "a": "Fuentes.OMG.UML#ref-kb-uml-contraste",
+              "b": "Fuentes.METRICA.V3.Tecnicas#ref-metrica-diagrama-representacion",
+              "c": "Fuentes.METRICA.V3.Tecnicas#ref-kb-dfd",
+              "d": "Fuentes.OMG.UML#ref-kb-uml-use-case"
+            },
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=48",
+                "scope": "MÉTRICA v3 Técnicas y Prácticas p.47, Diagrama de Interacción; exact short excerpt, objects/messages and scenario definition.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/interaction/1-original.md",
+                "sha256": "21dd51c01bea80df29ea6576f8e3a097a69993d17bdc429d18b98767323a1f02"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=132",
+                "scope": "MÉTRICA v3 Técnicas y Prácticas p.131, Diagrama de Representación, verified page image, free notation and specific situation.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/representation-diagram/1-original.md",
+                "sha256": "d94962732527cb4273f541360f0bcbafdef8fc78bec6eda1db2b8bda99b8d787"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=35",
+                "scope": "MÉTRICA v3 Técnicas y Prácticas pp.34–36, Diagrama de Flujo de Datos, process/external entity/storage/flow and decomposition.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/data-flow-diagram/1-original.md",
+                "sha256": "e488c0156faafd04c41ade92deadddc6e3ad9c1656c7d9fa75fef034b7316658"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=10",
+                "scope": "MÉTRICA v3 Técnicas y Prácticas pp.7–10, Diagrama de Casos de Uso, notation and user perspective.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/use-case-diagram/1-original.md",
+                "sha256": "0ef422bd16ab583871a9149e10f57cae00ddb3df5b806356c64fbe124b4d1c7c"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS: definición de interacción de MÉTRICA v3 p.47; objetos y mensajes de un escenario.",
+              "b": "Distractor REAL: MÉTRICA v3 p.131 llama así a una práctica de representación gráfica libre; no es interacción. No inventar ni descartar el concepto.",
+              "c": "Real: DFD representa flujos, almacenes y procesos de transformación de datos, no mensajes entre objetos de un escenario.",
+              "d": "Real: casos de uso representan actores, funcionalidades y relaciones; interacción desarrolla un escenario concreto."
+            },
+            "program2026": "III.4, METRICA methods also III.1. Existing UML retained, source METRICA extended; B real despite absence of historical canonical option key, p.131 verified visually; editorial anchor only, no fictitious kb identity."
+          },
+          "kb-apache-java-libraries": {
+            "canonicalDestination": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Apache.JavaLibraries#ref-kb-apache-log4j",
+              "b": "Fuentes.Apache.JavaLibraries#ref-kb-apache-httpclient",
+              "c": "Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io",
+              "d": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries"
+            },
+            "sources": [
+              {
+                "url": "https://logging.apache.org/log4j/2.x/manual/",
+                "scope": "Apache Log4j manual, project identity and logging Java.",
+                "originalPath": "semantic/sources/apache-java-libraries/log4j/1-original.md",
+                "sha256": "e8a7015ed7bdabcf535c23d37e3fc2ff2e8b5f7fb037bc88f74135aed104a067"
+              },
+              {
+                "url": "https://hc.apache.org/httpcomponents-client-4.5.x/current/summary.html",
+                "scope": "Official Apache HttpComponents Client 4.5.14 project summary dated 2022-12-04; historical existence, not an instruction to install this version.",
+                "originalPath": "semantic/sources/apache-java-libraries/httpclient/1-original.md",
+                "sha256": "b9483b09f711d7e93b61f1ce564eeee11ab136256d0f0d2348c81e8c35c85951"
+              },
+              {
+                "url": "https://commons.apache.org/proper/commons-io/",
+                "scope": "Apache Commons IO project overview.",
+                "originalPath": "semantic/sources/apache-java-libraries/commons-io/1-original.md",
+                "sha256": "c28b2e8ed8ac48b7be4d454eade82c30282e357c27be1c989eefc07fbfb255c0"
+              },
+              {
+                "url": "https://projects.apache.org/json/foundation/projects.json",
+                "scope": "Official ASF projects.json directory including retired entries; exact project/release names, textual search mockete no match (160666 lines at retrieval). Not an exhaustive proof of all software ever published. Apache HttpClient separately confirmed by its own official source.",
+                "originalPath": "semantic/sources/apache-java-libraries/asf-release-catalog/1-original.md",
+                "sha256": "50d75d24a8e52197ced72004912c0cd714792cca8148807d194406d094cf2230"
+              }
+            ],
+            "distinction": {
+              "a": "Real y de ASF: Log4j, registro de eventos Java.",
+              "b": "Real y de ASF: Apache HttpComponents Client/HttpClient, cliente HTTP Java, existencia anterior al examen confirmada por 4.5.14.",
+              "c": "Real y de ASF: Commons IO, utilidades de entrada/salida.",
+              "d": "Correcta CPS por ser la no acreditada en ASF: «Mockete» no localizado en catálogo oficial ni búsqueda específica. No se crea conocimiento ficticio ni se declara inexistencia universal."
+            },
+            "program2026": "III.5 relevant Java ecosystem; no version-specific current installation advice; negative search scoped to ASF directory and actual three sources, not universal nonexistence."
+          },
+          "kb-dotnet-runtime": {
+            "canonicalDestination": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime",
+              "b": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime",
+              "c": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui",
+              "d": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime"
+            },
+            "sources": [
+              {
+                "url": "https://dotnet.microsoft.com/en-us/learn/dotnet/what-is-dotnet",
+                "scope": "Microsoft .NET definition and application models; web/mobile/desktop/cloud/games/IoT, C#.",
+                "originalPath": "semantic/sources/microsoft-dotnet/platform/1-original.md",
+                "sha256": "f4b4197e1a3b829607ac6e755f2b2b41cc878460938a9dc545766a4402f9abcd"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/core/introduction",
+                "scope": "Microsoft .NET introduction, text extraction may omit initial period; distinction modern .NET vs original .NET Framework.",
+                "originalPath": "semantic/sources/microsoft-dotnet/runtime-intro/1-original.md",
+                "sha256": "10e1dad6b1481615a2d34a8f467a68f421d587b432b932f9d9655406ac619227"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui",
+                "scope": "Microsoft Learn What is .NET MAUI, mobile and desktop target platforms.",
+                "originalPath": "semantic/sources/microsoft-dotnet/maui/1-original.md",
+                "sha256": "638bc9977fd6a237ab50ff1ee15c4e35e26b985de56cccd92a1237bb95a5709f"
+              }
+            ],
+            "distinction": {
+              "a": "Alterada: .NET es gratuito, multiplataforma y abierto, pero pertenece al ecosistema de Microsoft, no Google.",
+              "b": "Correcta CPS: .NET moderno es código abierto y multiplataforma.",
+              "c": "Alterada: móvil es un caso, MAUI cubre móvil/escritorio; .NET también web, nube, desktop, IoT y otros.",
+              "d": "Alterada: C# es lenguaje principal de .NET, no una excepción."
+            },
+            "program2026": "III.5; preserve existing .NET runtime content; extend only platform origin, app types and precise MAUI."
+          },
+          "kb-dotnet-poco": {
+            "canonicalDestination": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco",
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/standard/glossary#poco",
+                "scope": "Microsoft .NET Glossary POCO definition strict/pure DTO-style, apostrophe normalized; closely matching question A-D.",
+                "originalPath": "semantic/sources/microsoft-dotnet/poco-glossary/1-original.md",
+                "sha256": "91ae7ac7ead77a8536012020391d5a58de4ceea1e44c0fedf2050ed408da641e"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/terminology",
+                "scope": "Microsoft Entity Framework Terminology; POCO general term and EF POCO entities, persistence ignorance.",
+                "originalPath": "semantic/sources/microsoft-dotnet/poco-terminology/1-original.md",
+                "sha256": "4b4e07e36ba42f6eb5b401f4e29f0d8558f93ec2f590b20f131f612a4bdacaa0"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-implementation-entity-framework-core",
+                "scope": "Microsoft EF Core DDD guidance: POCO domain entities may use methods, private fields, business behavior; broader usage not same as strict glossary.",
+                "originalPath": "semantic/sources/microsoft-dotnet/poco-domain/1-original.md",
+                "sha256": "562dd719b4c30e252c7de64b104a3055adacde865ca24a8ff419568a2d5f34ad"
+              }
+            ],
+            "distinction": {
+              "a": "Conforme al glosario estricto: estructura simple de propiedades/campos públicos; otros usos POCO más amplios existen.",
+              "b": "Real: Plain Old CLR Object según terminología Microsoft.",
+              "c": "Conforme a la definición de POCO puro del glosario, con Object implícito; no universalizar a todas las entidades EF.",
+              "d": "Correcta CPS por ser INCORRECTA según glosario estricto: no añade métodos/eventos/delegados; EF/DDD admite POCO de dominio con métodos. No es prohibición universal de C#."
+            },
+            "program2026": "III.5; exact strict glossary match and wider EF usage documented in original sources; no tribunal attribution inferred beyond close wording."
+          },
+          "kb-rest-uri": {
+            "canonicalDestination": "Fuentes.Fielding.REST#ref-kb-rest-uri",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Fielding.REST#ref-kb-rest-stateless",
+              "b": "Fuentes.Fielding.REST#ref-kb-rest-uri",
+              "c": "Fuentes.RFC3986#ref-kb-uri",
+              "d": "Fuentes.Fielding.REST#ref-kb-rest-stateless"
+            },
+            "sources": [
+              {
+                "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+                "scope": "Roy Fielding doctoral dissertation (2000), chapter 5 §§5.1.3,5.1.5,5.2; separated brief excerpts; architectural style not protocol.",
+                "originalPath": "semantic/sources/fielding-rest/architectural-style/1-original.md",
+                "sha256": "4cda5a0722756db58d9d8ce5d78a5bfac65daeaad382c8d1ae00fb8f69f6dc36"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc3986",
+                "scope": "RFC Editor RFC 3986, STD 66, title and §1.1; Uniform, not Unique.",
+                "originalPath": "semantic/sources/rfc-3986/uri-definition/1-original.md",
+                "sha256": "cbc004b66c0aa831a52f8d4a39a941337d3b9690e628b0fbb3f8261efb46208e"
+              }
+            ],
+            "distinction": {
+              "a": "Real: expansión de REST, estilo arquitectónico Representational State Transfer.",
+              "b": "Imprecisa: identificar recurso mediante URI es distinto de manipularlo mediante representaciones; REST habla de recursos, no objetos OO necesariamente.",
+              "c": "Alterada: RFC 3986 desarrolla Uniform Resource Identifier, no Unique. No se asigna acierto oficial porque está anulada.",
+              "d": "Real en cuanto a restricción stateless cliente-servidor; imprecisa al llamar protocolo al estilo REST, que puede aplicarse sobre HTTP. No se presume razón de anulación."
+            },
+            "program2026": "III.6; REST and URI current, no weight from annulled item; original dissertation and RFC. No speculation on official cause."
+          }
+        },
+        "route": "269 previous targets preserved, 12 new: 9 active/context, 3 annulled-only context no positive weight. 281 total. All 20 alternatives linked; literal paragraphs and question UIDs unchanged. Q46 B identified as real practice, not assumed invented; P49 D valid only with strict glossary; P50 official null, motive not inferred.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "git diff --check OK; navigation:check valid 391 documents; semantic:check OK; 16/16 original excerpt SHA-256 verified; canonical/option destination anchors unique, all 269 prior targets and prior issued IDs preserved, three new IDs, 281 distinct route references; prior checkpoints unchanged; 20 alternatives linked; full build and CI deferred to grouped stage, no human acceptance yet."
+      },
+      "remaining": [
+        "W18-L11 (2023 theory questions 51–55) onward",
+        "W13–17 ongoing per lot; Q50 annulled, reason not documented; Q49 scope of POCO documented, precise glossary match no tribunal attribution; Q47 negative limited to ASF and searches",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L11"
     }
   ],
   "remaining": [
-    "W18-L10 (2023 theory questions 46–50) onward",
-    "W13–17 ongoing per lot; Q45 annulled, reason not documented; bundled JDK bridge historical; no attribution of tribunal source beyond explicit MÉTRICA",
+    "W18-L11 (2023 theory questions 51–55) onward",
+    "W13–17 ongoing per lot; Q50 annulled, reason not documented; Q49 scope of POCO documented, precise glossary match no tribunal attribution; Q47 negative limited to ASF and searches",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L10",
+  "next": "W18-L11",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -3066,8 +3472,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L10",
-    "exactScope": "2023 teoría ordinaria, preguntas 46–50 (cinco grupos, veinte alternativas)",
+    "task": "W18-L11",
+    "exactScope": "2023 teoría ordinaria, preguntas 51–55 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
