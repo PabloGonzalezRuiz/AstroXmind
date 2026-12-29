@@ -31,3 +31,7 @@ Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 <h2 id="ref-rd1112-2023-si10">Accesibilidad del sector público: normativa española</h2>
 
 ✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público. No es una orden ministerial, ley ordinaria ni ley orgánica. [Texto consolidado BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699).
+
+<h2 id="ref-theory-2023-p57">Principios POUR</h2>
+
+✅ 2023 P57 D. Operabilidad: componentes de interfaz y navegación utilizables. Perceptibilidad: información perceptible; comprensibilidad: información y operación comprensibles; robustez: interpretación fiable por agentes de usuario. [WCAG 2.1](https://www.w3.org/TR/WCAG21/).
