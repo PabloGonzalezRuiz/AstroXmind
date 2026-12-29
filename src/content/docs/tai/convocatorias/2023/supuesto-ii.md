@@ -333,25 +333,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ECDSA</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa).
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> MD5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> SHA384</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> DSA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -364,21 +358,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> No existe la banda de los 6 GHz</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> 802.11ax</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> 802.11ac</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 802.11be</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IEEE 802.11 y generaciones Wi-Fi](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste).
+[Contraste de la alternativa](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -392,19 +384,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Puerto 21 para SSH y 22 para SCP.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Puerto 22 para SSH y 21 para SCP.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Puerto 21 tanto para SSH como SCP.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer).
+[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Puerto 22 tanto para SSH como SCP.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SSH y SCP: protocolos y comandos](doc:Fuentes.RFC4251#ref-kb-ssh-scp-contraste).
+[Contraste de la alternativa](doc:Fuentes.RFC4251#ref-ssh-2023-sii13) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -416,19 +408,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> IIS RESET</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> IISRESET</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Windows IIS: IISReset](doc:Fuentes.Microsoft.IISReset#ref-kb-iisreset).
+[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> RESET IIS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> RESETIIS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -442,23 +434,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> snoop -d eth1 -w fichero.out</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> tcpdump -i any -o fichero.out</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump).
+[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> tcpdump -i eth1 -w fichero.out</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump).
+[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> snoop -d any -o fichero.out</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
