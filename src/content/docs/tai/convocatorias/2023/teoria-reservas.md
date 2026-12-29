@@ -56,19 +56,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> MIUI</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> PenPoint OS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
 
 <p><strong>C) Distractor.</strong> One UI</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
 
 <p><strong>D) Distractor.</strong> OriginOS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-android-2023-r2) — candidato; vigencia y certificación pendientes.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -81,19 +81,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Revoscalepy</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
 
 <p><strong>B) Distractor.</strong> Microsoftml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Revoscaler</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
 
 <p><strong>D) Distractor.</strong> SqlRutils</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.SQLML#ref-sqlml-2023-r3) — candidato; vigencia y certificación pendientes.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -105,19 +105,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> GO</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
 
 <p><strong>B) Distractor.</strong> SASS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
 
 <p><strong>C) Distractor.</strong> XML</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
 
 <p><strong>D) Distractor.</strong> ANGULAR</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-backend-2023-r4) — candidato; vigencia y certificación pendientes.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
