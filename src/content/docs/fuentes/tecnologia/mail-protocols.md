@@ -26,3 +26,7 @@ IMAP gestiona mensajes y carpetas en servidor y sincroniza clientes; POP3 recupe
 ## Protocolos de correo
 
 SMTP transporta y envía mensajes; IMAP y POP3 permiten acceso al buzón. TLS protege el transporte cuando se negocia o exige.
+
+<h2 id="ref-mail-2023-p66">Protocolos frente a clientes de correo</h2>
+
+✅ 2023 P66 C (negativa). Outlook es un cliente de correo, no un protocolo. SMTP permite transferir mensajes; IMAP permite gestionar buzones remotos; POP3 permite recuperar mensajes. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) · [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051) · [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939).
