@@ -30,3 +30,7 @@ SMTP transporta y envía mensajes; IMAP y POP3 permiten acceso al buzón. TLS pr
 <h2 id="ref-mail-2023-p66">Protocolos frente a clientes de correo</h2>
 
 ✅ 2023 P66 C (negativa). Outlook es un cliente de correo, no un protocolo. SMTP permite transferir mensajes; IMAP permite gestionar buzones remotos; POP3 permite recuperar mensajes. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) · [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051) · [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939).
+
+<h2 id="ref-mail-2023-sii10">Puertos de correo TLS</h2>
+
+✅ 2023 supuesto II P10 C. POP3 TLS implícito 995, submission SMTP TLS implícito 465, IMAP TLS implícito 993. 587 admite submission con STARTTLS; 25 se usa para transporte SMTP. Los demás tríos intercambian o alteran puertos. [RFC 8314](https://www.rfc-editor.org/rfc/rfc8314).
