@@ -340,3 +340,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Multicast IPv6 · ✅ 2023 P73](doc:Fuentes.RFC4291#ref-ipv6-2023-p73)
 - [Primitivas OSI · ✅ 2023 P74](doc:Fuentes.ITU.X200#ref-osi-2023-p74)
 - [Organismos de telecomunicaciones · ✅ 2023 P75](doc:Fuentes.ITU#ref-itu-2023-p75)
+- [TLS: certificado y claves (matiz CPS) · ✅ 2023 P76](doc:Fuentes.RFC5280#ref-tls-2023-p76)
+- [Portal cautivo · ✅ 2023 P77](doc:Fuentes.RFC8952#ref-captive-2023-p77)
+- [VPN: protocolos (negativa) · ✅ 2023 P78](doc:Fuentes.RFC4301#ref-vpn-2023-p78)
+- [CSMA/CD · ✅ 2023 P79](doc:Fuentes.IEEE8023#ref-csma-2023-p79)
