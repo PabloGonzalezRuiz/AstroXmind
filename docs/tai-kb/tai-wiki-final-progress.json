@@ -384,12 +384,39 @@
         "W10–W60; not deployed"
       ],
       "next": "W10"
+    },
+    {
+      "task": "W10",
+      "status": "partial-coverage-not-accepted",
+      "parentCommit": "9f6f19315e0505f87093c608f4121a24a50dd09b",
+      "commitMessage": "tai(wiki-final): W10 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "officialAnswers": 657,
+        "references": 363
+      },
+      "evidence": {
+        "countsUnit": "model occurrences, not groups",
+        "definitiveOccurrences": 657,
+        "officialWithCandidateLink": 363,
+        "officialWithoutCandidateLink": 294,
+        "test": "read 675 rendered model headings, official letters and exact bank IDs; source link resolved but adequacy pending; all original references preserved",
+        "remaining": "exact mapping and source review"
+      },
+      "remaining": [
+        "294 model-occurrence correct answers missing candidate destination; semantic review even for linked candidates; W11–W60"
+      ],
+      "next": "W11"
     }
   ],
   "remaining": [
-    "W10–W60; not deployed"
+    "294 model-occurrence correct answers missing candidate destination; semantic review even for linked candidates; W11–W60"
   ],
-  "next": "W10",
+  "next": "W11",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
