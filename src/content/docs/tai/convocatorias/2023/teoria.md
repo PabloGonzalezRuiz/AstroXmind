@@ -1750,21 +1750,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> IMAP</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: IMAP frente a POP3](doc:Fuentes.Mail.Protocols#ref-kb-mail-imap-pop).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> SMTP</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Outlook</p>
 
-⚠ Destino candidato · contraste pendiente: [Protocolos de correo](doc:Fuentes.Mail.Protocols#ref-kb-mail-protocols).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> POP3</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Correo: IMAP frente a POP3](doc:Fuentes.Mail.Protocols#ref-kb-mail-imap-pop).
+[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1825,19 +1823,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Un algoritmo de firma.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa).
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Un estándar estadounidense de cableado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> Un organismo regulador internacional.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) Distractor.</strong> Un protocolo de nivel de enlace.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1850,21 +1848,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el<br />
 que se firma.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>B) Distractor.</strong> Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>C) Distractor.</strong> En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según<br />
 en qué sitio del propio fichero de firma se guarde el documento original.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación<br />
 abierta que se aplica en Open Office.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Firma PAdES, XAdES y modalidades](doc:Fuentes.ETSI.PAdES#ref-kb-signature-pades-contraste).
+[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
