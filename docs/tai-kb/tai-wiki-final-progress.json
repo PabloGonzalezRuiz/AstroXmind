@@ -1299,7 +1299,8 @@
         "W13–17 ongoing per lot; CARLA current offer pending W43",
         "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
       ],
-      "next": "W18-L05"
+      "next": "W18-L05",
+      "commit": "1063715ed341075947d7ef0193bfe02082230ccb"
     }
   ],
   "remaining": [
@@ -1330,7 +1331,8 @@
     "W17": "149fa69f7822e3ee168c1e2277ba7375951b8fbd",
     "W18-L01": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
     "W18-L02": "e26f5d06a21db234f18fa5d9f77edd99d77937c3",
-    "W18-L03": "eb2e73f6c26737692307ffaf07b3f98a4522a4b4"
+    "W18-L03": "eb2e73f6c26737692307ffaf07b3f98a4522a4b4",
+    "W18-L04": "1063715ed341075947d7ef0193bfe02082230ccb"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
