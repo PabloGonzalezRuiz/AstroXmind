@@ -169,19 +169,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> TRANSACT SQL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> PL/SQL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> FORTRAN</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> COBOL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -294,19 +294,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Orden Ministerial 1112/2018, de 7 de septiembre.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Ley Orgánica 1112/2018, de 7 de septiembre.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Ley 1112/2018, de 7 de septiembre.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Real Decreto 1112/2018, de 7 de septiembre.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
