@@ -45,3 +45,15 @@ Tipo 1: se ejecuta directamente sobre la plataforma; tipo 2: sobre un sistema op
 - root normalmente UID 0. init no equivale al inicio de sesión.
 
 [Referencia 1](https://man7.org/linux/man-pages/man1/systemd.1.html) | [Referencia 2](https://docs.kernel.org/) · Conocimiento histórico; relación con exámenes candidata.
+
+<h2 id="ref-kernel-2023-p61">Funciones del núcleo</h2>
+
+✅ 2023 P61 C (INCORRECTA). El kernel es el núcleo del sistema operativo, no del procesador. Gestiona recursos y atiende llamadas al sistema. La multitarea permite concurrencia, sin exigir ejecución físicamente paralela. [Documentación Linux](https://docs.kernel.org/).
+
+<h2 id="ref-unix-2023-p62">Identidades y arranque</h2>
+
+✅ 2023 P62 D (INCORRECTA). UID identifica usuario; GID, grupo; root es la cuenta privilegiada tradicional (UID 0). init inicializa el sistema, no la sesión de un usuario. [systemd](https://man7.org/linux/man-pages/man1/systemd.1.html).
+
+<h2 id="ref-virtualization-2023-p63">Ventajas de virtualización</h2>
+
+✅ 2023 P63 B (FALSA). Facilita despliegues y consolidación de varios sistemas invitados sobre un anfitrión, mejorando el aprovechamiento de recursos. Puede requerir capacidades de hardware compatibles, pero no exige necesariamente aumentar la inversión en hardware específico. [KVM](https://docs.kernel.org/virt/kvm/index.html).
