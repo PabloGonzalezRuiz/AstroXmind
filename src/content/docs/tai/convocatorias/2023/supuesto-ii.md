@@ -79,19 +79,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ipconfig /dnsflush</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ipconfig /flushdns</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Windows: vaciar caché DNS](doc:Fuentes.Microsoft.Ipconfig#ref-kb-windows-dns-flush).
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> ifconifg --erase dnscache</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> ifconifg --clean dnscache</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -104,19 +104,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> net user Infocentro</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Windows: usuarios locales](doc:Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste).
+[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> netuser Infocentro</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> info user Infocentro</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> infouser Infocentro</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -128,23 +128,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Es un mecanismo de despliegue de discos en red para clientes ligeros.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es un método de virtualización de almacenamiento que permite asignar el espacio de almacenamiento de una manera flexible<br />
 bajo demanda.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el<br />
 cliente lo descarta.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning).
+[Contraste de la alternativa](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -157,25 +155,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Check_MK</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Checkmk: monitorización](doc:Fuentes.Checkmk#ref-kb-checkmk).
+[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Reddis</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Jenkins</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Nagstamon</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+[Contraste de la alternativa](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -187,19 +179,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 255.255.255.194</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> 255.255.255.192</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> 255.255.255.196</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> 255.255.255.190</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [IPv4: CIDR y máscaras](doc:Fuentes.RFC1812#ref-kb-ipv4-cidr).
+[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-cidr-2023-sii5) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
