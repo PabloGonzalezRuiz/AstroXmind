@@ -1628,7 +1628,8 @@
         "W13–17 ongoing per lot; Lightning/FireWire and CARLA weight pending W43; historic Kubernetes upstream provenance not authenticated, no claim of tribunal source",
         "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
       ],
-      "next": "W18-L06"
+      "next": "W18-L06",
+      "commit": "9ca0c7f1bb2346c8b9811f04e48e5e1217bb91ee"
     }
   ],
   "remaining": [
@@ -1660,7 +1661,8 @@
     "W18-L01": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
     "W18-L02": "e26f5d06a21db234f18fa5d9f77edd99d77937c3",
     "W18-L03": "eb2e73f6c26737692307ffaf07b3f98a4522a4b4",
-    "W18-L04": "1063715ed341075947d7ef0193bfe02082230ccb"
+    "W18-L04": "1063715ed341075947d7ef0193bfe02082230ccb",
+    "W18-L05": "9ca0c7f1bb2346c8b9811f04e48e5e1217bb91ee"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
