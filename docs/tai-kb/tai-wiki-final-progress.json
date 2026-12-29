@@ -4332,14 +4332,397 @@
       ],
       "next": "W18-L13",
       "commit": "ef1619dabfa69a8afd21a26c63d0a9babb6b1cdd"
+    },
+    {
+      "task": "W18-L13",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "9b41d20545b07c442a563a3a426c72e7d9bd0edd",
+      "commitMessage": "tai(wiki-final): W18-L13 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/bacula/backup-levels/1-original.md",
+        "semantic/sources/ibm-netezza/backup-terminology/1-original.md",
+        "semantic/sources/kubernetes-architecture/manifest-fields/1-original.md",
+        "semantic/sources/kubernetes-architecture/name-uid/1-original.md",
+        "semantic/sources/linux-kernel/kernel-overview/1-original.md",
+        "semantic/sources/linux-kernel/scheduler-cfs/1-original.md",
+        "semantic/sources/linux-man-pages/capabilities/1-original.md",
+        "semantic/sources/linux-man-pages/credentials/1-original.md",
+        "semantic/sources/linux-man-pages/syscall/1-original.md",
+        "semantic/sources/microsoft-sql-server/differential-backup/1-original.md",
+        "semantic/sources/nist-sp800-125/virtualization-benefits/1-original.md",
+        "semantic/sources/redhat-virtualization/host-requirements/1-original.md",
+        "semantic/sources/redhat-virtualization/templates/1-original.md",
+        "semantic/sources/rsync/delete-option/1-original.md",
+        "semantic/sources/systemd/init/1-original.md",
+        "src/content/docs/fuentes/tecnologia/cisa-backup.md",
+        "src/content/docs/fuentes/tecnologia/kubernetes-architecture.md",
+        "src/content/docs/fuentes/tecnologia/linux-kernel.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 12,
+        "activeOrContextReferencesAdded": 12,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 3,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 386,
+        "newDistinctRouteTargets": 398
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:61",
+          "Libre-2023-2023Libre1:primera parte:0:62",
+          "Libre-2023-2023Libre1:primera parte:0:63",
+          "Libre-2023-2023Libre1:primera parte:0:64",
+          "Libre-2023-2023Libre1:primera parte:0:65"
+        ],
+        "letters": [
+          "c",
+          "d",
+          "b",
+          "b",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 61–65; C D B B D"
+        },
+        "priorEvidence": "docs/tai-kb/w18-l12-evidence.json nextLot retained; actual five candidate anchors and existing broader canonical documents reused, not regenerated.",
+        "catalogRelevantKeysPresent": [
+          "kb-backup-differential",
+          "kb-backup-full",
+          "kb-backup-incremental",
+          "kb-backup-mirror",
+          "kb-k8s-metadata",
+          "kb-kubernetes-objects",
+          "kb-os-kernel",
+          "kb-unix-gid",
+          "kb-unix-init",
+          "kb-unix-root",
+          "kb-unix-uid",
+          "kb-virtualization"
+        ],
+        "catalogFrequency": {
+          "kb-backup-differential": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-backup-full": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-backup-incremental": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-backup-mirror": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-k8s-metadata": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-kubernetes-objects": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-os-kernel": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-unix-gid": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-unix-init": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-unix-root": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-unix-uid": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-virtualization": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; kb-k8s-objects alias of kb-kubernetes-objects, kb-k8s-metadata exact identity. Existing anchors retained, editorial exact sections only.",
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, IV.1 OS; IV.2 backup/virtualization; IV.3 containers and microservices.",
+        "semanticDestinations": {
+          "kb-os-kernel": {
+            "canonicalDestination": "Fuentes.Linux.Kernel#ref-kernel-2023-p61",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Kernel#ref-kb-os-kernel",
+              "b": "Fuentes.Linux.Kernel#ref-kb-os-threads",
+              "c": "Fuentes.Linux.Kernel#ref-kernel-2023-p61",
+              "d": "Fuentes.Linux.Kernel#ref-kernel-system-calls"
+            },
+            "sources": [
+              {
+                "url": "https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel",
+                "scope": "Red Hat Linux kernel overview and four functions; updated 2026-10-30, supports definitions, not proof of tribunal source.",
+                "originalPath": "semantic/sources/linux-kernel/kernel-overview/1-original.md",
+                "sha256": "c819a3f345d0390efb9cf470028d024ac06397bac186be8d866e9f7df883b537"
+              },
+              {
+                "url": "https://docs.kernel.org/scheduler/sched-design-CFS.html",
+                "scope": "Linux kernel CFS design §1 distinguishes conceptual multitasking from single-core time slices; CFS is historical and making room for EEVDF, not asserted latest scheduler.",
+                "originalPath": "semantic/sources/linux-kernel/scheduler-cfs/1-original.md",
+                "sha256": "02d5fb77750b5e605707b376a18a80d2dc8dd80834c1884d5efb01591d580220"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man2/syscall.2.html",
+                "scope": "Linux syscall(2) manual, architecture-specific ABI, calls to kernel.",
+                "originalPath": "semantic/sources/linux-man-pages/syscall/1-original.md",
+                "sha256": "3ba047522f78e8d02e86103c0088b951b790ebf5f3fa4fc55d6c01749ded2028"
+              }
+            ],
+            "distinction": {
+              "a": "Real: el núcleo del SO gestiona recursos hardware mediante planificación, memoria, controladores; no es una pieza del procesador.",
+              "b": "Real en cuanto a multitarea, pero imprecisa si «paralelo» significa simultaneidad física: concurrencia por reparto de CPU también con un núcleo.",
+              "c": "Correcta CPS (INCORRECTA): kernel es núcleo software del sistema operativo, no núcleo físico de CPU.",
+              "d": "Real: llamadas al sistema permiten solicitar servicios al núcleo, que media el acceso a hardware y recursos."
+            },
+            "program2026": "IV.1; earlier OS kernel and threads anchors reused; B parallelism wording imprecise, no change to CPS C."
+          },
+          "kb-unix-init": {
+            "canonicalDestination": "Fuentes.Linux.Kernel#ref-unix-2023-p62",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Kernel#ref-kb-unix-gid",
+              "b": "Fuentes.Linux.Kernel#ref-kb-unix-uid",
+              "c": "Fuentes.Linux.Kernel#ref-kb-unix-root",
+              "d": "Fuentes.Linux.Kernel#ref-unix-2023-p62"
+            },
+            "sources": [
+              {
+                "url": "https://man7.org/linux/man-pages/man7/credentials.7.html",
+                "scope": "Linux credentials(7), User and group identifiers; real/effective/supplementary IDs, standard POSIX.1 except Linux-specific filesystem IDs.",
+                "originalPath": "semantic/sources/linux-man-pages/credentials/1-original.md",
+                "sha256": "f1afabfdd110bbfb68bdbf93627676672a5779a0249297531710083d269dc030"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+                "scope": "Linux capabilities(7) description contrasts traditional UNIX and Linux capabilities.",
+                "originalPath": "semantic/sources/linux-man-pages/capabilities/1-original.md",
+                "sha256": "899716eeb80b68fffa73c96d1f50a136f2f7bceb981c3bd8ba72c7af452a9540"
+              },
+              {
+                "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.html",
+                "scope": "systemd original documentation; system init distinct from separate instances serving logged-in users.",
+                "originalPath": "semantic/sources/systemd/init/1-original.md",
+                "sha256": "d87dc2bd8af826ed599b20af1e7c9edae1713a4b273103ea640cd725486f2517"
+              }
+            ],
+            "distinction": {
+              "a": "Real: GID es identificador numérico de grupo; GID real, efectivo y otros grupos suplementarios forman parte de credenciales.",
+              "b": "Real: UID es identificador numérico de usuario; UID real identifica propietario del proceso, efectivo participa en permisos.",
+              "c": "Real: root es denominación tradicional de cuenta superusuario con UID 0; administración delegada es posible.",
+              "d": "Correcta CPS (INCORRECTA): init inicializa el sistema y servicios, clásicamente PID 1; la sesión de usuario es distinta; systemd también admite instancias por usuario."
+            },
+            "program2026": "IV.1; distinguish PID, UID, GID, traditional root and system/user instances."
+          },
+          "kb-virtualization": {
+            "canonicalDestination": "Fuentes.Linux.Kernel#ref-virtualization-2023-p63",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Kernel#ref-virtualization-deployment",
+              "b": "Fuentes.Linux.Kernel#ref-virtualization-2023-p63",
+              "c": "Fuentes.Linux.Kernel#ref-kb-virtualization",
+              "d": "Fuentes.Linux.Kernel#ref-virtualization-consolidation"
+            },
+            "sources": [
+              {
+                "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf#page=10",
+                "scope": "NIST SP 800-125 §2.1, p.2-1; full virtualization, guest OSs, hardware reuse, efficiency and caveats.",
+                "originalPath": "semantic/sources/nist-sp800-125/virtualization-benefits/1-original.md",
+                "sha256": "673b618ec27e10dfa6741883e06cae7803979de1198f68667076111c387bedae"
+              },
+              {
+                "url": "https://docs.redhat.com/en/documentation/red_hat_virtualization/4.2/html/virtual_machine_management_guide/chap-templates",
+                "scope": "Red Hat Virtualization 4.2 manual, ch.7 Templates; historic implementation example not version recommendation.",
+                "originalPath": "semantic/sources/redhat-virtualization/templates/1-original.md",
+                "sha256": "d678c47e9b5dc562d156e48f458bfb10d1243f30333647d184abc6777b6a865b"
+              },
+              {
+                "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_virtualization/assembly_enabling-virtualization-in-rhel-9_configuring-and-managing-virtualization",
+                "scope": "RHEL 9 virtualization setup §2.1 host requirements; sufficient resources and compatible hardware may be needed.",
+                "originalPath": "semantic/sources/redhat-virtualization/host-requirements/1-original.md",
+                "sha256": "b06c0d9b5b3c6612204f130958795bb0bcf71c54910a793bc4b4ea245dbfa5a5"
+              }
+            ],
+            "distinction": {
+              "a": "Real: plantillas y clonación permiten desplegar y reproducir entornos de VM.",
+              "b": "Correcta CPS (FALSA): la virtualización no exige necesariamente comprar hardware específico adicional; compatibilidad y capacidad sí pueden exigir inversión en casos concretos.",
+              "c": "Real: hipervisor permite ejecutar varios SO invitados en una única plataforma física (capacidad y compatibilidad mediante).",
+              "d": "Real: consolidación permite asignar recursos físicos a distintas VM y aprovechar capacidad ociosa; no asegura rendimiento o ahorro universal."
+            },
+            "program2026": "IV.2; reuse earlier virtualization anchor, distinguish general benefit from technical minimum prerequisites."
+          },
+          "kb-backup-differential": {
+            "canonicalDestination": "Fuentes.CISA.Backup#ref-kb-backup-differential",
+            "exactOptionDestinations": {
+              "a": "Fuentes.CISA.Backup#ref-kb-backup-mirror",
+              "b": "Fuentes.CISA.Backup#ref-kb-backup-differential",
+              "c": "Fuentes.CISA.Backup#ref-kb-backup-incremental",
+              "d": "Fuentes.CISA.Backup#ref-kb-backup-full"
+            },
+            "sources": [
+              {
+                "url": "https://bacula.org/13.0.x-manuals/en/main/Configuring_Director.html",
+                "scope": "Bacula v13 Configuring the Director, Level, Full/Incremental/Differential definitions; all selected files vs last relevant backup vs last full.",
+                "originalPath": "semantic/sources/bacula/backup-levels/1-original.md",
+                "sha256": "82a895b6d148b77824128161a516715ef09014369a194154ff6faa4194e25b77"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/differential-backups-sql-server",
+                "scope": "Microsoft SQL Server differential backups definition and restoration base then last differential.",
+                "originalPath": "semantic/sources/microsoft-sql-server/differential-backup/1-original.md",
+                "sha256": "ac4fc2526be758c570aca58aaf9d7d2e33c1ec13bc1f3cee7e7ff757289169ba"
+              },
+              {
+                "url": "https://www.samba.org/ftp/rsync/rsync.1.html",
+                "scope": "rsync manual --delete; optional propagation of absence from sending side when mirroring.",
+                "originalPath": "semantic/sources/rsync/delete-option/1-original.md",
+                "sha256": "e908aa901809c08c0f9cbcc65c80a9bc59ca2ac61d8717899c22dfb9820abd71"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/netezza?topic=nc-incremental-backups-3",
+                "scope": "IBM Netezza uses cumulative terminology for since full and differential for since previous; product-specific names differ, not exam general classification.",
+                "originalPath": "semantic/sources/ibm-netezza/backup-terminology/1-original.md",
+                "sha256": "9bf1041f3d6fd2a58a927de1db606b9130d07d1d1b9434eace1ec8dc59d31e49"
+              }
+            ],
+            "distinction": {
+              "a": "Real como espejo sincronizado con propagación de borrados (según configuración); no equivale a backup diferencial ni historial independiente.",
+              "b": "Correcta CPS: diferencial copia los cambios desde la última completa base; restauración convencional completa + última diferencial.",
+              "c": "Real como incremental: cambios desde última copia pertinente (completa o incremental, también diferencial según herramienta).",
+              "d": "Real como completa: copia todos los datos seleccionados, hayan cambiado o no."
+            },
+            "program2026": "IV.2; reuse preexisting backup headings, mark optional deletion; IBM original candidate redirected to generic site, supplement actual Bacula/Microsoft/IBM Netezza docs without deleting original legacy locator."
+          },
+          "kb-kubernetes-objects": {
+            "canonicalDestination": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Kubernetes.Architecture#ref-k8s-kind",
+              "b": "Fuentes.Kubernetes.Architecture#ref-k8s-spec",
+              "c": "Fuentes.Kubernetes.Architecture#ref-k8s-api-version",
+              "d": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity"
+            },
+            "sources": [
+              {
+                "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/#required-fields",
+                "scope": "Kubernetes docs Required fields, apiVersion/kind/metadata/spec; metadata phrase closely matches P65. Other fields paraphrased.",
+                "originalPath": "semantic/sources/kubernetes-architecture/manifest-fields/1-original.md",
+                "sha256": "7b851e9844685c12f58386bcb5cdd45a68202242959db9503ee909bc3bb7ce61"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/names/",
+                "scope": "Kubernetes Object Names and IDs: names scoped by 4 attributes, not API version; UID unique cluster and system-assigned.",
+                "originalPath": "semantic/sources/kubernetes-architecture/name-uid/1-original.md",
+                "sha256": "949bf18a4b69520726c4236b15d5daf9d24457b91ec712f4ccb7b7b76ca66a00"
+              }
+            ],
+            "distinction": {
+              "a": "Real: kind indica clase/tipo de objeto (p. ej. Pod), no los valores metadata.name/namespace/uid.",
+              "b": "Real: spec, cuando existe, declara el estado deseado y sus atributos específicos, no identidad del objeto.",
+              "c": "Real: apiVersion indica grupo/versión API (p. ej. apps/v1); distintas versiones representan el mismo recurso, no distinguen identidades.",
+              "d": "Correcta CPS: metadata contiene valores de identidad name, namespace si procede y uid único del clúster asignado por sistema. Nombre único en su tipo/grupo/namespace, no global."
+            },
+            "program2026": "IV.3; historical kb-k8s-objects alias retained; kb-k8s-metadata exact destination; prior Kubernetes P23 content not edited."
+          }
+        },
+        "route": "386 prior distinct targets retained, 12 new exact child destinations; 398 total distinct. Five earlier group anchors preserved; four option destinations already exact and reused in addition to existing grouped headings. 20 options individually linked, unrelated questions byte-identical. P61 B multitasking not necessarily physically parallel, P63 hardware caveat, P64 backup vendor terminology and optional mirror deletions, P65 names and IDs scope.",
+        "execution": "Codex CLI startup failed read-only state directory before execution, zero event lines, exit 1. Manual only; no quota exhaustion proven; no production/merge, no paid API or XMind in this task.",
+        "verification": "Focused literal and UID equality, earlier and later question blocks unchanged byte-for-byte; all previous checkpoints and navigation IDs ledger unchanged; each exact option anchor occurs once; source snippets hashes checked; all 386 previous distinct route targets preserved, 398 now. git diff --check OK; npm run navigation:check valid 391 documents; npm run semantic:check OK. Grouped build and human acceptance pending."
+      },
+      "remaining": [
+        "W18-L14 onwards; verify P66–70 candidate material",
+        "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
+        "W19–W60; grouped build + semantic and human acceptance pending"
+      ],
+      "next": "W18-L14"
     }
   ],
   "remaining": [
-    "W18-L13 onwards; verify P61–65 candidate material",
+    "W18-L14 onwards; verify P66–70 candidate material",
     "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
     "W19–W60; grouped build + semantic and human acceptance pending"
   ],
-  "next": "W18-L13",
+  "next": "W18-L14",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -4375,8 +4758,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L13",
-    "exactScope": "2023 teoría ordinaria, preguntas 61–65 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD y w18-l12-evidence.json",
+    "task": "W18-L14",
+    "exactScope": "2023 teoría ordinaria, preguntas 66–70 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

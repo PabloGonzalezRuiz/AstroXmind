@@ -1620,19 +1620,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Controla todas las funciones importantes del hardware.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel). Real: el núcleo del SO gestiona recursos hardware mediante planificación, memoria, controladores; no es una pieza del procesador.
 
 <p><strong>B) Distractor.</strong> Se encarga del procesamiento paralelo de tareas (multitasking).</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-os-threads). Real en cuanto a multitarea, pero imprecisa si «paralelo» significa simultaneidad física: concurrencia por reparto de CPU también con un núcleo.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es el núcleo del procesador.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61). Correcta CPS (INCORRECTA): kernel es núcleo software del sistema operativo, no núcleo físico de CPU.
 
 <p><strong>D) Distractor.</strong> Recibe peticiones de servicio de los procesos y los comunica con el hardware.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kernel-system-calls). Real: llamadas al sistema permiten solicitar servicios al núcleo, que media el acceso a hardware y recursos.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1644,19 +1644,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> El GID es el número de identificación de grupo.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-unix-gid). Real: GID es identificador numérico de grupo; GID real, efectivo y otros grupos suplementarios forman parte de credenciales.
 
 <p><strong>B) Distractor.</strong> El UID es el número de identificación de usuario.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-unix-uid). Real: UID es identificador numérico de usuario; UID real identifica propietario del proceso, efectivo participa en permisos.
 
 <p><strong>C) Distractor.</strong> El administrador del sistema se denomina root.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-unix-root). Real: root es denominación tradicional de cuenta superusuario con UID 0; administración delegada es posible.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El proceso init se refiere al proceso de arranque de un usuario.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62). Correcta CPS (INCORRECTA): init inicializa el sistema y servicios, clásicamente PID 1; la sesión de usuario es distinta; systemd también admite instancias por usuario.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1668,19 +1668,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Facilita el despliegue de entornos.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-virtualization-deployment). Real: plantillas y clonación permiten desplegar y reproducir entornos de VM.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Requiere aumentar la inversión en hardware específico para la virtualización.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63). Correcta CPS (FALSA): la virtualización no exige necesariamente comprar hardware específico adicional; compatibilidad y capacidad sí pueden exigir inversión en casos concretos.
 
 <p><strong>C) Distractor.</strong> Posibilita la ejecución de varios sistemas operativos en una única máquina física.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-kb-virtualization). Real: hipervisor permite ejecutar varios SO invitados en una única plataforma física (capacidad y compatibilidad mediante).
 
 <p><strong>D) Distractor.</strong> Permite un aprovechamiento mayor de la capacidad del hardware.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Kernel#ref-virtualization-consolidation). Real: consolidación permite asignar recursos físicos a distintas VM y aprovechar capacidad ociosa; no asegura rendimiento o ahorro universal.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1693,20 +1693,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Realiza una copia fiel de los datos, lo que implica que un archivo eliminado en el origen, también se eliminará en la copia de<br />
 seguridad.</p>
 
-[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CISA.Backup#ref-kb-backup-mirror). Real como espejo sincronizado con propagación de borrados (según configuración); no equivale a backup diferencial ni historial independiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup<br />
 completo.</p>
 
-[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CISA.Backup#ref-kb-backup-differential). Correcta CPS: diferencial copia los cambios desde la última completa base; restauración convencional completa + última diferencial.
 
 <p><strong>C) Distractor.</strong> Realiza una copia sólo de los datos modificados desde el último backup (sea completo o incremental).</p>
 
-[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CISA.Backup#ref-kb-backup-incremental). Real como incremental: cambios desde última copia pertinente (completa o incremental, también diferencial según herramienta).
 
 <p><strong>D) Distractor.</strong> Realiza una copia integral de los datos, copiando todos los contenidos de los sistemas a mantener.</p>
 
-[Contraste de la alternativa](doc:Fuentes.CISA.Backup#ref-backup-2023-p64) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CISA.Backup#ref-kb-backup-full). Real como completa: copia todos los datos seleccionados, hayan cambiado o no.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1718,19 +1718,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> kind</p>
 
-[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-k8s-kind). Real: kind indica clase/tipo de objeto (p. ej. Pod), no los valores metadata.name/namespace/uid.
 
 <p><strong>B) Distractor.</strong> spec</p>
 
-[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-k8s-spec). Real: spec, cuando existe, declara el estado deseado y sus atributos específicos, no identidad del objeto.
 
 <p><strong>C) Distractor.</strong> apiVersion</p>
 
-[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-k8s-api-version). Real: apiVersion indica grupo/versión API (p. ej. apps/v1); distintas versiones representan el mismo recurso, no distinguen identidades.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> metadata</p>
 
-[Contraste de la alternativa](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity). Correcta CPS: metadata contiene valores de identidad name, namespace si procede y uid único del clúster asignado por sistema. Nombre único en su tipo/grupo/namespace, no global.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
