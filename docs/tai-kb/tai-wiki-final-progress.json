@@ -576,12 +576,35 @@
         "W17–W60; global W13–W16 reconciliation remains partial"
       ],
       "next": "W17"
+    },
+    {
+      "task": "W17",
+      "status": "partial-confirmed-first-absence",
+      "parentCommit": "d4e6a83e8ae13302bb137830f40afe3abde74108",
+      "commitMessage": "tai(wiki-final): W17 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 1,
+        "alternatives": 4,
+        "references": 0
+      },
+      "evidence": {
+        "key": "kb-gobierno-art18",
+        "verification": "exact historical catalog unit with canonicalId null; no document id Fuentes.BOE.L50de1997 or source article/term in current wiki; editorial notes only. Relevant to theory 2023 q4; official text consulted at https://www.boe.es/eli/es/l/1997/11/27/50 art.18.1; no proof of absence for other keys until searched",
+        "source": "BOE-A-1997-25336"
+      },
+      "remaining": [
+        "W18-L01; remaining absent concepts to identify per lot; W19–W60"
+      ],
+      "next": "W18-L01"
     }
   ],
   "remaining": [
-    "W17–W60; global W13–W16 reconciliation remains partial"
+    "W18-L01; remaining absent concepts to identify per lot; W19–W60"
   ],
-  "next": "W17",
+  "next": "W18-L01",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
