@@ -332,3 +332,6 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Virtualización · ✅ 2023 P63](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63)
 - [Backup diferencial · ✅ 2023 P64](doc:Fuentes.CISA.Backup#ref-backup-2023-p64)
 - [Kubernetes: campos e identidad · ✅ 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity)
+- [Protocolos frente a clientes de correo · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)
+- [ECDSA · ✅ 2023 P69](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69)
+- [Cofirma y formatos de firma · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)
