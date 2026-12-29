@@ -14,3 +14,7 @@ slug: fuentes/tecnologia/nist-fips186
 ## ECDSA
 
 Firma digital basada en curvas elípticas; firma con clave privada y verifica con pública. No cifra el mensaje. La protección del secreto por firma es esencial.
+
+<h2 id="ref-ecdsa-2023-p69">ECDSA: naturaleza del algoritmo</h2>
+
+✅ 2023 P69 A. Elliptic Curve Digital Signature Algorithm es un algoritmo de firma digital, no un estándar de cableado, organismo regulador ni protocolo de enlace. Los distractores genéricos no identifican entidades concretas. [FIPS 186-5](https://csrc.nist.gov/pubs/fips/186-5/final).
