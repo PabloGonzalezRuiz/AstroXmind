@@ -8371,7 +8371,8 @@
         "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
         "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función."
       ],
-      "next": "W21-L01"
+      "next": "W21-L01",
+      "commit": "424e9a9e388a767a5de993641d5c5e72e669c1cd"
     }
   ],
   "remaining": [
@@ -8424,7 +8425,8 @@
     "W19-L01": "e3ee5b912e4b4f7f303a5dac876910f0ed3a7ce7",
     "W20-L01": "4a3522bf6fefc27db5ba88d1beb81620bf4247f8",
     "W20-L02": "4de8cd951f529111492961e685950e2bd2a1a8b0",
-    "W20-L03": "d643e77471d7b3b8d129cf4e6aa104f309c4d759"
+    "W20-L03": "d643e77471d7b3b8d129cf4e6aa104f309c4d759",
+    "W20-L04": "424e9a9e388a767a5de993641d5c5e72e669c1cd"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
