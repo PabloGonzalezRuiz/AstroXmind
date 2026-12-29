@@ -344,3 +344,4 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Portal cautivo · ✅ 2023 P77](doc:Fuentes.RFC8952#ref-captive-2023-p77)
 - [VPN: protocolos (negativa) · ✅ 2023 P78](doc:Fuentes.RFC4301#ref-vpn-2023-p78)
 - [CSMA/CD · ✅ 2023 P79](doc:Fuentes.IEEE8023#ref-csma-2023-p79)
+- [Go y desarrollo backend · ✅ 2023 reserva 4](doc:Fuentes.Programming.Languages#ref-backend-2023-r4)
