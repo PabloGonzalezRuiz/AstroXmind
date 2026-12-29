@@ -28,3 +28,5 @@ Directorio jerárquico de objetos; dominios, árboles y bosques; controladores d
 <h2 id="ref-gpresult-2023-siir1">Directivas resultantes</h2>
 
 ✅ 2023 supuesto II reserva 1 C. gpresult muestra RSoP de usuario y equipo; gpshow, gpprint y gplist no son comandos Windows equivalentes. [Microsoft](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult).
+
+RSoP (Resultant Set of Policy) representa las directivas de grupo efectivamente aplicadas a un usuario/equipo. En Windows, `gpresult /r` genera resumen; `/scope user` o `computer` selecciona ámbito; `/h archivo.html` genera informe. `/s` apunta a un equipo remoto con permisos y conectividad. [Microsoft gpresult](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) requiere una opción de salida salvo ayuda. A gpshow, B gpprint, D gplist son grafías no documentadas como este comando Windows. IV.1. [Volver a la pregunta 1](doc:TAI.Examen.Y2023.S6#ref-q-5aed889c601805c1404365cffc6f786be9825e52695872e36a2e104d75991c82) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

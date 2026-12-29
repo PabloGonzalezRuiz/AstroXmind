@@ -10171,10 +10171,344 @@
       ],
       "next": "W23-L01",
       "commit": "adb0cd91eaa6954366cdcc188974e4a9750c54e1"
+    },
+    {
+      "task": "W23-L01",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "789449ea31a0d1b7e14a0f35bb2b203afa131add",
+      "commitMessage": "tai(wiki-final): W23-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/cisco-poe/types/1-original.md",
+        "semantic/sources/ieee-8023bt/tutorial-power/1-original.md",
+        "semantic/sources/microsoft-gpresult/rsop/1-original.md",
+        "semantic/sources/microsoft-rras/legacy/1-original.md",
+        "semantic/sources/mongodb-copydb/removed/1-original.md",
+        "semantic/sources/oracle-rman/backup-database/1-original.md",
+        "semantic/sources/postgresql-pg-dumpall/description/1-original.md",
+        "semantic/sources/rfc-1661/title/1-original.md",
+        "semantic/sources/rfc-2472/title/1-original.md",
+        "semantic/sources/rfc-2661/title/1-original.md",
+        "semantic/sources/rfc-5072/obsoletes/1-original.md",
+        "semantic/sources/tai-2023-libre/siir5-truncated/1-original.md",
+        "src/content/docs/fuentes/tecnologia/ieee-8023.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "src/content/docs/fuentes/tecnologia/rfc-4301.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii-reservas.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 1,
+        "activeOrContextReferencesAdded": 0,
+        "historicalOrPendingReferencesAdded": 1,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 488,
+        "newDistinctRouteTargets": 489
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:1:1",
+          "Libre-2023-2023Libre1:supuesto ii:1:2",
+          "Libre-2023-2023Libre1:supuesto ii:1:3",
+          "Libre-2023-2023Libre1:supuesto ii:1:4",
+          "Libre-2023-2023Libre1:supuesto ii:1:5"
+        ],
+        "letters": [
+          "c",
+          "b",
+          "d",
+          "a",
+          "b"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout, right column Supuesto II; exact scope and letters checked against bank"
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf",
+          "verification": "Original questionnaire mirror checked, pp.12–14 as relevant; literals, UIDs and provenance unchanged."
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+        "catalogRelevantKeysPresent": [
+          "kb-ipv4-limites",
+          "kb-oracle-rman",
+          "kb-poe",
+          "kb-vpn-pptp",
+          "kb-windows-gpresult"
+        ],
+        "catalogFrequency": {
+          "kb-ipv4-limites": {
+            "directOrdinary": 4,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-oracle-rman": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-poe": {
+            "directOrdinary": 1,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vpn-pptp": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-windows-gpresult": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "semanticDestinations": {
+          "1": {
+            "key": "kb-windows-gpresult",
+            "canonicalDestination": "Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1",
+              "b": "Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1",
+              "c": "Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1",
+              "d": "Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult",
+                "scope": "Windows 10 included; output options required",
+                "originalPath": "semantic/sources/microsoft-gpresult/rsop/1-original.md",
+                "sha256": "1b398464e5609ac36bbc0b6dff8327d27b921d991a2c788ae1a4266d54d238ae"
+              }
+            ],
+            "distinction": {
+              "a": "gpshow no es el comando documentado.",
+              "b": "gpprint no es el comando documentado.",
+              "c": "gpresult muestra conjunto resultante de directivas; /r, /v, /z, /x o /h según necesidad.",
+              "d": "gplist no es el comando documentado."
+            },
+            "program2026": "IV.1"
+          },
+          "2": {
+            "key": "kb-vpn-pptp",
+            "canonicalDestination": "Fuentes.RFC4301#ref-pptp-2023-siir2",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC4301#ref-pptp-2023-siir2",
+              "b": "Fuentes.RFC4301#ref-pptp-2023-siir2",
+              "c": "Fuentes.RFC4301#ref-pptp-2023-siir2",
+              "d": "Fuentes.RFC4301#ref-pptp-2023-siir2"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc2637.html",
+                "scope": "PPTP historic source reused",
+                "originalPath": "semantic/sources/rfc-2637/abstract/1-original.md",
+                "sha256": "04c558f2e15aa26d2fb8a2506bb249b2fc2e6ee21a5df58aac8cff8e0b02868c",
+                "reused": true
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc2661.html",
+                "scope": "RFC title",
+                "originalPath": "semantic/sources/rfc-2661/title/1-original.md",
+                "sha256": "6b598c2df57486f537b83160194d008aa11e3c7c270dddf68c2234551b9cd228"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1661.html",
+                "scope": "RFC title",
+                "originalPath": "semantic/sources/rfc-1661/title/1-original.md",
+                "sha256": "8190d04173b054355bd7c34064365b97b7b661df6670145576830a445d4d5638"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc2472.html",
+                "scope": "RFC title",
+                "originalPath": "semantic/sources/rfc-2472/title/1-original.md",
+                "sha256": "45e7911335fba8ea87d78de6e5a091b85c244ef04f1739c5b33d341ce4a5b4b0"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc5072.html",
+                "scope": "RFC header",
+                "originalPath": "semantic/sources/rfc-5072/obsoletes/1-original.md",
+                "sha256": "b8317cfb668a2ec43bc5d3319cdfe5a550d8a6871ec4a32e1e9d5ff198482a65"
+              },
+              {
+                "url": "https://learn.microsoft.com/es-es/windows-server/remote/remote-access/configure-vpn-protocols",
+                "scope": "Modern deployment default",
+                "originalPath": "semantic/sources/microsoft-rras/legacy/1-original.md",
+                "sha256": "bfe9a201989237e94d1f4be1c958a5de6698fec71396d61986ee586c8f18a012"
+              }
+            ],
+            "distinction": {
+              "a": "RFC 2661 define L2TP, no PPTP.",
+              "b": "RFC 2637 define PPTP, tecnología histórica.",
+              "c": "RFC 1661 define PPP, no PPTP.",
+              "d": "RFC 2472 define IPv6 sobre PPP, obsoleta por RFC 5072."
+            },
+            "program2026": "IV.12 historical only"
+          },
+          "3": {
+            "key": "kb-poe",
+            "canonicalDestination": "Fuentes.IEEE8023#ref-poe-2023-siir3",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEEE8023#ref-poe-2023-siir3",
+              "b": "Fuentes.IEEE8023#ref-poe-2023-siir3",
+              "c": "Fuentes.IEEE8023#ref-poe-2023-siir3",
+              "d": "Fuentes.IEEE8023#ref-poe-2023-siir3"
+            },
+            "sources": [
+              {
+                "url": "https://www.ieee802.org/802_tutorials/2017-07/PracticalPoEtutorial-7-3-17.pdf#page=11",
+                "scope": "IEEE 2017 tutorial draft, corroborated by vendor final documentation",
+                "originalPath": "semantic/sources/ieee-8023bt/tutorial-power/1-original.md",
+                "sha256": "a70fa1f94887cca444a83c070473720901fa77ea1c80544f77d4a9fe65a2e901"
+              },
+              {
+                "url": "https://www.cisco.com/c/en/us/solutions/collateral/enterprise-networks/nb-06-upoe-plus-it-ot-wp-cte-en.html",
+                "scope": "Type 3 PSE can also supply lower classes, not fixed power",
+                "originalPath": "semantic/sources/cisco-poe/types/1-original.md",
+                "sha256": "ea3ec18b0dee1491f422d65f6b8f7191525a910a9fd4b9230546748394574b2b"
+              }
+            ],
+            "distinction": {
+              "a": "Expansión alterada: Power over Ethernet.",
+              "b": "802.3at es PoE+ tipo 2; 802.3bt corresponde a tipos 3/4.",
+              "c": "25,5 W es máximo PD tipo 2; no potencia fija de todo PoE++.",
+              "d": "802.3bt introduce tipos 3 y 4 (máx. PSE 60/90 W; PD 51/71,3 W)."
+            },
+            "program2026": "IV.7–8"
+          },
+          "4": {
+            "key": "kb-oracle-rman",
+            "canonicalDestination": "Fuentes.Oracle.JDBC#ref-rman-2023-siir4",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Oracle.JDBC#ref-rman-2023-siir4",
+              "b": "Fuentes.Oracle.JDBC#ref-rman-2023-siir4",
+              "c": "Fuentes.Oracle.JDBC#ref-rman-2023-siir4",
+              "d": "Fuentes.Oracle.JDBC#ref-rman-2023-siir4"
+            },
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/bradv/backing-up-database.html",
+                "scope": "Oracle Database 19c Backup and Recovery Guide",
+                "originalPath": "semantic/sources/oracle-rman/backup-database/1-original.md",
+                "sha256": "50c4ec22d6ef30c027369da68cb1e548370fb52ac5bc7c000263af2ef9d38fbd"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/current/app-pg-dumpall.html",
+                "scope": "PostgreSQL docs",
+                "originalPath": "semantic/sources/postgresql-pg-dumpall/description/1-original.md",
+                "sha256": "8aa0349f85b0eb083786f576869cfb91e59aa93998b9758066c12e1113c91085"
+              },
+              {
+                "url": "https://www.mongodb.com/docs/database-tools/mongorestore/mongorestore-examples/",
+                "scope": "Historical homonym, no inference of tribunal source",
+                "originalPath": "semantic/sources/mongodb-copydb/removed/1-original.md",
+                "sha256": "a146e7300611e6039b444d784b3093e04456fd3df9ed1b143a6ab9293fa86980"
+              }
+            ],
+            "distinction": {
+              "a": "RMAN Recovery Manager, comando BACKUP DATABASE en su consola.",
+              "b": "DUMPALL no es comando Oracle; pg_dumpall es herramienta PostgreSQL de copia lógica de clúster.",
+              "c": "ORACLE_BCK no es utilidad acreditada del producto para la tarea, no crear concepto.",
+              "d": "COPYDB tiene homónimo documentado MongoDB retirado en 4.2; no utilidad Oracle RMAN."
+            },
+            "program2026": "IV.2/IV.4"
+          },
+          "5": {
+            "key": "kb-ipv4-limites",
+            "canonicalDestination": "Fuentes.RFC1812#ref-gateway-2023-siir5",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC1812#ref-gateway-2023-siir5",
+              "b": "Fuentes.RFC1812#ref-gateway-2023-siir5",
+              "c": "Fuentes.RFC1812#ref-gateway-2023-siir5",
+              "d": "Fuentes.RFC1812#ref-gateway-2023-siir5"
+            },
+            "sources": [
+              {
+                "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=11",
+                "scope": "W22-L01 original context and figure",
+                "originalPath": "semantic/sources/tai-2023-libre/sii-context-prefix/1-original.md",
+                "sha256": "8dbd57f7f5b8f63b3e9b09fd24125114ea9f8c444e438085528c824854a94b20",
+                "reused": true
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc4632.html#section-3.1",
+                "scope": "W22-L01 calculated /26",
+                "originalPath": "semantic/sources/rfc-4632/prefix-size-table/1-original.md",
+                "sha256": "ee1dccaeb4a65cb826ba95289f42cce31aee7891cc6723df7b2c3848aceb9f11",
+                "reused": true
+              },
+              {
+                "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=14",
+                "scope": "Visual inspection p14 confirms original printed sentence ends here; no reconstructed literal",
+                "originalPath": "semantic/sources/tai-2023-libre/siir5-truncated/1-original.md",
+                "sha256": "5ae169ef03af3e2c93f7c58318c41c6af46243b436acf1d9e3270ce12af79b4d"
+              }
+            ],
+            "distinction": {
+              "a": ".191 broadcast de Apps.",
+              "b": ".190 último host de Apps /26; gateway según criterio.",
+              "c": ".193 primer host de DMZ, no Apps.",
+              "d": ".192 red de DMZ, no host."
+            },
+            "program2026": "IV.8–9, literal original incomplete and context sufficient to derive intended response"
+          }
+        },
+        "route": "488 targets preserved; 489 now. One new target historical-only (PPTP), no active priority.",
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero events W22-L02. Manual, no production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, anchor exactness, direct returns, old route and source hashes validated; unrelated groups untouched; grouped build/render and acceptance pending. R2 PPTP legado fuera de prioridad; R3 25,5 W puede corresponder a clase inferior, no máximo de PoE++; R4 RMAN fuente Oracle Backup and Recovery, no JDBC; conservar ancla, revisar ubicación semántica en W56; R5 original p14 termina literalmente en direccionamiento; no reconstruir, cálculo de contexto W22-L01. navigation:check y semantic:check completados con exit 0.",
+        "additional": []
+      },
+      "remaining": [
+        "W24: Auditoría integral convocatoria 2023: 135 grupos, 540 alternativas, plantilla definitiva, anulaciones, literales, fuentes y enlaces; agrupar pruebas y no regenerar; W25–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+        "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
+        "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
+        "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración.",
+        "W24/W56: P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux.",
+        "W24/W56: R2 PPTP legado fuera de prioridad; R3 25,5 W puede corresponder a clase inferior, no máximo de PoE++; R4 RMAN fuente Oracle Backup and Recovery, no JDBC; conservar ancla, revisar ubicación semántica en W56; R5 original p14 termina literalmente en direccionamiento; no reconstruir, cálculo de contexto W22-L01."
+      ],
+      "next": "W24"
     }
   ],
   "remaining": [
-    "W23-L01: 2023 reservas supuesto II, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar cálculo /26 de W22-L01/L02; W25–W60",
+    "W24: Auditoría integral convocatoria 2023: 135 grupos, 540 alternativas, plantilla definitiva, anulaciones, literales, fuentes y enlaces; agrupar pruebas y no regenerar; W25–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
@@ -10186,9 +10520,10 @@
     "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
     "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
     "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración.",
-    "W24/W56: P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux."
+    "W24/W56: P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux.",
+    "W24/W56: R2 PPTP legado fuera de prioridad; R3 25,5 W puede corresponder a clase inferior, no máximo de PoE++; R4 RMAN fuente Oracle Backup and Recovery, no JDBC; conservar ancla, revisar ubicación semántica en W56; R5 original p14 termina literalmente en direccionamiento; no reconstruir, cálculo de contexto W22-L01."
   ],
-  "next": "W23-L01",
+  "next": "W24",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -10238,8 +10573,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W23-L01",
-    "exactScope": "2023 reservas supuesto II, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar cálculo /26 de W22-L01/L02",
+    "task": "W24",
+    "exactScope": "Auditoría integral convocatoria 2023: 135 grupos, 540 alternativas, plantilla definitiva, anulaciones, literales, fuentes y enlaces; agrupar pruebas y no regenerar",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

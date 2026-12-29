@@ -64,19 +64,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> gpshow</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1). gpshow no es el comando documentado.
 
 <p><strong>B) Distractor.</strong> gpprint</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1). gpprint no es el comando documentado.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> gpresult</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1). gpresult muestra conjunto resultante de directivas; /r, /v, /z, /x o /h según necesidad.
 
 <p><strong>D) Distractor.</strong> gplist</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1). gplist no es el comando documentado.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -89,19 +89,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> RFC 2661</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-pptp-2023-siir2). RFC 2661 define L2TP, no PPTP.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> RFC 2637</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-pptp-2023-siir2). RFC 2637 define PPTP, tecnología histórica.
 
 <p><strong>C) Distractor.</strong> RFC 1661</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-pptp-2023-siir2). RFC 1661 define PPP, no PPTP.
 
 <p><strong>D) Distractor.</strong> RFC 2472</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC4301#ref-pptp-2023-siir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC4301#ref-pptp-2023-siir2). RFC 2472 define IPv6 sobre PPP, obsoleta por RFC 5072.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -114,19 +114,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Las siglas corresponden a Power-of-Ethernet.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-poe-2023-siir3). Expansión alterada: Power over Ethernet.
 
 <p><strong>B) Distractor.</strong> Como estándar, recibe la denominación IEEE 802.3at.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-poe-2023-siir3). 802.3at es PoE+ tipo 2; 802.3bt corresponde a tipos 3/4.
 
 <p><strong>C) Distractor.</strong> La alimentación real recibida es de 25,50 Watts.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-poe-2023-siir3). 25,5 W es máximo PD tipo 2; no potencia fija de todo PoE++.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Se subdivide en dos tipos: Tipo 3 y Tipo 4.</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8023#ref-poe-2023-siir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8023#ref-poe-2023-siir3). 802.3bt introduce tipos 3 y 4 (máx. PSE 60/90 W; PD 51/71,3 W).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -139,19 +139,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> RMAN</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4). RMAN Recovery Manager, comando BACKUP DATABASE en su consola.
 
 <p><strong>B) Distractor.</strong> DUMPALL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4). DUMPALL no es comando Oracle; pg_dumpall es herramienta PostgreSQL de copia lógica de clúster.
 
 <p><strong>C) Distractor.</strong> ORACLE_BCK</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4). ORACLE_BCK no es utilidad acreditada del producto para la tarea, no crear concepto.
 
 <p><strong>D) Distractor.</strong> COPYDB</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4). COPYDB tiene homónimo documentado MongoDB retirado en 4.2; no utilidad Oracle RMAN.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -165,19 +165,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> 10.20.30.191</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-gateway-2023-siir5). .191 broadcast de Apps.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> 10.20.30.190</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-gateway-2023-siir5). .190 último host de Apps /26; gateway según criterio.
 
 <p><strong>C) Distractor.</strong> 10.20.30.193</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-gateway-2023-siir5). .193 primer host de DMZ, no Apps.
 
 <p><strong>D) Distractor.</strong> 10.20.30.192</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC1812#ref-gateway-2023-siir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1812#ref-gateway-2023-siir5). .192 red de DMZ, no host.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

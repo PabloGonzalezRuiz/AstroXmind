@@ -270,6 +270,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 
 - [Operadores JavaScript · 2023 supuesto I reserva 1 ANULADA, contexto sin peso](doc:Fuentes.Programming.Languages#ref-kb-js-operators)
 
+- [PPTP y RFC de túneles · ✅ 2023 supuesto II reserva 2 · legado, no priorizar](doc:Fuentes.RFC4301#ref-pptp-2023-siir2)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
