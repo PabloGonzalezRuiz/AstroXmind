@@ -1369,19 +1369,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WS-Addressing</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> WS-Federation</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> WS-SecureConversation</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> WS-Policy</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1393,21 +1393,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Es un método alternativo al descubrimiento de servicios Web.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Define el modelo de programación y la arquitectura de ejecución para desplegar y buscar servicios Web en el entorno Java<br />
 EE.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Define un modo de publicar y encontrar información sobre servicios Web.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Es una organización diseñada para promover la interoperatividad de servicios Web entre plataformas, sistemas operativos y<br />
 lenguajes de programación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1419,19 +1419,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WebKit</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Firefox</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Gecko</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Edge</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1443,19 +1443,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Reconstituted XML Infoset</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> XOP Header</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> XOP Package</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Optimized Document</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1467,19 +1467,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Angular</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Bootstrap</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> React</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> JDBC</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1494,19 +1494,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> SAST (Static Application Security Testing).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> S-SDLC (Secure Software Development Liability Control).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> DAST (Dynamic Application Security Testing).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> SCA (Software Composition Analysis).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1519,25 +1519,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> La perceptibilidad.</p>
 
-⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> La comprensibilidad.</p>
 
-⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> La robustez.</p>
 
-⚠ Destino candidato · contraste pendiente: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
-
-⚠ Revisión previa: Parcial o insuficiente.
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> La operabilidad.</p>
 
-⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1551,19 +1545,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Pruebas del sistema.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Pruebas de implantación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Pruebas de regresión.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Pruebas de integración.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1576,19 +1570,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Usuarios Expertos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Consultor de Sistemas de Información.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Equipo de Formación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Equipo de Proyecto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1600,19 +1594,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JMeter</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Subversion</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Mercurial</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> GIT</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools).
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1774,19 +1768,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> SMTP</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> DNS</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> FTP</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer).
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CMIP</p>
 
-⚠ Registro histórico separado: kb-cmip. Vigencia/exclusión pendiente de contraste.
+[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
