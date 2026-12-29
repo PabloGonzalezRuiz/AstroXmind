@@ -57,19 +57,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Alternativa histórica.</strong> 36</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-js-operators). Contexto sin acierto CPS: como JavaScript, 4 * (3 ** 2) produce 36; el enunciado dice JSON, formato de datos que no ejecuta console.log ni operadores.
 
 <p><strong>B) Alternativa histórica.</strong> -1</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-js-operators). Contexto sin acierto CPS: -1 no resulta de las operaciones JavaScript dadas. JSON no es un lenguaje de ejecución.
 
 <p><strong>C) Alternativa histórica.</strong> 24</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-js-operators). Contexto sin acierto CPS: 24 se obtendría al interpretar erróneamente la potencia como una multiplicación por 2; 3 ** 2 es 9.
 
 <p><strong>D) Alternativa histórica.</strong> Null</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-js-operators). Contexto sin acierto CPS: la expresión no produce null. Null con mayúscula no es el literal JSON null; además JSON no evalúa expresiones.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -82,19 +82,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Domain</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC9110#ref-kb-cookie-domain). Domain delimita los hosts de destino autorizados (dominio y subdominios si procede), no el contexto de la petición entre sitios. Si se omite, la cookie se limita al host de origen.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> SameSite</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC9110#ref-cookie-2023-sir2). SameSite regula el contexto same-site/cross-site; solo Strict cumple la exclusión general descrita en la pregunta. Lax permite ciertas navegaciones superiores seguras y None permite cross-site con Secure, sujeto a políticas del navegador.
 
 <p><strong>C) Distractor.</strong> Secure</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC9110#ref-kb-cookie-secure). Secure limita el envío a canales seguros como HTTPS; no exige mismo sitio.
 
 <p><strong>D) Distractor.</strong> HttpOnly</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC9110#ref-kb-cookie-httponly). HttpOnly impide acceso a la cookie mediante APIs no HTTP como document.cookie; el navegador puede seguir enviándola en peticiones HTTP(S). No es control de mismo sitio.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -106,19 +106,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> $_SESSION</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-php-2023-sir3). $_SESSION: array asociativo superglobal de sesión, accesible desde cualquier ámbito; session_start() inicia o reanuda sesión. No es una variable de entorno; $_ENV sí corresponde a entorno.
 
 <p><strong>B) Distractor.</strong> $SESSION</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-php-2023-sir3). $SESSION: variable de usuario si se declara; no superglobal predefinida de sesión.
 
 <p><strong>C) Distractor.</strong> $_GLOBAL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-php-2023-sir3). $_GLOBAL: denominación alterada, no superglobal estándar; $GLOBALS existe y referencia variables en ámbito global, no sesión.
 
 <p><strong>D) Distractor.</strong> $GLOBAL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-php-2023-sir3). $GLOBAL: denominación alterada, no superglobal estándar; distinguir $GLOBALS (plural) de $_SESSION.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -131,19 +131,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> NumPy</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-numpy). NumPy: biblioteca Python de cálculo científico con ndarray multidimensional y operaciones vectorizadas; no toolkit frontend HTML.
 
 <p><strong>B) Distractor.</strong> ActiveMQ</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-activemq). Apache ActiveMQ: broker de mensajería multiprotocolo, con JMS y otras interfaces; no componentes de presentación web.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Bootstrap</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4). Bootstrap es toolkit frontend CSS/JavaScript con rejilla responsive, clases de estilo y componentes interactivos como modales/desplegables.
 
 <p><strong>D) Distractor.</strong> TensorFlow</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-python-tensorflow). TensorFlow: biblioteca de cálculo tensorial y ML (incluye APIs Keras); no conjunto de componentes HTML. Reutiliza la unidad histórica compartida con 2026 y prospectiva.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -155,19 +155,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JSON.parse()</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8259#ref-json-2023-sir5). JSON.parse(texto) interpreta texto JSON válido y devuelve un valor JavaScript; objeto, array, número, cadena, booleano o null; entrada incorrecta produce SyntaxError.
 
 <p><strong>B) Distractor.</strong> JSON.stringify()</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8259#ref-kb-json-stringify). JSON.stringify(valor) serializa un valor hacia texto JSON (cuando representable), operación inversa conceptual, no analizador.
 
 <p><strong>C) Distractor.</strong> let obj = JSON</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8259#ref-json-2023-sir5). let obj = JSON asigna al objeto JSON incorporado, no convierte un texto.
 
 <p><strong>D) Distractor.</strong> let obj = New JSON</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC8259#ref-json-2023-sir5). New no es palabra reservada new de JavaScript y la expresión es sintácticamente inválida; incluso new JSON() falla porque JSON no es constructor.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

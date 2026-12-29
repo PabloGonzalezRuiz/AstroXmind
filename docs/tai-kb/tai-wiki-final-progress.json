@@ -8373,19 +8373,434 @@
       ],
       "next": "W21-L01",
       "commit": "424e9a9e388a767a5de993641d5c5e72e669c1cd"
+    },
+    {
+      "task": "W21-L01",
+      "status": "five-reserve-questions-source-contrast-complete-W21-closed-pending-grouped-build-and-audit",
+      "parentCommit": "b11d3074dfa0a9171a6889c3eca5975543077529",
+      "commitMessage": "tai(wiki-final): W21-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/apache-activemq/broker/1-original.md",
+        "semantic/sources/ecma262-2023/exponentiation-grammar/1-original.md",
+        "semantic/sources/ecma262-2023/json-object/1-original.md",
+        "semantic/sources/ecma262-2023/json-parse/1-original.md",
+        "semantic/sources/ecma262-2023/json-stringify/1-original.md",
+        "semantic/sources/ietf-rfc6265bis/draft12-samesite/1-original.md",
+        "semantic/sources/ietf-rfc6265bis/draft22-samesite/1-original.md",
+        "semantic/sources/numpy/what-is-numpy/1-original.md",
+        "semantic/sources/php-manual/predefined-variables/1-original.md",
+        "semantic/sources/php-manual/session-start/1-original.md",
+        "semantic/sources/php-manual/session-superglobal/1-original.md",
+        "semantic/sources/rfc-6265/attributes/1-original.md",
+        "semantic/sources/rfc-8259/format-abstract/1-original.md",
+        "semantic/sources/tensorflow/tutorials/1-original.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/programming-languages.md",
+        "src/content/docs/fuentes/tecnologia/rfc-8259.md",
+        "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i-reservas.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "historicalAlternatives": 4,
+        "referencesAdded": 8,
+        "activeOrContextReferencesAdded": 7,
+        "historicalOrPendingReferencesAdded": 1,
+        "canonicalDocumentsReused": 4,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 474,
+        "newDistinctRouteTargets": 482
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto i:1:1",
+          "Libre-2023-2023Libre1:supuesto i:1:2",
+          "Libre-2023-2023Libre1:supuesto i:1:3",
+          "Libre-2023-2023Libre1:supuesto i:1:4",
+          "Libre-2023-2023Libre1:supuesto i:1:5"
+        ],
+        "letters": [
+          "ANULADA",
+          "b",
+          "a",
+          "c",
+          "a"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; right column Supuesto I Preguntas de reserva 1–5, ANULADA B A C A."
+        },
+        "questionnaire": "Prior original questionnaire mirror p. 10; all literal HTML, UIDs and provenance unchanged.",
+        "priorEvidence": "W18–W20 retained. Four existing canonical documents extended only by missing contrast/returns; prior Bootstrap P55 evidence reused; TensorFlow historical catalog and prospective references reused; no new docs/IDs.",
+        "catalogRelevantKeysPresent": [
+          "kb-activemq",
+          "kb-bootstrap",
+          "kb-cookie-domain",
+          "kb-cookie-httponly",
+          "kb-cookie-samesite",
+          "kb-cookie-secure",
+          "kb-js-operators",
+          "kb-json-parse",
+          "kb-json-stringify",
+          "kb-numpy",
+          "kb-php-session",
+          "kb-python-tensorflow"
+        ],
+        "catalogFrequency": {
+          "kb-activemq": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-bootstrap": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-cookie-domain": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-cookie-httponly": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-cookie-samesite": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-cookie-secure": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-js-operators": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-json-parse": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-json-stringify": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-numpy": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-php-session": {
+            "directOrdinary": 0,
+            "directReserve": 1,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-python-tensorflow": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; original catalog and relations immutable.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, II.6, III.2/7–8 and IV.12 context.",
+        "semanticDestinations": {
+          "SIR1": {
+            "key": "kb-js-operators",
+            "canonicalDestination": null,
+            "exactOptionDestinations": {
+              "a": "Fuentes.Programming.Languages#ref-kb-js-operators",
+              "b": "Fuentes.Programming.Languages#ref-kb-js-operators",
+              "c": "Fuentes.Programming.Languages#ref-kb-js-operators",
+              "d": "Fuentes.Programming.Languages#ref-kb-js-operators"
+            },
+            "sources": [
+              {
+                "url": "https://tc39.es/ecma262/2023/multipage/ecmascript-language-expressions.html#sec-exp-operator",
+                "scope": "ECMAScript 2023 §§13.6–13.7 grammar: exponentiation binds more tightly than multiplication.",
+                "originalPath": "semantic/sources/ecma262-2023/exponentiation-grammar/1-original.md",
+                "sha256": "5568d19e7dd67e1e1ca1ec19b0e4a8b2f40f620f049e0ad0ceaffeacdd5123cc"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+                "scope": "RFC 8259 abstract and §§2–3 grammar; no evaluation of JS expressions.",
+                "originalPath": "semantic/sources/rfc-8259/format-abstract/1-original.md",
+                "sha256": "149b8a012e88b18c8904d30bc77615a3877dd28c3385b22a7406d473daadf7dd"
+              }
+            ],
+            "distinction": {
+              "a": "Contexto sin acierto CPS: como JavaScript, 4 * (3 ** 2) produce 36; el enunciado dice JSON, formato de datos que no ejecuta console.log ni operadores.",
+              "b": "Contexto sin acierto CPS: -1 no resulta de las operaciones JavaScript dadas. JSON no es un lenguaje de ejecución.",
+              "c": "Contexto sin acierto CPS: 24 se obtendría al interpretar erróneamente la potencia como una multiplicación por 2; 3 ** 2 es 9.",
+              "d": "Contexto sin acierto CPS: la expresión no produce null. Null con mayúscula no es el literal JSON null; además JSON no evalúa expresiones."
+            },
+            "program2026": "III.2/III.8 contextual. Annulled; no official answer/weight; technical evaluation independent; no inferred CPS annulment motive.",
+            "historicalGroup": "Fuentes.Programming.Languages#ref-kb-js-operators"
+          },
+          "SIR2": {
+            "key": "kb-cookie-samesite",
+            "canonicalDestination": "Fuentes.RFC9110#ref-cookie-2023-sir2",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC9110#ref-kb-cookie-domain",
+              "b": "Fuentes.RFC9110#ref-cookie-2023-sir2",
+              "c": "Fuentes.RFC9110#ref-kb-cookie-secure",
+              "d": "Fuentes.RFC9110#ref-kb-cookie-httponly"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc6265.html#section-4.1.2.3",
+                "scope": "RFC 6265 §§4.1.2.3, 5, 6: Domain, Secure and HttpOnly; source excerpts limited; not RFC 9110.",
+                "originalPath": "semantic/sources/rfc-6265/attributes/1-original.md",
+                "sha256": "bf9816d6efaa56caa154682768f2f94f295c0ac6893aa147a9ce5e4cc97da135"
+              },
+              {
+                "url": "https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-rfc6265bis-12#section-4.1.2.7",
+                "scope": "Archived Internet-Draft revision 12, SameSite modes.",
+                "originalPath": "semantic/sources/ietf-rfc6265bis/draft12-samesite/1-original.md",
+                "sha256": "de8d0ae6aa70312f5b1ef30f383d07b9ad1c1f2f272c95f37dd2c8da00002db6"
+              },
+              {
+                "url": "https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-rfc6265bis-22#section-4.1.2.7",
+                "scope": "Internet-Draft revision 22, §§4.1.2.7, 5.2, 5.6.7.1, storage algorithm None requires secure flag; not a published RFC.",
+                "originalPath": "semantic/sources/ietf-rfc6265bis/draft22-samesite/1-original.md",
+                "sha256": "698a49517c6ee51f4edf4a9c277ef0ce4aad22c8c3a16bf7c6bc3f4acfbf93aa"
+              }
+            ],
+            "distinction": {
+              "a": "Domain delimita los hosts de destino autorizados (dominio y subdominios si procede), no el contexto de la petición entre sitios. Si se omite, la cookie se limita al host de origen.",
+              "b": "SameSite regula el contexto same-site/cross-site; solo Strict cumple la exclusión general descrita en la pregunta. Lax permite ciertas navegaciones superiores seguras y None permite cross-site con Secure, sujeto a políticas del navegador.",
+              "c": "Secure limita el envío a canales seguros como HTTPS; no exige mismo sitio.",
+              "d": "HttpOnly impide acceso a la cookie mediante APIs no HTTP como document.cookie; el navegador puede seguir enviándola en peticiones HTTP(S). No es control de mismo sitio."
+            },
+            "program2026": "III.8/IV.12. Preserve official B; precise Strict vs Lax/None, site vs origin; cookie technical sources RFC6265 and internet-drafts; do not attribute to RFC9110."
+          },
+          "SIR3": {
+            "key": "kb-php-session",
+            "canonicalDestination": "Fuentes.Programming.Languages#ref-php-2023-sir3",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Programming.Languages#ref-php-2023-sir3",
+              "b": "Fuentes.Programming.Languages#ref-php-2023-sir3",
+              "c": "Fuentes.Programming.Languages#ref-php-2023-sir3",
+              "d": "Fuentes.Programming.Languages#ref-php-2023-sir3"
+            },
+            "sources": [
+              {
+                "url": "https://www.php.net/manual/en/reserved.variables.session.php",
+                "scope": "PHP manual $_SESSION scope; PHP 4.1+; superglobal.",
+                "originalPath": "semantic/sources/php-manual/session-superglobal/1-original.md",
+                "sha256": "fd2e162378bb934a3ee3caf438848e1f08cec273ce631d01710fcf5315817ece"
+              },
+              {
+                "url": "https://www.php.net/manual/en/reserved.variables.php",
+                "scope": "Official list, three selected literal entries; other listed names not built-in.",
+                "originalPath": "semantic/sources/php-manual/predefined-variables/1-original.md",
+                "sha256": "9052599a2e78bec3ca56d1b8a7d3fb1fa5774a44bcbee6b5b6191ff20007a974"
+              },
+              {
+                "url": "https://www.php.net/manual/en/function.session-start.php",
+                "scope": "Session lifecycle; cookie identifier, server-side save handlers.",
+                "originalPath": "semantic/sources/php-manual/session-start/1-original.md",
+                "sha256": "5fe5f9bf1c724fa2562be1b7c413290bb7eb398ef65c7f92462e41f6ac9abfb0"
+              }
+            ],
+            "distinction": {
+              "a": "$_SESSION: array asociativo superglobal de sesión, accesible desde cualquier ámbito; session_start() inicia o reanuda sesión. No es una variable de entorno; $_ENV sí corresponde a entorno.",
+              "b": "$SESSION: variable de usuario si se declara; no superglobal predefinida de sesión.",
+              "c": "$_GLOBAL: denominación alterada, no superglobal estándar; $GLOBALS existe y referencia variables en ámbito global, no sesión.",
+              "d": "$GLOBAL: denominación alterada, no superglobal estándar; distinguir $GLOBALS (plural) de $_SESSION."
+            },
+            "program2026": "III.7–8. Preserve official A; session superglobal not environment variable; altered names not invented features."
+          },
+          "SIR4": {
+            "key": "kb-bootstrap",
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Programming.Languages#ref-kb-numpy",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-kb-activemq",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4",
+              "d": "Fuentes.Programming.Languages#ref-kb-python-tensorflow"
+            },
+            "sources": [
+              {
+                "url": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+                "scope": "Existing P55 Bootstrap toolkit; rechecked official documentation.",
+                "originalPath": "semantic/sources/bootstrap/introduction/1-original.md",
+                "sha256": "0656c26ecc69cc0fc8d15ec53dd673e24e7fe87a8b0b468e78d1453a17fc3973",
+                "reused": true
+              },
+              {
+                "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+                "scope": "NumPy official array object; numeric operations.",
+                "originalPath": "semantic/sources/numpy/what-is-numpy/1-original.md",
+                "sha256": "d49048f795582684a1299202fb398446a2bbbf81285f94935f239c2d5d90dae5"
+              },
+              {
+                "url": "https://activemq.apache.org/",
+                "scope": "Apache ActiveMQ project overview; JMS/AMQP/MQTT/STOMP.",
+                "originalPath": "semantic/sources/apache-activemq/broker/1-original.md",
+                "sha256": "8ce8a4db166f3fb12491e37821c46dd63600704418a70bb1810b39b902aeb581"
+              },
+              {
+                "url": "https://www.tensorflow.org/tutorials",
+                "scope": "Official TensorFlow tutorials; Keras model training; reuse catalog kb-python-tensorflow and prior lot.",
+                "originalPath": "semantic/sources/tensorflow/tutorials/1-original.md",
+                "sha256": "863999fbe88d319c61a9a3ee4c749ddcb33dec0429727f3fb012ce677643ccb4"
+              }
+            ],
+            "distinction": {
+              "a": "NumPy: biblioteca Python de cálculo científico con ndarray multidimensional y operaciones vectorizadas; no toolkit frontend HTML.",
+              "b": "Apache ActiveMQ: broker de mensajería multiprotocolo, con JMS y otras interfaces; no componentes de presentación web.",
+              "c": "Bootstrap es toolkit frontend CSS/JavaScript con rejilla responsive, clases de estilo y componentes interactivos como modales/desplegables.",
+              "d": "TensorFlow: biblioteca de cálculo tensorial y ML (incluye APIs Keras); no conjunto de componentes HTML. Reutiliza la unidad histórica compartida con 2026 y prospectiva."
+            },
+            "program2026": "III.7–8; NumPy III.2/II.6, ActiveMQ messaging context, TensorFlow II.6. Existing key kb-python-tensorflow from docs/tai-kb/lote-05-js-python-http.md and prospective-02-ml.md; no second unit, 2026 answer contrast pending W34."
+          },
+          "SIR5": {
+            "key": "kb-json-parse",
+            "canonicalDestination": "Fuentes.RFC8259#ref-json-2023-sir5",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC8259#ref-json-2023-sir5",
+              "b": "Fuentes.RFC8259#ref-kb-json-stringify",
+              "c": "Fuentes.RFC8259#ref-json-2023-sir5",
+              "d": "Fuentes.RFC8259#ref-json-2023-sir5"
+            },
+            "sources": [
+              {
+                "url": "https://tc39.es/ecma262/2023/multipage/structured-data.html#sec-json.parse",
+                "scope": "ECMAScript 2023 §25.5.1; accepts JSON text; optional reviver.",
+                "originalPath": "semantic/sources/ecma262-2023/json-parse/1-original.md",
+                "sha256": "af6f0baf8915bc195ae30da2e9fd2e4075551f1a4fdfa8296a71717fb8e7b3bb"
+              },
+              {
+                "url": "https://tc39.es/ecma262/2023/multipage/structured-data.html#sec-json-object",
+                "scope": "ECMAScript 2023 §25.5 global ordinary JSON object has no [[Construct]] and no [[Call]].",
+                "originalPath": "semantic/sources/ecma262-2023/json-object/1-original.md",
+                "sha256": "03d86c786f3b99f17918994fcc7d5e17efd3496c3a710cf626b37ae8056ac3bf"
+              },
+              {
+                "url": "https://tc39.es/ecma262/2023/multipage/structured-data.html#sec-json.stringify",
+                "scope": "ECMAScript 2023 §25.5.2 serialization; cyclic structures throw TypeError.",
+                "originalPath": "semantic/sources/ecma262-2023/json-stringify/1-original.md",
+                "sha256": "e75a6578e2f1e6b1bccb5e34827737ed45102bacf3d8e2b0c24915f6bdccc477"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+                "scope": "JSON grammar, not parse/stringify API.",
+                "originalPath": "semantic/sources/rfc-8259/format-abstract/1-original.md",
+                "sha256": "149b8a012e88b18c8904d30bc77615a3877dd28c3385b22a7406d473daadf7dd",
+                "reused": true
+              }
+            ],
+            "distinction": {
+              "a": "JSON.parse(texto) interpreta texto JSON válido y devuelve un valor JavaScript; objeto, array, número, cadena, booleano o null; entrada incorrecta produce SyntaxError.",
+              "b": "JSON.stringify(valor) serializa un valor hacia texto JSON (cuando representable), operación inversa conceptual, no analizador.",
+              "c": "let obj = JSON asigna al objeto JSON incorporado, no convierte un texto.",
+              "d": "New no es palabra reservada new de JavaScript y la expresión es sintácticamente inválida; incluso new JSON() falla porque JSON no es constructor."
+            },
+            "program2026": "III.8. Exact ECMAScript API vs format RFC8259; wrong expressions are not separate fictitious concepts."
+          }
+        },
+        "route": "474 distinct targets retained; 7 knowledge/context targets and 1 historical-only target added, 482 total. Reservation official answers remain reserve, not ordinary frequency/weight.",
+        "W21Closure": {
+          "groups": 5,
+          "alternatives": 20,
+          "officialAnswers": 4,
+          "annulledQuestions": 1,
+          "historicalAlternatives": 4,
+          "exactLinks": 20,
+          "status": "Focused closure; global W24/W56/W58 audit pending."
+        },
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero JSONL events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors and direct returns, prior route targets, source hashes and 20 links verified; node runtime exponentiation/parse/stringify/JSON-invalid/new SyntaxError or TypeError tests passed; historical route placement checked; navigation/semantic tests next; grouped build/render and acceptance pending. navigation:check valid 396 documents; semantic:check OK; git diff --check OK; earlier checkpoints and remote bindings unchanged; navigation ledger byte-identical; full build/render and CI grouped at acceptance gate."
+      },
+      "remaining": [
+        "W22-L01: 2023 supuesto II ordinario 1–5; W22–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador."
+      ],
+      "next": "W22-L01"
     }
   ],
   "remaining": [
-    "W21-L01: 2023 supuesto I reservas 1–5; W21–W60",
+    "W22-L01: 2023 supuesto II ordinario 1–5; W22–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
     "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
     "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
     "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
-    "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función."
+    "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+    "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador."
   ],
-  "next": "W21-L01",
+  "next": "W22-L01",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -8430,8 +8845,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W21-L01",
-    "exactScope": "2023 supuesto I reservas, preguntas 1–5 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S4; primera anulada; contrastar texto y definitiva CPS y reutilizar destinos ya trabajados en W18–W20. No atribuir acierto ni peso a anuladas. Cerrar W21 y continuar W22-L01.",
+    "task": "W22-L01",
+    "exactScope": "2023 supuesto II ordinario, preguntas 1–5 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S5; contrastar texto y definitiva CPS y reutilizar destinos ya trabajados en W18–W21. Continuar W22-L02, 6–10.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

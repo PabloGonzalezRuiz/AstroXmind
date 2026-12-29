@@ -95,6 +95,8 @@ Distinguir [RabbitMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq) y [Ka
 
 ⚠ 2023 P55 B. La documentación oficial lo identifica como toolkit frontend, con CSS y componentes JavaScript, no exclusivamente framework JavaScript. [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
+✅ 2023 supuesto I reserva 4 C. Bootstrap proporciona rejilla responsive y clases CSS, además de componentes interactivos JavaScript como dropdowns y modales. Es toolkit frontend, no toda la lógica de una aplicación. Distinguir [NumPy](doc:Fuentes.Programming.Languages#ref-kb-numpy), [ActiveMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-activemq) y [TensorFlow](doc:Fuentes.Programming.Languages#ref-kb-python-tensorflow). [Documentación 5.3](https://getbootstrap.com/docs/5.3/getting-started/introduction/). III.7/III.8. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S4#ref-q-3aba4ed874745457be456da3ebc45e026e6a5f5d5e51898e3e0eaa2f93606115) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p60">Control de versiones frente a pruebas</h2>
 
@@ -215,3 +217,7 @@ Distinguir [RabbitMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq) y [Ka
 <h2 id="ref-kb-apache-kafka">Apache Kafka</h2>
 
 ⚠ 2023 supuesto I P20 C. Plataforma distribuida de flujos de eventos: productores publican eventos en topics, almacenados durablemente en particiones; consumidores se suscriben y procesan los registros. La retención permite lectura posterior/reprocesamiento, según configuración. RabbitMQ también soporta streams; no reducir la distinción a una oposición absoluta cola frente a flujo. No es una herramienta de CI/CD. [Introducción oficial](https://kafka.apache.org/intro/). [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-activemq">Apache ActiveMQ</h2>
+
+⚠ 2023 supuesto I reserva 4 B. Broker de mensajes de código abierto para integrar aplicaciones de modo desacoplado; soporta JMS y protocolos como AMQP, STOMP y MQTT. Puede participar en arquitectura distribuida o mensajería web, pero no es toolkit visual HTML. Reutilizar contraste con [RabbitMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq) y [Kafka](doc:Fuentes.Desarrollo.Herramientas#ref-kb-apache-kafka), sin presumir igualdad de protocolos o semántica. [Proyecto oficial](https://activemq.apache.org/). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S4#ref-q-3aba4ed874745457be456da3ebc45e026e6a5f5d5e51898e3e0eaa2f93606115) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

@@ -64,7 +64,17 @@ button { color: white; background-color: navy; }
 
 <h2 id="ref-php-2023-sir3">PHP: sesión</h2>
 
-✅ 2023 supuesto I reserva 3 A. `$_SESSION` es una variable superglobal de sesión, no una variable de entorno en sentido estricto. `$SESSION`, `$_GLOBAL` y `$GLOBAL` no son superglobales estándar; `$GLOBALS` sí existe con otra función. [PHP](https://www.php.net/manual/en/reserved.variables.session.php).
+✅ 2023 supuesto I reserva 3 A. `$_SESSION` es un array asociativo superglobal accesible en todos los ámbitos del script. `session_start()` inicia/reanuda una sesión y carga datos asociados a su identificador; se pueden guardar datos entre peticiones mediante el gestor de almacenamiento de sesión. El identificador de sesión puede viajar en cookie; no confundirlo con todos los datos de sesión.
+
+| Nombre | Función |
+| --- | --- |
+| `$_SESSION` | Datos de sesión. |
+| `$_ENV` | Variables de entorno (por eso «variable de entorno» en el enunciado es impreciso). |
+| `$GLOBALS` | Referencias a variables del ámbito global. |
+| `$SESSION`, `$_GLOBAL`, `$GLOBAL` | No son superglobales predefinidas; se podrían declarar como variables ordinarias. |
+
+[Manual PHP: sesión](https://www.php.net/manual/en/reserved.variables.session.php) · [session_start()](https://www.php.net/manual/en/function.session-start.php) · [variables predefinidas](https://www.php.net/manual/en/reserved.variables.php). III.7/III.8. [Volver a la pregunta 3](doc:TAI.Examen.Y2023.S4#ref-q-85143a511d2f208df25f55dbf4c414a52757278d8a671de3af064b3f38453e92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-kb-fortran">Fortran</h2>
 
@@ -81,3 +91,17 @@ button { color: white; background-color: navy; }
 <h2 id="ref-kb-xsl">XSL · transformación y formato XML</h2>
 
 ⚠ 2023 supuesto I P17 C. Extensible Stylesheet Language: familia de estilo XML; [XSL 1.1](https://www.w3.org/TR/2006/REC-xsl11-20061205/) distingue XSLT (transformar documentos XML) y un vocabulario XML de objetos de formato (XSL-FO, presentación/paginación). XSL puede transformar a HTML y generar estilos; CSS es el mecanismo habitual de presentación directa del frontal HTML. No confundir XSL con XSLT únicamente ni negar su carácter de lenguaje de estilo. [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S3#ref-q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-js-operators">Operadores JavaScript · reserva I P1 anulada</h2>
+
+**Histórica · 2023 supuesto I reserva 1 ANULADA por CPS; no existe respuesta oficial ni peso de acierto.** El enunciado dice JSON, pero presenta código JavaScript. JSON es un formato de intercambio de datos, no un lenguaje para evaluar expresiones ni ejecutar instrucciones. [RFC 8259 §§2–3](https://www.rfc-editor.org/rfc/rfc8259.html) · [tipos y sintaxis](doc:Fuentes.RFC8259#ref-kb-json-types).
+
+Interpretación técnica independiente en ECMAScript: la exponenciación (`**`) tiene mayor precedencia que la multiplicación (`*`); `4 * 3 ** 2` equivale a `4 * (3 ** 2)`, esto es 4 × 9 = 36. No produce -1, 24 ni null. El literal JSON válido se escribe `null`, en minúsculas. [ECMAScript 2023 §§13.6–13.7](https://tc39.es/ecma262/2023/multipage/ecmascript-language-expressions.html#sec-exp-operator). La interpretación técnica **no constituye respuesta oficial** ni prueba por qué se anuló. III.2/III.8, contexto histórico exclusivamente por esta relación. [Volver a la pregunta 1](doc:TAI.Examen.Y2023.S4#ref-q-9c38f1bc3d9f84251aa111cc1ce77868f85579e3667bd512ed4e857ae47388fc) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-numpy">NumPy</h2>
+
+⚠ 2023 supuesto I reserva 4 A. Biblioteca de cálculo científico Python: arrays multidimensionales `ndarray`, con operaciones vectorizadas, álgebra lineal y cálculo numérico. No es toolkit para interfaz HTML. [Manual oficial](https://numpy.org/doc/stable/user/whatisnumpy.html). [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S4#ref-q-3aba4ed874745457be456da3ebc45e026e6a5f5d5e51898e3e0eaa2f93606115) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-python-tensorflow">TensorFlow · Python y aprendizaje automático</h2>
+
+⚠ 2023 supuesto I reserva 4 D. Biblioteca abierta de cálculo tensorial y aprendizaje automático para investigación y producción. Incluye APIs Keras para definir y entrenar modelos; en Python `import tensorflow as tf` importa el módulo y le asigna alias (requiere instalación). No es toolkit de componentes web. [Tutoriales oficiales](https://www.tensorflow.org/tutorials). Reutilización de la unidad histórica `kb-python-tensorflow` (2023 reserva y 2026 supuesto I; nueva vinculación 2026 pendiente de W34). Programa II.6, vinculación prospectiva por separado. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S4#ref-q-3aba4ed874745457be456da3ebc45e026e6a5f5d5e51898e3e0eaa2f93606115) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

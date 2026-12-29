@@ -268,6 +268,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [STARTTLS · 2023 supuesto I P15 ANULADA, contexto sin peso](doc:Fuentes.Mail.Protocols#ref-kb-starttls)
 - [WPA2 · 2023 supuesto I P15 ANULADA, contexto sin peso](doc:Fuentes.IEEE80211#ref-kb-wpa2)
 
+- [Operadores JavaScript · 2023 supuesto I reserva 1 ANULADA, contexto sin peso](doc:Fuentes.Programming.Languages#ref-kb-js-operators)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -524,3 +526,10 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Diseño inclusivo · distractor 2023 supuesto I P18](doc:Fuentes.W3C.WCAG#ref-kb-inclusive-design)
 - [RabbitMQ · distractor 2023 supuesto I P20](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq)
 - [Apache Kafka · distractor 2023 supuesto I P20](doc:Fuentes.Desarrollo.Herramientas#ref-kb-apache-kafka)
+- [Cookie Domain · distractor 2023 supuesto I reserva 2](doc:Fuentes.RFC9110#ref-kb-cookie-domain)
+- [Cookie Secure · distractor 2023 supuesto I reserva 2](doc:Fuentes.RFC9110#ref-kb-cookie-secure)
+- [Cookie HttpOnly · distractor 2023 supuesto I reserva 2](doc:Fuentes.RFC9110#ref-kb-cookie-httponly)
+- [NumPy · distractor 2023 supuesto I reserva 4](doc:Fuentes.Programming.Languages#ref-kb-numpy)
+- [ActiveMQ · distractor 2023 supuesto I reserva 4](doc:Fuentes.Desarrollo.Herramientas#ref-kb-activemq)
+- [TensorFlow · distractor 2023 supuesto I reserva 4 / relación 2026 pendiente](doc:Fuentes.Programming.Languages#ref-kb-python-tensorflow)
+- [JSON.stringify · distractor 2023 supuesto I reserva 5](doc:Fuentes.RFC8259#ref-kb-json-stringify)
