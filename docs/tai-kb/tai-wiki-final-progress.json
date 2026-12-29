@@ -3,7 +3,7 @@
   "base": "36437f63d9c8c7e112b15e957c90c72b875173c2",
   "branch": "lab/chain-03-ipv4",
   "pr": 257,
-  "status": "in-progress-not-accepted",
+  "status": "paused-at-consistent-checkpoint-not-accepted",
   "constraints": {
     "production": false,
     "xmindGenerated": false,
@@ -649,10 +649,37 @@
         "W18-L02 (2023 theory questions 6–10) then remaining five-question lots; W13–W17 global gaps; W19–W60; grouped build pending"
       ],
       "next": "W18-L02"
+    },
+    {
+      "task": "W18-L01-VALIDATION",
+      "status": "passed-grouped-build-and-target-checks-not-final-acceptance",
+      "parentCommit": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
+      "commitMessage": "docs(tai): persist W18-L01 checkpoint and exact candidate evidence [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "strategicReferences": 206
+      },
+      "evidence": {
+        "local": "groupedLocalValidation",
+        "remote": "remoteValidation",
+        "limitations": "W13–W17 partial global; W10–W11 not accepted; W18 incomplete; no physical desktop/TCL test, no production deployment, no guarantee of passing"
+      },
+      "remaining": [
+        "W18-L02 (2023 theory questions 6–10) onward",
+        "W13–17 reconcile per lot",
+        "W19–W60 including semantic global audit, novelty/prospective review and visual acceptance"
+      ],
+      "next": "W18-L02"
     }
   ],
   "remaining": [
-    "W18-L02 (2023 theory questions 6–10) then remaining five-question lots; W13–W17 global gaps; W19–W60; grouped build pending"
+    "W18-L02 (2023 theory questions 6–10) onward",
+    "W13–17 reconcile per lot",
+    "W19–W60 including semantic global audit, novelty/prospective review and visual acceptance"
   ],
   "next": "W18-L02",
   "remoteCheckpoints": {
@@ -665,6 +692,76 @@
     "W07": "ba94e90b47f2176abdbc8466f5c42767c22bbe2c",
     "W08": "867cf30ff37999498a9655321fc496202d91f920",
     "W09-fix": "255baf32edecb381dc05696cebfcd97a6efa4a9a",
-    "W09-memory-fix": "f9e15bbb950a088fc8d173cea6882ba3ffa9864d"
+    "W09-memory-fix": "f9e15bbb950a088fc8d173cea6882ba3ffa9864d",
+    "W09": "a81538d443b406704d550ba6ad63d09c78ec5b47",
+    "W10": "155e9a256cb9a97c9b454e581a1d3be49e1bd1ee",
+    "W11": "18e034178452bf0320fd7ab695f14668087cd73a",
+    "W12": "1466a4e225d68c1662285869c4fd26121213ef50",
+    "W13": "ea8535f8693bb88074dfb933077eb787eae23689",
+    "W14": "bb83d3431d94911b87cdb2d042d27d3e7d3c7f22",
+    "W15": "7f06e494b7514db9749e5d948e531b70d18d7286",
+    "W16": "de2ba02fbc3fdb942ea3b73c6d5db2e1a38d8d79",
+    "W17": "149fa69f7822e3ee168c1e2277ba7375951b8fbd",
+    "W18-L01": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5"
+  },
+  "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
+  "resume": {
+    "task": "W18-L02",
+    "exactScope": "2023 teoría ordinaria, preguntas 6–10 (cinco grupos, veinte alternativas)",
+    "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
+    "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+    "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
+    "templateZipLibraryId": "libfile_61ca6ee2b2148191988722837850b196",
+    "procedure": "Reconciliar W13–17 para cada lote; contrastar texto y vigencia con fuentes primarias; no volver a elaborar unidades ya contrastadas; separar contexto, distractores alterados/inventados/obsoletos. Registrar cada lote. El manifiesto previo sigue siendo una matriz de base, no se reescribe ni sustituye."
+  },
+  "groupedLocalValidation": {
+    "sha": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
+    "nodeHeapMiB": 2240,
+    "pages": 382,
+    "navIds": 366,
+    "referencesEdges": 3343,
+    "originalStrategicReferences": 193,
+    "newStrategicReferences": 13,
+    "distinctStrategicTargets": 206,
+    "renderedTestsPassed": 494,
+    "navigationTestsPassed": 46,
+    "semanticCheck": "OK",
+    "originalUidOccurrences": 675,
+    "literalOptions": 2700,
+    "returnedToExamAndRoute": 675,
+    "correctCandidateLinks": 364,
+    "correctWithoutCandidateLinks": 293,
+    "distractorCandidateLinks": 501,
+    "distractorWithoutCandidateLinks": 1470,
+    "annulledOptions": 72,
+    "first5Theory2023OptionsContrastedAndLinked": 20,
+    "sourceLedgerPreserved": true,
+    "existingCanonicalEdits": "only new anchor ACID in existing PostgreSQL document; law article 18.1 newly added as canonical partial; earlier legal pages unchanged",
+    "scope": "structure and focused source contrasts only; no human acceptance, no global sufficiency, no physical-device/browser test"
+  },
+  "candidateEntry": {
+    "id": "TAI.AprobadoEstrategico",
+    "compiledPath": "/AstroXmind/tai/aprobado-estrategico/",
+    "repoPath": "src/content/docs/tai/aprobado-estrategico.md",
+    "productionPublished": false,
+    "candidateOnly": true
+  },
+  "remoteValidation": {
+    "sha": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
+    "ci": {
+      "runId": 52416275037,
+      "conclusion": "success"
+    },
+    "wiki": {
+      "runId": 52416264820,
+      "conclusion": "success"
+    },
+    "artifact": {
+      "id": 18100687247,
+      "name": "astro-xmind-site",
+      "sizeBytes": 137147927,
+      "expired": false
+    },
+    "checkpointCommitPolicy": "documentation-only manifest commit after verified candidate; [skip ci] to avoid rebuilding unchanged code/content; no promotion permitted. Validate next content checkpoint normally."
   }
 }
