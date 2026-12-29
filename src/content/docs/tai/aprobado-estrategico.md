@@ -235,3 +235,6 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [CE art. 9: principios constitucionales · ✅ 2026](doc:Constitucion1978.TituloPreliminar.Articulo009)
 - [CE art. 99: investidura · ✅ 2026 / distractor](doc:Constitucion1978.TituloIV.Articulo099)
 - [ACID: significado de las cuatro propiedades · ✅ 2023](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-acid)
+- [CE art. 28: libertad sindical · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028)
+- [CE art. 20: libertades de expresión y creación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020)
+- [CE art. 19: residencia y circulación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019)

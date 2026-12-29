@@ -524,12 +524,41 @@
         "W15–W60; otros destinos C pendientes"
       ],
       "next": "W15"
+    },
+    {
+      "task": "W15",
+      "status": "partial-reuse-rights-and-art66",
+      "parentCommit": "787902810cafa4816a8c4dc196a42b4ab46a14f9",
+      "commitMessage": "tai(wiki-final): W15 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2024/teoria.md",
+        "src/content/docs/tai/convocatorias/2026/teoria.md"
+      ],
+      "processed": {
+        "questions": 2,
+        "referencesAdded": 3
+      },
+      "evidence": {
+        "context": "CE artículos 19, 20, 28: texto original local y sección primera exactos; art. 66 reutilizado en las cuatro alternativas; se preserva el vínculo contextual art. 99",
+        "newReferences": [
+          "kb-ce-art19",
+          "kb-ce-art20",
+          "kb-ce-art28"
+        ],
+        "pending": "resto del catálogo sin reconciliar"
+      },
+      "remaining": [
+        "W16–W60; W13-W15 remaining reconciliation"
+      ],
+      "next": "W16"
     }
   ],
   "remaining": [
-    "W15–W60; otros destinos C pendientes"
+    "W16–W60; W13-W15 remaining reconciliation"
   ],
-  "next": "W15",
+  "next": "W16",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",

@@ -107,7 +107,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Derecho a sindicarse libremente.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028). Derecho de sindicación (art. 28.1) en la sección primera.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Derecho a la propiedad privada.</p>
 
@@ -115,11 +115,11 @@ Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Con
 
 <p><strong>C) Distractor.</strong> Derecho a la producción y creación literaria, artística, científica y técnica.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020). Creación literaria, artística, científica y técnica (art. 20.1.b) en la sección primera.
 
 <p><strong>D) Distractor.</strong> Derecho a elegir libremente su residencia.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019). Elegir residencia (art. 19) en la sección primera.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -132,7 +132,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Derecho a sindicarse libremente.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028). Derecho de sindicación (art. 28.1) en la sección primera.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Derecho a la propiedad privada.</p>
 
@@ -140,11 +140,11 @@ Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Con
 
 <p><strong>C) Distractor.</strong> Derecho a la producción y creación literaria, artística, científica y técnica.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020). Creación literaria, artística, científica y técnica (art. 20.1.b) en la sección primera.
 
 <p><strong>D) Distractor.</strong> Derecho a elegir libremente su residencia.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019). Elegir residencia (art. 19) en la sección primera.
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

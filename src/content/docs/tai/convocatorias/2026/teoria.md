@@ -261,19 +261,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.</p>
 
-⚠ Destino candidato · contraste pendiente: [Cortes Generales (CE, art. 66)](doc:Constitucion1978.TituloIII.CapituloI.Articulo066).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). Las tres funciones directas constan en art. 66.2.
 
 <p><strong>B) Distractor.</strong> Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La enumeración del art. 66.2 no atribuye estas tres competencias como conjunto. Para la investidura: [art. 99](doc:Constitucion1978.TituloIV.Articulo099).
 
 <p><strong>C) Distractor.</strong> Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La potestad legislativa de las Cortes no equivale a dictar decretos-leyes por el Gobierno.
 
 <p><strong>D) Distractor.</strong> Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo.</p>
 
-⚠ Destino candidato · contraste pendiente: [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La lista de funciones directas del art. 66.2 no es la ofrecida.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -286,19 +286,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.</p>
 
-⚠ Destino candidato · contraste pendiente: [Cortes Generales (CE, art. 66)](doc:Constitucion1978.TituloIII.CapituloI.Articulo066).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). Las tres funciones directas constan en art. 66.2.
 
 <p><strong>B) Distractor.</strong> Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.</p>
 
-⚠ Destino candidato · contraste pendiente: [Documento canónico Constitucion1978.TituloIV.Articulo099](doc:Constitucion1978.TituloIV.Articulo099).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La enumeración del art. 66.2 no atribuye estas tres competencias como conjunto. Para la investidura: [art. 99](doc:Constitucion1978.TituloIV.Articulo099).
 
 <p><strong>C) Distractor.</strong> Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La potestad legislativa de las Cortes no equivale a dictar decretos-leyes por el Gobierno.
 
 <p><strong>D) Distractor.</strong> Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo.</p>
 
-⚠ Destino candidato · contraste pendiente: [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo066). La lista de funciones directas del art. 66.2 no es la ofrecida.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
