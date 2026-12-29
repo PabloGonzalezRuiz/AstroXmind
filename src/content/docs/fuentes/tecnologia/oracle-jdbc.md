@@ -29,3 +29,7 @@ A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente O
 <h2 id="ref-plsql-2023-si5">Oracle PL/SQL</h2>
 
 ✅ 2023 supuesto I P5 B. PL/SQL es la extensión procedimental de SQL de Oracle; permite bloques, variables, control de flujo y sentencias SQL. Los procedimientos y funciones almacenados se compilan en la base de datos. Transact-SQL corresponde principalmente a SQL Server; Fortran y COBOL son lenguajes de propósito general, no la extensión procedimental de Oracle. [Oracle PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html).
+
+<h2 id="ref-rman-2023-siir4">Oracle Recovery Manager</h2>
+
+✅ 2023 supuesto II reserva 4 A. RMAN realiza copias y recuperación de Oracle Database. DUMPALL, ORACLE_BCK y COPYDB no son el comando Oracle solicitado; pg_dumpall pertenece a PostgreSQL. [Oracle RMAN](https://docs.oracle.com/en/database/oracle/oracle-database/19/bradv/).
