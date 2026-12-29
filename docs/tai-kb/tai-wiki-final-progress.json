@@ -869,7 +869,8 @@
         "W13–17 ongoing per lot",
         "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
       ],
-      "next": "W18-L03"
+      "next": "W18-L03",
+      "commit": "e26f5d06a21db234f18fa5d9f77edd99d77937c3"
     }
   ],
   "remaining": [
@@ -898,7 +899,8 @@
     "W15": "7f06e494b7514db9749e5d948e531b70d18d7286",
     "W16": "de2ba02fbc3fdb942ea3b73c6d5db2e1a38d8d79",
     "W17": "149fa69f7822e3ee168c1e2277ba7375951b8fbd",
-    "W18-L01": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5"
+    "W18-L01": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
+    "W18-L02": "e26f5d06a21db234f18fa5d9f77edd99d77937c3"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
