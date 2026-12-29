@@ -1,0 +1,1 @@
+GRANT — define access privileges

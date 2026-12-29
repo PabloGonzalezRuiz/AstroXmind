@@ -17,4 +17,6 @@ slug: fuentes/tecnologia/usb-if
 - La capacidad depende de host, dispositivo, cable y protocolo
 - USB Power Delivery es negociación de energía.
 
+⚠ Distractor 2023 P21 A. USB Tipo C (USB-C) es el conector de la [especificación USB-IF](https://www.usb.org/usb-type-cr-cable-and-connector-specification); no es una denominación exclusiva de Apple. Apple lo utiliza en iPhone 15 y posteriores, según [soporte Apple](https://support.apple.com/en-us/105099). Distinguir de [Lightning](doc:Fuentes.Apple.Connectors#ref-kb-lightning). [Volver a la pregunta 21](doc:TAI.Examen.Y2023.S1#ref-q-301eb4e2ac0f4ab3799b0bbc32eca235e244ca1c59e7151193bf3d8ddcb98dee) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 [Referencia 1](https://www.usb.org/usb-32-0) · Conocimiento histórico; relación con exámenes candidata.

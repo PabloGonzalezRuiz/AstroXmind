@@ -1301,14 +1301,342 @@
       ],
       "next": "W18-L05",
       "commit": "1063715ed341075947d7ef0193bfe02082230ccb"
+    },
+    {
+      "task": "W18-L05",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "320e0b8a86ff3c58b3e9a96f2433627604400158",
+      "commitMessage": "tai(wiki-final): W18-L05 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/apple-connectors/firewire-2002/1-original.md",
+        "semantic/sources/apple-connectors/lightning-2012/1-original.md",
+        "semantic/sources/apple-connectors/lightning-cable/1-original.md",
+        "semantic/sources/apple-connectors/usb-c-iphone/1-original.md",
+        "semantic/sources/computer-architecture/cisc-microprogramming/1-original.md",
+        "semantic/sources/computer-architecture/cpu-alu/1-original.md",
+        "semantic/sources/computer-architecture/multiplexer/1-original.md",
+        "semantic/sources/computer-architecture/risc-arm/1-original.md",
+        "semantic/sources/kubernetes-architecture/deployment/1-original.md",
+        "semantic/sources/kubernetes-architecture/historical-basic-objects/1-original.md",
+        "semantic/sources/kubernetes-architecture/job/1-original.md",
+        "semantic/sources/kubernetes-architecture/namespace/1-original.md",
+        "semantic/sources/kubernetes-architecture/pod/1-original.md",
+        "semantic/sources/kubernetes-architecture/service/1-original.md",
+        "semantic/sources/kubernetes-architecture/volume/1-original.md",
+        "semantic/sources/postgresql-sql/p22-delete/1-original.md",
+        "semantic/sources/postgresql-sql/p22-dropdatabase/1-original.md",
+        "semantic/sources/postgresql-sql/p22-dropindex/1-original.md",
+        "semantic/sources/postgresql-sql/p22-droptable/1-original.md",
+        "semantic/sources/postgresql-sql/p22-grant/1-original.md",
+        "semantic/sources/postgresql-sql/p22-insert/1-original.md",
+        "semantic/sources/postgresql-sql/p22-update/1-original.md",
+        "semantic/sources/usb-if/type-c-spec/1-original.md",
+        "src/content/docs/fuentes/tecnologia/apple-connectors.mdx",
+        "src/content/docs/fuentes/tecnologia/computer-architecture.md",
+        "src/content/docs/fuentes/tecnologia/kubernetes-architecture.md",
+        "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "src/content/docs/fuentes/tecnologia/usb-if.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 7,
+        "activeOrContextReferencesAdded": 5,
+        "historicalOrPendingReferencesAdded": 2,
+        "canonicalDocumentsReused": 4,
+        "canonicalDocumentsAdded": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:21",
+          "Libre-2023-2023Libre1:primera parte:0:22",
+          "Libre-2023-2023Libre1:primera parte:0:23",
+          "Libre-2023-2023Libre1:primera parte:0:24",
+          "Libre-2023-2023Libre1:primera parte:0:25"
+        ],
+        "letters": [
+          "d",
+          "a",
+          "b",
+          "b",
+          "a"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 21–25"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; exact keys and alias Lightning. 4 existing canonical documents reused: USB-IF, PostgreSQL, Kubernetes, computer architecture. Only Apple connectors added, no prior canonical destination.",
+        "catalogRelevantKeysPresent": [
+          "kb-cisc",
+          "kb-cpu",
+          "kb-cpu-alu",
+          "kb-firewire",
+          "kb-k8s-deployment",
+          "kb-k8s-job",
+          "kb-kubernetes-objects",
+          "kb-lightning",
+          "kb-memory",
+          "kb-multiplexer",
+          "kb-risc",
+          "kb-sql-command-types",
+          "kb-system-bus",
+          "kb-usb"
+        ],
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, II.1, II.2, III.3, IV.3; Lightning/FireWire historical context, weight pending W43; no obsolete assertion.",
+        "semanticDestinations": {
+          "kb-lightning": {
+            "canonicalDestination": "Fuentes.Apple.Connectors#ref-kb-lightning",
+            "sources": [
+              {
+                "url": "https://www.usb.org/usb-type-cr-cable-and-connector-specification",
+                "scope": "USB-IF título de la especificación y descripción del ecosistema USB, no propiedad exclusiva Apple.",
+                "originalPath": "semantic/sources/usb-if/type-c-spec/1-original.md",
+                "sha256": "ad92537735c9d5cba4384c373f661b6218040996200014d395531d25fb2a564f"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2012/09/12Apple-Introduces-iPhone-5/",
+                "scope": "Comunicado Apple 12/09/2012, origen y diseño reversible/digital.",
+                "originalPath": "semantic/sources/apple-connectors/lightning-2012/1-original.md",
+                "sha256": "8bdb2b9807f76a074c9856308c7899944e6a5a94c125509b89c0194a02f85f0f"
+              },
+              {
+                "url": "https://www.apple.com/es/shop/product/muqw3zm/a/cable-de-conector-lightning-a-usb-1-m",
+                "scope": "Ficha Apple de cable, descripción y modelos compatibles.",
+                "originalPath": "semantic/sources/apple-connectors/lightning-cable/1-original.md",
+                "sha256": "37de319bf674e827224aa70a62d3ffd4e637d24f48d09f2a6242ec18731fb239"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2002/04/04Apple-Acquires-Zayante/",
+                "scope": "Comunicado Apple 04/04/2002: IEEE 1394, interfaz serie de alta velocidad.",
+                "originalPath": "semantic/sources/apple-connectors/firewire-2002/1-original.md",
+                "sha256": "cc90069011e38d46b03ba1eeaeecb90d82e7aee60f10bbb4b322d5fd863e88f2"
+              },
+              {
+                "url": "https://support.apple.com/en-us/105099",
+                "scope": "Soporte Apple, transición a USB-C, carga y sincronización.",
+                "originalPath": "semantic/sources/apple-connectors/usb-c-iphone/1-original.md",
+                "sha256": "5d720b3e7ed4ce7c8c6a6cd303ee3a1a81cbdc674c2b926a1d022d5c3f278326"
+              }
+            ],
+            "alias": "kb-apple-lightning",
+            "program2026": "II.2; Lightning y FireWire recuperados como contexto histórico/pendiente de peso, no declarados inexistentes ni absolutamente obsoletos.",
+            "distinction": {
+              "a": "Real, atribución alterada: USB-C es un estándar de USB-IF que Apple también utiliza; no es el conector propio presentado en 2012.",
+              "b": "Denominación no acreditada en las fuentes Apple contrastadas; no se inventa una tecnología iUSB.",
+              "c": "Denominación alterada/no acreditada: FireWire sí existe y fue desarrollado por Apple (IEEE 1394), pero no se llama iFirewire ni es Lightning.",
+              "d": "Correcta: Lightning, presentado con iPhone 5 en 2012; carga y sincronización, conector reversible. USB-C lo sustituye en iPhone desde el modelo 15, pero se mantiene evidencia para equipos anteriores."
+            }
+          },
+          "kb-sql-command-types": {
+            "canonicalDestination": "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste",
+            "sources": [
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-delete.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-delete/1-original.md",
+                "sha256": "ee00e6dab2058b509a8e4655167ff28e5603973a7d450aefaa738452caa40250"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-insert.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-insert/1-original.md",
+                "sha256": "69ea31fe8b217dc5bc8c515ea7d8472d63694e738a5f1c39025424e15662ccb8"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-update.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-update/1-original.md",
+                "sha256": "be78c4eb2fa2c91bf041aa88a7e3d94d9b7e97d34e7276faf6f0f2e794991e24"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-grant.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-grant/1-original.md",
+                "sha256": "34733399d67ab7ea56f2873ada5909c166dfbbe7a3ff3853e02352cb447fd38e"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-droptable.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-droptable/1-original.md",
+                "sha256": "916a516eeb108a3368a8f81fa220ec919ead13f1e3eca5ebe5d30954251cc73f"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-dropdatabase.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-dropdatabase/1-original.md",
+                "sha256": "c558f327c969c32eaf375c20375c7150faef169104b20b563cf42c3261bf7f1b"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-dropindex.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-dropindex/1-original.md",
+                "sha256": "0778c6627a0cc681abc271bbfcb55ae9c20b1097cccbcffd6c1d5e4b080cf919"
+              }
+            ],
+            "distinction": {
+              "a": "Respuesta oficial por ser la INCORRECTA; DELETE borra filas, no la base, tabla ni índice como objetos. DROP DATABASE/TABLE/INDEX eliminan esos objetos.",
+              "b": "Alternativa verdadera (real): INSERT agrega filas; no es la INCORRECTA solicitada.",
+              "c": "Alternativa verdadera (real): UPDATE modifica valores de filas existentes.",
+              "d": "Alternativa verdadera (real): GRANT concede privilegios; en PostgreSQL se conceden a roles, incluidos usuarios."
+            },
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 8,
+              "directReserve": 1,
+              "alternativeOrdinary": 7,
+              "alternativeReserve": 1,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            },
+            "program2026": "III.3; reglas generales, documentación PostgreSQL 18 como contraste concreto; no confundir selección negativa con proposición verdadera."
+          },
+          "kb-kubernetes-objects": {
+            "canonicalDestination": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+            "sources": [
+              {
+                "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+                "scope": "Pods, definición.",
+                "originalPath": "semantic/sources/kubernetes-architecture/pod/1-original.md",
+                "sha256": "4db06e7dcf7e463eefceabc52214b78cbc1de591c43722681c7f456ffe71f204"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+                "scope": "Service, acceso de red estable.",
+                "originalPath": "semantic/sources/kubernetes-architecture/service/1-original.md",
+                "sha256": "b4be8ca501e00e4fe2bdf6fbb7ac99225c88a8ba3ce203ccb3042bca944bf615"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+                "scope": "Namespaces, ámbito de recursos.",
+                "originalPath": "semantic/sources/kubernetes-architecture/namespace/1-original.md",
+                "sha256": "b68d454ded2d4000cd6dca1cf4589d28fc09a1b53e37b82e76f688d6d44bb935"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/storage/volumes/",
+                "scope": "Volumes, almacenamiento asociado al Pod, no todos son objetos API independientes.",
+                "originalPath": "semantic/sources/kubernetes-architecture/volume/1-original.md",
+                "sha256": "05bf99ea2c8abb4eeba6bfd0400d9f62bfe3fd67604c981dc59b96854c44e7a1"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/workloads/controllers/job/",
+                "scope": "Jobs, definición.",
+                "originalPath": "semantic/sources/kubernetes-architecture/job/1-original.md",
+                "sha256": "c429033f66bd3702218e71baf30759ef4f9e57f6a9838b2dabf1a635b0d4db77"
+              },
+              {
+                "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+                "scope": "Deployments, definición.",
+                "originalPath": "semantic/sources/kubernetes-architecture/deployment/1-original.md",
+                "sha256": "3fcc5833d4fb5963df70724b2ea755ee0f9520d51686e438aeba08653cb409da"
+              },
+              {
+                "url": "https://leoh0.github.io/images/kubernetes-documents.pdf#page=355",
+                "scope": "Copia PDF de documentación Kubernetes fechada 23/10/2017, p. 355 del PDF; espejo de tercero, no publicación original autenticada. Lista histórica corroborada por Juniper Day One Kubernetes Basics: https://networkingdocs.hpe.com/documentation/en_US/day-one-books/topics/topic-map/kubernetes-basics.html.",
+                "originalPath": "semantic/sources/kubernetes-architecture/historical-basic-objects/1-original.md",
+                "sha256": "444f66163cb03af0f3ea6b69327ac11825823eabaa19bef5a6da12a0416b9bc4"
+              }
+            ],
+            "distinction": {
+              "a": "Alterada: State no es el término de la lista histórica; se sustituye indebidamente Service. El estado es un concepto, no un tipo básico llamado State.",
+              "b": "Correcta según la clasificación histórica; los cuatro conceptos son Pod, Service, Volume, Namespace. No es un inventario exhaustivo de la API actual.",
+              "c": "Job es real, pero pertenece a los controladores de cargas de nivel superior; sustituye incorrectamente Pod en aquella clasificación.",
+              "d": "Job y [Deployment](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-deployment) son controladores reales de nivel superior. Pod y Volume sí figuran en la lista histórica."
+            },
+            "program2026": "IV.3; API actual y funciones comprobadas en documentación oficial. Taxonomía histórica: copia 2017 en espejo y corroboración Juniper, original histórico upstream no autenticado. No se afirma que fuera fuente exacta del tribunal.",
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 2,
+              "directReserve": 0,
+              "alternativeOrdinary": 2,
+              "alternativeReserve": 0,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            }
+          },
+          "kb-cpu-alu": {
+            "canonicalDestination": "Fuentes.Computer.Architecture#ref-kb-cpu-alu",
+            "sources": [
+              {
+                "url": "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization",
+                "scope": "OpenStax §5.1, figura 5.4 y texto CPU/ALU, bus y memoria; fragmento exacto.",
+                "originalPath": "semantic/sources/computer-architecture/cpu-alu/1-original.md",
+                "sha256": "32c9511393ffa61eae6180c1288d1f24664f02c6fe416b805b39a8216fd3c5fb"
+              },
+              {
+                "url": "https://www.ece2020.ece.gatech.edu/new/topics/buildingblocks.php",
+                "scope": "Georgia Tech ECE 2020, Multiplexers and Demultiplexers.",
+                "originalPath": "semantic/sources/computer-architecture/multiplexer/1-original.md",
+                "sha256": "4b7ae4411824b704f1092f33c422707c1a9cd3c6947fb631d33392091881ec67"
+              }
+            ],
+            "distinction": {
+              "a": "Concepto real, relación alterada: la memoria almacena instrucciones y datos; la ALU pertenece a la CPU.",
+              "b": "Correcta: la ALU es parte de la CPU, ejecuta cálculos y operaciones lógicas.",
+              "c": "Concepto relacionado real: el bus transporta datos/señales, no contiene la ALU; no asumir que la expresión bus de operaciones es una denominación estándar.",
+              "d": "Circuito real, relación alterada: un multiplexor selecciona una entrada; no contiene funcionalmente la ALU."
+            },
+            "program2026": "II.1; relaciones CPU/memoria/bus/multiplexor; no se crean nodos ficticios."
+          },
+          "kb-cisc": {
+            "canonicalDestination": "Fuentes.Computer.Architecture#ref-kb-cisc-contraste",
+            "sources": [
+              {
+                "url": "https://cs.ucf.edu/courses/cda5106/summer02/papers/risc-patterson.pdf",
+                "scope": "Patterson, Reduced Instruction Set Computers, CACM enero 1985, p. 8 (PDF p.1), transcripción con salto/guion normalizado; p. 11 (PDF p.4): control cableado frente a microcódigo.",
+                "originalPath": "semantic/sources/computer-architecture/cisc-microprogramming/1-original.md",
+                "sha256": "449fb8e9a5d79e2d60d257766d0dbddf0de112772c3df1beb37a7c727cece90a"
+              },
+              {
+                "url": "https://www.arm.com/glossary/risc",
+                "scope": "Arm, What is RISC?, uso en móviles y eficiencia energética; fuente del diseñador de ISA.",
+                "originalPath": "semantic/sources/computer-architecture/risc-arm/1-original.md",
+                "sha256": "e39f4db057db7b095907e87b1a3ed6835d0fdae0ffa269eda9de93eb14c37ec7"
+              }
+            ],
+            "distinction": {
+              "a": "Respuesta CPS: rasgo histórico típico de implementaciones CISC, no requisito universal de toda ISA CISC; distinguir ISA y microarquitectura.",
+              "b": "Caracterización clásica real de RISC, no CISC; la reducción de ciclos es un objetivo, no garantía para todas las instrucciones.",
+              "c": "Caracterización clásica de RISC (control cableado frente a microprogramado), sin afirmar que CISC no use lógica hardware ni que RISC siempre prescinda de microcódigo.",
+              "d": "Describe la implantación de RISC, especialmente Arm, en móviles y tabletas; no es el rasgo diferencial CISC."
+            },
+            "program2026": "II.1; respuesta oficial A conservada con matiz ISA/microarquitectura.",
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 1,
+              "directReserve": 0,
+              "alternativeOrdinary": 0,
+              "alternativeReserve": 0,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            }
+          }
+        },
+        "route": "5 active/context additions and 2 historical/pending additions; 227 prior refs preserved. 20 source contrasts, literal HTML and UID unchanged. Kubernetes taxonomy historic mirror explicitly non-authenticated upstream; current official functions verified. CISC answer typical historical, no universal claim.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "Focused preservation checks passed: 227 prior route references retained, 7 distinct new refs, 23 source fragment hashes verified, literal question/alternatives and UIDs unchanged, issued navigation IDs preserved, git diff --check OK after trailing blank removed; npm run navigation:check valid 378 docs; npm run semantic:check OK. Grouped build/CI and human acceptance pending; [skip ci] only for this batch."
+      },
+      "remaining": [
+        "W18-L06 (2023 theory questions 26–30) onward",
+        "W13–17 ongoing per lot; Lightning/FireWire and CARLA weight pending W43; historic Kubernetes upstream provenance not authenticated, no claim of tribunal source",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L06"
     }
   ],
   "remaining": [
-    "W18-L05 (2023 theory questions 21–25) onward",
-    "W13–17 ongoing per lot; CARLA current offer pending W43",
+    "W18-L06 (2023 theory questions 26–30) onward",
+    "W13–17 ongoing per lot; Lightning/FireWire and CARLA weight pending W43; historic Kubernetes upstream provenance not authenticated, no claim of tribunal source",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L05",
+  "next": "W18-L06",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -1336,8 +1664,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L05",
-    "exactScope": "2023 teoría ordinaria, preguntas 21–25 (cinco grupos, veinte alternativas)",
+    "task": "W18-L06",
+    "exactScope": "2023 teoría ordinaria, preguntas 26–30 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

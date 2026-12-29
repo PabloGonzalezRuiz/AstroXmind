@@ -615,25 +615,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> USB-Tipo C</p>
 
-⚠ Destino candidato · contraste pendiente: [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.USBIF#ref-kb-usb). Real, atribución alterada: USB-C es un estándar de USB-IF que Apple también utiliza; no es el conector propio presentado en 2012.
 
 <p><strong>B) Distractor.</strong> iUSB</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.Connectors#ref-kb-lightning). Denominación no acreditada en las fuentes Apple contrastadas; no se inventa una tecnología iUSB.
 
 <p><strong>C) Distractor.</strong> iFirewire</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.Connectors#ref-kb-firewire). Denominación alterada/no acreditada: FireWire sí existe y fue desarrollado por Apple (IEEE 1394), pero no se llama iFirewire ni es Lightning.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Lightning</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.Connectors#ref-kb-lightning). Correcta: Lightning, presentado con iPhone 5 en 2012; carga y sincronización, conector reversible. USB-C lo sustituye en iPhone desde el modelo 15, pero se mantiene evidencia para equipos anteriores.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -645,19 +639,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Respuesta oficial por ser la INCORRECTA; DELETE borra filas, no la base, tabla ni índice como objetos. DROP DATABASE/TABLE/INDEX eliminan esos objetos.
 
 <p><strong>B) Distractor.</strong> La sentencia INSERT agrega uno o más registros a una tabla en una base de datos relacional.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Alternativa verdadera (real): INSERT agrega filas; no es la INCORRECTA solicitada.
 
 <p><strong>C) Distractor.</strong> La sentencia UPDATE modifica los valores de un conjunto de registros existentes en una tabla.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Alternativa verdadera (real): UPDATE modifica valores de filas existentes.
 
 <p><strong>D) Distractor.</strong> La sentencia GRANT se utiliza para dar permisos a un usuario.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Alternativa verdadera (real): GRANT concede privilegios; en PostgreSQL se conceden a roles, incluidos usuarios.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -669,23 +663,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Pod, State, Volume, Namespace.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste). Alterada: State no es el término de la lista histórica; se sustituye indebidamente Service. El estado es un concepto, no un tipo básico llamado State.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Pod, Service, Volume, Namespace.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste). Correcta según la clasificación histórica; los cuatro conceptos son Pod, Service, Volume, Namespace. No es un inventario exhaustivo de la API actual.
 
 <p><strong>C) Distractor.</strong> Job, Service, Volume, Namespace.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-job). Job es real, pero pertenece a los controladores de cargas de nivel superior; sustituye incorrectamente Pod en aquella clasificación.
 
 <p><strong>D) Distractor.</strong> Job, Pod, Volume, Deployment.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-job). Job y [Deployment](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-deployment) son controladores reales de nivel superior. Pod y Volume sí figuran en la lista histórica.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -697,27 +687,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> La memoria.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-memory). Concepto real, relación alterada: la memoria almacena instrucciones y datos; la ALU pertenece a la CPU.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> La CPU.</p>
 
-⚠ Destino candidato · contraste pendiente: [CPU y ALU](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu). Correcta: la ALU es parte de la CPU, ejecuta cálculos y operaciones lógicas.
 
 <p><strong>C) Distractor.</strong> El bus de operaciones.</p>
 
-⚠ Destino candidato · contraste pendiente: [Bus del sistema](doc:Fuentes.Computer.Architecture#ref-kb-system-bus).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-system-bus). Concepto relacionado real: el bus transporta datos/señales, no contiene la ALU; no asumir que la expresión bus de operaciones es una denominación estándar.
 
 <p><strong>D) Distractor.</strong> El multiplexor de entrada.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-multiplexer). Circuito real, relación alterada: un multiplexor selecciona una entrada; no contiene funcionalmente la ALU.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -729,25 +711,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> La microprogramación es una característica esencial.</p>
 
-⚠ Destino candidato · contraste pendiente: [Arquitecturas CISC y RISC](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste). Respuesta CPS: rasgo histórico típico de implementaciones CISC, no requisito universal de toda ISA CISC; distinguir ISA y microarquitectura.
 
 <p><strong>B) Distractor.</strong> Plantea un conjunto reducido de instrucciones para reducir el número de ciclos de reloj de ejecución de cada una de ellas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-risc). Caracterización clásica real de RISC, no CISC; la reducción de ciclos es un objetivo, no garantía para todas las instrucciones.
 
 <p><strong>C) Distractor.</strong> Implementa las instrucciones directamente en hardware.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-risc). Caracterización clásica de RISC (control cableado frente a microprogramado), sin afirmar que CISC no use lógica hardware ni que RISC siempre prescinda de microcódigo.
 
 <p><strong>D) Distractor.</strong> Está muy extendido en el mercado de procesadores para smartphone y tablets por su bajo consumo y buen rendimiento.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Computer.Architecture#ref-kb-risc). Describe la implantación de RISC, especialmente Arm, en móviles y tabletas; no es el rasgo diferencial CISC.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

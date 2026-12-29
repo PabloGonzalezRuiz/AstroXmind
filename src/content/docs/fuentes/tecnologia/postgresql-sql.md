@@ -30,6 +30,8 @@ Acciones automáticas asociadas a eventos; BEFORE, AFTER e INSTEAD OF según mot
 - DCL: GRANT concede; REVOKE revoca; DENY en Transact-SQL deniega permisos, no es DML/DDL/TCL.
 - TCL: COMMIT, ROLLBACK, SAVEPOINT. Los nombres de tipos y sintaxis varían por motor.
 
+✅ Convocatoria 2023 · teoría ordinaria · pregunta 22 (seleccionar la INCORRECTA: A). DELETE elimina filas, no objetos completos; para eliminar objetos se distinguen [DROP DATABASE](https://www.postgresql.org/docs/18/sql-dropdatabase.html), [DROP TABLE](https://www.postgresql.org/docs/18/sql-droptable.html) y [DROP INDEX](https://www.postgresql.org/docs/18/sql-dropindex.html). Las alternativas B–D describen sentencias reales correctamente: [INSERT](https://www.postgresql.org/docs/18/sql-insert.html) crea filas; [UPDATE](https://www.postgresql.org/docs/18/sql-update.html) modifica valores de filas existentes; [GRANT](https://www.postgresql.org/docs/18/sql-grant.html) concede privilegios (a roles en PostgreSQL, incluidos usuarios). [DELETE](https://www.postgresql.org/docs/18/sql-delete.html). III.3 del programa. [Volver a la pregunta 22](doc:TAI.Examen.Y2023.S1#ref-q-0b51dec44db3d4978231503f68b5f093df3349ed8b05e84257bd1cb0e26f49d9) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 Fuentes: [Referencia 1](https://www.postgresql.org/docs/18/sql.html) · [Referencia 2](https://learn.microsoft.com/en-us/sql/t-sql/statements/deny-transact-sql) · [Referencia 3](https://dev.mysql.com/doc/refman/8.4/en/create-table.html).
 
 <h2 id="ref-kb-sql-transactions-contraste">Aislamiento y fenómenos de concurrencia</h2>

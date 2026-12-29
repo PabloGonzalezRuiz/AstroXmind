@@ -90,7 +90,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [tcpdump: captura de paquetes](doc:Fuentes.Linux.Manuals#ref-kb-tcpdump)
 - [Thin provisioning](doc:Fuentes.Linux.Raid#ref-kb-thin-provisioning)
 - [Windows: usuarios locales](doc:Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste)
-- [Kubernetes: recursos y manifiestos](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste)
+- [Kubernetes: recursos y manifiestos · ✅ 2023 P23](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste)
 - [Copias completas, diferenciales e incrementales](doc:Fuentes.CISA.Backup#ref-kb-backup-differential)
 - [CPD y norma TIA-942](doc:Fuentes.TIA942#ref-kb-cpd-tia942-contraste)
 - [ECDSA](doc:Fuentes.NIST.FIPS186#ref-kb-ecdsa)
@@ -115,7 +115,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 
 ## Base tecnológica y datos (71)
 
-- [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
+- [SQL: grupos de sentencias · ✅ 2023 P22 (negativa)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
 - [MySQL: administración de cuentas](doc:Fuentes.MySQL.Accounts#ref-kb-mysql-accounts-contraste)
 - [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel)
 - [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
@@ -127,8 +127,8 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Android: núcleo Linux](doc:Fuentes.Android.Architecture#ref-kb-android-kernel)
 - [Android NDK](doc:Fuentes.Android.NDK#ref-kb-android-ndk)
 - [Arrays / vectores](doc:Fuentes.NIST.DADS#ref-kb-arrays)
-- [Arquitecturas CISC y RISC](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste)
-- [CPU y ALU](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu)
+- [Arquitecturas CISC y RISC · ✅ 2023 P25 (matiz histórico)](doc:Fuentes.Computer.Architecture#ref-kb-cisc-contraste)
+- [CPU y ALU · ✅ 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu)
 - [Jerarquía de memoria y caché](doc:Fuentes.Computer.Architecture#ref-kb-cpu-cache-contraste)
 - [CSV (RFC 4180)](doc:Fuentes.RFC4180#ref-kb-csv)
 - [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste)
@@ -150,10 +150,10 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Árbol rojinegro](doc:Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste)
 - [SATA](doc:Fuentes.SATAIO#ref-kb-sata)
 - [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml)
-- [Bus del sistema](doc:Fuentes.Computer.Architecture#ref-kb-system-bus)
+- [Bus del sistema · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-system-bus)
 - [Árbol 2-3-4](doc:Fuentes.NIST.DADS#ref-kb-tree-234-contraste)
 - [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init)
-- [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb)
+- [USB: versiones y conectores · distractor 2023 P21](doc:Fuentes.USBIF#ref-kb-usb)
 - [IA, aprendizaje automático y profundo](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-paradigms) — novedad / prospectivo
 - [Tareas de aprendizaje automático](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-tasks) — novedad / prospectivo
 - [Entrenamiento, validación y prueba](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-splits) — novedad / prospectivo
@@ -233,6 +233,9 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [CCN: CARLA · contexto 2023 P17 · oferta actual pendiente](doc:Fuentes.CCN.Soluciones#ref-ccn-carla)
 - [PAe: CIRCABC · ✅ 2023 P18 · servicio nacional histórico, no priorizar](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab)
 
+- [Apple: Lightning · ✅ 2023 P21 · contexto histórico, peso pendiente](doc:Fuentes.Apple.Connectors#ref-kb-lightning)
+- [Apple: FireWire · distractor relacionado 2023 P21 · histórico, peso pendiente](doc:Fuentes.Apple.Connectors#ref-kb-firewire)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -267,3 +270,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [PAe: eVisor · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-evisor)
 - [PAe: Almacén · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen)
 - [WCAG: definición y W3C · ✅ 2023 P20](doc:Fuentes.W3C.WCAG#ref-kb-wcag)
+- [Kubernetes: Job · distractor 2023 P23](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-job)
+- [Kubernetes: Deployment · distractor 2023 P23](doc:Fuentes.Kubernetes.Architecture#ref-kb-k8s-deployment)
+- [Memoria principal · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-memory)
+- [Multiplexor · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-multiplexer)
+- [RISC: control y dispositivos móviles · distractores 2023 P25](doc:Fuentes.Computer.Architecture#ref-kb-risc)
