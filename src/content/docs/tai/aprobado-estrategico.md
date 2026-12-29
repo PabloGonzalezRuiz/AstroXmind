@@ -345,3 +345,5 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [VPN: protocolos (negativa) · ✅ 2023 P78](doc:Fuentes.RFC4301#ref-vpn-2023-p78)
 - [CSMA/CD · ✅ 2023 P79](doc:Fuentes.IEEE8023#ref-csma-2023-p79)
 - [Go y desarrollo backend · ✅ 2023 reserva 4](doc:Fuentes.Programming.Languages#ref-backend-2023-r4)
+- [UML: multiplicidades · 2023 supuesto I P1 (figura pendiente)](doc:Fuentes.OMG.UML#ref-uml-2023-si1)
+- [SQL CREATE TABLE · ✅ 2023 supuesto I P4](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4)
