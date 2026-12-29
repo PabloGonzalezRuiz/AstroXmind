@@ -30,3 +30,7 @@ Permite ejecutar scripts R y Python junto a datos SQL Server mediante servicios 
 ⚠ Distractor 2023 P35 D. Servicio fundamental del sistema gestor que almacena, procesa y protege los datos, atiende las operaciones sobre las bases y controla el acceso y el procesamiento de transacciones. [Microsoft SQL Database Engine](https://learn.microsoft.com/en-us/sql/database-engine/sql-database-engine?view=sql-server-ver17). Programa II.5. [Volver a la pregunta 35](doc:TAI.Examen.Y2023.S1#ref-q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
 Las descripciones coinciden estrechamente con las introducciones oficiales de las cuatro funciones; es una evidencia de correspondencia documental, no una atribución demostrada del origen elegido por el tribunal.
+
+<h2 id="ref-sqlml-2023-r3">Contraste de reserva 2023</h2>
+
+2023 reserva 3 C. RevoScaleR proporciona análisis escalable en R; revoscalepy es su contraparte Python. MicrosoftML aporta algoritmos de aprendizaje automático; sqlrutils integra scripts R en procedimientos T-SQL. MicrosoftML y sqlrutils se documentan para SQL Server 2016–2019; desde 2022 los runtimes se instalan separadamente. [Microsoft Learn](https://learn.microsoft.com/es-es/sql/machine-learning/sql-server-machine-learning-services).
