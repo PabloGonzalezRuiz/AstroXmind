@@ -347,3 +347,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Go y desarrollo backend · ✅ 2023 reserva 4](doc:Fuentes.Programming.Languages#ref-backend-2023-r4)
 - [UML: multiplicidades · 2023 supuesto I P1 (figura pendiente)](doc:Fuentes.OMG.UML#ref-uml-2023-si1)
 - [SQL CREATE TABLE · ✅ 2023 supuesto I P4](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4)
+- [Patrones Adapter · ✅ 2023 supuesto I P6](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6)
+- [Versiones UML · ✅ 2023 supuesto I P7](doc:Fuentes.OMG.UML#ref-uml-2023-si7)
+- [Diagramas de componentes · ✅ 2023 supuesto I P8](doc:Fuentes.OMG.UML#ref-uml-2023-si8)
+- [Aplicaciones .NET MAUI · ✅ 2023 supuesto I P9](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9)
