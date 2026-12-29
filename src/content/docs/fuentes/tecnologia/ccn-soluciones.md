@@ -9,10 +9,10 @@ slug: fuentes/tecnologia/ccn-soluciones
 
 [Fuente de referencia](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html). Esqueleto documental parcial de laboratorio: recuperación de contenido de ACCEPT-01; no es transcripción literal ni certificación semántica. Los localizadores externos y la vigencia se revisan antes de aprobar el recorrido.
 
-<h2 id="ref-kb-ccn-ada">CCN: ADA (verificar catálogo)</h2>
+<h2 id="ref-kb-ccn-ada">CCN: ADA (catálogo contrastado)</h2>
 
-- ADA según banco plataforma análisis malware CCN-CERT; catálogo pendiente.
-- Análisis avanzado malware; verificar ficha oficial
+- ADA: plataforma de análisis avanzado de malware CCN-CERT, confirmada en [catálogo](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html).
+- [Contraste de funciones](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste) · [pregunta oficial](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18).
 
 [Referencia 1](https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.html) | [Referencia 2](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) · Conocimiento histórico; relación con exámenes candidata.
 
@@ -74,4 +74,4 @@ Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.
 
 <h2 id="ref-ada-2023-sii18">ADA: análisis de malware</h2>
 
-✅ 2023 supuesto II P18 C. ADA es la plataforma de análisis avanzado de malware del CCN-CERT según CPS. NADA, CADA y SADA no identifican esa solución; no se afirma inexistencia universal. Vigencia del catálogo pendiente.
+✅ 2023 supuesto II P18 C. ADA es la plataforma avanzada de análisis de malware del CCN-CERT, acreditada por [ficha oficial](https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.html) fechada 2019, [noticia oficial 2021](https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/10814-ada-la-nueva-solucion-del-ccn-cert-que-mejora-la-deteccion-de-ciberamenazas-de-tipo-malware.html) y [catálogo consultado](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) que aún lista ADA. Integra análisis dinámico MARTA y estático MARÍA y consolida informes; véase [unidad canónica](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste). NADA, CADA y SADA no figuran en el catálogo consultado como esa solución; distractores de denominación, no inventar sus expansiones ni negar homónimos externos. I.8/IV.12. [Volver a la pregunta 18](doc:TAI.Examen.Y2023.S5#ref-q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

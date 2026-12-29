@@ -26,3 +26,5 @@ La etiqueta ocupa cuatro octetos: TPID 0x8100, PCP de 3 bits, DEI de 1 bit y VID
 <h2 id="ref-vlan-2023-sii17">Etiquetado VLAN</h2>
 
 ✅ 2023 supuesto II P17 B. tagged incorpora etiqueta 802.1Q con VLAN ID; untagged no lleva etiqueta; id identifica la VLAN; trunk suele transportar varias VLAN etiquetadas, con posibles excepciones para VLAN nativa.
+
+El [contraste de etiqueta y campos](doc:Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen) distingue VID (identificador de 12 bits dentro de la etiqueta) de modo tagged (trama que sí lleva etiqueta). A untagged no transporta etiqueta, C id solo identifica, D trunk puede transportar varias VLAN pero no garantiza etiqueta en todas: [Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan-trunks.html) documenta tráfico sin etiqueta propio de VLAN nativa. IV.8–9. [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S5#ref-q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

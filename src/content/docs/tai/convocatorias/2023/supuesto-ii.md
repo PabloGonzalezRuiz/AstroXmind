@@ -461,19 +461,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> VirtualMachine</p>
 
-[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16). Máquina virtual es concepto real, no directiva Apache 2.4.
 
 <p><strong>B) Distractor.</strong> VirtualDomain</p>
 
-[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16). VirtualDomain no es directiva core equivalente a VirtualHost.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> VirtualHost</p>
 
-[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16). VirtualHost delimita directivas para nombre/dirección y puerto; ServerName/ServerAlias concretan nombres.
 
 <p><strong>D) Distractor.</strong> VirtualIp</p>
 
-[Contraste de la alternativa](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apache.VirtualHost#ref-apache-2023-sii16). VirtualIp no es la directiva; VirtualHost puede basarse en IP.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -486,19 +486,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> untagged</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17). Untagged = trama sin etiqueta, asociación por puerto.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> tagged</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17). Tagged = trama incorpora etiqueta 802.1Q con VID.
 
 <p><strong>C) Distractor.</strong> id</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17). ID identifica VLAN, no decide etiquetado de trama.
 
 <p><strong>D) Distractor.</strong> trunk</p>
 
-[Contraste de la alternativa](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE8021Q#ref-vlan-2023-sii17). Trunk transporta VLAN; puede recibir tagged y untagged (nativa).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -510,19 +510,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> NADA</p>
 
-[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18). Denominación no acreditada en catálogo CCN como esta plataforma.
 
 <p><strong>B) Distractor.</strong> CADA</p>
 
-[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18). Denominación no acreditada en catálogo CCN como esta plataforma.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ADA</p>
 
-[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18). ADA: plataforma análisis avanzado de malware, integra MARTA y MARÍA.
 
 <p><strong>D) Distractor.</strong> SADA</p>
 
-[Contraste de la alternativa](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18). Denominación no acreditada en catálogo CCN como esta plataforma.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -536,19 +536,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WAT - Web Administration Tool</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19). Herramienta de administración web es categoría real, no cortafuegos de aplicaciones.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> WAF - Web Application Firewall</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19). WAF protege aplicaciones web mediante inspección de intercambio HTTP y reglas.
 
 <p><strong>C) Distractor.</strong> VFN - Virtual Firewall Network</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19). VFN no es denominación acreditada como módulo de filtrado HTTP en fuentes consultadas.
 
 <p><strong>D) Distractor.</strong> WFL7 - Web Firewall Layer 7</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19). Capa 7 describe el ámbito técnico real; WFL7 no es el nombre normalizado de WAF.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -561,19 +561,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> route show</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20). route show no es la sintaxis documentada Windows.
 
 <p><strong>B) Distractor.</strong> ip route ls</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20). Comando real iproute2 Linux para listar rutas, no nativo Windows.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> route print</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20). route print muestra la tabla de rutas local Windows.
 
 <p><strong>D) Distractor.</strong> ip route print</p>
 
-[Contraste de la alternativa](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20). Mezcla ip route Linux y print Windows, no sintaxis Windows documentada.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

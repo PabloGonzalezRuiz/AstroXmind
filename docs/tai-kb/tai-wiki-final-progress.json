@@ -9865,10 +9865,315 @@
       ],
       "next": "W22-L04",
       "commit": "ead8368914f0eab9dd679f4e13e44bd6d0ca0f53"
+    },
+    {
+      "task": "W22-L04",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "4de2acb73e7779fab1ef92b9d83c699b6d23af4c",
+      "commitMessage": "tai(wiki-final): W22-L04 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/apache-httpd-24/virtualhost/1-original.md",
+        "semantic/sources/apache-httpd-24/virtualhost-types/1-original.md",
+        "semantic/sources/ccn-ada/2021/1-original.md",
+        "semantic/sources/ccn-ada/catalog/1-original.md",
+        "semantic/sources/ccn-ada/feature/1-original.md",
+        "semantic/sources/cisco-vlan/trunk-native/1-original.md",
+        "semantic/sources/iproute2/route-list/1-original.md",
+        "semantic/sources/microsoft-iis/web-admin/1-original.md",
+        "semantic/sources/microsoft-route/print/1-original.md",
+        "semantic/sources/nist-csrc/application-firewall/1-original.md",
+        "semantic/sources/owasp-waf/definition/1-original.md",
+        "src/content/docs/fuentes/tecnologia/apache-virtualhost.md",
+        "src/content/docs/fuentes/tecnologia/ccn-soluciones.md",
+        "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-ii.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 0,
+        "activeOrContextReferencesAdded": 0,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 488,
+        "newDistinctRouteTargets": 488
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:16",
+          "Libre-2023-2023Libre1:supuesto ii:0:17",
+          "Libre-2023-2023Libre1:supuesto ii:0:18",
+          "Libre-2023-2023Libre1:supuesto ii:0:19",
+          "Libre-2023-2023Libre1:supuesto ii:0:20"
+        ],
+        "letters": [
+          "c",
+          "b",
+          "c",
+          "b",
+          "c"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout, right column Supuesto II; exact scope and letters checked against bank"
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf",
+          "verification": "Original questionnaire mirror checked, pp.12–14 as relevant; literals, UIDs and provenance unchanged."
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+        "catalogRelevantKeysPresent": [
+          "kb-apache-virtualhost",
+          "kb-ccn-ada",
+          "kb-vlan-8021q",
+          "kb-waf",
+          "kb-windows-route"
+        ],
+        "catalogFrequency": {
+          "kb-apache-virtualhost": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ccn-ada": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-vlan-8021q": {
+            "directOrdinary": 3,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-waf": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-windows-route": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "semanticDestinations": {
+          "16": {
+            "key": "kb-apache-virtualhost",
+            "canonicalDestination": "Fuentes.Apache.VirtualHost#ref-apache-2023-sii16",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Apache.VirtualHost#ref-apache-2023-sii16",
+              "b": "Fuentes.Apache.VirtualHost#ref-apache-2023-sii16",
+              "c": "Fuentes.Apache.VirtualHost#ref-apache-2023-sii16",
+              "d": "Fuentes.Apache.VirtualHost#ref-apache-2023-sii16"
+            },
+            "sources": [
+              {
+                "url": "https://httpd.apache.org/docs/2.4/mod/core.html#virtualhost",
+                "scope": "Apache core directive",
+                "originalPath": "semantic/sources/apache-httpd-24/virtualhost/1-original.md",
+                "sha256": "5097f5e982455e6e195faf02fd4cc6b482dc29ae1feb59324281092792a7f44e"
+              },
+              {
+                "url": "https://httpd.apache.org/docs/2.4/vhosts/",
+                "scope": "Name-based and IP-based distinction",
+                "originalPath": "semantic/sources/apache-httpd-24/virtualhost-types/1-original.md",
+                "sha256": "fc9de4fc79256877f75708a97e6e82a590d41c56587a17673f7f9829f05626b4"
+              }
+            ],
+            "distinction": {
+              "a": "Máquina virtual es concepto real, no directiva Apache 2.4.",
+              "b": "VirtualDomain no es directiva core equivalente a VirtualHost.",
+              "c": "VirtualHost delimita directivas para nombre/dirección y puerto; ServerName/ServerAlias concretan nombres.",
+              "d": "VirtualIp no es la directiva; VirtualHost puede basarse en IP."
+            },
+            "program2026": "IV.3"
+          },
+          "17": {
+            "key": "kb-vlan-8021q",
+            "canonicalDestination": "Fuentes.IEEE8021Q#ref-vlan-2023-sii17",
+            "exactOptionDestinations": {
+              "a": "Fuentes.IEEE8021Q#ref-vlan-2023-sii17",
+              "b": "Fuentes.IEEE8021Q#ref-vlan-2023-sii17",
+              "c": "Fuentes.IEEE8021Q#ref-vlan-2023-sii17",
+              "d": "Fuentes.IEEE8021Q#ref-vlan-2023-sii17"
+            },
+            "sources": [
+              {
+                "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan-trunks.html",
+                "scope": "Native VLAN distinction",
+                "originalPath": "semantic/sources/cisco-vlan/trunk-native/1-original.md",
+                "sha256": "afac3d260473a6d4cd2e9cf1cc9b3ca62bab83b03a9840c211c1474c0e9707d6"
+              }
+            ],
+            "distinction": {
+              "a": "Untagged = trama sin etiqueta, asociación por puerto.",
+              "b": "Tagged = trama incorpora etiqueta 802.1Q con VID.",
+              "c": "ID identifica VLAN, no decide etiquetado de trama.",
+              "d": "Trunk transporta VLAN; puede recibir tagged y untagged (nativa)."
+            },
+            "program2026": "IV.8–9"
+          },
+          "18": {
+            "key": "kb-ccn-ada",
+            "canonicalDestination": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18",
+            "exactOptionDestinations": {
+              "a": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18",
+              "b": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18",
+              "c": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18",
+              "d": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18"
+            },
+            "sources": [
+              {
+                "url": "https://www.ccn-cert.cni.es/es/soluciones-seguridad.html",
+                "scope": "Current public catalogue checked; NADA/CADA/SADA not found",
+                "originalPath": "semantic/sources/ccn-ada/catalog/1-original.md",
+                "sha256": "692548f6ec100f25d1c7a9a0d2cc11d47636721a8bc84d7a8c0f6aff4d8d6b4d"
+              },
+              {
+                "url": "https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.html",
+                "scope": "ADA original public ficha 2019",
+                "originalPath": "semantic/sources/ccn-ada/feature/1-original.md",
+                "sha256": "6f2c59b09f5ae2f8c16a2da94ec08f1c4149e670616944e234ae252a2272eb3f"
+              },
+              {
+                "url": "https://www.ccn-cert.cni.es/es/seguridad-al-dia/actualidad-ccn/10814-ada-la-nueva-solucion-del-ccn-cert-que-mejora-la-deteccion-de-ciberamenazas-de-tipo-malware.html",
+                "scope": "2021 launch evidence",
+                "originalPath": "semantic/sources/ccn-ada/2021/1-original.md",
+                "sha256": "3c0698a763e87bf6f451683b88c43e6e233f5fe45a2d70e44fb0074f344634ad"
+              }
+            ],
+            "distinction": {
+              "a": "Denominación no acreditada en catálogo CCN como esta plataforma.",
+              "b": "Denominación no acreditada en catálogo CCN como esta plataforma.",
+              "c": "ADA: plataforma análisis avanzado de malware, integra MARTA y MARÍA.",
+              "d": "Denominación no acreditada en catálogo CCN como esta plataforma."
+            },
+            "program2026": "I.8/IV.12"
+          },
+          "19": {
+            "key": "kb-waf",
+            "canonicalDestination": "Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19",
+              "b": "Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19",
+              "c": "Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19",
+              "d": "Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19"
+            },
+            "sources": [
+              {
+                "url": "https://community.owasp.org/Web_Application_Firewall",
+                "scope": "OWASP definition and HTTP application rules",
+                "originalPath": "semantic/sources/owasp-waf/definition/1-original.md",
+                "sha256": "9fdd0f805c890faaab579851333e48017535276d0cda812ff45a67d72cee99c7"
+              },
+              {
+                "url": "https://csrc.nist.gov/glossary/term/application_firewall",
+                "scope": "Application firewall definition",
+                "originalPath": "semantic/sources/nist-csrc/application-firewall/1-original.md",
+                "sha256": "6a8ea6b1d81c882083460beb7f3e1f37a1c791eee6833c8f250a775aac785dec"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/iis/web-hosting/frequently-asked-questions-faq/tools-and-utilities-questions",
+                "scope": "Administrative tool, not WAF",
+                "originalPath": "semantic/sources/microsoft-iis/web-admin/1-original.md",
+                "sha256": "29fe2cd28f3b6f2d48af186cea4ea9255f1758d90e5a8acc865a9c6f69df8f34"
+              }
+            ],
+            "distinction": {
+              "a": "Herramienta de administración web es categoría real, no cortafuegos de aplicaciones.",
+              "b": "WAF protege aplicaciones web mediante inspección de intercambio HTTP y reglas.",
+              "c": "VFN no es denominación acreditada como módulo de filtrado HTTP en fuentes consultadas.",
+              "d": "Capa 7 describe el ámbito técnico real; WFL7 no es el nombre normalizado de WAF."
+            },
+            "program2026": "IV.12"
+          },
+          "20": {
+            "key": "kb-windows-route",
+            "canonicalDestination": "Fuentes.Microsoft.Route#ref-route-2023-sii20",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.Route#ref-route-2023-sii20",
+              "b": "Fuentes.Microsoft.Route#ref-route-2023-sii20",
+              "c": "Fuentes.Microsoft.Route#ref-route-2023-sii20",
+              "d": "Fuentes.Microsoft.Route#ref-route-2023-sii20"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008",
+                "scope": "Microsoft route examples route print",
+                "originalPath": "semantic/sources/microsoft-route/print/1-original.md",
+                "sha256": "a1ae0eee79b5e6dfceca511e4786c8d8e54cc068a30c78d88166f3d2653150d8"
+              },
+              {
+                "url": "https://man7.org/linux/man-pages/man8/ip-route.8.html",
+                "scope": "Linux ip route; manpage also uses ip route ls cache",
+                "originalPath": "semantic/sources/iproute2/route-list/1-original.md",
+                "sha256": "1d90e0ef166efc607b916bb92eba00eb33003434e1b8e1fb18f30d82f51a9b21"
+              }
+            ],
+            "distinction": {
+              "a": "route show no es la sintaxis documentada Windows.",
+              "b": "Comando real iproute2 Linux para listar rutas, no nativo Windows.",
+              "c": "route print muestra la tabla de rutas local Windows.",
+              "d": "Mezcla ip route Linux y print Windows, no sintaxis Windows documentada."
+            },
+            "program2026": "IV.1/IV.9"
+          }
+        },
+        "route": "488 targets preserved; 488 now.",
+        "execution": "Codex startup failed read-only filesystem os error 30, exit 1, zero events W22-L02. Manual, no production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, anchor exactness, direct returns, old route and source hashes validated; unrelated groups untouched; grouped build/render and acceptance pending. P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux. navigation:check y semantic:check completados con exit 0.",
+        "additional": []
+      },
+      "remaining": [
+        "W23-L01: 2023 reservas supuesto II, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar cálculo /26 de W22-L01/L02; W25–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending",
+        "W24/W56: SI P7 CPS 2.5 is family, actual formal revision 2.5.1; SI P9 B Blazor Hybrid is defensible as native .NET host with web UI (Microsoft 2022), preserve CPS A without saying desktop is impossible. W58 render new compact-legislative RD 1112 article 1 partial canonical.",
+        "W24/W56: SI P15 annulled, four contextual links only, no answer or active frequency; SSL deprecated, STARTTLS and WPA2 not asserted obsolete, only historic relation; do not infer CPS annulment motive.",
+        "W24/W56: W20 cierre local 20 preguntas/80 alternativas, 19 oficiales+1 anulada; P7/P9/P15 matices preservados. SGML y CDMA contexto histórico de marcado/acceso radio, no recomendación de despliegue; XSL lenguaje real de estilos XML, no negar esa función.",
+        "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
+        "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
+        "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
+        "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración.",
+        "W24/W56: P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux."
+      ],
+      "next": "W23-L01"
     }
   ],
   "remaining": [
-    "W22-L04: 2023 supuesto II ordinario, preguntas 16–20; W25–W60",
+    "W23-L01: 2023 reservas supuesto II, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar cálculo /26 de W22-L01/L02; W25–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
@@ -9879,9 +10184,10 @@
     "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
     "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23.",
     "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
-    "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración."
+    "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración.",
+    "W24/W56: P17 trunk no garantiza etiqueta para VLAN nativa; P18 ADA contrastada catálogo y ficha histórica; no inventar NADA/CADA/SADA; P19 WAT es rótulo genérico, WFL7 describe capa 7 pero no equivale a nombre oficial; P20 no confundir Windows y Linux."
   ],
-  "next": "W22-L04",
+  "next": "W23-L01",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -9930,8 +10236,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W22-L04",
-    "exactScope": "2023 supuesto II ordinario, preguntas 16–20",
+    "task": "W23-L01",
+    "exactScope": "2023 reservas supuesto II, preguntas 1–5 (cinco grupos, veinte alternativas), reutilizar cálculo /26 de W22-L01/L02",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
