@@ -33,3 +33,7 @@ A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente O
 <h2 id="ref-rman-2023-siir4">Oracle Recovery Manager</h2>
 
 ✅ 2023 supuesto II reserva 4 A. RMAN realiza copias y recuperación de Oracle Database. DUMPALL, ORACLE_BCK y COPYDB no son el comando Oracle solicitado; pg_dumpall pertenece a PostgreSQL. [Oracle RMAN](https://docs.oracle.com/en/database/oracle/oracle-database/19/bradv/).
+
+<h2 id="ref-theory-2023-p55">JDBC y tecnologías frontend</h2>
+
+✅ 2023 P55 D. JDBC es la API Java de acceso a bases de datos; Angular es framework web, Bootstrap toolkit frontend y React biblioteca de interfaces. La denominación framework puede ser imprecisa para React.
