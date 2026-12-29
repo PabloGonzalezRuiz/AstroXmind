@@ -1744,19 +1744,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> IMAP</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-imap). Real: IMAP permite el acceso, la gestión y la sincronización de buzones en servidor.
 
 <p><strong>B) Distractor.</strong> SMTP</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-kb-mail-smtp). Real: SMTP protocoliza la transferencia y el envío de correo entre sistemas, no la gestión de carpetas.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Outlook</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66). Correcta CPS (NO protocolo): Outlook es una aplicación/producto de correo y calendario que utiliza protocolos; no es un protocolo.
 
 <p><strong>D) Distractor.</strong> POP3</p>
 
-[Contraste de la alternativa](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-mail-pop3). Real: POP3 permite recuperar mensajes del buzón; puede descargarlos y conservarlos según configuración, no ofrece la misma gestión remota que IMAP.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1768,19 +1768,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> SMTP</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Mail.Protocols#ref-kb-mail-smtp). Real: SMTP transfiere correo; no gestiona dispositivos de red.
 
 <p><strong>B) Distractor.</strong> DNS</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC1034#ref-kb-dns). Real: DNS consulta información asociada a nombres de dominio; no administra dispositivos.
 
 <p><strong>C) Distractor.</strong> FTP</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC959#ref-kb-ftp-transfer). Real: FTP transfiere archivos; no administra dispositivos en el sentido de gestión de red.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CMIP</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-theory-2023-p67) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3411#ref-theory-2023-p67). Correcta CPS: CMIP es un protocolo de gestión OSI. Exclusión histórica de prioridad vigente ya acordada; la recomendación X.711 sigue en vigor, no equivale a obsolescencia normativa.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1793,19 +1793,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> GET</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3411#ref-snmp-get). Real: GetRequest consulta valores de OID indicados, puede contener varios pero no recorre masivamente una tabla.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> GET BULK</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3411#ref-snmp-2023-p68). Correcta CPS: GetBulkRequest recupera numerosos valores sucesores de forma eficiente; no garantiza devolver un número fijo.
 
 <p><strong>C) Distractor.</strong> GET NEXT</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3411#ref-snmp-getnext). Real: GetNextRequest recupera el sucesor lexicográfico accesible de cada OID indicado; útil para recorrer tablas, pero GetBulk optimiza peticiones.
 
 <p><strong>D) Distractor.</strong> GET RESPONSE</p>
 
-[Contraste de la alternativa](doc:Fuentes.RFC3411#ref-snmp-2023-p68) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.RFC3411#ref-snmp-response). Real como respuesta: GetResponse-PDU en SNMPv1; Response-PDU en RFC 3416, contiene resultados o errores, no es la solicitud del gestor de lectura masiva.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1817,19 +1817,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Un algoritmo de firma.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69). Correcta CPS: Elliptic Curve Digital Signature Algorithm; firma con clave privada, verificación pública, no cifra datos.
 
 <p><strong>B) Distractor.</strong> Un estándar estadounidense de cableado.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-network-cabling-contrast). Categoría real, atribución falsa: ANSI/TIA-568 es ejemplo de normas de cableado estructurado; ECDSA no es norma de cableado.
 
 <p><strong>C) Distractor.</strong> Un organismo regulador internacional.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69). Atribución categorial falsa: ECDSA identifica un algoritmo, no una organización. No hay organismo concreto en la alternativa.
 
 <p><strong>D) Distractor.</strong> Un protocolo de nivel de enlace.</p>
 
-[Contraste de la alternativa](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69). Atribución categorial falsa: un protocolo de enlace intercambia tramas en el enlace; ECDSA genera/verifica firmas. No se nombra protocolo concreto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1842,21 +1842,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el<br />
 que se firma.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ETSI.PAdES#ref-kb-signature-cosign). Real: cofirma, firmantes independientes al mismo nivel sobre contenido, no dependencia conceptual de orden; contrafirma firma una firma previa.
 
 <p><strong>B) Distractor.</strong> Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ETSI.PAdES#ref-kb-signature-xades). Real en el sentido de la estructura de firma XML; XAdES añade propiedades a XMLDSig. El documento original puede estar fuera del XML firmado.
 
 <p><strong>C) Distractor.</strong> En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según<br />
 en qué sitio del propio fichero de firma se guarde el documento original.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ETSI.PAdES#ref-xades-placement). Real como clasificación y coincide con la explicación divulgativa oficial; matiz: detached puede estar fuera del fichero o en un nodo hermano; enveloping incorpora objeto a firma, enveloped contiene firma en documento.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación<br />
 abierta que se aplica en Open Office.</p>
 
-[Contraste de la alternativa](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70) — integración candidata; certificación agrupada pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70). Correcta CPS (INCORRECTA): PAdES es PDF Advanced Electronic Signatures, no Propietario Avanzado; Office/OpenOffice se asocian en el portal a OOXML/ODF, respectivamente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

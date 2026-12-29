@@ -604,6 +604,7 @@
     "Fuentes.Software.OODesign",
     "Fuentes.Apache.JavaLibraries",
     "Fuentes.Fielding.REST",
-    "Fuentes.RFC3986"
+    "Fuentes.RFC3986",
+    "Fuentes.RFC1034"
   ]
 }

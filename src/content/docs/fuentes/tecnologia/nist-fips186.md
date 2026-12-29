@@ -13,8 +13,12 @@ slug: fuentes/tecnologia/nist-fips186
 
 ## ECDSA
 
-Firma digital basada en curvas elípticas; firma con clave privada y verifica con pública. No cifra el mensaje. La protección del secreto por firma es esencial.
+Firma digital basada en curvas elípticas; firma con clave privada y verifica con pública. No cifra el mensaje. La protección del número secreto por mensaje k, aleatorio o derivado de forma determinista según el esquema, es esencial: su exposición o generación defectuosa puede revelar la clave privada. El valor de firma (r, s) no es ese secreto. [FIPS 186-5 §§6.3–6.4](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf).
 
 <h2 id="ref-ecdsa-2023-p69">ECDSA: naturaleza del algoritmo</h2>
 
-✅ 2023 P69 A. Elliptic Curve Digital Signature Algorithm es un algoritmo de firma digital, no un estándar de cableado, organismo regulador ni protocolo de enlace. Los distractores genéricos no identifican entidades concretas. [FIPS 186-5](https://csrc.nist.gov/pubs/fips/186-5/final).
+✅ 2023 P69 A. Elliptic Curve Digital Signature Algorithm: algoritmo de firma digital de clave pública basado en curvas elípticas. Firma con clave privada, verifica con pública, protege integridad y autentica al firmante bajo las condiciones de confianza aplicables; no cifra el documento. C y D atribuyen categorías falsas: una organización reguladora es una entidad que dicta normas o supervisa, mientras que un protocolo de enlace define intercambios de tramas en el enlace. Ninguna de esas categorías define ECDSA, ni se nombra un organismo o protocolo específico. [NIST FIPS 186-5 §§2.2, 6](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf) · [Ficha del estándar](https://csrc.nist.gov/pubs/fips/186-5/final). IV.12. [Volver a la pregunta 69](doc:TAI.Examen.Y2023.S1#ref-q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-network-cabling-contrast">Cableado estructurado frente a algoritmo de firma</h3>
+
+⚠ P69 B. ANSI/TIA-568 es un ejemplo real de familia de normas para cableado estructurado de telecomunicaciones (componentes, instalación, prestaciones y topología); no es la expansión de ECDSA ni un nombre citado por el distractor. [TIA-568](https://tiaonline.org/standard/tia-568/). IV.7. [Volver a la pregunta 69](doc:TAI.Examen.Y2023.S1#ref-q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

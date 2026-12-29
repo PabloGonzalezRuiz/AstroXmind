@@ -4716,14 +4716,421 @@
       ],
       "next": "W18-L14",
       "commit": "9d1437e860d6adc59055c5fed2a36b6b1dc0070d"
+    },
+    {
+      "task": "W18-L14",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "d6597c910412f7a7b953e9d5cfde18c93c8bb393",
+      "commitMessage": "tai(wiki-final): W18-L14 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/etsi-en319132-1/scope/1-original.md",
+        "semantic/sources/etsi-en319142-1/general-syntax/1-original.md",
+        "semantic/sources/firmaelectronica-gob/formatos/1-original.md",
+        "semantic/sources/itu-x711/status/1-original.md",
+        "semantic/sources/microsoft-outlook/product/1-original.md",
+        "semantic/sources/nist-fips186/ecdsa/1-original.md",
+        "semantic/sources/rfc-1034/dns-elements/1-original.md",
+        "semantic/sources/rfc-1157/getresponse/1-original.md",
+        "semantic/sources/rfc-1939/introduction/1-original.md",
+        "semantic/sources/rfc-3416/getbulk/1-original.md",
+        "semantic/sources/rfc-5321/objective/1-original.md",
+        "semantic/sources/rfc-9051/abstract/1-original.md",
+        "semantic/sources/rfc-959/objectives/1-original.md",
+        "semantic/sources/tia-568/scope/1-original.md",
+        "semantic/sources/w3c-xmldsig/definitions/1-original.md",
+        "src/content/docs/fuentes/tecnologia/etsi-pades.md",
+        "src/content/docs/fuentes/tecnologia/mail-protocols.md",
+        "src/content/docs/fuentes/tecnologia/nist-fips186.md",
+        "src/content/docs/fuentes/tecnologia/rfc-1034.md",
+        "src/content/docs/fuentes/tecnologia/rfc-3411.md",
+        "src/content/docs/fuentes/tecnologia/rfc-959.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 12,
+        "activeOrContextReferencesAdded": 11,
+        "historicalOrPendingReferencesAdded": 1,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 1,
+        "priorDistinctRouteTargets": 398,
+        "newDistinctRouteTargets": 410
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:66",
+          "Libre-2023-2023Libre1:primera parte:0:67",
+          "Libre-2023-2023Libre1:primera parte:0:68",
+          "Libre-2023-2023Libre1:primera parte:0:69",
+          "Libre-2023-2023Libre1:primera parte:0:70"
+        ],
+        "letters": [
+          "c",
+          "d",
+          "b",
+          "a",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 66–70; C D B A D; P70 printed on first line next to Primera parte"
+        },
+        "priorEvidence": "W18-L13 retained; five existing source documents reused; question keys and historical frequency retained; only DNS partial canonical source added.",
+        "catalogRelevantKeysPresent": [
+          "kb-cmip",
+          "kb-dns",
+          "kb-ecdsa",
+          "kb-ftp-transfer",
+          "kb-mail-imap-pop",
+          "kb-mail-protocols",
+          "kb-mail-smtp",
+          "kb-network-cabling",
+          "kb-outlook",
+          "kb-signature-cosign",
+          "kb-signature-pades",
+          "kb-signature-xades",
+          "kb-snmp",
+          "kb-snmp-getbulk"
+        ],
+        "catalogFrequency": {
+          "kb-cmip": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-dns": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ecdsa": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-ftp-transfer": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-mail-imap-pop": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-mail-protocols": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-mail-smtp": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-network-cabling": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-outlook": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-signature-cosign": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-signature-pades": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-signature-xades": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-snmp": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-snmp-getbulk": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; no new historical key.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839; Anexo V apartado 3, IV.3 correo; IV.7 cableado; IV.8–9 redes y SNMP; IV.12 firma digital.",
+        "semanticDestinations": {
+          "kb-mail-protocols": {
+            "canonicalDestination": "Fuentes.Mail.Protocols#ref-mail-2023-p66",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Mail.Protocols#ref-mail-imap",
+              "b": "Fuentes.Mail.Protocols#ref-kb-mail-smtp",
+              "c": "Fuentes.Mail.Protocols#ref-mail-2023-p66",
+              "d": "Fuentes.Mail.Protocols#ref-mail-pop3"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc5321.html",
+                "scope": "RFC 5321 §1.1 SMTP mail transfer",
+                "originalPath": "semantic/sources/rfc-5321/objective/1-original.md",
+                "sha256": "a412d919367436e0041f35f4d49d7b3abc565e4a73129848b48ffa7129b35852"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc9051.html",
+                "scope": "RFC 9051 abstract, mailbox operations, resynchronization",
+                "originalPath": "semantic/sources/rfc-9051/abstract/1-original.md",
+                "sha256": "ca4855a7f05c823f773c74e27235c218a327b36896d8e6b1fc8a6c94353c1bca"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1939.html",
+                "scope": "RFC 1939 §1 POP3 retrieval and limited server manipulation",
+                "originalPath": "semantic/sources/rfc-1939/introduction/1-original.md",
+                "sha256": "c52d12ab731a559a292d45655553ba6bf9e34e00b07a73b3ed1e586cd0050a8c"
+              },
+              {
+                "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+                "scope": "Microsoft product description, application not protocol",
+                "originalPath": "semantic/sources/microsoft-outlook/product/1-original.md",
+                "sha256": "a62e307ca921dc4d5859b3fe8a39529dfe9dcf9fac4bc9928f147e5f2f3e6eb9"
+              }
+            ],
+            "distinction": {
+              "a": "Real: IMAP permite el acceso, la gestión y la sincronización de buzones en servidor.",
+              "b": "Real: SMTP protocoliza la transferencia y el envío de correo entre sistemas, no la gestión de carpetas.",
+              "c": "Correcta CPS (NO protocolo): Outlook es una aplicación/producto de correo y calendario que utiliza protocolos; no es un protocolo.",
+              "d": "Real: POP3 permite recuperar mensajes del buzón; puede descargarlos y conservarlos según configuración, no ofrece la misma gestión remota que IMAP."
+            },
+            "program2026": "IV.3; retains group IMAP/POP plus exact children, SMTP reused P67, Outlook product."
+          },
+          "kb-cmip": {
+            "canonicalDestination": "Fuentes.RFC3411#ref-theory-2023-p67",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Mail.Protocols#ref-kb-mail-smtp",
+              "b": "Fuentes.RFC1034#ref-kb-dns",
+              "c": "Fuentes.RFC959#ref-kb-ftp-transfer",
+              "d": "Fuentes.RFC3411#ref-theory-2023-p67"
+            },
+            "sources": [
+              {
+                "url": "https://www.itu.int/rec/T-REC-X.711-199710-I/es",
+                "scope": "Recommendation X.711 (10/97) title and status; CMIP specification, not withdrawn",
+                "originalPath": "semantic/sources/itu-x711/status/1-original.md",
+                "sha256": "9c5864cf1a2d83293cc097897d779d05f86a83abc019ef84675b159857b320e2"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+                "scope": "RFC 1034 §2.4 and §3.6 namespace, resource records, resolvers and name servers",
+                "originalPath": "semantic/sources/rfc-1034/dns-elements/1-original.md",
+                "sha256": "86bdfc7c344657113e4fbcd4b9176978abb7f6b6a79c25623f779912af13c3c8"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc959.html",
+                "scope": "RFC 959 §1 FTP objectives",
+                "originalPath": "semantic/sources/rfc-959/objectives/1-original.md",
+                "sha256": "634b0fc3dbfd5e83e82926ed62d1a3c67f9c88c846b35168f9157b037c54b09b"
+              }
+            ],
+            "distinction": {
+              "a": "Real: SMTP transfiere correo; no gestiona dispositivos de red.",
+              "b": "Real: DNS consulta información asociada a nombres de dominio; no administra dispositivos.",
+              "c": "Real: FTP transfiere archivos; no administra dispositivos en el sentido de gestión de red.",
+              "d": "Correcta CPS: CMIP es un protocolo de gestión OSI. Exclusión histórica de prioridad vigente ya acordada; la recomendación X.711 sigue en vigor, no equivale a obsolescencia normativa."
+            },
+            "program2026": "IV.9 explicitly SNMP; CMIP excluded from active priority by baseline audit; recommendation itself in force. DNS partial canonical source added; no reactivation of CMIP."
+          },
+          "kb-snmp": {
+            "canonicalDestination": "Fuentes.RFC3411#ref-snmp-2023-p68",
+            "exactOptionDestinations": {
+              "a": "Fuentes.RFC3411#ref-snmp-get",
+              "b": "Fuentes.RFC3411#ref-snmp-2023-p68",
+              "c": "Fuentes.RFC3411#ref-snmp-getnext",
+              "d": "Fuentes.RFC3411#ref-snmp-response"
+            },
+            "sources": [
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc3416.html",
+                "scope": "RFC 3416 §4.2 operations; GET, GETNEXT, GETBULK, Response; variable-binding counts",
+                "originalPath": "semantic/sources/rfc-3416/getbulk/1-original.md",
+                "sha256": "d17dc39fb3baefbb13a58e89b45b2a8fd827631e644bc474e2e16ea7b3f428a9"
+              },
+              {
+                "url": "https://www.rfc-editor.org/rfc/rfc1157.html",
+                "scope": "RFC 1157 §4.1.3, legacy GetResponse-PDU naming, response to request",
+                "originalPath": "semantic/sources/rfc-1157/getresponse/1-original.md",
+                "sha256": "ecc9120cc0f7040ec54be45653e74b001cc2a3959c1c047c0261cf61d4d16935"
+              }
+            ],
+            "distinction": {
+              "a": "Real: GetRequest consulta valores de OID indicados, puede contener varios pero no recorre masivamente una tabla.",
+              "b": "Correcta CPS: GetBulkRequest recupera numerosos valores sucesores de forma eficiente; no garantiza devolver un número fijo.",
+              "c": "Real: GetNextRequest recupera el sucesor lexicográfico accesible de cada OID indicado; útil para recorrer tablas, pero GetBulk optimiza peticiones.",
+              "d": "Real como respuesta: GetResponse-PDU en SNMPv1; Response-PDU en RFC 3416, contiene resultados o errores, no es la solicitud del gestor de lectura masiva."
+            },
+            "program2026": "IV.9; legacy response name distinguished; existing MIB operations table retained."
+          },
+          "kb-ecdsa": {
+            "canonicalDestination": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69",
+              "b": "Fuentes.NIST.FIPS186#ref-network-cabling-contrast",
+              "c": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69",
+              "d": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69"
+            },
+            "sources": [
+              {
+                "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf",
+                "scope": "FIPS 186-5 §§2.2, 6.3–6.4, signing and verification, per-message secret number",
+                "originalPath": "semantic/sources/nist-fips186/ecdsa/1-original.md",
+                "sha256": "b353905b6b9825c590eda3ab8419b32e9c4adb73dce2cc00252bcf8e469fb1ad"
+              },
+              {
+                "url": "https://tiaonline.org/standard/tia-568/",
+                "scope": "TIA-568 actual cabling standards family, example not named by P69 B",
+                "originalPath": "semantic/sources/tia-568/scope/1-original.md",
+                "sha256": "cd34592953b53b671abcb4efce8da589e3f080996461045579d34e7d693e5ed8"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS: Elliptic Curve Digital Signature Algorithm; firma con clave privada, verificación pública, no cifra datos.",
+              "b": "Categoría real, atribución falsa: ANSI/TIA-568 es ejemplo de normas de cableado estructurado; ECDSA no es norma de cableado.",
+              "c": "Atribución categorial falsa: ECDSA identifica un algoritmo, no una organización. No hay organismo concreto en la alternativa.",
+              "d": "Atribución categorial falsa: un protocolo de enlace intercambia tramas en el enlace; ECDSA genera/verifica firmas. No se nombra protocolo concreto."
+            },
+            "program2026": "IV.7 and IV.12; specific algorithm, generic category alternatives C/D share explanation, not fabricated identities."
+          },
+          "kb-signature-pades": {
+            "canonicalDestination": "Fuentes.ETSI.PAdES#ref-signature-2023-p70",
+            "exactOptionDestinations": {
+              "a": "Fuentes.ETSI.PAdES#ref-kb-signature-cosign",
+              "b": "Fuentes.ETSI.PAdES#ref-kb-signature-xades",
+              "c": "Fuentes.ETSI.PAdES#ref-xades-placement",
+              "d": "Fuentes.ETSI.PAdES#ref-signature-2023-p70"
+            },
+            "sources": [
+              {
+                "url": "https://firmaelectronica.gob.es/ciudadanos/cosas-deberias-saber/formatos-firma",
+                "scope": "Portal official Formatos de firma — cofirma and counterfirm; wording matches P70 A; also XAdES modalities and OOXML/ODF. Source resemblance not proof of tribunal provenance.",
+                "originalPath": "semantic/sources/firmaelectronica-gob/formatos/1-original.md",
+                "sha256": "607852aaccadbbb56782867636c068b2b27fe7604b81fb8b119992718aac913c"
+              },
+              {
+                "url": "https://www.etsi.org/deliver/etsi_EN/319100_319199/31913201/01.02.01_60/en_31913201v010201p.pdf",
+                "scope": "ETSI EN 319 132-1 v1.2.1 (2022), scope; historical edition contemporary with exam",
+                "originalPath": "semantic/sources/etsi-en319132-1/scope/1-original.md",
+                "sha256": "4649c90763b9ba1e9570a935411338f0ee130573d8960fee60303e06bd22e57f"
+              },
+              {
+                "url": "https://www.etsi.org/deliver/etsi_en/319100_319199/31914201/01.03.01_60/en_31914201v010301p.pdf",
+                "scope": "ETSI EN 319 142-1 v1.3.1 (2026-11), §4.1",
+                "originalPath": "semantic/sources/etsi-en319142-1/general-syntax/1-original.md",
+                "sha256": "746ab09ad55479322728df283ab18fa0ebc720ddf6816b1655a87688ec97a83c"
+              },
+              {
+                "url": "https://www.w3.org/TR/xmldsig-core/",
+                "scope": "XML Signature 1.1 terminology: detached external to Signature element (may be sibling), enveloping Object, enveloped inside signed XML",
+                "originalPath": "semantic/sources/w3c-xmldsig/definitions/1-original.md",
+                "sha256": "48779951fa5f1ea431fa0cd9258e4c0e3a237647ea42c478b71906f9504c4609"
+              }
+            ],
+            "distinction": {
+              "a": "Real: cofirma, firmantes independientes al mismo nivel sobre contenido, no dependencia conceptual de orden; contrafirma firma una firma previa.",
+              "b": "Real en el sentido de la estructura de firma XML; XAdES añade propiedades a XMLDSig. El documento original puede estar fuera del XML firmado.",
+              "c": "Real como clasificación y coincide con la explicación divulgativa oficial; matiz: detached puede estar fuera del fichero o en un nodo hermano; enveloping incorpora objeto a firma, enveloped contiene firma en documento.",
+              "d": "Correcta CPS (INCORRECTA): PAdES es PDF Advanced Electronic Signatures, no Propietario Avanzado; Office/OpenOffice se asocian en el portal a OOXML/ODF, respectivamente."
+            },
+            "program2026": "IV.12; official government portal wording closely matches A/C; provenance clue only, not proven tribunal source; B/C wording nuances; no change CPS D."
+          }
+        },
+        "route": "398 prior distinct targets retained; 11 new active/context distractor targets and one CMIP historical-only target; 410 distinct. P66/P67 SMTP shared. P69 generic category C/D not new identities. P70 portal closely matching wording, technical nuance clarified. 20 options individually linked, unrelated questions unchanged.",
+        "execution": "Codex startup failed read-only filesystem, zero events, no quota exhaustion proven; manual only. No production/merge, paid API, new engines or XMind.",
+        "verification": "Focused literal and UID equality, earlier and later question blocks unchanged byte-for-byte; all previous checkpoints preserved; navigation ID ledger append-only (Fuentes.RFC1034); each exact option anchor occurs once; source snippets hashes checked; all 398 previous distinct route targets preserved, 410 now (1 new historical-only). git diff --check OK after whitespace fix; npm run navigation:check valid 392 documents; npm run semantic:check OK. Grouped build and human acceptance pending."
+      },
+      "remaining": [
+        "W18-L15 onwards; P71–75 next",
+        "W13–17 ongoing per lot; preserve original snippets; prior CHAIN-LITE candidate links outside lot not certified",
+        "W19–W60; grouped build and human acceptance pending; W43 final CMIP curricular review"
+      ],
+      "next": "W18-L15"
     }
   ],
   "remaining": [
-    "W18-L14 onwards; verify P66–70 candidate material",
-    "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
-    "W19–W60; grouped build + semantic and human acceptance pending"
+    "W18-L15 onwards; P71–75 next",
+    "W13–17 ongoing per lot; preserve original snippets; prior CHAIN-LITE candidate links outside lot not certified",
+    "W19–W60; grouped build and human acceptance pending; W43 final CMIP curricular review"
   ],
-  "next": "W18-L14",
+  "next": "W18-L15",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -4760,8 +5167,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L14",
-    "exactScope": "2023 teoría ordinaria, preguntas 66–70 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD",
+    "task": "W18-L15",
+    "exactScope": "2023 teoría ordinaria, preguntas 71–75 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

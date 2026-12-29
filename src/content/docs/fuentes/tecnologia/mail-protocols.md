@@ -29,7 +29,20 @@ SMTP transporta y envía mensajes; IMAP y POP3 permiten acceso al buzón. TLS pr
 
 <h2 id="ref-mail-2023-p66">Protocolos frente a clientes de correo</h2>
 
-✅ 2023 P66 C (negativa). Outlook es un cliente de correo, no un protocolo. SMTP permite transferir mensajes; IMAP permite gestionar buzones remotos; POP3 permite recuperar mensajes. [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) · [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051) · [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939).
+✅ 2023 P66 C (negativa). Outlook es una aplicación de correo, calendario y contactos, disponible en escritorio, web y móvil; también se usa la marca para servicios de correo. No es un protocolo. Un cliente puede acceder a buzones y enviar mensajes utilizando protocolos. [Microsoft Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook). IV.3. [Volver a la pregunta 66](doc:TAI.Examen.Y2023.S1#ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-mail-imap">IMAP — acceso y gestión remotos</h3>
+
+⚠ P66 A. Internet Message Access Protocol permite gestionar buzones y mensajes en el servidor, incluso carpetas; el cliente puede resincronizarse tras trabajar fuera de línea. [RFC 9051, resumen](https://www.rfc-editor.org/rfc/rfc9051.html). [Volver a la pregunta 66](doc:TAI.Examen.Y2023.S1#ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-mail-smtp">SMTP — transferencia de correo</h3>
+
+⚠ P66 B y P67 A. Simple Mail Transfer Protocol se utiliza para transferir correo entre sistemas, incluyendo relays, y para el envío hacia servidores. No gestiona dispositivos de red ni sirve para sincronizar carpetas de buzones. [RFC 5321 §1.1](https://www.rfc-editor.org/rfc/rfc5321.html). [Volver a la pregunta 66](doc:TAI.Examen.Y2023.S1#ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico) · [Volver a la pregunta 67](doc:TAI.Examen.Y2023.S1#ref-q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-mail-pop3">POP3 — recuperación de correo</h3>
+
+⚠ P66 D. Post Office Protocol v3 recupera mensajes que guarda el servidor. La descarga seguida del borrado es habitual, pero conservar mensajes es posible; no ofrece las operaciones extensas de gestión remota de IMAP. [RFC 1939 §1](https://www.rfc-editor.org/rfc/rfc1939.html). [Volver a la pregunta 66](doc:TAI.Examen.Y2023.S1#ref-q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-mail-2023-sii10">Puertos de correo TLS</h2>
 

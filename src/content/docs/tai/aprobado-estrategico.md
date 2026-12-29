@@ -43,7 +43,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [CSMA/CD](doc:Fuentes.IEEE8023#ref-kb-csma-cd)
 - [DMZ y segmentación](doc:Fuentes.NIST.CSRC.Glossary#ref-kb-dmz)
 - [Ethernet: jumbo frames](doc:Fuentes.IEEE8023#ref-kb-ethernet-jumbo)
-- [FTP: modos y tipos de transferencia](doc:Fuentes.RFC959#ref-kb-ftp-transfer)
+- [FTP: modos y tipos de transferencia · distractor 2023 P67](doc:Fuentes.RFC959#ref-kb-ftp-transfer)
 - [IETF y RFC](doc:Fuentes.RFCEditor.Process#ref-kb-ietf)
 - [IPv6: Hop Limit](doc:Fuentes.RFC8200#ref-kb-ipv6-hop)
 - [Direccionamiento IPv6](doc:Fuentes.RFC4291#ref-kb-ipv6-multicast)
@@ -252,6 +252,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [REST: identificadores y representaciones · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.Fielding.REST#ref-kb-rest-uri)
 - [RFC 3986: URI · 2023 P50 ANULADA, contexto sin peso de respuesta](doc:Fuentes.RFC3986#ref-kb-uri)
 
+- [CMIP · ✅ 2023 P67 · histórico, no priorizar](doc:Fuentes.RFC3411#ref-theory-2023-p67)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -332,9 +334,9 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Virtualización: requisitos · ✅ 2023 P63 (negativa)](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63)
 - [Backup: comparación de tipos · ✅ 2023 P64](doc:Fuentes.CISA.Backup#ref-backup-2023-p64)
 - [Kubernetes: metadata e identidad · ✅ 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity)
-- [Protocolos frente a clientes de correo · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)
+- [Outlook frente a protocolos · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)
 - [ECDSA · ✅ 2023 P69](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69)
-- [Cofirma y formatos de firma · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)
+- [PAdES frente a OOXML/ODF · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)
 - [Equipos OSI · ✅ 2023 P71](doc:Fuentes.ITU.X200#ref-osi-2023-p71)
 - [Fibra POF (ambigüedad B) · ✅ 2023 P72](doc:Fuentes.IEC.POF#ref-pof-2023-p72)
 - [Multicast IPv6 · ✅ 2023 P73](doc:Fuentes.RFC4291#ref-ipv6-2023-p73)
@@ -444,3 +446,14 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Kubernetes kind · distractor 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-k8s-kind)
 - [Kubernetes spec · distractor 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-k8s-spec)
 - [Kubernetes apiVersion · distractor 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-k8s-api-version)
+- [IMAP · distractor 2023 P66](doc:Fuentes.Mail.Protocols#ref-mail-imap)
+- [SMTP · distractor 2023 P66/P67](doc:Fuentes.Mail.Protocols#ref-kb-mail-smtp)
+- [POP3 · distractor 2023 P66](doc:Fuentes.Mail.Protocols#ref-mail-pop3)
+- [DNS · distractor 2023 P67](doc:Fuentes.RFC1034#ref-kb-dns)
+- [SNMP GET · distractor 2023 P68](doc:Fuentes.RFC3411#ref-snmp-get)
+- [SNMP GET NEXT · distractor 2023 P68](doc:Fuentes.RFC3411#ref-snmp-getnext)
+- [SNMP Response · distractor 2023 P68](doc:Fuentes.RFC3411#ref-snmp-response)
+- [Cableado estructurado: contraste con ECDSA · distractor 2023 P69](doc:Fuentes.NIST.FIPS186#ref-network-cabling-contrast)
+- [Cofirma · distractor 2023 P70](doc:Fuentes.ETSI.PAdES#ref-kb-signature-cosign)
+- [XAdES · distractor 2023 P70](doc:Fuentes.ETSI.PAdES#ref-kb-signature-xades)
+- [XAdES: relación firma y documento · distractor 2023 P70](doc:Fuentes.ETSI.PAdES#ref-xades-placement)
