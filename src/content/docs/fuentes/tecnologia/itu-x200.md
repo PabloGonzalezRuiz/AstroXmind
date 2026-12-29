@@ -26,3 +26,11 @@ De inferior a superior: física (señales), enlace de datos (tramas), red (encam
 - **Edición:** ISO/IEC 7498-1:1994 (corrección de 1996), confirmada por ISO en 2000, permanece publicada como edición actual; corresponde a UIT-T X.200 (07/1994).
 
 [ISO/IEC 7498-1:1994, estado y edición](https://www.iso.org/standard/20269.html) · [UIT-T X.210 (11/1993), §6.3.2 y anexo A, convenciones de servicio](https://www.itu.int/rec/T-REC-X.210-199311-I/en) · [UIT-T X.200](https://www.itu.int/rec/T-REC-X.200-199407-I/en).
+
+<h2 id="ref-osi-2023-p71">Equipos de interconexión por capa</h2>
+
+✅ 2023 P71 A. Router: capa 3, encaminamiento de paquetes. Bridge y switch Ethernet convencional: capa 2, tramas; hub: capa 1, señales. Existen switches multicapa. [ITU X.200](https://www.itu.int/rec/T-REC-X.200).
+
+<h2 id="ref-osi-2023-p74">Servicios y primitivas</h2>
+
+✅ 2023 P74 C. Un servicio confirmado utiliza Request, Indication, Response y Confirm; uno no confirmado utiliza Request e Indication. La capa N ofrece servicios a N+1, no al revés. OSI tiene siete capas; TCP/IP no se reduce a los dos grupos propuestos. [ITU X.210](https://www.itu.int/rec/T-REC-X.210).
