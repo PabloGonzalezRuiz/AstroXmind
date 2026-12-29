@@ -22,3 +22,7 @@ La etiqueta ocupa cuatro octetos: TPID 0x8100, PCP de 3 bits, DEI de 1 bit y VID
 - **Prioridad:** PCP tiene tres bits (ocho valores); VID identifica la VLAN, TPID identifica la etiqueta y DEI indica elegibilidad de descarte (CFI es la denominación histórica del bit).
 
 [IEEE 802.1Q](https://www.ieee802.org/1/pages/802.1Q.html) · [Cisco — VLAN commands, switchport access vlan](https://www.cisco.com/c/en/us/td/docs/switches/campus-lan-switches-access/Catalyst-1200-and-1300-Switches/cli/C1300-cli/vlan-commands.html).
+
+<h2 id="ref-vlan-2023-sii17">Etiquetado VLAN</h2>
+
+✅ 2023 supuesto II P17 B. tagged incorpora etiqueta 802.1Q con VLAN ID; untagged no lleva etiqueta; id identifica la VLAN; trunk suele transportar varias VLAN etiquetadas, con posibles excepciones para VLAN nativa.
