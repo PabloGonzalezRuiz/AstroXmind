@@ -65,8 +65,33 @@ Caso particular de agregación con propiedad más fuerte. UML: rombo relleno en 
 
 <h2 id="ref-theory-2023-p58">Integración en MÉTRICA v3</h2>
 
-✅ 2023 P58 D. Las pruebas de integración verifican el ensamblaje e interfaces entre componentes; las de sistema comprueban el sistema integrado, las de implantación su operación en el entorno previsto y las de regresión efectos no deseados de cambios. [MÉTRICA v3, Técnicas, p. 144](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=145).
+✅ 2023 P58 D. En MÉTRICA v3 las pruebas de integración evalúan la composición de componentes que ya han superado las unitarias: interacción a través de interfaces internas y externas, funcionalidad requerida y condiciones no funcionales previstas. Se prueban grupos de componentes y subsistemas; no equivale solo a la prueba unitaria de un componente ni a la verificación global del sistema. [MÉTRICA v3, Ministerio de Administraciones Públicas, Técnicas y Prácticas, p.145](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=146). Programa III.9. [Volver a la pregunta 58](doc:TAI.Examen.Y2023.S1#ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-testing-system">Pruebas del sistema</h3>
+
+⚠ P58 A. Evalúan exhaustivamente el sistema de información ya integrado, incluyendo sus interfaces internas y con otros sistemas, requisitos y funcionamiento global. [MÉTRICA v3, Técnicas, pp.146–147](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=147). [Volver a la pregunta 58](doc:TAI.Examen.Y2023.S1#ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-testing-deployment">Pruebas de implantación</h3>
+
+⚠ P58 B. Verifican el conjunto hardware/software instalado en el entorno de operación, según los requisitos no funcionales definidos; comprueban funcionamiento, rendimiento y procedimientos operativos para la aceptación desde el punto de vista de operación. [MÉTRICA v3, Técnicas, pp.147–148](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=148). [Volver a la pregunta 58](doc:TAI.Examen.Y2023.S1#ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-testing-regression">Pruebas de regresión</h3>
+
+⚠ P58 C. Verifican tras una modificación que no se hayan introducido efectos no deseados sobre componentes previamente funcionales (efecto onda). Normalmente se repiten pruebas ya realizadas; aplicables después de corregir errores o mejorar el sistema. [MÉTRICA v3, Técnicas, p.149](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=150). [Volver a la pregunta 58](doc:TAI.Examen.Y2023.S1#ref-q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p59">CSI 6.1: manuales de usuario</h2>
 
-✅ 2023 P59 D. El participante indicado es el Equipo del Proyecto, no usuarios expertos, consultor ni equipo de formación. [MÉTRICA v3, Construcción, p. 15](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=15).
+✅ 2023 P59 D. MÉTRICA v3 → Construcción del Sistema de Información (CSI) → Actividad CSI 6 → tarea CSI 6.1 Elaboración de los Manuales de Usuario. El participante consignado es **Equipo del Proyecto**. Entradas: catálogo de requisitos (DSI 11.1) y producto software (CSI 2.2); salida: manuales de usuario, como parte del producto software. Se documenta el uso y explotación del sistema con arreglo a los requisitos. No confundir con CSI 7 (formación de usuarios finales). [MÉTRICA v3, Ministerio de Administraciones Públicas, Construcción, p.15](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=15). Programa III.9. [Volver a la pregunta 59](doc:TAI.Examen.Y2023.S1#ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-metrica-usuarios-expertos">Usuarios expertos</h3>
+
+⚠ P59 A. Participante real encuadrado en el perfil directivo; aporta conocimiento detallado de las necesidades de los usuarios y colabora en la validación de resultados. La tabla de CSI 6.1 no los enumera. [MÉTRICA v3, Participantes, perfil directivo](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Participantes.pdf#page=3). [Volver a la pregunta 59](doc:TAI.Examen.Y2023.S1#ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-metrica-consultor-si">Consultor de Sistemas de Información</h3>
+
+⚠ P59 B. Perfil consultor que asesora sobre requisitos del negocio, técnicos y de usuario a considerar en el sistema. No aparece como participante de CSI 6.1. Diferente del consultor de tecnologías, especializado en alternativas técnicas. [MÉTRICA v3, Participantes, perfil consultor](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Participantes.pdf#page=5). [Volver a la pregunta 59](doc:TAI.Examen.Y2023.S1#ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-metrica-equipo-formacion">Equipo de Formación</h3>
+
+⚠ P59 C. Participa junto a los analistas en CSI 7.2, que concreta materiales, recursos y entornos para formar a usuarios finales. La tarea de producir manuales (CSI 6.1) asigna su participante al Equipo del Proyecto. [MÉTRICA v3, CSI 7.2, p.17](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=17). [Volver a la pregunta 59](doc:TAI.Examen.Y2023.S1#ref-q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

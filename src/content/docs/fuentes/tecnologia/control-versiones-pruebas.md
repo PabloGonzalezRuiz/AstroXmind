@@ -71,7 +71,20 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 
 <h2 id="ref-theory-2023-p60">Control de versiones frente a pruebas</h2>
 
-✅ 2023 P60 A. JMeter realiza pruebas de carga; Subversion es control de versiones centralizado, Mercurial y Git distribuidos. [Apache JMeter](https://jmeter.apache.org/) · [Subversion](https://subversion.apache.org/) · [Mercurial](https://www.mercurial-scm.org/) · [Git](https://git-scm.com/).
+✅ 2023 P60 A (negativa). Apache JMeter es una aplicación Java de código abierto para someter aplicaciones o servicios a carga y medir su rendimiento, con comprobación del comportamiento funcional. No conserva el historial de versiones como función propia de un VCS. [Apache JMeter](https://jmeter.apache.org/). Reutiliza el [contraste de herramientas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools). III.9. [Volver a la pregunta 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-subversion">Apache Subversion (SVN)</h3>
+
+⚠ P60 B. Sistema de control de versiones centralizado: repositorio central contiene revisiones; las copias de trabajo se actualizan desde él y los commits se registran normalmente en el servidor. [Proyecto Apache Subversion](https://subversion.apache.org/). [Volver a la pregunta 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-mercurial">Mercurial (hg)</h3>
+
+⚠ P60 C. Control de versiones distribuido: el repositorio local conserva historial y permite registrar cambios y trabajar con ramas sin conexión; los cambios se intercambian entre repositorios. [Mercurial: About](https://www.mercurial-scm.org/about). [Volver a la pregunta 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-git-version-control">Git</h3>
+
+⚠ P60 D. Control de versiones distribuido: historial local, commits, comparación y fusión de cambios, intercambio mediante repositorios remotos. Git no es el servicio GitHub, que aloja repositorios y ofrece colaboración. [Pro Git: About Version Control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control). [Volver a la pregunta 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-theory-2023-p51">Estándares de servicios web</h2>
 
@@ -135,7 +148,20 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 
 <h2 id="ref-theory-2023-p56">Análisis de seguridad de aplicaciones</h2>
 
-✅ 2023 P56 B. SAST analiza código sin ejecución, DAST analiza aplicaciones en ejecución, SCA analiza componentes y dependencias. Secure Software Development Liability Control no es la expansión estándar de SSDLC, que designa el ciclo de desarrollo seguro, no una prueba concreta.
+✅ 2023 P56 B (negativa). *Secure Software Development Life Cycle* (S-SDLC, SSDLC o Secure SDLC) incorpora actividades de seguridad en los requisitos, diseño, implementación y verificación del ciclo de desarrollo, y también en operación y mejora. No es una prueba específica. La expansión «Secure Software Development Liability Control» de B es alterada y no está acreditada como tipo de análisis en la fuente; no se crea un concepto ficticio ni se afirma inexistencia universal. [OWASP Developer Guide: Secure development](https://devguide.owasp.org/en/02-foundations/02-secure-development/). III.8–9. [Volver a la pregunta 56](doc:TAI.Examen.Y2023.S1#ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sast">SAST — análisis estático de seguridad</h3>
+
+⚠ P56 A. Examina código fuente o representaciones compiladas sin ejecutar la aplicación; identifica hallazgos de seguridad mediante reglas y modelos (p. ej., flujo de datos), que deben revisarse. Puede integrarse tempranamente en el ciclo de desarrollo y CI. [OWASP SAST](https://devguide.owasp.org/en/05-implementation/05-static-analysis/). [Volver a la pregunta 56](doc:TAI.Examen.Y2023.S1#ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-dast">DAST — análisis dinámico de seguridad</h3>
+
+⚠ P56 C. Evalúa una aplicación en ejecución mediante interacciones y observación de respuestas; típicamente caja negra, sin acceso al código fuente. Busca debilidades de comportamiento, no cubre automáticamente todo el código. [OWASP DAST](https://devguide.owasp.org/en/06-verification/02-tools/01-dast/). [Volver a la pregunta 56](doc:TAI.Examen.Y2023.S1#ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-kb-sca">SCA — análisis de composición del software</h3>
+
+⚠ P56 D. Identifica bibliotecas y dependencias de terceros (directas y transitivas según alcance de la herramienta), sus versiones y riesgos conocidos; puede alimentar un inventario SBOM. No sustituye a las pruebas del código propio o del comportamiento. [OWASP dependencias](https://devguide.owasp.org/en/05-implementation/02-dependencies/). [Volver a la pregunta 56](doc:TAI.Examen.Y2023.S1#ref-q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-kb-js-frameworks">Tecnologías de interfaz web: framework, toolkit y biblioteca</h2>
 

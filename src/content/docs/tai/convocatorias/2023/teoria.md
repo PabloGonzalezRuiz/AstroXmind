@@ -1494,19 +1494,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> SAST (Static Application Security Testing).</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-sast). Real: SAST analiza código o representaciones compiladas sin ejecutar la aplicación; técnica de seguridad estática.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> S-SDLC (Secure Software Development Liability Control).</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56). Correcta CPS (negativa): expansión alterada, no acredita una prueba denominada Secure Software Development Liability Control. S-SDLC/SSDLC es Secure Software Development Life Cycle, ciclo de desarrollo con seguridad integrada, no un análisis concreto.
 
 <p><strong>C) Distractor.</strong> DAST (Dynamic Application Security Testing).</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-dast). Real: DAST prueba el comportamiento de una aplicación en ejecución, generalmente desde el exterior y sin código fuente.
 
 <p><strong>D) Distractor.</strong> SCA (Software Composition Analysis).</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-sca). Real: SCA identifica componentes y dependencias de terceros y permite contrastar vulnerabilidades conocidas; distinta de SAST/DAST.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1519,19 +1519,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> La perceptibilidad.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-wcag-perceivable). Real: perceptibilidad; información y componentes deben poder percibirse (por ejemplo, alternativas textuales).
 
 <p><strong>B) Distractor.</strong> La comprensibilidad.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-wcag-understandable). Real: comprensibilidad; información y manejo comprensibles, legibles y predecibles.
 
 <p><strong>C) Distractor.</strong> La robustez.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-wcag-robust). Real: robustez; interpretación fiable por distintos agentes de usuario, incluidos productos de apoyo.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> La operabilidad.</p>
 
-[Contraste de la alternativa](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57). Correcta CPS: operabilidad (WCAG principio 2), componentes de interfaz y navegación utilizables (p. ej., teclado).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1545,19 +1545,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Pruebas del sistema.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-system). Real: sistema verifica globalmente el sistema integrado y las interfaces con subsistemas/sistemas externos; no el ensamblaje específico tras unitarias.
 
 <p><strong>B) Distractor.</strong> Pruebas de implantación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-deployment). Real: implantación verifica sistema instalado en el entorno real de operación y requisitos no funcionales de operación, antes de aceptación desde ese punto de vista.
 
 <p><strong>C) Distractor.</strong> Pruebas de regresión.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-regression). Real: regresión comprueba que cambios no introduzcan errores o conductas no deseadas en componentes afectados/no modificados; suele repetir pruebas.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Pruebas de integración.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58). Correcta CPS: integración verifica ensamblaje de componentes ya probados unitariamente, interfaces internas/externas, funcionalidad y requisitos no funcionales; formulación de MÉTRICA v3 p.145.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1570,19 +1570,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Usuarios Expertos.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-metrica-usuarios-expertos). Real: usuarios expertos aportan necesidades y validan resultados desde perfil directivo; no aparecen como participantes de la tarea CSI 6.1.
 
 <p><strong>B) Distractor.</strong> Consultor de Sistemas de Información.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-metrica-consultor-si). Real: consultor SI aporta conocimiento experto sobre requisitos del negocio, técnicos y de usuario; no figura en CSI 6.1.
 
 <p><strong>C) Distractor.</strong> Equipo de Formación.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-metrica-equipo-formacion). Real: Equipo de Formación sí participa con Analistas en CSI 7.2, especificar recursos y entornos de formación, no en CSI 6.1.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Equipo de Proyecto.</p>
 
-[Contraste de la alternativa](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59). Correcta CPS: en la tabla y apartado Participantes de CSI 6.1 p.15 consta Equipo del Proyecto; no se extrapola a todos los proyectos reales.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1594,19 +1594,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JMeter</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60). Correcta CPS (negativa): Apache JMeter es herramienta Java para pruebas de carga/comportamiento y medir rendimiento, no sistema de control de versiones.
 
 <p><strong>B) Distractor.</strong> Subversion</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-subversion). Real: Subversion (SVN), control de versiones centralizado.
 
 <p><strong>C) Distractor.</strong> Mercurial</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-mercurial). Real: Mercurial (hg), control de versiones distribuido.
 
 <p><strong>D) Distractor.</strong> GIT</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-git-version-control). Real: Git, control de versiones distribuido (distinto de servicios de alojamiento como GitHub).
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

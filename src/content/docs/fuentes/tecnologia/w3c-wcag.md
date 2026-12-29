@@ -34,4 +34,16 @@ Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
 <h2 id="ref-theory-2023-p57">Principios POUR</h2>
 
-✅ 2023 P57 D. Operabilidad: componentes de interfaz y navegación utilizables. Perceptibilidad: información perceptible; comprensibilidad: información y operación comprensibles; robustez: interpretación fiable por agentes de usuario. [WCAG 2.1](https://www.w3.org/TR/WCAG21/).
+✅ 2023 P57 D. **Operabilidad**, principio 2 de WCAG: la persona puede manejar los componentes de interfaz y desplazarse por el contenido. Ejemplos: funcionamiento por teclado, tiempo suficiente, navegación localizable y evitación de atrapamientos de foco. No confundir con cómo se percibe la información, cómo se comprende o cómo es interpretada por agentes de usuario. [W3C WCAG 2.1, §2](https://www.w3.org/TR/WCAG21/#operable). Reutiliza [criterios y versiones de WCAG](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste); los principios no son niveles A/AA/AAA. Programa III.8. [Volver a la pregunta 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-wcag-perceivable">1. Perceptibilidad (Perceivable)</h3>
+
+⚠ P57 A. Presentar los componentes y la información de forma que puedan percibirse; por ejemplo texto alternativo a imágenes, subtítulos o contraste suficiente. [W3C WCAG 2.1, §1](https://www.w3.org/TR/WCAG21/#perceivable). [Volver a la pregunta 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-wcag-understandable">3. Comprensibilidad (Understandable)</h3>
+
+⚠ P57 B. Información y uso de la interfaz comprensibles. Por ejemplo lenguaje legible, navegación con comportamiento predecible y ayuda ante errores de entrada. [W3C WCAG 2.1, §3](https://www.w3.org/TR/WCAG21/#understandable). [Volver a la pregunta 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h3 id="ref-wcag-robust">4. Robustez (Robust)</h3>
+
+⚠ P57 C. El contenido debe ser interpretable de modo fiable por agentes de usuario diversos, incluyendo tecnologías de asistencia; por ejemplo nombre, función y valor de controles identificables programáticamente. [W3C WCAG 2.1, §4](https://www.w3.org/TR/WCAG21/#robust). [Volver a la pregunta 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

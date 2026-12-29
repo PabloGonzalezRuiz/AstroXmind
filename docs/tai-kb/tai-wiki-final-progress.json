@@ -3904,14 +3904,441 @@
       ],
       "next": "W18-L12",
       "commit": "6aa9642b98805c6a8862b3032c92dd013e157119"
+    },
+    {
+      "task": "W18-L12",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "d9adcc9db35e0bc90d26e50deb3d7e338a78297b",
+      "commitMessage": "tai(wiki-final): W18-L12 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/apache-jmeter/overview/1-original.md",
+        "semantic/sources/apache-subversion/overview/1-original.md",
+        "semantic/sources/git/version-control/1-original.md",
+        "semantic/sources/mercurial/about/1-original.md",
+        "semantic/sources/metrica-v3-csi/csi-6-1/1-original.md",
+        "semantic/sources/metrica-v3-csi/csi-7-2/1-original.md",
+        "semantic/sources/metrica-v3-participantes/perfil-consultor/1-original.md",
+        "semantic/sources/metrica-v3-participantes/perfil-directivo/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/testing-deployment/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/testing-integration/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/testing-regression/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/testing-system/1-original.md",
+        "semantic/sources/owasp-secure-development/dast/1-original.md",
+        "semantic/sources/owasp-secure-development/sast/1-original.md",
+        "semantic/sources/owasp-secure-development/sca/1-original.md",
+        "semantic/sources/owasp-secure-development/secure-sdlc/1-original.md",
+        "semantic/sources/w3c-wcag/principles-2-1/1-original.md",
+        "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md",
+        "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 15,
+        "activeOrContextReferencesAdded": 15,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 3,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 371,
+        "newDistinctRouteTargets": 386
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:56",
+          "Libre-2023-2023Libre1:primera parte:0:57",
+          "Libre-2023-2023Libre1:primera parte:0:58",
+          "Libre-2023-2023Libre1:primera parte:0:59",
+          "Libre-2023-2023Libre1:primera parte:0:60"
+        ],
+        "letters": [
+          "b",
+          "d",
+          "d",
+          "d",
+          "a"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 56–60; B D D D A"
+        },
+        "priorEvidence": "docs/tai-kb/w18-l12-evidence.json retained; original primary METRICA exact passages and independent CPS verified; OWASP, WCAG and projects primary verified. Existing P56–60 headings preserved with exact missing child anchors.",
+        "catalogRelevantKeysPresent": [
+          "kb-dast",
+          "kb-jmeter",
+          "kb-metrica-manuals",
+          "kb-metrica-roles",
+          "kb-metrica-user-manual",
+          "kb-sast",
+          "kb-sca",
+          "kb-secure-sdlc",
+          "kb-testing-deployment",
+          "kb-testing-integration",
+          "kb-testing-regression",
+          "kb-testing-system",
+          "kb-testing-types",
+          "kb-version-control-tools",
+          "kb-wcag"
+        ],
+        "catalogFrequency": {
+          "kb-dast": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jmeter": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-metrica-manuals": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-metrica-roles": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-metrica-user-manual": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sast": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sca": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-secure-sdlc": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-testing-deployment": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-testing-integration": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-testing-regression": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-testing-system": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-testing-types": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-version-control-tools": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-wcag": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 4,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; kb-ssdlc historical alias into kb-secure-sdlc (rebuild.mjs and catalog). No fictional knowledge; WCAG and tools reuse collective keys, semantic distinctions editorial anchors.",
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, III.8 security/accessibility and III.9 development methodologies, code/docs, testing, version control.",
+        "semanticDestinations": {
+          "kb-secure-sdlc": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-kb-sast",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-kb-dast",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-kb-sca"
+            },
+            "sources": [
+              {
+                "url": "https://devguide.owasp.org/en/02-foundations/02-secure-development/",
+                "scope": "OWASP Developer Guide, Overview; SSDLC alias and security incorporated in each phase.",
+                "originalPath": "semantic/sources/owasp-secure-development/secure-sdlc/1-original.md",
+                "sha256": "c1812bc4af5b663bddb1a95c0f9740d5224199cc4d7077a202d46309e6aa9c9a"
+              },
+              {
+                "url": "https://devguide.owasp.org/en/05-implementation/05-static-analysis/",
+                "scope": "OWASP Developer Guide, How SAST works.",
+                "originalPath": "semantic/sources/owasp-secure-development/sast/1-original.md",
+                "sha256": "011ab1c1c639ddd53ad19ece7c03796395862972759a056034c3e4628772839f"
+              },
+              {
+                "url": "https://devguide.owasp.org/en/06-verification/02-tools/01-dast/",
+                "scope": "OWASP Developer Guide, DAST tools; web front-end interactions without source access.",
+                "originalPath": "semantic/sources/owasp-secure-development/dast/1-original.md",
+                "sha256": "e05714c15f4f2d424b1e6ef6d1ceb67d30e7aec12418928d1ae6caef4848acde"
+              },
+              {
+                "url": "https://devguide.owasp.org/en/05-implementation/02-dependencies/",
+                "scope": "OWASP Developer Guide, Dependencies; identification and component inventory/SBOM.",
+                "originalPath": "semantic/sources/owasp-secure-development/sca/1-original.md",
+                "sha256": "8f2bc0bf7b60bcf8ff71ff0b0e52f437e5e0170186eddd8e2c8b2b8aa867145e"
+              }
+            ],
+            "distinction": {
+              "a": "Real: SAST analiza código o representaciones compiladas sin ejecutar la aplicación; técnica de seguridad estática.",
+              "b": "Correcta CPS (negativa): expansión alterada, no acredita una prueba denominada Secure Software Development Liability Control. S-SDLC/SSDLC es Secure Software Development Life Cycle, ciclo de desarrollo con seguridad integrada, no un análisis concreto.",
+              "c": "Real: DAST prueba el comportamiento de una aplicación en ejecución, generalmente desde el exterior y sin código fuente.",
+              "d": "Real: SCA identifica componentes y dependencias de terceros y permite contrastar vulnerabilidades conocidas; distinta de SAST/DAST."
+            },
+            "program2026": "III.8–9; historic alias kb-ssdlc merged into kb-secure-sdlc in catalog. No separate fictional technique."
+          },
+          "kb-wcag": {
+            "canonicalDestination": "Fuentes.W3C.WCAG#ref-theory-2023-p57",
+            "exactOptionDestinations": {
+              "a": "Fuentes.W3C.WCAG#ref-wcag-perceivable",
+              "b": "Fuentes.W3C.WCAG#ref-wcag-understandable",
+              "c": "Fuentes.W3C.WCAG#ref-wcag-robust",
+              "d": "Fuentes.W3C.WCAG#ref-theory-2023-p57"
+            },
+            "sources": [
+              {
+                "url": "https://www.w3.org/TR/WCAG21/",
+                "scope": "W3C WCAG 2.1 §§1–4 exact principle names, §2 exact sentence; remaining definitions paraphrased; distinct from conformance levels.",
+                "originalPath": "semantic/sources/w3c-wcag/principles-2-1/1-original.md",
+                "sha256": "2dc59d852898fe0021d4cb1c876c5d21c6692c0d1a24a5d4b4cc6474bb41f24f"
+              }
+            ],
+            "distinction": {
+              "a": "Real: perceptibilidad; información y componentes deben poder percibirse (por ejemplo, alternativas textuales).",
+              "b": "Real: comprensibilidad; información y manejo comprensibles, legibles y predecibles.",
+              "c": "Real: robustez; interpretación fiable por distintos agentes de usuario, incluidos productos de apoyo.",
+              "d": "Correcta CPS: operabilidad (WCAG principio 2), componentes de interfaz y navegación utilizables (p. ej., teclado)."
+            },
+            "program2026": "III.8; prior P20 and WCAG general anchors unchanged; scope of legal version not re-certified."
+          },
+          "kb-testing-types": {
+            "canonicalDestination": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58",
+            "exactOptionDestinations": {
+              "a": "Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-system",
+              "b": "Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-deployment",
+              "c": "Fuentes.METRICA.V3.Tecnicas#ref-kb-testing-regression",
+              "d": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58"
+            },
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=146",
+                "scope": "MÉTRICA v3, Ministerio de Administraciones Públicas, Técnicas y Prácticas p.145, Pruebas de Integración, exact fragment.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/testing-integration/1-original.md",
+                "sha256": "7ca6bded6862bc05de30368fe253174387c15a09c8a91973b7fe8bbe7255b2a1"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=147",
+                "scope": "MÉTRICA v3 Técnicas p.146, Pruebas del Sistema.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/testing-system/1-original.md",
+                "sha256": "dc98c4ce6fda6d3b43255943dccc818990f331c501a8cf966dcb3b899edcc3db"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=148",
+                "scope": "MÉTRICA v3 Técnicas pp.147–148, Pruebas de Implantación.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/testing-deployment/1-original.md",
+                "sha256": "7ccf6eb6d82aedf887561b767963322f768332e3714eefefc6e46941bd1470de"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=150",
+                "scope": "MÉTRICA v3 Técnicas p.149, Pruebas de Regresión.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/testing-regression/1-original.md",
+                "sha256": "1f93d1cb53befb81b0bb94e385abde658b32e2c135eb9b08a159cdbd4be8e4bb"
+              }
+            ],
+            "distinction": {
+              "a": "Real: sistema verifica globalmente el sistema integrado y las interfaces con subsistemas/sistemas externos; no el ensamblaje específico tras unitarias.",
+              "b": "Real: implantación verifica sistema instalado en el entorno real de operación y requisitos no funcionales de operación, antes de aceptación desde ese punto de vista.",
+              "c": "Real: regresión comprueba que cambios no introduzcan errores o conductas no deseadas en componentes afectados/no modificados; suele repetir pruebas.",
+              "d": "Correcta CPS: integración verifica ensamblaje de componentes ya probados unitariamente, interfaces internas/externas, funcionalidad y requisitos no funcionales; formulación de MÉTRICA v3 p.145."
+            },
+            "program2026": "III.9; exact primary p.145 (PDF physical 146), correct preexisting off-by-one link. The document is historical methodology and not a mandate for modern development."
+          },
+          "kb-metrica-manuals": {
+            "canonicalDestination": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59",
+            "exactOptionDestinations": {
+              "a": "Fuentes.METRICA.V3.Tecnicas#ref-metrica-usuarios-expertos",
+              "b": "Fuentes.METRICA.V3.Tecnicas#ref-metrica-consultor-si",
+              "c": "Fuentes.METRICA.V3.Tecnicas#ref-metrica-equipo-formacion",
+              "d": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59"
+            },
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=15",
+                "scope": "MÉTRICA v3, Construcción del Sistema de Información, p.15, table and Participantes line (sole named participant).",
+                "originalPath": "semantic/sources/metrica-v3-csi/csi-6-1/1-original.md",
+                "sha256": "3c39750aa0d7255f1718d9383374f1bf2e537260fe07f733deaf75bdc9b8832d"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Construccion_del_Sistema_de_Informacion.pdf#page=17",
+                "scope": "CSI 7.2, p.17, participants Analistas + Equipo de Formación.",
+                "originalPath": "semantic/sources/metrica-v3-csi/csi-7-2/1-original.md",
+                "sha256": "f5a2ddaa097922a5722fd99e74d50ea5817cf3ba015a236f54c53429b2f30fc1"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Participantes.pdf#page=3",
+                "scope": "MÉTRICA v3 Participantes, profile Directivo, printed p.2, and role in needs and validation.",
+                "originalPath": "semantic/sources/metrica-v3-participantes/perfil-directivo/1-original.md",
+                "sha256": "f7bec0da9654b2136f2b9c6ba39836e2d90d17b52f7bd7add2a049f089a1d8d9"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Participantes.pdf#page=5",
+                "scope": "MÉTRICA v3 Participantes, profile Consultor printed p.4; specialized advice on business, technical and user requirements.",
+                "originalPath": "semantic/sources/metrica-v3-participantes/perfil-consultor/1-original.md",
+                "sha256": "db0717234a3512df04963ace08ee8b4f5d03a9c870e97716d609cf2826a2db55"
+              }
+            ],
+            "distinction": {
+              "a": "Real: usuarios expertos aportan necesidades y validan resultados desde perfil directivo; no aparecen como participantes de la tarea CSI 6.1.",
+              "b": "Real: consultor SI aporta conocimiento experto sobre requisitos del negocio, técnicos y de usuario; no figura en CSI 6.1.",
+              "c": "Real: Equipo de Formación sí participa con Analistas en CSI 7.2, especificar recursos y entornos de formación, no en CSI 6.1.",
+              "d": "Correcta CPS: en la tabla y apartado Participantes de CSI 6.1 p.15 consta Equipo del Proyecto; no se extrapola a todos los proyectos reales."
+            },
+            "program2026": "III.9, methodologies/documentation; strict scope CSI 6.1 and other real roles, source Ministerio original. Historical kb-metrica-roles shared, editorial per-role anchors."
+          },
+          "kb-version-control-tools": {
+            "canonicalDestination": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60",
+              "b": "Fuentes.Desarrollo.Herramientas#ref-subversion",
+              "c": "Fuentes.Desarrollo.Herramientas#ref-mercurial",
+              "d": "Fuentes.Desarrollo.Herramientas#ref-git-version-control"
+            },
+            "sources": [
+              {
+                "url": "https://jmeter.apache.org/",
+                "scope": "Apache JMeter official project overview.",
+                "originalPath": "semantic/sources/apache-jmeter/overview/1-original.md",
+                "sha256": "8a10a6403966f6ec754b7f9d5ead6cd05c1b8caf9991153708aca8258e9e2336"
+              },
+              {
+                "url": "https://subversion.apache.org/",
+                "scope": "Apache Subversion official home and project vision.",
+                "originalPath": "semantic/sources/apache-subversion/overview/1-original.md",
+                "sha256": "b65602a36abb41185acbe3c09213385c036d5bc4cf348b2444729e38d97d0b87"
+              },
+              {
+                "url": "https://www.mercurial-scm.org/about",
+                "scope": "Mercurial official About, distributed architecture.",
+                "originalPath": "semantic/sources/mercurial/about/1-original.md",
+                "sha256": "3f281efd9fbac936eb9097c78f3d7fc888f1a12602598251b2a281f6116bb8ff"
+              },
+              {
+                "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+                "scope": "Pro Git, About Version Control, explicitly includes Git and Mercurial in DVCS category.",
+                "originalPath": "semantic/sources/git/version-control/1-original.md",
+                "sha256": "ad4f8924dd07f8576a78225241d6d3f3b0ad94b02ece1291853873ca699605c2"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta CPS (negativa): Apache JMeter es herramienta Java para pruebas de carga/comportamiento y medir rendimiento, no sistema de control de versiones.",
+              "b": "Real: Subversion (SVN), control de versiones centralizado.",
+              "c": "Real: Mercurial (hg), control de versiones distribuido.",
+              "d": "Real: Git, control de versiones distribuido (distinto de servicios de alojamiento como GitHub)."
+            },
+            "program2026": "III.9; preexisting group and prior version-control-tools anchor retained; B-D editorial exact anchors, no fabricated historical keys."
+          }
+        },
+        "route": "371 prior distinct targets preserved, 15 new exact child destinations; 386 total distinct. Five prior group references kept and labelled more precisely. 20 options individually linked, first 55 question blocks unchanged.",
+        "execution": "Codex CLI startup failed read-only state directory before execution, zero event lines, exit 1. Manual only; no quota exhaustion proven; no production/merge, no paid API or XMind in this task.",
+        "verification": "Focused literal and UID equality, earlier and later question blocks unchanged byte-for-byte; all previous checkpoints and navigation IDs ledger unchanged; each exact option anchor occurs once; source snippets hashes checked; all 371 previous distinct route targets preserved, 386 now. git diff --check OK; npm run navigation:check valid 391 documents; npm run semantic:check OK. Grouped build and human acceptance pending."
+      },
+      "remaining": [
+        "W18-L13 onwards; verify P61–65 candidate material",
+        "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
+        "W19–W60; grouped build + semantic and human acceptance pending"
+      ],
+      "next": "W18-L13"
     }
   ],
   "remaining": [
-    "W18-L12 onwards; candidate P56–60 material unverified here",
-    "W13–17 ongoing per lot; P54 ambiguous A/C, preserve CPS C; P55 broad wording, P52 imprecise and exact JSR109; W43 historical exclusions pending",
-    "W19–W60; prior CHAIN-LITE candidate links outside lot not certified; grouped build + semantic and human acceptance pending"
+    "W18-L13 onwards; verify P61–65 candidate material",
+    "W13–17 ongoing per lot; original snippets and sources retained; no new docs/engines; prior CHAIN-LITE candidate links outside lot not certified",
+    "W19–W60; grouped build + semantic and human acceptance pending"
   ],
-  "next": "W18-L12",
+  "next": "W18-L13",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -3946,8 +4373,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L12",
-    "exactScope": "2023 teoría ordinaria, preguntas 56–60 (cinco grupos, veinte alternativas); reconciliar candidato previo w18-l12-evidence.json sin repetir contraste válido",
+    "task": "W18-L13",
+    "exactScope": "2023 teoría ordinaria, preguntas 61–65 (cinco grupos, veinte alternativas); reutilizar candidatos previos del HEAD y w18-l12-evidence.json",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
