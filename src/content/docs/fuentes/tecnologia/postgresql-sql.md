@@ -66,3 +66,7 @@ Fuentes: [Referencia 1](https://www.postgresql.org/docs/current/transaction-iso.
 Un trigger BEFORE UPDATE valida o actúa antes de modificar; ejemplo de inicio: `CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento`, seguido de las cláusulas requeridas por el motor. En PostgreSQL el trigger se ejecuta en la misma transacción; si genera error, el efecto de trigger y sentencia se revierte. No enseñar la afirmación de que un error nunca cancela la operación (pregunta negativa CPS 2024).
 
 Fuentes: [Referencia 1](https://www.postgresql.org/docs/current/trigger-definition.html) · [Referencia 2](https://www.postgresql.org/docs/current/sql-createtrigger.html).
+
+<h2 id="ref-sql-2023-si4">Supuesto I 2023: contraste</h2>
+
+2023 supuesto I P4 C. `CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));` crea la tabla. ALTER TABLE modifica una existente; INSERT INTO inserta filas (no INSERT TABLE); DROP TABLE elimina una tabla. [PostgreSQL CREATE TABLE](https://www.postgresql.org/docs/current/sql-createtable.html).
