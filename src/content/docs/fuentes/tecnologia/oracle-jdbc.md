@@ -21,3 +21,7 @@ Fuente canónica parcial ampliable: Java Database Connectivity (JDBC) es la API 
 | 4 | Protocolo nativo del SGBD | Java puro, comunica directamente con el servidor de base de datos sin el middleware de traducción del tipo 3. |
 
 A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente ODBC propio del tipo 1. No confundir la clasificación arquitectónica histórica con el número de versión de la API JDBC (por ejemplo JDBC 4.2). El puente concreto del JDK se retiró; no se afirma que la categoría no exista en otras implementaciones. [Oracle Database 19c, tipos JDBC](https://docs.oracle.com/en/database/oracle/oracle-database/19/adfns/application-architecture.html) · [Oracle Java SE 8, retirada del puente](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/). [Volver a la pregunta 41](doc:TAI.Examen.Y2023.S1#ref-q-31ed362c79539e19997797d8e485a8636fbbc3d31c668c7cbb042f4b1fdcad92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-jdbc-2023-si11">JDBC y localización de DataSource</h2>
+
+✅ 2023 supuesto I P11 B. javax.naming proporciona JNDI para localizar recursos; javax.sql proporciona DataSource y otras interfaces JDBC. java.sql contiene las interfaces JDBC básicas. java.database y javax.io no son paquetes estándar Java SE; javax.servlet gestiona aplicaciones servlet, no conexiones JDBC. [Java SE 17 javax.sql](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/package-summary.html).
