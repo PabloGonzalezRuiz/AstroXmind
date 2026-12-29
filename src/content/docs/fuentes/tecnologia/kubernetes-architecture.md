@@ -51,3 +51,7 @@ Fuentes: [Referencia 1](https://kubernetes.io/docs/concepts/overview/working-wit
 <h2 id="ref-kb-k8s-deployment">Deployment</h2>
 
 ⚠ Distractor 2023 P23 D. Controlador de cargas que mantiene el estado deseado de Pods mediante ReplicaSets y permite desplegar actualizaciones declarativas y escalar réplicas. Es un recurso real de nivel superior; no forma parte de aquella lista didáctica de cuatro. [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/). [Volver a la pregunta 23](doc:TAI.Examen.Y2023.S1#ref-q-b8b95b005ff83b77f8f0c56579d3e43495d3cc7b4fbf12ad9eb437c93a7dce08) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-kubernetes-manifest-identity">Campos del manifiesto e identidad</h2>
+
+✅ 2023 P65 D. `metadata` contiene los datos de identificación, como `name`, `namespace` cuando corresponde y `uid` asignado por el servidor. El nombre no es globalmente único entre todos los tipos y ámbitos. `kind` identifica el tipo de recurso; `apiVersion` indica la versión de la API; `spec` describe el estado deseado cuando el recurso dispone de ese campo. [Documentación Kubernetes](https://kubernetes.io/docs/concepts/overview/working-with-objects/) · [Nombres e identificadores](https://kubernetes.io/docs/concepts/overview/working-with-objects/names/). [Volver a la pregunta 65](doc:TAI.Examen.Y2023.S1#ref-q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4).
