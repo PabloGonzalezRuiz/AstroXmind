@@ -14,3 +14,7 @@ slug: fuentes/tecnologia/apache-virtualhost
 ## Virtual hosts
 
 VirtualHost permite servir sitios diferentes por dirección, puerto o nombre; ServerName identifica el sitio y DocumentRoot su raíz documental.
+
+<h2 id="ref-apache-2023-sii16">Hosts virtuales Apache</h2>
+
+✅ 2023 supuesto II P16 C. VirtualHost delimita configuración por host virtual; ServerName y ServerAlias identifican nombres. VirtualMachine, VirtualDomain y VirtualIp no son directivas equivalentes. [Apache 2.4](https://httpd.apache.org/docs/2.4/vhosts/).
