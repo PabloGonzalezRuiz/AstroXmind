@@ -28,3 +28,7 @@ Cada equipo se conecta a un dispositivo central; un fallo de enlace afecta norma
 ## Terminación de bus
 
 En un bus coaxial clásico se colocan terminadores de impedancia adecuada en ambos extremos para evitar reflexiones de señal. No se aplica como regla general a Ethernet conmutada de par trenzado.
+
+<h2 id="ref-soho-2023-r1">Redes SOHO</h2>
+
+✅ 2023 reserva 1 C. SOHO significa Small Office/Home Office (pequeña oficina/oficina doméstica). Las otras expansiones sustituyen Office por Own o Home por House. Describe un entorno de red de pequeña escala, no un protocolo.
