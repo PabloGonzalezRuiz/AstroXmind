@@ -76,3 +76,7 @@ Fuentes: [Referencia 1](https://nmap.org/book/ncat-man.html) · [Referencia 2](h
 En la situación de examen de 2023, partición /dev/sda8 no montada, `fsck -y /dev/sda8` expresa aceptar automáticamente las reparaciones si el comprobador del sistema de archivos admite la opción. No aplicar indiscriminadamente: confirmar dispositivo, tipo de sistema de archivos, estado desmontado y copia de seguridad antes de reparar.
 
 Fuentes: [Referencia 1](https://man7.org/linux/man-pages/man8/fsck.8.html).
+
+<h2 id="ref-tcpdump-2023-sii15">Captura de paquetes</h2>
+
+✅ 2023 supuesto II P15 C. tcpdump -i eth1 -w fichero.out captura en eth1 y escribe el archivo. -i any selecciona múltiples interfaces y -o no es la opción de escritura. snoop es una herramienta real de Solaris; usa -o para salida, no -w. [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html).
