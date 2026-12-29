@@ -43,3 +43,7 @@ Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional
 La combinación de contraseña (conocimiento) con código recibido en dispositivo bajo control (posesión) puede ser doble factor. Dos modalidades biométricas pertenecen ambas a inherencia y no constituyen dos factores diferentes. NIST restringe la autenticación fuera de banda mediante red telefónica (incluido SMS) por riesgos de SIM swap y otros; debe distinguirse el concepto examinado de la recomendación de seguridad real.
 
 Fuentes: [Referencia 1](https://pages.nist.gov/800-63-4/sp800-63b.html).
+
+<h2 id="ref-mfa-2023-sii9">Doble factor y SMS</h2>
+
+✅ 2023 supuesto II P9 C. Contraseña más código SMS combina conocimiento y posesión cuando se verifica independientemente. SMS solo no implica MFA; es un mecanismo restringido y menos resistente al phishing. A y B no identifican dos factores; D designa uno.
