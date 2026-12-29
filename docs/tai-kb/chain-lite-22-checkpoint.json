@@ -1,5 +1,5 @@
 {
-  "stage": "CHAIN-LITE-27",
+  "stage": "CHAIN-LITE-28",
   "status": "build-fix-awaiting-ci",
   "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
@@ -223,5 +223,14 @@
       "originalPath": "/workspace/scratch/d404e61d6010/accept/out/TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
       "status": "historical path recovered; not accessible in current runtime; library search returned reports only"
     }
+  },
+  "directExport": {
+    "status": "blocked-no-execution",
+    "distinctRouteTargets": 359,
+    "existingConverter": "src/lib/branch-xmind-roundtrip.mjs#exportBranchXmind",
+    "limitation": "Exports documentTables only, physical descendants not virtual references; prose would be omitted",
+    "alternativeExistingConverter": "src/lib/xmind-pmd.mjs#createSemanticArchive",
+    "required": "Resolve virtual targets, preserve prose and exact anchors through existing PMD representation, execute existing converter in checkout with dependencies, validate native archive",
+    "artifact": null
   }
 }
