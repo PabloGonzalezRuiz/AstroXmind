@@ -9863,7 +9863,8 @@
         "W24/W56: P6 arp -d requiere argumentos según sistema; P8 Squid única clase de solución CPS D, no certificar soporte HTTP/2 nativo; P9 SMS aislado no es MFA y PSTN restringido.",
         "W24/W56: P11 v1.8.2 contrastado por código con commit exacto y no mera inferencia; P12 802.11ax vía 6E técnicamente defendible (certificado 2021): conservar CPS D sin exclusividad; snoop obsoleto, contraste histórico. No ejecución de comandos de administración."
       ],
-      "next": "W22-L04"
+      "next": "W22-L04",
+      "commit": "ead8368914f0eab9dd679f4e13e44bd6d0ca0f53"
     }
   ],
   "remaining": [
@@ -9924,7 +9925,8 @@
     "W20-L04": "424e9a9e388a767a5de993641d5c5e72e669c1cd",
     "W21-L01": "436668678246c776b1b8df272847e72f73a70b6a",
     "W22-L01": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac",
-    "W22-L02": "9563c1dc8953b5a6a8392c69e796ce88804a05b9"
+    "W22-L02": "9563c1dc8953b5a6a8392c69e796ce88804a05b9",
+    "W22-L03": "ead8368914f0eab9dd679f4e13e44bd6d0ca0f53"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
