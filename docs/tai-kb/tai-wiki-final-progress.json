@@ -358,16 +358,48 @@
         "W09 build and rendered validation; W10–W60"
       ],
       "next": "W09"
+    },
+    {
+      "task": "W09",
+      "status": "passed-rendered-navigation",
+      "parentCommit": "f9e15bbb950a088fc8d173cea6882ba3ffa9864d",
+      "commitMessage": "tai(wiki-final): W09 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 2700,
+        "references": 193
+      },
+      "evidence": {
+        "build": "381 pages, 365 nav IDs, 3307 references, 365 HTML branch exports; 2240 MiB; 493/493 rendered regression tests passed",
+        "tree": "convocatorias -> 3 convocatorias -> 3 exámenes -> 18 secciones -> 675 UID anchors indexed; 2700 alternatives; zero structural errors",
+        "before": "initial route slug fix and exact existing PR #251 streaming optimization; no new engine",
+        "artifactCommit": "f9e15bbb950a088fc8d173cea6882ba3ffa9864d",
+        "original193": "all verified in references.json"
+      },
+      "remaining": [
+        "W10–W60; not deployed"
+      ],
+      "next": "W10"
     }
   ],
   "remaining": [
-    "W09 build and rendered validation; W10–W60"
+    "W10–W60; not deployed"
   ],
-  "next": "W09",
+  "next": "W10",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
     "W03": "277ce7b9816a1df38fa4ab064a5c3fef5a800232",
-    "W04": "604dbce303fdab6c41f9e929917e189a8c2f83ca"
+    "W04": "604dbce303fdab6c41f9e929917e189a8c2f83ca",
+    "W05": "162cc4be4a1a7b2cbcc35507764e81645d13f9ce",
+    "W06": "904af0505e8221fa9915ed764797170bf18b89ac",
+    "W07": "ba94e90b47f2176abdbc8466f5c42767c22bbe2c",
+    "W08": "867cf30ff37999498a9655321fc496202d91f920",
+    "W09-fix": "255baf32edecb381dc05696cebfcd97a6efa4a9a",
+    "W09-memory-fix": "f9e15bbb950a088fc8d173cea6882ba3ffa9864d"
   }
 }
