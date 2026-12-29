@@ -71,3 +71,7 @@ Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/publico/seriesCCN-STIC/serie
 La ficha oficial identifica ADA como plataforma de análisis avanzado de muestras de malware. Integra análisis dinámico en sandbox mediante MARTA y análisis estático mediante MARÍA; reúne informes y resultados en una interfaz. No confundir con ELENA (formación), EMMA (control de red) o LUCIA (incidentes).
 
 Fuentes: [Referencia 1](https://www.ccn-cert.cni.es/es/soluciones-seguridad/ada.html) · [Referencia 2](https://www.ccn-cert.cni.es/en/documentos-publicos/5696-datasheet-ada/file.html).
+
+<h2 id="ref-ada-2023-sii18">ADA: análisis de malware</h2>
+
+✅ 2023 supuesto II P18 C. ADA es la plataforma de análisis avanzado de malware del CCN-CERT según CPS. NADA, CADA y SADA no identifican esa solución; no se afirma inexistencia universal. Vigencia del catálogo pendiente.
