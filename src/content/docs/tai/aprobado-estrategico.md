@@ -380,3 +380,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Squid · ✅ 2023 supuesto II P8](doc:Fuentes.Squid.Config#ref-squid-2023-sii8)
 - [Doble factor · ✅ 2023 supuesto II P9](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9)
 - [Correo TLS · ✅ 2023 supuesto II P10](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10)
+- [SHA-384 · ✅ 2023 supuesto II P11](doc:Fuentes.NIST.FIPS180#ref-hash-2023-sii11)
+- [Bandas Wi-Fi · ✅ 2023 supuesto II P12](doc:Fuentes.IEEE80211#ref-wifi-2023-sii12)
+- [SSH y SCP · ✅ 2023 supuesto II P13](doc:Fuentes.RFC4251#ref-ssh-2023-sii13)
+- [IISRESET · ✅ 2023 supuesto II P14](doc:Fuentes.Microsoft.IISReset#ref-iis-2023-sii14)
+- [tcpdump · ✅ 2023 supuesto II P15](doc:Fuentes.Linux.Manuals#ref-tcpdump-2023-sii15)
