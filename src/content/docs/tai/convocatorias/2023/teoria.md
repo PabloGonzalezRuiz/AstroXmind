@@ -737,23 +737,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> El RAID 1+0 exige un mínimo de 4 discos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-kb-raid10). Real bajo la configuración clásica 1+0: dos parejas de discos en espejo sobre las que se distribuyen datos, 4 discos mínimo. Algunos controladores admiten 2 discos como RAID 10 equivalente a RAID 1; la afirmación no es universal.
 
 <p><strong>B) Distractor.</strong> RAID 6 amplía el RAID 5 agregando un bloque de paridad.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-kb-raid6). Real: RAID 6 añade una segunda paridad con respecto al RAID 5 y tolera dos fallos. Paridad no significa necesariamente un disco dedicado.
 
 <p><strong>C) Distractor.</strong> RAID 5 necesitará un mínimo de 3 discos para ser implementado.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-kb-raid5). Real: RAID 5 convencional requiere al menos tres discos.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Linux.Raid#ref-kb-raid4). Respuesta oficial por ser INCORRECTA: RAID 4 distribuye bloques con un único disco de paridad dedicado; dos no corresponde a RAID 4.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -765,23 +761,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> SATA</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SATA](doc:Fuentes.SATAIO#ref-kb-sata).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.SATAIO#ref-kb-sata). Correcta: SATA, Serial ATA, enlace serie de almacenamiento masivo.
 
 <p><strong>B) Distractor.</strong> ATA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.SATAIO#ref-kb-pata). Real: ATA en el contraste clásico significa Parallel ATA (PATA); la familia ATA también comprende SATA, por lo que no se generaliza que toda ATA sea paralela.
 
 <p><strong>C) Distractor.</strong> SCSI</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.T10.SCSI#ref-kb-scsi). Real: SCSI tradicional es paralela; la familia SCSI incluye SAS, serie. El ítem no especifica SAS y selecciona SATA.
 
 <p><strong>D) Distractor.</strong> DLT</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Quantum.DLT#ref-kb-dlt). Real, función distinta: Digital Linear Tape es almacenamiento en cinta magnética, no interfaz de almacenamiento en disco serie.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -793,21 +785,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> USB Type-C es lo mismo que USB 3.1</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.USBIF#ref-kb-usb). Correcta por ser INCORRECTA: Type-C es conector/cable, no versión USB 3.1; puede implementar USB 2.0.
 
 <p><strong>B) Distractor.</strong> La diferencia entre USB 3.1 Gen 1 y USB 3.1 Gen 2 se reduce solamente a la velocidad.</p>
 
-⚠ Destino candidato · contraste pendiente: [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.USBIF#ref-kb-usb). Simplificación ambigua: 5 frente a 10 Gb/s es la distinción comercial principal, pero la codificación de línea (8b/10b frente a 128b/132b) también cambia. No certificar la afirmación «solamente» como técnica universal; CPS A.
 
 <p><strong>C) Distractor.</strong> USB 3.2 permite velocidades de hasta 20 Gbps.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.USBIF#ref-kb-usb). Real: USB 3.2 Gen 2x2 admite señalización nominal hasta 20 Gb/s (dos carriles de 10).
 
 <p><strong>D) Distractor.</strong> Los dispositivos USB 2.0 pueden lograr una velocidad de transferencia máxima hasta de 480 Mbps.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [USB: versiones y conectores](doc:Fuentes.USBIF#ref-kb-usb).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.USBIF#ref-kb-usb). Real: USB 2.0 Hi-Speed tiene máximo nominal de 480 Mb/s, no caudal útil garantizado.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -820,25 +810,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Algoritmo de Kruskal.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.DADS#ref-kb-kruskal). Algoritmo real, otro objetivo: Kruskal encuentra un árbol de expansión mínima, no caminos mínimos desde un origen.
 
 <p><strong>B) Distractor.</strong> Algoritmo de Prim.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.DADS#ref-kb-prim). Algoritmo real, otro objetivo: Prim amplía un árbol de expansión mínima desde un vértice. No minimiza cada distancia desde el origen.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Algoritmo de Dijkstra.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Dijkstra y grafos](doc:Fuentes.NIST.DADS#ref-kb-dijkstra).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.DADS#ref-kb-dijkstra). Correcta: Dijkstra resuelve caminos mínimos desde una fuente con pesos no negativos (condición omitida por el enunciado).
 
 <p><strong>D) Distractor.</strong> Algoritmo de Floyd-Warshall.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.NIST.DADS#ref-kb-floyd-warshall). Algoritmo real: Floyd–Warshall calcula caminos mínimos entre todos los pares. Puede extraer distancias de un origen, pero esa no es su caracterización específica.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -850,19 +834,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> PDF/UA Es el estándar global para la accesibilidad de PDF.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PDFA.Standards#ref-kb-pdf-ua). Real: PDF/UA (familia ISO 14289) tiene finalidad de accesibilidad de documentos PDF.
 
 <p><strong>B) Distractor.</strong> PDF/A proporciona las especificaciones para crear, ver e imprimir documentos digitales para conservarlos a largo plazo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PDFA.Standards#ref-kb-pdf-a). Real: PDF/A (ISO 19005) permite conservar representaciones de documentos a largo plazo.
 
 <p><strong>C) Distractor.</strong> PDF/E proporciona especificaciones para crear, ver e imprimir documentos utilizados en flujos de trabajo de ingeniería.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PDFA.Standards#ref-kb-pdf-e). Real: PDF/E (ISO 24517-1:2008) corresponde a documentos de flujos de ingeniería; ISO confirma su vigencia en 2022.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> PDF/I proporciona especificaciones para crear, ver e imprimir páginas finales listas para imprimir o listas para la prensa.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Familias PDF](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PDFA.Standards#ref-kb-pdf-x). Respuesta CPS por ser NO correcta: la finalidad descrita corresponde a PDF/X (ISO 15930), no a PDF/I, denominación no acreditada en este contexto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

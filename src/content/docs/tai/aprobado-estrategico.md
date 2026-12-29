@@ -118,7 +118,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [SQL: grupos de sentencias · ✅ 2023 P22 (negativa)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
 - [MySQL: administración de cuentas](doc:Fuentes.MySQL.Accounts#ref-kb-mysql-accounts-contraste)
 - [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel)
-- [Niveles RAID](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
+- [Niveles RAID · ✅ 2023 P26 (negativa; matiz RAID 10)](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
 - [Transacciones: aislamiento](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste)
 - [SQL: disparadores (triggers)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-trigger-contraste)
 - [SSD: almacenamiento no volátil](doc:Fuentes.SNIA.SSD#ref-kb-ssd)
@@ -132,7 +132,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Jerarquía de memoria y caché](doc:Fuentes.Computer.Architecture#ref-kb-cpu-cache-contraste)
 - [CSV (RFC 4180)](doc:Fuentes.RFC4180#ref-kb-csv)
 - [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste)
-- [Dijkstra y grafos](doc:Fuentes.NIST.DADS#ref-kb-dijkstra)
+- [Dijkstra y grafos · ✅ 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-dijkstra)
 - [Sistemas de archivos e interoperabilidad](doc:Fuentes.Microsoft.FileSystems#ref-kb-filesystem-interoperability)
 - [Taxonomía de Flynn](doc:Fuentes.Computer.Architecture#ref-kb-flynn)
 - [HDMI y ancho de banda](doc:Fuentes.HDMI.Specification#ref-kb-hdmi-bandwidth)
@@ -145,15 +145,15 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Identidad de objetos (OID)](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste)
 - [OQL](doc:Fuentes.Database.Theory#ref-kb-oql)
 - [Procesos e hilos](doc:Fuentes.Linux.Kernel#ref-kb-os-threads)
-- [Familias PDF](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards)
+- [Familias PDF · ✅ 2023 P30 (negativa)](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards)
 - [Colas FIFO](doc:Fuentes.NIST.DADS#ref-kb-queue-contraste)
 - [Árbol rojinegro](doc:Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste)
-- [SATA](doc:Fuentes.SATAIO#ref-kb-sata)
+- [SATA · ✅ 2023 P27](doc:Fuentes.SATAIO#ref-kb-sata)
 - [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml)
 - [Bus del sistema · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-system-bus)
 - [Árbol 2-3-4](doc:Fuentes.NIST.DADS#ref-kb-tree-234-contraste)
 - [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init)
-- [USB: versiones y conectores · distractor 2023 P21](doc:Fuentes.USBIF#ref-kb-usb)
+- [USB: versiones y conectores · ✅ 2023 P28 (negativa; matiz Gen 1/2) · distractor 2023 P21](doc:Fuentes.USBIF#ref-kb-usb)
 - [IA, aprendizaje automático y profundo](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-paradigms) — novedad / prospectivo
 - [Tareas de aprendizaje automático](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-tasks) — novedad / prospectivo
 - [Entrenamiento, validación y prueba](doc:Fuentes.Google.MLCrashCourse#ref-p-ml-splits) — novedad / prospectivo
@@ -236,6 +236,8 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [Apple: Lightning · ✅ 2023 P21 · contexto histórico, peso pendiente](doc:Fuentes.Apple.Connectors#ref-kb-lightning)
 - [Apple: FireWire · distractor relacionado 2023 P21 · histórico, peso pendiente](doc:Fuentes.Apple.Connectors#ref-kb-firewire)
 
+- [Quantum DLT · distractor 2023 P27 · histórico, peso pendiente](doc:Fuentes.Quantum.DLT#ref-kb-dlt)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -275,3 +277,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Memoria principal · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-memory)
 - [Multiplexor · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-multiplexer)
 - [RISC: control y dispositivos móviles · distractores 2023 P25](doc:Fuentes.Computer.Architecture#ref-kb-risc)
+- [ATA paralelo · distractor 2023 P27](doc:Fuentes.SATAIO#ref-kb-pata)
+- [SCSI y SAS · distractor 2023 P27](doc:Fuentes.T10.SCSI#ref-kb-scsi)
+- [Kruskal · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-kruskal)
+- [Prim · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-prim)
+- [Floyd–Warshall · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-floyd-warshall)

@@ -1,0 +1,28 @@
+---
+navigation:
+  id: Fuentes.T10.SCSI
+  parent: Fuentes
+  order: 45400
+title: "T10 — Arquitectura SCSI y SAS"
+slug: fuentes/tecnologia/t10-scsi
+---
+
+import TreeTable from "../../../../../examples/astro-component-lab/src/components/TreeTable.astro";
+
+Fuente canónica parcial ampliable: arquitectura de estándares T10 y documentación de conexión Seagate. Programa II.2.
+
+<h2 id="ref-kb-scsi">SCSI y Serial Attached SCSI</h2>
+
+⚠ Distractor relacionado 2023 P27 C. SCSI es una familia de estándares para comunicación con dispositivos de almacenamiento; distinguir la interfaz paralela clásica y el transporte serie SAS. No afirmar que toda SCSI sea paralela.
+
+<TreeTable numbering="siblings" profile="study" collapsible="true" numberingLayout="separate">
+
+- **SCSI tradicional** [role=descriptor; readable=false; numbering=none]
+  - Bus paralelo compartido; identificación de dispositivos. [numbering=none]
+- **SAS (Serial Attached SCSI)** [role=descriptor; readable=false; numbering=none]
+  - Conexión serie; enlace individual de unidad a controlador. [numbering=none]
+  - El controlador asigna las identificaciones. [numbering=none]
+
+</TreeTable>
+
+[T10: arquitectura SCSI](https://t10.org/scsi-3.htm) · [Seagate: conexión SAS](https://www.seagate.com/support/kb/serial-attached-scsi-installation-instructions-218751en/). En la pregunta CPS, la alternativa C no dice SAS y la respuesta A es SATA; SCSI en sentido amplio sí incluye transportes serie. [Volver a la pregunta 27](doc:TAI.Examen.Y2023.S1#ref-q-84b08a080524da64bba0c3f2b58fe61b8b7c249f1c8d3de6bebae53846f08f7e) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

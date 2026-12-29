@@ -591,6 +591,8 @@
     "Fuentes.CartaDerechosDigitales",
     "Fuentes.BOE.LO3de2018",
     "Fuentes.PAE.CTT.ServiciosComunes",
-    "Fuentes.Apple.Connectors"
+    "Fuentes.Apple.Connectors",
+    "Fuentes.T10.SCSI",
+    "Fuentes.Quantum.DLT"
   ]
 }

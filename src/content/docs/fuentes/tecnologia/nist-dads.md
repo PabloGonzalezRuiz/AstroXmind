@@ -37,6 +37,20 @@ FIFO: inserción al final y extracción al principio.
 
 Calcula caminos mínimos desde un origen con pesos no negativos; selecciona distancias tentativas mínimas y relaja aristas.
 
+✅ Convocatoria 2023 · teoría ordinaria · pregunta 29 C. Dijkstra resuelve caminos mínimos desde **un origen** hacia los demás vértices alcanzables de un grafo ponderado con pesos no negativos. El enunciado omite la condición de no negatividad; no extender su validez a aristas negativas arbitrarias. [NIST DADS: Dijkstra](https://xlinux.nist.gov/dads/HTML/dijkstraalgo.html). II.3. [Volver a la pregunta 29](doc:TAI.Examen.Y2023.S1#ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-kruskal">Kruskal — árbol de expansión mínima</h2>
+
+⚠ Distractor 2023 P29 A. En un grafo no dirigido ponderado y conexo, busca un árbol que conecte todos los vértices minimizando la suma de pesos de sus aristas. Ordena las aristas por peso y añade las que unen componentes distintas (evita ciclos). No calcula los caminos más cortos desde un origen. [NIST DADS: Kruskal](https://xlinux.nist.gov/dads/HTML/kruskalsalgo.html). [Volver a la pregunta 29](doc:TAI.Examen.Y2023.S1#ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-prim">Prim (Prim–Jarník) — árbol de expansión mínima</h2>
+
+⚠ Distractor 2023 P29 B. Mismo objetivo de árbol de expansión mínima que Kruskal; comienza en un vértice, amplía el árbol con la arista de menor peso que conecta un vértice incluido con otro no incluido, hasta abarcar todos. No minimiza individualmente la distancia desde el vértice inicial. [NIST DADS: Prim–Jarník](https://xlinux.nist.gov/dads/HTML/primJarnik.html). [Volver a la pregunta 29](doc:TAI.Examen.Y2023.S1#ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-floyd-warshall">Floyd–Warshall — caminos mínimos entre todos los pares</h2>
+
+⚠ Distractor 2023 P29 D. Calcula distancias mínimas para todo par de vértices, admitiendo aristas negativas si no hay ciclos negativos. Programación dinámica con vértices intermedios; coste temporal cúbico en el número de vértices. De su matriz puede extraerse una fila para un origen, pero el problema característico es todos los pares, no origen único. [NIST DADS: Floyd–Warshall](https://xlinux.nist.gov/dads/HTML/floydWarshall.html). [Volver a la pregunta 29](doc:TAI.Examen.Y2023.S1#ref-q-40244a17aab4eaab2674c026fadaf4c01e77ef8a8054dfdd3f3459624434f15f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 <h2 id="ref-kb-abstract-data-type-contraste">TAD y abstracción de interfaz en Java</h2>
 
 Un TAD se especifica por operaciones y comportamiento independientemente de implementación. Una interfaz Java expresa un contrato; una clase concreta que la implementa debe proporcionar implementaciones de los métodos abstractos requeridos (o heredarlas). La pregunta negativa CPS 2024 invierte interface y class; no es la interfaz la que implementa las operaciones de la clase.

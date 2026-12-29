@@ -1630,14 +1630,346 @@
       ],
       "next": "W18-L06",
       "commit": "9ca0c7f1bb2346c8b9811f04e48e5e1217bb91ee"
+    },
+    {
+      "task": "W18-L06",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "eaa822f286f53b0b2bf9e8e6608d1db335f50c79",
+      "commitMessage": "tai(wiki-final): W18-L06 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/linux-raid/minimum-disks/1-original.md",
+        "semantic/sources/linux-raid/raid10/1-original.md",
+        "semantic/sources/linux-raid/raid10-two-drive-exception/1-original.md",
+        "semantic/sources/linux-raid/raid4/1-original.md",
+        "semantic/sources/linux-raid/raid5/1-original.md",
+        "semantic/sources/linux-raid/raid6/1-original.md",
+        "semantic/sources/nist-dads/dijkstra/1-original.md",
+        "semantic/sources/nist-dads/floyd-warshall/1-original.md",
+        "semantic/sources/nist-dads/kruskal/1-original.md",
+        "semantic/sources/nist-dads/prim/1-original.md",
+        "semantic/sources/pdf-association-standards/family-catalog/1-original.md",
+        "semantic/sources/pdf-association-standards/iso-14289/1-original.md",
+        "semantic/sources/pdf-association-standards/iso-15930/1-original.md",
+        "semantic/sources/pdf-association-standards/iso-19005/1-original.md",
+        "semantic/sources/pdf-association-standards/iso-24517/1-original.md",
+        "semantic/sources/quantum-dlt/glossary/1-original.md",
+        "semantic/sources/sata-io/serial-ata-connectivity/1-original.md",
+        "semantic/sources/t10-scsi/architecture/1-original.md",
+        "semantic/sources/t10-scsi/seagate-sas/1-original.md",
+        "semantic/sources/usb-if/usb20-typec/1-original.md",
+        "semantic/sources/usb-if/usb31-rates/1-original.md",
+        "semantic/sources/usb-if/usb32-gen2-encoding/1-original.md",
+        "semantic/sources/usb-if/usb32-rate/1-original.md",
+        "src/content/docs/fuentes/tecnologia/linux-raid.md",
+        "src/content/docs/fuentes/tecnologia/nist-dads.md",
+        "src/content/docs/fuentes/tecnologia/pdf-association-standards.md",
+        "src/content/docs/fuentes/tecnologia/quantum-dlt.mdx",
+        "src/content/docs/fuentes/tecnologia/sata-io.md",
+        "src/content/docs/fuentes/tecnologia/t10-scsi.mdx",
+        "src/content/docs/fuentes/tecnologia/usb-if.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 6,
+        "activeOrContextReferencesAdded": 5,
+        "historicalOrPendingReferencesAdded": 1,
+        "internalExactAnchorsAdded": 8,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 2
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:26",
+          "Libre-2023-2023Libre1:primera parte:0:27",
+          "Libre-2023-2023Libre1:primera parte:0:28",
+          "Libre-2023-2023Libre1:primera parte:0:29",
+          "Libre-2023-2023Libre1:primera parte:0:30"
+        ],
+        "letters": [
+          "d",
+          "a",
+          "a",
+          "c",
+          "d"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 26–30"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; all 19 relevant keys reused. Five existing canonical documents reused: Linux RAID, SATA-IO, USB-IF, NIST DADS, PDF Association. Only T10 SCSI and Quantum DLT new canonical documents.",
+        "catalogRelevantKeysPresent": [
+          "kb-dijkstra",
+          "kb-dlt",
+          "kb-floyd-warshall",
+          "kb-kruskal",
+          "kb-pata",
+          "kb-pdf-a",
+          "kb-pdf-e",
+          "kb-pdf-standards",
+          "kb-pdf-ua",
+          "kb-pdf-x",
+          "kb-prim",
+          "kb-raid-levels",
+          "kb-raid10",
+          "kb-raid4",
+          "kb-raid5",
+          "kb-raid6",
+          "kb-sata",
+          "kb-scsi",
+          "kb-usb"
+        ],
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, II.2, II.3, III.8, IV.2. DLT historical/context only, weight pending W43.",
+        "semanticDestinations": {
+          "kb-raid-levels": {
+            "canonicalDestination": "Fuentes.Linux.Raid#ref-kb-raid-levels-contraste",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Linux.Raid#ref-kb-raid10",
+              "b": "Fuentes.Linux.Raid#ref-kb-raid6",
+              "c": "Fuentes.Linux.Raid#ref-kb-raid5",
+              "d": "Fuentes.Linux.Raid#ref-kb-raid4"
+            },
+            "sources": [
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/raid-4",
+                "scope": "SNIA RAID 4: un dispositivo dedicado, tolera un fallo.",
+                "originalPath": "semantic/sources/linux-raid/raid4/1-original.md",
+                "sha256": "c5f7afc12c55da0128d87991a072a015c055e518ab2e514fbeef1b4af51bcfe5"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/raid-5",
+                "scope": "SNIA RAID 5: paridad distribuida.",
+                "originalPath": "semantic/sources/linux-raid/raid5/1-original.md",
+                "sha256": "02012e2b506760b6b82bb767e2604317e3c91de3b958d251e494f4364d65d54a"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/raid-6",
+                "scope": "SNIA RAID 6: tolerancia de dos fallos; DDF v1.2 §4.1 define doble paridad rotatoria.",
+                "originalPath": "semantic/sources/linux-raid/raid6/1-original.md",
+                "sha256": "48685a3d9066e227eee37e7a1b82b8201909a976bc717ff5d907bf3a3b7883ee"
+              },
+              {
+                "url": "https://www.snia.org/education/online-dictionary/term/raid-10",
+                "scope": "SNIA RAID 10: distribución sobre espejos; texto con enlaces inline convertidos en texto plano.",
+                "originalPath": "semantic/sources/linux-raid/raid10/1-original.md",
+                "sha256": "d7d02792591b35bd4a153cd425d06ca595d8c7b99ef58e2c6e1e31ba0f3a30c4"
+              },
+              {
+                "url": "https://cloud.ibm.com/docs/bare-metal?locale=en&topic=bare-metal-bm-raid-levels",
+                "scope": "IBM Cloud, mínimos de sus configuraciones RAID 5/10; no generalizar a todas las implementaciones.",
+                "originalPath": "semantic/sources/linux-raid/minimum-disks/1-original.md",
+                "sha256": "5580fd41980d7961947973ebe68cd08673f71b3818f0e92519c493f56fad23fa"
+              },
+              {
+                "url": "https://www.ibm.com/docs/en/storage-scale-system/5147-092?topic=so-raid-level-summary-1",
+                "scope": "IBM Storage Scale, nota de implementación; configuración de dos discos equivalente a RAID 1.",
+                "originalPath": "semantic/sources/linux-raid/raid10-two-drive-exception/1-original.md",
+                "sha256": "4062e773601ecf91ea5613396bbb6a8d5ffa53c6f987134ed259e79797e4b65c"
+              }
+            ],
+            "distinction": {
+              "a": "Real bajo la configuración clásica 1+0: dos parejas de discos en espejo sobre las que se distribuyen datos, 4 discos mínimo. Algunos controladores admiten 2 discos como RAID 10 equivalente a RAID 1; la afirmación no es universal.",
+              "b": "Real: RAID 6 añade una segunda paridad con respecto al RAID 5 y tolera dos fallos. Paridad no significa necesariamente un disco dedicado.",
+              "c": "Real: RAID 5 convencional requiere al menos tres discos.",
+              "d": "Respuesta oficial por ser INCORRECTA: RAID 4 distribuye bloques con un único disco de paridad dedicado; dos no corresponde a RAID 4."
+            },
+            "program2026": "II.2 y IV.2; excepción RAID 10 de dos discos expresamente documentada; A válida en sentido clásico, D CPS."
+          },
+          "kb-sata": {
+            "canonicalDestination": "Fuentes.SATAIO#ref-kb-sata",
+            "exactOptionDestinations": {
+              "a": "Fuentes.SATAIO#ref-kb-sata",
+              "b": "Fuentes.SATAIO#ref-kb-pata",
+              "c": "Fuentes.T10.SCSI#ref-kb-scsi",
+              "d": "Fuentes.Quantum.DLT#ref-kb-dlt"
+            },
+            "sources": [
+              {
+                "url": "https://sata-io.org/sites/default/files/specifications/SerialATA_Revision_3_4_Gold_0.pdf#page=67",
+                "scope": "Serial ATA Revision 3.4, §5.1, p. 67; conexión serie frente a bus ATA paralelo.",
+                "originalPath": "semantic/sources/sata-io/serial-ata-connectivity/1-original.md",
+                "sha256": "e6083177cabe7868dc47d92fe91d41516bcf6eea829a82b1e7a3665ff47f7ebe"
+              },
+              {
+                "url": "https://t10.org/scsi-3.htm",
+                "scope": "T10 arquitectura de familia de estándares SCSI; no restringir toda la familia al transporte paralelo.",
+                "originalPath": "semantic/sources/t10-scsi/architecture/1-original.md",
+                "sha256": "6e6cfaf279922d4b01c1bb9eab4bea2bd63361193b9c84c3f79731d45618d1ac"
+              },
+              {
+                "url": "https://www.seagate.com/support/kb/serial-attached-scsi-installation-instructions-218751en/",
+                "scope": "Seagate, instrucciones de conexión SAS; contraste con bus SCSI paralelo.",
+                "originalPath": "semantic/sources/t10-scsi/seagate-sas/1-original.md",
+                "sha256": "73b24aeb951fe6dfd9625e0a11180401d2b5c4f7e2bbcd4470338814673405d1"
+              },
+              {
+                "url": "https://qsupport.quantum.com/freedownloads/p2000/atlp2000userguide.pdf#page=135",
+                "scope": "Manual Quantum ATL P2000, glosario p. impresa 115/PDF p. 135; Digital Linear Tape.",
+                "originalPath": "semantic/sources/quantum-dlt/glossary/1-original.md",
+                "sha256": "96ed042f20f873d2457dd690f5c3b503c2c2dfd4acd89f08ce6e5b545e7bd933"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta: SATA, Serial ATA, enlace serie de almacenamiento masivo.",
+              "b": "Real: ATA en el contraste clásico significa Parallel ATA (PATA); la familia ATA también comprende SATA, por lo que no se generaliza que toda ATA sea paralela.",
+              "c": "Real: SCSI tradicional es paralela; la familia SCSI incluye SAS, serie. El ítem no especifica SAS y selecciona SATA.",
+              "d": "Real, función distinta: Digital Linear Tape es almacenamiento en cinta magnética, no interfaz de almacenamiento en disco serie."
+            },
+            "program2026": "II.2; DLT en histórico hasta W43; ATA y SCSI no restringir a toda la familia. PATA existente recuperado con ancla exacta; solo fuentes T10 y Quantum realmente ausentes añadidas."
+          },
+          "kb-usb": {
+            "canonicalDestination": "Fuentes.USBIF#ref-kb-usb",
+            "sources": [
+              {
+                "url": "https://www.usb.org/sites/default/files/usb_3_1_language_product_and_packaging_guidelines_final_0.pdf#page=1",
+                "scope": "USB-IF language usage guidelines, page 1. Historical generations.",
+                "originalPath": "semantic/sources/usb-if/usb31-rates/1-original.md",
+                "sha256": "29c569cac90643f6c89c4a6adfb0c7bbc9874b537042e32e7917d84a1e4de62b"
+              },
+              {
+                "url": "https://usb.org/usb-32-0",
+                "scope": "USB-IF USB 3.2 overview; up to two 10 Gbps lanes.",
+                "originalPath": "semantic/sources/usb-if/usb32-rate/1-original.md",
+                "sha256": "a35bdde0e4944a785309a030b38ae27eb2c45d710710560c85398ef4c49f35fa"
+              },
+              {
+                "url": "https://usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf#page=4",
+                "scope": "USB-IF Type-C language guidelines for USB 2.0 Type-C: explicit independent connector/protocol.",
+                "originalPath": "semantic/sources/usb-if/usb20-typec/1-original.md",
+                "sha256": "11787166883afa178bc87850270d7dbecfbba1d4985500fe9f988b554feece4e"
+              },
+              {
+                "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB-3.2-Revision-1.1.pdf#page=145",
+                "scope": "USB 3.0 Promoter Group specification USB 3.2 Rev.1.1 (2022), §7.1.2, PDF p.145; copy at TI support; official library metadata https://www.usb.org/document-library/usb-32-revision-11-june-2022; corroboration Tektronix USB 3.1 Generation Comparison p.5 https://download.tek.com/document/USB_3.1_what_you_need_to_know_ref_guide_61W_61235_0_1.pdf#page=5.",
+                "originalPath": "semantic/sources/usb-if/usb32-gen2-encoding/1-original.md",
+                "sha256": "edde9a98d6f3c59e519da8a8b47b62a5f21657fc3711c8385571b64c2fdb28c9"
+              }
+            ],
+            "distinction": {
+              "a": "Correcta por ser INCORRECTA: Type-C es conector/cable, no versión USB 3.1; puede implementar USB 2.0.",
+              "b": "Simplificación ambigua: 5 frente a 10 Gb/s es la distinción comercial principal, pero la codificación de línea (8b/10b frente a 128b/132b) también cambia. No certificar la afirmación «solamente» como técnica universal; CPS A.",
+              "c": "Real: USB 3.2 Gen 2x2 admite señalización nominal hasta 20 Gb/s (dos carriles de 10).",
+              "d": "Real: USB 2.0 Hi-Speed tiene máximo nominal de 480 Mb/s, no caudal útil garantizado."
+            },
+            "program2026": "II.2; etiquetas 3.1 históricas absorbidas por 3.2, no obsolescencia de toda tecnología USB. B técnicamente imprecisa; CPS A se mantiene. Copia TI de especificación y fuente fabricante de equipos de prueba corroboran; no afirmamos autenticar ZIP de USB-IF."
+          },
+          "kb-dijkstra": {
+            "canonicalDestination": "Fuentes.NIST.DADS#ref-kb-dijkstra",
+            "exactOptionDestinations": {
+              "a": "Fuentes.NIST.DADS#ref-kb-kruskal",
+              "b": "Fuentes.NIST.DADS#ref-kb-prim",
+              "c": "Fuentes.NIST.DADS#ref-kb-dijkstra",
+              "d": "Fuentes.NIST.DADS#ref-kb-floyd-warshall"
+            },
+            "sources": [
+              {
+                "url": "https://xlinux.nist.gov/dads/HTML/dijkstraalgo.html",
+                "scope": "NIST DADS, Dijkstra y condición de pesos no negativos.",
+                "originalPath": "semantic/sources/nist-dads/dijkstra/1-original.md",
+                "sha256": "4067cf9b60eaaa75743e8a3688551469f6573f56966ef5e3079b1431085fc040"
+              },
+              {
+                "url": "https://xlinux.nist.gov/dads/HTML/kruskalsalgo.html",
+                "scope": "NIST DADS, Kruskal, objetivo y adición de arista mínima entre componentes distintas.",
+                "originalPath": "semantic/sources/nist-dads/kruskal/1-original.md",
+                "sha256": "9a9606232a276516b28caa801369da83b6dc7f6853c22b49c6630f531f53524a"
+              },
+              {
+                "url": "https://xlinux.nist.gov/dads/HTML/primJarnik.html",
+                "scope": "NIST DADS, Prim-Jarnik, árbol en crecimiento.",
+                "originalPath": "semantic/sources/nist-dads/prim/1-original.md",
+                "sha256": "db15dcbc03e4d867882a5d4ae8d81ff951e62e05ff6a44f8d502a11f9cacc713"
+              },
+              {
+                "url": "https://xlinux.nist.gov/dads/HTML/floydWarshall.html",
+                "scope": "NIST DADS, todos los pares, pesos negativos sin ciclos negativos, coste cúbico.",
+                "originalPath": "semantic/sources/nist-dads/floyd-warshall/1-original.md",
+                "sha256": "fd7068c2d6557ec22d33bf5785e5070d4db7fc9206d7789f071ce425a94047e2"
+              }
+            ],
+            "distinction": {
+              "a": "Algoritmo real, otro objetivo: Kruskal encuentra un árbol de expansión mínima, no caminos mínimos desde un origen.",
+              "b": "Algoritmo real, otro objetivo: Prim amplía un árbol de expansión mínima desde un vértice. No minimiza cada distancia desde el origen.",
+              "c": "Correcta: Dijkstra resuelve caminos mínimos desde una fuente con pesos no negativos (condición omitida por el enunciado).",
+              "d": "Algoritmo real: Floyd–Warshall calcula caminos mínimos entre todos los pares. Puede extraer distancias de un origen, pero esa no es su caracterización específica."
+            },
+            "program2026": "II.3; condición de pesos no negativos y diferencia árbol/camino y origen único/todos los pares."
+          },
+          "kb-pdf-standards": {
+            "canonicalDestination": "Fuentes.PDFA.Standards#ref-kb-pdf-standards",
+            "exactOptionDestinations": {
+              "a": "Fuentes.PDFA.Standards#ref-kb-pdf-ua",
+              "b": "Fuentes.PDFA.Standards#ref-kb-pdf-a",
+              "c": "Fuentes.PDFA.Standards#ref-kb-pdf-e",
+              "d": "Fuentes.PDFA.Standards#ref-kb-pdf-x"
+            },
+            "sources": [
+              {
+                "url": "https://www.iso.org/standard/82278.html",
+                "scope": "ISO 14289-2:2024, abstract público PDF/UA-2.",
+                "originalPath": "semantic/sources/pdf-association-standards/iso-14289/1-original.md",
+                "sha256": "d5ceedecb2a7827f8583113a502b5d54ddc2da64ef80384026304c3b6aec191c"
+              },
+              {
+                "url": "https://www.iso.org/standard/71832.html",
+                "scope": "ISO 19005-4:2020, título público PDF/A-4. Revisión en curso, no afirmar texto definitivo futuro.",
+                "originalPath": "semantic/sources/pdf-association-standards/iso-19005/1-original.md",
+                "sha256": "1defbbddcdc0aff7bd614798b80cc0f078b2c20a81fdb48af11a975d0f68635e"
+              },
+              {
+                "url": "https://www.iso.org/standard/42274.html",
+                "scope": "ISO 24517-1:2008, abstract público PDF/E-1; confirmada en 2022.",
+                "originalPath": "semantic/sources/pdf-association-standards/iso-24517/1-original.md",
+                "sha256": "2df6ed7a0c3f00bb6e710f40712ac777cbd0ba79c3a7efce342abd400c90b8c4"
+              },
+              {
+                "url": "https://www.iso.org/standard/77103.html",
+                "scope": "ISO 15930-9:2020, abstract público PDF/X-6.",
+                "originalPath": "semantic/sources/pdf-association-standards/iso-15930/1-original.md",
+                "sha256": "1715036033cecd79d5f9d63ef4b0b85a2ceea60c9a11ee2774986c04211eb214"
+              },
+              {
+                "url": "https://pdfa.org/pdf-standards/",
+                "scope": "PDF Association, índice de normas: extracto de rótulos; no incluye PDF/I como familia ISO de preimpresión. No restringe otros usos posibles de esas siglas.",
+                "originalPath": "semantic/sources/pdf-association-standards/family-catalog/1-original.md",
+                "sha256": "013657284e3634e92cb31260bffb352b312d0705c7ce947456ac797e23b2f7fa"
+              }
+            ],
+            "distinction": {
+              "a": "Real: PDF/UA (familia ISO 14289) tiene finalidad de accesibilidad de documentos PDF.",
+              "b": "Real: PDF/A (ISO 19005) permite conservar representaciones de documentos a largo plazo.",
+              "c": "Real: PDF/E (ISO 24517-1:2008) corresponde a documentos de flujos de ingeniería; ISO confirma su vigencia en 2022.",
+              "d": "Respuesta CPS por ser NO correcta: la finalidad descrita corresponde a PDF/X (ISO 15930), no a PDF/I, denominación no acreditada en este contexto."
+            },
+            "program2026": "II.3, III.8; abstract y catálogo público contrastados, no se compra texto ISO ni se simula acceso. PDF/E-1 confirmado 2022, PDF/A-4 en revisión, PDF/UA-2 2024."
+          }
+        },
+        "route": "5 active/context additions and 1 historical addition; 234 prior refs preserved, 240 total. 8 exact internal RAID/PDF anchors inside already-routed units without duplicate route refs. 20 source contrasts, literal HTML and UID unchanged. Nuances P26 A, P27 B/C, P28 B, P29 missing nonnegative condition, P30 scope of ISO public abstracts recorded; no claim of uniqueness of technically imprecise options.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "Focused preservation checks passed: 234 previous route destinations preserved, 6 distinct additions (240 total), 23 new source fragment SHA-256 verified, literal question/alternatives and UIDs unchanged, all 591 issued navigation IDs preserved (593 issued after addition); 8 internal RAID/PDF anchors each occur exactly once in local micromark GFM render (table cells/list items), not full site render. git diff --check OK after trailing whitespace removed. npm run navigation:check valid 380 docs; npm run semantic:check OK. Grouped build/CI, global navigation and human acceptance pending; [skip ci] only for this batch."
+      },
+      "remaining": [
+        "W18-L07 (2023 theory questions 31–35) onward",
+        "W13–17 ongoing per lot; DLT and prior historic weights pending W43; USB B and RAID10 implementation nuance preserved, ISO abstract-only source scope explicit",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L07"
     }
   ],
   "remaining": [
-    "W18-L06 (2023 theory questions 26–30) onward",
-    "W13–17 ongoing per lot; Lightning/FireWire and CARLA weight pending W43; historic Kubernetes upstream provenance not authenticated, no claim of tribunal source",
+    "W18-L07 (2023 theory questions 31–35) onward",
+    "W13–17 ongoing per lot; DLT and prior historic weights pending W43; USB B and RAID10 implementation nuance preserved, ISO abstract-only source scope explicit",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L06",
+  "next": "W18-L07",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -1666,8 +1998,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L06",
-    "exactScope": "2023 teoría ordinaria, preguntas 26–30 (cinco grupos, veinte alternativas)",
+    "task": "W18-L07",
+    "exactScope": "2023 teoría ordinaria, preguntas 31–35 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",
