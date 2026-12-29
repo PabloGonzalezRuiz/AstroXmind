@@ -327,3 +327,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Apache Commons IO · distractor 2023 P47](doc:Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io)
 - [.NET MAUI · distractor 2023 P48](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui)
 - [.NET POCO puro y entidades EF · ✅ 2023 P49 (negativa, matiz)](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco)
+- [Funciones del núcleo · ✅ 2023 P61](doc:Fuentes.Linux.Kernel#ref-kernel-2023-p61)
+- [UNIX: identidades y arranque · ✅ 2023 P62](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62)
+- [Virtualización · ✅ 2023 P63](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63)
+- [Backup diferencial · ✅ 2023 P64](doc:Fuentes.CISA.Backup#ref-backup-2023-p64)
+- [Kubernetes: campos e identidad · ✅ 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity)
