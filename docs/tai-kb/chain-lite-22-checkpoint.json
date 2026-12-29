@@ -1,50 +1,13 @@
 {
-  "stage": "CHAIN-LITE-22",
-  "status": "partial",
-  "verifiedHead": "219f96b6f34c0242faa73ce22aabea1ce3e59648",
+  "stage": "CHAIN-LITE-23",
+  "status": "explicit-pending-markers-cleared-candidate",
+  "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
   "audit": [
     {
       "file": "teoria",
       "total": 80,
       "annulled": 4,
-      "pending": [
-        {
-          "q": 51,
-          "n": 4
-        },
-        {
-          "q": 52,
-          "n": 4
-        },
-        {
-          "q": 53,
-          "n": 4
-        },
-        {
-          "q": 54,
-          "n": 4
-        },
-        {
-          "q": 55,
-          "n": 4
-        },
-        {
-          "q": 56,
-          "n": 4
-        },
-        {
-          "q": 58,
-          "n": 4
-        },
-        {
-          "q": 59,
-          "n": 4
-        },
-        {
-          "q": 67,
-          "n": 2
-        }
-      ]
+      "pending": []
     },
     {
       "file": "teoria-reservas",
@@ -113,7 +76,87 @@
     "Exact pending marker inventory only; candidate links are not semantic certification",
     "Original W18 checkpoint not advanced",
     "Primary sources, original figures, grouped build pending",
-    "PPTP historical; active syllabus review pending"
+    "PPTP historical; active syllabus review pending",
+    "Q51–60 and 67 grouped anchors; per-option semantic and canonical source granularity pending; Q67 historical"
   ],
-  "next": "Resolve theory pending markers, starting 51–60 and 67; audit candidate links and semantic coverage"
+  "next": "Grouped build and semantic audit; reconcile canonical source granularity and active syllabus",
+  "theoryVerified": [
+    {
+      "q": 51,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 52,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 53,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 54,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 55,
+      "id": "Fuentes.Oracle.JDBC",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 56,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 57,
+      "id": "Fuentes.W3C.WCAG",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 58,
+      "id": "Fuentes.METRICA.V3.Tecnicas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 59,
+      "id": "Fuentes.METRICA.V3.Tecnicas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 60,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 67,
+      "id": "Fuentes.RFC3411",
+      "anchor": 1,
+      "exam": 4,
+      "route": 0
+    }
+  ]
 }
