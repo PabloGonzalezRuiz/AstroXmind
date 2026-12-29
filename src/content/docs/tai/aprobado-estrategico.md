@@ -190,9 +190,9 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 ## Normativa y administración; novedades (23)
 
 - [CCN: ADA, análisis de malware](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste)
-- [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054)
+- [Defensor del Pueblo (CE, art. 54) · ✅ 2023 P19](doc:Constitucion1978.TituloI.CapituloIV.Articulo054)
 - [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078)
-- [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena)
+- [CCN: ELENA · ✅ 2023 P17](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena)
 - [CCN: EMMA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-emma)
 - [CCN: LUCIA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-lucia)
 - [Tribunal Constitucional (CE, art. 159)](doc:Constitucion1978.TituloIX.Articulo159)
@@ -207,7 +207,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [Identificación y firma (Ley 39/2015, art. 11)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art11)
 - [Notificación infructuosa (Ley 39/2015, art. 44)](doc:Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art44)
 - [Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)](doc:Fuentes.BOE.LO3de1981#ref-kb-lo3-1981-art3)
-- [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion)
+- [NTI de protocolos de intermediación de datos · ✅ 2023 P16 (A: formulación incompleta)](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion)
 - [Reglamento europeo de IA y adaptación española](doc:Fuentes.BOE.RIA2024#ref-p-ai-act-contraste) — novedad / prospectivo — contraste pendiente
 - [Metodologías de desarrollo clásicas y ágiles](doc:Fuentes.Scrum.Guide#ref-p-dev-methods) — novedad / prospectivo
 - [Scrum](doc:Fuentes.Scrum.Guide#ref-p-scrum) — novedad / prospectivo
@@ -220,7 +220,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [.NET y CLR](doc:Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime)
 - [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste)
 - [Control de versiones y herramientas de pruebas](doc:Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools)
-- [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
+- [WCAG: criterios y versiones](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste)
 
 ## Contexto histórico excluido de la prioridad vigente
 
@@ -229,6 +229,9 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 - [IV Plan de Gobierno Abierto (histórico) · ✅ 2023 P7 · histórico, no priorizar](doc:Fuentes.GobiernoAbierto.IVPlan#ref-kb-gobierno-abierto-iv)
 
 - [RD 1553/2005, art. 6.1: validez DNI · ✅ 2023 P11 · norma derogada, no priorizar](doc:Fuentes.BOE.RD1553de2005#ref-kb-dni-validez-historica)
+
+- [CCN: CARLA · contexto 2023 P17 · oferta actual pendiente](doc:Fuentes.CCN.Soluciones#ref-ccn-carla)
+- [PAe: CIRCABC · ✅ 2023 P18 · servicio nacional histórico, no priorizar](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab)
 
 ## Ampliación histórica contrastada
 
@@ -256,3 +259,11 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [LO 3/2018, título X: derechos digitales · ✅ 2023 P13 y distractores reales](doc:Fuentes.BOE.LO3de2018#ref-kb-derechos-digitales)
 - [Carta de Derechos Digitales: igualdad digital · contexto 2023 P13, marco no normativo](doc:Fuentes.CartaDerechosDigitales#ref-carta-igualdad-digital)
 - [LO 3/2018, art. 34.3: comunicación del DPD · ✅ 2023 P14](doc:Fuentes.BOE.LO3de2018#ref-kb-lo3-2018-art34)
+- [CCN: CLARA · distractor 2023 P17](doc:Fuentes.CCN.Soluciones#ref-ccn-clara)
+- [CCN: GLORIA · distractor 2023 P17](doc:Fuentes.CCN.Soluciones#ref-ccn-gloria)
+- [CCN: MÓNICA · distractor 2023 P17](doc:Fuentes.CCN.Soluciones#ref-ccn-monica)
+- [PAe: NEDAES · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-nedaes)
+- [PAe: SERVINÓMINA · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-servinomina)
+- [PAe: eVisor · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-evisor)
+- [PAe: Almacén · distractor 2023 P18](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen)
+- [WCAG: definición y W3C · ✅ 2023 P20](doc:Fuentes.W3C.WCAG#ref-kb-wcag)

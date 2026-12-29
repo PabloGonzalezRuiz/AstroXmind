@@ -1054,14 +1054,260 @@
       ],
       "next": "W18-L04",
       "commit": "eb2e73f6c26737692307ffaf07b3f98a4522a4b4"
+    },
+    {
+      "task": "W18-L04",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "2e279dd539b9ae0d0cfc374b4b6a6e50b0ce88c5",
+      "commitMessage": "tai(wiki-final): W18-L04 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/ccn-soluciones/catalogo-2026-p17/1-original.md",
+        "semantic/sources/ccn-soluciones/ficha-carla/1-original.md",
+        "semantic/sources/ccn-soluciones/ficha-elena/1-original.md",
+        "semantic/sources/nti-intermediacion-datos/iii-5-6-fragmentos/1-original.md",
+        "semantic/sources/pae-ctt-servicios/almacen/1-original.md",
+        "semantic/sources/pae-ctt-servicios/circabc-cierre/1-original.md",
+        "semantic/sources/pae-ctt-servicios/circabc-historico/1-original.md",
+        "semantic/sources/pae-ctt-servicios/evisor/1-original.md",
+        "semantic/sources/pae-ctt-servicios/nedaes/1-original.md",
+        "semantic/sources/pae-ctt-servicios/servinomina/1-original.md",
+        "semantic/sources/w3c-wcag/definition/1-original.md",
+        "src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md",
+        "src/content/docs/fuentes/tecnologia/ccn-soluciones.md",
+        "src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx",
+        "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 10,
+        "activeOrContextReferencesAdded": 8,
+        "historicalOrPendingReferencesAdded": 2,
+        "canonicalDocumentsReused": 4,
+        "canonicalDocumentsAdded": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:16",
+          "Libre-2023-2023Libre1:primera parte:0:17",
+          "Libre-2023-2023Libre1:primera parte:0:18",
+          "Libre-2023-2023Libre1:primera parte:0:19",
+          "Libre-2023-2023Libre1:primera parte:0:20"
+        ],
+        "letters": [
+          "d",
+          "b",
+          "b",
+          "b",
+          "a"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 16–20"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; exact keys; 4 existing canonical documents NTI, CCN, CE54, W3C. CIRCABC/services absent in searched canonical pages; new partial PAE source only.",
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, I.2, I.8, I.9, III.8; historical CIRCABC national and CARLA pending have no active weight. A of NTI explicitly incomplete/ambiguous.",
+        "semanticDestinations": {
+          "kb-nti-intermediacion": {
+            "canonicalDestination": "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion",
+            "sources": [
+              {
+                "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-10049",
+                "scope": "III.5.1, 2, 4 y III.6.1: fragmentos decisivos; cotejo también de III.5.3 y excepción de SCSP 2.",
+                "originalPath": "semantic/sources/nti-intermediacion-datos/iii-5-6-fragmentos/1-original.md",
+                "sha256": "a0dd8bbe27551ae7e9fbc242bb5b2121bf26f72feb21151232aa46f9dd9a233b"
+              }
+            ],
+            "program2026": "I.8; BOE consolidado disponible; referencia histórica RD 3/2010 no activa.",
+            "distinction": {
+              "a": "Incompleta/ambigua: III.5.1 exige estándares abiertos e interoperables. A omite ambas condiciones; no afirmar que lo que dice sea necesariamente falso. La CPS seleccionó D.",
+              "b": "Alterada: la regla general III.5.4 es SCSP 3.0; versión 2 solo en determinados servicios ya existentes.",
+              "c": "Alterada: III.6.1 exige que emisores y requirentes mantengan trazabilidad.",
+              "d": "Correcta según III.5.2, que permite implementar intercambios mediante servicios web."
+            },
+            "ambiguity": "A omitted restrictive adjectives, plausible true generalization; not falsely declared logically false. Official D remains."
+          },
+          "kb-ccn-elena": {
+            "canonicalDestination": "Fuentes.CCN.Soluciones#ref-kb-ccn-elena",
+            "distractorDestinations": [
+              "Fuentes.CCN.Soluciones#ref-ccn-clara",
+              "Fuentes.CCN.Soluciones#ref-ccn-carla",
+              "Fuentes.CCN.Soluciones#ref-ccn-gloria",
+              "Fuentes.CCN.Soluciones#ref-ccn-monica"
+            ],
+            "sources": [
+              {
+                "url": "https://www.ccn-cert.cni.es/es/soluciones-seguridad.html",
+                "scope": "Selección de nombres y rótulos del catálogo CCN-CERT consultado 29/12/2026; separadores normalizados.",
+                "originalPath": "semantic/sources/ccn-soluciones/catalogo-2026-p17/1-original.md",
+                "sha256": "30d905667a8eaf90bf232a14139ca4b5696f8ff80cdd33c136fca808df36e050"
+              },
+              {
+                "url": "https://www.ccn-cert.cni.es/ca/series-ccn-stic/documentos-publicos/5750-datasheet-elena/file.html",
+                "scope": "Ficha oficial ELENA, primera frase.",
+                "originalPath": "semantic/sources/ccn-soluciones/ficha-elena/1-original.md",
+                "sha256": "b1df9776cd58d401f164e1b33583cee95b534dcaf463a755eb8c9201037a2c87"
+              },
+              {
+                "url": "https://www.ccn-cert.cni.es/en/documentos-publicos/5720-datasheet-carla/file.html",
+                "scope": "Ficha oficial CARLA. La ficha acredita la función; CARLA no aparece en el listado general consultado y no se pudo abrir la ficha web de catálogo. No inferir retirada definitiva.",
+                "originalPath": "semantic/sources/ccn-soluciones/ficha-carla/1-original.md",
+                "sha256": "d26cffb31a53f2608fb90d4a5c31c3204f299916d6fecb7c989da24bb155f5ab"
+              }
+            ],
+            "additionalPrimary": "https://www.ccn-cert.cni.es/es/informes/abstracts/4871-sistemas-de-gestion-de-informacion-y-eventos-de-seguridad-siem-del-ecosistema-ccn-cert/file?format=html",
+            "program2026": "I.8; ELENA/CLARA/GLORIA/MÓNICA named in current official catalogue; CARLA verified function but current offer pending.",
+            "distinction": {
+              "a": "Alteración por nombres próximos: CLARA es auditoría de cumplimiento ENS/STIC para Windows. La protección y trazabilidad del dato está documentada en la [ficha de CARLA](doc:Fuentes.CCN.Soluciones#ref-ccn-carla) (oferta actual pendiente).",
+              "b": "Correcta: ficha oficial y catálogo CCN-CERT identifican ELENA como simulador de cibervigilancia.",
+              "c": "Rótulo intercambiado: gestión de eventos e información de seguridad identifica a [MÓNICA](doc:Fuentes.CCN.Soluciones#ref-ccn-monica); GLORIA figura como gestor de logs para responder a incidentes y amenazas. Ambas tienen relación técnica SIEM.",
+              "d": "Rótulo intercambiado: gestor de logs para incidentes y amenazas identifica a [GLORIA](doc:Fuentes.CCN.Soluciones#ref-ccn-gloria); MÓNICA figura como gestión de eventos e información de seguridad."
+            },
+            "pending": "CARLA current availability not proved; no active weight until W43."
+          },
+          "kb-circab": {
+            "canonicalDestination": "Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab",
+            "distractorDestinations": [
+              "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-nedaes",
+              "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-servinomina",
+              "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-evisor",
+              "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen"
+            ],
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/estrategias/racionaliza-y-comparte/catalogo/Catalogo-servicios-administracion-digital-version-2018.pdf#page=86",
+                "scope": "Catálogo de servicios de administración digital 2018, p. 86, enunciado decisivo.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/circabc-historico/1-original.md",
+                "sha256": "48d05d2c94764b76b88e6841de43882c1c73711b62ef242130e8740ce9a6f26d"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/ctt/circabc",
+                "scope": "PAe: aviso de finalización nacional; también indica CIRCABC actualizado UE como alternativa.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/circabc-cierre/1-original.md",
+                "sha256": "e9d4b60e15b6cdafee54d870cb442b2664987941397162634006078edac1889c"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/ctt/nedaes",
+                "scope": "CTT NEDAES: descripción fragmento, contraste de cálculo, contabilidad y pago.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/nedaes/1-original.md",
+                "sha256": "dd39a37b3cebe7cbf0d9df926804f2d57757c90ec786dc18065dd70fd5092d63"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/ctt/servinomina",
+                "scope": "CTT Servinómina: fragmento de descripción, sujeto Portal Funciona mediante Servinómina.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/servinomina/1-original.md",
+                "sha256": "6aee262a51d2dcbca4f90c67a6be8e26f2a849ef1e2b2b963af2a66a0fb074ef"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/ctt/evisor",
+                "scope": "CTT eVisor, fragmento descriptivo.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/evisor/1-original.md",
+                "sha256": "b99ea60d14baf0367048e5f680f1283ed143a4de37eb3d65861b51fbed7d2f64"
+              },
+              {
+                "url": "https://administracionelectronica.gob.es/ctt/verPestanaGeneral.htm?idIniciativa=355",
+                "scope": "CTT Almacén, fragmento del resumen.",
+                "originalPath": "semantic/sources/pae-ctt-servicios/almacen/1-original.md",
+                "sha256": "369f0071f821441c2f9917813dfc68a740e778c4b62cda4992d101e901c07ea6"
+              }
+            ],
+            "otherPrimary": [
+              "https://interoperable-europe.ec.europa.eu/interoperable-europe/circabc",
+              "https://interoperable-europe.ec.europa.eu/collection/communication-and-information-resource-centre-administrations-businesses-and-citizens-circabc/solution/circabc/release/425"
+            ],
+            "program2026": "I.9; national CIRCABC service closed 2025, historical only; EU product distinct, verified 4.2.5 transition. Related CTT services current catalogue context.",
+            "distinction": {
+              "a": "Alteración de atribución: [NEDAES](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-nedaes) gestiona cálculo, contabilidad y pago; SERVINÓMINA visualiza nóminas.",
+              "b": "Correcta según el catálogo histórico: la herramienta se denomina CIRCABC (en el examen, CIRCAB). Su despliegue nacional dejó de prestar servicio en 2025; el producto UE es distinto.",
+              "c": "Alteración de atribución: [SERVINÓMINA](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-servinomina) permite consultar nóminas de los últimos cinco años cuando están disponibles; eVisor genera justificantes de firma.",
+              "d": "Alteración de atribución: la descripción del catálogo de 2018 es de ALMACÉN. No crear un producto ENVIA ni inferir inexistencia universal."
+            },
+            "spelling": "CIRCAB literal of bank preserved; official product CIRCABC, corroborated near-verbatim historic p. 86.",
+            "frequency": "one historic direct, no duplicate; historical national no active weight."
+          },
+          "kb-ce-art54": {
+            "canonicalDestination": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+            "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54",
+            "localCanonical": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+            "sha256Unchanged": "5fe5c779a9e2accc02a2440d525b6a49ffb6561ce11a955fd6b5f5748945b5d6",
+            "verification": "CE article 54 existing literal and TreeTable contain exact rule; BOE consolidated verified; no changes to page or semantic payload.",
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 2,
+              "directReserve": 0,
+              "alternativeOrdinary": 1,
+              "alternativeReserve": 0,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            },
+            "distinction": {
+              "a": "Alterada: no es alto comisionado solo del Congreso; el art. 54 indica las Cortes Generales.",
+              "b": "Correcta: alto comisionado de las Cortes Generales, según el art. 54.",
+              "c": "Alterada: no lo define como alto comisionado del poder judicial.",
+              "d": "Alterada: no lo define como alto comisionado del Gobierno."
+            }
+          },
+          "kb-wcag": {
+            "canonicalDestination": "Fuentes.W3C.WCAG#ref-kb-wcag",
+            "previousCandidate": "Fuentes.W3C.WCAG#ref-kb-wcag-contraste",
+            "sources": [
+              {
+                "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+                "scope": "W3C WAI WCAG 2 Overview: exact expansion of acronym, definition and authorship verified.",
+                "originalPath": "semantic/sources/w3c-wcag/definition/1-original.md",
+                "sha256": "8e934255999c8140a228aa3a8382f5eba32486d90bd3b1c560b1297f1ab8a828"
+              }
+            ],
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 2,
+              "directReserve": 0,
+              "alternativeOrdinary": 4,
+              "alternativeReserve": 0,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            },
+            "distinction": {
+              "a": "Correcta: Web Content Accessibility Guidelines son pautas de accesibilidad de contenido web desarrolladas por W3C.",
+              "b": "Atribución inventada para la sigla: WCAG no es una librería Java EE de Oracle; no identifica ninguna librería concreta.",
+              "c": "Atribución inventada para la sigla: WCAG no es un componente del ecosistema Hadoop; no identifica componente concreto.",
+              "d": "Atribución inventada para la sigla: WCAG no es un framework JavaScript para bases no relacionales; no identifica un framework concreto."
+            },
+            "preservation": "existing definition and versions sections/anchors preserved; exact destination corrected for P20 only. Existing version route remains linked for other questions."
+          }
+        },
+        "route": "8 new active/context refs and 2 historical/pending refs; 217 prior references preserved; NTI, ELENA, CE54 and WCAG legacy IDs unchanged, WCAG exact target added. 20 source contrasts; all question and alternatives literal HTML and UID unchanged.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API.",
+        "verification": {
+          "focused": "All 217 prior strategic targets preserved; 10 new; full exam option and heading literal HTML preserved; 20 contrasts. Previous NTI/CCN/WCAG text retained verbatim; CE54 untouched; original excerpts with SHA256. git diff --check clean.",
+          "navigation": "npm run navigation:check OK (377 documents)",
+          "semantic": "npm run semantic:check OK",
+          "build": "deferred to grouped stage; last validated candidate remains 2a4073359fd7cffba845bb6cf4de63150b3e7ec5; W18-L04 not yet compiled",
+          "ciPolicy": "[skip ci] on independent microtask checkpoint; run grouped build/CI at stage closure."
+        }
+      },
+      "remaining": [
+        "W18-L05 (2023 theory questions 21–25) onward",
+        "W13–17 ongoing per lot; CARLA current offer pending W43",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L05"
     }
   ],
   "remaining": [
-    "W18-L04 (2023 theory questions 16–20) onward",
-    "W13–17 ongoing per lot",
+    "W18-L05 (2023 theory questions 21–25) onward",
+    "W13–17 ongoing per lot; CARLA current offer pending W43",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L04",
+  "next": "W18-L05",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -1088,8 +1334,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L04",
-    "exactScope": "2023 teoría ordinaria, preguntas 16–20 (cinco grupos, veinte alternativas)",
+    "task": "W18-L05",
+    "exactScope": "2023 teoría ordinaria, preguntas 21–25 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

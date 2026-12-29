@@ -23,6 +23,28 @@ slug: fuentes/tecnologia/ccn-soluciones
 
 [Referencia 1](https://www.ccn-cert.cni.es/en/documentos-publicos/5750-datasheet-elena/file.html) | [Referencia 2](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) · Conocimiento histórico; relación con exámenes candidata.
 
+✅ Convocatoria 2023 · teoría ordinaria · pregunta 17. Una respuesta oficial histórica. La ficha de ELENA y el [catálogo actual del CCN-CERT](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) confirman la denominación y la función: formación práctica y simulación de situaciones de cibervigilancia desde el rol de analista. I.8 del programa. La comparación con los distractores es específica de los rótulos del catálogo, no una exclusión de posibles funcionalidades técnicas compartidas.
+
+[Ficha oficial ELENA](https://www.ccn-cert.cni.es/ca/series-ccn-stic/documentos-publicos/5750-datasheet-elena/file.html) · [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S1#ref-q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-ccn-clara">CCN: CLARA</h2>
+
+⚠ Distractor 2023 P17. CLARA audita el cumplimiento de ENS/STIC en Windows; no confundir con [CARLA](doc:Fuentes.CCN.Soluciones#ref-ccn-carla). [Catálogo CCN-CERT](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html).
+
+<h2 id="ref-ccn-carla">CCN: CARLA (función acreditada; oferta actual pendiente)</h2>
+
+⚠ Contexto de distractor 2023 P17. CARLA protege datos mediante cifrado y gestión de derechos de acceso, facilitando trazabilidad, control y revocación. [Ficha oficial CARLA](https://www.ccn-cert.cni.es/en/documentos-publicos/5720-datasheet-carla/file.html). No figura en el listado general consultado; esto no acredita que esté retirada. Mantener como evidencia histórica/pendiente de vigencia, sin peso activo hasta comprobar disponibilidad.
+
+<h2 id="ref-ccn-gloria">CCN: GLORIA</h2>
+
+⚠ Distractor 2023 P17. El catálogo asigna a GLORIA la gestión de logs para responder a incidentes y amenazas. Centraliza y correlaciona eventos; se basa en SIEM. [Ficha GLORIA](https://www.ccn-cert.cni.es/es/soluciones-seguridad/gloria?format=html) · [Informe CCN-CERT sobre SIEM](https://www.ccn-cert.cni.es/es/informes/abstracts/4871-sistemas-de-gestion-de-informacion-y-eventos-de-seguridad-siem-del-ecosistema-ccn-cert/file?format=html).
+
+<h2 id="ref-ccn-monica">CCN: MÓNICA</h2>
+
+⚠ Distractor 2023 P17. El catálogo asigna a MÓNICA la gestión de eventos e información de seguridad (SIEM); automatiza el análisis y correlación de eventos. Las etiquetas de GLORIA y MÓNICA están intercambiadas en las alternativas C y D. [Catálogo CCN-CERT](https://www.ccn-cert.cni.es/es/soluciones-seguridad.html) · [Informe CCN-CERT sobre SIEM](https://www.ccn-cert.cni.es/es/informes/abstracts/4871-sistemas-de-gestion-de-informacion-y-eventos-de-seguridad-siem-del-ecosistema-ccn-cert/file?format=html).
+
+[Volver a la pregunta 17](doc:TAI.Examen.Y2023.S1#ref-q-d7be6ec0b3b1561247101331bca0d9f9eea836aa709ecf2e4520a40f465934ff) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 <h2 id="ref-kb-ccn-emma">CCN: EMMA</h2>
 
 - CCN-STIC 1105: NAC en LAN/WAN, autentica, autoriza y audita accesos mediante políticas; visibilidad/control de activos cableados, wifi y VPN.

@@ -491,22 +491,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Las tecnologías utilizadas para los intercambios se implementarán en base a estándares según lo establecido en la Norma<br />
 Técnica de Interoperabilidad de Catálogo de estándares.</p>
 
-⚠ Destino candidato · contraste pendiente: [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion). Incompleta/ambigua: III.5.1 exige estándares abiertos e interoperables. A omite ambas condiciones; no afirmar que lo que dice sea necesariamente falso. La CPS seleccionó D.
 
 <p><strong>B) Distractor.</strong> De forma general en servicios de intercambio se utilizará la versión 2.0 del protocolo SCSP (Sustitución de Certificados en<br />
 Soporte Papel).</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion). Alterada: la regla general III.5.4 es SCSP 3.0; versión 2 solo en determinados servicios ya existentes.
 
 <p><strong>C) Distractor.</strong> Emisores y Requirentes no mantendrán trazabilidad de los intercambios de datos producidos.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion). Alterada: III.6.1 exige que emisores y requirentes mantengan trazabilidad.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Los intercambios de información se podrán implementar a través de servicios web.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [NTI de protocolos de intermediación de datos](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion). Correcta según III.5.2, que permite implementar intercambios mediante servicios web.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -519,27 +517,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> CLARA, protección y trazabilidad del dato.</p>
 
-⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ccn-clara). Alteración por nombres próximos: CLARA es auditoría de cumplimiento ENS/STIC para Windows. La protección y trazabilidad del dato está documentada en la [ficha de CARLA](doc:Fuentes.CCN.Soluciones#ref-ccn-carla) (oferta actual pendiente).
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ELENA, Simulador de Técnicas de Cibervigilancia.</p>
 
-⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena). Correcta: ficha oficial y catálogo CCN-CERT identifican ELENA como simulador de cibervigilancia.
 
 <p><strong>C) Distractor.</strong> GLORIA, Gestión de eventos e información de seguridad.</p>
 
-⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ccn-gloria). Rótulo intercambiado: gestión de eventos e información de seguridad identifica a [MÓNICA](doc:Fuentes.CCN.Soluciones#ref-ccn-monica); GLORIA figura como gestor de logs para responder a incidentes y amenazas. Ambas tienen relación técnica SIEM.
 
 <p><strong>D) Distractor.</strong> MONICA, Gestor de logs para responder ante incidentes y amenazas.</p>
 
-⚠ Destino candidato · contraste pendiente: [CCN: ELENA](doc:Fuentes.CCN.Soluciones#ref-kb-ccn-elena).
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.CCN.Soluciones#ref-ccn-monica). Rótulo intercambiado: gestor de logs para incidentes y amenazas identifica a [GLORIA](doc:Fuentes.CCN.Soluciones#ref-ccn-gloria); MÓNICA figura como gestión de eventos e información de seguridad.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -551,19 +541,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> SERVINOMINA realiza la gestión completa de las fases de nómina: cálculo, contabilidad y pago.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-servinomina). Alteración de atribución: [NEDAES](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-nedaes) gestiona cálculo, contabilidad y pago; SERVINÓMINA visualiza nóminas.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> CIRCAB poderosa herramienta de trabajo en grupo para intercambio de información y trabajo colaborativo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab). Correcta según el catálogo histórico: la herramienta se denomina CIRCABC (en el examen, CIRCAB). Su despliegue nacional dejó de prestar servicio en 2025; el producto UE es distinto.
 
 <p><strong>C) Distractor.</strong> eVISOR permite a un empleado público la consulta de sus nóminas correspondientes a los cinco últimos años.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-evisor). Alteración de atribución: [SERVINÓMINA](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-servinomina) permite consultar nóminas de los últimos cinco años cuando están disponibles; eVisor genera justificantes de firma.
 
 <p><strong>D) Distractor.</strong> ENVIA es una aplicación que hace posible el envío de ficheros de gran volumen entre usuarios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen). Alteración de atribución: la descripción del catálogo de 2018 es de ALMACÉN. No crear un producto ENVIA ni inferir inexistencia universal.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -575,19 +565,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Alto comisionado del Congreso de los Diputados.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloIV.Articulo054). Alterada: no es alto comisionado solo del Congreso; el art. 54 indica las Cortes Generales.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Alto comisionado de las Cortes Generales.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloIV.Articulo054). Correcta: alto comisionado de las Cortes Generales, según el art. 54.
 
 <p><strong>C) Distractor.</strong> Alto comisionado del Poder judicial.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloIV.Articulo054). Alterada: no lo define como alto comisionado del poder judicial.
 
 <p><strong>D) Distractor.</strong> Alto comisionado del Gobierno de la nación.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Defensor del Pueblo (CE, art. 54)](doc:Constitucion1978.TituloI.CapituloIV.Articulo054).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Constitucion1978.TituloI.CapituloIV.Articulo054). Alterada: no lo define como alto comisionado del Gobierno.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -599,19 +589,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Unas pautas de accesibilidad de contenidos web promovidas por el W3C.</p>
 
-⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag). Correcta: Web Content Accessibility Guidelines son pautas de accesibilidad de contenido web desarrolladas por W3C.
 
 <p><strong>B) Distractor.</strong> Una librería de Java EE para la creación de aplicaciones web creada por Oracle.</p>
 
-⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag). Atribución inventada para la sigla: WCAG no es una librería Java EE de Oracle; no identifica ninguna librería concreta.
 
 <p><strong>C) Distractor.</strong> Un componente del ecosistema Hadoop para el manejo de Big Data.</p>
 
-⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag). Atribución inventada para la sigla: WCAG no es un componente del ecosistema Hadoop; no identifica componente concreto.
 
 <p><strong>D) Distractor.</strong> Un framework javascript especialmente indicado para trabajar con bases de datos no relacionales.</p>
 
-⚠ Destino candidato · apartado inexacto: [WCAG: accesibilidad web](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag). Atribución inventada para la sigla: WCAG no es un framework JavaScript para bases no relacionales; no identifica un framework concreto.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
