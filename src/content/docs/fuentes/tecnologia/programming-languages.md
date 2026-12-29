@@ -33,3 +33,7 @@ Fuente canónica didáctica parcial ampliable, programa III.2. Diferenciar el le
 - 3GL: lenguajes de alto nivel de propósito general (C, C++ en la clasificación convencional, Pascal).
 - 4GL: lenguajes de más alto nivel orientados a tareas o dominios, clasificación variable.
 C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de IBM separa lenguajes orientados a objetos en una categoría propia, no una generación numérica; no inferir de esa lista que C++ sea de séptima generación. [IBM, clasificación](https://www.ibm.com/docs/zosbasics/com.ibm.zos.zappldev/zappldev_book.pdf#page=26). [Volver a la pregunta 40](doc:TAI.Examen.Y2023.S1#ref-q-286d856155a6df564d14f666898fce76b44d7f02a04af88bb9ae973c0a8619f2) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-backend-2023-r4">Contraste de reserva 2023</h2>
+
+2023 reserva 4 A. Go es un lenguaje de propósito general usado en servicios backend. Sass es un lenguaje de hojas de estilo que compila a CSS; XML es un lenguaje de marcado; Angular es un framework web, no un lenguaje. [Go](https://go.dev/) · [Sass](https://sass-lang.com/) · [Angular](https://angular.dev/) · [XML](https://www.w3.org/TR/xml/).
