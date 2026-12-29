@@ -9216,7 +9216,8 @@
         "W24/W56: SI reserva P1 anulada; JSON no ejecuta código, cálculo ECMAScript 36 técnico sin atribución CPS. P2 SameSite Strict vs Lax/None; P3 $_SESSION superglobal no variable de entorno. W34/W39–W41 reutilizar kb-python-tensorflow único (R4 2023, 2026 cuestión pendiente); no duplicar ni atribuir evidencia histórica de novedades. W43 verificar edición aplicable rfc6265bis sin llamar RFC a un borrador.",
         "W24/W56: SII P4 Nagstamon sí es monitor de estado para escritorios Linux dependiente de servidores; Checkmk respuesta CPS como plataforma servidor; no negar función de D. Reddis probable grafía alterada, no atribuir producto no acreditado. RHEL7.4 contexto histórico, no soporte vigente. SII P5 /24 y cuatro subredes verificados visualmente pp. 11–12 original mirror; cálculo no transcripción; reutilizar en W22-L02 y W23."
       ],
-      "next": "W22-L02"
+      "next": "W22-L02",
+      "commit": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac"
     }
   ],
   "remaining": [
@@ -9273,7 +9274,8 @@
     "W20-L02": "4de8cd951f529111492961e685950e2bd2a1a8b0",
     "W20-L03": "d643e77471d7b3b8d129cf4e6aa104f309c4d759",
     "W20-L04": "424e9a9e388a767a5de993641d5c5e72e669c1cd",
-    "W21-L01": "436668678246c776b1b8df272847e72f73a70b6a"
+    "W21-L01": "436668678246c776b1b8df272847e72f73a70b6a",
+    "W22-L01": "2f03bebadf234b46ec39fd6661e4d2109b3ea3ac"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
