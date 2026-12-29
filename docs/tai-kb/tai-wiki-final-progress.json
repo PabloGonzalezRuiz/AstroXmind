@@ -267,12 +267,49 @@
         "W08–W60; semantic review and actual rendered navigation pending"
       ],
       "next": "W08"
+    },
+    {
+      "task": "W08",
+      "status": "navigation-source-created",
+      "parentCommit": "901fcb57a1ef8ad4e259d1b685979b848401d928",
+      "commitMessage": "tai(wiki-final): W08 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/convocatorias/2026/index.md",
+        "src/content/docs/tai/convocatorias/2026/examen.md",
+        "src/content/docs/tai/convocatorias/2026/teoria.md",
+        "src/content/docs/tai/convocatorias/2026/teoria-reservas.md",
+        "src/content/docs/tai/convocatorias/2026/supuesto-i.md",
+        "src/content/docs/tai/convocatorias/2026/supuesto-i-reservas.md",
+        "src/content/docs/tai/convocatorias/2026/supuesto-ii.md",
+        "src/content/docs/tai/convocatorias/2026/supuesto-ii-reservas.md",
+        "navigation-ids.json"
+      ],
+      "processed": {
+        "questions": 135,
+        "occurrences": 270,
+        "alternatives": 1080,
+        "references": 193
+      },
+      "evidence": {
+        "year": 2026,
+        "catalog": "12b6c063",
+        "source": "bank exact UID and audited definitive answer; no forced A/B mapping",
+        "staticPageCount": 8,
+        "linkedOptionsOccurrences": 242,
+        "unlinkedValidOptionsOccurrences": 822,
+        "rendered": "pending grouped check"
+      },
+      "remaining": [
+        "W09–W60; semantic review and actual rendered navigation pending"
+      ],
+      "next": "W09"
     }
   ],
   "remaining": [
-    "W08–W60; semantic review and actual rendered navigation pending"
+    "W09–W60; semantic review and actual rendered navigation pending"
   ],
-  "next": "W08",
+  "next": "W09",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
