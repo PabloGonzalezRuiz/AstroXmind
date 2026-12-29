@@ -375,3 +375,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Thin provisioning · ✅ 2023 supuesto II P3](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3)
 - [Checkmk · ✅ 2023 supuesto II P4](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4)
 - [Subredes IPv4 · ✅ 2023 supuesto II P5](doc:Fuentes.RFC1812#ref-cidr-2023-sii5)
+- [Caché ARP · ✅ 2023 supuesto II P6](doc:Fuentes.RFC826#ref-arp-2023-sii6)
+- [Límites /26 · ✅ 2023 supuesto II P7](doc:Fuentes.RFC1812#ref-cidr-2023-sii7)
+- [Squid · ✅ 2023 supuesto II P8](doc:Fuentes.Squid.Config#ref-squid-2023-sii8)
+- [Doble factor · ✅ 2023 supuesto II P9](doc:Fuentes.NIST.SP80063B#ref-mfa-2023-sii9)
+- [Correo TLS · ✅ 2023 supuesto II P10](doc:Fuentes.Mail.Protocols#ref-mail-2023-sii10)
