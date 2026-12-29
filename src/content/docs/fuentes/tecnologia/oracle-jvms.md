@@ -16,3 +16,7 @@ Fuente canónica parcial ampliable: [Java Virtual Machine Specification SE 18, c
 <h2 id="ref-java-2023-si2">Java SE: acceso a miembros</h2>
 
 ✅ 2023 supuesto I P2 A. public permite acceso desde otros objetos cuando la clase y el módulo son accesibles; protected permite acceso en el paquete y bajo reglas de subclases; sin modificador, acceso de paquete; private restringe al ámbito de la clase envolvente. [JLS 17 §6.6](https://docs.oracle.com/javase/specs/jls/se17/html/jls-6.html#jls-6.6).
+
+<h2 id="ref-java-2023-si3">Java SE: colecciones</h2>
+
+✅ 2023 supuesto I P3 D. Set no admite duplicados según su contrato; List y Stack permiten duplicados; Collection es una interfaz general que no los prohíbe. [Java SE 17 Set](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Set.html).
