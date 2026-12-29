@@ -24,3 +24,7 @@ Fuente canónica didáctica parcial ampliable · III.4. Diferenciar las técnica
 <h2 id="ref-kb-fanin-fanout">Fan-in y fan-out</h2>
 
 ⚠ 2023 P44 D. Métricas de estructura/acoplamiento basadas en entradas y salidas de información o dependencias respecto a un componente. Fan-in mide entradas; fan-out mide salidas. En la variante de grafo de llamadas se cuentan llamadores y llamados, respectivamente; en el modelo de flujo de Henry y Kafura también se cuentan los flujos locales y las estructuras globales leídas o escritas, respectivamente. Ejemplo de grafo: dos módulos llaman a M y M llama a tres módulos distintos: fan-in 2, fan-out 3 con ese criterio de recuento. No son el nombre de un conjunto de patrones de asignación de responsabilidades. [Wake y Henry, TR 88-8, p.5](https://eprints.cs.vt.edu/archive/00000093/01/TR-88-08.pdf#page=9). [Volver a la pregunta 44](doc:TAI.Examen.Y2023.S1#ref-q-3375f3523d2d4476fd045ff5536dd1c55638fc0e9b4f65b35a104ec6f4f311e6) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-pattern-2023-si6">Patrones de diseño</h2>
+
+✅ 2023 supuesto I P6 A. Adapter convierte una interfaz existente en otra esperada por el cliente; Singleton controla la instancia única; Chain of Responsibility encadena manejadores; Iterator recorre elementos sin exponer su representación.
