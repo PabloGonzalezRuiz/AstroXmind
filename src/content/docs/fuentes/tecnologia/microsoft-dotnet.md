@@ -51,3 +51,5 @@ slug: fuentes/tecnologia/microsoft-dotnet
 <h3 id="ref-kb-webview">WebView</h3>
 
 ⚠ 2023 supuesto I P9 D. Control para renderizar contenido web (HTML, CSS, JavaScript) dentro de una aplicación; por sí solo no constituye un framework completo de escritorio. Existen controles WebView en distintos SDK, p. ej., [MAUI](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/webview) y [Android](https://developer.android.com/reference/android/webkit/WebView). [Volver a la pregunta 9](doc:TAI.Examen.Y2023.S3#ref-q-fa4bbcb6501c270c8957a0b0b66a8a1d3be32e65de7fd84dc205fec592a3ae5b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+⚠ 2023 supuesto I P16 A. El control no constituye el mecanismo de entrega push nativa; puede integrarse en una aplicación que emplee otro servicio de notificación. [Volver a la pregunta 16](doc:TAI.Examen.Y2023.S3#ref-q-d8f66fdc47ff782ab8597032652802605e1d16d897f4df15365aa44f64d7833b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

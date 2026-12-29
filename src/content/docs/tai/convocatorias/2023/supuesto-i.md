@@ -446,19 +446,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WebView</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.DotNet#ref-kb-webview). WebView renderiza páginas web dentro de una aplicación; puede participar en una interfaz híbrida, pero no es un servicio de entrega de notificaciones push nativas.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Mobile push</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Android.Architecture#ref-push-2023-si16). Mobile push: un servicio de mensajería remota (FCM o APNs) entrega avisos o datos a la aplicación/dispositivo registrado; el sistema operativo controla su presentación y permisos.
 
 <p><strong>C) Distractor.</strong> CDMA</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.ITU#ref-kb-cdma). CDMA es acceso múltiple por división de código, utilizado en familias de radiocomunicaciones; facilita conectividad, no es la API de notificación.
 
 <p><strong>D) Distractor.</strong> Wi-Fi</p>
 
-[Contraste de la alternativa](doc:Fuentes.Android.Architecture#ref-push-2023-si16) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste). Wi-Fi (familia IEEE 802.11) ofrece conectividad inalámbrica local; puede transportar tráfico IP del servicio push, pero no implementa por sí mismo la notificación nativa.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -470,19 +470,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> XML</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-xml). XML: marcado estructurado; puede transportar valores de estilo o ser transformado, pero no es por sí mismo el lenguaje de presentación del frontal HTML.
 
 <p><strong>B) Distractor.</strong> SGML</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-sgml). SGML: metalenguaje de marcado ISO 8879 para definir tipos de documentos y lenguajes; no define las reglas CSS de color del botón.
 
 <p><strong>C) Distractor.</strong> XSL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-xsl). XSL sí es lenguaje de hojas de estilo para XML, con transformación XSLT y vocabulario de formato (XSL-FO); para el botón del frontal web HTML se usa CSS, no negar que XSL sea un lenguaje de estilos.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CSS</p>
 
-[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-css-2023-si17) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-css-2023-si17). CSS (Cascading Style Sheets) controla la presentación; color modifica texto y background-color el fondo del botón.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -495,19 +495,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> WCAG 2.1</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste). WCAG 2.1 son pautas W3C de accesibilidad y criterios verificables A/AA/AAA; no biblioteca ni sistema de diseño visual Google.
 
 <p><strong>B) Distractor.</strong> WAI-ARIA</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-wai-aria). WAI-ARIA es especificación W3C que comunica semántica accesible (roles, estados, propiedades) a tecnologías de asistencia; no ofrece el sistema visual Google.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Material Design</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18). Material Design es el sistema de diseño de Google: pautas, componentes reutilizables y herramientas para interfaces coherentes; anunciado en 2014.
 
 <p><strong>D) Distractor.</strong> Inclusive Design</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-material-2023-si18) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.W3C.WCAG#ref-kb-inclusive-design). Diseño inclusivo es una metodología general que considera diversidad humana y reduce exclusión; no equivale al producto Material Design ni garantiza por sí sola conformidad WCAG.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -520,19 +520,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Cross Site Request Forgery</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19). Cross-Site Request Forgery (falsificación de petición entre sitios): petición no deseada con credenciales de una sesión que el navegador incorpora automáticamente.
 
 <p><strong>B) Distractor.</strong> Cross Site Repeat Forgery</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19). Expansión alterada del acrónimo: Request, no Repeat; no se trata necesariamente de repetir una petición.
 
 <p><strong>C) Distractor.</strong> Cross Site Reduction Forgery</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19). Expansión alterada: Request, no Reduction; reducción no define el ataque.
 
 <p><strong>D) Distractor.</strong> Cross Send Request Forgery</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19). Expansión alterada: Site, no Send; no crear una categoría de ataque ficticia.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -545,19 +545,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Jenkins</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20). Jenkins automatiza CI/CD con pipelines definidos como código (Jenkinsfile): etapas de construcción, pruebas y despliegue, orquestando herramientas.
 
 <p><strong>B) Distractor.</strong> RabbitMQ</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq). RabbitMQ es intermediario de mensajería: productores envían mensajes, se enrutan hacia colas y consumidores los reciben; no es herramienta CI/CD.
 
 <p><strong>C) Distractor.</strong> Apache Kafka</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-kb-apache-kafka). Apache Kafka es plataforma distribuida de streaming de eventos: publicación/suscripción, almacenamiento duradero y procesamiento en topics; no es un motor CI/CD.
 
 <p><strong>D) Distractor.</strong> Subversion</p>
 
-[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Desarrollo.Herramientas#ref-subversion). Apache Subversion (SVN) es control de versiones centralizado; puede aportar código a un pipeline, pero no automatiza por sí solo sus etapas.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

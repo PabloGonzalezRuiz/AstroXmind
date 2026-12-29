@@ -36,4 +36,10 @@ slug: fuentes/tecnologia/android-architecture
 
 <h2 id="ref-push-2023-si16">Mobile push</h2>
 
-✅ 2023 supuesto I P16 B. Mobile push entrega notificaciones a aplicaciones móviles mediante servicios de mensajería. WebView muestra contenido web; CDMA es una técnica de acceso radio; Wi-Fi proporciona conectividad, no el servicio de notificación. [Firebase](https://firebase.google.com/docs/cloud-messaging).
+✅ 2023 supuesto I P16 B. **Mobile push:** recepción remota de avisos o datos enviados desde un servicio a una aplicación/dispositivo registrado, sin que el usuario tenga que consultar manualmente la aplicación. Ejemplos: [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) (FCM, mensajes de notificación y de datos), [Apple Push Notification service](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns?changes=_8_1) (APNs; token del dispositivo). El sistema operativo y sus permisos determinan si se muestra un aviso y la entrega no está garantizada en todos los estados del dispositivo.
+
+- WebView: [renderizado web integrado](doc:Fuentes.Microsoft.DotNet#ref-kb-webview).
+- CDMA: [acceso radio](doc:Fuentes.ITU#ref-kb-cdma).
+- Wi-Fi: [conectividad de red local](doc:Fuentes.IEEE80211#ref-kb-ieee-80211-contraste).
+
+Distinguir servicio de aplicación, interfaz y acceso a la red. III.7/III.8 e IV.8–9. [Volver a la pregunta 16](doc:TAI.Examen.Y2023.S3#ref-q-d8f66fdc47ff782ab8597032652802605e1d16d897f4df15365aa44f64d7833b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

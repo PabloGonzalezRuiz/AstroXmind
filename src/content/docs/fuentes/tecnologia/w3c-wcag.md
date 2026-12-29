@@ -30,6 +30,9 @@ Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
 ⚠ 2023 P77 C. WCAG AA exige satisfacer los criterios de A y AA o proporcionar versión alternativa conforme, junto a las restantes condiciones de conformidad. Incumplir ese nivel de accesibilidad no convierte una web en portal cautivo. [WCAG 2.1 §5.2.1](https://www.w3.org/TR/WCAG21/#conformance-reqs). [Volver a la pregunta 77](doc:TAI.Examen.Y2023.S1#ref-q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
+⚠ 2023 supuesto I P18 A. Pautas y criterios de accesibilidad, no sistema de componentes gráficos de Google. [WCAG 2.1, edición 5 de junio de 2018](https://www.w3.org/TR/2018/REC-WCAG21-20180605/). [Volver a la pregunta 18](doc:TAI.Examen.Y2023.S3#ref-q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+
 <h2 id="ref-rd1112-2023-si10">Accesibilidad del sector público: normativa española</h2>
 
 ✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre. La fuente normativa canónica se ha recuperado en [RD 1112/2018, capítulo I, art. 1](doc:Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018), con su rango, objeto y texto de referencia BOE; este apartado permanece como entrada contextual desde WCAG. [Volver a la pregunta 10](doc:TAI.Examen.Y2023.S3#ref-q-2fd757ad2cfc54323111b7951aad909e01c03439ed458df6e516e795c9b194d7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
@@ -50,3 +53,11 @@ Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
 <h3 id="ref-wcag-robust">4. Robustez (Robust)</h3>
 
 ⚠ P57 C. El contenido debe ser interpretable de modo fiable por agentes de usuario diversos, incluyendo tecnologías de asistencia; por ejemplo nombre, función y valor de controles identificables programáticamente. [W3C WCAG 2.1, §4](https://www.w3.org/TR/WCAG21/#robust). [Volver a la pregunta 57](doc:TAI.Examen.Y2023.S1#ref-q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-wai-aria">WAI-ARIA</h2>
+
+⚠ 2023 supuesto I P18 B. Web Accessibility Initiative – Accessible Rich Internet Applications, especificación W3C: roles (p. ej. botón), estados (p. ej. expandido) y propiedades (etiquetado accesible) para hacer interpretable la interfaz por agentes de usuario y tecnologías de asistencia. No añade por sí sola comportamiento, navegación por teclado o estilos; preferir HTML semántico nativo cuando sea suficiente. [WAI-ARIA 1.2, recomendación de junio de 2023](https://www.w3.org/TR/wai-aria-1.2/). [Volver a la pregunta 18](doc:TAI.Examen.Y2023.S3#ref-q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-inclusive-design">Diseño inclusivo</h2>
+
+⚠ 2023 supuesto I P18 D. Metodología que incorpora la diversidad de capacidades, contextos y perspectivas en el diseño. Identificar barreras, aprender de personas excluidas e incluirlas en evaluación; no equivale a una biblioteca de componentes ni sustituye criterios de conformidad. [Microsoft Inclusive Toolkit 2016](https://download.microsoft.com/download/b/0/d/b0d4bf87-09ce-4417-8f28-d60703d672ed/inclusive_toolkit_manual_final.pdf#page=7) · [W3C WAI: accesibilidad, usabilidad e inclusión](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/). [Volver a la pregunta 18](doc:TAI.Examen.Y2023.S3#ref-q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

@@ -66,21 +66,28 @@ B (SonarCode), C (SonarCuality) y D (SonarSrc) no son denominaciones acreditadas
 
 <h2 id="ref-material-2023-si18">Material Design</h2>
 
-✅ 2023 supuesto I P18 C. Sistema de diseño de Google con pautas y componentes. WCAG 2.1 define criterios de accesibilidad; WAI-ARIA aporta semántica accesible; diseño inclusivo es un enfoque general.
+✅ 2023 supuesto I P18 C. Material Design es un sistema de diseño abierto creado por Google, presentado en 2014: decisiones visuales y de interacción reutilizables (color, tipografía, formas), pautas, patrones y componentes respaldados por código (p. ej. botones, tarjetas, navegación, campos de texto). [Google I/O 2014](https://blog.google/products-and-platforms/platforms/android/google-io-2014-keynote/) · [Google: componentes Material](https://developer.android.com/design/ui/mobile/guides/components/material-overview?authuser=0).
 
-[Documentación de referencia](https://m3.material.io/). Contraste primario independiente pendiente.
+No equivale a [WCAG 2.1](doc:Fuentes.W3C.WCAG#ref-kb-wcag-contraste) (criterios de accesibilidad), [WAI-ARIA](doc:Fuentes.W3C.WCAG#ref-kb-wai-aria) (semántica accesible) ni [diseño inclusivo](doc:Fuentes.W3C.WCAG#ref-kb-inclusive-design) (enfoque transversal); son complementarios. Aplicar un sistema de diseño no acredita automáticamente accesibilidad. III.7/III.8. [Volver a la pregunta 18](doc:TAI.Examen.Y2023.S3#ref-q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-csrf-2023-si19">CSRF</h2>
 
-✅ 2023 supuesto I P19 A. Cross-Site Request Forgery: induce al navegador de una víctima autenticada a realizar una petición no deseada. Las otras expansiones alteran el acrónimo. Prevención: tokens anti-CSRF y controles de origen, entre otros.
+✅ 2023 supuesto I P19 A. Cross-Site Request Forgery (CSRF), falsificación de peticiones entre sitios: una aplicación recibe una acción no deseada mediante el navegador de un usuario autenticado, que puede incluir automáticamente credenciales de sesión (cookies). No implica necesariamente robo de credenciales; aprovecha la confianza de la aplicación en ellas.
 
-[Documentación de referencia](https://owasp.org/www-community/attacks/csrf). Contraste primario independiente pendiente.
+- Diferenciar de XSS: ejecución de script no confiable en un contexto web, capaz también de comprometer defensas CSRF.
+- Prevención: usar protección del framework y validar tokens anti-CSRF adecuados en operaciones que cambian estado; comprobar origen y configurar cookies SameSite como medidas complementarias según arquitectura. Evitar operaciones con efectos mediante GET.
+- B y C alteran Request por Repeat o Reduction; D altera Site por Send. No son expansiones acreditadas del acrónimo.
+
+[OWASP definición](https://community.owasp.org/attacks/csrf) · [guía de prevención](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html). III.8/III.9, IV.12. [Volver a la pregunta 19](doc:TAI.Examen.Y2023.S3#ref-q-6330c41ecf18de389f405389ecedd98fae97040ae5d5d42af3a4ebb5c161bdfa) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-jenkins-2023-si20">Jenkins y pipelines</h2>
 
-✅ 2023 supuesto I P20 A. Jenkins automatiza construcción, pruebas y despliegue mediante pipelines. RabbitMQ es un intermediario de mensajes; Kafka es una plataforma de eventos; Subversion es control de versiones.
+✅ 2023 supuesto I P20 A. Jenkins es herramienta de automatización CI/CD. Un pipeline expresa etapas (build, test, deploy); suele declararse como código en un fichero Jenkinsfile versionado. Jenkins coordina herramientas, p. ej. compilación con Maven o Gradle, pruebas y entrega/despliegue según condiciones. No sustituye a todos los compiladores ni a un sistema de control de versiones. [Jenkins Pipeline](https://www.jenkins.io/doc/pipeline/tour/hello-world/) · [Jenkinsfile](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/).
 
-[Documentación de referencia](https://www.jenkins.io/doc/book/pipeline/). Contraste primario independiente pendiente.
+Distinguir [RabbitMQ](doc:Fuentes.Desarrollo.Herramientas#ref-kb-rabbitmq) y [Kafka](doc:Fuentes.Desarrollo.Herramientas#ref-kb-apache-kafka) (mensajería y eventos) de [Subversion](doc:Fuentes.Desarrollo.Herramientas#ref-subversion) (versionado). III.9. [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-bootstrap-2023-sir4">Bootstrap y herramientas</h2>
 
@@ -96,6 +103,9 @@ B (SonarCode), C (SonarCuality) y D (SonarSrc) no son denominaciones acreditadas
 <h3 id="ref-subversion">Apache Subversion (SVN)</h3>
 
 ⚠ P60 B. Sistema de control de versiones centralizado: repositorio central contiene revisiones; las copias de trabajo se actualizan desde él y los commits se registran normalmente en el servidor. [Proyecto Apache Subversion](https://subversion.apache.org/). [Volver a la pregunta 60](doc:TAI.Examen.Y2023.S1#ref-q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+⚠ 2023 supuesto I P20 D. SVN versiona código; Jenkins puede obtener código desde un repositorio, pero SVN no orquesta por sí solo construcción, pruebas y despliegue. [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h3 id="ref-mercurial">Mercurial (hg)</h3>
 
@@ -197,3 +207,11 @@ B (SonarCode), C (SonarCuality) y D (SonarSrc) no son denominaciones acreditadas
 <h3 id="ref-kb-react">React</h3>
 
 ⚠ P55 C. Biblioteca JavaScript para construir y renderizar interfaces de usuario mediante componentes; no un framework completo según la propia documentación. [React: descripción de UI](https://react.dev/learn/describing-the-ui). [Volver a la pregunta 55](doc:TAI.Examen.Y2023.S1#ref-q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-rabbitmq">RabbitMQ</h2>
+
+⚠ 2023 supuesto I P20 B. Broker de mensajes: un productor publica, el broker intercambia/enruta los mensajes a colas y los consumidores los reciben. Permite desacoplar componentes y procesamiento asíncrono; AMQP es uno de sus protocolos. No es un motor de construcción y despliegue CI/CD. [Tutorial oficial](https://www.rabbitmq.com/tutorials/tutorial-one-python). [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-apache-kafka">Apache Kafka</h2>
+
+⚠ 2023 supuesto I P20 C. Plataforma distribuida de flujos de eventos: productores publican eventos en topics, almacenados durablemente en particiones; consumidores se suscriben y procesan los registros. La retención permite lectura posterior/reprocesamiento, según configuración. RabbitMQ también soporta streams; no reducir la distinción a una oposición absoluta cola frente a flujo. No es una herramienta de CI/CD. [Introducción oficial](https://kafka.apache.org/intro/). [Volver a la pregunta 20](doc:TAI.Examen.Y2023.S3#ref-q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

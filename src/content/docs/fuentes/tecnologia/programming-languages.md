@@ -48,10 +48,19 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 
 [Angular, framework web](doc:Fuentes.Desarrollo.Herramientas#ref-kb-angular).
 
+⚠ 2023 supuesto I P17 A. XML estructura los datos; no es el lenguaje CSS que controla directamente la presentación del botón HTML. [XML 1.0, resumen](https://www.w3.org/TR/xml/). [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S3#ref-q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-css-2023-si17">CSS y marcado</h2>
 
-✅ 2023 supuesto I P17 D. CSS define la presentación de documentos web, incluido el color de botones. XML y SGML son lenguajes de marcado; XSL permite transformar o presentar XML, no es la opción habitual para estilizar un botón HTML. [W3C CSS](https://www.w3.org/Style/CSS/).
+✅ 2023 supuesto I P17 D. Cascading Style Sheets (CSS) describe la presentación del documento web: color, tipografía, disposición y otros estilos. Para un botón HTML:
+
+```css
+button { color: white; background-color: navy; }
+```
+
+`color` fija el color de texto y `background-color` fija el fondo. Distinguir [XML](doc:Fuentes.Programming.Languages#ref-kb-xml) y [SGML](doc:Fuentes.Programming.Languages#ref-kb-sgml) (marcado), y [XSL](doc:Fuentes.Programming.Languages#ref-kb-xsl) (hojas de estilo para XML, no el mecanismo directo ordinario de presentación HTML). [W3C CSS Color 3 §3.1](https://www.w3.org/TR/2018/REC-css-color-3-20180619/) · [CSS2 §14](https://www.w3.org/TR/CSS2/colors.html). III.8. [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S3#ref-q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-php-2023-sir3">PHP: sesión</h2>
 
@@ -64,3 +73,11 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 <h2 id="ref-kb-cobol">COBOL</h2>
 
 ⚠ 2023 supuesto I P5 D. Lenguaje de alto nivel compilado, orientado al procesamiento de datos empresariales y de uso histórico en sistemas centrales. No es PL/SQL; puede acceder a bases de datos mediante interfaces o SQL embebido. [IBM](https://www.ibm.com/es-es/think/topics/cobol). [Volver a la pregunta 5](doc:TAI.Examen.Y2023.S3#ref-q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-sgml">SGML</h2>
+
+⚠ 2023 supuesto I P17 B. Standard Generalized Markup Language (ISO 8879): metalenguaje para definir marcado y tipos de documentos estructurados mediante reglas (DTD). XML es un subconjunto de SGML; HTML 4 era una aplicación de SGML, sin extrapolarlo a todo HTML moderno. [HTML2, relación con SGML](https://www.w3.org/MarkUp/html-spec/html-spec.html) · [XML 1.0](https://www.w3.org/TR/xml/). Contexto histórico del marcado; no es un lenguaje de estilo. [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S3#ref-q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-xsl">XSL · transformación y formato XML</h2>
+
+⚠ 2023 supuesto I P17 C. Extensible Stylesheet Language: familia de estilo XML; [XSL 1.1](https://www.w3.org/TR/2006/REC-xsl11-20061205/) distingue XSLT (transformar documentos XML) y un vocabulario XML de objetos de formato (XSL-FO, presentación/paginación). XSL puede transformar a HTML y generar estilos; CSS es el mecanismo habitual de presentación directa del frontal HTML. No confundir XSL con XSLT únicamente ni negar su carácter de lenguaje de estilo. [Volver a la pregunta 17](doc:TAI.Examen.Y2023.S3#ref-q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
