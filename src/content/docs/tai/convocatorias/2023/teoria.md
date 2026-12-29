@@ -1117,20 +1117,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Los drivers tipo 1 utilizan Java puro para implementar un protocolo de red de proveedores del Sistema Gestor de Base de<br />
 Datos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types). Alterada: el protocolo nativo de red escrito en Java puro corresponde al tipo 4, no tipo 1.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Los drivers tipo 3 utilizan un protocolo de red y middleware para comunicarse con un servidor.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types). Correcta CPS: tipo 3, cliente Java puro y protocolo de red hacia middleware en servidor.
 
 <p><strong>C) Distractor.</strong> Según la tecnología utilizada para conectarse a la base de datos, los drivers JDBC se categorizan en 3 tipos diferentes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types). Alterada: cuatro tipos de controladores, no tres.
 
 <p><strong>D) Distractor.</strong> Los drivers tipo 2 son controladores "puente", que utilizan otra tecnología (por ejemplo ODBC) para comunicarse con la base<br />
 de datos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types). Alterada: puente JDBC–ODBC es tipo 1; tipo 2 usa API/bibliotecas nativas del proveedor. El puente incluido en JDK fue retirado en Java 8.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1142,19 +1142,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Lecturas no repetibles.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-db-nonrepeatable-read). Real: releer los mismos datos devuelve cambios confirmados desde la lectura anterior.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Lecturas hundidas.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste). Respuesta CPS por ser incorrecta: «lecturas hundidas» no es un fenómeno de la taxonomía documentada; no se crea un concepto ficticio.
 
 <p><strong>C) Distractor.</strong> Lecturas sucias.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-db-dirty-read). Real: lectura de datos aún no confirmados por otra transacción.
 
 <p><strong>D) Distractor.</strong> Lecturas fantasma.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Transacciones y ACID](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-db-phantom-read). Real: repetir la misma consulta por condición cambia el conjunto de filas debido a otra transacción confirmada.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1166,23 +1166,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> DROP TABLE</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Real pero no cumple el objetivo: DROP TABLE elimina el objeto tabla, no solo filas; contraste certificado W18-L05.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> DELETE</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL: grupos de sentencias](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Correcta CPS: DELETE elimina filas y conserva la tabla; contraste certificado W18-L05.
 
 <p><strong>C) Distractor.</strong> REMOVE</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Distractor léxico: REMOVE no es la sentencia SQL de eliminación de filas; DELETE es la sintaxis documentada.
 
 <p><strong>D) Distractor.</strong> ERASE</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Parcial o insuficiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste). Distractor léxico: ERASE no es la sentencia SQL de eliminación de filas; DELETE es la sintaxis documentada.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1195,19 +1191,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> OOD</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-oop-design). Término real: Object-Oriented Design, campo general; GRASP es un conjunto de principios dentro de él.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> GRASP</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-grasp). Correcta CPS: General Responsibility Assignment Software Patterns/Principles de Craig Larman.
 
 <p><strong>C) Distractor.</strong> Booch</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-booch). Real: método OO de Grady Booch, antecedente de UML; no designa los patrones GRASP.
 
 <p><strong>D) Distractor.</strong> Fan-In &amp; Fan-Out</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Software.OODesign#ref-kb-fanin-fanout). Reales: medidas de entrada/salida de información/dependencias, no patrones para asignar responsabilidades.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1222,19 +1218,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Alternativa histórica.</strong> Herencia.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-generalization). Real: generalización/herencia es relación es-un, no todo-parte.
 
 <p><strong>B) Alternativa histórica.</strong> Composición.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition). Real: composición es caso particular de agregación con propiedad fuerte; el enunciado no añade tal requisito. No se asigna respuesta oficial.
 
 <p><strong>C) Alternativa histórica.</strong> Asociación.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-association). Real: asociación es un vínculo general; no implica por sí sola relación de propiedad todo-parte.
 
 <p><strong>D) Alternativa histórica.</strong> Agregación.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-aggregation). Real: coincide con la definición de agregación de MÉTRICA v3; CPS anuló la pregunta, no se declara D como respuesta oficial ni motivo de anulación.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

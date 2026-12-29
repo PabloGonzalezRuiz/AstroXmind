@@ -599,6 +599,8 @@
     "Fuentes.METRICA.V3.Tecnicas",
     "Fuentes.Programming.Languages",
     "Fuentes.CPP.Language",
-    "Fuentes.Oracle.JVMS"
+    "Fuentes.Oracle.JVMS",
+    "Fuentes.Oracle.JDBC",
+    "Fuentes.Software.OODesign"
   ]
 }

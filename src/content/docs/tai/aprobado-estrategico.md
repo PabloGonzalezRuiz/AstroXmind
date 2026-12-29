@@ -115,7 +115,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 
 ## Base tecnológica y datos (71)
 
-- [SQL: grupos de sentencias · ✅ 2023 P22 (negativa)](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
+- [SQL: grupos de sentencias · ✅ 2023 P22 (negativa), P43](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste)
 - [MySQL: administración de cuentas](doc:Fuentes.MySQL.Accounts#ref-kb-mysql-accounts-contraste)
 - [Núcleo del sistema operativo](doc:Fuentes.Linux.Kernel#ref-kb-os-kernel)
 - [Niveles RAID · ✅ 2023 P26 (negativa; matiz RAID 10)](doc:Fuentes.Linux.Raid#ref-kb-raid-levels-contraste)
@@ -131,7 +131,7 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [CPU y ALU · ✅ 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-cpu-alu)
 - [Jerarquía de memoria y caché](doc:Fuentes.Computer.Architecture#ref-kb-cpu-cache-contraste)
 - [CSV (RFC 4180)](doc:Fuentes.RFC4180#ref-kb-csv)
-- [Anomalías de concurrencia](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste)
+- [Anomalías de concurrencia · ✅ 2023 P42 (negativa)](doc:Fuentes.Database.Theory#ref-kb-db-anomalies-contraste)
 - [Dijkstra y grafos · ✅ 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-dijkstra)
 - [Sistemas de archivos e interoperabilidad](doc:Fuentes.Microsoft.FileSystems#ref-kb-filesystem-interoperability)
 - [Taxonomía de Flynn](doc:Fuentes.Computer.Architecture#ref-kb-flynn)
@@ -243,6 +243,11 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 
 - [ANSI/SPARC: tres esquemas · 2023 P37 ANULADA, sin peso de respuesta](doc:Fuentes.Database.Theory#ref-kb-ansi-sparc)
 
+- [MÉTRICA v3: herencia · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-generalization)
+- [MÉTRICA v3: asociación · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-association)
+- [MÉTRICA v3: agregación · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-aggregation)
+- [MÉTRICA v3: composición · 2023 P45 ANULADA, contexto sin peso de respuesta](doc:Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -304,3 +309,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [C++: tamaño de array inferido · distractor 2023 P40](doc:Fuentes.CPP.Language#ref-kb-collection-array)
 - [Java: bytecode · distractor ambiguo 2023 P40](doc:Fuentes.Oracle.JVMS#ref-kb-java-bytecode)
 - [Generaciones de lenguajes · distractor 2023 P40](doc:Fuentes.Programming.Languages#ref-kb-language-generations)
+- [JDBC: cuatro tipos de controlador · ✅ 2023 P41](doc:Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types)
+- [OOD: diseño orientado a objetos · distractor 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-oop-design)
+- [GRASP: asignación de responsabilidades · ✅ 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-grasp)
+- [Método Booch · distractor 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-booch)
+- [Fan-in y fan-out · distractor 2023 P44](doc:Fuentes.Software.OODesign#ref-kb-fanin-fanout)

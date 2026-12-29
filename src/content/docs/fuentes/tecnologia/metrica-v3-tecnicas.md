@@ -3,7 +3,7 @@ navigation:
   id: Fuentes.METRICA.V3.Tecnicas
   parent: Fuentes
   order: 45440
-title: "MÉTRICA v3 — Técnicas y prácticas: modelo entidad/relación extendido"
+title: "MÉTRICA v3 — Técnicas y prácticas"
 slug: fuentes/tecnologia/metrica-v3-tecnicas
 ---
 
@@ -28,3 +28,25 @@ Fuente canónica parcial ampliable: [manual oficial de MÉTRICA v3, Técnicas y 
 ⚠ P36 D (definición incompleta). El manual describe el identificador principal como grupo mínimo de atributos que identifica de manera unívoca cada ocurrencia. En el modelo relacional, una superclave garantiza unicidad; una clave candidata es una superclave **mínima por inclusión** (ningún atributo se puede retirar manteniendo unicidad). Puede haber varias y una es elegida como primaria. D omite minimalidad: describe una condición necesaria, no una definición suficiente de clave candidata; no negar que una candidata identifica unívocamente. Véase [Elmasri y Navathe, §5.2.2](https://eecs.csuohio.edu/~sschung/cis430/Fundamentals-of-Database-Systems-Pearson-2015-Ramez-Elmasri-Shamkant-B.-Navathe.pdf).
 
 [Volver a la pregunta 36](doc:TAI.Examen.Y2023.S1#ref-q-a50a93a336d0ea48e8fcb089b0bafb144281bb5259184fbacddc7ae3fec421e7) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+## Diagrama de clases — relaciones
+
+⚠ Pregunta 45 de 2023 ANULADA por CPS; no se atribuye acierto a ninguna letra. El enunciado coincide con la explicación de agregación del manual oficial; composición es un caso particular de agregación. Se conserva el contraste sin inferir causa administrativa de anulación. Son conceptos del programa III.4, no obsoletos: esta pregunta no suma aciertos ni peso de frecuencia puntuable, otras apariciones se contrastarán en sus lotes. [MÉTRICA v3, Técnicas y Prácticas, Diagrama de clases, pp. 13–16](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=14).
+
+<h3 id="ref-kb-oop-generalization">Herencia (generalización/especialización)</h3>
+
+Relación «es un»: subclase deriva atributos/métodos de una superclase. Ejemplo: bicicleta es un vehículo. UML: triángulo hueco hacia el tipo general.
+
+<h3 id="ref-kb-oop-association">Asociación</h3>
+
+Vínculo estructural entre clases; puede especificar roles, multiplicidad y navegabilidad. Ejemplo: alumno se matricula en asignatura. UML: línea continua; no implica por sí sola propiedad de partes.
+
+<h3 id="ref-kb-oop-aggregation">Agregación</h3>
+
+Relación jerárquica todo–parte. La agregación compartida suele representarse con rombo hueco en el extremo del todo; la semántica detallada depende del modelo. Ejemplo: equipo y sus miembros. La definición de MÉTRICA coincide conceptualmente con D, pero la pregunta está anulada.
+
+<h3 id="ref-kb-oop-composition">Composición</h3>
+
+Caso particular de agregación con propiedad más fuerte. UML: rombo relleno en el todo; una parte-objeto pertenece como máximo a un compuesto a la vez y, mientras pertenezca a él, se destruye con él. Puede retirarse previamente si el modelo lo permite; UML no prescribe creación simultánea ni toda la semántica temporal. [OMG UML 2.5.1 §9.5.3](https://www.omg.org/spec/UML/2.5.1/PDF). No confundir con una simple asociación ni afirmar que composición y agregación sean mutuamente excluyentes en la taxonomía de MÉTRICA.
+
+[Volver a la pregunta 45](doc:TAI.Examen.Y2023.S1#ref-q-a1446dd5671443ba0e654c663dc3c2cc05937d8f8c9bb0a4085b0f769c5a9988) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

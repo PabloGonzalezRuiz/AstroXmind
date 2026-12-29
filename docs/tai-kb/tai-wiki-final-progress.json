@@ -2639,14 +2639,400 @@
       ],
       "next": "W18-L09",
       "commit": "c25a0f91e33c1264c2eaa3ec0b1900c475612d68"
+    },
+    {
+      "task": "W18-L09",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "79f5215790c35b5e09fa04376346f089cd29ca4c",
+      "commitMessage": "tai(wiki-final): W18-L09 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/database-theory/transaction-anomaly-types/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/class-diagram-relations/1-original.md",
+        "semantic/sources/metrica-v3-tecnicas/uml-composite-aggregation/1-original.md",
+        "semantic/sources/oracle-jdbc/bridge-removal/1-original.md",
+        "semantic/sources/oracle-jdbc/driver-types/1-original.md",
+        "semantic/sources/oracle-jdbc/java-api/1-original.md",
+        "semantic/sources/postgresql-sql/p43-command-index/1-original.md",
+        "semantic/sources/software-oo-design/henry-flow/1-original.md",
+        "semantic/sources/software-oo-design/larman-acronym/1-original.md",
+        "semantic/sources/software-oo-design/larman-design/1-original.md",
+        "semantic/sources/software-oo-design/larman-grasp/1-original.md",
+        "semantic/sources/software-oo-design/omg-booch/1-original.md",
+        "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "src/content/docs/fuentes/tecnologia/software-oo-design.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 4,
+        "annulledQuestions": 1,
+        "distractors": 12,
+        "annulledAlternatives": 4,
+        "referencesAdded": 9,
+        "activeOrContextReferencesAdded": 5,
+        "historicalOrPendingReferencesAdded": 4,
+        "internalExactAnchorsAdded": 3,
+        "canonicalDocumentsReused": 3,
+        "canonicalDocumentsAdded": 2,
+        "certifiedOriginalsReused": 2
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:41",
+          "Libre-2023-2023Libre1:primera parte:0:42",
+          "Libre-2023-2023Libre1:primera parte:0:43",
+          "Libre-2023-2023Libre1:primera parte:0:44",
+          "Libre-2023-2023Libre1:primera parte:0:45"
+        ],
+        "letters": [
+          "b",
+          "b",
+          "b",
+          "b",
+          "ANULADA"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 41–45; P45 ANULADA"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; 14 relevant keys reused, existing database-theory, PostgreSQL SQL, METRICA v3 techniques reused. W18-L05 certified DELETE/DROP evidence reused; only real gaps. Two missing partial canonical documents added.",
+        "catalogRelevantKeysPresent": [
+          "kb-booch",
+          "kb-db-anomalies",
+          "kb-fanin-fanout",
+          "kb-grasp",
+          "kb-jdbc",
+          "kb-jdbc-driver-types",
+          "kb-oop-aggregation",
+          "kb-oop-association",
+          "kb-oop-composition",
+          "kb-oop-design",
+          "kb-oop-generalization",
+          "kb-sql-command-types",
+          "kb-sql-dml",
+          "kb-sql-transactions"
+        ],
+        "catalogFrequency": {
+          "kb-booch": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-db-anomalies": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-fanin-fanout": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-grasp": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jdbc": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-jdbc-driver-types": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-oop-aggregation": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-oop-association": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-oop-composition": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-oop-design": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-oop-generalization": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 1
+          },
+          "kb-sql-command-types": {
+            "directOrdinary": 8,
+            "directReserve": 1,
+            "alternativeOrdinary": 7,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-dml": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 3,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-transactions": {
+            "directOrdinary": 3,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, II.5, III.3, III.4, III.5. P45 annulled; concepts current, zero attributable correct-answer priority; Java 8 bundled JDBC-ODBC bridge removed, architecture taxonomy remains.",
+        "semanticDestinations": {
+          "kb-jdbc": {
+            "canonicalDestination": "Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types",
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/adfns/application-architecture.html",
+                "scope": "Oracle Database 19c Application Developer’s Guide, Oracle JDBC Drivers, table of the four types; short separated excerpts.",
+                "originalPath": "semantic/sources/oracle-jdbc/driver-types/1-original.md",
+                "sha256": "6ed08e80d7480f73202d077c39384bc31d1f36d62236903be76e4ef1fbe2c9ad"
+              },
+              {
+                "url": "https://docs.oracle.com/javase/7/docs/technotes/guides/jdbc/",
+                "scope": "Oracle Java SE 7 JDBC API introduction; context of driver mediation and Java/native approaches.",
+                "originalPath": "semantic/sources/oracle-jdbc/java-api/1-original.md",
+                "sha256": "35d7a53331c26ba5e1e10272acc595392b0ef487c45b741bf1175d7a600e08ad"
+              },
+              {
+                "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/",
+                "scope": "Oracle Java SE 8 JDBC API release information; removal of bundled bridge, not entire class of third-party driver technologies.",
+                "originalPath": "semantic/sources/oracle-jdbc/bridge-removal/1-original.md",
+                "sha256": "a1f39592aa077c70176d68bcf3d0ef4b99991c5142bde0ba47311fc098f09ec2"
+              }
+            ],
+            "distinction": {
+              "a": "Alterada: el protocolo nativo de red escrito en Java puro corresponde al tipo 4, no tipo 1.",
+              "b": "Correcta CPS: tipo 3, cliente Java puro y protocolo de red hacia middleware en servidor.",
+              "c": "Alterada: cuatro tipos de controladores, no tres.",
+              "d": "Alterada: puente JDBC–ODBC es tipo 1; tipo 2 usa API/bibliotecas nativas del proveedor. El puente incluido en JDK fue retirado en Java 8."
+            },
+            "program2026": "III.5; Type 1 legacy concrete implementation distinguished from architecture; no obsolete technology recommended."
+          },
+          "kb-db-anomalies": {
+            "canonicalDestination": "Fuentes.Database.Theory#ref-kb-db-anomalies-contraste",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Database.Theory#ref-kb-db-nonrepeatable-read",
+              "b": "Fuentes.Database.Theory#ref-kb-db-anomalies-contraste",
+              "c": "Fuentes.Database.Theory#ref-kb-db-dirty-read",
+              "d": "Fuentes.Database.Theory#ref-kb-db-phantom-read"
+            },
+            "sources": [
+              {
+                "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+                "scope": "PostgreSQL 18 §13.2, named phenomena, including fourth serialization anomaly; not exhaustive all possible anomalies.",
+                "originalPath": "semantic/sources/database-theory/transaction-anomaly-types/1-original.md",
+                "sha256": "ce678cf800b598ea86213ba0eddc329eb398863c617af344bd0be21c2b3dd4de"
+              }
+            ],
+            "distinction": {
+              "a": "Real: releer los mismos datos devuelve cambios confirmados desde la lectura anterior.",
+              "b": "Respuesta CPS por ser incorrecta: «lecturas hundidas» no es un fenómeno de la taxonomía documentada; no se crea un concepto ficticio.",
+              "c": "Real: lectura de datos aún no confirmados por otra transacción.",
+              "d": "Real: repetir la misma consulta por condición cambia el conjunto de filas debido a otra transacción confirmada."
+            },
+            "program2026": "II.5, III.3; partial canonical definitions reused, add only evidence, exact anchors, contextual qualification and return. No invented anomaly."
+          },
+          "kb-sql-command-types": {
+            "canonicalDestination": "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste",
+            "sources": [
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-delete.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-delete/1-original.md",
+                "sha256": "ee00e6dab2058b509a8e4655167ff28e5603973a7d450aefaa738452caa40250"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-droptable.html",
+                "scope": "PostgreSQL SQL Commands: encabezado o fragmento exacto; se contrasta la semántica y sintaxis de la página.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-droptable/1-original.md",
+                "sha256": "916a516eeb108a3368a8f81fa220ec919ead13f1e3eca5ebe5d30954251cc73f"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-commands.html",
+                "scope": "PostgreSQL command index; neither REMOVE nor ERASE as standalone SQL row-deletion commands. Reuse W18-L05 original DELETE and DROP TABLE excerpts.",
+                "originalPath": "semantic/sources/postgresql-sql/p43-command-index/1-original.md",
+                "sha256": "e6304dcd0eb06e08bca36ac6f4e8444b82eef19f64f694ebe49fc500ab7aea30"
+              }
+            ],
+            "distinction": {
+              "a": "Real pero no cumple el objetivo: DROP TABLE elimina el objeto tabla, no solo filas; contraste certificado W18-L05.",
+              "b": "Correcta CPS: DELETE elimina filas y conserva la tabla; contraste certificado W18-L05.",
+              "c": "Distractor léxico: REMOVE no es la sentencia SQL de eliminación de filas; DELETE es la sintaxis documentada.",
+              "d": "Distractor léxico: ERASE no es la sentencia SQL de eliminación de filas; DELETE es la sintaxis documentada."
+            },
+            "program2026": "III.3; prior W18-L05 certified DELETE/DROP TABLE evidence and definitions reused unchanged, no re-generation; add incomplete distractor explanation/return only.",
+            "reusedCheckpoint": "W18-L05"
+          },
+          "kb-grasp": {
+            "canonicalDestination": "Fuentes.Software.OODesign#ref-kb-grasp",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Software.OODesign#ref-kb-oop-design",
+              "b": "Fuentes.Software.OODesign#ref-kb-grasp",
+              "c": "Fuentes.Software.OODesign#ref-kb-booch",
+              "d": "Fuentes.Software.OODesign#ref-kb-fanin-fanout"
+            },
+            "sources": [
+              {
+                "url": "https://www.oreilly.com/library/view/applying-uml-and/0130925691/0130925691_ch16lev1sec5.html",
+                "scope": "Craig Larman, Applying UML and Patterns, 2nd ed., §16.4, public author excerpt; exact short fragment.",
+                "originalPath": "semantic/sources/software-oo-design/larman-grasp/1-original.md",
+                "sha256": "97394d4631b3832fbfe9261bbde5edaa8773265e856509d2629ffaf62dee393b"
+              },
+              {
+                "url": "https://www.informit.com/articles/article.aspx?p=360440&seqNum=2",
+                "scope": "Craig Larman, Applying UML and Patterns 3rd ed., public publisher excerpt on assignment of responsibilities, nine GRASP principles; two sample names.",
+                "originalPath": "semantic/sources/software-oo-design/larman-design/1-original.md",
+                "sha256": "1305bc130fd45e264051254c66a2e5dd3d8b13015082e1c191fe2764d05605f2"
+              },
+              {
+                "url": "https://www.oreilly.com/library/view/applying-uml-and/0131489062/apa.html",
+                "scope": "Larman, 3rd ed., inside front cover/Table of contents, author expansion with Patterns or Principles.",
+                "originalPath": "semantic/sources/software-oo-design/larman-acronym/1-original.md",
+                "sha256": "a076d5f1f19f958e0b7c1f9a05fa2e7071d0a1fd07604dda85a8fbd840954bdf"
+              },
+              {
+                "url": "https://www.omg.org/uml/why-uml-is-important.htm",
+                "scope": "OMG, UML history, original standardizing organization; Booch, OMT and OOSE authors.",
+                "originalPath": "semantic/sources/software-oo-design/omg-booch/1-original.md",
+                "sha256": "c4c7de0293607c63ae06e0d95618c420e14f706bbe051cab051bf119736d78af"
+              },
+              {
+                "url": "https://eprints.cs.vt.edu/archive/00000093/01/TR-88-08.pdf#page=9",
+                "scope": "Steve Wake and Sallie Henry, A Model Based on Software Quality Factors which Predicts Maintainability, TR 88-8, Virginia Tech, p.5. Original research coauthored by Henry; typography normalized.",
+                "originalPath": "semantic/sources/software-oo-design/henry-flow/1-original.md",
+                "sha256": "ef6cbe447c2b4d7a258b39dddfb05ee0532bf5b8a807a86eebd412a4678a92cc"
+              }
+            ],
+            "distinction": {
+              "a": "Término real: Object-Oriented Design, campo general; GRASP es un conjunto de principios dentro de él.",
+              "b": "Correcta CPS: General Responsibility Assignment Software Patterns/Principles de Craig Larman.",
+              "c": "Real: método OO de Grady Booch, antecedente de UML; no designa los patrones GRASP.",
+              "d": "Reales: medidas de entrada/salida de información/dependencias, no patrones para asignar responsabilidades."
+            },
+            "program2026": "III.4; source Larman explicit original definition; no claims of authenticated tribunal source, metric variant scoped."
+          },
+          "kb-oop-aggregation": {
+            "canonicalDestination": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-aggregation",
+            "exactOptionDestinations": {
+              "a": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-generalization",
+              "b": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition",
+              "c": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-association",
+              "d": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-aggregation"
+            },
+            "sources": [
+              {
+                "url": "https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=14",
+                "scope": "MÉTRICA v3 Técnicas y Prácticas, p.13, Diagrama de clases, Relaciones, pp.13–16 notations. Brief separated excerpts, explicit exam source.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/class-diagram-relations/1-original.md",
+                "sha256": "b2553b5a5ea8b16179fd590fd5b908c5d58819a8144fec28f26a43e9871f3811"
+              },
+              {
+                "url": "https://www.omg.org/spec/UML/2.5.1/PDF",
+                "scope": "OMG UML 2.5.1 §9.5.3 Property, composition and lifecycle qualifications; specification distinguishes shared aggregation semantics.",
+                "originalPath": "semantic/sources/metrica-v3-tecnicas/uml-composite-aggregation/1-original.md",
+                "sha256": "d48b5290e6a7d5c1182e5a7d1e1ca3c212854fd64e285eae8e2ff47bcebb896d"
+              }
+            ],
+            "distinction": {
+              "a": "Real: generalización/herencia es relación es-un, no todo-parte.",
+              "b": "Real: composición es caso particular de agregación con propiedad fuerte; el enunciado no añade tal requisito. No se asigna respuesta oficial.",
+              "c": "Real: asociación es un vínculo general; no implica por sí sola relación de propiedad todo-parte.",
+              "d": "Real: coincide con la definición de agregación de MÉTRICA v3; CPS anuló la pregunta, no se declara D como respuesta oficial ni motivo de anulación."
+            },
+            "program2026": "III.4 explicit design concepts; no active weight from annulled item; preserve catalogue other frequencies for later contrast. Original METRICA explicitly cited by question. Existing source id, slug, previous text and anchors preserved; title broadened to same source."
+          }
+        },
+        "route": "260 previous targets preserved, 9 new: 5 active/context, 4 annulled-only context no positive weight. 269 total. Q42 precise 3 internal anchors within existing routed destination. Q43 existing anchor and two original sources unchanged; all 20 alternatives linked; literal paragraphs and question UIDs unchanged. Source Q45 states aggregation but official null; no reason for annulment inferred.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "git diff --check OK; navigation:check valid 388 documents; semantic:check OK; 14/14 original excerpt SHA-256 verified (12 new, 2 previously certified); canonical/option destination anchors unique, all 260 prior targets and prior issued IDs preserved, two new IDs, 269 distinct route references; prior checkpoints unchanged; 20 alternatives linked; full build and CI deferred to grouped stage, no human acceptance yet."
+      },
+      "remaining": [
+        "W18-L10 (2023 theory questions 46–50) onward",
+        "W13–17 ongoing per lot; Q45 annulled, reason not documented; bundled JDK bridge historical; no attribution of tribunal source beyond explicit MÉTRICA",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L10"
     }
   ],
   "remaining": [
-    "W18-L09 (2023 theory questions 41–45) onward",
-    "W13–17 ongoing per lot; Q37 annulled, reason not documented; Q40 B technically ambiguous, CPS A preserved; no attribution of tribunal source beyond explicit MÉTRICA",
+    "W18-L10 (2023 theory questions 46–50) onward",
+    "W13–17 ongoing per lot; Q45 annulled, reason not documented; bundled JDK bridge historical; no attribution of tribunal source beyond explicit MÉTRICA",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L09",
+  "next": "W18-L10",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -2678,8 +3064,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L09",
-    "exactScope": "2023 teoría ordinaria, preguntas 41–45 (cinco grupos, veinte alternativas)",
+    "task": "W18-L10",
+    "exactScope": "2023 teoría ordinaria, preguntas 46–50 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

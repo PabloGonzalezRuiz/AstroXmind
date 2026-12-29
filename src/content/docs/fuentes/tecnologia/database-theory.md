@@ -40,10 +40,13 @@ Fuentes: [Referencia 1](https://neo4j.com/docs/cypher-manual/current/introductio
 <h2 id="ref-kb-db-anomalies-contraste">Anomalías de concurrencia y normalización</h2>
 
 No confundir anomalías de modificación del diseño relacional con fenómenos de lectura por concurrencia:
-- Lectura sucia: datos de una transacción aún no confirmada.
-- Lectura no repetible: releer la misma fila produce datos distintos por cambios confirmados de otra transacción.
-- Lectura fantasma: repetir una consulta por criterio devuelve un conjunto de filas diferente.
+- <span id="ref-kb-db-dirty-read"></span>Lectura sucia: datos de una transacción aún no confirmada.
+- <span id="ref-kb-db-nonrepeatable-read"></span>Lectura no repetible: releer la misma fila produce datos distintos por cambios confirmados de otra transacción.
+- <span id="ref-kb-db-phantom-read"></span>Lectura fantasma: repetir una consulta por criterio devuelve un conjunto de filas diferente.
 - “Lecturas hundidas” no es uno de estos fenómenos (alternativa no correcta del examen). Véase [aislamiento](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste).
+
+
+✅ 2023 P42 B (seleccionar la INCORRECTA). El listado de fenómenos de aislamiento de PostgreSQL, basado en el estándar SQL, incluye además anomalía de serialización (resultado de transacciones confirmadas que no equivale a ningún orden de ejecución serial). No incluye «lecturas hundidas». No afirmar que la lista agota todas las anomalías posibles de sistemas de bases de datos. Las tres definiciones anteriores se conservan; el alcance de niveles de aislamiento se estudia en [SQL: aislamiento](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste). [PostgreSQL 18 §13.2](https://www.postgresql.org/docs/18/transaction-iso.html). II.5, III.3. [Volver a la pregunta 42](doc:TAI.Examen.Y2023.S1#ref-q-06e5335c524784682ad974bdd18bf5358931f5104c408e2f0827cf892bd13250) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
 Fuentes: [Referencia 1](https://www.postgresql.org/docs/current/transaction-iso.html).
 
