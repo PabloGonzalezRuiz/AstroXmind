@@ -553,12 +553,35 @@
         "W16–W60; W13-W15 remaining reconciliation"
       ],
       "next": "W16"
+    },
+    {
+      "task": "W16",
+      "status": "partial-review-inventory",
+      "parentCommit": "b8bceae44b74f06c1d586ad31cd516ca7e8efaf6",
+      "commitMessage": "tai(wiki-final): W16 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json"
+      ],
+      "processed": {
+        "questions": 405,
+        "alternatives": 1620,
+        "references": 193
+      },
+      "evidence": {
+        "audit": "original matrix remains single detailed ledger for pre-existing reviews; 45 P partial, 43 F not developed in inspected sources, 12 C inexact, 10 A ambiguity; 1269 U awaiting individual review",
+        "resolvedExample": "ACID definition now linked exactly; legacy isolation anchor preserved; 11 CE references reused",
+        "pending": "P/F not treated as actual absence; check canon within each batch"
+      },
+      "remaining": [
+        "W17–W60; global W13–W16 reconciliation remains partial"
+      ],
+      "next": "W17"
     }
   ],
   "remaining": [
-    "W16–W60; W13-W15 remaining reconciliation"
+    "W17–W60; global W13–W16 reconciliation remains partial"
   ],
-  "next": "W16",
+  "next": "W17",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
