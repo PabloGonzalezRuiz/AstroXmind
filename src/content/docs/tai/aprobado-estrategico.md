@@ -335,3 +335,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Protocolos frente a clientes de correo · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)
 - [ECDSA · ✅ 2023 P69](doc:Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69)
 - [Cofirma y formatos de firma · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)
+- [Equipos OSI · ✅ 2023 P71](doc:Fuentes.ITU.X200#ref-osi-2023-p71)
+- [Fibra POF (ambigüedad B) · ✅ 2023 P72](doc:Fuentes.IEC.POF#ref-pof-2023-p72)
+- [Multicast IPv6 · ✅ 2023 P73](doc:Fuentes.RFC4291#ref-ipv6-2023-p73)
+- [Primitivas OSI · ✅ 2023 P74](doc:Fuentes.ITU.X200#ref-osi-2023-p74)
+- [Organismos de telecomunicaciones · ✅ 2023 P75](doc:Fuentes.ITU#ref-itu-2023-p75)
