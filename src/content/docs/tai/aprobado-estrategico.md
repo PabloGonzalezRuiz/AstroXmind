@@ -390,3 +390,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [ADA · ✅ 2023 supuesto II P18](doc:Fuentes.CCN.Soluciones#ref-ada-2023-sii18)
 - [WAF · ✅ 2023 supuesto II P19](doc:Fuentes.NIST.CSRC.Glossary#ref-waf-2023-sii19)
 - [Tabla de rutas · ✅ 2023 supuesto II P20](doc:Fuentes.Microsoft.Route#ref-route-2023-sii20)
+- [RSoP · ✅ 2023 supuesto II reserva 1](doc:Fuentes.Microsoft.ADDS#ref-gpresult-2023-siir1)
+- [PoE++ · ✅ 2023 supuesto II reserva 3](doc:Fuentes.IEEE8023#ref-poe-2023-siir3)
+- [RMAN · ✅ 2023 supuesto II reserva 4](doc:Fuentes.Oracle.JDBC#ref-rman-2023-siir4)
+- [Último host · ✅ 2023 supuesto II reserva 5](doc:Fuentes.RFC1812#ref-gateway-2023-siir5)
