@@ -25,3 +25,7 @@ A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente O
 <h2 id="ref-jdbc-2023-si11">JDBC y localización de DataSource</h2>
 
 ✅ 2023 supuesto I P11 B. javax.naming proporciona JNDI para localizar recursos; javax.sql proporciona DataSource y otras interfaces JDBC. java.sql contiene las interfaces JDBC básicas. java.database y javax.io no son paquetes estándar Java SE; javax.servlet gestiona aplicaciones servlet, no conexiones JDBC. [Java SE 17 javax.sql](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/javax/sql/package-summary.html).
+
+<h2 id="ref-plsql-2023-si5">Oracle PL/SQL</h2>
+
+✅ 2023 supuesto I P5 B. PL/SQL es la extensión procedimental de SQL de Oracle; permite bloques, variables, control de flujo y sentencias SQL. Los procedimientos y funciones almacenados se compilan en la base de datos. Transact-SQL corresponde principalmente a SQL Server; Fortran y COBOL son lenguajes de propósito general, no la extensión procedimental de Oracle. [Oracle PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html).
