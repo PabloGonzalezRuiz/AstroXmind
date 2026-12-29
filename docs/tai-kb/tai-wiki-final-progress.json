@@ -304,10 +304,37 @@
         "W09–W60; semantic review and actual rendered navigation pending"
       ],
       "next": "W09"
+    },
+    {
+      "task": "W09-fix",
+      "status": "fixed-pending-rebuild",
+      "parentCommit": "f799d079f6c808bb874dd8d855fc593d8deafbc7",
+      "commitMessage": "tai(wiki-final): W09-fix checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "src/content/docs/tai/convocatorias/2023/index.md",
+        "src/content/docs/tai/convocatorias/2024/index.md",
+        "src/content/docs/tai/convocatorias/2026/index.md"
+      ],
+      "processed": {
+        "questions": 405,
+        "occurrences": 675,
+        "alternatives": 2700,
+        "references": 193
+      },
+      "evidence": {
+        "failure": "Astro normalized index slug, navigation expected /index/index.html; corrected the three new slugs only; existing IDs and paths untouched",
+        "navStatic": "365 documents valid; 675 unique UID anchors; 2700 option literals; 2956 doc links; all previous 193 preserved",
+        "buildPreflight": "initial prebuild cert issue resolved with existing CA; no engine change"
+      },
+      "remaining": [
+        "W09 repeat grouped build; W10–W60"
+      ],
+      "next": "W09"
     }
   ],
   "remaining": [
-    "W09–W60; semantic review and actual rendered navigation pending"
+    "W09 repeat grouped build; W10–W60"
   ],
   "next": "W09",
   "remoteCheckpoints": {

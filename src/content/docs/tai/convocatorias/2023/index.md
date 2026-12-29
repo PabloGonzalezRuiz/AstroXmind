@@ -4,7 +4,7 @@ navigation:
   parent: TAI.Convocatorias
   order: 2023
 title: "TAI · Convocatoria del examen 2023"
-slug: tai/convocatorias/2023/index
+slug: tai/convocatorias/2023
 ---
 
 [Todas las convocatorias](doc:TAI.Convocatorias) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

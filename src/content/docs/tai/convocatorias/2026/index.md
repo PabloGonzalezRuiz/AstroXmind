@@ -4,7 +4,7 @@ navigation:
   parent: TAI.Convocatorias
   order: 2026
 title: "TAI · Convocatoria del examen 2026"
-slug: tai/convocatorias/2026/index
+slug: tai/convocatorias/2026
 ---
 
 [Todas las convocatorias](doc:TAI.Convocatorias) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
