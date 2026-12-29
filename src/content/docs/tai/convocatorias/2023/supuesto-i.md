@@ -196,19 +196,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Adaptador (Adapter)</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Singleton</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Chain of responsibility (Cadena de responsabilidad)</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Iterador (Iterator)</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Software.OODesign#ref-pattern-2023-si6) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -220,19 +220,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> 2.5</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> 2.4.1</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> 2.4</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> 3.0</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [UML y diagramas de interacción](doc:Fuentes.OMG.UML#ref-kb-uml-contraste).
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si7) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -244,20 +244,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Describe la estructura del sistema mostrando las clases del sistema, sus atributos y relaciones entre ellas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Describe cómo un sistema de software se divide en componentes y muestra las dependencias entre ellos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Sirve para modelar el hardware utilizado en las implementaciones del sistema, los componentes implementados en el<br />
 hardware y las asociaciones entre componentes en un momento específico.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> Muestra una vista completa o parcial de la estructura de un sistema modelado en un momento específico.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si8) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -269,19 +269,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> .NET MAUI</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> Blazor Hybrid</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> JavaFX</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> WebView</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
