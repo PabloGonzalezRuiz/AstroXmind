@@ -370,3 +370,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [PHP sesión · ✅ 2023 supuesto I reserva 3](doc:Fuentes.Programming.Languages#ref-php-2023-sir3)
 - [Bootstrap · ✅ 2023 supuesto I reserva 4](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4)
 - [JSON.parse · ✅ 2023 supuesto I reserva 5](doc:Fuentes.RFC8259#ref-json-2023-sir5)
+- [Caché DNS · ✅ 2023 supuesto II P1](doc:Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1)
+- [Usuarios locales · ✅ 2023 supuesto II P2](doc:Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2)
+- [Thin provisioning · ✅ 2023 supuesto II P3](doc:Fuentes.Linux.Raid#ref-thin-2023-sii3)
+- [Checkmk · ✅ 2023 supuesto II P4](doc:Fuentes.Checkmk#ref-checkmk-2023-sii4)
+- [Subredes IPv4 · ✅ 2023 supuesto II P5](doc:Fuentes.RFC1812#ref-cidr-2023-sii5)
