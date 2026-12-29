@@ -593,6 +593,8 @@
     "Fuentes.PAE.CTT.ServiciosComunes",
     "Fuentes.Apple.Connectors",
     "Fuentes.T10.SCSI",
-    "Fuentes.Quantum.DLT"
+    "Fuentes.Quantum.DLT",
+    "Fuentes.Apple.MacOSVersions",
+    "Fuentes.Microsoft.WindowsInterop"
   ]
 }

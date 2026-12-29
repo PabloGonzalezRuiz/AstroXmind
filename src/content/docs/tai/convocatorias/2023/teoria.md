@@ -860,19 +860,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> macOS Sierra</p>
 
-⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions). Real: Sierra 10.12 se publicó en 2016, anterior a las otras opciones.
 
 <p><strong>B) Distractor.</strong> macOS Monterey</p>
 
-⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions). Real: Monterey 12 se publicó en 2021, anterior a Ventura.
 
 <p><strong>C) Distractor.</strong> macOS Big Sur</p>
 
-⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions). Real: Big Sur 11 se publicó en 2020, anterior a Monterey y Ventura.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> macOS Ventura</p>
 
-⚠ Registro histórico separado: kb-macos-versions. Vigencia/exclusión pendiente de contraste.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions). Correcta entre las opciones: Ventura 13 se publicó el 24/10/2022, posterior a las otras tres; no equivale a la versión vigente más reciente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -884,21 +884,21 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> En Windows de 64 bits, un proceso de 64 bits no puede cargar una biblioteca de vínculos dinámicos (DLL) de 32 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll). Verdadera en el sentido de cargar para ejecución: una DLL de 32 bits no se puede ejecutar dentro de un proceso de 64 bits; cargar recursos como datos es distinto.
 
 <p><strong>B) Distractor.</strong> En Windows de 64 bits, un proceso de 32 bits no puede cargar un archivo DLL de 64 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll). Verdadera en el sentido de cargar para ejecución: un proceso de 32 bits no puede cargar para ejecutar una DLL de 64 bits.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo<br />
 equipo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc). Respuesta CPS por ser NO correcta: RPC entre procesos de 32/64 bits también se admite entre equipos distintos; la palabra «solo» altera la regla.
 
 <p><strong>D) Distractor.</strong> En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits tanto en el<br />
 mismo equipo como entre equipos distintos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc). Verdadera: Windows admite RPC entre procesos de 32/64 bits en el mismo equipo y entre equipos distintos.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -934,21 +934,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Debe permitir construir objetos complejos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-object-db-complex). Requisito real: los objetos complejos se construyen mediante otros objetos y constructores como conjunto, lista o tupla.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> El conjunto de tipos de datos debe ser fijo, consiguiendo así mayor eficiencia en las búsquedas.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SGBD orientados a objetos](doc:Fuentes.Database.Theory#ref-kb-object-db-types-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-object-db-extensibility). Respuesta CPS por ser NO obligatoria: la extensibilidad permite nuevos tipos definidos por el usuario, no conjunto fijo; no exige extensibilidad de todos los constructores.
 
 <p><strong>C) Distractor.</strong> Todos los objetos deben tener un identificador que sea independiente de los valores de sus atributos.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Identidad de objetos (OID)](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste). Requisito real: identidad independiente del valor/atributos.
 
 <p><strong>D) Distractor.</strong> El esquema de una BDOO incluye únicamente un conjunto de clases (o de tipos).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: Ambigüedad, matiz de respuesta oficial o fuente pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Database.Theory#ref-kb-object-db-schema). Formulación didáctica dependiente del modelo; el manifiesto exige tipos o clases, no que todo esquema conste únicamente de un conjunto desnudo. Una jerarquía de clases incluye relaciones, atributos, restricciones y métodos; CPS B.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -961,25 +959,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 <p><strong>A) Distractor.</strong> Es un conjunto de tecnologías destinadas a la copia y distribución de datos y objetos de base de datos desde una base de<br />
 datos a otra, para luego sincronizar ambas bases de datos y mantener su coherencia.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-replication). Concepto real, atribución cambiada: describe SQL Server Replication, copia, distribución y sincronización.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml).
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml). Correcta: Machine Learning Services ejecuta scripts Python y R con datos relacionales en SQL Server; requiere instalación/configuración adecuada.
 
 <p><strong>C) Distractor.</strong> Es un producto de calidad de datos basado en conocimiento.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-dqs). Concepto real, atribución cambiada: describe Data Quality Services; fue retirado en SQL Server 2025 y se mantiene como contexto histórico de versiones anteriores.
 
 <p><strong>D) Distractor.</strong> Es el servicio principal para almacenar, procesar y proteger los datos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
-
-⚠ Revisión previa: No desarrollado en destinos examinados; no prueba de ausencia universal.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-engine). Concepto real, atribución cambiada: describe SQL Database Engine, servicio fundamental de almacenamiento, procesamiento y protección.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

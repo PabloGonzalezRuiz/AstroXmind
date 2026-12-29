@@ -1963,14 +1963,316 @@
       ],
       "next": "W18-L07",
       "commit": "d54bd04a487e556c487c2c5eba831e8f430a8e91"
+    },
+    {
+      "task": "W18-L07",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build",
+      "parentCommit": "a2e4aa441bbce6875f5339359a6fc4bfa0a2f7aa",
+      "commitMessage": "tai(wiki-final): W18-L07 checkpoint [skip ci]",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/apple-macos-versions/big-sur-release/1-original.md",
+        "semantic/sources/apple-macos-versions/monterey-release/1-original.md",
+        "semantic/sources/apple-macos-versions/sierra-release/1-original.md",
+        "semantic/sources/apple-macos-versions/ventura-release/1-original.md",
+        "semantic/sources/apple-macos-versions/version-list/1-original.md",
+        "semantic/sources/database-theory/oodb-complex/1-original.md",
+        "semantic/sources/database-theory/oodb-extensibility/1-original.md",
+        "semantic/sources/database-theory/oodb-identity/1-original.md",
+        "semantic/sources/database-theory/oodb-schema/1-original.md",
+        "semantic/sources/database-theory/oodb-types-classes/1-original.md",
+        "semantic/sources/microsoft-sql-ml/database-engine/1-original.md",
+        "semantic/sources/microsoft-sql-ml/dqs/1-original.md",
+        "semantic/sources/microsoft-sql-ml/dqs-removal/1-original.md",
+        "semantic/sources/microsoft-sql-ml/ml-definition/1-original.md",
+        "semantic/sources/microsoft-sql-ml/replication/1-original.md",
+        "semantic/sources/microsoft-windows-interop/process-interoperability/1-original.md",
+        "semantic/sources/microsoft-windows-interop/wow64-dll/1-original.md",
+        "semantic/sources/postgresql-sql/acid-acronym/1-original.md",
+        "semantic/sources/postgresql-sql/acid-sqlengine/1-original.md",
+        "src/content/docs/fuentes/tecnologia/apple-macos-versions.mdx",
+        "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md",
+        "src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx",
+        "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 7,
+        "activeOrContextReferencesAdded": 5,
+        "historicalOrPendingReferencesAdded": 2,
+        "internalExactAnchorsAdded": 2,
+        "canonicalDocumentsReused": 3,
+        "canonicalDocumentsAdded": 2,
+        "alternativesReusedWithoutRewrite": 4
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:31",
+          "Libre-2023-2023Libre1:primera parte:0:32",
+          "Libre-2023-2023Libre1:primera parte:0:33",
+          "Libre-2023-2023Libre1:primera parte:0:34",
+          "Libre-2023-2023Libre1:primera parte:0:35"
+        ],
+        "letters": [
+          "d",
+          "c",
+          "a",
+          "b",
+          "b"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext primera parte 31–35"
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; all 14 relevant keys reused. Three existing canonical documents reused: PostgreSQL SQL, database theory, SQL Server ML. Only Apple macOS historical versions and Windows interoperability new canonical documents.",
+        "catalogRelevantKeysPresent": [
+          "kb-macos-versions",
+          "kb-object-db-complex",
+          "kb-object-db-extensibility",
+          "kb-object-db-schema",
+          "kb-object-db-types",
+          "kb-object-identity",
+          "kb-rpc",
+          "kb-sql-replication",
+          "kb-sql-server-dqs",
+          "kb-sql-server-engine",
+          "kb-sql-server-ml",
+          "kb-sql-transactions",
+          "kb-windows-dll",
+          "kb-windows-rpc"
+        ],
+        "program": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839 anexo V apartado 3, II.4, II.5, II.6, III.3, III.6, IV.2. macOS version comparison historical only; DQS obsolete for SQL Server 2025 but documented for older releases; no historical active weight.",
+        "semanticDestinations": {
+          "kb-macos-versions": {
+            "canonicalDestination": "Fuentes.Apple.MacOSVersions#ref-kb-macos-versions",
+            "sources": [
+              {
+                "url": "https://support.apple.com/es-es/109033",
+                "scope": "Apple Support, extracto de nombres y versiones mayores, espacios normalizados; no se transcribe ni requiere la lista vigente completa.",
+                "originalPath": "semantic/sources/apple-macos-versions/version-list/1-original.md",
+                "sha256": "d83c150167fc17540c9157ee7c2be468b9c77a1b252cdc0e383b00472a028104"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2016/09/macos-sierra-now-available-as-a-free-update/",
+                "scope": "Comunicado de disponibilidad de Apple, fecha y titular.",
+                "originalPath": "semantic/sources/apple-macos-versions/sierra-release/1-original.md",
+                "sha256": "fb036b55b9502630d2dd00dba5938ce68c860004651a01930fedf235920387ef"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2020/11/macos-big-sur-is-here/",
+                "scope": "Comunicado de disponibilidad de Apple, fecha y titular.",
+                "originalPath": "semantic/sources/apple-macos-versions/big-sur-release/1-original.md",
+                "sha256": "3fcaa629881ede1db34b41618de0896576dd2bc4aa651b122a0c3e6fdc104f56"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2021/10/macos-monterey-is-now-available/",
+                "scope": "Comunicado de disponibilidad de Apple, fecha y titular.",
+                "originalPath": "semantic/sources/apple-macos-versions/monterey-release/1-original.md",
+                "sha256": "65fc3858d7d863dac02d130398cece4b6cc3264a6635766cbe4019ee56382cf3"
+              },
+              {
+                "url": "https://www.apple.com/newsroom/2022/10/macos-ventura-is-now-available/",
+                "scope": "Comunicado de disponibilidad de Apple, fecha y titular.",
+                "originalPath": "semantic/sources/apple-macos-versions/ventura-release/1-original.md",
+                "sha256": "f0e334319d53267282751e888f1ad7d689a327726ca61e461cc5d855630fda01"
+              }
+            ],
+            "distinction": {
+              "a": "Real: Sierra 10.12 se publicó en 2016, anterior a las otras opciones.",
+              "b": "Real: Monterey 12 se publicó en 2021, anterior a Ventura.",
+              "c": "Real: Big Sur 11 se publicó en 2020, anterior a Monterey y Ventura.",
+              "d": "Correcta entre las opciones: Ventura 13 se publicó el 24/10/2022, posterior a las otras tres; no equivale a la versión vigente más reciente."
+            },
+            "program2026": "II.4 family historical, version-dependent, explicit exclusion from active route preserved; historical access restored only; no latest-current version inferred.",
+            "catalogHistoricalFrequency": {
+              "directOrdinary": 1,
+              "directReserve": 0,
+              "alternativeOrdinary": 1,
+              "alternativeReserve": 0,
+              "relatedOrdinary": 0,
+              "relatedReserve": 0,
+              "annulled": 0
+            }
+          },
+          "kb-windows-rpc": {
+            "canonicalDestination": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll",
+              "b": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll",
+              "c": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc",
+              "d": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/windows/win32/winprog64/process-interoperability",
+                "scope": "Microsoft Win32 Process Interoperability, published update 23/08/2019; explicit RPC local and remote. Spanish counterpart https://learn.microsoft.com/es-es/windows/win32/winprog64/process-interoperability nearly literal match with item, not authenticated tribunal provenance.",
+                "originalPath": "semantic/sources/microsoft-windows-interop/process-interoperability/1-original.md",
+                "sha256": "2c6522da00f419b810ff82a4a7dec18df9a3c69224c265ba88b9e104474dd918"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-gb/windows/win32/winprog64/running-32-bit-applications",
+                "scope": "Microsoft Win32 Running 32-bit Applications; restriction for execution, not DLLs loaded as data/image resources.",
+                "originalPath": "semantic/sources/microsoft-windows-interop/wow64-dll/1-original.md",
+                "sha256": "3dde21ae5ccb7411f29ca4f49dbae23897529d4931df008e7fc7d58743f0bec8"
+              }
+            ],
+            "distinction": {
+              "a": "Verdadera en el sentido de cargar para ejecución: una DLL de 32 bits no se puede ejecutar dentro de un proceso de 64 bits; cargar recursos como datos es distinto.",
+              "b": "Verdadera en el sentido de cargar para ejecución: un proceso de 32 bits no puede cargar para ejecutar una DLL de 64 bits.",
+              "c": "Respuesta CPS por ser NO correcta: RPC entre procesos de 32/64 bits también se admite entre equipos distintos; la palabra «solo» altera la regla.",
+              "d": "Verdadera: Windows admite RPC entre procesos de 32/64 bits en el mismo equipo y entre equipos distintos."
+            },
+            "program2026": "II.4 & III.6; Microsoft official rule and execution qualifier; no assertion of source actually used by tribunal."
+          },
+          "kb-sql-transactions": {
+            "canonicalDestination": "Fuentes.PostgreSQL.SQL#ref-kb-sql-acid",
+            "sources": [
+              {
+                "url": "https://dev.mysql.com/doc/refman/8.4/en/mysql-acid.html",
+                "scope": "MySQL 8.4 Reference Manual §17.2, literal list (I double colon original).",
+                "originalPath": "semantic/sources/postgresql-sql/acid-acronym/1-original.md",
+                "sha256": "24e12728c66f2cdc76f5e74300a94d03e52c413d06eab9d5482a2683b0b80bc5"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/database-engine/sql-database-engine?view=sql-server-ver17",
+                "scope": "Microsoft SQL Database Engine, Database fundamentals: ACID compliance. Cross-check four definitions; not an assertion that all isolation levels are serializable.",
+                "originalPath": "semantic/sources/postgresql-sql/acid-sqlengine/1-original.md",
+                "sha256": "9c43001e2010b494b887c245854d182082b1c0826c5df8d6f083321d58f72615"
+              }
+            ],
+            "distinction": {
+              "a": "ACID correcto.",
+              "b": "Expansión alterada; no confundir coherencia contextual con toda la expansión B.",
+              "c": "Expansión falsa, disponibilidad e intensidad no sustituyen A/I.",
+              "d": "Durabilidad, no disponibilidad."
+            },
+            "program2026": "III.3; W14 four question links and text block retained exactly; add study definitions, original evidence and direct return only, no duplicate anchor or regenerated certified material.",
+            "questionBlockSHA256": "7571c24dda248d236a30d13e58a6f273bcbb20e0566ab5d432d0411253c1ebe9"
+          },
+          "kb-object-db-types": {
+            "canonicalDestination": "Fuentes.Database.Theory#ref-kb-object-db-types-contraste",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Database.Theory#ref-kb-object-db-complex",
+              "b": "Fuentes.Database.Theory#ref-kb-object-db-extensibility",
+              "c": "Fuentes.Database.Theory#ref-kb-object-identity-contraste",
+              "d": "Fuentes.Database.Theory#ref-kb-object-db-schema"
+            },
+            "sources": [
+              {
+                "url": "https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/node3.html",
+                "scope": "Atkinson et al., Complex objects.",
+                "originalPath": "semantic/sources/database-theory/oodb-complex/1-original.md",
+                "sha256": "7fd61a023e6b4d91b455b163bce3b8fe5ce59f7fbe6a09a81d125c017ad0f773"
+              },
+              {
+                "url": "https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/node4.html",
+                "scope": "Atkinson et al., Object identity, independent of value.",
+                "originalPath": "semantic/sources/database-theory/oodb-identity/1-original.md",
+                "sha256": "9fa3afcb89a785a8a1ebed2149a950411f4dff511851e2551bd89204675c79d6"
+              },
+              {
+                "url": "https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/node10.html",
+                "scope": "Atkinson et al., Extensibility; user-defined types same status; not necessarily extensible constructors.",
+                "originalPath": "semantic/sources/database-theory/oodb-extensibility/1-original.md",
+                "sha256": "89ca2f6218011c5eba07631a93c7bd9954f44b376a1da4ec2690722015e03489"
+              },
+              {
+                "url": "https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/node6.html",
+                "scope": "Atkinson et al., Types and Classes. Manifesto no requirement that only classes occur in every implementation of schema.",
+                "originalPath": "semantic/sources/database-theory/oodb-types-classes/1-original.md",
+                "sha256": "e1840f02afebcc959896d9d92c071945ce10fd1447a6504f4da7efb3451aa767"
+              },
+              {
+                "url": "https://ir.cwi.nl/pub/177/0177D.pdf#page=2",
+                "scope": "Thieme & Siebes, Guiding Schema Integration by Behavioural Information, Information Systems 20(4), 1995, p.306 §2; model subset explicit, class constraints/attributes/methods.",
+                "originalPath": "semantic/sources/database-theory/oodb-schema/1-original.md",
+                "sha256": "52e274abfc885750f950968d41bf47ff7328ca13122e872a806fbb522235c2ca"
+              }
+            ],
+            "distinction": {
+              "a": "Requisito real: los objetos complejos se construyen mediante otros objetos y constructores como conjunto, lista o tupla.",
+              "b": "Respuesta CPS por ser NO obligatoria: la extensibilidad permite nuevos tipos definidos por el usuario, no conjunto fijo; no exige extensibilidad de todos los constructores.",
+              "c": "Requisito real: identidad independiente del valor/atributos.",
+              "d": "Formulación didáctica dependiente del modelo; el manifiesto exige tipos o clases, no que todo esquema conste únicamente de un conjunto desnudo. Una jerarquía de clases incluye relaciones, atributos, restricciones y métodos; CPS B."
+            },
+            "program2026": "II.5; D scope of schema model not universal; consulted original manifesto sections and CWI original paper; no exact tribunal source found, B confirmed CPS."
+          },
+          "kb-sql-server-ml": {
+            "canonicalDestination": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Microsoft.SQLML#ref-kb-sql-replication",
+              "b": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml",
+              "c": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-dqs",
+              "d": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-engine"
+            },
+            "sources": [
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/machine-learning/sql-server-machine-learning-services",
+                "scope": "Microsoft SQL Server Machine Learning Services; in-database, sp_execute_external_script; versions/configuration.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/ml-definition/1-original.md",
+                "sha256": "ca409a3461a960469f4d21327b50d835465e57a503c53aed46a3c3e278aecbf6"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/relational-databases/replication/sql-server-replication?view=sql-server-ver17",
+                "scope": "Microsoft SQL Server Replication, distribution/synchronization; source closely matches A.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/replication/1-original.md",
+                "sha256": "06293bbe7b58276a448562e26b6893582734887539c87341c9e349f616deba24"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/data-quality-services/data-quality-services?view=sql-server-ver16",
+                "scope": "Microsoft Data Quality Services; source closely matches C.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/dqs/1-original.md",
+                "sha256": "73a30e57e835759e68aa810c95f0fff15a3091e6b6156bc22b110dfd539be0c0"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-gb/sql/database-engine/discontinued-database-engine-functionality-in-sql-server?view=sql-server-ver17",
+                "scope": "Microsoft discontinued engine functionality; support remains in 2022 and earlier versions as documented.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/dqs-removal/1-original.md",
+                "sha256": "bae241e29c4ac5914718028386872a77d8f23d21a5504d2de0da5c8263f40d7a"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/database-engine/sql-database-engine?view=sql-server-ver17",
+                "scope": "Microsoft SQL Database Engine; source closely matches D.",
+                "originalPath": "semantic/sources/microsoft-sql-ml/database-engine/1-original.md",
+                "sha256": "4faa16471fa985b4e7ac665a8352724417e0ab248f68e66386b0e14a1ea48b32"
+              }
+            ],
+            "distinction": {
+              "a": "Concepto real, atribución cambiada: describe SQL Server Replication, copia, distribución y sincronización.",
+              "b": "Correcta: Machine Learning Services ejecuta scripts Python y R con datos relacionales en SQL Server; requiere instalación/configuración adecuada.",
+              "c": "Concepto real, atribución cambiada: describe Data Quality Services; fue retirado en SQL Server 2025 y se mantiene como contexto histórico de versiones anteriores.",
+              "d": "Concepto real, atribución cambiada: describe SQL Database Engine, servicio fundamental de almacenamiento, procesamiento y protección."
+            },
+            "program2026": "II.5, II.6, III.3, IV.2. DQS removed from SQL Server 2025 explicitly verified; historical/version-specific only, no weight for current version. Document similarity recorded without attribution to tribunal."
+          }
+        },
+        "route": "5 active/context additions and 2 historical additions; 240 prior refs preserved, 247 total. Two extra internal OODB complex/extensibility anchors within existing routed unit. 20 source contrasts (16 new option links, four W14 links preserved byte-for-byte, source contrast and definitions completed), literal HTML and UID unchanged. OODB schema D qualified; direct documentation similarities recorded without claiming actual tribunal sources.",
+        "execution": "Codex Goals unavailable; CLI login ChatGPT but fails read-only filesystem before events; completed manually, no paid API. No quota exhaustion verified.",
+        "verification": "Focused preservation checks passed: 240 prior route destinations preserved, 7 distinct additions (247 total), 19 new source fragment SHA-256 verified, question/alternative literal HTML and UID unchanged, W14 Q33 block byte-identical, all 593 issued navigation IDs preserved (595 issued), each exact option/primary destination source ID appears once; git diff --check OK. npm run navigation:check valid 382 docs; npm run semantic:check OK. Grouped build/CI, rendered global navigation and human acceptance pending; [skip ci] only for this batch."
+      },
+      "remaining": [
+        "W18-L08 (2023 theory questions 36–40) onward",
+        "W13–17 ongoing per lot; macOS chronology and DQS version-specific historic exclusion; Q34 D schema model limitation preserved; tribunal source match not attribution",
+        "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
+      ],
+      "next": "W18-L08"
     }
   ],
   "remaining": [
-    "W18-L07 (2023 theory questions 31–35) onward",
-    "W13–17 ongoing per lot; DLT and prior historic weights pending W43; USB B and RAID10 implementation nuance preserved, ISO abstract-only source scope explicit",
+    "W18-L08 (2023 theory questions 36–40) onward",
+    "W13–17 ongoing per lot; macOS chronology and DQS version-specific historic exclusion; Q34 D schema model limitation preserved; tribunal source match not attribution",
     "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
   ],
-  "next": "W18-L07",
+  "next": "W18-L08",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -2000,8 +2302,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W18-L07",
-    "exactScope": "2023 teoría ordinaria, preguntas 31–35 (cinco grupos, veinte alternativas)",
+    "task": "W18-L08",
+    "exactScope": "2023 teoría ordinaria, preguntas 36–40 (cinco grupos, veinte alternativas)",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

@@ -19,6 +19,17 @@ DDL define estructuras (CREATE, ALTER, DROP); DML modifica datos (INSERT, UPDATE
 
 ACID: atomicidad, consistencia, aislamiento y durabilidad. BEGIN inicia, COMMIT confirma, ROLLBACK revierte; SAVEPOINT permite reversión parcial.
 
+✅ Convocatoria 2023 · teoría ordinaria · pregunta 33 A. Se conserva la definición y el ancla ya corregidos en W14. [MySQL InnoDB y ACID](https://dev.mysql.com/doc/refman/8.4/en/mysql-acid.html) · [Microsoft, propiedades ACID](https://learn.microsoft.com/en-us/sql/database-engine/sql-database-engine?view=sql-server-ver17) · [PostgreSQL: transacciones](https://www.postgresql.org/docs/18/tutorial-transactions.html).
+
+| Propiedad | Significado |
+| --- | --- |
+| A · Atomicidad | Todas las operaciones de la transacción se realizan como unidad o se revierten. |
+| C · Consistencia | La transacción preserva las reglas e invariantes aplicables a los datos. |
+| I · Aislamiento | Controla la interferencia y visibilidad entre transacciones concurrentes, según nivel de aislamiento. |
+| D · Durabilidad | Los efectos confirmados se conservan frente a fallos, conforme a las garantías del sistema. |
+
+Disponibilidad, intensidad, distribución e integridad no son sustitutos de las letras ACID; coherencia puede ser traducción contextual de *consistency*, pero las expansiones B/C completas son incorrectas. III.3. [Volver a la pregunta 33](doc:TAI.Examen.Y2023.S1#ref-q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 ## Triggers
 
 Acciones automáticas asociadas a eventos; BEFORE, AFTER e INSTEAD OF según motor y objeto; ejecución por fila o sentencia según soporte.

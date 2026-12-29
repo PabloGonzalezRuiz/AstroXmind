@@ -141,15 +141,15 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 - [IPP: impresión en red](doc:Fuentes.RFC8011#ref-kb-ipp)
 - [JSON: tipos y sintaxis](doc:Fuentes.RFC8259#ref-kb-json-types)
 - [Dimensión outrigger (Kimball)](doc:Fuentes.Kimball.DimensionalModeling#ref-kb-kimball-outrigger)
-- [SGBD orientados a objetos](doc:Fuentes.Database.Theory#ref-kb-object-db-types-contraste)
-- [Identidad de objetos (OID)](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste)
+- [SGBD orientados a objetos · ✅ 2023 P34 (negativa)](doc:Fuentes.Database.Theory#ref-kb-object-db-types-contraste)
+- [Identidad de objetos (OID) · distractor 2023 P34](doc:Fuentes.Database.Theory#ref-kb-object-identity-contraste)
 - [OQL](doc:Fuentes.Database.Theory#ref-kb-oql)
 - [Procesos e hilos](doc:Fuentes.Linux.Kernel#ref-kb-os-threads)
 - [Familias PDF · ✅ 2023 P30 (negativa)](doc:Fuentes.PDFA.Standards#ref-kb-pdf-standards)
 - [Colas FIFO](doc:Fuentes.NIST.DADS#ref-kb-queue-contraste)
 - [Árbol rojinegro](doc:Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste)
 - [SATA · ✅ 2023 P27](doc:Fuentes.SATAIO#ref-kb-sata)
-- [SQL Server Machine Learning Services](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml)
+- [SQL Server Machine Learning Services · ✅ 2023 P35](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml)
 - [Bus del sistema · distractor 2023 P24](doc:Fuentes.Computer.Architecture#ref-kb-system-bus)
 - [Árbol 2-3-4](doc:Fuentes.NIST.DADS#ref-kb-tree-234-contraste)
 - [UNIX/Linux: init, UID y GID](doc:Fuentes.Linux.Kernel#ref-kb-unix-init)
@@ -238,6 +238,9 @@ Se conserva para responder los exámenes de su fecha; no añade peso al recorrid
 
 - [Quantum DLT · distractor 2023 P27 · histórico, peso pendiente](doc:Fuentes.Quantum.DLT#ref-kb-dlt)
 
+- [macOS: cronología Sierra a Ventura · ✅ 2023 P31 · histórico, no priorizar](doc:Fuentes.Apple.MacOSVersions#ref-kb-macos-versions)
+- [SQL Server: DQS · distractor 2023 P35 · retirado en 2025, histórico](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-dqs)
+
 ## Ampliación histórica contrastada
 
 Recuperaciones sin duplicar la fuente canónica. La señal indica la relación histórica, no una aprobación humana global.
@@ -282,3 +285,8 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Kruskal · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-kruskal)
 - [Prim · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-prim)
 - [Floyd–Warshall · distractor 2023 P29](doc:Fuentes.NIST.DADS#ref-kb-floyd-warshall)
+- [Windows: DLL y arquitectura del proceso · distractores 2023 P32](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll)
+- [Windows: RPC entre procesos 32/64 bits · ✅ 2023 P32 (negativa)](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc)
+- [BDOO: esquema de clases y tipos · distractor 2023 P34 (matiz)](doc:Fuentes.Database.Theory#ref-kb-object-db-schema)
+- [SQL Server: replicación · distractor 2023 P35](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-replication)
+- [SQL Server: motor de base de datos · distractor 2023 P35](doc:Fuentes.Microsoft.SQLML#ref-kb-sql-server-engine)
