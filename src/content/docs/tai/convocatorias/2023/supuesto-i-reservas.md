@@ -82,19 +82,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> Domain</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> SameSite</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> Secure</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> HttpOnly</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC9110#ref-cookie-2023-sir2) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -106,19 +106,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> $_SESSION</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> $SESSION</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> $_GLOBAL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> $GLOBAL</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Programming.Languages#ref-php-2023-sir3) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -131,19 +131,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> NumPy</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> ActiveMQ</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Bootstrap</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> TensorFlow</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -155,19 +155,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JSON.parse()</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
 
 <p><strong>B) Distractor.</strong> JSON.stringify()</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
 
 <p><strong>C) Distractor.</strong> let obj = JSON</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
 
 <p><strong>D) Distractor.</strong> let obj = New JSON</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Contraste de la alternativa](doc:Fuentes.RFC8259#ref-json-2023-sir5) — candidato; certificación pendiente.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
