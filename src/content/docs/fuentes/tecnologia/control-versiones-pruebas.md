@@ -61,3 +61,7 @@ slug: fuentes/tecnologia/control-versiones-pruebas
 ✅ 2023 supuesto I P20 A. Jenkins automatiza construcción, pruebas y despliegue mediante pipelines. RabbitMQ es un intermediario de mensajes; Kafka es una plataforma de eventos; Subversion es control de versiones.
 
 [Documentación de referencia](https://www.jenkins.io/doc/book/pipeline/). Contraste primario independiente pendiente.
+
+<h2 id="ref-bootstrap-2023-sir4">Bootstrap y herramientas</h2>
+
+✅ 2023 supuesto I reserva 4 C. Bootstrap ofrece estilos CSS y componentes interactivos JavaScript para interfaces web. NumPy es cálculo numérico Python; ActiveMQ es mensajería; TensorFlow es aprendizaje automático. [Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/).
