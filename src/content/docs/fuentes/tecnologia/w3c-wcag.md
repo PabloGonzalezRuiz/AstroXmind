@@ -27,3 +27,7 @@ slug: fuentes/tecnologia/w3c-wcag
 Las WCAG se organizan por Perceptible, Operable, Comprensible y Robusto. Los niveles A, AA y AAA son acumulativos; no alcanzar AA no significa automáticamente que no se cumpla ningún criterio de A. WCAG 2.0 (2008), 2.1 (2018) y 2.2 (2023) son recomendaciones W3C; 2.2 es la última de la serie 2 y no elimina jurídicamente la exigencia de una versión anterior. WCAG 3 continúa como borrador. La exigibilidad concreta depende de la norma y su versión, no solamente de cuál recomendación es más reciente.
 
 Fuentes: [Referencia 1](https://www.w3.org/WAI/standards-guidelines/wcag/).
+
+<h2 id="ref-rd1112-2023-si10">Accesibilidad del sector público: normativa española</h2>
+
+✅ 2023 supuesto I P10 D. Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público. No es una orden ministerial, ley ordinaria ni ley orgánica. [Texto consolidado BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699).
