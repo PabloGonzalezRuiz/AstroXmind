@@ -33,3 +33,11 @@ Fuentes: [Referencia 1](https://www.omg.org/spec/UML/) · [Referencia 2](https:/
 <h2 id="ref-uml-2023-si1">Supuesto I 2023: contraste</h2>
 
 2023 supuesto I P1 C según CPS. Cada solicitud corresponde a un trámite; cada trámite admite cero o muchas solicitudes. En UML la multiplicidad se coloca en el extremo de la clase cuyo número de instancias se limita. 1:1 restringe indebidamente; invertir extremos cambia el significado; exigir una solicitud mínima o admitir varios trámites por solicitud contradice el enunciado. Verificar orientación de los recuadros con figura original. [UML](https://www.omg.org/spec/UML/).
+
+<h2 id="ref-uml-2023-si7">Versiones UML</h2>
+
+✅ 2023 supuesto I P7 A (2.5, mejor alternativa ofrecida). La revisión formal 2.5.1 se adoptó en diciembre de 2017; 2.4 y 2.4.1 son anteriores y 3.0 no figura como versión formal. [OMG](https://www.omg.org/spec/UML/).
+
+<h2 id="ref-uml-2023-si8">Diagramas estructurales</h2>
+
+✅ 2023 supuesto I P8 B. Componentes: módulos y dependencias; clases: clases, atributos y relaciones; despliegue: nodos y artefactos desplegados; objetos: instancias y enlaces en un momento dado. [UML 2.5.1](https://www.omg.org/spec/UML/2.5.1).
