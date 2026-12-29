@@ -366,3 +366,7 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [Redes SOHO · ✅ 2023 reserva 1](doc:Fuentes.Network.Topology#ref-soho-2023-r1)
 - [Oracle PL/SQL · ✅ 2023 supuesto I P5](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5)
 - [RD 1112/2018 · ✅ 2023 supuesto I P10](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10)
+- [Cookies SameSite · ✅ 2023 supuesto I reserva 2](doc:Fuentes.RFC9110#ref-cookie-2023-sir2)
+- [PHP sesión · ✅ 2023 supuesto I reserva 3](doc:Fuentes.Programming.Languages#ref-php-2023-sir3)
+- [Bootstrap · ✅ 2023 supuesto I reserva 4](doc:Fuentes.Desarrollo.Herramientas#ref-bootstrap-2023-sir4)
+- [JSON.parse · ✅ 2023 supuesto I reserva 5](doc:Fuentes.RFC8259#ref-json-2023-sir5)
