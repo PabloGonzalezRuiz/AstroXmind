@@ -32,7 +32,17 @@ Fuentes: [Referencia 1](https://www.omg.org/spec/UML/) · [Referencia 2](https:/
 
 <h2 id="ref-uml-2023-si1">Supuesto I 2023: contraste</h2>
 
-2023 supuesto I P1 C según CPS. Cada solicitud corresponde a un trámite; cada trámite admite cero o muchas solicitudes. En UML la multiplicidad se coloca en el extremo de la clase cuyo número de instancias se limita. 1:1 restringe indebidamente; invertir extremos cambia el significado; exigir una solicitud mínima o admitir varios trámites por solicitud contradice el enunciado. Verificar orientación de los recuadros con figura original. [UML](https://www.omg.org/spec/UML/).
+✅ 2023 supuesto I P1 C. En este caso cada solicitud corresponde a exactamente un trámite y un trámite puede recibir cero o muchas solicitudes. En una asociación binaria, la multiplicidad próxima a una clase indica cuántas instancias de esa clase pueden relacionarse con una instancia de la otra. [OMG UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/PDF#page=77).
+
+**Figura original comprobada:** [cuestionario 2022–TAI-L, página 8](https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=8). El recuadro SR&gt;T está físicamente junto a Solicitud Representación y T&gt;SR junto a Trámite. No interpretar las etiquetas como flechas de navegabilidad.
+
+| Recuadro | Significado | Multiplicidad |
+| --- | --- | --- |
+| SR&gt;T | Solicitudes por trámite | 0..N (en UML formal, 0..*) |
+| T&gt;SR | Trámites por solicitud | 1 |
+
+A impone una solicitud por trámite; B invierte los extremos; D impone al menos una solicitud por trámite y permite cero o varios trámites por solicitud. La asociación independiente con Notificación no determina la relación solicitada. Programa III.4. [Volver a la pregunta 1](doc:TAI.Examen.Y2023.S3#ref-q-c44036f7cc9fa7671926b9b77cecc96a9dd1c9309098ec09d7be1f250d0dc071) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-uml-2023-si7">Versiones UML</h2>
 

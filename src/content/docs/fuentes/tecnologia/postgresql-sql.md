@@ -69,4 +69,21 @@ Fuentes: [Referencia 1](https://www.postgresql.org/docs/current/trigger-definiti
 
 <h2 id="ref-sql-2023-si4">Supuesto I 2023: contraste</h2>
 
-2023 supuesto I P4 C. `CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));` crea la tabla. ALTER TABLE modifica una existente; INSERT INTO inserta filas (no INSERT TABLE); DROP TABLE elimina una tabla. [PostgreSQL CREATE TABLE](https://www.postgresql.org/docs/current/sql-createtable.html).
+✅ 2023 supuesto I P4 C. Se reutiliza [clasificación de sentencias y sintaxis](doc:Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste), ya contrastada en P22 y P43; la operación pedida es definir una tabla nueva.
+
+```sql
+CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));
+```
+
+| Alternativa | Sentencia o contraste |
+| --- | --- |
+| A | ALTER TABLE modifica una tabla existente, p. ej. ALTER TABLE Usuario ADD COLUMN email varchar(255); no acepta la lista propuesta sin una acción. |
+| B | INSERT INTO inserta filas; INSERT TABLE no es la sintaxis válida en este contexto. |
+| C | CREATE TABLE crea tabla y define columnas y restricciones; PRIMARY KEY identifica de forma única y no nula las filas. |
+| D | DROP TABLE Usuario elimina la tabla; no se añade una lista de definiciones de columnas. |
+
+[CREATE TABLE](https://www.postgresql.org/docs/18/sql-createtable.html) · [ALTER TABLE](https://www.postgresql.org/docs/18/sql-altertable.html) · [INSERT](https://www.postgresql.org/docs/18/sql-insert.html) · [DROP TABLE](https://www.postgresql.org/docs/18/sql-droptable.html). Programa III.3. La sintaxis de tipos puede variar por SGBD. [Volver a la pregunta 4](doc:TAI.Examen.Y2023.S3#ref-q-05c20b1d8d2d6a72d2da358d850a57035592f2e80a7cc1dedb385c148ae41e66) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-tsql">Transact-SQL (T-SQL)</h2>
+
+⚠ 2023 supuesto I P5 A. Dialecto/extensión SQL de Microsoft SQL Server y otros productos Microsoft, con variables, control de flujo y procedimientos almacenados. No corresponde a la extensión PL/SQL de Oracle. [Microsoft Learn](https://learn.microsoft.com/en-us/sql/t-sql/language-reference). [Volver a la pregunta 5](doc:TAI.Examen.Y2023.S3#ref-q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

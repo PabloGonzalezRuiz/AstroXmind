@@ -6533,16 +6533,411 @@
       ],
       "next": "W20-L01",
       "commit": "e3ee5b912e4b4f7f303a5dac876910f0ed3a7ce7"
+    },
+    {
+      "task": "W20-L01",
+      "status": "five-questions-source-contrast-complete-pending-grouped-build-and-audit",
+      "parentCommit": "24b6f8d228c92b2d6395537146b36bbfef38c227",
+      "commitMessage": "tai(wiki-final): W20-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "semantic/sources/fortran-lang/definition/1-original.md",
+        "semantic/sources/ibm-cobol/definition/1-original.md",
+        "semantic/sources/microsoft-tsql/language-reference/1-original.md",
+        "semantic/sources/omg-uml/multiplicity-notation/1-original.md",
+        "semantic/sources/oracle-java-se17/collection-contract/1-original.md",
+        "semantic/sources/oracle-java-se17/list-contract/1-original.md",
+        "semantic/sources/oracle-java-se17/set-contract/1-original.md",
+        "semantic/sources/oracle-java-se17/stack-contract/1-original.md",
+        "semantic/sources/oracle-jls17/access-control/1-original.md",
+        "semantic/sources/oracle-plsql/definition/1-original.md",
+        "semantic/sources/oracle-plsql/stored-subprogram/1-original.md",
+        "semantic/sources/postgresql-sql/si4-alter-table/1-original.md",
+        "semantic/sources/postgresql-sql/si4-create-table/1-original.md",
+        "src/content/docs/fuentes/tecnologia/omg-uml.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "src/content/docs/fuentes/tecnologia/oracle-jvms.md",
+        "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "src/content/docs/fuentes/tecnologia/programming-languages.md",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/supuesto-i.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "annulledQuestions": 0,
+        "distractors": 15,
+        "referencesAdded": 6,
+        "activeOrContextReferencesAdded": 6,
+        "historicalOrPendingReferencesAdded": 0,
+        "canonicalDocumentsReused": 5,
+        "canonicalDocumentsAdded": 0,
+        "priorDistinctRouteTargets": 444,
+        "newDistinctRouteTargets": 450,
+        "diagramVerificationResolved": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto i:0:1",
+          "Libre-2023-2023Libre1:supuesto i:0:2",
+          "Libre-2023-2023Libre1:supuesto i:0:3",
+          "Libre-2023-2023Libre1:supuesto i:0:4",
+          "Libre-2023-2023Libre1:supuesto i:0:5"
+        ],
+        "letters": [
+          "c",
+          "a",
+          "d",
+          "c",
+          "b"
+        ],
+        "template": {
+          "name": "TAI-2023-definitiva-copia-CPS.pdf",
+          "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
+          "zipChecksumMatches": true,
+          "verification": "pdftotext -layout; right column Supuesto I 1–5, C A D C B."
+        },
+        "questionnaire": {
+          "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=8",
+          "page": 8,
+          "edition": "2022 - TAI-L, ingreso libre (2023), página 8 de 14",
+          "verification": "Visual inspection of rendered PDF (page 8): SR>T is next to Solicitud Representación, T>SR is next to Trámite; adjacent association Solicitud–Notificación has 1 next to Solicitud and 0..1 next to Notificación. Questions 1–2 and page 9 questions 3–5 visually compared to existing bank; literal blocks retained. Mirror of questionnaire, not current INAP hosting."
+        },
+        "priorEvidence": "W19-L01 retained. Reused five canonical documents and prior SQL INSERT/DROP receipts; existing certified SQL groups and Java bytecode preserved; no new docs/IDs.",
+        "catalogRelevantKeysPresent": [
+          "kb-cobol",
+          "kb-collection-list",
+          "kb-fortran",
+          "kb-java-collection",
+          "kb-java-set",
+          "kb-java-visibility",
+          "kb-oracle-plsql",
+          "kb-sql-command-types",
+          "kb-stack",
+          "kb-tsql",
+          "kb-uml-multiplicity"
+        ],
+        "catalogFrequency": {
+          "kb-cobol": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-collection-list": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-fortran": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-java-collection": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-java-set": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-java-visibility": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-oracle-plsql": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-sql-command-types": {
+            "directOrdinary": 8,
+            "directReserve": 1,
+            "alternativeOrdinary": 7,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-stack": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-tsql": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "kb-uml-multiplicity": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "catalog": "12b6c063112e20d08a6cb40b985de7d2c3e52b39; immutable original catalog and relations.",
+        "program": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839 Anexo V apartado 3, II.3, III.2–5; knowledge context, language-specific scope per question.",
+        "semanticDestinations": {
+          "SI1": {
+            "key": "kb-uml-multiplicity",
+            "canonicalDestination": "Fuentes.OMG.UML#ref-uml-2023-si1",
+            "exactOptionDestinations": {
+              "a": "Fuentes.OMG.UML#ref-uml-2023-si1",
+              "b": "Fuentes.OMG.UML#ref-uml-2023-si1",
+              "c": "Fuentes.OMG.UML#ref-uml-2023-si1",
+              "d": "Fuentes.OMG.UML#ref-uml-2023-si1"
+            },
+            "sources": [
+              {
+                "url": "https://www.omg.org/spec/UML/2.5.1/PDF#page=77",
+                "scope": "UML 2.5.1, multiplicity notation; * standard unbounded upper limit.",
+                "originalPath": "semantic/sources/omg-uml/multiplicity-notation/1-original.md",
+                "sha256": "1fa047821f3d852a47c2b57eb0bc6978e350fe69b928afca28d1cce5e09595ab"
+              }
+            ],
+            "figure": {
+              "url": "https://academiairigoyen.com/wp-content/uploads/2023/12/Cuestionario-TAI-L_2023.pdf#page=8",
+              "page": 8,
+              "edition": "2022 - TAI-L, ingreso libre (2023), página 8 de 14",
+              "verification": "Visual inspection of rendered PDF (page 8): SR>T is next to Solicitud Representación, T>SR is next to Trámite; adjacent association Solicitud–Notificación has 1 next to Solicitud and 0..1 next to Notificación. Questions 1–2 and page 9 questions 3–5 visually compared to existing bank; literal blocks retained. Mirror of questionnaire, not current INAP hosting."
+            },
+            "distinction": {
+              "a": "Incorrecta: 1 en ambos extremos exige una única solicitud por trámite; el supuesto permite cero o muchas.",
+              "b": "Incorrecta: el dibujo coloca SR>T junto a Solicitud y T>SR junto a Trámite. Esta alternativa invierte la restricción: permite varios trámites por solicitud.",
+              "c": "Correcta: 0..N junto a Solicitud (SR>T), 1 junto a Trámite (T>SR). En UML formal, 0..* expresa el límite superior ilimitado. Figura contrastada en la página 8.",
+              "d": "Incorrecta: 1..N junto a Solicitud exige al menos una solicitud por trámite, y 0..N junto a Trámite permitiría cero o varios trámites por solicitud."
+            },
+            "program2026": "III.4; source of literal question and diagram checked visually, original bank unchanged."
+          },
+          "SI2": {
+            "key": "kb-java-visibility",
+            "canonicalDestination": "Fuentes.Oracle.JVMS#ref-java-2023-si2",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Oracle.JVMS#ref-java-2023-si2",
+              "b": "Fuentes.Oracle.JVMS#ref-java-2023-si2",
+              "c": "Fuentes.Oracle.JVMS#ref-java-2023-si2",
+              "d": "Fuentes.Oracle.JVMS#ref-java-2023-si2"
+            },
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/javase/specs/jls/se17/html/jls-6.html#jls-6.6.1",
+                "scope": "JLS SE17 §6.6.1 member & enclosing type accessibility, §6.6.2 protected, private enclosing top-level.",
+                "originalPath": "semantic/sources/oracle-jls17/access-control/1-original.md",
+                "sha256": "4dff254c1b1937ee81d38b879b5b54dd581ca04001be59abf932a04bb0ca2526"
+              }
+            ],
+            "distinction": {
+              "a": "public permite acceso directo a un miembro si el tipo también es accesible y se cumplen las reglas de módulo.",
+              "b": "protected limita a código del mismo paquete y, fuera de él, al acceso permitido desde subclases bajo §6.6.2.",
+              "c": "Un atributo de clase sin modificador de acceso tiene acceso de paquete (package-private), no público.",
+              "d": "private permite acceso dentro del cuerpo de la clase o interfaz de nivel superior que encierra la declaración; no desde cualquier clase externa."
+            },
+            "program2026": "III.2/III.5 Java language, same existing section; all four modifiers contrasted."
+          },
+          "SI3": {
+            "key": "kb-java-set",
+            "canonicalDestination": "Fuentes.Oracle.JVMS#ref-java-2023-si3",
+            "exactOptionDestinations": {
+              "a": "Fuentes.Oracle.JVMS#ref-kb-collection-list",
+              "b": "Fuentes.Oracle.JVMS#ref-kb-stack",
+              "c": "Fuentes.Oracle.JVMS#ref-kb-java-collection",
+              "d": "Fuentes.Oracle.JVMS#ref-java-2023-si3"
+            },
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Set.html",
+                "scope": "SE17 Set contract; equality and at most one null if supported.",
+                "originalPath": "semantic/sources/oracle-java-se17/set-contract/1-original.md",
+                "sha256": "5afaa5ca0bc3be377c07203c4d65634a02d3df33286563ba7c92be46042a4a0d"
+              },
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html",
+                "scope": "SE17 List interface; ordered, indexed, typically duplicates.",
+                "originalPath": "semantic/sources/oracle-java-se17/list-contract/1-original.md",
+                "sha256": "9b8091565631d2b499ed953528e1aeac3651a9745f35a28d01679926d9b5b724"
+              },
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Stack.html",
+                "scope": "SE17 Stack extends Vector, LIFO; Deque recommended for new code; no uniqueness restriction.",
+                "originalPath": "semantic/sources/oracle-java-se17/stack-contract/1-original.md",
+                "sha256": "17cd6157dab928bdba8aa3c3b42e0cd899506b6abab130614392d8c9816f5046"
+              },
+              {
+                "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Collection.html",
+                "scope": "SE17 root interface Collection, different implementations.",
+                "originalPath": "semantic/sources/oracle-java-se17/collection-contract/1-original.md",
+                "sha256": "cc9dd47c2b8ad6dca59faa228b20274ebcb42237e6192d6bc921d0b1b0ae13dc"
+              }
+            ],
+            "distinction": {
+              "a": "List representa una secuencia ordenada y normalmente permite elementos duplicados; la interfaz no garantiza unicidad.",
+              "b": "Stack es una pila LIFO que extiende Vector y permite repetir elementos; LIFO no implica unicidad.",
+              "c": "Collection es la interfaz raíz; admite subtipos con y sin duplicados, por lo que su contrato general no los prohíbe.",
+              "d": "Set impone unicidad de elementos según su contrato de igualdad; como máximo un null si la implementación lo admite."
+            },
+            "program2026": "II.3/III.2. Existing Set section, three specific subanchors and reuse general TAD."
+          },
+          "SI4": {
+            "key": "kb-sql-command-types",
+            "canonicalDestination": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4",
+            "exactOptionDestinations": {
+              "a": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4",
+              "b": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4",
+              "c": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4",
+              "d": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4"
+            },
+            "sources": [
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-createtable.html",
+                "scope": "PostgreSQL 18 CREATE TABLE definition and syntax.",
+                "originalPath": "semantic/sources/postgresql-sql/si4-create-table/1-original.md",
+                "sha256": "2e695a8e292b4422e5f1d630ed7da66b93587715e3652767db75babad5d1cf20"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-altertable.html",
+                "scope": "PostgreSQL 18 ALTER TABLE syntax; ADD COLUMN etc.",
+                "originalPath": "semantic/sources/postgresql-sql/si4-alter-table/1-original.md",
+                "sha256": "71d9d5809090f3675522a73688a5f3480f2546a8551efc358c4655b4e55616c5"
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-insert.html",
+                "scope": "Existing primary evidence W18, INSERT INTO inserts rows.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-insert/1-original.md",
+                "sha256": "69ea31fe8b217dc5bc8c515ea7d8472d63694e738a5f1c39025424e15662ccb8",
+                "reused": true
+              },
+              {
+                "url": "https://www.postgresql.org/docs/18/sql-droptable.html",
+                "scope": "Existing primary evidence W18, DROP TABLE destroys table.",
+                "originalPath": "semantic/sources/postgresql-sql/p22-droptable/1-original.md",
+                "sha256": "916a516eeb108a3368a8f81fa220ec919ead13f1e3eca5ebe5d30954251cc73f",
+                "reused": true
+              }
+            ],
+            "distinction": {
+              "a": "ALTER TABLE modifica una tabla existente. La forma propuesta no tiene una acción ALTER válida (p. ej., ADD COLUMN).",
+              "b": "INSERT TABLE es sintaxis alterada; INSERT INTO inserta filas en una tabla existente, no crea su esquema.",
+              "c": "CREATE TABLE define una nueva tabla; idUsuario bigint PRIMARY KEY y nombre varchar(255) son definiciones de columnas válidas en PostgreSQL.",
+              "d": "DROP TABLE elimina una tabla; la lista de columnas posterior tampoco es sintaxis válida para DROP TABLE."
+            },
+            "program2026": "III.3; partial exact candidate already in route, reuse prior INSERT/DROP evidence; missing ALTER syntax explained without editing P22/P43."
+          },
+          "SI5": {
+            "key": "kb-oracle-plsql",
+            "canonicalDestination": "Fuentes.Oracle.JDBC#ref-plsql-2023-si5",
+            "exactOptionDestinations": {
+              "a": "Fuentes.PostgreSQL.SQL#ref-kb-tsql",
+              "b": "Fuentes.Oracle.JDBC#ref-plsql-2023-si5",
+              "c": "Fuentes.Programming.Languages#ref-kb-fortran",
+              "d": "Fuentes.Programming.Languages#ref-kb-cobol"
+            },
+            "sources": [
+              {
+                "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html",
+                "scope": "Oracle Database PL/SQL Language Reference 19c, Overview.",
+                "originalPath": "semantic/sources/oracle-plsql/definition/1-original.md",
+                "sha256": "4dc86e60476000321f66eb036dbefde57baae3d1f26e88dea6e6ac3848ecce7a"
+              },
+              {
+                "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/database-pl-sql-language-reference.pdf#page=312",
+                "scope": "Oracle 19c reference, stored subprograms; distinguish anonymous blocks.",
+                "originalPath": "semantic/sources/oracle-plsql/stored-subprogram/1-original.md",
+                "sha256": "da503cfc2993a0f76be5e222204c875592a00320530fd8dcd42c1737ad2b6193"
+              },
+              {
+                "url": "https://learn.microsoft.com/en-us/sql/t-sql/language-reference",
+                "scope": "Microsoft Learn Transact-SQL reference.",
+                "originalPath": "semantic/sources/microsoft-tsql/language-reference/1-original.md",
+                "sha256": "f5cb5a49313a06a36a5ddac58fb6b1d0b7d8cf0bbc8a2302235d4db736e656f6"
+              },
+              {
+                "url": "https://fortran-lang.org/es/",
+                "scope": "Fortran project community documentation, computational science and engineering.",
+                "originalPath": "semantic/sources/fortran-lang/definition/1-original.md",
+                "sha256": "062b89fd1bf872c2b62541182328a8f3ee4390e7b4ad7c165ff8a9d2055261ea"
+              },
+              {
+                "url": "https://www.ibm.com/es-es/think/topics/cobol",
+                "scope": "IBM COBOL definition, business data processing.",
+                "originalPath": "semantic/sources/ibm-cobol/definition/1-original.md",
+                "sha256": "4e1480d090036e24396a2376cab6817fd4700ce1e501a0f99b1510918454a60f"
+              }
+            ],
+            "distinction": {
+              "a": "Transact-SQL (T-SQL) es el dialecto/extensión de SQL de Microsoft SQL Server y otros productos; no la extensión procedimental de Oracle.",
+              "b": "PL/SQL es la extensión procedimental de SQL de Oracle; sus procedimientos y funciones almacenados se compilan en la base de datos. No todos los bloques PL/SQL se almacenan permanentemente.",
+              "c": "Fortran es un lenguaje de programación orientado al cálculo científico/técnico, no la extensión procedimental nativa de Oracle.",
+              "d": "COBOL es un lenguaje de alto nivel orientado al procesamiento empresarial, no el lenguaje procedimental nativo de Oracle; puede interoperar con bases de datos."
+            },
+            "program2026": "III.2/III.3/III.5 context; three real technologies, not fictitious alternative names. No claim languages obsolete."
+          }
+        },
+        "route": "444 previously distinct targets preserved; 6 contextual targets added, 450 total; prior P1 figure-pending marker resolved using actual questionnaire page 8. No duplicate documents or identities. No new exclusions; T-SQL/Fortran/COBOL are real technologies.",
+        "execution": "Codex startup failed read-only state DB/filesystem, zero events; no quota exhaustion proven; manual only. No production, merge, paid API, new engines or XMind.",
+        "verification": "Focused literals, IDs, origin records, exact destination anchors and direct returns, prior route targets, source hashes and 20 links verified; original PDF visual inspection pages 8–9; unrelated question groups unchanged; navigation/semantic tests next; grouped build and acceptance pending. navigation:check valid 395 documents; semantic:check OK; git diff --check OK; all prior checkpoint data and remote bindings unchanged; navigation ledger byte-identical. Full build/CI intentionally grouped at stage gate."
+      },
+      "remaining": [
+        "W20-L02: 2023 supuesto I ordinario 6–10; W20–W60",
+        "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
+        "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
+        "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
+        "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending"
+      ],
+      "next": "W20-L02"
     }
   ],
   "remaining": [
-    "W20-L01: 2023 supuesto I ordinario 1–5; W20–W60",
+    "W20-L02: 2023 supuesto I ordinario 6–10; W20–W60",
     "W24/W56: P72 B and P76 A technical discrepancies; P80 annulled, no official answer/weight; W43 PPTP legacy/validity review.",
     "W24/W51: check existing return mechanism for P1–5 and P19 (24 alternatives lack direct question UID in source text); six exact destinations listed in W18Closure; no reprocessing of certified content.",
     "W43/W56: WPS USB is historical only; WSC mirrored edition label inconsistent, BBF standard confirms deprecation. PenPoint/MIUI historic product; sqlrutils current package availability unverified; MicrosoftML absent from SQL Server 2022. Do not assign active frequency to historical-only destinations.",
     "W13–17 ongoing per lot; original snippets retained; other candidate links outside theory not certified; grouped build and acceptance pending"
   ],
-  "next": "W20-L01",
+  "next": "W20-L02",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
@@ -6583,8 +6978,8 @@
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
-    "task": "W20-L01",
-    "exactScope": "2023 supuesto I ordinario, preguntas 1–5 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19.",
+    "task": "W20-L02",
+    "exactScope": "2023 supuesto I ordinario, preguntas 6–10 (cinco grupos, veinte alternativas), TAI.Examen.Y2023.S3; contrastar texto y plantilla definitiva, reutilizar candidatos previos del HEAD; conservar incidencias W18/W19.",
     "sourceMatrix": "docs/tai-kb/tai-wiki-revision-examenes-01.json",
     "catalogCommit": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
     "sourceBankLibraryId": "libfile_6403827cbb4c8191926f364ccab961aa",

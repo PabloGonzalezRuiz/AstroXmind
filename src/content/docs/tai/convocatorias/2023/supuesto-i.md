@@ -71,19 +71,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ‘1’ en el recuadro “SR&gt;T” y ‘1’ en el recuadro “T&gt;SR”.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si1). Incorrecta: 1 en ambos extremos exige una única solicitud por trámite; el supuesto permite cero o muchas.
 
 <p><strong>B) Distractor.</strong> ‘1’ en el recuadro “SR&gt;T” y ‘0..N’ en el recuadro “T&gt;SR”.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si1). Incorrecta: el dibujo coloca SR>T junto a Solicitud y T>SR junto a Trámite. Esta alternativa invierte la restricción: permite varios trámites por solicitud.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ‘0..N’ en el recuadro “SR&gt;T” y ‘1’ en el recuadro “T&gt;SR”.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si1). Correcta: 0..N junto a Solicitud (SR>T), 1 junto a Trámite (T>SR). En UML formal, 0..* expresa el límite superior ilimitado. Figura contrastada en la página 8.
 
 <p><strong>D) Distractor.</strong> ‘1..N’ en el recuadro “SR&gt;T” y ‘0..N’ en el recuadro “T&gt;SR”.</p>
 
-[Contraste de la alternativa](doc:Fuentes.OMG.UML#ref-uml-2023-si1) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.OMG.UML#ref-uml-2023-si1). Incorrecta: 1..N junto a Solicitud exige al menos una solicitud por trámite, y 0..N junto a Trámite permitiría cero o varios trámites por solicitud.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -96,19 +96,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Se usará el modificador "public".</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2). public permite acceso directo a un miembro si el tipo también es accesible y se cumplen las reglas de módulo.
 
 <p><strong>B) Distractor.</strong> Se usará el modificador "protected".</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2). protected limita a código del mismo paquete y, fuera de él, al acceso permitido desde subclases bajo §6.6.2.
 
 <p><strong>C) Distractor.</strong> No se usará ningún modificador.</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2). Un atributo de clase sin modificador de acceso tiene acceso de paquete (package-private), no público.
 
 <p><strong>D) Distractor.</strong> Se usará el modificador "private".</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-java-2023-si2). private permite acceso dentro del cuerpo de la clase o interfaz de nivel superior que encierra la declaración; no desde cualquier clase externa.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -120,19 +120,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> List</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-kb-collection-list). List representa una secuencia ordenada y normalmente permite elementos duplicados; la interfaz no garantiza unicidad.
 
 <p><strong>B) Distractor.</strong> Stack</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-kb-stack). Stack es una pila LIFO que extiende Vector y permite repetir elementos; LIFO no implica unicidad.
 
 <p><strong>C) Distractor.</strong> Collection</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-kb-java-collection). Collection es la interfaz raíz; admite subtipos con y sin duplicados, por lo que su contrato general no los prohíbe.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Set</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JVMS#ref-java-2023-si3). Set impone unicidad de elementos según su contrato de igualdad; como máximo un null si la implementación lo admite.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -144,19 +144,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> ALTER TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4). ALTER TABLE modifica una tabla existente. La forma propuesta no tiene una acción ALTER válida (p. ej., ADD COLUMN).
 
 <p><strong>B) Distractor.</strong> INSERT TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4). INSERT TABLE es sintaxis alterada; INSERT INTO inserta filas en una tabla existente, no crea su esquema.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4). CREATE TABLE define una nueva tabla; idUsuario bigint PRIMARY KEY y nombre varchar(255) son definiciones de columnas válidas en PostgreSQL.
 
 <p><strong>D) Distractor.</strong> DROP TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));</p>
 
-[Contraste de la alternativa](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-sql-2023-si4). DROP TABLE elimina una tabla; la lista de columnas posterior tampoco es sintaxis válida para DROP TABLE.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -169,19 +169,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> TRANSACT SQL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.PostgreSQL.SQL#ref-kb-tsql). Transact-SQL (T-SQL) es el dialecto/extensión de SQL de Microsoft SQL Server y otros productos; no la extensión procedimental de Oracle.
 
 <p><strong>B) ✅ Respuesta oficial.</strong> PL/SQL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5). PL/SQL es la extensión procedimental de SQL de Oracle; sus procedimientos y funciones almacenados se compilan en la base de datos. No todos los bloques PL/SQL se almacenan permanentemente.
 
 <p><strong>C) Distractor.</strong> FORTRAN</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-fortran). Fortran es un lenguaje de programación orientado al cálculo científico/técnico, no la extensión procedimental nativa de Oracle.
 
 <p><strong>D) Distractor.</strong> COBOL</p>
 
-[Contraste de la alternativa](doc:Fuentes.Oracle.JDBC#ref-plsql-2023-si5) — candidato; certificación pendiente.
+Contraste de fuente primaria y plantilla definitiva CPS: [Consultar fuente exacta](doc:Fuentes.Programming.Languages#ref-kb-cobol). COBOL es un lenguaje de alto nivel orientado al procesamiento empresarial, no el lenguaje procedimental nativo de Oracle; puede interoperar con bases de datos.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

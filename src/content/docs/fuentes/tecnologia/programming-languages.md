@@ -56,3 +56,11 @@ C++ es de alto nivel y multiparadigma; no es ensamblador. La clasificación de I
 <h2 id="ref-php-2023-sir3">PHP: sesión</h2>
 
 ✅ 2023 supuesto I reserva 3 A. `$_SESSION` es una variable superglobal de sesión, no una variable de entorno en sentido estricto. `$SESSION`, `$_GLOBAL` y `$GLOBAL` no son superglobales estándar; `$GLOBALS` sí existe con otra función. [PHP](https://www.php.net/manual/en/reserved.variables.session.php).
+
+<h2 id="ref-kb-fortran">Fortran</h2>
+
+⚠ 2023 supuesto I P5 C. Lenguaje de programación compilado, de uso destacado en cálculo científico, numérico e ingeniería; admite programación procedimental. No es el lenguaje procedimental específico de Oracle. [Fortran-lang](https://fortran-lang.org/es/). [Volver a la pregunta 5](doc:TAI.Examen.Y2023.S3#ref-q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-cobol">COBOL</h2>
+
+⚠ 2023 supuesto I P5 D. Lenguaje de alto nivel compilado, orientado al procesamiento de datos empresariales y de uso histórico en sistemas centrales. No es PL/SQL; puede acceder a bases de datos mediante interfaces o SQL embebido. [IBM](https://www.ibm.com/es-es/think/topics/cobol). [Volver a la pregunta 5](doc:TAI.Examen.Y2023.S3#ref-q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

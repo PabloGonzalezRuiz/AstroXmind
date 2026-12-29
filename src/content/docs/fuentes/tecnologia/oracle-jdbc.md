@@ -28,7 +28,8 @@ A atribuye al tipo 1 la arquitectura de tipo 4. D atribuye al tipo 2 el puente O
 
 <h2 id="ref-plsql-2023-si5">Oracle PL/SQL</h2>
 
-✅ 2023 supuesto I P5 B. PL/SQL es la extensión procedimental de SQL de Oracle; permite bloques, variables, control de flujo y sentencias SQL. Los procedimientos y funciones almacenados se compilan en la base de datos. Transact-SQL corresponde principalmente a SQL Server; Fortran y COBOL son lenguajes de propósito general, no la extensión procedimental de Oracle. [Oracle PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html).
+✅ 2023 supuesto I P5 B. PL/SQL es la extensión procedimental de SQL de Oracle; permite bloques, variables, control de flujo, excepciones y sentencias SQL. Los procedimientos y funciones almacenados se compilan y guardan en la base de datos para invocaciones posteriores; un bloque anónimo se ejecuta sin convertirlo necesariamente en un objeto almacenado permanente. [Oracle, definición](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html) · [Referencia de subprogramas almacenados](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/database-pl-sql-language-reference.pdf#page=312). No confundir con [Transact-SQL](doc:Fuentes.PostgreSQL.SQL#ref-kb-tsql), [Fortran](doc:Fuentes.Programming.Languages#ref-kb-fortran) o [COBOL](doc:Fuentes.Programming.Languages#ref-kb-cobol). Programa III.3/III.5. [Volver a la pregunta 5](doc:TAI.Examen.Y2023.S3#ref-q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
 
 <h2 id="ref-rman-2023-siir4">Oracle Recovery Manager</h2>
 
