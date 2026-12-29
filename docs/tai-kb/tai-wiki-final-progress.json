@@ -3431,7 +3431,8 @@
         "W13–17 ongoing per lot; Q50 annulled, reason not documented; Q49 scope of POCO documented, precise glossary match no tribunal attribution; Q47 negative limited to ASF and searches",
         "W19–W60; grouped build, source/global navigation audit and human acceptance pending"
       ],
-      "next": "W18-L11"
+      "next": "W18-L11",
+      "commit": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434"
     }
   ],
   "remaining": [
@@ -3468,7 +3469,8 @@
     "W18-L06": "d54bd04a487e556c487c2c5eba831e8f430a8e91",
     "W18-L07": "9057886479d723303676f925486cc6ebb4e1895b",
     "W18-L08": "c25a0f91e33c1264c2eaa3ec0b1900c475612d68",
-    "W18-L09": "37e19e12e674d033c779f22eae8a1a5dfe284aa0"
+    "W18-L09": "37e19e12e674d033c779f22eae8a1a5dfe284aa0",
+    "W18-L10": "11dfe5e9e112c65e14bf1ce880b3b5edb1cd5434"
   },
   "validatedCandidate": "2a4073359fd7cffba845bb6cf4de63150b3e7ec5",
   "resume": {
