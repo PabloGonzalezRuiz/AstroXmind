@@ -156,19 +156,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) ✅ Respuesta oficial.</strong> La provincia.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo068). La provincia es la circunscripción del Congreso, art. 68.2.
 
 <p><strong>B) Distractor.</strong> El municipio.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo068). El municipio no es la circunscripción definida por el art. 68.2.
 
 <p><strong>C) Distractor.</strong> La Comunidad Autónoma.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo068). No es la comunidad autónoma según este precepto.
 
 <p><strong>D) Distractor.</strong> Distrito Municipal.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Congreso y circunscripción (CE, art. 68)](doc:Constitucion1978.TituloIII.CapituloI.Articulo068).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo068). No es el distrito municipal.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -181,19 +181,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> El Vicepresidente Primero.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste BOE art. 18.1: [Consultar fuente exacta](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18). El vicepresidente primero no es designado por el apartado 1.
 
 <p><strong>B) Distractor.</strong> El Ministro portavoz del Gobierno.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste BOE art. 18.1: [Consultar fuente exacta](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18). No se atribuye la secretaría al ministro portavoz.
 
 <p><strong>C) ✅ Respuesta oficial.</strong> El Ministro de la Presidencia.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste BOE art. 18.1: [Consultar fuente exacta](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18). Coincide con la regla expresa del art. 18.1.
 
 <p><strong>D) Distractor.</strong> El Ministro de Justicia.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+Contraste BOE art. 18.1: [Consultar fuente exacta](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18). No se atribuye la secretaría al ministro de Justicia.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -206,19 +206,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2023/2023Libre1.pdf</code>, pá
 
 <p><strong>A) Distractor.</strong> La celebración de las elecciones.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo078). No cesan al celebrarse elecciones.
 
 <p><strong>B) Distractor.</strong> La proclamación de los resultados electorales definitivos.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo078). No cesan al proclamarse resultados.
 
 <p><strong>C) Distractor.</strong> La elección de los nuevos presidentes de cada una de las Cámaras de las Cortes Generales.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo078). El término no se fija en la elección de las presidencias.
 
 <p><strong>D) ✅ Respuesta oficial.</strong> La constitución de las nuevas Cortes Generales.</p>
 
-Contexto contrastado en auditoría previa (no certificación independiente): [Diputaciones Permanentes (CE, art. 78)](doc:Constitucion1978.TituloIII.CapituloI.Articulo078).
+Contraste del texto canónico local; vigencia/aprobación humana pendiente: [Consultar fuente exacta](doc:Constitucion1978.TituloIII.CapituloI.Articulo078). El art. 78.3 fija la constitución de las nuevas Cortes.
 
 [Volver al examen](doc:TAI.Examen.Y2023) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

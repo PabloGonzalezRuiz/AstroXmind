@@ -238,3 +238,4 @@ Recuperaciones sin duplicar la fuente canónica. La señal indica la relación h
 - [CE art. 28: libertad sindical · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028)
 - [CE art. 20: libertades de expresión y creación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020)
 - [CE art. 19: residencia y circulación · distractor 2024](doc:Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019)
+- [Ley 50/1997, art. 18.1: secretario del Consejo de Ministros · ✅ 2023](doc:Fuentes.BOE.L50de1997#ref-kb-gobierno-art18)

@@ -599,12 +599,62 @@
         "W18-L01; remaining absent concepts to identify per lot; W19–W60"
       ],
       "next": "W18-L01"
+    },
+    {
+      "task": "W18-L01",
+      "status": "five-questions-source-contrast-complete-pending-build",
+      "parentCommit": "33887e3ac39f26c2d84bf716608f5824b25b6542",
+      "commitMessage": "tai(wiki-final): W18-L01 checkpoint",
+      "files": [
+        "docs/tai-kb/tai-wiki-final-progress.json",
+        "navigation-ids.json",
+        "semantic/sources/ley-50-1997/articulo-018/1-original.md",
+        "src/content/docs/fuentes/legislacion/ley-50-1997.mdx",
+        "src/content/docs/tai/aprobado-estrategico.md",
+        "src/content/docs/tai/convocatorias/2023/teoria.md"
+      ],
+      "processed": {
+        "questions": 5,
+        "alternatives": 20,
+        "officialAnswers": 5,
+        "distractors": 15,
+        "referencesAdded": 1
+      },
+      "evidence": {
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:1",
+          "Libre-2023-2023Libre1:primera parte:0:2",
+          "Libre-2023-2023Libre1:primera parte:0:3",
+          "Libre-2023-2023Libre1:primera parte:0:4",
+          "Libre-2023-2023Libre1:primera parte:0:5"
+        ],
+        "letters": [
+          "d",
+          "d",
+          "a",
+          "c",
+          "d"
+        ],
+        "sourceArt18": {
+          "url": "https://www.boe.es/eli/es/l/1997/11/27/50",
+          "originalPath": "semantic/sources/ley-50-1997/articulo-018/1-original.md",
+          "sha256": "f66e3efa41ffbf3d1d0966294e27273714b6ce0dec0ed557f57de409e13c6717",
+          "scope": "article 18.1 only; literal; compact-legislative TreeTable; human approval pending"
+        },
+        "reuse": "Q1/Q2 links and contrast from W13; Q3/Q5 existing canonical CE articles; q4 new partial law only",
+        "distractors": "false authority substitutions, incorrect chapter, incorrect circumscription, incorrect temporal endpoint; no fictitious standalone units",
+        "note": "remaining W13-W17 reconciliation repeated per lot, not certified globally; no change to 193 original links"
+      },
+      "remaining": [
+        "W18-L02 (2023 theory questions 6–10) then remaining five-question lots; W13–W17 global gaps; W19–W60; grouped build pending"
+      ],
+      "next": "W18-L02"
     }
   ],
   "remaining": [
-    "W18-L01; remaining absent concepts to identify per lot; W19–W60"
+    "W18-L02 (2023 theory questions 6–10) then remaining five-question lots; W13–W17 global gaps; W19–W60; grouped build pending"
   ],
-  "next": "W18-L01",
+  "next": "W18-L02",
   "remoteCheckpoints": {
     "W01": "db9cdc8092e85b49a45d1313c4ad7114e7379231",
     "W02": "ecc9c8df4576a1afa6016dab12ef7c587a7360cb",
