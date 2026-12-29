@@ -1,0 +1,25 @@
+name: Recovery CI isolated validation
+on:
+  push:
+    branches: [lab/recovery-ci-01]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cdcaf20ce59bf98707c5ee4df0d215e0616969e5
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run navigation:check
+      - run: npm run test:navigation
+      - run: npm run semantic:check
+      - run: npm run prepare:tt05
+      - name: Locate original export entry point
+        run: git grep -n createSemanticArchive || true
