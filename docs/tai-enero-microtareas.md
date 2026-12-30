@@ -54,3 +54,6 @@ R06–R10 PASS: artifact 18225911966 inspected, batches 100/100,100/100,100/100,
 
 ## R14 full candidate execution
 Commit 6e07fd3fdaeab287a1480abdceeead4476000d29 creates recovery-xmind-full.yml. Existing converter, frozen 489 destinations, grouping by route headings, deterministic IDs, literal source notes and exam markers. Native count, unique IDs and source note hash checks included. Markdown projection hierarchy and internal link behavior not certified; R14–R16 pending actual artifact. Runs: [].
+
+## R14–R16 candidate delivered
+Run 52714936702 SUCCESS; artifact 18224609590 downloaded and ZIP CRC verified locally. 489 targets, 7 sheets, 3461 topics, 324 marked targets, 308 recorded exam link occurrences, native diagnostics empty. XMind SHA256 2016c16c8f1bcce40246c6c322355624a1a6421b09f593796a09aa863005f40b matches local bytes. R14/R16 PASS for candidate; R15 integrity PASS, semantic hierarchy/internal links not fully certified. R17 physical acceptance pending; R11 curricular review and R18–R21 pending. No production changes.
