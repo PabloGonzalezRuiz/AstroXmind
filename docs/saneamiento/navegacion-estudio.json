@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CHAIN-01-LITE C01-L08-PERSIST",
+  "date": "2026-12-30",
+  "scope": "Primeras 93 referencias estratégicas de Sistemas y Redes",
+  "index": "src/content/docs/tai/aprobado-estrategico.md",
+  "indexBlob": "d26369412b08d487e958d6dff4a20b492449cbd4",
+  "static": {
+    "checked": 93,
+    "identityErrors": 0,
+    "missingAnchors": 0,
+    "withoutExplicitReturnInDocument": 27
+  },
+  "renderedNavigation": "pending",
+  "globalReturn": "pending",
+  "studyContentModified": false,
+  "next": "C01-L09",
+  "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador."
+}
