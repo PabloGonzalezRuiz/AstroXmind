@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 132,
+    "checked": 176,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -1571,6 +1571,262 @@
         "checks": [
           {
             "anchor": "ref-kb-pata",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/apache-java-libraries.md",
+        "id": "Fuentes.Apache.JavaLibraries",
+        "sha": "0ffbda6409c4f718146a3d3d75293f77fb3869fb",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-apache-java-libraries",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-apache-log4j",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-apache-httpclient",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-apache-commons-io",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/cpp-language.md",
+        "id": "Fuentes.CPP.Language",
+        "sha": "407097f12162c28b4719cca327935f961059d11e",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-oop-overloading",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-collection-array",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-dotnet.md",
+        "id": "Fuentes.Microsoft.DotNet",
+        "sha": "153f1b047ae0db7655ba7a49a46448876ea14b36",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dotnet-maui",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-dotnet-poco",
+            "ok": true
+          },
+          {
+            "anchor": "ref-dotnet-2023-si9",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-blazor-hybrid",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-javafx",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-webview",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx",
+        "id": "Fuentes.Microsoft.WindowsInterop",
+        "sha": "cba939d4fcccab78d641ad52955e81ced5b30486",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-windows-dll",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-windows-rpc",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-dads.md",
+        "id": "Fuentes.NIST.DADS",
+        "sha": "bdb32a9fdcc58f88d475005f003ee9932457515a",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-kruskal",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-prim",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-floyd-warshall",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/omg-uml.md",
+        "id": "Fuentes.OMG.UML",
+        "sha": "c6ba7704de696686e63910c43e4ce99e4cb83748",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-uml-use-case",
+            "ok": true
+          },
+          {
+            "anchor": "ref-uml-2023-si1",
+            "ok": true
+          },
+          {
+            "anchor": "ref-uml-2023-si7",
+            "ok": true
+          },
+          {
+            "anchor": "ref-uml-2023-si8",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-uml-class",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-uml-deployment",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-uml-object",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+        "id": "Fuentes.Oracle.JDBC",
+        "sha": "1523458a4f16a60b7a118aa5df1311d1436f6401",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-jdbc-driver-types",
+            "ok": true
+          },
+          {
+            "anchor": "ref-jdbc-2023-si11",
+            "ok": true
+          },
+          {
+            "anchor": "ref-plsql-2023-si5",
+            "ok": true
+          },
+          {
+            "anchor": "ref-rman-2023-siir4",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p55",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/oracle-jvms.md",
+        "id": "Fuentes.Oracle.JVMS",
+        "sha": "a613ec00896826cae59c218414f8c2eb86f74735",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-java-bytecode",
+            "ok": true
+          },
+          {
+            "anchor": "ref-java-2023-si2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-java-2023-si3",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-collection-list",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-stack",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-java-collection",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/software-oo-design.md",
+        "id": "Fuentes.Software.OODesign",
+        "sha": "d630ccf920dd23e5b088d1555af1cbea6b3b7298",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-oop-design",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-grasp",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-booch",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-fanin-fanout",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pattern-2023-si6",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pattern-singleton",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pattern-chain",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pattern-iterator",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/t10-scsi.mdx",
+        "id": "Fuentes.T10.SCSI",
+        "sha": "a07ef64714a623ce8b3cb2c5bfa6a31764aff443",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-scsi",
             "ok": true
           }
         ]
