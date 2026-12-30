@@ -36,3 +36,6 @@ R02 PASS: CI 52641425400 job 162903927127 logs identify src/lib/xmind-pmd.mjs:18
 
 ## R05 PASS
 Run 52644811571 SUCCESS, commit 208d3f269008f8cabff9afffbe5f8906b4c2078c. 490 references resolved, missing=[]; 489 study + auxiliary. Artifact 18196459560 recovery-targets, SHA256 f9ac9d1bf5cefffbd9d02bffbd30b38d8428bd6ed2de8111bc6890f5d61ddc24. Anchor validation R06–R10 pending; R03 pending.
+
+## R06–R11 execution checkpoint
+Workflow commit 8bdbbb952d97e6bafecd959b9eddba9ba46d1432 builds frozen cdcaf20 with heap 2240 MiB and audits rendered anchors in five batches, uploading recovery-anchors.json. Historical labels are candidates only; curricular exclusion requires review. Run status at checkpoint: []. R06–R11 not certified until report inspected. R12 converter signature recovered; adapter not yet implemented. No production changes.
