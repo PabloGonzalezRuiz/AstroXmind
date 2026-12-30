@@ -2656,6 +2656,80 @@
       "documentOnlyMissing": [],
       "indexUniqueAll": 506,
       "status": "18 document-only references identified; target identity verification pending"
-    }
+    },
+    "constitution": [
+      {
+        "id": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0630-articulo-054",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx",
+        "sha": "250f22470b2a0fc3110aa07f7184978b1c9136d4",
+        "ok": true,
+        "return": true
+      },
+      {
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo078",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0910-articulo-078",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx",
+        "sha": "44bf0b79d630af14b5086c75a937ad95ab3d02ca",
+        "ok": true,
+        "return": true
+      },
+      {
+        "id": "Constitucion1978.TituloIX.Articulo159",
+        "slug": "fuentes/legislacion/000_constitucion-1978/1830-articulo-159",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx",
+        "sha": "fb2697a7e22756826372942508204eff0bdee0cf",
+        "ok": true,
+        "return": false
+      },
+      {
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo066",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0790-articulo-066",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx",
+        "sha": "8634b2e8adcb76b12db02d6c1ec47391143633e1",
+        "ok": true,
+        "return": false
+      },
+      {
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo068",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0810-articulo-068",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx",
+        "sha": "4aab8f982ca3fa215f632827493a2133e18a7210",
+        "ok": true,
+        "return": true
+      },
+      {
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo071",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0840-articulo-071",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx",
+        "sha": "74e9e1b24f228f2d6e8e5e8b52da78243312d4d8",
+        "ok": true,
+        "return": false
+      },
+      {
+        "id": "Constitucion1978.TituloIII.CapituloI.Articulo077",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0900-articulo-077",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx",
+        "sha": "c13b413955e261f0bf61b1d5c177a2d95f81bcfa",
+        "ok": true,
+        "return": false
+      },
+      {
+        "id": "Constitucion1978.TituloII.Articulo064",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0750-articulo-064",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0750-articulo-064.mdx",
+        "sha": "4b01ef85075066bc54821b8215290b1e13104374",
+        "ok": true,
+        "return": true
+      },
+      {
+        "id": "Constitucion1978.TituloI.CapituloV.Articulo055",
+        "slug": "fuentes/legislacion/000_constitucion-1978/0650-articulo-055",
+        "path": "src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx",
+        "sha": "68e799cfc1b9c833aaa4641fef76b14250e1b4f7",
+        "ok": true,
+        "return": true
+      }
+    ]
   }
 }
