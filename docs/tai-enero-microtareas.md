@@ -45,3 +45,6 @@ Commit a5096be9988100a413394b16e6aab8df3d826615 adds isolated pilot invoking cre
 
 ## Independent pilot checkpoint
 7f834ed3627ffd23599b565c325b858c75ea4791 creates recovery-xmind-pilot.yml, decoupling pilot from full wiki build. Runs 52713874164 and 52713982080 passed steps 1–11, build in progress at inspection. No pilot artifact yet; R06–R16 remain pending acceptance. Independent run status: [{"id":52714100859,"status":"in_progress","conclusion":null},{"id":52714100448,"status":"in_progress","conclusion":null}].
+
+## Batch failure recovery
+Runs 52713874164 and 52714100859 failed ENOENT due to duplicated src/content/docs prefix on canonical sourcePath. Fixed anchor workflow cd85caf68c4769f3302457592ef268fb0db2315c and pilot 4d45faf7f0ac87c0c720ae820118da6f79b40d21. Path filters prevent documentation commits from restarting workflows. R05 remains PASS; R06–R16 await corrected runs. No production changes.
