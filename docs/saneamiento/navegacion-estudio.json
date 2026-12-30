@@ -14,5 +14,203 @@
   "globalReturn": "pending",
   "studyContentModified": false,
   "next": "C01-L09",
-  "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador."
+  "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
+  "L09": {
+    "checked": 28,
+    "withoutExplicitReturnInDocument": 3,
+    "results": [
+      {
+        "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "id": "Fuentes.PostgreSQL.SQL",
+        "sha": "b5ae2675255c49e55bbf87c31172a35ef1bd98f4",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-sql-command-types-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-transactions-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-trigger-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/mysql-accounts.md",
+        "id": "Fuentes.MySQL.Accounts",
+        "sha": "ee8cd9af3c5c4d84ba0ae154fe6f6c0257091cbb",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-mysql-accounts-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/linux-kernel.md",
+        "id": "Fuentes.Linux.Kernel",
+        "sha": "9f79c5e418ef2af2c33e2f3c4b5f93f35570a1dd",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-os-kernel",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-os-threads",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-unix-init",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/linux-raid.md",
+        "id": "Fuentes.Linux.Raid",
+        "sha": "750e730ad4549cf63a4d1c6ffdd11b410b760bc0",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-raid-levels-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/snia-ssd.md",
+        "id": "Fuentes.SNIA.SSD",
+        "sha": "59485db9e775976939b3b3eb8518c52b08519935",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-ssd",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "id": "Fuentes.Database.Theory",
+        "sha": "225b725bfaae6a641bb9ac09005dc448395b3cb2",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-nosql-types-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-db-anomalies-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-object-db-types-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-object-identity-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-oql",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-dads.md",
+        "id": "Fuentes.NIST.DADS",
+        "sha": "bdb32a9fdcc58f88d475005f003ee9932457515a",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-abstract-data-type-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-arrays",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-dijkstra",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-queue-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-red-black-tree-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-tree-234-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/android-architecture.md",
+        "id": "Fuentes.Android.Architecture",
+        "sha": "e022fa21ce3ad87574830e5dacb231b1cc2203d3",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-android-kernel",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/android-ndk.md",
+        "id": "Fuentes.Android.NDK",
+        "sha": "3d1d7d3a9f90007cdb4226bcdbe1dccfafda0628",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-android-ndk",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/computer-architecture.md",
+        "id": "Fuentes.Computer.Architecture",
+        "sha": "52f561e2df84121f219e8c54ce22d02d3afaa0ab",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-cisc-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cpu-alu",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cpu-cache-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-flynn",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-hexadecimal",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-system-bus",
+            "ok": true
+          }
+        ]
+      }
+    ]
+  }
 }
