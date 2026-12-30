@@ -16,8 +16,8 @@
   "next": "C01-L09",
   "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
   "L09": {
-    "checked": 86,
-    "withoutExplicitReturnInDocument": 43,
+    "checked": 99,
+    "withoutExplicitReturnInDocument": 49,
     "results": [
       {
         "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
@@ -663,6 +663,122 @@
         "checks": [
           {
             "anchor": "ref-kb-pdf-standards",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/iv-plan-gobierno-abierto.mdx",
+        "id": "Fuentes.GobiernoAbierto.IVPlan",
+        "sha": "27ab6a86f14cb35252d48f850be452c88a69cc65",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-gobierno-abierto-iv",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-39-2015.md",
+        "id": "Fuentes.BOE.L39de2015",
+        "sha": "cc8c6bfd6e686f718693ebfe9fc894a952b8270c",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-ley39-2015-art11",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ley39-2015-art44",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/lo-3-1981.md",
+        "id": "Fuentes.BOE.LO3de1981",
+        "sha": "dc9f89f98064966b2b7b1de7b43d22efac74527e",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-lo3-1981-art3",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md",
+        "id": "Fuentes.BOE.NTI.Intermediacion",
+        "sha": "4efee109869b61b3d8e491245b80bbc7981c05dc",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-nti-intermediacion",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/rd-1553-2005.mdx",
+        "id": "Fuentes.BOE.RD1553de2005",
+        "sha": "4fb54de2d9974c70e80edd286bcfddcfb3b719d7",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dni-validez-historica",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/rd-311-2022.md",
+        "id": "Fuentes.BOE.RD311de2022",
+        "sha": "191e8868f4289f98c3faef59912a57f5b4338445",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ens-art13",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ens-compromiso",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ens-criptografia",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-security-dimensions",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/rd-4-2010.md",
+        "id": "Fuentes.BOE.RD4de2010",
+        "sha": "a5d78fa8c2072d9b44effdfed18e81bb1a5cdcbf",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-eni-da1",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md",
+        "id": "Fuentes.BOE.RIA2024",
+        "sha": "e5a642a7ba53025e030097d52eee7ddc599b9b39",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ai-oversight",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ai-act-contraste",
             "ok": true
           }
         ]
