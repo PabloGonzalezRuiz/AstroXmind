@@ -60,3 +60,6 @@ Run 52714936702 SUCCESS; artifact 18224609590 downloaded and ZIP CRC verified lo
 
 ## Priority switch — user approved
 R17 physical acceptance deferred, candidate preserved unchanged. R15 semantic review remains pending. Advance independent R18 isolated wiki build and strategic navigation, then R19 publication preparation without production deployment; continue R20/R21 exam audit independently. Reuse run 52714327590 build and anchor evidence before repeating work. No Codex or paid API.
+
+## Priority override — 2026 first (user approved)
+Suspend W24/2023 at e4dc18e; preserve all evidence. R17 remains deferred. Priority: 2026 full exam closure, current syllabus novelties and tribunal evidence, 2024, then 2023. No production, Codex, paid API or new engines. Instant batches of 15 groups: N26-01 recover definitive A/B and bank; N26-02 reconcile existing checkpoints and current route; N26-03–11 audit 135 groups/540 reference options and 270 model occurrences, preserve exact mappings and annulments; N26-12 consolidate and verify; NEW-01 current syllabus novelties; N24-01 resume 2024. Never equate historical route match with semantic certification. Wiki preview may finish independently.
