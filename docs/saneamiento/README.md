@@ -8,6 +8,18 @@ Este índice sustituye las prioridades de ASTRO-SANEAMIENTO-01, ROADMAP, 09-cont
 
 Abrir **TAI-Enero-2027-V4-B03.xmind** en la hoja 01. Es la copia posterior de estudio. Comparada con **TAI-Enero-2027-Vinculado.xmind**, conserva los 24.793 IDs, 175 hojas y 14.650 enlaces internos resueltos. Difieren 101 títulos y 103 notas. Conservar ambas. En Windows, extraer **AstroXmind-Wiki-Vinculada.zip** y abrir Abrir-NAV-04.cmd. En [Aprobado estratégico](../../src/content/docs/tai/aprobado-estrategico.md) entrar en las convocatorias y seguir «Nota de examen» para volver desde la explicación a cada modelo.
 
+## Recuperación documental y de preguntas · corte b220e45b
+
+El [catálogo de 2026](../tai-kb/unify-2023-2024-2026/questions-2026.json) recupera los 270 enunciados que estaban a null. Existían en las seis páginas de examen. Se compararon por UID con el banco de origen, conservando el texto público y sus saltos de línea. [El generador](../tai-kb/unify-2023-2024-2026/rebuild.mjs) comprueba la huella conjunta. Las ocho entradas históricas produjeron diez JSON y solo cambió el de 2026. Se verificó que, al retirar los 270 enunciados, se reproduce su estructura anterior. No se modificaron opciones, dictámenes, vigencia ni pesos. Prevalecen las definitivas de la wiki sobre las primeras respuestas del banco.
+
+**Archivo privado de consulta.** En AstroXmind-Preguntas-1950.zip, abrir Inicio.html después de extraer. Son 1.950 UID distintos con 7.800 opciones, contando modelos y reservas. Se conservan 675 de TAI libre del recorrido, 220 de 2019 (135 libres y 85 de promoción interna), 425 de promoción interna posterior y 630 de GSI. Las 220 respuestas de 2019 coinciden con ambas plantillas definitivas extraídas de los PDF. Los 405 ID del MVP se cruzaron por PDF, sección, reserva y número, sin diferencias de enunciado, opciones, respuesta histórica o página. Se adjuntan las dos clasificaciones de 895 registros y las 49 propuestas de vínculo para 48 preguntas, sin aprobarlas automáticamente. Las 59 referencias de otros bancos en V4-B03 se identificaron en promoción interna (33) y GSI (26).
+
+**Documentación y navegación.** En AstroXmind-Memoria-Documental.zip, empezar por Guia/LEEME.txt. El corte comprende 4.164 commits de AstroXmind, 828 de xmind-md y 831 de xmind-md-ts. El archivo recupera 13.387 objetos históricos distintos de documentación, datos y recursos, con sus rutas y commits. Se inspeccionaron 343 ficheros adicionales de la Biblioteca, 15 ficheros de convocatoria en la rama privada y 56 artefactos específicos de Actions. Los demás artefactos no quedan certificados. Se conservan las bases de demostración fuera del seguimiento personal.
+
+De 4.067 ID de navegación detectados, 401 permanecen en la wiki y 3.450 en el corpus privado. Los [216 cruces por slug](identidades.json) indican ID anterior, ID actual, slug, commit testigo, blob anterior, comparación del cuerpo, igualdad del título y contraste legal. Hay 42 cuerpos iguales, dos con cambios de referencias, uno ampliado y 171 variantes. De estas últimas, 170 contienen texto legal comparable, 70 literal y 100 con el texto anterior íntegro tras un epígrafe. Se mantienen por separado las elaboraciones, el piloto TCL y las variantes históricas. Estos cruces no autorizan reasignar identidades.
+
+**Mapas históricos.** Se contrastaron 13 ediciones de estudio y un piloto. Ningún UID de pregunta encontrado en estos mapas queda fuera de V4-B03. CHAIN-LITE-29 conserva 358 referencias de contenido localizadas en el mapa y la [entrada de convocatorias](../../src/content/docs/tai/convocatorias.md). En Mapas/Contraste.html se pueden comparar 317 títulos o fragmentos anteriores sin coincidencia textual completa con sus 244 destinos actuales. Mapas/Consulta.html incluye además diferencias de notas y metadatos. La presencia del destino no demuestra que la explicación sea equivalente. Revisar primero esos fragmentos antes de retirar una edición histórica. No se sustituye el mapa de estudio.
+
 ## Resultado de integración
 
 | Indicador | e4610ac4 | Candidata |
@@ -100,3 +112,5 @@ Los inventarios de origen no reflejan los cierres posteriores. Se verificaron la
 - AstroXmind-Corpus-Reconciliado.zip · `10488ad5aed4d3936bcd2cc41195b2a08a96a3805bd3cbe5e723eb9481788b3d`
 - AstroXmind-Fuentes-51.zip · `00ac1b807e5905acece2c86d229990e8c843b3e43545bcb6ad9d28de7293b898`
 - AstroXmind-Respaldo-20261230.zip · `3fefad58df54a67df569844648aa67344770e7e94072e1d05a9c23b4d67f72d1`
+- AstroXmind-Preguntas-1950.zip · `cca747080eb180258d3888df63fdc3e318d77e85d2ed244918bb62720b6c9931`
+- AstroXmind-Memoria-Documental.zip · `796e768e0273c1431ad1e63e3ce61c382eef696ad97cd78d5dc8193fc1d47b35`

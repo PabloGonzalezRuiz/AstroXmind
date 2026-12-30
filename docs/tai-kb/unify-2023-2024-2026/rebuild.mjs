@@ -542,6 +542,25 @@ if(!sourceDir||!outputDir)throw Error('Usage: node rebuild.mjs <pinned-input-fil
 if(fs.existsSync(outputDir))throw Error('Output directory must not already exist.');
 const inputs=names.map(n=>{const b=fs.readFileSync(path.join(sourceDir,n)); const hash=crypto.createHash('sha1').update(Buffer.from('blob '+b.length+String.fromCharCode(0))).update(b).digest('hex');if(hash!==expected[n])throw Error('Input blob SHA mismatch: '+n+' '+hash);return JSON.parse(b)});
 const o=build(inputs,cfg);
+// Se restituye únicamente el enunciado público del mismo UID, tras verificar el conjunto.
+const pages=new URL('../../../src/content/docs/tai/convocatorias/2026/',import.meta.url);
+const stems=new Map();
+for(const name of fs.readdirSync(pages).filter(n=>n.endsWith('.md'))){
+  const page=fs.readFileSync(new URL(name,pages),'utf8');
+  for(const [,uid,body] of page.matchAll(/<h3 id="ref-(q-[a-f0-9]{64})">[^<]*<\/h3>\s*<p>([\s\S]*?)<\/p>/g)){
+    if(stems.has(uid))throw Error('UID repetido '+uid);
+    stems.set(uid,body.replace(/<br *\/>/g,'\n').replaceAll('&gt;','>').replaceAll('&lt;','<').replaceAll('&amp;','&'));
+  }
+}
+const recovered=o.questions[2026].flatMap(q=>q.occurrences).map(item=>{
+  const stem=stems.get(item.uid);
+  if(!stem || item.stem!==null)throw Error('Revisar enunciado '+item.uid);
+  item.stem=stem;
+  return [item.uid,stem];
+});
+const digest=crypto.createHash('sha256').update(JSON.stringify(recovered)).digest('hex');
+if(stems.size!==270 || digest!=='a59cb3bd673d2d10597feb6dc5cf0371c64996c98a7a42171e164bb3a5a437d3')throw Error('Enunciados 2026 distintos del corte verificado');
+
 const {units,...meta}=o.catalog;const shards=[];for(let i=0;i<units.length;i+=200){let name='catalog-'+String(shards.length+1).padStart(2,'0')+'.json';shards.push({name,units:units.slice(i,i+200)})};
 const files={'catalog-index.json':{...meta,count:units.length,shards:shards.map(x=>({file:x.name,count:x.units.length,first:x.units[0].key,last:x.units.at(-1).key}))},...Object.fromEntries(shards.map(x=>[x.name,x.units])),'routes.json':o.routeManifest,'audit.json':o.audit,...Object.fromEntries(Object.entries(o.questions).map(([y,q])=>['questions-'+y+'.json',q]))};
 fs.mkdirSync(outputDir,{recursive:true});for(const [n,v] of Object.entries(files))fs.writeFileSync(path.join(outputDir,n),JSON.stringify(v)+'\n');
