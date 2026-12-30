@@ -1,6 +1,8 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
+
 # Índice histórico de planes
 
-La [hoja de ruta](ROADMAP.md) mantiene el estado operativo. Las siguientes entradas conservan su contexto original.
+Las siguientes entradas conservan su contexto original.
 
 ## Archivo de fase 0
 

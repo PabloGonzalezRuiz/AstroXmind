@@ -1,3 +1,5 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](../saneamiento/README.md).
+
 # Ramas y propuestas al inicio del 14-12-2026
 
 289 ramas de origen incluida main y 35 PR abiertas antes de esta campaña. Ver [detalle](refs.json) para SHA, ancestro común, rutas y PR en orden número, rama, SHA, título y borrador. A/R cuenta commits exclusivos de rama y main. Δ cuenta rutas tocadas desde el ancestro común cuyo estado final difiere de main, incluidas bajas. Una diferencia puede proceder de una edición posterior en main. Revisar esas rutas antes de rescatar trabajo.

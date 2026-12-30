@@ -1,3 +1,5 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
+
 # JSON-05 — Continuidad experimental
 
 Fecha: 2026-12-17. Estado: pendiente de ejecución. Este documento registra decisiones del operador; no acredita implementación ni congelación efectiva.

@@ -1,3 +1,5 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
+
 # Decisiones vigentes
 
 ## Corte vigente TT-05 · 06-12-2026
