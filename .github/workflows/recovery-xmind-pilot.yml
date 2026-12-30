@@ -1,0 +1,82 @@
+name: Recovery XMind independent pilot
+on:
+  push:
+    branches: [lab/recovery-ci-01]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cdcaf20ce59bf98707c5ee4df0d215e0616969e5
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run navigation:check
+      - run: npm run test:navigation
+      - run: npm run semantic:check
+      - run: npm run prepare:tt05
+      - name: Locate original export entry point
+        run: git grep -n createSemanticArchive || true
+      - name: Resolve all strategic references using existing navigation
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const index=loadNavigation(process.cwd());
+          const route=readFileSync('src/content/docs/tai/aprobado-estrategico.md','utf8');
+          const refs=[...route.matchAll(/\[([^\]]+)\]\(doc:([^#)]+)(?:#([^)]*))?\)/g)].map((m,i)=>({ordinal:i+1,label:m[1],id:m[2],anchor:m[3]||null,path:index.nodes[m[2]]?.sourcePath||null}));
+          const missing=refs.filter(r=>!r.path);
+          writeFileSync('recovery-targets.json',JSON.stringify({count:refs.length,missing,refs},null,2));
+          console.log(JSON.stringify({count:refs.length,missing}));
+          if(refs.length!==490||missing.length)process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-targets
+          path: recovery-targets.json
+      - name: Export strategic pilot using original converter
+        if: always()
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {createSemanticArchive} from './src/lib/xmind-pmd.mjs';
+          import * as core from './public/generated/tt05-core-0a9b5ec5e495.mjs';
+          const hash=s=>createHash('sha256').update(s).digest('hex');
+          const {refs}=JSON.parse(readFileSync('recovery-targets.json','utf8'));
+          const r=refs.find(r=>r.anchor&&r.id==='Fuentes.RFC4301')??refs.find(r=>r.anchor);
+          const source=readFileSync('src/content/docs/'+r.path,'utf8');
+          const anchors=[...source.matchAll(/\bid=["']([^"']+)["']/g)];
+          const hit=anchors.findIndex(m=>m[1]===r.anchor);
+          if(hit<0)throw Error('Pilot anchor not explicit');
+          const start=source.lastIndexOf('\n',anchors[hit].index)+1;
+          const end=hit+1<anchors.length?source.lastIndexOf('\n',anchors[hit+1].index)+1:source.length;
+          const slice=source.slice(start,end);
+          const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+          const lines=slice.split('\n').filter(s=>s.trim());
+          const rows=lines.map((s,i)=>[{key:String(i+1),level:0,role:'content',readable:true,labelHtml:esc(s)}]);
+          const topicIds=new Map(lines.map((s,i)=>[String(i+1),hash(r.id+'#'+r.anchor+':'+i).slice(0,32)]));
+          const {archive}=createSemanticArchive(core,'',r.label,undefined,new Map(),hash(slice),{formatVersion:'DL',rows,syntheticRoot:true,rootId:hash(r.id+'#'+r.anchor).slice(0,32),topicIds,generic:true});
+          const doc=core.readNativeXMind(archive);
+          const root=doc.sheets[0].topics[0];
+          root.raw.notes={plain:{content:JSON.stringify({reference:r,sourceSha256:hash(source),sectionSha256:hash(slice),original:slice})}};
+          const bytes=core.zipSync(Object.fromEntries(doc.entries.map(e=>[e.name,e.name==='content.json'?core.strToU8(JSON.stringify(doc.content)):e.readBytes()])));
+          const check=core.readNativeXMind(bytes);
+          if(check.sheets[0].topics.length!==lines.length+1)throw Error('Pilot topic count mismatch');
+          writeFileSync('recovery-pilot.xmind',bytes);
+          writeFileSync('recovery-pilot.json',JSON.stringify({reference:r,topics:check.sheets[0].topics.length,sha256:hash(bytes),diagnostics:check.diagnostics},null,2));
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-pilot
+          path: |
+            recovery-pilot.xmind
+            recovery-pilot.json
