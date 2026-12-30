@@ -16,8 +16,8 @@
   "next": "C01-L09",
   "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
   "L09": {
-    "checked": 28,
-    "withoutExplicitReturnInDocument": 3,
+    "checked": 41,
+    "withoutExplicitReturnInDocument": 12,
     "results": [
       {
         "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
@@ -207,6 +207,138 @@
           },
           {
             "anchor": "ref-kb-system-bus",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4180.md",
+        "id": "Fuentes.RFC4180",
+        "sha": "717b5dcaac36ec475d8baebe0308b37d34e83962",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-csv",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-file-systems.md",
+        "id": "Fuentes.Microsoft.FileSystems",
+        "sha": "6e0a807c2a5ef539180128886306fd3d98b8d1bb",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-filesystem-interoperability",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/hdmi-specification.md",
+        "id": "Fuentes.HDMI.Specification",
+        "sha": "b71c0b8fb5dd29d7989119ffcb761e52bfdfa9c8",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-hdmi-bandwidth",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/apple-platform-security.md",
+        "id": "Fuentes.Apple.PlatformSecurity",
+        "sha": "b69b8e19564334d19d5120be8fbad97a1eca2f8d",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-ios-sandbox",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8011.md",
+        "id": "Fuentes.RFC8011",
+        "sha": "ceac95c040bc1882ecef0fd5417edee18b28c486",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-ipp",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8259.md",
+        "id": "Fuentes.RFC8259",
+        "sha": "11ffe0a018970dddb269b7611d30700b97b6ab31",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-json-types",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md",
+        "id": "Fuentes.Kimball.DimensionalModeling",
+        "sha": "17752b0260ce64123ec164eecb87fbfca081922d",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-kb-kimball-outrigger",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-dimensional",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-star-snowflake",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-olap-cube",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/sata-io.md",
+        "id": "Fuentes.SATAIO",
+        "sha": "53e6aaf376a95d5ced89dff904d3d106fc8e55b6",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-sata",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md",
+        "id": "Fuentes.Microsoft.SQLML",
+        "sha": "2550402f2c5567c6b2c530d90fef8a293b3d8b28",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-sql-server-ml",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/usb-if.md",
+        "id": "Fuentes.USBIF",
+        "sha": "8b1758e520f227717ca546a7babc5233c453f19e",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-usb",
             "ok": true
           }
         ]
