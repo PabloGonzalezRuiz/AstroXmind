@@ -1,0 +1,340 @@
+[
+  {
+    "file": "01-manual.md",
+    "expected_tokens": [
+      "Conectar el equipo.",
+      "Comprobar el servicio."
+    ],
+    "expected_headings": [
+      "Manual técnico",
+      "Instalación",
+      "Verificación"
+    ],
+    "bytes": 98,
+    "ms": 1.68,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "order_ok": true,
+    "headings_found": 3,
+    "titles": [
+      "Manual técnico",
+      "Instalación",
+      "Verificación"
+    ],
+    "warnings": [],
+    "nodes": 4
+  },
+  {
+    "file": "02-programacion.md",
+    "expected_tokens": [
+      "# comentario interno",
+      "print(42)",
+      "42"
+    ],
+    "expected_headings": [
+      "Python",
+      "Ejemplo",
+      "Resultado"
+    ],
+    "bytes": 85,
+    "ms": 0.52,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 3,
+    "order_ok": true,
+    "headings_found": 3,
+    "titles": [
+      "Python",
+      "Ejemplo",
+      "Resultado"
+    ],
+    "warnings": [],
+    "nodes": 4
+  },
+  {
+    "file": "03-apuntes.txt",
+    "expected_tokens": [
+      "La membrana regula el intercambio.",
+      "Contiene material genético."
+    ],
+    "expected_headings": [
+      "BIOLOGÍA",
+      "La célula",
+      "El núcleo"
+    ],
+    "bytes": 98,
+    "ms": 1.0,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "order_ok": true,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [],
+    "nodes": 1
+  },
+  {
+    "file": "04-setext.md",
+    "expected_tokens": [
+      "Medición estable."
+    ],
+    "expected_headings": [
+      "Informe",
+      "Resultados"
+    ],
+    "bytes": 59,
+    "ms": 0.48,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 1,
+    "order_ok": true,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [],
+    "nodes": 1
+  },
+  {
+    "file": "05-tabla.md",
+    "expected_tokens": [
+      "Equipo",
+      "Estado",
+      "Router",
+      "Activo"
+    ],
+    "expected_headings": [
+      "Inventario"
+    ],
+    "bytes": 68,
+    "ms": 0.43,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "order_ok": true,
+    "headings_found": 1,
+    "titles": [
+      "Inventario"
+    ],
+    "warnings": [],
+    "nodes": 2
+  },
+  {
+    "file": "06-manual.docx",
+    "expected_tokens": [
+      "Asignar una dirección IP.",
+      "Verificar conectividad."
+    ],
+    "expected_headings": [
+      "Manual de redes",
+      "Configuración",
+      "Pruebas"
+    ],
+    "bytes": 36689,
+    "ms": 33.76,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "order_ok": true,
+    "headings_found": 3,
+    "titles": [
+      "Manual de redes",
+      "Configuración",
+      "Pruebas"
+    ],
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ],
+    "nodes": 4
+  },
+  {
+    "file": "07-listas.docx",
+    "expected_tokens": [
+      "Abrir consola",
+      "Ejecutar diagnóstico",
+      "Cerrar sesión"
+    ],
+    "expected_headings": [
+      "Procedimiento"
+    ],
+    "bytes": 36668,
+    "ms": 22.87,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 3,
+    "order_ok": true,
+    "headings_found": 1,
+    "titles": [
+      "Procedimiento"
+    ],
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ],
+    "nodes": 2
+  },
+  {
+    "file": "08-tabla.docx",
+    "expected_tokens": [
+      "Equipo",
+      "Estado",
+      "Servidor",
+      "Operativo"
+    ],
+    "expected_headings": [
+      "Informe"
+    ],
+    "bytes": 36762,
+    "ms": 20.62,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "order_ok": true,
+    "headings_found": 1,
+    "titles": [
+      "Informe"
+    ],
+    "warnings": [
+      "body:1: verify merged cells and header semantics",
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ],
+    "nodes": 2
+  },
+  {
+    "file": "09-cabecera.docx",
+    "expected_tokens": [
+      "Texto principal",
+      "Cabecera exclusiva",
+      "Pie exclusivo"
+    ],
+    "expected_headings": [
+      "Memoria"
+    ],
+    "bytes": 37716,
+    "ms": 20.1,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 1,
+    "order_ok": null,
+    "headings_found": 1,
+    "titles": [
+      "Memoria"
+    ],
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ],
+    "nodes": 2
+  },
+  {
+    "file": "10-informe.pdf",
+    "expected_tokens": [
+      "La medicion es estable.",
+      "El equipo funciona."
+    ],
+    "expected_headings": [
+      "Informe tecnico",
+      "Resultados",
+      "Conclusiones"
+    ],
+    "bytes": 1471,
+    "ms": 13.21,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "order_ok": true,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ],
+    "nodes": 1
+  },
+  {
+    "file": "11-columnas.pdf",
+    "expected_tokens": [
+      "Columna izquierda uno",
+      "Columna izquierda dos",
+      "Columna derecha uno",
+      "Columna derecha dos"
+    ],
+    "expected_headings": [],
+    "bytes": 1406,
+    "ms": 3.02,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "order_ok": false,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ],
+    "nodes": 1
+  },
+  {
+    "file": "12-tabla.pdf",
+    "expected_tokens": [
+      "Equipo",
+      "Estado",
+      "Servidor",
+      "Operativo"
+    ],
+    "expected_headings": [],
+    "bytes": 1396,
+    "ms": 2.18,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "order_ok": true,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ],
+    "nodes": 1
+  },
+  {
+    "file": "13-escaneo.pdf",
+    "expected_tokens": [
+      "Texto exclusivo de imagen"
+    ],
+    "expected_headings": [],
+    "bytes": 3177,
+    "ms": 9.34,
+    "ok": true,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 0,
+    "order_ok": false,
+    "headings_found": 0,
+    "titles": [],
+    "warnings": [
+      "Page 1: no native text; review or enable OCR",
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ],
+    "nodes": 1
+  }
+]

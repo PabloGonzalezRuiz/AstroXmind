@@ -1,0 +1,348 @@
+[
+  {
+    "id": 3,
+    "title": "§ 3. Ley Orgánica del Tribunal Constitucional",
+    "status": "ok",
+    "seconds": 0.137,
+    "counts": {
+      "document": 1,
+      "heading": 70,
+      "title": 9,
+      "chapter": 13,
+      "article": 37,
+      "section": 2,
+      "disposition": 10
+    },
+    "fragment_equal": true,
+    "body_preserved": true
+  },
+  {
+    "id": 4,
+    "title": "§ 4. Ley Orgánica del Defensor del Pueblo",
+    "status": "ok",
+    "seconds": 0.055,
+    "counts": {
+      "document": 1,
+      "heading": 8,
+      "title": 4,
+      "chapter": 16,
+      "article": 30,
+      "disposition": 2
+    },
+    "fragment_equal": true,
+    "body_preserved": true
+  },
+  {
+    "id": 9,
+    "title": "§ 9. Ley de medidas para la reforma de la Función Pública",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 6,
+      "article": 30,
+      "chapter": 7,
+      "disposition": 44
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.303
+  },
+  {
+    "id": 13,
+    "title": "§ 13. Ley de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 1,
+      "chapter": 5,
+      "article": 20,
+      "disposition": 23
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.066
+  },
+  {
+    "id": 17,
+    "title": "§ 17. Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "title": 6,
+      "article": 46,
+      "chapter": 10,
+      "disposition": 20,
+      "annex": 1
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.205
+  },
+  {
+    "id": 23,
+    "title": "§ 23. Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "chapter": 3,
+      "article": 9,
+      "disposition": 2,
+      "annex": 2
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.057
+  },
+  {
+    "id": 25,
+    "title": "§ 25. Ley de reforma legislación civil y procesal para el apoyo a personas con discapacidad",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 9,
+      "disposition": 11
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.056
+  },
+  {
+    "id": 30,
+    "title": "§ 30. Esquema Nacional de Seguridad",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 5,
+      "chapter": 7,
+      "article": 41,
+      "disposition": 8,
+      "annex": 4
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.264
+  },
+  {
+    "id": 31,
+    "title": "§ 31. Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "chapter": 12,
+      "article": 29,
+      "disposition": 11,
+      "annex": 1
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.085
+  },
+  {
+    "id": 32,
+    "title": "§ 32. Norma Técnica de Interoperabilidad de Catálogo de estándares",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 5,
+      "annex": 1
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.066
+  },
+  {
+    "id": 33,
+    "title": "§ 33. Norma Técnica de Interoperabilidad de Documento Electrónico",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 8,
+      "annex": 3
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.101
+  },
+  {
+    "id": 34,
+    "title": "§ 34. Norma Técnica de Interoperabilidad de Digitalización de Documentos",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 5
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.029
+  },
+  {
+    "id": 35,
+    "title": "§ 35. Norma Técnica de Interoperabilidad de Expediente Electrónico",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 5,
+      "part": 5,
+      "annex": 2
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.082
+  },
+  {
+    "id": 36,
+    "title": "§ 36. Norma Técnica de Interoperabilidad de Política de Firma y Sello Electrónicos y Certificados",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 8
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.055
+  },
+  {
+    "id": 37,
+    "title": "§ 37. Política de Firma Electrónica y de Certificados de la Administración General del Estado",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 5,
+      "annex": 1
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.028
+  },
+  {
+    "id": 38,
+    "title": "§ 38. Norma Técnica de Interoperabilidad de Protocolos de intermediación de datos",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 3,
+      "annex": 2
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.608
+  },
+  {
+    "id": 39,
+    "title": "§ 39. Norma Técnica de Interoperabilidad de Relación de modelos de datos",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 8,
+      "annex": 2
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.118
+  },
+  {
+    "id": 40,
+    "title": "§ 40. Norma Técnica de Interoperabilidad de Política de gestión de documentos electrónicos",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 11
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.034
+  },
+  {
+    "id": 41,
+    "title": "§ 41. Norma Técnica de Interoperabilidad de requisitos de conexión a la red de comunicaciones ",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 5
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.047
+  },
+  {
+    "id": 42,
+    "title": "§ 42. Norma Técnica de Interoperabilidad de Procedimientos de copiado auténtico y conversión",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 8
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.031
+  },
+  {
+    "id": 43,
+    "title": "§ 43. Norma Técnica de Interoperabilidad de Reutilización de recursos de la información",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "annex": 6
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.108
+  },
+  {
+    "id": 44,
+    "title": "§ 44. Norma Técnica de Interoperabilidad de Modelo de Datos para el intercambio de asientos",
+    "status": "ok",
+    "seconds": 4.238,
+    "counts": {
+      "document": 1,
+      "heading": 4,
+      "part": 7,
+      "annex": 6
+    },
+    "fragment_equal": true,
+    "body_preserved": true
+  },
+  {
+    "id": 47,
+    "title": "§ 47. Reglamento de actuación y funcionamiento del sector público por medios electrónicos",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 2,
+      "article": 66,
+      "disposition": 16,
+      "title": 5,
+      "chapter": 7,
+      "section": 6,
+      "annex": 1
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.223
+  },
+  {
+    "id": 49,
+    "title": "§ 49. Ley que modifica la Ley sobre reutilización de la información del sector público",
+    "status": "ok",
+    "counts": {
+      "document": 1,
+      "heading": 1,
+      "disposition": 6
+    },
+    "fragment_equal": true,
+    "body_preserved": true,
+    "seconds": 0.032
+  }
+]

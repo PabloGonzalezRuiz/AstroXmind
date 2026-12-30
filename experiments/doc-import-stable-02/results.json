@@ -1,0 +1,182 @@
+[
+  {
+    "file": "01-manual.md",
+    "seconds": 0.0020188349999443744,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "expected": 2,
+    "headings_found": 3,
+    "headings_expected": 3,
+    "warnings": []
+  },
+  {
+    "file": "02-programacion.md",
+    "seconds": 0.0005022470004405477,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 3,
+    "expected": 3,
+    "headings_found": 3,
+    "headings_expected": 3,
+    "warnings": []
+  },
+  {
+    "file": "03-apuntes.txt",
+    "seconds": 0.0007436319992848439,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "expected": 2,
+    "headings_found": 3,
+    "headings_expected": 3,
+    "warnings": [
+      "TXT: inferred headings; review"
+    ]
+  },
+  {
+    "file": "04-setext.md",
+    "seconds": 0.0007653940001546289,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 1,
+    "expected": 1,
+    "headings_found": 2,
+    "headings_expected": 2,
+    "warnings": []
+  },
+  {
+    "file": "05-tabla.md",
+    "seconds": 0.00034592199972394155,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "expected": 4,
+    "headings_found": 1,
+    "headings_expected": 1,
+    "warnings": []
+  },
+  {
+    "file": "06-manual.docx",
+    "seconds": 0.018952899000396428,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "expected": 2,
+    "headings_found": 3,
+    "headings_expected": 3,
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ]
+  },
+  {
+    "file": "07-listas.docx",
+    "seconds": 0.013365586999498191,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 3,
+    "expected": 3,
+    "headings_found": 1,
+    "headings_expected": 1,
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ]
+  },
+  {
+    "file": "08-tabla.docx",
+    "seconds": 0.008861854999850038,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "expected": 4,
+    "headings_found": 1,
+    "headings_expected": 1,
+    "warnings": [
+      "body:1: verify merged cells and header semantics",
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ]
+  },
+  {
+    "file": "09-cabecera.docx",
+    "seconds": 0.012721216000500135,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 1,
+    "expected": 3,
+    "headings_found": 1,
+    "headings_expected": 1,
+    "warnings": [
+      "Review inline formatting, hyperlinks, notes, headers and footers"
+    ]
+  },
+  {
+    "file": "10-informe.pdf",
+    "seconds": 0.014003770999806875,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 2,
+    "expected": 2,
+    "headings_found": 3,
+    "headings_expected": 3,
+    "warnings": [
+      "PDF: inferred typographic headings; review",
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ]
+  },
+  {
+    "file": "11-columnas.pdf",
+    "seconds": 0.00560639600007562,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "expected": 4,
+    "headings_found": 0,
+    "headings_expected": 0,
+    "warnings": [
+      "Page 1: two-column order inferred; review",
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ]
+  },
+  {
+    "file": "12-tabla.pdf",
+    "seconds": 0.004746388000057777,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 4,
+    "expected": 4,
+    "headings_found": 0,
+    "headings_expected": 0,
+    "warnings": [
+      "Page 1: Borderless grid inferred; review table versus aligned labels",
+      "Page 1: table reconstructed; verify header semantics",
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ]
+  },
+  {
+    "file": "13-escaneo.pdf",
+    "seconds": 0.9079326579994813,
+    "deterministic": true,
+    "original_equal": true,
+    "fragments_equal": true,
+    "found": 0,
+    "expected": 1,
+    "headings_found": 0,
+    "headings_expected": 0,
+    "warnings": [
+      "Page 1: OCR output requires review",
+      "Generic PDF: physical lines retained; paragraph reconstruction, inferred column order and mixed typography require review; table and image candidates retained in JSON"
+    ]
+  }
+]

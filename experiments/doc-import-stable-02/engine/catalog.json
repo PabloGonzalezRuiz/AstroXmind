@@ -1,0 +1,39 @@
+{
+  "representations": {
+    "tree": {
+      "label": "Gráfico de árbol",
+      "icon": "network"
+    },
+    "treetable": {
+      "label": "Tabla árbol",
+      "icon": "table-properties"
+    },
+    "matrix": {
+      "label": "Matrix",
+      "icon": "grid-3x3"
+    }
+  },
+  "logical": {
+    "document": "folder-open",
+    "title": "folder-tree",
+    "chapter": "folder",
+    "section": "folders",
+    "article": "file-text",
+    "disposition": "file-check",
+    "part": "folder",
+    "heading": "heading",
+    "generic": "file-text",
+    "unknown": "file-question",
+    "subsection": "folder",
+    "annex": "paperclip"
+  },
+  "defaults": {
+    "article": "treetable",
+    "disposition": "treetable"
+  },
+  "fallback": "tree",
+  "uncertain": [
+    "unknown"
+  ],
+  "warning_icon": "alert-circle"
+}
