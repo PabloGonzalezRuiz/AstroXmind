@@ -1,5 +1,8 @@
 # TAI · Aprobado estratégico — recorrido de estudio en la wiki
 
+**Actualización operativa 30-12-2026:** [Cierre Enero 2027 por microtareas](tai-enero-microtareas.md). Base cdcaf20: 489 destinos de estudio + 1 auxiliar, 131 referencias adicionales frente a CHAIN-LITE-29, ninguna eliminada. CI aislada [52641425400](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/52641425400) SUCCESS; no equivale a exportación ni aceptación física. R01 PASS; siguiente R02–R04. W24 pendiente. Sin producción.
+
+
 **TAI-WIKI-ESTRATEGICO · aprobado en conversación el 28-12-2026.** Nombre visible propuesto: «TAI · Aprobado estratégico», subtítulo «Temario mínimo prioritario». No es garantía de aprobado. Objetivo: estudiar desde la wiki en enero de 2027, no desarrollar funcionalidades adicionales. Mantener el XMind ACCEPT-01 como referencia y realizar su aceptación física independientemente. La wiki no debe esperar al cierre de todas las relaciones pregunta/opción pendientes si los destinos de la ruta están verificados.
 
 ## Fuente y alcance
