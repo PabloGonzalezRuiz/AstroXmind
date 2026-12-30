@@ -16,8 +16,8 @@
   "next": "C01-L09",
   "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
   "L09": {
-    "checked": 41,
-    "withoutExplicitReturnInDocument": 12,
+    "checked": 77,
+    "withoutExplicitReturnInDocument": 43,
     "results": [
       {
         "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
@@ -339,6 +339,230 @@
         "checks": [
           {
             "anchor": "ref-kb-usb",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/google-ml-crash-course.md",
+        "id": "Fuentes.Google.MLCrashCourse",
+        "sha": "4485343661e0e9f84989c3f3547cf514d884f0c2",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ml-paradigms",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ml-tasks",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ml-splits",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ml-generalization",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ml-metrics",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ml-training",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/google-llm.md",
+        "id": "Fuentes.Google.LLM",
+        "sha": "204b13c418d51ac9ebcf3cd942860008c4221d4c",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-genai",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-transformer",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-llm",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-tokens",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-embeddings",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-rag",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-finetuning",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-prompts",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-agents",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ccn-ia-ens.md",
+        "id": "Fuentes.CCN.IAENS",
+        "sha": "3e14a7070711891b7ee57aa13b1af30698471414",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ai-ens",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md",
+        "id": "Fuentes.AEPD.IAGenerativa",
+        "sha": "03e9e70827e981934cb63c5c745909708e3faf1e",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ai-risk",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ai-hallucination",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ai-privacy",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/owasp-genai.md",
+        "id": "Fuentes.OWASP.GenAI",
+        "sha": "fbdb80fc886cdbf8d568d62e089c06104dfd4ddb",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ai-injection",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-ai-agency",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md",
+        "id": "Fuentes.IBM.DataWarehouse",
+        "sha": "17dbfbda01507757bc37c77428989822e7e0eceb",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-bi",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-oltp-olap",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-etl-elt",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-data-warehouse",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-data-mart-lake",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-kpi-dashboard",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-olap-storage.md",
+        "id": "Fuentes.Microsoft.OLAPStorage",
+        "sha": "c9b654713cc5ae31d7ada78d7b87bfcc3ee3767a",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-olap-storage",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ccn-soluciones.md",
+        "id": "Fuentes.CCN.Soluciones",
+        "sha": "8e8d57042c03e70ea9283aecfc57be639599aad5",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ccn-ada-contraste",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ccn-elena",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ccn-emma",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ccn-lucia",
+            "ok": true
+          },
+          {
+            "anchor": "ref-ccn-carla",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/scrum-guide.md",
+        "id": "Fuentes.Scrum.Guide",
+        "sha": "2ffd955cca57438ce140cf3ba842bef4772238e4",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-dev-methods",
+            "ok": true
+          },
+          {
+            "anchor": "ref-p-scrum",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/github-actions.md",
+        "id": "Fuentes.GitHub.Actions",
+        "sha": "216f0e28c9868fff53d6204d80f7c103045acbdd",
+        "return": false,
+        "checks": [
+          {
+            "anchor": "ref-p-ci",
             "ok": true
           }
         ]
