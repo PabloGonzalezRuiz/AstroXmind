@@ -63,3 +63,6 @@ R17 physical acceptance deferred, candidate preserved unchanged. R15 semantic re
 
 ## Priority override — 2026 first (user approved)
 Suspend W24/2023 at e4dc18e; preserve all evidence. R17 remains deferred. Priority: 2026 full exam closure, current syllabus novelties and tribunal evidence, 2024, then 2023. No production, Codex, paid API or new engines. Instant batches of 15 groups: N26-01 recover definitive A/B and bank; N26-02 reconcile existing checkpoints and current route; N26-03–11 audit 135 groups/540 reference options and 270 model occurrences, preserve exact mappings and annulments; N26-12 consolidate and verify; NEW-01 current syllabus novelties; N24-01 resume 2024. Never equate historical route match with semantic certification. Wiki preview may finish independently.
+
+## Anti-duplication override
+Prior conversations record DISTRACTORS-13/14 completing 2026 135/135 groups, and 2024/2023 FULL-CLOSE editorial processing. Stop new question-by-question processing and repeated template audits. Recover original FULL-CLOSE manifests, unit files and commits; reconcile existing knowledge to current wiki by identity and provenance, report only actual missing content or broken integration. Prior conversation claims require repository evidence before declaring integration complete. Next: RECOVER-KB-01, then differential integration only.
