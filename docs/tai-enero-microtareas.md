@@ -1,4 +1,7 @@
 # Enero 2027 — cierre mínimo estudiable
+
+**Actualización operativa 30-12-2026:** [Cierre Enero 2027 por microtareas](tai-enero-microtareas.md). Base cdcaf20: 489 destinos de estudio + 1 auxiliar, 131 referencias adicionales frente a CHAIN-LITE-29, ninguna eliminada. CI aislada [52641425400](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/52641425400) SUCCESS; no equivale a exportación ni aceptación física. R01 PASS; siguiente R02–R04. W24 pendiente. Sin producción.
+
 Actualización 30-12-2026. Base congelada cdcaf20ce59bf98707c5ee4df0d215e0616969e5. Rama aislada lab/recovery-ci-01. 489 destinos de estudio + 1 auxiliar; 359 referencias anteriores incluidas (358 de estudio); 131 adicionales, ninguna eliminada. 149 IDs documentales incluyendo auxiliar. Registro de IDs comprobado, anclas individuales y cobertura no certificadas. CHAIN-LITE-29: manifiesto recuperado, binario no localizado. W23-L01 persistido; W24 pendiente. Workflow recovery-ci-01.yml creado en 900dd5952772681afb143fa8086769ad21fdcadb; resultado no certificado.
 ## Microtareas manuales (Instant)
 Cada lote conserva evidencia, SHA, resultado PASS/FAIL/BLOCKED, siguiente ID. No repetir pasos PASS sin cambio de base. No Codex, API de pago, nuevos motores, ni producción.
