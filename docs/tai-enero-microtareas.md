@@ -42,3 +42,6 @@ Workflow commit 8bdbbb952d97e6bafecd959b9eddba9ba46d1432 builds frozen cdcaf20 w
 
 ## R12 pilot adapter checkpoint
 Commit a5096be9988100a413394b16e6aab8df3d826615 adds isolated pilot invoking createSemanticArchive with original pinned core, explicit source slice, deterministic topic IDs, original source notes and native read count verification. Pilot uses flat literal lines, not final semantic hierarchy; core import path and execution pending verification. R06–R10 run 52713874164 in progress, logs endpoint returned BlobNotFound. R11 historical review pending. R13–R15 not certified.
+
+## Independent pilot checkpoint
+7f834ed3627ffd23599b565c325b858c75ea4791 creates recovery-xmind-pilot.yml, decoupling pilot from full wiki build. Runs 52713874164 and 52713982080 passed steps 1–11, build in progress at inspection. No pilot artifact yet; R06–R16 remain pending acceptance. Independent run status: [{"id":52714100859,"status":"in_progress","conclusion":null},{"id":52714100448,"status":"in_progress","conclusion":null}].
