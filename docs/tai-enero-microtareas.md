@@ -1,0 +1,29 @@
+# Enero 2027 — cierre mínimo estudiable
+Actualización 30-12-2026. Base congelada cdcaf20ce59bf98707c5ee4df0d215e0616969e5. Rama aislada lab/recovery-ci-01. 489 destinos de estudio + 1 auxiliar; 359 referencias anteriores incluidas (358 de estudio); 131 adicionales, ninguna eliminada. 149 IDs documentales incluyendo auxiliar. Registro de IDs comprobado, anclas individuales y cobertura no certificadas. CHAIN-LITE-29: manifiesto recuperado, binario no localizado. W23-L01 persistido; W24 pendiente. Workflow recovery-ci-01.yml creado en 900dd5952772681afb143fa8086769ad21fdcadb; resultado no certificado.
+## Microtareas manuales (Instant)
+Cada lote conserva evidencia, SHA, resultado PASS/FAIL/BLOCKED, siguiente ID. No repetir pasos PASS sin cambio de base. No Codex, API de pago, nuevos motores, ni producción.
+| ID | Acción | Criterio |
+|---|---|---|
+| R01 | Consultar ejecución push del workflow | ID y conclusión o ausencia registrada |
+| R02 | Localizar createSemanticArchive en árbol y pruebas del core | ruta y firma exactas |
+| R03 | Recuperar script CHAIN-LITE-29 de biblioteca/historial | código original o ausencia documentada |
+| R04 | Verificar pin y preparación core | SHA exacto y prueba |
+| R05 | Resolver ruta y fuentes con índice existente | 489 destinos + auxiliar |
+| R06 | Validar anclas 1–100 | informe por destino |
+| R07 | Validar anclas 101–200 | informe por destino |
+| R08 | Validar anclas 201–300 | informe por destino |
+| R09 | Validar anclas 301–400 | informe por destino |
+| R10 | Validar anclas 401–489 | informe por destino |
+| R11 | Separar históricos y revisar cableado/NIST y RMAN/JDBC | incidencias explícitas, sin duplicar |
+| R12 | Preparar adaptador de ejecución del exportador existente | sin nuevo motor |
+| R13 | Ejecutar exportación piloto | contenido real, identidad, marcas |
+| R14 | Ejecutar exportación completa | XMind y ledger |
+| R15 | Verificar ZIP, lectura nativa, IDs, enlaces y literalidad | resultados y SHA256 |
+| R16 | Recuperar artefacto y entregar | archivo descargable verificado |
+| R17 | Aceptación física Windows/TCL | usuario confirma apertura y legibilidad |
+| R18 | Construir wiki aislada y probar recorrido | build y navegación sin roturas |
+| R19 | Preparar publicación para aprobación | sin desplegar producción |
+| R20 | W24: auditar 2023 en tandas de 15 preguntas | 135 grupos/540 opciones, plantilla y anulaciones |
+| R21 | Continuar W25–W51 según manifiesto existente | no inventar alcance; lotes de 5 preguntas |
+## Orden de lotes
+A R01–R04; B R05–R07; C R08–R11; D R12–R15; E R16–R19; F R20–R21. Si un paso bloquea, avanzar en pasos independientes y registrar bloqueo. Entregar candidato estudiable antes de certificación exhaustiva; no confundir cobertura con completitud ni garantizar aprobado.
