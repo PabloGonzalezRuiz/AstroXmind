@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 273,
+    "checked": 284,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -2375,6 +2375,130 @@
         "checks": [
           {
             "anchor": "ref-arp-2023-sii6",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/squid-config.md",
+        "id": "Fuentes.Squid.Config",
+        "sha": "13f04dfe667a3dad6fa18dc254e9eb676c256771",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-squid-2023-sii8",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-sp800-63b.md",
+        "id": "Fuentes.NIST.SP80063B",
+        "sha": "b0bb2cc167f9d597a96c51bc94abd31aa085910a",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-mfa-2023-sii9",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-fips180.md",
+        "id": "Fuentes.NIST.FIPS180",
+        "sha": "e4d719f61ab24d8dee087996373d5bcf42c7251d",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-hash-2023-sii11",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-md5",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4251.md",
+        "id": "Fuentes.RFC4251",
+        "sha": "189922aba67af253eee2d8f52c60300c1b89cbd9",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-ssh-2023-sii13",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-iisreset.md",
+        "id": "Fuentes.Microsoft.IISReset",
+        "sha": "dc8c10fa8f444c1ee70a264de2256a323cfbb25f",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-iis-2023-sii14",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/linux-manuals.md",
+        "id": "Fuentes.Linux.Manuals",
+        "sha": "d6659a67f51c772f1b71202218eab1775b190011",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-tcpdump-2023-sii15",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/apache-virtualhost.md",
+        "id": "Fuentes.Apache.VirtualHost",
+        "sha": "7b33fca87e4ef2c149132e24c07700fa74411211",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-apache-2023-sii16",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+        "id": "Fuentes.IEEE8021Q",
+        "sha": "c6ee674cc5f865c069f8258f448a1e909c8b2b38",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-vlan-2023-sii17",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "id": "Fuentes.NIST.CSRC.Glossary",
+        "sha": "9e3e8202b647f2a6abb94255b90fea164a4c2868",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-waf-2023-sii19",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "id": "Fuentes.Microsoft.Route",
+        "sha": "9f5f27cbcbb5bdb615a35636c4c350dc21fcfc43",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-route-2023-sii20",
             "ok": true
           }
         ]
