@@ -30,3 +30,6 @@ Cada lote conserva evidencia, SHA, resultado PASS/FAIL/BLOCKED, siguiente ID. No
 | R21 | Continuar W25–W51 según manifiesto existente | no inventar alcance; lotes de 5 preguntas |
 ## Orden de lotes
 A R01–R04; B R05–R07; C R08–R11; D R12–R15; E R16–R19; F R20–R21. Si un paso bloquea, avanzar en pasos independientes y registrar bloqueo. Entregar candidato estudiable antes de certificación exhaustiva; no confundir cobertura con completitud ni garantizar aprobado.
+
+## Checkpoint R02/R04 — 30-12-2026
+R02 PASS: CI 52641425400 job 162903927127 logs identify src/lib/xmind-pmd.mjs:18 createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion,rows,syntheticRoot=false,rootId,topicIds,generic=false}={}); tests/architecture.test.mjs:70–82; table-xmind-roundtrip.mjs:63 generic consumer. R04 PASS: prepare:tt05 compiled pin 0a9b5ec5e495a1da5f8539da6e59ff9823c359be; navigation:check, test:navigation, semantic:check all successful. R03 pending original script retrieval. Next R03/R05; no export yet.
