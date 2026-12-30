@@ -14,6 +14,20 @@ Abre cada referencia para estudiar el apartado correspondiente. Las referencias 
 
 **Exámenes oficiales:** [Convocatorias y exámenes 2023, 2024 y 2026](doc:TAI.Convocatorias). Índice histórico en revisión; los enlaces candidatos no acreditan todavía suficiencia semántica.
 
+### Cómo estudiar este recorrido
+
+El núcleo mínimo reúne **193 referencias**, distribuidas en cinco bloques. Para preparar el supuesto de Sistemas, comienza por Redes y Administración de sistemas (93 referencias en conjunto).
+
+| Bloque | Referencias | Uso |
+| --- | ---: | --- |
+| Redes y comunicaciones | 48 | Núcleo de Sistemas |
+| Administración real de sistemas | 45 | Núcleo de Sistemas |
+| Base tecnológica y datos | 71 | Teoría y fundamentos |
+| Normativa y administración; novedades | 23 | Programa y legislación |
+| Refuerzos y simulacros | 6 | Repaso y práctica |
+
+Utiliza el índice de contenidos de esta página para saltar a cada bloque. Abre los enlaces de cada apartado y vuelve mediante la navegación habitual. La ampliación histórica se consulta después del núcleo; el contexto excluido no forma parte de la prioridad vigente.
+
 ## Redes y comunicaciones (48)
 
 - [IPv4: límites de red y broadcast](doc:Fuentes.RFC1812#ref-kb-ipv4-limites)
