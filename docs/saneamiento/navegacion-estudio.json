@@ -802,5 +802,336 @@
     "total": 193,
     "withoutExplicitReturnInDocument": 76,
     "renderedNavigation": "pending"
+  },
+  "L10": {
+    "checked": 61,
+    "withoutExplicitReturnInDocument": 0,
+    "results": [
+      {
+        "path": "src/content/docs/fuentes/tecnologia/apple-macos-versions.mdx",
+        "id": "Fuentes.Apple.MacOSVersions",
+        "sha": "15a18a6ff4d6040cf5c10e100077a68c7783829b",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-macos-versions",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md",
+        "id": "Fuentes.Microsoft.SQLML",
+        "sha": "2550402f2c5567c6b2c530d90fef8a293b3d8b28",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-sql-server-dqs",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-server-microsoftml",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-server-sqlrutils",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-replication",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-server-engine",
+            "ok": true
+          },
+          {
+            "anchor": "ref-sqlml-2023-r3",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sql-server-revoscalepy",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "id": "Fuentes.Database.Theory",
+        "sha": "225b725bfaae6a641bb9ac09005dc448395b3cb2",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ansi-sparc",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-object-db-schema",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-redis",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-influxdb",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-object-db-complex",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-object-db-extensibility",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-db-nonrepeatable-read",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-db-dirty-read",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-db-phantom-read",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md",
+        "id": "Fuentes.METRICA.V3.Tecnicas",
+        "sha": "0fb48f9ab92fbf4e8d3b95373f771f178e5c8539",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-oop-generalization",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-oop-association",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-oop-aggregation",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-oop-composition",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-er-entity",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-er-attributes",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-relational-domain",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-relational-key",
+            "ok": true
+          },
+          {
+            "anchor": "ref-metrica-diagrama-representacion",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-dfd",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p58",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p59",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-testing-system",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-testing-deployment",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-testing-regression",
+            "ok": true
+          },
+          {
+            "anchor": "ref-metrica-usuarios-expertos",
+            "ok": true
+          },
+          {
+            "anchor": "ref-metrica-consultor-si",
+            "ok": true
+          },
+          {
+            "anchor": "ref-metrica-equipo-formacion",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/fielding-rest.md",
+        "id": "Fuentes.Fielding.REST",
+        "sha": "1e90e6a86c1d5636f77f7e4529468b847f7e970f",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-rest-stateless",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-rest-uri",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-3986.md",
+        "id": "Fuentes.RFC3986",
+        "sha": "160ad212f07191eb1a73567be5226d08371d69d2",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-uri",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-3411.md",
+        "id": "Fuentes.RFC3411",
+        "sha": "ca7ed3c71ade2f9f3602bffaf1218ee8a525ce94",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-theory-2023-p67",
+            "ok": true
+          },
+          {
+            "anchor": "ref-snmp-2023-p68",
+            "ok": true
+          },
+          {
+            "anchor": "ref-snmp-get",
+            "ok": true
+          },
+          {
+            "anchor": "ref-snmp-getnext",
+            "ok": true
+          },
+          {
+            "anchor": "ref-snmp-response",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4301.md",
+        "id": "Fuentes.RFC4301",
+        "sha": "177a37f92f14948edc0ab80e0bfb48cc87c1101f",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-vpn-pptp",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pptp-2023-siir2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-vpn-2023-p78",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-vpn-ipsec",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-vpn-l2tp",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "id": "Fuentes.ITU.X200",
+        "sha": "ecfc3f018c76fa789f40baa64e697dd3e2987e54",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-network-devices-2023-p80",
+            "ok": true
+          },
+          {
+            "anchor": "ref-osi-2023-p71",
+            "ok": true
+          },
+          {
+            "anchor": "ref-osi-2023-p74",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-network-bridge",
+            "ok": true
+          },
+          {
+            "anchor": "ref-network-switch-layer2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-network-hub",
+            "ok": true
+          },
+          {
+            "anchor": "ref-osi-service-direction",
+            "ok": true
+          },
+          {
+            "anchor": "ref-osi-nonconfirmed",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/android-architecture.md",
+        "id": "Fuentes.Android.Architecture",
+        "sha": "e022fa21ce3ad87574830e5dacb231b1cc2203d3",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-android-2023-r2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-android-miui",
+            "ok": true
+          },
+          {
+            "anchor": "ref-push-2023-si16",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-android-one-ui",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-android-originos",
+            "ok": true
+          }
+        ]
+      }
+    ],
+    "scopeUnique": 294
   }
 }
