@@ -53,3 +53,11 @@ La versión de código integrada corresponde al árbol `cee4771bf01cbf8b2246b80d
 El archivo privado **AstroXmind-Respaldo-20261230.zip** incluye tres bundles Git con historia completa de las referencias inventariadas, un índice privado de 331 archivos por nombre, la proyección ligera, ACCEPT-01 y las plantillas. En 24 copias locales se identificaron 167 diferencias en archivos controlados. 144 versiones estaban en Git, 22 se conservaron aparte y una era una eliminación local. No se aplicaron versiones antiguas de dependencias ni de flujos de CI. El inventario por nombre puede omitir materiales con otros nombres o archivos no controlados.
 
 Se comprobaron los 3.449 recibos legislativos de 6ea5e424 y los 29 de 3b01f920. Con el recuperador original se extrajeron y verificaron por SHA-256 49 originales distintos, 19.550.056 bytes. El PDF BOE-A-2007-19814 es común a ambos. Los identificadores de los dos ensayos solo son válidos en su espacio de origen.
+
+**Resultado final** · La compilación local con límite de 2.240 MiB produjo 412 páginas y 396 exportaciones por rama. Pasaron 541 de 541 pruebas posteriores, sin omisiones. La verificación aislada del editor también pasó. Se cotejaron las 4.781 referencias, 506 enlaces estratégicos, 505 hashes de fuente y 675 UID en las 18 secciones HTML. [Resultados de navegación](wiki.json). No se ha ejecutado un despliegue. Los archivos ZIP superaron la comprobación de integridad.
+
+| Entrega privada | SHA-256 |
+|---|---|
+| TAI-Enero-2027-Unificado.xmind | `0d1241ad3fcdad858194b1c11b70fd1992f86e4e8ecc851ceb284a1626ed5590` |
+| AstroXmind-Wiki-Local.zip | `6b1edbaa95e6a97a4796f91176c18b74902660712f34fe5a7a3408c69a893170` |
+| AstroXmind-Respaldo-20261230.zip | `3fefad58df54a67df569844648aa67344770e7e94072e1d05a9c23b4d67f72d1` |
