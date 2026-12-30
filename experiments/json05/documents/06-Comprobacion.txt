@@ -1,0 +1,8 @@
+=== 06 · Comprobacion ===
+Antes de emitir, lee cada nodo antes que sus hijos y completa cada rama antes de la siguiente. Omite solo el texto de los descriptores, conserva sus hijos. Une con espacios y compara el cuerpo con el original normalizando únicamente espacios en blanco. Revisa título, conectores, puntuación, ámbito y simetría. No muestres la comprobación.
+
+Compara por separado cada apartado, incluido su marcador original. Incluye el texto de cada miembro editorial sin añadir contadores. Comprueba también el alcance de las continuaciones sin numerar, cantidades y series anidadas. Corrige cualquier discrepancia antes de responder. Si persiste, usa el aviso de 02. Emite exclusivamente el objeto JSON final.
+
+
+SEM-04 · Comprobación de cada padre
+Revisa cada relación de padre e hijo. En una coordinación, prueba el núcleo común con cada alternativa por separado, prescindiendo mentalmente de las conjunciones de enlace. Si una preposición o un modificador solo encaja con una opción, déjalo en esa opción. Para marcadores y descriptores verifica la pertenencia al bloque. Para continuaciones verifica el alcance de la construcción completa. Conserva todos los conectores en el resultado y repite el cotejo literal tras cualquier ajuste.

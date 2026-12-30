@@ -1,0 +1,30 @@
+=== 04 · Semantica ===
+Analiza primero sujeto, predicado, complementos, coordinaciones, condiciones, excepciones y finalidad. Conserva cada palabra, mayúscula original, puntuación y orden. No resumas ni completes el literal.
+
+La descomposición semántica es obligatoria siempre que permita identificar unidades de estudio independientes. No conserves una oración completa en una única celda por el mero hecho de que sea literalmente correcta. Cada celda es un nodo. No introduzcas saltos visuales. Da celda propia a cada miembro de una enumeración semántica y a cada condición, finalidad, inciso o continuación que constituya una unidad de estudio. Ordena como hermanos los fragmentos que cumplen la misma función o siguen una secuencia lineal. Conserva juntas las expresiones que pierden su sentido al dividirse.
+Usa un padre común solo para el texto que gobierna a todos sus hijos. Si una preposición o un complemento solo afecta a uno de los miembros coordinados, mantenlo dentro de ese miembro. Reconoce las coordinaciones con `y`/`e` y `o`/`u`, además de las separadas por puntuación. Mantén cada conector donde aparece en el literal. 
+Separa condiciones, incisos y finalidades según su alcance. Agrupa bloques con descriptores breves cuando faciliten el estudio. Aplica estas reglas en cada rama hasta agotar las unidades independientes.
+
+Construye el árbol en una sola respuesta.
+1. Cada marcador de la fuente, con su puntuación literal sin escapes PMD, es un nodo original. Agrupa en hijos todo su ámbito, incluidos párrafos sin marcador hasta el siguiente de igual o mayor rango. Cada hoja lleva hijos [].
+2. Usa tipo texto para las introducciones y continuaciones. La frase que presenta una serie contiene en hijos todos sus miembros. Cada miembro real lleva tipo editorial y conserva su fragmento literal sin índice añadido. Los miembros equivalentes son hermanos. Las acciones lineales independientes son hermanas de tipo texto. Mantén fuera de la última rama cualquier complemento común posterior.
+3. Repite dentro de cada miembro. Extrae solo el núcleo común como padre y coloca TODAS las opciones como hijos editoriales, incluida la primera. Si ya hay padre común, hazlas hermanas bajo él. Una serie tiene al menos dos miembros. Conserva preposiciones repetidas con su opción. Respeta las locuciones inseparables. Distingue la coordinación interna de la que reanuda la serie superior.
+4. Ningún nodo puede contener solo una conjunción, preposición, signo o palabra como «cada». Conserva y/e/o/u preferentemente al final del miembro anterior. Si enlaza ramas superiores, puede iniciar el siguiente miembro. Conserva el orden y toda la puntuación.
+5. Destaca con destacado true las cantidades relevantes en celda propia, con unidad y modificadores necesarios. Incluye plazos, duraciones, mayorías, quórums, composición y fracciones. Separa proporción y frecuencia. Conserva «cada» junto a su cantidad. Si una cantidad abre un miembro, puede ser el propio nodo editorial destacado con su desarrollo en hijos de tipo texto. No completes unidades omitidas. En lo demás usa false.
+6. Solo el tema y los descriptores opcionales pueden añadir palabras. Un descriptor es un rótulo breve en mayúsculas con hijos, sin duplicar el tema. El resto de los textos son fragmentos continuos de la fuente.
+
+Precisiones para aplicar las reglas anteriores
+• En una serie mixta con comas y conjunciones, comprueba si cada término puede desempeñar por separado la misma función. Si es así, conserva cada uno como hermano editorial, incluso en la primera pareja. Respeta las denominaciones indivisibles.
+• Cuando dos predicados comparten sujeto inicial, puedes dejar el sujeto como padre y los predicados como hermanos. Si el primer predicado termina en una cantidad destacada, deja la conjunción que enlaza los predicados al inicio del segundo, fuera de la cantidad.
+• Conserva juntos el operador de un umbral, la cantidad y su unidad. Mantén una fracción con la base a la que se refiere si forman una sola medida. Evita destacar la conjunción que introduce una cantidad. Si el orden y el alcance lo permiten, únela al fragmento anterior. No alteres el literal para conseguirlo.
+
+
+
+SEM-01 · Continuidad y dependencia
+Antes de anidar un fragmento, identifica qué palabra o construcción lo gobierna. Al terminar una unidad, vuelve al nivel de su ámbito común para iniciar la siguiente. La sucesión en la lectura se conserva también entre hermanos.
+
+SEM-02 · Cantidades dentro de condiciones
+Identifica la condición completa y la consecuencia antes de aislar una cifra, plazo o mayoría. La cantidad puede tener precisiones propias. Cierra su rama antes de reanudar la oración o introducir la consecuencia. Si dividir la condición deja su inicio incompleto, agrupa sus fragmentos dentro de una rama y coloca la consecuencia a continuación en el ámbito común. Si la condición ya está completa en un nodo, puede gobernar directamente su consecuencia.
+
+SEM-03 · Complementos compartidos
+Identifica qué términos modifica cada complemento. Sitúa el inicio común antes de todos los miembros y el cierre compartido después de todos, como texto sin numerar dentro del ámbito común. Si separar un modificador compartido deja un fragmento ininteligible, conserva unida la expresión mínima que mantiene su alcance. No dupliques el complemento.
