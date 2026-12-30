@@ -13,10 +13,10 @@
   "renderedNavigation": "pending",
   "globalReturn": "pending",
   "studyContentModified": false,
-  "next": "C01-L09",
+  "next": "C01-L10",
   "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
   "L09": {
-    "checked": 99,
+    "checked": 100,
     "withoutExplicitReturnInDocument": 49,
     "results": [
       {
@@ -782,7 +782,25 @@
             "ok": true
           }
         ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "id": "Fuentes.Desarrollo.Herramientas",
+        "sha": "fe6525393b9a14619fc2809cfa652d5509d3ebcd",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-version-control-tools",
+            "ok": true
+          }
+        ]
       }
     ]
+  },
+  "fundamental": {
+    "checked": 193,
+    "total": 193,
+    "withoutExplicitReturnInDocument": 76,
+    "renderedNavigation": "pending"
   }
 }
