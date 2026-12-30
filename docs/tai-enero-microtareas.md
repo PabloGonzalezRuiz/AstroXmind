@@ -33,3 +33,6 @@ A R01–R04; B R05–R07; C R08–R11; D R12–R15; E R16–R19; F R20–R21. Si
 
 ## Checkpoint R02/R04 — 30-12-2026
 R02 PASS: CI 52641425400 job 162903927127 logs identify src/lib/xmind-pmd.mjs:18 createSemanticArchive(core,pmd,title,promptVersion,styles=new Map(),sourceHash,{formatVersion,rows,syntheticRoot=false,rootId,topicIds,generic=false}={}); tests/architecture.test.mjs:70–82; table-xmind-roundtrip.mjs:63 generic consumer. R04 PASS: prepare:tt05 compiled pin 0a9b5ec5e495a1da5f8539da6e59ff9823c359be; navigation:check, test:navigation, semantic:check all successful. R03 pending original script retrieval. Next R03/R05; no export yet.
+
+## R05 PASS
+Run 52644811571 SUCCESS, commit 208d3f269008f8cabff9afffbe5f8906b4c2078c. 490 references resolved, missing=[]; 489 study + auxiliary. Artifact 18196459560 recovery-targets, SHA256 f9ac9d1bf5cefffbd9d02bffbd30b38d8428bd6ed2de8111bc6890f5d61ddc24. Anchor validation R06–R10 pending; R03 pending.
