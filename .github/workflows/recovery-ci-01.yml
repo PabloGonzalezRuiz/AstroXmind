@@ -23,3 +23,21 @@ jobs:
       - run: npm run prepare:tt05
       - name: Locate original export entry point
         run: git grep -n createSemanticArchive || true
+      - name: Resolve all strategic references using existing navigation
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const index=loadNavigation(process.cwd());
+          const route=readFileSync('src/content/docs/tai/aprobado-estrategico.md','utf8');
+          const refs=[...route.matchAll(/\[([^\]]+)\]\(doc:([^#)]+)(?:#([^)]*))?\)/g)].map((m,i)=>({ordinal:i+1,label:m[1],id:m[2],anchor:m[3]||null,path:index.nodes[m[2]]?.sourcePath||null}));
+          const missing=refs.filter(r=>!r.path);
+          writeFileSync('recovery-targets.json',JSON.stringify({count:refs.length,missing,refs},null,2));
+          console.log(JSON.stringify({count:refs.length,missing}));
+          if(refs.length!==490||missing.length)process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-targets
+          path: recovery-targets.json
