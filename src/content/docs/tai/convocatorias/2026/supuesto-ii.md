@@ -101,15 +101,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 10.30.16.0 y 10.30.16.191</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b92b344b7e3920a1)
 
 <p><strong>B) Distractor.</strong> 10.30.16.1 y 10.30.16.191</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2f4452631665bd79)
 
 <p><strong>C) Distractor.</strong> 10.30.16.1 y 10.30.16.127</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8d6f0b50b3267bfa)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 10.30.16.0 y 10.30.16.127</p>
 
@@ -126,15 +126,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 10.30.16.0 y 10.30.16.191</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b92b344b7e3920a1)
 
 <p><strong>B) Distractor.</strong> 10.30.16.1 y 10.30.16.191</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2f4452631665bd79)
 
 <p><strong>C) Distractor.</strong> 10.30.16.1 y 10.30.16.127</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8d6f0b50b3267bfa)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 10.30.16.0 y 10.30.16.127<br />
 En un momento determinado, la web del Ministerio deja de estar accesible. A continuación, deberá comprobar posibles problemas de<br />
@@ -153,11 +153,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 254</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-87eb7f81787efc7a)
 
 <p><strong>B) Distractor.</strong> 1022</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-4b707e6d023f0d76)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 4094</p>
 
@@ -165,7 +165,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> 8190</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-aec5c288bc6c023f)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -178,11 +178,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 254</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-87eb7f81787efc7a)
 
 <p><strong>B) Distractor.</strong> 1022</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-4b707e6d023f0d76)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 4094</p>
 
@@ -190,7 +190,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> 8190</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-aec5c288bc6c023f)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -203,11 +203,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 10.30.28.0/22</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-d5cbf515bc913b2a)
 
 <p><strong>B) Distractor.</strong> 10.30.26.0/23</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-cacdc9f659069840)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 10.30.28.0/23</p>
 
@@ -217,7 +217,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 En un momento determinado, la web del Ministerio deja de estar accesible. A continuación, deberá comprobar posibles problemas de<br />
 servicio, rutas, puertos y/o filtrado entre máquinas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f2cc1feecdca51b7)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -230,11 +230,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 10.30.28.0/22</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-d5cbf515bc913b2a)
 
 <p><strong>B) Distractor.</strong> 10.30.26.0/23</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-cacdc9f659069840)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 10.30.28.0/23</p>
 
@@ -242,7 +242,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> 10.30.28.0/24</p>
 
-⚠ Correspondencia de alternativa entre modelos no acreditada; no se hereda un enlace.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f2cc1feecdca51b7) · Variante de texto del modelo B. Se conserva el original.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -259,15 +259,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> ip dhcp server 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-4f6a84b0db962693)
 
 <p><strong>C) Distractor.</strong> service dhcp forward 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-32f371bb8b1c886d)
 
 <p><strong>D) Distractor.</strong> relay dhcp 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ca07bd0897db9295)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -284,15 +284,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> ip dhcp server 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-4f6a84b0db962693)
 
 <p><strong>C) Distractor.</strong> service dhcp forward 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-32f371bb8b1c886d)
 
 <p><strong>D) Distractor.</strong> relay dhcp 10.30.20.5</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ca07bd0897db9295)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -308,7 +308,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> netstat -p tcp</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c0a31aab34da45c6)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ip route show</p>
 
@@ -316,7 +316,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> tracert -r</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a302f8b0217ba101)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -332,7 +332,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> netstat -p tcp</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c0a31aab34da45c6)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> ip route show</p>
 
@@ -340,7 +340,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> tracert -r</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a302f8b0217ba101)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -359,15 +359,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> systemctl autostart nginx</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-0e55b957b50d4f02)
 
 <p><strong>C) Distractor.</strong> service nginx start-enable</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ae52d3fb22a53e49)
 
 <p><strong>D) Distractor.</strong> systemctl run nginx -onboot</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-9e9c6f624f2c3e9e)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -384,15 +384,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> systemctl autostart nginx</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-0e55b957b50d4f02)
 
 <p><strong>C) Distractor.</strong> service nginx start-enable</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ae52d3fb22a53e49)
 
 <p><strong>D) Distractor.</strong> systemctl run nginx -onboot</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-9e9c6f624f2c3e9e)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -409,15 +409,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> docker end 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-bc1721f8bc4fe3a7)
 
 <p><strong>C) Distractor.</strong> docker interrupt 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-81a68b6b1c54315f)
 
 <p><strong>D) Distractor.</strong> docker block 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-d93c35f31c834cbd)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -434,15 +434,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> docker end 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-bc1721f8bc4fe3a7)
 
 <p><strong>C) Distractor.</strong> docker interrupt 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-81a68b6b1c54315f)
 
 <p><strong>D) Distractor.</strong> docker block 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-d93c35f31c834cbd)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -455,7 +455,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> docker delete 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-3d87bb99228ab7be)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> docker rm 3f7</p>
 
@@ -463,11 +463,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> docker eliminate 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f6398fbadd2be9f7)
 
 <p><strong>D) Distractor.</strong> docker excise 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8f0ce5028041ca4c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -480,7 +480,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> docker delete 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-3d87bb99228ab7be)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> docker rm 3f7</p>
 
@@ -488,11 +488,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> docker eliminate 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f6398fbadd2be9f7)
 
 <p><strong>D) Distractor.</strong> docker excise 3f7</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8f0ce5028041ca4c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -505,11 +505,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> docker download ImagenA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f5f9fc780096a7e1)
 
 <p><strong>B) Distractor.</strong> docker get ImagenA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-70fd0868b0b70eb0)
 
 <p><strong>C) Distractor.</strong> docker images ImagenA</p>
 
@@ -530,11 +530,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> docker download ImagenA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f5f9fc780096a7e1)
 
 <p><strong>B) Distractor.</strong> docker get ImagenA</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-70fd0868b0b70eb0)
 
 <p><strong>C) Distractor.</strong> docker images ImagenA</p>
 
@@ -567,7 +567,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> iptables -L -n nat</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a30c9da44a9cfd7f)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -592,7 +592,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> iptables -L -n nat</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a30c9da44a9cfd7f)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -607,7 +607,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> ip route neigh 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-b170ce88e2597a1f)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ip route get 10.30.20.30</p>
 
@@ -615,11 +615,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> ip net show 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b05f319c0eeab150)
 
 <p><strong>D) Distractor.</strong> ip route net 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-3f46af823d6b67f8)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -632,7 +632,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> ip route neigh 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-b170ce88e2597a1f)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> ip route get 10.30.20.30</p>
 
@@ -640,11 +640,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> ip net show 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b05f319c0eeab150)
 
 <p><strong>D) Distractor.</strong> ip route net 10.30.20.30</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-3f46af823d6b67f8)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -657,7 +657,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> curl -vk https://10.30.20.30:3306</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-bc285ba5a2ad4cd8)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> nc -vz 10.30.20.30 3306</p>
 
@@ -665,11 +665,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> telnet 10.30.20.30 3306/udp</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-85d39177a02fc82c)
 
 <p><strong>D) Distractor.</strong> ping 10.30.20.30 -p 3306</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7683aa5b859ba7b8)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -682,7 +682,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> curl -vk https://10.30.20.30:3306</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-bc285ba5a2ad4cd8)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> nc -vz 10.30.20.30 3306</p>
 
@@ -690,14 +690,14 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> telnet 10.30.20.30 3306/udp</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-85d39177a02fc82c)
 
 <p><strong>D) Distractor.</strong> ping 10.30.20.30 -p 3306<br />
 En los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de<br />
 seguridad se usa el producto Veeam Backup y se sigue la política de copias 3-2-1, usando estrategias basadas en snapshots y backups.<br />
 Los servidores RHEL deberán seguir las recomendaciones de seguridad del CCN-CERT.</p>
 
-⚠ Correspondencia de alternativa entre modelos no acreditada; no se hereda un enlace.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7683aa5b859ba7b8) · Variante de texto del modelo B. Se conserva el original.
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -713,11 +713,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> arp -an</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-552d793920daa500)
 
 <p><strong>C) Distractor.</strong> hostnamectl</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-2477f13b634a7776)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> ss -ltn<br />
 En los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de<br />
@@ -740,11 +740,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> arp -an</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-552d793920daa500)
 
 <p><strong>C) Distractor.</strong> hostnamectl</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-2477f13b634a7776)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> ss -ltn</p>
 
@@ -817,11 +817,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> gzip -cf /srv/app/config/ &gt; config_backup.tar</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ffbe918d98fe445e)
 
 <p><strong>D) Distractor.</strong> zip -r config_backup.tar.gz /srv/app/config/</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7023dfb7346e120c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -842,11 +842,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> gzip -cf /srv/app/config/ &gt; config_backup.tar</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ffbe918d98fe445e)
 
 <p><strong>D) Distractor.</strong> zip -r config_backup.tar.gz /srv/app/config/</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7023dfb7346e120c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -862,15 +862,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> traceguardian</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-cad1e6b7bc0453f0)
 
 <p><strong>B) Distractor.</strong> top</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-99d936a35788d3af)
 
 <p><strong>C) Distractor.</strong> journalctl</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1030da3214d5ff6d)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> auditd</p>
 
@@ -888,15 +888,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> traceguardian</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-cad1e6b7bc0453f0)
 
 <p><strong>B) Distractor.</strong> top</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-99d936a35788d3af)
 
 <p><strong>C) Distractor.</strong> journalctl</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1030da3214d5ff6d)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> auditd</p>
 
@@ -975,7 +975,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Administrador de certificados (certmgr.msc) del equipo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5f99dcbea5592ad4)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1000,7 +1000,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Administrador de certificados (certmgr.msc) del equipo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5f99dcbea5592ad4)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1013,7 +1013,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Add-ADDSRole AD-Domain-Services -IncludeManagementTools</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2656ab490c858243)
 
 <p><strong>B) Distractor.</strong> Install-ADDSForest -IncludeManagementTools</p>
 
@@ -1025,7 +1025,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> New-ADDomainService -IncludeManagementTools</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b354c95e49526ec0)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1038,7 +1038,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Add-ADDSRole AD-Domain-Services -IncludeManagementTools</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2656ab490c858243)
 
 <p><strong>B) Distractor.</strong> Install-ADDSForest -IncludeManagementTools</p>
 
@@ -1050,7 +1050,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> New-ADDomainService -IncludeManagementTools</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b354c95e49526ec0)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1067,7 +1067,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Copy-Path “C:\DirectorioA\*” “C:\DirectorioB” -Recurse</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b137b43bf673eca8)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Copy-Item -Path “C:\DirectorioA\*” -Destination “C:\DirectorioB” -Recurse</p>
 
@@ -1075,7 +1075,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Copy-Path “C:\DirectorioA\*” -Destination “C:\DirectorioB” -Recursive</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-a10f1ecf6d30793c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1092,7 +1092,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Copy-Path “C:\DirectorioA\*” “C:\DirectorioB” -Recurse</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b137b43bf673eca8)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Copy-Item -Path “C:\DirectorioA\*” -Destination “C:\DirectorioB” -Recurse</p>
 
@@ -1100,7 +1100,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Copy-Path “C:\DirectorioA\*” -Destination “C:\DirectorioB” -Recursive</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-a10f1ecf6d30793c)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

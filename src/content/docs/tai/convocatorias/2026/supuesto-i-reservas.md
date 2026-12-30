@@ -76,19 +76,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En .github/actions y con extensión .yml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1a39700f691b2890)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> En .github/workflows y con extensión .yml o .yaml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-78e289f3e89ac114)
 
 <p><strong>C) Distractor.</strong> En workflows/ (raíz del repositorio) y con extensión .json</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-277be2b87a83e67d)
 
 <p><strong>D) Distractor.</strong> En .git/workflows y con extensión .yaml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ea04b635c8a8ff17)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -101,19 +101,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En .github/actions y con extensión .yml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1a39700f691b2890)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> En .github/workflows y con extensión .yml o .yaml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-78e289f3e89ac114)
 
 <p><strong>C) Distractor.</strong> En workflows/ (raíz del repositorio) y con extensión .json</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-277be2b87a83e67d)
 
 <p><strong>D) Distractor.</strong> En .git/workflows y con extensión .yaml</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-ea04b635c8a8ff17)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -128,19 +128,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Alternativa histórica.</strong> Registrar un shutdown hook.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c0c0d0da866aeabd)
 
 <p><strong>B) Alternativa histórica.</strong> Usar una anotación @PreDestroy en la clase del código de limpieza.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1efde8f6f6bd908)
 
 <p><strong>C) Alternativa histórica.</strong> Implementar un LifecycleListener y registrarlo en el elemento &lt;server&gt; del fichero "server.xml".</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-4e7968d9336e17eb)
 
 <p><strong>D) Alternativa histórica.</strong> Definir en Tomcat una Valve personalizada en el elemento &lt;Server&gt; con el método de limpieza.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f0cb20f6819fc0ca)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -155,19 +155,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Alternativa histórica.</strong> Registrar un shutdown hook.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c0c0d0da866aeabd)
 
 <p><strong>B) Alternativa histórica.</strong> Usar una anotación @PreDestroy en la clase del código de limpieza.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1efde8f6f6bd908)
 
 <p><strong>C) Alternativa histórica.</strong> Implementar un LifecycleListener y registrarlo en el elemento &lt;server&gt; del fichero "server.xml".</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-4e7968d9336e17eb)
 
 <p><strong>D) Alternativa histórica.</strong> Definir en Tomcat una Valve personalizada en el elemento &lt;Server&gt; con el método de limpieza.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f0cb20f6819fc0ca)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -180,19 +180,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Objects, References, Index y Reflogs.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1f8d1e27f7a84c1)
 
 <p><strong>B) Distractor.</strong> Commits, Trees, Blobs, y Tags.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ccdf7cdbd7a18bc3)
 
 <p><strong>C) Distractor.</strong> Objects, References, Trees y Tags.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6348041ef3f1eeda)
 
 <p><strong>D) Distractor.</strong> File, Directory, Commit y Branch.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-34b4535cdd8e6adf)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -205,19 +205,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Objects, References, Index y Reflogs.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1f8d1e27f7a84c1)
 
 <p><strong>B) Distractor.</strong> Commits, Trees, Blobs, y Tags.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ccdf7cdbd7a18bc3)
 
 <p><strong>C) Distractor.</strong> Objects, References, Trees y Tags.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6348041ef3f1eeda)
 
 <p><strong>D) Distractor.</strong> File, Directory, Commit y Branch.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-34b4535cdd8e6adf)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -230,19 +230,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Siempre alcanza la solución más óptima.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1d8294c49dae660b)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Siempre toma la decisión que parece más buena en el momento.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-7cfd597ca1516f57)
 
 <p><strong>C) Distractor.</strong> Solo se puede aplicar para resolver problemas de selección de actividades.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b93b86435f19aeed)
 
 <p><strong>D) Distractor.</strong> Resuelve el problema dividiéndolo en subproblemas pequeños y combinando sus soluciones.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-474ad22a058ad9a8)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -255,19 +255,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Siempre alcanza la solución más óptima.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1d8294c49dae660b)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Siempre toma la decisión que parece más buena en el momento.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-7cfd597ca1516f57)
 
 <p><strong>C) Distractor.</strong> Solo se puede aplicar para resolver problemas de selección de actividades.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b93b86435f19aeed)
 
 <p><strong>D) Distractor.</strong> Resuelve el problema dividiéndolo en subproblemas pequeños y combinando sus soluciones.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-474ad22a058ad9a8)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -281,19 +281,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> REGISTER USER EDUCA_USER IDENTIFIED BY password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-81cdec5b62909ac0)
 
 <p><strong>B) Distractor.</strong> ADD USER EDUCA_USER PASSWORD password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-704b3c56decedb56)
 
 <p><strong>C) Distractor.</strong> NEW USER EDUCA_USER IDENTIFIED password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-947953f85e137546)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CREATE USER EDUCA_USER IDENTIFIED BY password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-4eee85bd518ba8e7)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -307,19 +307,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> REGISTER USER EDUCA_USER IDENTIFIED BY password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-81cdec5b62909ac0)
 
 <p><strong>B) Distractor.</strong> ADD USER EDUCA_USER PASSWORD password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-704b3c56decedb56)
 
 <p><strong>C) Distractor.</strong> NEW USER EDUCA_USER IDENTIFIED password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-947953f85e137546)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> CREATE USER EDUCA_USER IDENTIFIED BY password123;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-4eee85bd518ba8e7)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

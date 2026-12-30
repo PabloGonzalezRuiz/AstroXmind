@@ -86,19 +86,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Editando el parámetro $client en el fichero /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c3c0026be863042f)
 
 <p><strong>B) Distractor.</strong> Accediendo al servidor SMTP y ejecutando EHLO -name CORREOBIBLIOTECA en la consola.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-68b71e5d282c2bdb)
 
 <p><strong>C) Distractor.</strong> Editando el parámetro smtp_helo en el fichero /etc/postfix/master.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5539edca77ebd605)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Editando el parámetro $helo_name en /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-183adf1c2d5f3993)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -113,19 +113,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Editando el parámetro $client en el fichero /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c3c0026be863042f)
 
 <p><strong>B) Distractor.</strong> Accediendo al servidor SMTP y ejecutando EHLO -name CORREOBIBLIOTECA en la consola.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-68b71e5d282c2bdb)
 
 <p><strong>C) Distractor.</strong> Editando el parámetro smtp_helo en el fichero /etc/postfix/master.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5539edca77ebd605)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Editando el parámetro $helo_name en /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-183adf1c2d5f3993)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -138,19 +138,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Una contraseña de 64 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1bd262151980fb3f)
 
 <p><strong>B) Distractor.</strong> Una contraseña de 128 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1bd262151980fb3f)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Un servidor RADIUS o cualquier solución que permita EAP-TLS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-cf18137fcb652d9c)
 
 <p><strong>D) Distractor.</strong> Una contraseña de 192 bits usando el algoritmo GMCP-256.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ad5bc2227c8109c4)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -163,19 +163,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Una contraseña de 64 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1bd262151980fb3f)
 
 <p><strong>B) Distractor.</strong> Una contraseña de 128 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1bd262151980fb3f)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Un servidor RADIUS o cualquier solución que permita EAP-TLS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-cf18137fcb652d9c)
 
 <p><strong>D) Distractor.</strong> Una contraseña de 192 bits usando el algoritmo GMCP-256.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ad5bc2227c8109c4)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -243,19 +243,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> nagios –v /usr/local/nagios/etc/nagios.cfg</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a464332dcd98703a)
 
 <p><strong>B) Distractor.</strong> /mnt/nagios –check</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-513544207fd9b320)
 
 <p><strong>C) Distractor.</strong> systemctl status nagios</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-4d12c663b22e19ba)
 
 <p><strong>D) Distractor.</strong> https://profesores.es nagios</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1e3b73a171d17fae)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -269,19 +269,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> nagios –v /usr/local/nagios/etc/nagios.cfg</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a464332dcd98703a)
 
 <p><strong>B) Distractor.</strong> /mnt/nagios –check</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-513544207fd9b320)
 
 <p><strong>C) Distractor.</strong> systemctl status nagios</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-4d12c663b22e19ba)
 
 <p><strong>D) Distractor.</strong> https://profesores.es nagios</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1e3b73a171d17fae)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

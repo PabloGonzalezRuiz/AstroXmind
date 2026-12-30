@@ -31,19 +31,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 8K UHD  - 7680 x 3840  píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-0ca3ff624332b5af)
 
 <p><strong>B) Distractor.</strong> Ultra HD - 4320 x 1280 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-d6d7d2fc2687a083)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> WQHD - 2560 x 1440 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-2219f76a0516c62a)
 
 <p><strong>D) Distractor.</strong> HD - 1920 × 1080 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-d0334b07b247e3fc)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -55,19 +55,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 8K UHD  - 7680 x 3840  píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-0ca3ff624332b5af)
 
 <p><strong>B) Distractor.</strong> Ultra HD - 4320 x 1280 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-d6d7d2fc2687a083)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> WQHD - 2560 x 1440 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-2219f76a0516c62a)
 
 <p><strong>D) Distractor.</strong> HD - 1920 × 1080 píxeles.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-d0334b07b247e3fc)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -79,19 +79,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> IPS (In-Plane Switching).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-10adcd23e87e0e57)
 
 <p><strong>B) Distractor.</strong> VN (Vertical Nematic).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-8c8572dd10c89ad2)
 
 <p><strong>C) Distractor.</strong> TA (Twisted Alignment).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-a1af6d6b39bbc970)
 
 <p><strong>D) Distractor.</strong> PSI (Plane Switching Input).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-c141c1e4b3aa2fae)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -103,19 +103,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> IPS (In-Plane Switching).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-10adcd23e87e0e57)
 
 <p><strong>B) Distractor.</strong> VN (Vertical Nematic).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-8c8572dd10c89ad2)
 
 <p><strong>C) Distractor.</strong> TA (Twisted Alignment).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-a1af6d6b39bbc970)
 
 <p><strong>D) Distractor.</strong> PSI (Plane Switching Input).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-c141c1e4b3aa2fae)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -127,7 +127,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> 802.1w.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-b5076bc481f2c28e)
 
 <p><strong>B) Distractor.</strong> 802.1Q.</p>
 
@@ -135,11 +135,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> 802.1D.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-49e3357cf0dbb214)
 
 <p><strong>D) Distractor.</strong> 802.1aq.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-9746529b48b6e4d1)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -151,7 +151,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> 802.1w.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-b5076bc481f2c28e)
 
 <p><strong>B) Distractor.</strong> 802.1Q.</p>
 
@@ -159,11 +159,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> 802.1D.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-49e3357cf0dbb214)
 
 <p><strong>D) Distractor.</strong> 802.1aq.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-9746529b48b6e4d1)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -175,19 +175,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Q</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3375236bbb09ec79)
 
 <p><strong>B) Distractor.</strong> vw</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1822bf3b7d02b59)
 
 <p><strong>C) Distractor.</strong> ex</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6f121b427fd6711c)
 
 <p><strong>D) Distractor.</strong> ch</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1fc25c6237677cb5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -199,19 +199,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Q</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3375236bbb09ec79)
 
 <p><strong>B) Distractor.</strong> vw</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c1822bf3b7d02b59)
 
 <p><strong>C) Distractor.</strong> ex</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6f121b427fd6711c)
 
 <p><strong>D) Distractor.</strong> ch</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1fc25c6237677cb5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -223,19 +223,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Xcode es un IDE que contiene herramientas destinadas exclusivamente al desarrollo software para iOS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3c168d68589cfb6b)
 
 <p><strong>B) Distractor.</strong> Xcode Cloud no existe.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-9dacc58bcf70bc73)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> SwiftUI es un framework que facilita la creación de aplicaciones para cualquier dispositivo Apple.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b473ee47cc662c7d)
 
 <p><strong>D) Distractor.</strong> iOS SDK permite el desarrollo de aplicaciones para macOS, iOS, watchOS y tvOS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-89afa1aa3c04bac6)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -247,19 +247,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Xcode es un IDE que contiene herramientas destinadas exclusivamente al desarrollo software para iOS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3c168d68589cfb6b)
 
 <p><strong>B) Distractor.</strong> Xcode Cloud no existe.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-9dacc58bcf70bc73)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> SwiftUI es un framework que facilita la creación de aplicaciones para cualquier dispositivo Apple.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b473ee47cc662c7d)
 
 <p><strong>D) Distractor.</strong> iOS SDK permite el desarrollo de aplicaciones para macOS, iOS, watchOS y tvOS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-89afa1aa3c04bac6)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

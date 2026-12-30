@@ -148,7 +148,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> mount –T /dev/sda8</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-01a6655bff375815)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> fsck -y /dev/sda8</p>
 
@@ -160,7 +160,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> checkdisk /dev/sda8</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-c0337b9d432e85b0)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -174,7 +174,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> mount –T /dev/sda8</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-01a6655bff375815)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> fsck -y /dev/sda8</p>
 
@@ -186,7 +186,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> checkdisk /dev/sda8</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-c0337b9d432e85b0)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -257,15 +257,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Quid pro quo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1cff0f4c78703051)
 
 <p><strong>C) Distractor.</strong> Pretexto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-649b5aaaa237e185)
 
 <p><strong>D) Distractor.</strong> Disrupción.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1798c08ecfafe6c5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -284,15 +284,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Quid pro quo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1cff0f4c78703051)
 
 <p><strong>C) Distractor.</strong> Pretexto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-649b5aaaa237e185)
 
 <p><strong>D) Distractor.</strong> Disrupción.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1798c08ecfafe6c5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -306,7 +306,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Un cortafuegos (firewall).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d9b913ee3dfeeccd)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Una pasarela (gateway).</p>
 
@@ -318,7 +318,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Un repetidor (repeater).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d1aa22621004506d)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -332,7 +332,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Un cortafuegos (firewall).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d9b913ee3dfeeccd)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Una pasarela (gateway).</p>
 
@@ -344,7 +344,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Un repetidor (repeater).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d1aa22621004506d)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -563,7 +563,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> sudo dpkg -i linux*.deb</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-6a47afc1643893b6)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> uname -r</p>
 
@@ -575,7 +575,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> kexec -l</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-eaf9fee6c28f009e)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -588,7 +588,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> sudo dpkg -i linux*.deb</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-6a47afc1643893b6)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> uname -r</p>
 
@@ -600,7 +600,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> kexec -l</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-eaf9fee6c28f009e)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -671,12 +671,12 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 <p><strong>A) Distractor.</strong> Es un tipo de ransomware como, por ejemplo, WannaCry, que te cifra los archivos del PC y se requiere la clave de descifrado<br />
 a cambio del pago de un rescate.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-3e231c7aefe67cab)
 
 <p><strong>B) Distractor.</strong> Es un ataque de suplantación de identidad de un usuario corriente en un organismo para después mediante escalada de<br />
 privilegios obtener las credenciales de un alto cargo de la empresa u organización.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-0de77f604494fafd)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es un ataque selectivo de ciberespionaje o cibersabotaje llevado a cabo bajo el auspicio o la dirección de un país u<br />
 organización adversaria, por razones que van más allá de las meramente financieras/delictivas o de protesta política.</p>
@@ -686,7 +686,7 @@ organización adversaria, por razones que van más allá de las meramente financ
 <p><strong>D) Distractor.</strong> Es un ataque masivo a una organización ocurrido por un fallo que no se había advertido hasta ese momento y, por tanto, no<br />
 se cuenta con la salvaguarda o parche para prevenirlo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ccd489e3055d8be5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -701,12 +701,12 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 <p><strong>A) Distractor.</strong> Es un tipo de ransomware como, por ejemplo, WannaCry, que te cifra los archivos del PC y se requiere la clave de descifrado<br />
 a cambio del pago de un rescate.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-3e231c7aefe67cab)
 
 <p><strong>B) Distractor.</strong> Es un ataque de suplantación de identidad de un usuario corriente en un organismo para después mediante escalada de<br />
 privilegios obtener las credenciales de un alto cargo de la empresa u organización.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-0de77f604494fafd)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Es un ataque selectivo de ciberespionaje o cibersabotaje llevado a cabo bajo el auspicio o la dirección de un país u<br />
 organización adversaria, por razones que van más allá de las meramente financieras/delictivas o de protesta política.</p>
@@ -716,7 +716,7 @@ organización adversaria, por razones que van más allá de las meramente financ
 <p><strong>D) Distractor.</strong> Es un ataque masivo a una organización ocurrido por un fallo que no se había advertido hasta ese momento y, por tanto, no<br />
 se cuenta con la salvaguarda o parche para prevenirlo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-ccd489e3055d8be5)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -831,19 +831,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Alternativa histórica.</strong> Porque la humedad recomendada para un CPD es mucho menor que la recomendada para las personas.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-6f8802069429ea80)
 
 <p><strong>B) Alternativa histórica.</strong> Porque la temperatura recomendada para un CPD es mucho mayor que la recomendada para las personas.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2170bfff670be911)
 
 <p><strong>C) Alternativa histórica.</strong> Porque el filtro de impurezas y polvo para las personas es mucho más sensible que lo que se recomienda para un CPD.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b56d636bfba4787f)
 
 <p><strong>D) Alternativa histórica.</strong> Porque el aire acondicionado para un CPD siempre debe provenir del techo y para las personas puede provenir lateralmente.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-9f3518e36a6d965b)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -858,19 +858,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Alternativa histórica.</strong> Porque la humedad recomendada para un CPD es mucho menor que la recomendada para las personas.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-6f8802069429ea80)
 
 <p><strong>B) Alternativa histórica.</strong> Porque la temperatura recomendada para un CPD es mucho mayor que la recomendada para las personas.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-2170bfff670be911)
 
 <p><strong>C) Alternativa histórica.</strong> Porque el filtro de impurezas y polvo para las personas es mucho más sensible que lo que se recomienda para un CPD.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-b56d636bfba4787f)
 
 <p><strong>D) Alternativa histórica.</strong> Porque el aire acondicionado para un CPD siempre debe provenir del techo y para las personas puede provenir lateralmente.</p>
 
-Sin relación activa de acierto para pregunta anulada.
+Sin relación activa de acierto para pregunta anulada. [Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-9f3518e36a6d965b)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -896,12 +896,12 @@ no coincide con el que nos aparece en la página del CCN, el fichero descargado 
 <p><strong>C) Distractor.</strong> El hash es la firma del CCN como autoridad de certificación de productos que garantiza que el software descargado es apto<br />
 para ser usado en sistemas categorizados como de nivel ALTO o incluso en sistemas clasificados como reservado nacional.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c8ffb4b12a926d2b)
 
 <p><strong>D) Distractor.</strong> El hash es la firma del CCN de la página web donde se presenta la herramienta que estamos intentando descargar y es una<br />
 medida para evitar que los hackers puedan manipular la página y subir otro fichero en vez del que se pretende descargar.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-89de37633e9e5c95)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -925,12 +925,12 @@ no coincide con el que nos aparece en la página del CCN, el fichero descargado 
 <p><strong>C) Distractor.</strong> El hash es la firma del CCN como autoridad de certificación de productos que garantiza que el software descargado es apto<br />
 para ser usado en sistemas categorizados como de nivel ALTO o incluso en sistemas clasificados como reservado nacional.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-c8ffb4b12a926d2b)
 
 <p><strong>D) Distractor.</strong> El hash es la firma del CCN de la página web donde se presenta la herramienta que estamos intentando descargar y es una<br />
 medida para evitar que los hackers puedan manipular la página y subir otro fichero en vez del que se pretende descargar.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-89de37633e9e5c95)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -944,7 +944,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Se están usando incorrectamente los códecs.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a46d082ac190f474)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> La salida a Internet está empleando NAT.</p>
 
@@ -952,11 +952,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>C) Distractor.</strong> El tráfico entre origen y destino está interceptado en el cortafuegos de Internet.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-8e2814f364feead3)
 
 <p><strong>D) Distractor.</strong> La CPU del ordenador es insuficiente y provoca estos problemas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-b7bc81acc06e4eda)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -970,7 +970,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Se están usando incorrectamente los códecs.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a46d082ac190f474)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> La salida a Internet está empleando NAT.</p>
 
@@ -978,11 +978,11 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>C) Distractor.</strong> El tráfico entre origen y destino está interceptado en el cortafuegos de Internet.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-8e2814f364feead3)
 
 <p><strong>D) Distractor.</strong> La CPU del ordenador es insuficiente y provoca estos problemas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-b7bc81acc06e4eda)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1051,7 +1051,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> SELECT * FROM all_users</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-202cf05f7e111ba3)
 
 <p><strong>B) Distractor.</strong> mysql&gt; SELECT user FROM mysql.user</p>
 
@@ -1063,7 +1063,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> sudo mysql -u root -p</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b7de40a6a3f983b6)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1076,7 +1076,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> SELECT * FROM all_users</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-202cf05f7e111ba3)
 
 <p><strong>B) Distractor.</strong> mysql&gt; SELECT user FROM mysql.user</p>
 
@@ -1088,7 +1088,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> sudo mysql -u root -p</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b7de40a6a3f983b6)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1105,15 +1105,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Las ACLs (Access Control Lists) que tendrán las GPO del grupo de usuarios Profesores.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-466950d2f404d11f)
 
 <p><strong>C) Distractor.</strong> Un nuevo bosque de Directorio Activo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-87ecbedb4fb5f7b6)
 
 <p><strong>D) Distractor.</strong> Relaciones de confianza entre el Directorio Activo actual y el dominio de seguridad del grupo de usuarios Profesores.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-95a9f3eaaf90ae64)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1130,15 +1130,15 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>B) Distractor.</strong> Las ACLs (Access Control Lists) que tendrán las GPO del grupo de usuarios Profesores.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-466950d2f404d11f)
 
 <p><strong>C) Distractor.</strong> Un nuevo bosque de Directorio Activo.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-87ecbedb4fb5f7b6)
 
 <p><strong>D) Distractor.</strong> Relaciones de confianza entre el Directorio Activo actual y el dominio de seguridad del grupo de usuarios Profesores.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-95a9f3eaaf90ae64)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

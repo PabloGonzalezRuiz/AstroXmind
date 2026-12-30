@@ -174,19 +174,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Activar net.ipv4.ip_forward</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-94ec5c30d7c7d21d)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Configurar net.ipv4.conf.all.rp_filter=1</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5074ba9cd9671df2)
 
 <p><strong>C) Distractor.</strong> Deshabilitar net.ipv4.tcp_syncookies</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a05d10cdef0b2f08)
 
 <p><strong>D) Distractor.</strong> Activar net.ipv4.conf.all.accept_ra=1</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7a583ae77a3e5673)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -199,19 +199,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Activar net.ipv4.ip_forward</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-94ec5c30d7c7d21d)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Configurar net.ipv4.conf.all.rp_filter=1</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-5074ba9cd9671df2)
 
 <p><strong>C) Distractor.</strong> Deshabilitar net.ipv4.tcp_syncookies</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-a05d10cdef0b2f08)
 
 <p><strong>D) Distractor.</strong> Activar net.ipv4.conf.all.accept_ra=1</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-7a583ae77a3e5673)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -225,19 +225,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> netsh advfirewall firewall create rule name="Puerto8443" dir=in action=permit protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-eea011e8440a2a42)
 
 <p><strong>B) Distractor.</strong> netsh firewall add portopening TCP 8443 "Puerto8443" dir=in action=permit</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-79c40e662a1fcb05)
 
 <p><strong>C) Distractor.</strong> netsh advfirewall set rule name="Puerto8443" dir=in action=allow protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-78242187b425061e)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> netsh advfirewall firewall add rule name="Puerto8443" dir=in action=allow protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-e8e5ca8f5402297b)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -251,19 +251,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> netsh advfirewall firewall create rule name="Puerto8443" dir=in action=permit protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-eea011e8440a2a42)
 
 <p><strong>B) Distractor.</strong> netsh firewall add portopening TCP 8443 "Puerto8443" dir=in action=permit</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-79c40e662a1fcb05)
 
 <p><strong>C) Distractor.</strong> netsh advfirewall set rule name="Puerto8443" dir=in action=allow protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-78242187b425061e)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> netsh advfirewall firewall add rule name="Puerto8443" dir=in action=allow protocol=TCP localport=8443</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-e8e5ca8f5402297b)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -329,19 +329,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d73d5e93ca4d4671)
 
 <p><strong>B) Distractor.</strong> Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-31008f7a5ad1443f)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-69c832dfd6016c83)
 
 <p><strong>D) Distractor.</strong> Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1aa670b8166c1a5a)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -357,19 +357,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-d73d5e93ca4d4671)
 
 <p><strong>B) Distractor.</strong> Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-31008f7a5ad1443f)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-69c832dfd6016c83)
 
 <p><strong>D) Distractor.</strong> Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-1aa670b8166c1a5a)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

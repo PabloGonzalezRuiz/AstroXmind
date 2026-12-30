@@ -32,20 +32,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 <p><strong>A) Distractor.</strong> La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de<br />
 Impulso de los Espacios de Datos Sectoriales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f810d098cca9f0a6)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y<br />
 metrología cuánticas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-1ff903ea566211e5)
 
 <p><strong>C) Distractor.</strong> La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-82f2a66c54910e79)
 
 <p><strong>D) Distractor.</strong> Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-c6225011a83bd7e6)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -58,20 +58,20 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 <p><strong>A) Distractor.</strong> La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de<br />
 Impulso de los Espacios de Datos Sectoriales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-f810d098cca9f0a6)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y<br />
 metrología cuánticas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-1ff903ea566211e5)
 
 <p><strong>C) Distractor.</strong> La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-82f2a66c54910e79)
 
 <p><strong>D) Distractor.</strong> Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-c6225011a83bd7e6)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -84,19 +84,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 192 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8b0a6f16079cfac1)
 
 <p><strong>B) Distractor.</strong> 128 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-e894c45e9603a016)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 112 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-117dd201c5543948)
 
 <p><strong>D) Distractor.</strong> 256 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-da37771fcdaaae0b)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -109,19 +109,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 192 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-8b0a6f16079cfac1)
 
 <p><strong>B) Distractor.</strong> 128 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-e894c45e9603a016)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> 112 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-117dd201c5543948)
 
 <p><strong>D) Distractor.</strong> 256 bits.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-da37771fcdaaae0b)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -135,23 +135,23 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 <p><strong>A) ✅ Respuesta oficial.</strong> La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los<br />
 mandatos establecidos en esta ley.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-2cc9fa14fa056ef8)
 
 <p><strong>B) Distractor.</strong> El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de<br />
 género o características sexuales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-474eb513fc0a1274)
 
 <p><strong>C) Distractor.</strong> La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las<br />
 personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de<br />
 género o características sexuales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-464f7867cae3a817)
 
 <p><strong>D) Distractor.</strong> La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones<br />
 de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-492dd5f20e432076)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -165,23 +165,23 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 <p><strong>A) ✅ Respuesta oficial.</strong> La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los<br />
 mandatos establecidos en esta ley.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-2cc9fa14fa056ef8)
 
 <p><strong>B) Distractor.</strong> El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de<br />
 género o características sexuales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-474eb513fc0a1274)
 
 <p><strong>C) Distractor.</strong> La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las<br />
 personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de<br />
 género o características sexuales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-464f7867cae3a817)
 
 <p><strong>D) Distractor.</strong> La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones<br />
 de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-492dd5f20e432076)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -193,19 +193,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Heapsort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-17b30c82a7384b17)
 
 <p><strong>B) Distractor.</strong> Mergesort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-5e3ca3ad8c7e71de)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Radix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-424c8b9201d66ddb)
 
 <p><strong>D) Distractor.</strong> Quicksort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-9c96d52b83bf64da)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -217,19 +217,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Heapsort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-17b30c82a7384b17)
 
 <p><strong>B) Distractor.</strong> Mergesort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-5e3ca3ad8c7e71de)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Radix.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-424c8b9201d66ddb)
 
 <p><strong>D) Distractor.</strong> Quicksort.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.II#ref-nota-9c96d52b83bf64da)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -242,19 +242,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 3 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-9f18c48fd691fe31)
 
 <p><strong>B) Distractor.</strong> 22 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1e18b2e17a49e6f3)
 
 <p><strong>C) Distractor.</strong> 37 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-878b46c3823156d6)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 40 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-0dfb85a4d8411d29)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -267,19 +267,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2026/2026Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> 3 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-9f18c48fd691fe31)
 
 <p><strong>B) Distractor.</strong> 22 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-1e18b2e17a49e6f3)
 
 <p><strong>C) Distractor.</strong> 37 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-878b46c3823156d6)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> 40 canales.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-0dfb85a4d8411d29)
 
 [Volver al examen](doc:TAI.Examen.Y2026) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 

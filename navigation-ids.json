@@ -609,6 +609,11 @@
     "Fuentes.RFC1112",
     "Fuentes.RFC4193",
     "Fuentes.CISA.Ransomware",
-    "Fuentes.BOE.RD1112de2018"
+    "Fuentes.BOE.RD1112de2018",
+    "Fuentes.ContrastesTAI.I",
+    "Fuentes.ContrastesTAI.II",
+    "Fuentes.ContrastesTAI.III",
+    "Fuentes.ContrastesTAI.IV",
+    "Fuentes.ContrastesTAI.Anexo"
   ]
 }

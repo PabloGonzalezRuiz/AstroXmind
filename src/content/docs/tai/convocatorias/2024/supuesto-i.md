@@ -90,19 +90,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' size=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1ef62d8b921fe72d)
 
 <p><strong>B) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' max=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-29c0237f745b81d8)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> &lt;input type=''email'' id=''email'' name=''email'' maxlength=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c5a5919144e27b92)
 
 <p><strong>D) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' length=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f8791d361c6a9c41)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -114,19 +114,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' size=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1ef62d8b921fe72d)
 
 <p><strong>B) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' max=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-29c0237f745b81d8)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> &lt;input type=''email'' id=''email'' name=''email'' maxlength=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c5a5919144e27b92)
 
 <p><strong>D) Distractor.</strong> &lt;input type=''email'' id=''email'' name=''email'' length=''100''&gt;</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f8791d361c6a9c41)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -138,19 +138,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> JPA en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8d67cbd13ef011b7)
 
 <p><strong>B) Distractor.</strong> Hibernate en .NET y Entity Framework en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-a673b0c29225cbeb)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Entity Framework en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1089789c4ef8deb1)
 
 <p><strong>D) Distractor.</strong> Spring Data en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6145a86193735a78)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -162,19 +162,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> JPA en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8d67cbd13ef011b7)
 
 <p><strong>B) Distractor.</strong> Hibernate en .NET y Entity Framework en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-a673b0c29225cbeb)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Entity Framework en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1089789c4ef8deb1)
 
 <p><strong>D) Distractor.</strong> Spring Data en .NET e Hibernate en Java.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6145a86193735a78)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -234,19 +234,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Un registro de SolicitudBeca puede tener N registros de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-75f036a7c5091676)
 
 <p><strong>B) Distractor.</strong> Un registro de SolicitudBeca puede tener como máximo un registro de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-39b6a24eee0b9e43)
 
 <p><strong>C) Distractor.</strong> N registros de SolicitudBeca pueden tener M registros de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-e949a879c597330d)
 
 <p><strong>D) Distractor.</strong> Un registro de SolicitudBeca puede tener cero o como máximo un registro de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-35cd1358888e268d)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -258,19 +258,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> Un registro de SolicitudBeca puede tener N registros de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-75f036a7c5091676)
 
 <p><strong>B) Distractor.</strong> Un registro de SolicitudBeca puede tener como máximo un registro de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-39b6a24eee0b9e43)
 
 <p><strong>C) Distractor.</strong> N registros de SolicitudBeca pueden tener M registros de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-e949a879c597330d)
 
 <p><strong>D) Distractor.</strong> Un registro de SolicitudBeca puede tener cero o como máximo un registro de FicheroAdjunto.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-35cd1358888e268d)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -283,19 +283,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> QualWeb.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fe3c75fae5b8882a)
 
 <p><strong>B) Distractor.</strong> Equal Automatic Checker.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b6e3e2fa9efe9c02)
 
 <p><strong>C) Distractor.</strong> AccSite.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-16eabb5525d36922)
 
 <p><strong>D) Distractor.</strong> Shovel.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-106b750be5b57b4e)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -308,19 +308,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> QualWeb.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fe3c75fae5b8882a)
 
 <p><strong>B) Distractor.</strong> Equal Automatic Checker.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b6e3e2fa9efe9c02)
 
 <p><strong>C) Distractor.</strong> AccSite.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-16eabb5525d36922)
 
 <p><strong>D) Distractor.</strong> Shovel.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-106b750be5b57b4e)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -335,19 +335,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Server Sent Events.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-d7ee9109c0d148c3)
 
 <p><strong>B) Distractor.</strong> Ajax.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b705b09699a9265e)
 
 <p><strong>C) Distractor.</strong> WebSocket.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-9e4c144df44c05c5)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Server Side Rendering.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6cb384140a524300)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -360,19 +360,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Server Sent Events.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-d7ee9109c0d148c3)
 
 <p><strong>B) Distractor.</strong> Ajax.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b705b09699a9265e)
 
 <p><strong>C) Distractor.</strong> WebSocket.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-9e4c144df44c05c5)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Server Side Rendering.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6cb384140a524300)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -398,7 +398,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Diagrama de Entidad/Relación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-173ac9a56ea85d1a)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -424,7 +424,7 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>D) Distractor.</strong> Diagrama de Entidad/Relación.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-173ac9a56ea85d1a)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -436,19 +436,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Apache Flink.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-8eab542ef45a430a)
 
 <p><strong>B) Distractor.</strong> Apache Xalan.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6edb57207af3713e)
 
 <p><strong>C) Distractor.</strong> Apache Xerces.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-d0817b8c8106a664)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Apache CXF.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1a1ef2dbfea527a8)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -460,19 +460,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Apache Flink.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.IV#ref-nota-8eab542ef45a430a)
 
 <p><strong>B) Distractor.</strong> Apache Xalan.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6edb57207af3713e)
 
 <p><strong>C) Distractor.</strong> Apache Xerces.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-d0817b8c8106a664)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Apache CXF.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1a1ef2dbfea527a8)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -484,19 +484,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JAXB.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f49f5be1bd0aec0c)
 
 <p><strong>B) Distractor.</strong> JPA.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-acec9ed4ae993fd4)
 
 <p><strong>C) Distractor.</strong> JAXR.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3e808b9e5c81229b)
 
 <p><strong>D) Distractor.</strong> JAX-RS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-00a4f3c77b0720e0)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -508,19 +508,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> JAXB.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f49f5be1bd0aec0c)
 
 <p><strong>B) Distractor.</strong> JPA.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-acec9ed4ae993fd4)
 
 <p><strong>C) Distractor.</strong> JAXR.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3e808b9e5c81229b)
 
 <p><strong>D) Distractor.</strong> JAX-RS.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-00a4f3c77b0720e0)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -533,19 +533,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> SonarQube.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3691c9d96e7cc28f)
 
 <p><strong>B) Distractor.</strong> Un linter de JavaScript.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1d7a75f45fc19c2a)
 
 <p><strong>C) Distractor.</strong> PMD.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-18d7a462271bc15a)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Mercurial.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b81164fc6c95501c)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -558,19 +558,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> SonarQube.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3691c9d96e7cc28f)
 
 <p><strong>B) Distractor.</strong> Un linter de JavaScript.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-1d7a75f45fc19c2a)
 
 <p><strong>C) Distractor.</strong> PMD.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-18d7a462271bc15a)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Mercurial.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b81164fc6c95501c)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -585,19 +585,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> LocalDateTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-df6354fc958f1063)
 
 <p><strong>B) Distractor.</strong> LocalDate.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-884996eca2761795)
 
 <p><strong>C) Distractor.</strong> LocalTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8dbc0cfda32955b7)
 
 <p><strong>D) Distractor.</strong> OffsetTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c7294eb403b9b2dc)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -610,19 +610,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> LocalDateTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-df6354fc958f1063)
 
 <p><strong>B) Distractor.</strong> LocalDate.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-884996eca2761795)
 
 <p><strong>C) Distractor.</strong> LocalTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8dbc0cfda32955b7)
 
 <p><strong>D) Distractor.</strong> OffsetTime.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c7294eb403b9b2dc)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -635,19 +635,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> RAML.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3ce41ec3f3b745e8)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> REST.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ed31a67b459b30bd)
 
 <p><strong>C) Distractor.</strong> WSDL.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-97bf6e5a9abfb898)
 
 <p><strong>D) Distractor.</strong> OpenAPI/Swagger.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-eea43116645167ef)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -660,19 +660,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> RAML.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-3ce41ec3f3b745e8)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> REST.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ed31a67b459b30bd)
 
 <p><strong>C) Distractor.</strong> WSDL.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-97bf6e5a9abfb898)
 
 <p><strong>D) Distractor.</strong> OpenAPI/Swagger.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-eea43116645167ef)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -785,19 +785,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> WS-Security.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f0babd26b0723fa5)
 
 <p><strong>B) Distractor.</strong> SAML.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-d49d832e69bf2877)
 
 <p><strong>C) Distractor.</strong> JWT.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-be58c430ec4f3e2e)
 
 <p><strong>D) Distractor.</strong> XML-Encryption.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8e94471b9c73b1f1)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -810,19 +810,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> WS-Security.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f0babd26b0723fa5)
 
 <p><strong>B) Distractor.</strong> SAML.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.I#ref-nota-d49d832e69bf2877)
 
 <p><strong>C) Distractor.</strong> JWT.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-be58c430ec4f3e2e)
 
 <p><strong>D) Distractor.</strong> XML-Encryption.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-8e94471b9c73b1f1)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -837,19 +837,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> dotnet add package iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fa0f51fae0db4e50)
 
 <p><strong>B) Distractor.</strong> dotnet install package iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6bfa694441e30736)
 
 <p><strong>C) Distractor.</strong> dotnet add iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f34ec900c2babd5c)
 
 <p><strong>D) Distractor.</strong> dotnet install iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-11532f18aebd6350)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -862,19 +862,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> dotnet add package iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fa0f51fae0db4e50)
 
 <p><strong>B) Distractor.</strong> dotnet install package iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6bfa694441e30736)
 
 <p><strong>C) Distractor.</strong> dotnet add iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f34ec900c2babd5c)
 
 <p><strong>D) Distractor.</strong> dotnet install iText.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-11532f18aebd6350)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -887,19 +887,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Combinar entidades si los accesos son frecuentes en transacciones distintas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ce47306e8591dd5f)
 
 <p><strong>B) Distractor.</strong> Eliminar entidades.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-5c3f183322a539a6)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Introducir elementos redundantes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-211a901609836c7d)
 
 <p><strong>D) Distractor.</strong> Normalizar las tablas en Forma Normal de Boyce-Codd (FNBC).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-38cd7fe609a936e3)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -912,19 +912,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Combinar entidades si los accesos son frecuentes en transacciones distintas.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-ce47306e8591dd5f)
 
 <p><strong>B) Distractor.</strong> Eliminar entidades.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-5c3f183322a539a6)
 
 <p><strong>C) ✅ Respuesta oficial.</strong> Introducir elementos redundantes.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-211a901609836c7d)
 
 <p><strong>D) Distractor.</strong> Normalizar las tablas en Forma Normal de Boyce-Codd (FNBC).</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-38cd7fe609a936e3)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -938,19 +938,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En la Daily Scrum.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-17b8d7a36f89b585)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> En la Sprint Retrospective.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6d901fed2c2217e0)
 
 <p><strong>C) Distractor.</strong> En la Sprint Planning.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-98a66c132d5c267d)
 
 <p><strong>D) Distractor.</strong> En la Sprint Review.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f5dd77214c6e4894)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -964,19 +964,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> En la Daily Scrum.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-17b8d7a36f89b585)
 
 <p><strong>B) ✅ Respuesta oficial.</strong> En la Sprint Retrospective.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-6d901fed2c2217e0)
 
 <p><strong>C) Distractor.</strong> En la Sprint Planning.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-98a66c132d5c267d)
 
 <p><strong>D) Distractor.</strong> En la Sprint Review.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-f5dd77214c6e4894)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -989,19 +989,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Orquestador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-a3a032bbd2de988c)
 
 <p><strong>B) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Depurador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fc7bfb1fb4031915)
 
 <p><strong>C) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Comparador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c8de33a18a632012)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Registro de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b2b303532f5cfc10)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1014,19 +1014,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Orquestador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-a3a032bbd2de988c)
 
 <p><strong>B) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Depurador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-fc7bfb1fb4031915)
 
 <p><strong>C) Distractor.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Comparador de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-c8de33a18a632012)
 
 <p><strong>D) ✅ Respuesta oficial.</strong> Servicio, Proveedor de servicios, Consumidor de servicios y Registro de servicios.</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-b2b303532f5cfc10)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1039,19 +1039,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod1.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> int? Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-882d4a3e2c7bf09e)
 
 <p><strong>B) Distractor.</strong> int|null Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-5e68d10693d0934a)
 
 <p><strong>C) Distractor.</strong> int:null Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-0c596cbe5d467d43)
 
 <p><strong>D) Distractor.</strong> int ?? Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-bc25a3835bc7b078)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
@@ -1064,19 +1064,19 @@ Procedencia: <code>00_ExamenesOficialesTAI/Libre/2024/2024Libre1Mod2.pdf</code>,
 
 <p><strong>A) ✅ Respuesta oficial.</strong> int? Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-882d4a3e2c7bf09e)
 
 <p><strong>B) Distractor.</strong> int|null Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-5e68d10693d0934a)
 
 <p><strong>C) Distractor.</strong> int:null Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.Anexo#ref-nota-0c596cbe5d467d43)
 
 <p><strong>D) Distractor.</strong> int ?? Telefono</p>
 
-⚠ Destino exacto pendiente de reconciliación.
+[Nota de examen](doc:Fuentes.ContrastesTAI.III#ref-nota-bc25a3835bc7b078)
 
 [Volver al examen](doc:TAI.Examen.Y2024) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
 
