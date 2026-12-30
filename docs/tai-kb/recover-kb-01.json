@@ -1,0 +1,187 @@
+{
+  "ref": "a71eda27d35397320bec3e8f810175e35457d507",
+  "unifiedRef": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+  "rows": [
+    {
+      "year": 2026,
+      "name": "distractors-close.json",
+      "sha": "376fa91d485d9e293c87d5d2ba8d9e44eb493ae5",
+      "groups": 135,
+      "options": 540,
+      "units": 332,
+      "status": "editorial-consolidation-not-importable",
+      "sources": [
+        {
+          "p": "distractors-12.json",
+          "sha": "9eb25090c92f967b6a98441755644659420c1224"
+        },
+        {
+          "p": "distractors-13-14.json",
+          "sha": "488e803dd0f35cd02ec869273d73ada8ad402ef4"
+        },
+        {
+          "p": "validity-10-manifest.json",
+          "sha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+        },
+        {
+          "p": "manifest-2026-audited.json",
+          "sha": "bf6310e0d18eac09721962aea24d0bba6239f5dd"
+        }
+      ],
+      "limitations": [
+        "Exact key deduplication only; semantic review and canonical hexadecimal IDs pending",
+        "Last twenty alternative mappings editorial; no new source comparison performed in this turn",
+        "Definitive answers and active weights pending"
+      ],
+      "unitSample": {
+        "key": "kb-ce-art57",
+        "canonicalId": null,
+        "existingKey": true,
+        "validity": "pending",
+        "activeWeight": null,
+        "directQuestions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:1"
+        ],
+        "alternativeQuestions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:1"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "name": "2024-full-close.json",
+      "sha": "34569b8b6287605403b9dc2b1101367d892d3086",
+      "groups": 135,
+      "options": 540,
+      "units": 250,
+      "status": "consolidated-editorial-not-certified",
+      "sources": [
+        {
+          "p": "2024-full-01.json",
+          "sha": "9d4e120701ea04556eecbc8423bcae08f50bf32b"
+        },
+        {
+          "p": "2024-full-02.json",
+          "sha": "c4895fd91573f02b5c1ab2294dd92705be356ac1"
+        },
+        {
+          "p": "2024-full-03.json",
+          "sha": "28512c73d57b440f8e1995e948f6e6fd3ca6e4cd"
+        },
+        {
+          "p": "2024-full-04.json",
+          "sha": "9d31534f50efd0b3e671c7591626a1b86cd3b2d2"
+        },
+        {
+          "p": "2024-full-05.json",
+          "sha": "d7dab593a4a1837090fc9608774d8fedcb81aaab"
+        },
+        {
+          "p": "2024-full-06.json",
+          "sha": "02aec539ba54ea424dae29b60fc8e42fc0148b3d"
+        },
+        {
+          "p": "2024-full-07.json",
+          "sha": "b800252b83eff8c8f111dfa6590c1661fe4763c2"
+        },
+        {
+          "p": "2024-full-08.json",
+          "sha": "089f97058ab2e45744f0cae573b804868a69f2a7"
+        },
+        {
+          "p": "distractors-close.json",
+          "sha": "376fa91d485d9e293c87d5d2ba8d9e44eb493ae5"
+        },
+        {
+          "p": "validity-10-manifest.json",
+          "sha": "ac3de235be7040ccda20a7a5c41d31109159476d"
+        }
+      ],
+      "limitations": [
+        "Original PDFs and Excel not independently rechecked in this consolidation",
+        "Exact key reuse only; semantic dedup pending",
+        "Historical frequency not active frequency; reserve and annulled separate",
+        "Prior batch evidence not independently recertified"
+      ],
+      "unitSample": {
+        "key": "kb-ce-art28",
+        "reuse2026": false,
+        "canonicalId": null,
+        "validity": "pending",
+        "activeWeight": null,
+        "direct": [],
+        "alternative": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:1"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "name": "2023-full-close.json",
+      "sha": "3002aead1cbc11ebd01b2a6c082358fe65248b6d",
+      "groups": 135,
+      "options": 540,
+      "units": 308,
+      "status": "editorial-consolidation-not-certified",
+      "sources": [
+        {
+          "p": "2023-full-01.json",
+          "sha": "d9269d33351bb548abf27fa9b41906ffc6a4dbdd"
+        },
+        {
+          "p": "2023-full-02.json",
+          "sha": "6dbfdc8e78ee6debdf2dde39d4e478446fefa40c"
+        },
+        {
+          "p": "2023-full-03.json",
+          "sha": "ec99b6048ecc71fe841cf13c307524af461774a7"
+        },
+        {
+          "p": "2023-full-04.json",
+          "sha": "79858a97272ff0396c8c25041d0f479258f6975d"
+        },
+        {
+          "p": "2023-full-05.json",
+          "sha": "c15225e3d3df2a26232de6e140b71c4f49fd3b96"
+        },
+        {
+          "p": "2023-full-06.json",
+          "sha": "9af44af6b0fad48ac32224467545d1823aac7870"
+        },
+        {
+          "p": "2023-full-07.json",
+          "sha": "3c19603c44516ea20291bce60adcd9fa933a41bc"
+        },
+        {
+          "p": "2023-full-08.json",
+          "sha": "cda605eeebd20803277ebad089e8ccffb2454d2f"
+        },
+        {
+          "p": "cross-2024-2026-01.json",
+          "sha": "32e3935f153b89e3059de775424c0ebbc20d1589"
+        }
+      ],
+      "limitations": [
+        "No independent reread of bank or definitive PDF in this consolidation",
+        "Annulments inherited from previous batches, not independently verified",
+        "Exact-key deduplication and existing aliases only",
+        "Routes candidate, active validity pending",
+        "Correct-option and baseline links preserved separately; semantic review pending"
+      ],
+      "unitSample": {
+        "key": "kb-ce-art64",
+        "reuse": false,
+        "canonicalId": null,
+        "activeWeight": null,
+        "direct": [
+          "Libre-2023-2023Libre1:primera parte:0:1"
+        ],
+        "alternative": [
+          "Libre-2023-2023Libre1:primera parte:0:1"
+        ],
+        "historicalAnnulled": []
+      }
+    }
+  ],
+  "scope": "Original closures read directly; source batch hashes recovered but individual batch files and current wiki integration not yet exhaustively compared. No reprocessing."
+}
