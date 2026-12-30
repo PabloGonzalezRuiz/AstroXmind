@@ -41,3 +41,37 @@ jobs:
         with:
           name: recovery-targets
           path: recovery-targets.json
+      - name: Build and verify rendered anchors
+        env:
+          NODE_OPTIONS: --max-old-space-size=2240
+        run: npm run build
+      - name: Audit strategic anchor batches
+        if: always()
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+          import {join} from 'node:path';
+          const index=loadNavigation(process.cwd());
+          const {refs}=JSON.parse(readFileSync('recovery-targets.json','utf8'));
+          const rows=refs.filter(r=>r.id!=='TAI.Convocatorias').map((r,i)=>{
+            const source=readFileSync(join('src/content/docs',r.path),'utf8');
+            const explicit=[...source.matchAll(/\bid=["']([^"']+)["']/g)];
+            const matches=explicit.filter(m=>m[1]===r.anchor);
+            const url=index.nodes[r.id].url;
+            const htmlPath=join('dist',url.replace(/^\/AstroXmind\//,'').replace(/^\//,''),'index.html');
+            const html=existsSync(htmlPath)?readFileSync(htmlPath,'utf8'):null;
+            const rendered=html===null?null:!r.anchor||[...html.matchAll(/\bid=["']([^"']+)["']/g)].filter(m=>m[1]===r.anchor).length===1;
+            return {...r,studyOrdinal:i+1,explicitCount:matches.length,rendered,htmlPath,historicalCandidate:/históric|obsolet|legado|deprecated/i.test(r.label)};
+          });
+          const batches=[0,100,200,300,400].map(start=>{const batch=rows.slice(start,start+100);return {start:start+1,end:start+batch.length,pass:batch.filter(r=>r.rendered===true).length,fail:batch.filter(r=>r.rendered===false).length,unverified:batch.filter(r=>r.rendered===null).length}});
+          const historical=rows.filter(r=>r.historicalCandidate);
+          writeFileSync('recovery-anchors.json',JSON.stringify({batches,historical,rows},null,2));
+          console.log(JSON.stringify({batches,historical:historical.map(r=>r.label)}));
+          if(rows.some(r=>r.rendered!==true))process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-anchors
+          path: recovery-anchors.json
