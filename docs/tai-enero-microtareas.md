@@ -51,3 +51,6 @@ Runs 52713874164 and 52714100859 failed ENOENT due to duplicated src/content/doc
 
 ## Verified anchor and pilot results
 R06–R10 PASS: artifact 18225911966 inspected, batches 100/100,100/100,100/100,100/100,89/89, zero failed/unverified. R11 22 historical label candidates, curricular review pending. R12/R13 transport pilot PASS: run 52714334045 SUCCESS, artifact 18225795961 downloaded, RFC4301 4 topics, diagnostics=[], SHA256 5199a18b8f2eb9de6a98081ec4f7f45fcaf5e1dc8ad79da246b34ecb222d788e. Flat pilot only; semantic hierarchy and exam marks still require R14/R15 verification. Next R14 full export, no production.
+
+## R14 full candidate execution
+Commit 6e07fd3fdaeab287a1480abdceeead4476000d29 creates recovery-xmind-full.yml. Existing converter, frozen 489 destinations, grouping by route headings, deterministic IDs, literal source notes and exam markers. Native count, unique IDs and source note hash checks included. Markdown projection hierarchy and internal link behavior not certified; R14–R16 pending actual artifact. Runs: [].
