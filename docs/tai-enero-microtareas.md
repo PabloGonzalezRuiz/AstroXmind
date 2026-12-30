@@ -57,3 +57,6 @@ Commit 6e07fd3fdaeab287a1480abdceeead4476000d29 creates recovery-xmind-full.yml.
 
 ## R14–R16 candidate delivered
 Run 52714936702 SUCCESS; artifact 18224609590 downloaded and ZIP CRC verified locally. 489 targets, 7 sheets, 3461 topics, 324 marked targets, 308 recorded exam link occurrences, native diagnostics empty. XMind SHA256 2016c16c8f1bcce40246c6c322355624a1a6421b09f593796a09aa863005f40b matches local bytes. R14/R16 PASS for candidate; R15 integrity PASS, semantic hierarchy/internal links not fully certified. R17 physical acceptance pending; R11 curricular review and R18–R21 pending. No production changes.
+
+## Priority switch — user approved
+R17 physical acceptance deferred, candidate preserved unchanged. R15 semantic review remains pending. Advance independent R18 isolated wiki build and strategic navigation, then R19 publication preparation without production deployment; continue R20/R21 exam audit independently. Reuse run 52714327590 build and anchor evidence before repeating work. No Codex or paid API.
