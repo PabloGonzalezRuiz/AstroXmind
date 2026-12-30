@@ -16,7 +16,7 @@
   "next": "C01-L09",
   "method": "Lecturas agrupadas de documentos fuente, contraste de identidad y anclas explícitas; acumulado C01-L03 a C01-L08-FINAL. No equivale a certificación semántica ni prueba de navegador.",
   "L09": {
-    "checked": 77,
+    "checked": 86,
     "withoutExplicitReturnInDocument": 43,
     "results": [
       {
@@ -563,6 +563,106 @@
         "checks": [
           {
             "anchor": "ref-p-ci",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-sp800-63b.md",
+        "id": "Fuentes.NIST.SP80063B",
+        "sha": "b0bb2cc167f9d597a96c51bc94abd31aa085910a",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-mfa-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-dotnet.md",
+        "id": "Fuentes.Microsoft.DotNet",
+        "sha": "153f1b047ae0db7655ba7a49a46448876ea14b36",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dotnet-runtime",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/omg-uml.md",
+        "id": "Fuentes.OMG.UML",
+        "sha": "c6ba7704de696686e63910c43e4ce99e4cb83748",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-uml-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "id": "Fuentes.W3C.WCAG",
+        "sha": "a3cf62866c471ebc36949bf20c319a4d06de3bce",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-wcag-contraste",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx",
+        "id": "Fuentes.PAE.CTT.ServiciosComunes",
+        "sha": "fb813b7b204e56673559165f75e22a268d379850",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-circab",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/apple-connectors.mdx",
+        "id": "Fuentes.Apple.Connectors",
+        "sha": "a6778ee242f6072cdb7ba36d94a56bc7fc854b62",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-lightning",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-firewire",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/quantum-dlt.mdx",
+        "id": "Fuentes.Quantum.DLT",
+        "sha": "9bb993d0932858f936d245f6271de4eaa60197b3",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dlt",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/pdf-association-standards.md",
+        "id": "Fuentes.PDFA.Standards",
+        "sha": "2e6a98dd9a8b73bf4a4aa9c73c2865e0aa175695",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-pdf-standards",
             "ok": true
           }
         ]
