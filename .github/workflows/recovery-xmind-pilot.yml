@@ -2,6 +2,8 @@ name: Recovery XMind independent pilot
 on:
   push:
     branches: [lab/recovery-ci-01]
+    paths:
+      - '.github/workflows/recovery-xmind-pilot.yml'
 permissions:
   contents: read
 jobs:
@@ -52,7 +54,7 @@ jobs:
           const hash=s=>createHash('sha256').update(s).digest('hex');
           const {refs}=JSON.parse(readFileSync('recovery-targets.json','utf8'));
           const r=refs.find(r=>r.anchor&&r.id==='Fuentes.RFC4301')??refs.find(r=>r.anchor);
-          const source=readFileSync('src/content/docs/'+r.path,'utf8');
+          const source=readFileSync(r.path,'utf8');
           const anchors=[...source.matchAll(/\bid=["']([^"']+)["']/g)];
           const hit=anchors.findIndex(m=>m[1]===r.anchor);
           if(hit<0)throw Error('Pilot anchor not explicit');
