@@ -1,3 +1,4 @@
+import { vincularCandidatos } from '../src/lib/programa-candidatos.mjs';
 import { randomUUID } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import { parse, stringify } from 'yaml';
@@ -38,12 +39,13 @@ const paginas=lineas=>[...new Set(lineas.map(l=>l.pagina))];
 
 // Importación sólo a memoria. La misma fuente ya registrada se conserva intacta:
 // no regenerar IDs ni borrar ediciones manuales. Otra fuente exige revisión explícita.
-export function generarPrograma(analisis,{oppositionId,year,modalidad,artifactId,sha256,anterior=null,nuevoId=randomUUID}){
+export function generarPrograma(analisis,{oppositionId,year,modalidad,artifactId,sha256,anterior=null,nuevoId=randomUUID,catalogoCandidatos=null}){
   if(!analisis.programaFuente?.length||analisis.destino!==('TAI_'+modalidad)||!analisis.referencia||!analisis.anexo)throw Error('Fuente de programa o modalidad no verificada.');
   if(Number(analisis.publicacion?.slice(0,4))!==Number(year))throw Error('Año no coincide con fuente oficial.');
   const source={reference:analisis.referencia,artifactId,sha256,annex:analisis.anexo};
   const idCall=oppositionId+'-'+year+(modalidad==='PROMOCION_INTERNA'?'-pi':'');
   const modelo=anterior?structuredClone(anterior):{schemaVersion:1,concepts:[],versions:[],fragments:[],nodes:[],questions:[],questionConcepts:[],nodeMappings:[],calls:[]};
+  const resultado=(versionId)=>({modelo,versionId,...(catalogoCandidatos===null?{}:{candidatos:vincularCandidatos(modelo,versionId,catalogoCandidatos)})});
   if(anterior)comprobar(anterior);
   const existente=modelo.calls.find(c=>c.id===idCall);
   if(existente){
@@ -51,12 +53,12 @@ export function generarPrograma(analisis,{oppositionId,year,modalidad,artifactId
     if(!isDeepStrictEqual(v.source,source))throw Error('La convocatoria ya tiene otra fuente; crear revisión explícita.');
     const errores=validarCobertura(modelo,v.id,analisis);
     if(errores.length)throw Error(errores.join('\n'));
-    return {modelo,versionId:v.id};
+    return resultado(v.id);
   }
   const iguales=modelo.versions.find(v=>v.oppositionId===oppositionId&&v.modalidad===modalidad&&isDeepStrictEqual(v.source,source));
   if(iguales){
     modelo.calls.push({id:idCall,oppositionId,year,modalidad,versionId:iguales.id});
-    comprobar(modelo);return {modelo,versionId:iguales.id};
+    comprobar(modelo);return resultado(iguales.id);
   }
   const previa=modelo.versions.filter(v=>v.oppositionId===oppositionId&&v.modalidad===modalidad).sort((a,b)=>b.revision-a.revision)[0];
   const id=tipo=>tipo+'-'+nuevoId();
@@ -93,7 +95,7 @@ export function generarPrograma(analisis,{oppositionId,year,modalidad,artifactId
   const errores=validarCobertura(modelo,versionId,analisis);
   if(errores.length)throw Error(errores.join('\n'));
   if(anterior){const e=validarTransicion(anterior,modelo);if(e.length)throw Error(e.join('\n'));}
-  return {modelo,versionId};
+  return resultado(versionId);
 }
 
 export { validarCobertura } from '../src/lib/programa-edicion.mjs';

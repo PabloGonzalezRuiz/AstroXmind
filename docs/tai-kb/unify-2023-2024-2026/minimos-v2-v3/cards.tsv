@@ -1,0 +1,163 @@
+kb-ce-art54	¿Quién designa al Defensor del Pueblo, qué derechos defiende y ante quién responde?	Las Cortes Generales; derechos del título I; da cuenta a las Cortes. Su ley reguladora es orgánica.
+kb-ce-art78	¿Cuántos miembros como mínimo tiene cada Diputación Permanente y cuándo cesa su función tras disolución?	21 por Cámara; continúa hasta la constitución de las nuevas Cortes, a las que da cuenta.
+kb-ce-art159	¿Cómo se reparten los 12 nombramientos del TC y qué renovaciones se aplican?	Congreso 4 y Senado 4 (3/5 cada Cámara), Gobierno 2, CGPJ 2; Rey nombra; 9 años, tercios cada 3; más de 15 años de ejercicio.
+kb-ce-art66	¿Qué cuatro funciones constitucionales ejercen las Cortes Generales?	Potestad legislativa, aprobación de presupuestos, control del Gobierno y demás competencias que atribuya la CE.
+kb-ce-art68	¿Cuáles son los límites de diputados del Congreso, la circunscripción y el mandato?	300–400; provincia, Ceuta y Melilla un diputado cada una; cuatro años.
+kb-ce-art71	¿Qué distingue inviolabilidad, inmunidad y aforamiento parlamentario?	Opiniones en ejercicio; detención solo en flagrante delito y autorización de Cámara para inculpar/procesar; Sala Penal del TS.
+kb-ce-art77	¿Puede presentarse directamente una petición a las Cámaras mediante manifestación ciudadana?	No; las peticiones individuales o colectivas se formulan por escrito. Las Cámaras pueden remitirlas al Gobierno.
+kb-lo3-1981-art3	¿Qué requisitos personales exige el art. 3 de la LO del Defensor del Pueblo?	Español mayor de edad en pleno disfrute de derechos civiles y políticos.
+p-ai-act	¿Qué distingue el Reglamento europeo de IA de un proyecto español de adaptación?	El Reglamento es norma europea; la iniciativa española debe verificarse antes de tratarla como vigente. Distinguir prohibiciones, alto riesgo, transparencia, GPAI y gobernanza; verificar textos consolidados y calendario.
+p-ccn-series800	¿Qué relación hay entre la serie CCN-STIC 800 y el ENS?	Guías que orientan su implantación y cumplimiento; no sustituyen al RD 311/2022. Revisar título y revisión oficial de cada guía.
+p-ccn-updates	¿Qué cuatro datos comprobar antes de estudiar una guía CCN-STIC concreta?	Número y título, versión o fecha, alcance/categoría y relación con ENS; distinguir guía técnica de norma.
+kb-ccn-elena	¿ELENA se estudia como ticketing de incidentes o como simulador de cibervigilancia?	En el catálogo histórico, simulador de técnicas de cibervigilancia; verificar función vigente.
+kb-ccn-emma	¿Para qué se asocia históricamente EMMA, y con qué no confundirla?	Visibilidad y control de red; no gestión de incidentes (LUCIA). Verificar catálogo vigente.
+kb-ccn-lucia	¿Qué función histórica tiene LUCIA?	Ticketing para gestión de incidentes de seguridad; verificar denominación vigente.
+kb-eni-da1	¿La digitalización y el copiado auténtico son ejemplos de NTI o medidas del ENS?	NTI del ENI; diferenciar interoperabilidad de seguridad. Consultar lista consolidada.
+kb-ens-art13	¿Quién desarrolla, opera y mantiene el sistema a lo largo de su ciclo de vida?	Responsable del sistema; distinguirlo de los responsables de información, servicios y seguridad.
+kb-ens-compromiso	¿Un compromiso de seguridad es lo mismo que una mera amenaza?	No: implica afectación o vulneración de la seguridad; cotejar definición literal del glosario ENS.
+kb-ens-criptografia	¿Qué dimensión protege principalmente el cifrado y cuáles ayudan a proteger las firmas?	Confidencialidad; firmas y MAC ayudan a integridad y autenticidad. No confundir con disponibilidad.
+kb-ley39-2015-art11	¿En qué actuaciones exige firma el art. 11 de la Ley 39/2015?	Solicitudes, declaraciones responsables/comunicaciones, recursos, desistimiento de acciones y renuncia de derechos; identificación basta en general para otras actuaciones.
+kb-ley39-2015-art44	Si el interesado es desconocido o la notificación resulta infructuosa, ¿dónde se anuncia?	En el BOE; verificar el texto del art. 44.
+kb-nti-intermediacion	¿Para qué sirven los protocolos de intermediación de datos?	Intercambio interoperable entre administraciones; servicios web como mecanismo. Comprobar roles y texto vigente.
+kb-mfa	¿Huella e iris constituyen dos factores distintos?	No; ambos son inherencia. MFA combina categorías distintas: conocimiento, posesión, inherencia.
+kb-cisc	¿Qué distingue CISC y RISC?	CISC repertorio complejo; RISC instrucciones simples orientadas a eficiencia. Microprogramación no es requisito universal de CISC.
+kb-cpu-alu	¿Qué operaciones hace la ALU y qué componente coordina su ejecución?	Aritméticas y booleanas; unidad de control coordina, registros guardan valores inmediatos.
+kb-cpu-cache	¿Por qué sirve una caché y cómo suelen compararse L1 y L3?	Localidad temporal y espacial; L1 menor y más rápida, L3 normalmente mayor y de más latencia.
+kb-flynn	En Flynn, ¿qué categorías corresponden a una instrucción sobre muchos datos y muchas sobre muchos?	SIMD y MIMD, respectivamente; SISD uno/uno y MISD varias instrucciones/un dato.
+kb-hexadecimal	¿Cuántos bits representa un dígito hexadecimal y cuánto vale 0xFF?	Cuatro bits; 255 decimal. 0x10 equivale a 16.
+kb-system-bus	¿Qué transporta cada bus: datos, direcciones y control?	Valores; posiciones o dispositivos; señales de coordinación, respectivamente.
+p-vc-equipment	¿Qué equipo básico necesitas y qué variables de red afectan a una videoconferencia?	Cámara, audio, pantalla, terminal/software y red; ancho de banda, latencia, jitter y pérdida, además de resolución/fps.
+p-vc-codecs	¿H.264 y Opus son protocolos de señalización?	No: H.264 es códec de vídeo y Opus de audio. Un códec codifica y decodifica; diferenciar códec, protocolo y contenedor.
+p-vc-webrtc	¿Qué hace WebRTC y qué papel tienen ICE, STUN y TURN?	Comunicación en tiempo real de medios/datos; ICE/STUN/TURN contribuyen a la conectividad y NAT; señalización depende de aplicación.
+p-vc-security	¿Cifrado en tránsito implica necesariamente extremo a extremo?	No; distinguirlos. Control de acceso, permisos, grabaciones, autenticación y retención también importan.
+p-vc-reunete	¿Qué servicio común de la AGE se vincula a videoconferencia?	REÚNETE; comprobar alcance y características actuales en la ficha PAe.
+kb-raid-levels	¿Qué RAID ofrece paridad distribuida de uno y dos fallos?	RAID 5 (1 fallo, al menos 3 discos); RAID 6 (2, al menos 4). RAID 0 sin tolerancia; RAID 1 espejo; RAID no es backup.
+kb-ssd	¿M.2 equivale a NVMe?	No: M.2 formato/conector; NVMe protocolo habitual sobre PCIe. SSD usa memoria no volátil; HDD platos magnéticos.
+kb-hdmi-bandwidth	¿Qué transporta HDMI y son sus Gb/s equivalentes a una resolución fija?	Audio y vídeo digitales; no. El modo, codificación y equipo determinan resolución y refresco efectivos.
+kb-ipp	¿Qué protocolo de alto nivel permite gestionar trabajos de impresión sobre IP?	IPP, habitualmente HTTP y puerto 631; consultar capacidades, estado, envío y cancelación de trabajos.
+kb-lightning	¿Lightning y USB-C son la misma interfaz física?	No: Lightning propietario de Apple, USB-C reversible de uso amplio; no asumir Lightning como universal.
+kb-sata	¿SATA III es NVMe o una interfaz serie de almacenamiento?	Interfaz serie, 6 Gb/s nominales; AHCI habitual. Diferenciar PCIe/NVMe y el formato físico.
+kb-usb	¿Un conector USB-C garantiza una velocidad concreta?	No; depende de host, dispositivo, cable y protocolo. USB 2.0 480 Mb/s; USB 3.2 Gen 1/2/2x2 5/10/20 Gb/s nominales.
+kb-abstract-data-type	¿Qué especifica un TAD con independencia de su implementación?	Valores, operaciones y comportamiento; pila, cola, lista y conjunto son ejemplos.
+kb-arrays	¿Qué complejidad tiene acceso por índice y la inserción intermedia de un array clásico?	O(1) en acceso y O(n) si hay que desplazar elementos.
+kb-csv	¿Cómo se representa una comilla doble dentro de un campo CSV entrecomillado?	Duplicándola; entrecomillar campos con separador, salto de línea o comillas.
+kb-dijkstra	¿Qué problema resuelve Dijkstra y cuál es su condición de pesos?	Caminos mínimos desde un origen con pesos no negativos; no árbol de expansión mínima ni todos los pares.
+kb-filesystem-interoperability	¿Qué sistema facilita intercambio de archivos de más de 4 GiB entre equipos?	exFAT; FAT32 limita archivo a 4 GiB menos un byte. Escritura depende de compatibilidad.
+kb-json-types	¿Cuáles son los seis tipos de valor JSON y qué sintaxis no admite?	Objeto, array, número, cadena, booleano, null; no comentarios estándar ni comas finales.
+kb-pdf-standards	¿PDF/A, PDF/X, PDF/UA y PDF/E tienen qué finalidades?	Archivo a largo plazo, intercambio gráfico/impresión, accesibilidad e ingeniería.
+kb-queue	¿Qué elemento sale primero de una cola FIFO?	El primero que entró; encolar al final y desencolar al inicio. Pila es LIFO.
+kb-red-black-tree	¿Qué prohíbe un árbol rojinegro y qué propiedad de altura negra conserva?	No rojo con hijo rojo; igual número de nodos negros en caminos a NIL. Raíz y NIL negras; operaciones O(log n).
+kb-tree-234	¿Cuántos hijos y claves puede tener un nodo interno de un 2-3-4 y cómo están las hojas?	2–4 hijos y 1–3 claves; todas las hojas al mismo nivel.
+kb-os-kernel	¿Qué recursos administra el kernel y es lo mismo que un núcleo de CPU?	Procesos, CPU, memoria, dispositivos y llamadas al sistema; no es un núcleo físico.
+kb-android-kernel	¿Qué kernel utiliza Android y qué capas añade?	Linux; HAL, runtime ART y marco de aplicaciones; no Windows NT ni Darwin.
+kb-android-ndk	¿Qué permite el NDK y qué vínculo hace JNI?	Integrar código nativo C/C++ por ABI; JNI conecta Java/Kotlin con código nativo. No es el SDK general.
+kb-ios-sandbox	¿Qué impide el sandbox de iOS?	Acceso indiscriminado a datos y recursos de otras apps; permisos y derechos habilitan capacidades autorizadas.
+kb-macos-versions	Ordena Monterey, Ventura y Sonoma.	Monterey 12, Ventura 13, Sonoma 14; versión histórica, no dato de última versión vigente.
+kb-os-threads	¿Qué comparten los hilos de un proceso y qué tienen propio?	Memoria y recursos; pila y contexto de ejecución propios. Concurrencia no implica paralelismo.
+kb-unix-init	¿Qué es PID 1 en Unix/Linux y qué identifican UID y GID?	init o implementación equivalente, como systemd; UID usuario, GID grupo. root normalmente UID 0.
+kb-nosql-types	Asocia Redis, MongoDB, Cassandra y Neo4j a los modelos NoSQL.	Clave-valor, documentos, familias de columnas y grafos respectivamente.
+kb-db-anomalies	¿En qué se distinguen lectura sucia, no repetible y fantasma?	Dato no confirmado; cambia una fila al releerla; cambia conjunto de filas de un criterio.
+kb-object-db-matisse	¿Matisse se estudia como qué tipo histórico de gestor?	Orientado a objetos/objeto-relacional; reconocer sin asumir actualidad del producto.
+kb-object-db-types	¿Qué diferencia un modelo de datos orientado a objetos del relacional clásico?	Identidad propia, encapsulación, clases/tipos, herencia, persistencia y extensibilidad de tipos.
+kb-object-identity	¿Dos objetos con iguales atributos pueden tener OID distintos?	Sí; identidad independiente del valor y de clave natural de negocio.
+kb-oql	¿Qué consulta OQL y de qué modelo procede?	Objetos y colecciones persistentes, estándar ODMG; lenguaje de consulta orientado a objetos.
+p-ml-paradigms	¿Qué diferencia supervisado, no supervisado y aprendizaje por refuerzo?	Objetivos etiquetados; estructura sin etiquetas; acciones para optimizar recompensa. IA contiene ML y el aprendizaje profundo usa redes multicapa.
+p-ml-tasks	¿Qué técnica elegir para estimar plazo numérico, clasificar spam y agrupar incidencias sin etiquetas?	Regresión, clasificación y clustering, respectivamente.
+p-ml-splits	¿Para qué sirve el conjunto de prueba y debería ajustarse el modelo a él?	Estimar rendimiento final en datos no usados; no ajustar hiperparámetros repetidamente con test.
+p-ml-generalization	Entrenamiento mejora y validación empeora: ¿qué indica?	Señal de sobreajuste; regularización, parada temprana y datos adecuados pueden mitigarlo.
+p-ml-metrics	¿Con VP=8, FP=2, FN=4, cuál es precisión y recall?	8/10 = 80 %; 8/12 ≈ 66,7 %. No intercambiar denominadores.
+p-ml-training	¿Qué diferencia entrenamiento de inferencia?	Entrenar ajusta pesos para minimizar la pérdida; inferencia aplica el modelo entrenado a entradas nuevas.
+kb-sql-server-ml	¿Qué aporta SQL Server Machine Learning Services?	Integración de lenguajes y procesos de ML con datos de SQL Server; distinguirlo de un algoritmo o modelo único. Cotejar versión.
+p-genai	¿La IA generativa garantiza que un texto producido sea verdadero?	No. Genera contenido a partir de patrones aprendidos; distinguir de clasificación discriminativa.
+p-transformer	¿Qué mecanismo caracteriza un Transformer?	Atención, que relaciona tokens del contexto; embeddings y posiciones. Puede usar encoder, decoder o ambos.
+p-llm	¿Por qué no debe tratarse un LLM como una base de datos fiable?	Predice/genera secuencias de tokens a partir de patrones; actualidad, sesgo y alucinación son límites.
+p-tokens	¿Un token equivale siempre a una palabra y el contexto es memoria permanente?	No; palabra, fragmento o carácter. La ventana limita los tokens procesables, no equivale a memoria duradera.
+p-embeddings	¿Para qué se usa una representación vectorial de texto mediante embeddings?	Medir similitud semántica y recuperar/agrupar contenido; no cifrado ni reproducción literal.
+p-rag	¿Qué cambia RAG al responder y qué no cambia del modelo?	Recupera documentos y los aporta al contexto; no ajusta parámetros. No elimina alucinaciones.
+p-finetuning	¿En qué se diferencia fine-tuning de RAG y prompting?	Modifica parámetros o adaptadores vía entrenamiento; RAG recupera contexto y prompting cambia instrucciones.
+p-prompts	¿Qué diferencia zero-shot y few-shot y qué precaución se aplica a datos externos?	Sin ejemplos frente a pocos ejemplos; separar instrucciones de datos no confiables, evaluar salida y no exponer secretos.
+p-agents	¿Qué añade un agente de IA respecto de un chatbot sin herramientas?	Planificación, herramientas, acciones e iteración orientadas a objetivo; mínimo permiso, límites y supervisión.
+p-ai-ens	¿Aplicar ENS a IA sustituye al RGPD o al Reglamento de IA?	No; gestión de riesgos y medidas del ENS según alcance, junto con las otras obligaciones.
+p-ai-risk	¿Un riesgo técnico de IA equivale automáticamente a alto riesgo legal?	No. Identificar y mitigar errores, sesgo, privacidad, seguridad y dependencia; categoría jurídica exige análisis normativo.
+p-ai-hallucination	¿Cómo actuar ante una respuesta convincente pero sin respaldo?	Cotejar fuentes primarias y supervisar. Fluidez no es exactitud; RAG reduce riesgo, no lo elimina.
+p-ai-injection	¿Qué es una inyección de instrucciones indirecta?	Datos de documentos/web intentan desviar instrucciones o provocar acciones; separar datos e instrucciones y limitar permisos.
+p-ai-agency	¿Cómo reducir la autonomía excesiva de un agente?	Mínimo privilegio, acciones reversibles, validación humana, límites de gasto/alcance y registro.
+p-ai-oversight	¿Qué debe poder hacer una persona que supervisa un sistema IA?	Comprender límites, supervisar, intervenir, anular o detener según el caso; vigilar sesgo de automatización.
+p-ai-privacy	¿Seudonimizar datos equivale a anonimizar?	No. Mantener licitud, finalidad, minimización y garantías; evaluación de impacto y artículo 22 RGPD cuando proceda.
+kb-kimball-outrigger	¿Qué es una dimensión outrigger en modelado dimensional?	Dimensión enlazada desde otra dimensión, no directamente desde la tabla de hechos; diferenciar estrella y copo.
+p-bi	¿Para qué se usa inteligencia de negocio?	Transformar datos en información para decisiones mediante integración, análisis, visualización y reporting; no equivale a ML.
+p-oltp-olap	¿Dónde son típicas transacciones cortas y escrituras frecuentes?	OLTP; OLAP analiza históricos y agregaciones con consultas complejas, generalmente lectura.
+p-olap-storage	¿Cómo almacenan datos MOLAP, ROLAP y HOLAP?	Multidimensional, relacional e híbrido respectivamente; no confundir con modelo de negocio.
+p-etl-elt	¿En qué momento se transforma en ETL frente a ELT?	ETL antes de cargar; ELT después de carga en destino.
+p-data-warehouse	¿Qué distingue un data warehouse de una base operacional?	DW integrado, temático, histórico y estable para análisis; OLTP gestiona operaciones diarias.
+p-data-mart-lake	¿Qué distingue data mart, lake y lakehouse?	Mart orientado a área; lake almacena formatos diversos, a menudo crudos; lakehouse combina enfoques lake/DW.
+p-dimensional	¿Qué expresa la granularidad de una tabla de hechos?	El nivel de detalle de cada fila; los hechos contienen medidas y claves de dimensiones.
+p-star-snowflake	¿Qué diferencia esquema estrella y copo de nieve?	Estrella: hecho central y dimensiones relativamente desnormalizadas; copo: dimensiones normalizadas en varias tablas.
+p-olap-cube	¿Qué operaciones OLAP agregan, desglosan, fijan dimensión y reorientan?	Roll-up, drill-down, slice y pivot; dice filtra varias dimensiones.
+p-kpi-dashboard	¿Por qué no toda métrica es un KPI?	KPI mide progreso de un objetivo, con definición, unidad, objetivo y periodo; dashboard muestra tendencias e indicadores.
+kb-sql-transactions	¿Qué significan ACID y qué hace COMMIT frente a ROLLBACK?	Atomicidad, consistencia, aislamiento, durabilidad; COMMIT confirma, ROLLBACK revierte.
+kb-sql-command-types	¿Qué grupos SQL corresponden a CREATE, UPDATE, GRANT y COMMIT?	DDL, DML, DCL y TCL. DELETE elimina filas, DROP objeto, TRUNCATE vacía tabla; matices por motor.
+kb-sql-trigger	¿Cuándo se ejecuta un trigger y qué eventos pueden activarlo?	Automáticamente ante evento (INSERT, UPDATE, DELETE); BEFORE/AFTER/INSTEAD OF según motor.
+kb-uml	¿Qué describen los diagramas UML de interacción?	Escenarios mediante mensajes entre participantes (secuencia y comunicación); no confundir con estructura.
+kb-dotnet-runtime	¿Qué hace CLR y qué diferencia .NET moderno de .NET Framework?	Ejecuta código administrado IL, JIT, memoria y excepciones. .NET moderno multiplataforma; Framework es distinto.
+kb-wcag	¿Qué significan los principios POUR y niveles WCAG?	Perceptible, operable, comprensible y robusto; A, AA, AAA. Verificar versión legal exigible.
+p-dev-methods	¿Qué distingue cascada, iterativo, incremental y ágil?	Fases secuenciales; ciclos de revisión; entrega gradual; entrega frecuente/adaptación/feedback respectivamente.
+p-scrum	¿Qué tres responsabilidades tiene el equipo Scrum y qué artefactos usa?	Product Owner, Scrum Master, Developers; Product Backlog, Sprint Backlog, Increment.
+p-ci	¿Qué distingue integración, entrega y despliegue continuos?	Integración frecuente con verificación; cambio listo para desplegar; despliegue automáticamente a producción según controles.
+kb-version-control-tools	¿Cuáles son control de versiones: Git, SVN, JMeter, Selenium?	Git y SVN; JMeter prueba carga y Selenium automatiza navegador. GitHub/GitLab son plataformas.
+kb-linux-cron	¿Qué indica 0 5 8 11 * en crontab?	05:00 el 8 de noviembre; campos minuto, hora, día del mes, mes, día de semana.
+kb-linux-tail	¿Cómo seguir líneas nuevas de un fichero y limitar la cantidad inicial?	tail -f sigue el contenido; tail -n N fija cantidad; head inicio, grep patrón.
+kb-windows-sfc	¿Para qué sirve sfc /scannow?	Verificar y reparar cuando sea posible archivos protegidos; DISM puede reparar la imagen.
+kb-backup-321	¿Cuáles son los números de una estrategia de backup 3-2-1?	Tres copias, dos soportes, una fuera de ubicación principal; verificar restauración y no confiar solo en snapshots.
+kb-backup-differential	¿Qué necesitas para restaurar con respaldo diferencial frente a incremental?	Completa + última diferencial; completa + cadena de incrementales.
+kb-hypervisor-types	¿Qué diferencia hipervisor tipo 1 de tipo 2?	Tipo 1 sobre hardware; tipo 2 sobre SO anfitrión.
+kb-storage-san-nas	¿Cuál accede normalmente por bloques, SAN o NAS?	SAN por bloques (FC/iSCSI); NAS por ficheros (SMB/NFS); DAS conexión directa.
+kb-virtualization	¿Qué diferencia VM de contenedor?	VM incluye SO invitado sobre hipervisor; contenedor comparte kernel del anfitrión.
+p-cloud-characteristics	¿Cuáles son las cinco características NIST de nube?	Autoservicio bajo demanda, amplio acceso en red, agrupación de recursos, elasticidad rápida y servicio medido.
+p-cloud-service	¿En qué modelo gestiona el cliente el SO: IaaS, PaaS o SaaS?	IaaS normalmente; PaaS plataforma gestionada, SaaS aplicación gestionada. Responsabilidades finales dependen del servicio/contrato.
+p-cloud-deployment	¿Es multicloud sinónimo de nube híbrida?	No. Híbrida combina infraestructuras diferenciadas con integración/portabilidad; pública/privada/comunitaria definen acceso/uso.
+kb-docker-lifecycle	¿Qué diferencia docker run, start, stop y rm?	run crea y arranca; start inicia existente; stop detiene; rm elimina. Imagen es plantilla.
+kb-kubernetes-objects	¿Qué representan spec y status en un manifiesto de Kubernetes?	Estado deseado y observado; apiVersion, kind y metadata identifican versión/tipo/objeto.
+kb-kubernetes-control-plane	¿Quién asigna pods a nodos y quién conserva el estado?	kube-scheduler; etcd. kube-apiserver expone API y controller-manager reconcilia; kubelet en nodo.
+kb-mail-imap-pop	¿Qué protocolo mantiene sincronizado buzón y carpetas, y cuál descarga localmente?	IMAP y POP3 respectivamente; 143/993 y 110/995.
+kb-mail-protocols	¿Qué protocolo envía correo y cuáles acceden al buzón?	SMTP (25/587/465 según uso); IMAP/POP3 acceso. Outlook y Thunderbird son clientes.
+kb-ad-ds	¿Qué roles cumplen LDAP, Kerberos y DNS en AD DS?	Directorio, autenticación y descubrimiento; OU organiza y GPO aplica políticas.
+kb-cmip	¿CMIP pertenece históricamente a qué arquitectura y qué alternativa habitual tiene?	Modelo OSI; alternativa SNMP. Reconocimiento histórico, no profundización de tecnología obsoleta sin cotejo.
+kb-snmp	¿Qué operaciones SNMP leen, modifican y notifican?	GET/GETNEXT/GETBULK leen, SET modifica, TRAP/INFORM notifican. UDP 161/162; v3 autenticación/privacidad.
+kb-social-engineering	¿Cómo distinguir phishing, vishing, smishing y spear phishing?	Mensajes/sitios, voz, SMS y ataque dirigido respectivamente; whaling contra cargos destacados.
+kb-cpd-tia942	¿Qué significan MDA, HDA, EDA y ZDA en un CPD TIA-942?	Distribución principal, horizontal, de equipos y de zona opcional. Comprobar edición.
+kb-ecdsa	¿ECDSA cifra datos o firma?	Firma digital: privada firma, pública verifica; integridad y autenticidad. ECDH es acuerdo de claves.
+kb-honeypot	¿Un honeypot cumple lo mismo que IDS, IPS o SIEM?	No: señuelo para observar actividad; IDS detecta, IPS puede bloquear, SIEM correlaciona.
+kb-password-strength	¿Qué características hacen fuerte una contraseña?	Longitud, imprevisibilidad y unicidad; gestor y MFA, evitar reutilización.
+kb-signature-cades	¿En qué se basa CAdES y en qué se diferencia de XAdES y PAdES?	CMS; XAdES usa XML, PAdES PDF.
+kb-signature-pades	¿Qué diferencia detached, enveloped y enveloping?	Firma separada, firma dentro del documento y documento dentro de la firma; cofirma y contrafirma son relaciones distintas.
+kb-vulnerability-nvd	¿Qué distingue CVE, NVD y CVSS?	CVE identifica; NVD enriquece registros; CVSS puntúa severidad técnica, no riesgo contextual.
+kb-ieee-80211	Asocia Wi-Fi 4, 5, 6 y 7 con 802.11.	n, ac, ax y be respectivamente; diferenciar Ethernet 802.3 y VLAN 802.1Q.
+kb-bus-termination	¿Por qué se termina un bus en sus extremos?	Adaptar impedancia y minimizar reflexiones e interferencias.
+kb-itu	¿De qué se ocupan ITU-R, ITU-T e ITU-D?	Radiocomunicaciones, normalización, desarrollo.
+kb-lpwan	¿Qué caracteriza LPWAN y qué ejemplos puedes nombrar?	Bajo consumo, gran alcance, baja tasa de datos; LoRaWAN, Sigfox, NB-IoT, LTE-M.
+kb-plastic-fiber	¿La fibra plástica suele superar a la de vidrio en distancia?	No; núcleo normalmente mayor, instalación favorable a corta distancia y generalmente más atenuación.
+kb-poe	¿Qué normas corresponden a PoE y PoE+ y qué se transporta?	IEEE 802.3af y 802.3at; datos y energía por Ethernet; 802.3bt posterior.
+kb-osi-layers	¿En qué capa OSI operan hub, switch clásico y router?	1 física, 2 enlace, 3 red; transporte 4, sesión 5, presentación 6, aplicación 7.
+kb-ipv4-limites	¿192.0.2.71 y 192.0.2.133 pertenecen a la misma /26?	No: .71 en .64–.127 y .133 en .128–.191. Cada bloque 64 direcciones.
+kb-arp	Para un destino fuera de subred, ¿qué MAC resuelve ARP?	La del siguiente salto, no la del destino remoto. IPv6 utiliza Neighbor Discovery.
+kb-ipv4-cidr	¿Cuántas direcciones tiene /26 y cuál es su máscara?	64 direcciones, 62 hosts convencionales; 255.255.255.192. /31 y /32 excepciones.
+kb-tcpip-layers	¿A qué capas TCP/IP pertenecen Ethernet, IP, TCP/UDP y HTTP?	Acceso, Internet, transporte y aplicación respectivamente.
+kb-ipv6-hop	¿Qué significa que Hop Limit de IPv6 llegue a cero?	Se descarta el paquete; cada router lo decrementa. Equivalente funcional de TTL.
+kb-ipv6-multicast	¿IPv6 tiene broadcast y qué prefijo corresponde a multicast?	No; multicast FF00::/8, ::1 loopback, FE80::/10 enlace local.
+kb-http-status	¿Qué distinguen HTTP 401, 403, 404 y 500?	Autenticación válida requerida, acceso rechazado, no encontrado y error interno del servidor.
+kb-ftp-transfer	¿FTPS y SFTP son equivalentes?	No; FTPS añade TLS a FTP; SFTP funciona sobre SSH. FTP control TCP 21; ASCII vs binario.
+kb-ietf	¿Todos los RFC son estándares de Internet?	No; IETF desarrolla estándares y publica RFC de distintos tipos; IANA coordina registros de parámetros.
+kb-tls-certificate	¿Se cifra todo el tráfico TLS 1.3 con la clave pública del certificado?	No; verifica firma/identidad del servidor; datos con claves simétricas derivadas.
+kb-tls13	¿Qué riesgo introduce la opción 0-RTT en TLS 1.3?	Repetición de solicitudes; 0-RTT opcional en reanudación, handshake completo típico 1 RTT.
+kb-captive-portal	¿Un portal cautivo garantiza cifrado de la red Wi-Fi?	No; controla acceso mediante autenticación/aceptación; no sustituye cifrado ni cortafuegos.
+kb-dmz	¿Para qué se sitúan servicios públicos en una DMZ?	Exponerlos aislados y limitar acceso a red interna mediante políticas entre segmentos.
+kb-network-attack-types	¿Qué diferencia sniffing, spoofing y DoS?	Observación de tráfico, suplantación y ataque a disponibilidad; DDoS distribuido, MitM intercepta/modifica.
+kb-pharming	¿En qué se diferencia pharming de phishing?	Manipula resolución de nombres/redirección incluso al usar dirección conocida; phishing engaña directamente al usuario.
+kb-switch-port-security	¿Qué hace una MAC sticky y cómo se hace persistente?	Aprende MAC e incorpora a configuración en ejecución; guardar configuración para persistencia.
+kb-vpn-protocols	¿L2TP cifra por sí mismo y PPTP es opción moderna segura?	No: L2TP suele combinarse con IPsec; PPTP/MPPE obsoleto e inseguro. Diferenciar IPsec y VPN TLS.
+kb-vlan-8021q	¿Qué añade 802.1Q a una trama y diferencia trunk de access?	Tag 4 bytes, VID 12 bits, PCP 3, DEI 1; trunk transporta VLAN etiquetadas, access normalmente sin etiqueta.
+kb-csma-cd	¿CSMA/CD es necesario en Ethernet conmutado full-duplex?	No; detección de colisiones para Ethernet compartido half-duplex. Wi-Fi emplea CSMA/CA.
+kb-ethernet-jumbo	¿Jumbo frame MTU 9000 es un valor obligatorio universal?	No; MTU habitual 1500, jumbo frecuentemente 9000; compatibilidad en todo el camino.
+kb-network-star	¿Qué fallo afecta a todos los nodos en una estrella?	Fallo de equipo central; fallo de enlace individual afecta normalmente a ese nodo.
+kb-network-switching	¿Qué distingue conmutación de circuitos y de paquetes?	Circuito dedicado durante comunicación; paquetes divididos pueden tomar rutas distintas; no confundir almacenamiento/reenvío de mensajes.

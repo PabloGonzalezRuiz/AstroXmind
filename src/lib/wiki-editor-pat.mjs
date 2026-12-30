@@ -1,7 +1,7 @@
 import {assertMirrorTransition} from './leg-approval.mjs';
 import {assertSemanticRecords} from './semantic-core.mjs';
 import {reportFailure} from './diagnostics.mjs';
-import { parseDocument } from 'yaml';
+import {splitDocumentSource} from './navigation/document-source.mjs';
 import { validateNavigation } from './navigation/index.mjs';
 import { repository, branch, api, readToken, forgetToken, watchToken, githubRequest } from './github-connection.mjs';
 
@@ -16,11 +16,7 @@ function decode(window, base64) {
 }
 
 export function validatePageSource(source, documentId) {
-  const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source);
-  if (!match) throw Error('La página requiere un bloque YAML inicial.');
-  const doc = parseDocument(match[1]);
-  if (doc.errors.length) throw Error('El YAML contiene errores de sintaxis.');
-  const data = doc.toJS();
+  const {data}=splitDocumentSource(source);
   if (typeof data?.title !== 'string' || !data.title.trim()) throw Error('La página requiere un título.');
   const nav = validateNavigation(data.navigation);
   if (nav.id !== documentId) throw Error('El identificador navigation.id de la página debe conservarse.');
@@ -28,10 +24,10 @@ export function validatePageSource(source, documentId) {
 
 // A commit cannot contain its own SHA: changing its source changes its SHA.
 export function stampPageRevision(source, previousBlob, revision, date) {
-  const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source);
+  const match = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source);
   if (!match) throw Error('La página requiere un bloque YAML inicial.');
   const header = match[0].replace(/^# astroxmind-revision: [^\r\n]*\r?\n/gm, '');
-  return header.replace(/^---\r?\n/, opening => opening + `# astroxmind-revision: ${revision} | previous-blob: ${previousBlob} | saved-at: ${date}\n`) + source.slice(match[0].length);
+  return header.replace(/^\uFEFF?---(\r?\n)/, (opening,newline) => opening + `# astroxmind-revision: ${revision} | previous-blob: ${previousBlob} | saved-at: ${date}`+newline) + source.slice(match[0].length);
 }
 
 export function installGitHubPageEditor(root, { input, render, onSaved, onRemote, onFailure }) {
@@ -56,7 +52,7 @@ export function installGitHubPageEditor(root, { input, render, onSaved, onRemote
     caption.textContent = text;
     caption.style.color = state === 'success' ? 'var(--sl-color-green-high, #237a42)' : state === 'error' ? 'var(--sl-color-red-high, #b42318)' : '';
   }
-  const marker = publishedSource.match(/^---\r?\n# astroxmind-revision: ([a-f0-9-]{36}) \| previous-blob: [a-f0-9]{40} \| saved-at: ([^\r\n]+)/);
+  const marker = publishedSource.match(/^\uFEFF?---\r?\n# astroxmind-revision: ([a-f0-9-]{36}) \| previous-blob: [a-f0-9]{40} \| saved-at: ([^\r\n]+)/);
   if (marker) {
     badge('Revisión publicada · ' + marker[1].slice(0, 8), 'idle');
     if (caption) caption.title = 'Revisión: ' + marker[1] + ' · ' + marker[2];

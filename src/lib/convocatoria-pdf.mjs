@@ -15,7 +15,7 @@ export function analizarPaginasTAI(paginas, info, anio, modalidad = 'LIBRE') {
   const seleccion = lineas.slice(inicio,fin).filter(x => !/^(?:BOLETÍN OFICIAL DEL ESTADO|Núm\. |Sec\. II|cve:|Verificable en)/i.test(x.texto));
   if (!(pi ? /promoción interna.*Cuerpo de Técnicos Auxiliares de Informática/i : /ingreso libre en el Cuerpo de Técnicos Auxiliares de Informática/i).test(seleccion.slice(0,10).map(x=>x.texto).join(' '))) throw Error('El anexo no corresponde a TAI de ingreso libre.');
   const indice = seleccion.findIndex(x => (pi ? /^5\.\s*Programa\.?$/i : /^3\.\s*Programa\.?$/i).test(x.texto));
-  const reglasInicio = seleccion.findIndex(x => (pi ? /^3\.\s*El sistema selectivo será el de concurso-oposición/i : /^2\.\s*Proceso de selección\.?$/i).test(x.texto));
+  const reglasInicio = seleccion.findIndex(x => (pi ? /^3\.\s*El sistema selectivo será el de concurso-oposición/i : /^2\.\s*Proceso de selección(?:\.(?:\s+.*)?|)$/i).test(x.texto));
   if (indice < 0 || reglasInicio < 0 || reglasInicio >= indice) throw Error('No se han encontrado las reglas y el programa oficial.');
   const bloques = [], programaFuente = []; let tema, temaFuente;
   for (const linea of seleccion.slice(indice+1)) {

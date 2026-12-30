@@ -1,0 +1,25 @@
+{
+  "htmlFiles": 550,
+  "branchExports": 265,
+  "exactHtmlFiles": 547,
+  "differences": [
+    "frame-ejemplo/index.html",
+    "rama/doc-000001.html",
+    "rama/doc-000012.html"
+  ],
+  "onlyPracticeUuid": true,
+  "residual": [],
+  "navigation.json": {
+    "sha256": "ed605c31c51c21e73745225663728038d18884cac44255497fab88f758fd950f",
+    "byteIdentical": true
+  },
+  "references.json": {
+    "sha256": "b3cdbef15e39e5c7cc613c9028e7ac1d273f4514584ba86df426d8e6ebab396f",
+    "byteIdentical": true
+  },
+  "indexedDocuments": 265,
+  "referenceEdges": 20,
+  "pilotPages": 31,
+  "receipts": 29,
+  "originalSha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790"
+}

@@ -7,8 +7,19 @@ export function installBranchXmind(doc,{loadCore=loadPinnedCore,readSnapshot=rea
  if(!menus.length||menus[0].dataset.installed)return;
  let menu=menus[0],definition=branchPilot;
  menus.forEach(m=>m.dataset.installed='true');
- const index=JSON.parse(doc.querySelector('[data-xmind-navigation]')?.dataset.xmindNavigation??'null');
- function activate(m){menu=m;definition=m.dataset.branchId?branchDefinition(index,m.dataset.branchId):branchPilot;if(!definition)return false;title.textContent=definition.title;settings.href=m.dataset.settingsUrl;return true;}
+ const sidebar=doc.querySelector('[data-xmind-navigation], [data-xmind-navigation-url]');
+ let index=JSON.parse(sidebar?.dataset.xmindNavigation??'null');
+ async function ensureIndex(){
+  if(index)return;
+  const href=sidebar?.dataset.xmindNavigationUrl;
+  if(!href)throw Error('No se encuentra el índice de navegación.');
+  const response=await win.fetch(href);
+  if(!response.ok)throw Error('No se pudo cargar el índice de navegación.');
+  const result=await response.json();
+  if(!Array.isArray(result?.traversal)||!result?.nodes)throw Error('Índice de navegación inválido.');
+  index=result;
+ }
+ function activate(m){menu=m;definition=m.dataset.branchId?branchDefinition(index,m.dataset.branchId):branchPilot;if(!definition)throw Error('La rama ya no está disponible en el índice.');title.textContent=definition.title;settings.href=m.dataset.settingsUrl;return true;}
  const win=doc.defaultView;
  const el=(tag,text)=>{const e=doc.createElement(tag);if(text)e.textContent=text;return e;};
  const button=text=>{const b=el('button',text);b.type='button';return b;};
@@ -47,8 +58,22 @@ export function installBranchXmind(doc,{loadCore=loadPinnedCore,readSnapshot=rea
  function choose(){if(!busy){file.value='';file.click();}}
  select.addEventListener('click',choose);
  for(const m of menus){
-  m.querySelector('[data-branch-xmind-download]').addEventListener('click',()=>{if(!busy&&activate(m))void download();});
-  m.querySelector('[data-branch-xmind-upload]').addEventListener('click',()=>{if(busy||!activate(m))return;open();select.hidden=false;message('Selecciona el XMind editado de la rama.');choose();});
+  m.querySelector('[data-branch-xmind-download]').addEventListener('click',()=>{void start(m,false);});
+  m.querySelector('[data-branch-xmind-upload]').addEventListener('click',()=>{void start(m,true);});
+ }
+ async function start(m,upload){
+  if(busy)return;
+  menu=m;settings.href=m.dataset.settingsUrl;open();select.hidden=true;
+  const alreadyLoaded=!m.dataset.branchId||!!index;
+  try{
+   if(!alreadyLoaded){lock(true);message('Cargando índice de navegación…');await ensureIndex();lock(false);}
+   activate(m);
+   if(!upload){void download();return;}
+   select.hidden=false;message('Selecciona el XMind editado de la rama.');
+   // El selector necesita un gesto directo: si hubo una solicitud de red,
+   // dejamos el botón disponible para continuar sin perder activación.
+   if(alreadyLoaded)choose();
+  }catch(e){error(e);lock(false);}
  }
  function review(result){
   list.replaceChildren();plan=result;

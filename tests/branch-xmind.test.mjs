@@ -166,7 +166,9 @@ test('XMIND-UNIVERSAL-01 rendered every branch in the navigation tree',()=>{
   const sidebar=page.window.document.querySelector('[data-sync-sidebar]');
   assert.ok(sidebar);
   const menus=sidebar.querySelectorAll('[data-branch-xmind-menu]');
-  const index=JSON.parse(sidebar.dataset.xmindNavigation);
+  assert.equal(sidebar.dataset.xmindNavigation,undefined);
+  assert.match(sidebar.dataset.xmindNavigationUrl,/\/navigation\.json$/);
+  const index=JSON.parse(readFileSync(new URL('../dist/navigation.json',import.meta.url),'utf8'));
   const ids=[...menus].map(m=>m.dataset.branchId);
   assert.ok(ids.includes(branchPilot.id));
   assert.ok(ids.includes('Constitucion1978'));
@@ -236,5 +238,25 @@ test('XMIND-UNIVERSAL-01: independent published entry controls for two canonical
   assert.equal(doc.querySelectorAll('[data-semantic-xmind-download]').length,2);
   assert.equal(doc.querySelectorAll('[data-semantic-xmind-upload]').length,2);
   assert.equal(doc.querySelector('[data-frame-ejemplo] [data-semantic-xmind-upload]'),null);
+ }finally{dom.window.close();}
+});
+
+test('ENERO-LITE: static branch index is loaded on demand, retriable and shared',async()=>{
+ const dom=new JSDOM('<nav data-xmind-navigation-url="/AstroXmind/navigation.json"><details data-branch-xmind-menu data-branch-id="Root" data-settings-url="/configuracion/"><button data-branch-xmind-download>Descargar</button><button data-branch-xmind-upload>Importar</button></details></nav>',{url:'https://example.test'});
+ try{
+  const {window}=dom,doc=window.document;
+  const index={schemaVersion:2,traversal:['Root','Child'],nodes:{Root:{id:'Root',title:'Rama',parent:null,sourcePath:'root.mdx',children:['Child'],ancestors:[]},Child:{id:'Child',title:'Hijo',parent:'Root',sourcePath:'child.mdx',children:[],ancestors:['Root']}}};
+  let requests=0,choices=0;
+  window.fetch=async href=>{assert.equal(href,'/AstroXmind/navigation.json');requests++;return {ok:requests>1,json:async()=>index};};
+  installBranchXmind(doc);
+  const dialog=doc.querySelector('dialog'),status=dialog.querySelector('[data-branch-xmind-status]');
+  dialog.querySelector('input').click=()=>{choices++;};
+  const upload=doc.querySelector('[data-branch-xmind-upload]');
+  const until=async predicate=>{for(let i=0;i<100&&!predicate();i++)await new Promise(r=>setTimeout(r,5));assert.ok(predicate());};
+  assert.equal(requests,0);
+  upload.click();await until(()=>status.dataset.state==='error');assert.equal(choices,0);
+  upload.click();await until(()=>status.textContent.includes('Selecciona el XMind'));assert.equal(dialog.querySelector('h2').textContent,'Rama');assert.equal(choices,0);
+  const select=[...dialog.querySelectorAll('button')].find(b=>b.textContent==='Seleccionar XMind');assert.equal(select.hidden,false);select.click();assert.equal(choices,1);
+  upload.click();assert.equal(requests,2);assert.equal(choices,2);
  }finally{dom.window.close();}
 });

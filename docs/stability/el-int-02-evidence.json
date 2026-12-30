@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "base": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "target": "dev/nav-sandbox-el-int-02",
+  "importCommit": "b929569c1409287d8e18d5da090bde4716a36e04",
+  "editCommit": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c",
+  "restoreCommit": "4992f06a439532218b6f745da9c6544647f08c48",
+  "finalTree": "b3df71b88553d285b689cdae39c662bf11c9603c",
+  "initialTree": "155a20f5173e8ade1d4c49a5ff1345ca5f669807",
+  "ids": {
+    "@pilot": "000000000001",
+    "@ley37-0": "000000000002",
+    "@ley37-1": "000000000003",
+    "@ley37-2": "000000000004",
+    "@ley37-3": "000000000005",
+    "@ley37-4": "000000000006",
+    "@ley37-5": "000000000007",
+    "@ley37-6": "000000000008",
+    "@ley37-7": "000000000009",
+    "@ley37-8": "00000000000a",
+    "@ley37-9": "00000000000b",
+    "@ley37-10": "00000000000c",
+    "@ley37-11": "00000000000d",
+    "@ley37-12": "00000000000e",
+    "@ley37-13": "00000000000f",
+    "@ley37-14": "000000000010",
+    "@ley37-15": "000000000011",
+    "@ley37-16": "000000000012",
+    "@ley37-17": "000000000013",
+    "@ley37-18": "000000000014",
+    "@ley37-19": "000000000015",
+    "@ley37-20": "000000000016",
+    "@ley37-21": "000000000017",
+    "@ley37-22": "000000000018",
+    "@ley37-23": "000000000019",
+    "@ley37-24": "00000000001a",
+    "@ley37-25": "00000000001b",
+    "@ley37-26": "00000000001c",
+    "@ley37-27": "00000000001d",
+    "@ley37-28": "00000000001e"
+  },
+  "referenceId": "00000000001f",
+  "articleId": "000000000005",
+  "targets": [
+    {
+      "documentId": "000000000002",
+      "fragment": null,
+      "href": "/estudio-documentos/000000000002/"
+    },
+    {
+      "documentId": "000000000005",
+      "fragment": null,
+      "href": "/estudio-documentos/000000000005/"
+    },
+    {
+      "documentId": "doc-000001",
+      "fragment": null,
+      "href": "/"
+    }
+  ],
+  "originalSha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+  "originalBytes": 185369,
+  "sourceCharacters": 65632,
+  "receiptCount": 29,
+  "owners": 1,
+  "shared": 28,
+  "blocks": {
+    "markdown": 29
+  },
+  "originalDocs": 234,
+  "finalDocs": 265,
+  "originalIssued": 447,
+  "finalIssued": 478,
+  "mutations": [
+    {
+      "kind": "tree",
+      "sha": "e34bde23446baa76be2359838585038601484e85",
+      "files": 60
+    },
+    {
+      "kind": "commit",
+      "sha": "b929569c1409287d8e18d5da090bde4716a36e04",
+      "parent": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+      "tree": "e34bde23446baa76be2359838585038601484e85"
+    },
+    {
+      "kind": "ref",
+      "sha": "b929569c1409287d8e18d5da090bde4716a36e04",
+      "parent": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a"
+    },
+    {
+      "kind": "tree",
+      "sha": "bcc859a04d73ee4578eba6c26437d70c6b6602b8",
+      "files": 3
+    },
+    {
+      "kind": "commit",
+      "sha": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c",
+      "parent": "b929569c1409287d8e18d5da090bde4716a36e04",
+      "tree": "bcc859a04d73ee4578eba6c26437d70c6b6602b8"
+    },
+    {
+      "kind": "ref",
+      "sha": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c",
+      "parent": "b929569c1409287d8e18d5da090bde4716a36e04"
+    },
+    {
+      "kind": "tree",
+      "sha": "b3df71b88553d285b689cdae39c662bf11c9603c",
+      "files": 1
+    },
+    {
+      "kind": "commit",
+      "sha": "4992f06a439532218b6f745da9c6544647f08c48",
+      "parent": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c",
+      "tree": "b3df71b88553d285b689cdae39c662bf11c9603c"
+    },
+    {
+      "kind": "ref",
+      "sha": "4992f06a439532218b6f745da9c6544647f08c48",
+      "parent": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c"
+    }
+  ],
+  "logs": [
+    {
+      "kind": "planned",
+      "base": "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+      "docs": 234,
+      "issued": 447,
+      "files": 60,
+      "ids": 30
+    },
+    {
+      "kind": "motor",
+      "message": "Preparando un único commit para 60 archivos…"
+    },
+    {
+      "kind": "motor",
+      "message": "Publicando el commit de rama en GitHub…"
+    },
+    {
+      "kind": "imported",
+      "commit": "b929569c1409287d8e18d5da090bde4716a36e04",
+      "tree": "e34bde23446baa76be2359838585038601484e85",
+      "docs": 264,
+      "issued": 477,
+      "files": 60
+    },
+    {
+      "kind": "stale-rejected",
+      "head": "b929569c1409287d8e18d5da090bde4716a36e04",
+      "mutations": 0
+    },
+    {
+      "kind": "originals-verified",
+      "receipts": 29,
+      "owners": 1,
+      "shared": 28,
+      "bytes": 185369,
+      "sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+      "sourceCharacters": 65632,
+      "blocks": {
+        "markdown": 29
+      }
+    },
+    {
+      "kind": "idempotent",
+      "reused": 29,
+      "newFiles": 0,
+      "refUpdates": 0
+    },
+    {
+      "kind": "motor",
+      "message": "Preparando un único commit para 3 archivos…"
+    },
+    {
+      "kind": "motor",
+      "message": "Publicando el commit de rama en GitHub…"
+    },
+    {
+      "kind": "edited-linked",
+      "commit": "974ebb4bfd509785fdb0c19a3eee86d5dd43378c",
+      "tree": "bcc859a04d73ee4578eba6c26437d70c6b6602b8",
+      "article": "000000000005",
+      "refId": "00000000001f",
+      "targets": [
+        {
+          "id": "000000000002",
+          "href": "/estudio-documentos/000000000002/"
+        },
+        {
+          "id": "000000000005",
+          "href": "/estudio-documentos/000000000005/"
+        },
+        {
+          "id": "doc-000001",
+          "href": "/"
+        }
+      ],
+      "files": 3
+    },
+    {
+      "kind": "motor",
+      "message": "Preparando un único commit para 1 archivos…"
+    },
+    {
+      "kind": "motor",
+      "message": "Publicando el commit de rama en GitHub…"
+    },
+    {
+      "kind": "restored",
+      "commit": "4992f06a439532218b6f745da9c6544647f08c48",
+      "tree": "b3df71b88553d285b689cdae39c662bf11c9603c",
+      "files": 1,
+      "articleId": "000000000005",
+      "originalTitle": "Artículo 1. Objeto.",
+      "docs": 265,
+      "issued": 478,
+      "idempotentAfterRecovery": 29,
+      "refId": "00000000001f"
+    }
+  ],
+  "render": {
+    "totalDocs": 265,
+    "renderedPilot": 31,
+    "references": [
+      {
+        "target": "000000000002",
+        "href": "/AstroXmind/estudio-documentos/000000000002/"
+      },
+      {
+        "target": "000000000005",
+        "href": "/AstroXmind/estudio-documentos/000000000005/"
+      },
+      {
+        "target": "doc-000001",
+        "href": "/AstroXmind/"
+      }
+    ],
+    "experimentalImporter": true,
+    "experimentalXmind": true,
+    "restoredTitle": "Artículo 1. Objeto."
+  },
+  "sourceInventory": {
+    "id": "48",
+    "title": "§ 48. Ley sobre reutilización de la información del sector público",
+    "first": 1373,
+    "last": 1389,
+    "original_sha256": "6ddfc0e3398895e1b0a9ebc6b36375dfd5e33cb6ede888d2a8bf739f57aaf790",
+    "markdown_sha256": "563e93bc53e284926c36739d476356ad3acf127181bc709b8ffb2bf0b1d0326e",
+    "tree_sha256": "4d6a88c83ff4e2c3275968f2c93a05ee8ad93e8673e89fb6d2b545e1788dfbaf",
+    "nodes": 29,
+    "articles": 14,
+    "dispositions": 9
+  },
+  "validation": {
+    "fast": {
+      "passed": 8,
+      "total": 8
+    },
+    "unit": {
+      "passed": 328,
+      "total": 328
+    },
+    "astro": {
+      "files": 333,
+      "errors": 0,
+      "warnings": 0
+    },
+    "defaultHeapBuild": {
+      "exit": 134,
+      "heapLimitMiB": 2240,
+      "failure": "V8 out of memory after reference verification, before branch export completion"
+    },
+    "experimentalBuild": {
+      "heapMaxMiB": 6144,
+      "pages": 281,
+      "documents": 265,
+      "branchExports": 265,
+      "renderedPassed": 409,
+      "renderedTotal": 409,
+      "seconds": 34.79,
+      "semantic": "OK"
+    },
+    "diffCheck": "one trailing blank line in generated empty corpus root"
+  }
+}

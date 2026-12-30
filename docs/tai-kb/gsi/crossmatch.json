@@ -1,0 +1,4616 @@
+{
+  "status": "literal-join-and-unreviewed-lexical-candidates",
+  "scope": "TAI first part only; 2019 reference included; GSI practical inventory only",
+  "inputHashes": {
+    "input/AstroXmind/Examenes/banco.json": "70a31944aff0426996fe1f05f3373551af91d4333a0305138528193943462a23",
+    "pi-original/results/bank-pi.json": "2b27bfb395d760400ffce59e0b57c98be847f9aacfabcde14fda806749747920",
+    "pi-original/results/audit-pi.json": "419476411cbafc8004592fa2bc50add1caca8196d3a15022c7cab66f4c101130",
+    "pi-original/reuse/audit-pi-reuse.json": "91782218dac71d0a9930c340e7bb2a3f2b19192ea3db42de81b5f0fc216c96d8"
+  },
+  "examSummary": {
+    "2026-L": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2026-L:0:32",
+        "GSI-2026-L:0:33",
+        "GSI-2026-L:0:89"
+      ],
+      "changed": [
+        "GSI-2026-L:0:32",
+        "GSI-2026-L:0:33",
+        "GSI-2026-L:0:89"
+      ]
+    },
+    "2026-PI": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2026-PI:0:26",
+        "GSI-2026-PI:0:87"
+      ],
+      "changed": [
+        "GSI-2026-PI:0:26",
+        "GSI-2026-PI:0:87"
+      ]
+    },
+    "2024-L": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2024-L:0:17",
+        "GSI-2024-L:0:27",
+        "GSI-2024-L:0:86",
+        "GSI-2024-L:0:90"
+      ],
+      "changed": [
+        "GSI-2024-L:0:12",
+        "GSI-2024-L:0:17",
+        "GSI-2024-L:0:27",
+        "GSI-2024-L:0:86",
+        "GSI-2024-L:0:90"
+      ]
+    },
+    "2024-PI": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2024-PI:0:10"
+      ],
+      "changed": [
+        "GSI-2024-PI:0:10"
+      ]
+    },
+    "2023-L": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2023-L:0:15",
+        "GSI-2023-L:0:21",
+        "GSI-2023-L:0:53",
+        "GSI-2023-L:0:91"
+      ],
+      "changed": [
+        "GSI-2023-L:0:15",
+        "GSI-2023-L:0:21",
+        "GSI-2023-L:0:53",
+        "GSI-2023-L:0:91"
+      ]
+    },
+    "2023-PI": {
+      "questions": 105,
+      "ordinary": 100,
+      "reserve": 5,
+      "annulled": [
+        "GSI-2023-PI:0:10",
+        "GSI-2023-PI:0:13",
+        "GSI-2023-PI:0:88"
+      ],
+      "changed": [
+        "GSI-2023-PI:0:10",
+        "GSI-2023-PI:0:13",
+        "GSI-2023-PI:0:88"
+      ]
+    }
+  },
+  "taiTextGroups": 564,
+  "taiQuestionOccurrences": 840,
+  "exact": [],
+  "sameStemDifferentOptions": [
+    {
+      "gsi": "GSI-2023-PI:0:91",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:60"
+      ],
+      "taiUids": [
+        "q-9c440ee4d1f2749c57f1e45547d4bf3ca8de4ccc5cf8d86f4d1280e2466f6c33",
+        "q-a16af753eda0185917b958b01708b1e591b37af34f0f6fa53dd0da40c4218554"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Hyperledger es un proyecto de tecnología blockchain.",
+      "taiAnswers": [
+        "Los backups pueden almacenarse en localizaciones y medios distintos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:60",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-backup-321"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:91",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:1:5",
+        "Libre-2024-2024Libre1Mod2:primera parte:1:5"
+      ],
+      "taiUids": [
+        "q-4c0343e70f5e6f851048dda76d47cb6a3db0bc599bf5ab2714f0073dcad9f94b",
+        "q-6f79b1dc1b897d74154755bf2521064f4d3829773ee7092812de8459c82ff2d9"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Hyperledger es un proyecto de tecnología blockchain.",
+      "taiAnswers": [
+        "SwiftUI es un framework que facilita la creación de aplicaciones para cualquier dispositivo Apple."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:1:5",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:1:5",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-swiftui"
+      ]
+    }
+  ],
+  "gsiRepeatedFullText": [
+    [
+      "GSI-2026-L:0:8",
+      "GSI-2026-PI:0:1"
+    ],
+    [
+      "GSI-2026-L:0:12",
+      "GSI-2026-PI:0:7"
+    ],
+    [
+      "GSI-2026-L:0:19",
+      "GSI-2026-PI:0:13"
+    ],
+    [
+      "GSI-2026-L:0:33",
+      "GSI-2026-PI:0:26"
+    ],
+    [
+      "GSI-2026-L:0:51",
+      "GSI-2026-PI:0:36"
+    ],
+    [
+      "GSI-2026-L:0:57",
+      "GSI-2026-PI:0:41"
+    ],
+    [
+      "GSI-2026-L:0:58",
+      "GSI-2026-PI:0:45"
+    ],
+    [
+      "GSI-2026-L:0:62",
+      "GSI-2026-PI:0:50"
+    ],
+    [
+      "GSI-2026-L:0:66",
+      "GSI-2026-PI:0:57"
+    ],
+    [
+      "GSI-2026-L:0:69",
+      "GSI-2026-PI:0:59"
+    ],
+    [
+      "GSI-2026-L:0:71",
+      "GSI-2026-PI:0:62"
+    ],
+    [
+      "GSI-2026-L:0:76",
+      "GSI-2026-PI:0:67"
+    ],
+    [
+      "GSI-2026-L:0:84",
+      "GSI-2026-PI:1:4"
+    ],
+    [
+      "GSI-2026-L:0:85",
+      "GSI-2026-PI:0:81"
+    ],
+    [
+      "GSI-2026-L:0:86",
+      "GSI-2026-PI:0:82"
+    ],
+    [
+      "GSI-2026-L:0:89",
+      "GSI-2026-PI:0:87"
+    ],
+    [
+      "GSI-2026-L:0:91",
+      "GSI-2026-PI:0:88"
+    ],
+    [
+      "GSI-2026-L:0:92",
+      "GSI-2026-PI:0:89"
+    ],
+    [
+      "GSI-2026-L:0:98",
+      "GSI-2026-PI:0:98"
+    ],
+    [
+      "GSI-2026-L:1:1",
+      "GSI-2026-PI:1:1"
+    ],
+    [
+      "GSI-2024-L:0:7",
+      "GSI-2024-PI:0:8"
+    ],
+    [
+      "GSI-2024-L:0:17",
+      "GSI-2024-PI:0:10"
+    ],
+    [
+      "GSI-2024-L:0:19",
+      "GSI-2024-PI:0:11"
+    ],
+    [
+      "GSI-2024-L:0:22",
+      "GSI-2024-PI:0:15"
+    ],
+    [
+      "GSI-2024-L:0:28",
+      "GSI-2024-PI:0:31"
+    ],
+    [
+      "GSI-2024-L:0:31",
+      "GSI-2024-PI:0:23"
+    ],
+    [
+      "GSI-2024-L:0:49",
+      "GSI-2024-PI:0:26"
+    ],
+    [
+      "GSI-2024-L:0:50",
+      "GSI-2024-PI:0:27"
+    ],
+    [
+      "GSI-2024-L:0:58",
+      "GSI-2024-PI:0:37"
+    ],
+    [
+      "GSI-2024-L:0:59",
+      "GSI-2024-PI:0:39"
+    ],
+    [
+      "GSI-2024-L:0:61",
+      "GSI-2024-PI:0:42"
+    ],
+    [
+      "GSI-2024-L:0:63",
+      "GSI-2024-PI:0:45"
+    ],
+    [
+      "GSI-2024-L:0:68",
+      "GSI-2024-PI:0:53"
+    ],
+    [
+      "GSI-2024-L:0:69",
+      "GSI-2024-PI:0:54"
+    ],
+    [
+      "GSI-2024-L:0:74",
+      "GSI-2024-PI:0:60"
+    ],
+    [
+      "GSI-2024-L:0:78",
+      "GSI-2024-PI:0:67"
+    ],
+    [
+      "GSI-2024-L:0:80",
+      "GSI-2024-PI:0:70"
+    ],
+    [
+      "GSI-2024-L:0:85",
+      "GSI-2024-PI:0:77"
+    ],
+    [
+      "GSI-2024-L:0:98",
+      "GSI-2024-PI:0:97"
+    ],
+    [
+      "GSI-2024-L:0:100",
+      "GSI-2024-PI:0:99"
+    ],
+    [
+      "GSI-2024-L:1:1",
+      "GSI-2024-PI:0:72"
+    ],
+    [
+      "GSI-2024-L:1:3",
+      "GSI-2024-PI:0:82"
+    ],
+    [
+      "GSI-2024-L:1:4",
+      "GSI-2024-PI:1:5"
+    ],
+    [
+      "GSI-2024-L:1:5",
+      "GSI-2024-PI:0:50"
+    ],
+    [
+      "GSI-2023-L:0:5",
+      "GSI-2023-PI:1:3"
+    ],
+    [
+      "GSI-2023-L:0:10",
+      "GSI-2023-PI:0:19"
+    ],
+    [
+      "GSI-2023-L:0:11",
+      "GSI-2023-PI:0:21"
+    ],
+    [
+      "GSI-2023-L:0:12",
+      "GSI-2023-PI:0:23"
+    ],
+    [
+      "GSI-2023-L:0:19",
+      "GSI-2023-PI:0:33"
+    ],
+    [
+      "GSI-2023-L:0:22",
+      "GSI-2023-PI:0:16"
+    ],
+    [
+      "GSI-2023-L:0:25",
+      "GSI-2023-PI:0:12"
+    ],
+    [
+      "GSI-2023-L:0:42",
+      "GSI-2023-PI:0:28"
+    ],
+    [
+      "GSI-2023-L:0:56",
+      "GSI-2023-PI:0:47"
+    ],
+    [
+      "GSI-2023-L:0:57",
+      "GSI-2023-PI:0:49"
+    ],
+    [
+      "GSI-2023-L:0:61",
+      "GSI-2023-PI:0:53"
+    ],
+    [
+      "GSI-2023-L:0:64",
+      "GSI-2023-PI:0:57"
+    ],
+    [
+      "GSI-2023-L:0:65",
+      "GSI-2023-PI:0:58"
+    ],
+    [
+      "GSI-2023-L:0:67",
+      "GSI-2023-PI:0:61"
+    ],
+    [
+      "GSI-2023-L:0:68",
+      "GSI-2023-PI:0:62"
+    ],
+    [
+      "GSI-2023-L:0:72",
+      "GSI-2023-PI:0:68"
+    ],
+    [
+      "GSI-2023-L:0:73",
+      "GSI-2023-PI:0:70"
+    ],
+    [
+      "GSI-2023-L:0:75",
+      "GSI-2023-PI:0:71"
+    ],
+    [
+      "GSI-2023-L:0:76",
+      "GSI-2023-PI:1:1"
+    ],
+    [
+      "GSI-2023-L:0:80",
+      "GSI-2023-PI:1:2"
+    ],
+    [
+      "GSI-2023-L:0:82",
+      "GSI-2023-PI:0:78"
+    ],
+    [
+      "GSI-2023-L:0:88",
+      "GSI-2023-PI:0:85"
+    ],
+    [
+      "GSI-2023-L:0:90",
+      "GSI-2023-PI:0:86"
+    ],
+    [
+      "GSI-2023-L:0:91",
+      "GSI-2023-PI:0:88"
+    ],
+    [
+      "GSI-2023-L:0:93",
+      "GSI-2023-PI:0:89"
+    ],
+    [
+      "GSI-2023-L:0:97",
+      "GSI-2023-PI:0:95"
+    ],
+    [
+      "GSI-2023-L:0:99",
+      "GSI-2023-PI:0:99"
+    ],
+    [
+      "GSI-2023-L:0:100",
+      "GSI-2023-PI:0:100"
+    ],
+    [
+      "GSI-2023-L:1:1",
+      "GSI-2023-PI:0:94"
+    ],
+    [
+      "GSI-2023-L:1:4",
+      "GSI-2023-PI:0:36"
+    ],
+    [
+      "GSI-2023-L:1:5",
+      "GSI-2023-PI:0:54"
+    ]
+  ],
+  "lexicalCandidates": [
+    {
+      "gsi": "GSI-2026-L:0:1",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:1"
+      ],
+      "taiUids": [
+        "q-c09f65709563d8965d70d36effb5d7aa45eb60efbb694e8b65119d2ac22620aa",
+        "q-f9cfe62bab9a9c38dd1af788e11da200b48847ea030c49da1ecdf26d800b3281"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.54632,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Autorizar la celebración de tratados internacionales que impliquen obligaciones financieras para la Hacienda Pública.",
+      "taiAnswers": [
+        "Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:3",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:1",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ce-art62"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:2",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-7519d1b9a8e285b3ee5750b2500f6217b61b6da6a6738ec48a20873fd58e831c",
+        "q-26fdfedb41f3f3493e3f45342fde278cc073fac4990337aa92c10f6dc679b8e9"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.41779,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El derecho a la libertad sindical.",
+      "taiAnswers": [
+        "Derecho a la propiedad privada."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:3",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ce-art33"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:2",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.36949,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El derecho a la libertad sindical.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:13",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:2",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-a8dcdf1a6282fafbceb343da6aebdf6303a4e592c58602201726744c24181135"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.36949,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El derecho a la libertad sindical.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:3",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:4",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:5"
+      ],
+      "taiUids": [
+        "q-7dfc724a41edbe8e55af9bf0d2102ab960415254d920a36493accbc780da4df4",
+        "q-912d0dcdf54de0e59f2489142be0ff03713f93b79ffdcfca4fe24e6905fb8cf0"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.40034,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Al Senado, mediante la aprobación por mayoría absoluta.",
+      "taiAnswers": [
+        "Mayoría absoluta del Congreso de los Diputados."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:5",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ce-art99"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:7",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:6"
+      ],
+      "taiUids": [
+        "q-6d726c0f7b89ca034e98923d1a2b27dda82c75694357505069cd122259110703"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.36296,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Se entenderá desestimada la solicitud por silencio administrativo negativo.",
+      "taiAnswers": [
+        "Tres meses, transcurrido el cual, la reclamación se entenderá desestimada."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:6",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-transparencia-art24"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:7",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-b8c13b88b8ee75162c3e5e6c920bdc046026a30660aebda5302f85f1bf15b7db"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.36296,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Se entenderá desestimada la solicitud por silencio administrativo negativo.",
+      "taiAnswers": [
+        "Tres meses, transcurrido el cual, la reclamación se entenderá desestimada."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:7",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-transparencia-art24"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:10",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:8",
+        "Interna-2024-PI-B:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-b87ddba7273855ec9a1ec73fc316d3b520c3d27c136c9774bd29f7e4ae51fd23",
+        "q-e21a58ba0e02c5d24ddd0e84a70bdf705bde33ec6dd32d627900b1b841a11fae"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.42803,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La libre autodeterminación de la identidad de género basada en la voluntad de la persona, sin necesidad de informes médicos ni tratamientos.",
+      "taiAnswers": [
+        "La persona encargada de la Oficina del Registro Civil en la que se hubiera presentado la solicitud."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:8",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:3",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley4-2023-art45"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:11",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-aff857f9b70ab97be7f04b91714e5295d9639128698014791172d068d2766172",
+        "q-cac152261a561a8273bcc6085d2d0e75b39beaf0bf8f7ee4d36f61eee6a8a01c"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.35711,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Una firma manuscrita.",
+      "taiAnswers": [
+        "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:13",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-eidas-anexo3"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:13",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-873e229123b816f7af84b7696e8b9a8ac349a2019ea10df4f6126817bcef8559",
+        "q-3370d5dd3821a3131a6cdb88902820873e5b89c4208cee0f409d3a0207e9dfb3"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.43571,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "72 horas después de que haya tenido constancia de ella.",
+      "taiAnswers": [
+        "Minimización de datos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rgpd-art5-minimizacion"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:13",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:1",
+        "Interna-2024-PI-B:primera parte:0:10"
+      ],
+      "taiUids": [
+        "q-cb35b1d7ed6c7d77897526dd483e0c210269b27d6505faf359d12d9875f02479",
+        "q-4fe395b20efa16b99e5c12809da615d8322a65c9c825e5ae01dfe13caf327255"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.43571,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "72 horas después de que haya tenido constancia de ella.",
+      "taiAnswers": [
+        "Minimización de datos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:1",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:10",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rgpd-art5-minimizacion"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:33",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:46"
+      ],
+      "taiUids": [
+        "q-e820b3fbc57895fb62fde3a809d78b106f2fa131332128dbbf314986b90acffc"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.37671,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": null,
+      "taiAnswers": [
+        "UDP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:46",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": null,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-L:0:34",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.52074,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El valor de la máscara de red es 255.255.128.0 y el de la wildcard es 0.0.127.255, perteneciendo a una red clase B.",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:34",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:49",
+        "Interna-2024-PI-B:primera parte:0:34"
+      ],
+      "taiUids": [
+        "q-a434d808855bf958e23c758e942d6ff64a32810e1b1536d88ede0d6b2c8b5d2d",
+        "q-0cbd7763fc3a7b01747ef27edeac008f99175205027ff51023b528bcf063cdb4"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.52074,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El valor de la máscara de red es 255.255.128.0 y el de la wildcard es 0.0.127.255, perteneciendo a una red clase B.",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:49",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:34",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:55",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:40"
+      ],
+      "taiUids": [
+        "q-523e8534f7cbd0027e4915a83e8090ab5a6dfc9903da0fc9aeec6fef38439c24",
+        "q-d73bc1527bf940d924894ed063f61bf2bad353e43f0d378dad1c1a8ef2e9b5ab"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.3524,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Se visita el nodo raíz antes que sus subárboles izquierdo y derecho.",
+      "taiAnswers": [
+        "La raíz es un nodo negro."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:40",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-red-black-tree"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:59",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:8",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:11"
+      ],
+      "taiUids": [
+        "q-1583cdf3dd997c0776d0be540f39399e615bae2356a581b3a7d71dbe9421feba",
+        "q-2e3f00b9c55c87b71a89a929e46b362c6ac8adc0e393c813f14d7e04cb6a7ca5"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.37033,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "10 de noviembre de 2026.",
+      "taiAnswers": [
+        "Ley 50/1997, de 27 de noviembre."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:8",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:11",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley50-1997-identidad"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:64",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:48"
+      ],
+      "taiUids": [
+        "q-dc58c425b3b25a93dc516afbc9227c32e13853d5ca84c263154da9f4f1c3eea1"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.43567,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Administrar e instalar bibliotecas y dependencias externas mediante un sistema de gestión de paquetes en proyectos .NET",
+      "taiAnswers": [
+        ".NET es un proyecto de código abierto."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:48",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-runtime"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:64",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:17",
+        "Interna-2024-PI-B:primera parte:0:32"
+      ],
+      "taiUids": [
+        "q-7c955e5e11338f905fa61d3a61cf518832e852c07333f763a8ec08faf28a99b9",
+        "q-af4e64f792df1c595f19229e78aaf2a8773be4387244fe1d03dd7a5c1b4a24fe"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.38167,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Administrar e instalar bibliotecas y dependencias externas mediante un sistema de gestión de paquetes en proyectos .NET",
+      "taiAnswers": [
+        ".NET 8.0"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:17",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:32",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-lts"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:72",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:76"
+      ],
+      "taiUids": [
+        "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.51589,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Que cualquier persona puede percibir, entender, navegar e interactuar con el sitio web.",
+      "taiAnswers": [
+        "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:76",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-tls-certificate"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:72",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:48"
+      ],
+      "taiUids": [
+        "q-3f7afff9e183af04c3a0ac17cfb7f740764832203e654e4f506303448ff47995"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.51589,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Que cualquier persona puede percibir, entender, navegar e interactuar con el sitio web.",
+      "taiAnswers": [
+        "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:48",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-tls-certificate"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:73",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:36"
+      ],
+      "taiUids": [
+        "q-045a6ab26173dedfabc81863846634810667aa564452a7efd1c4e0e8490f82df",
+        "q-b13f661bf228ad6032211c8d65da8e55cd41015094b107d9e10002bc7cb763c7"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.41473,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Neo4j.",
+      "taiAnswers": [
+        "Neo4j."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:36",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": true,
+      "existingTaiDirectCandidates": [
+        "kb-nosql-types"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-L:0:90",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73"
+      ],
+      "taiUids": [
+        "q-20f11d8126fc51d766f34ae2895779ba0d4e6af952e14417f0d39b99de09c1b7"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.4002,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IS-IS corre directamente sobre la capa de enlace (Nivel 2), lo que lo hace más robusto frente a ataques al stack IP.",
+      "taiAnswers": [
+        "IGRP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:6"
+      ],
+      "taiUids": [
+        "q-d63747efce7489d65c12e9526a0c05f361bf14e9109162543ac82af3aca95b79"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.48479,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Crecimiento orgánico.",
+      "taiAnswers": [
+        "Aguas residuales y saneamiento."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:6",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:4",
+        "Interna-2024-PI-B:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-3f1f0d8ee4f46ec63ed139d3b0d988501634d94956eb9e74760b2f250330d7a7",
+        "q-1947f29decbf0669935dd768679ab692da6481453f463cfcba1814ec1995a0b4"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.42355,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Crecimiento orgánico.",
+      "taiAnswers": [
+        "Crecimiento de la producción y reducción del paro."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:4",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:7",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ods-17-list"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:8"
+      ],
+      "taiUids": [
+        "q-758bc90550aadfa363747c70352026dd1af895d0c7febd0d3b3ee612c5484a97"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.412,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Crecimiento orgánico.",
+      "taiAnswers": [
+        "17"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:8",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:9"
+      ],
+      "taiUids": [
+        "q-e912b80feb1e947adbddda2f6bde92a22d21d1407978df5586e71bf9ec404788",
+        "q-4455db92ae8291a60ccc216a581135e0704e52cd90ba2c44d2ae99d0aa9074e1"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.39607,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Crecimiento orgánico.",
+      "taiAnswers": [
+        "Erradicación de la pobreza."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:9",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ods1"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:2",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:7",
+        "Interna-2026-PI-B:primera parte:0:8"
+      ],
+      "taiUids": [
+        "q-b03c06e48bafbf5198ca5c216d6c584b7949ab6a2b1a21ece242d088f7b0f924",
+        "q-f044391b1e6539bc4099da7e68cc30502dad32b775a02b2f3720063d00044caa"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.39607,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Crecimiento orgánico.",
+      "taiAnswers": [
+        "Erradicación de la pobreza."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:7",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:8",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ods1"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:6",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-aff857f9b70ab97be7f04b91714e5295d9639128698014791172d068d2766172",
+        "q-cac152261a561a8273bcc6085d2d0e75b39beaf0bf8f7ee4d36f61eee6a8a01c"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.35723,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Una firma manuscrita.",
+      "taiAnswers": [
+        "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:13",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-eidas-anexo3"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:8",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-873e229123b816f7af84b7696e8b9a8ac349a2019ea10df4f6126817bcef8559",
+        "q-3370d5dd3821a3131a6cdb88902820873e5b89c4208cee0f409d3a0207e9dfb3"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.66367,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los tribunales que actúen en ejercicio de su función judicial.",
+      "taiAnswers": [
+        "Minimización de datos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rgpd-art5-minimizacion"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:8",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:1",
+        "Interna-2024-PI-B:primera parte:0:10"
+      ],
+      "taiUids": [
+        "q-cb35b1d7ed6c7d77897526dd483e0c210269b27d6505faf359d12d9875f02479",
+        "q-4fe395b20efa16b99e5c12809da615d8322a65c9c825e5ae01dfe13caf327255"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.66367,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los tribunales que actúen en ejercicio de su función judicial.",
+      "taiAnswers": [
+        "Minimización de datos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:1",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:10",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rgpd-art5-minimizacion"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:8",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:2",
+        "Interna-2024-PI-B:primera parte:0:9"
+      ],
+      "taiUids": [
+        "q-970f995574c56751b5c8607a9b6fa1137a51bdb0f4bad4a96b834c06258d168a",
+        "q-4af8fda8c5abc3f2dd4513503bbc8504cf58add8c050e626740010e79b178516"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.41835,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los tribunales que actúen en ejercicio de su función judicial.",
+      "taiAnswers": [
+        "La capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia permanentes de los sistemas y servicios de tratamiento."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:2",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:9",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rgpd-art32"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:17",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:34"
+      ],
+      "taiUids": [
+        "q-7f2efd6821711abfba3e66038fef86fca1dfe8a8aec115bc07728c8441c18881"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35597,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "SJF.",
+      "taiAnswers": [
+        "Algoritmo de agrupación"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:34",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-os-scheduling"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:22",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:33"
+      ],
+      "taiUids": [
+        "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.67299,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Atomicidad, Consistencia, Aislamiento y Durabilidad.",
+      "taiAnswers": [
+        "Atomicidad, Consistencia, Aislamiento y Durabilidad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:33",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": true,
+      "existingTaiDirectCandidates": [
+        "kb-sql-transactions"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:26",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:46"
+      ],
+      "taiUids": [
+        "q-e820b3fbc57895fb62fde3a809d78b106f2fa131332128dbbf314986b90acffc"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.37671,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": null,
+      "taiAnswers": [
+        "UDP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:46",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": null,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:38",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-5964353fe66c516c5101a3fd8594541f63358c8ec4dc8d6129f19784d1a89c56"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35754,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Inorden.",
+      "taiAnswers": [
+        "Preorden"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:13",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:38",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:30"
+      ],
+      "taiUids": [
+        "q-51556a00a2030162199add6d68da32ecb2fe514907927848fe4a2a456c937b11"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35754,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Inorden.",
+      "taiAnswers": [
+        "Preorden"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:30",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:39",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:40"
+      ],
+      "taiUids": [
+        "q-523e8534f7cbd0027e4915a83e8090ab5a6dfc9903da0fc9aeec6fef38439c24",
+        "q-d73bc1527bf940d924894ed063f61bf2bad353e43f0d378dad1c1a8ef2e9b5ab"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.44799,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Nodo raíz.",
+      "taiAnswers": [
+        "La raíz es un nodo negro."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:40",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-red-black-tree"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:49",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:46"
+      ],
+      "taiUids": [
+        "q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.72516,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diagrama de Casos de uso.",
+      "taiAnswers": [
+        "Diagrama de Interacción."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:46",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-uml"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:53",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:17",
+        "Interna-2024-PI-B:primera parte:0:32"
+      ],
+      "taiUids": [
+        "q-7c955e5e11338f905fa61d3a61cf518832e852c07333f763a8ec08faf28a99b9",
+        "q-af4e64f792df1c595f19229e78aaf2a8773be4387244fe1d03dd7a5c1b4a24fe"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2024,
+      "chronology": "tai-before",
+      "score": 0.53015,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET C#",
+      "taiAnswers": [
+        ".NET 8.0"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:17",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:32",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-lts"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:53",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:48"
+      ],
+      "taiUids": [
+        "q-dc58c425b3b25a93dc516afbc9227c32e13853d5ca84c263154da9f4f1c3eea1"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.41063,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET C#",
+      "taiAnswers": [
+        ".NET es un proyecto de código abierto."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:48",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-runtime"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:53",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:39"
+      ],
+      "taiUids": [
+        "q-176a81ec0d3c13aa7987cff548e94682b4cbf19e38757e41768ec03e80b738c1"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.37677,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET C#",
+      "taiAnswers": [
+        "Net start"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:53",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:64"
+      ],
+      "taiUids": [
+        "q-398dd2b387d4b1e852581a8a7827977fab80a5394852132d4178fd54dd87d8ce"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.37677,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET C#",
+      "taiAnswers": [
+        "Net start"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:64",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2026-PI:0:56",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:48"
+      ],
+      "taiUids": [
+        "q-353bdfc502a8bc240e147c8fcfbc2887e2c288ff04edcc4e885e74cdbf91de93",
+        "q-2ab63d909e4734f78da75f63f1c595ceb5829661ec2a7ac45166f63c23b16ce4"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.41858,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Common Language Runtime (CLR).",
+      "taiAnswers": [
+        "CLR (Common Language Runtime)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:48",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-runtime"
+      ]
+    },
+    {
+      "gsi": "GSI-2026-PI:0:56",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:26",
+        "Interna-2026-PI-B:primera parte:0:27"
+      ],
+      "taiUids": [
+        "q-12564200e874f00fb70a7933a16459448e541261c95bc17ace18b40dd8077c5f",
+        "q-2bb0b88296778962c02ba46ee05578ab261c298f5cd955c2105d120e5634e04d"
+      ],
+      "gsiYear": 2026,
+      "taiYear": 2026,
+      "chronology": "same-day",
+      "score": 0.39217,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Common Language Runtime (CLR).",
+      "taiAnswers": [
+        "CLR (Common Language Runtime)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:26",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:27",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-runtime"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:6",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-f36048e70674db92c85f3818b77309b4a794149ccc6daba60eee9a560daafaee",
+        "q-bc54be07555811980fc7184260e6ac629d41cf02348261cb28ae88a1115ff88d"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.36195,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Imponer sanciones cuando el responsable de la infracción sea un alto cargo de la Administración General del Estado.",
+      "taiAnswers": [
+        "Un representante del Defensor del Pueblo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+          "letter": "a",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:7",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-transparencia-art36"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:6",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:8",
+        "Interna-2026-PI-B:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-1ccc92e1a65ccaaa29c441b3e85473992374778430401a28d1b26c567a2a3528",
+        "q-8a82cad0326a1e971e66ac8267eaba9fddcbf07d927cef123ef98ce006144c8f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.36195,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Imponer sanciones cuando el responsable de la infracción sea un alto cargo de la Administración General del Estado.",
+      "taiAnswers": [
+        "Un representante del Defensor del Pueblo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:8",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:7",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-transparencia-art36"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:6",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:7"
+      ],
+      "taiUids": [
+        "q-9cd4a826864dfbfe45cabc1ba8fd3fca0970c8a11466022cf792720c06b80edd"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.354,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Imponer sanciones cuando el responsable de la infracción sea un alto cargo de la Administración General del Estado.",
+      "taiAnswers": [
+        "Un representante de la Subsecretaria de Estado de Administraciones Públicas."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:7",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-L:0:7",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:11"
+      ],
+      "taiUids": [
+        "q-fae332eb23ba8efa11a8a1f3d5ea6bc401765e3e3f5df36b9a53d5a4e5d34e83",
+        "q-46d36826b387101ba9f051856ece070ededc547eb15a3ed18610bdeaf2d9214f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.3506,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La mejora de las oportunidades de empleo en las zonas rurales, disminuyendo la exclusión social, incrementando la igualdad entre mujeres y hombres y las oportunidades para jóvenes, consolidando la resiliencia comunitaria.",
+      "taiAnswers": [
+        "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:11",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-lo1-2004-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:8",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:9"
+      ],
+      "taiUids": [
+        "q-c6496ee035425cf808b3c06c50f7c909aec52d8742414ddb73f29e4ad19fb865"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.3715,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Personas en situación de dependencia reconocida en los términos establecidos por la ley.",
+      "taiAnswers": [
+        "Todas las respuestas anteriores son correctas."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:9",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley39-2006-art30"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:8",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:10"
+      ],
+      "taiUids": [
+        "q-7411fccfc62588c4ceb8ccde8c87554b265f66c4ca4c333729f0a85bde1f43c4"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.3715,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Personas en situación de dependencia reconocida en los términos establecidos por la ley.",
+      "taiAnswers": [
+        "Todas las respuestas anteriores son correctas."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:10",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley39-2006-art30"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:12",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:18"
+      ],
+      "taiUids": [
+        "q-f9db54e798fdcad86480b8c1c1c2f7bf3150483ebf1b1fa21e47182b3c672d2f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.36232,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Para realizar un tratamiento de datos personales, hay que contar con una base que lo legitime. Algunas de las posibles opciones que harían el tratamiento lícito pueden ser, al menos, el consentimiento del interesado, el cumplimiento de una obligación legal del responsable, o el cumplimiento de una misión en interés público o en ejercicio de poderes públicos.",
+      "taiAnswers": [
+        "Se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:18",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-L:0:32",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:73"
+      ],
+      "taiUids": [
+        "q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.55533,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "128.0.0.0",
+      "taiAnswers": [
+        "FF00::/8"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:73",
+          "letter": "c",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv6-multicast"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:32",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:46"
+      ],
+      "taiUids": [
+        "q-da5b7f3bef260a9bccec8791e6536ea223fa53c82819d13da7d8e84063d10f9f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.55426,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "128.0.0.0",
+      "taiAnswers": [
+        "FF00::/8"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:46",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv6-multicast"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:32",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.36447,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "128.0.0.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:32",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:49",
+        "Interna-2024-PI-B:primera parte:0:34"
+      ],
+      "taiUids": [
+        "q-a434d808855bf958e23c758e942d6ff64a32810e1b1536d88ede0d6b2c8b5d2d",
+        "q-0cbd7763fc3a7b01747ef27edeac008f99175205027ff51023b528bcf063cdb4"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.36447,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "128.0.0.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:49",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:34",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:37",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:67"
+      ],
+      "taiUids": [
+        "q-4948b218cbf1697a59c2d75df93371705718bef5f23a273130e254db9027fc13"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.37744,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "INES.",
+      "taiAnswers": [
+        "LUCIA."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:67",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ccn-lucia"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:37",
+      "tai": [
+        "Libre-2024-2024Libre1Mod2:primera parte:0:69"
+      ],
+      "taiUids": [
+        "q-7f46204b7e4fb81aaf4aa4433ecac250feebc422d63cc74ab82c5ef6545f6899"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.37744,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "INES.",
+      "taiAnswers": [
+        "LUCIA ."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:69",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ccn-lucia"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:66",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:52"
+      ],
+      "taiUids": [
+        "q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35553,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "UDDI describe un protocolo para el registro y publicación de servicios web.",
+      "taiAnswers": [
+        "Es un método alternativo al descubrimiento de servicios Web."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:52",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-wsil"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:66",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:28"
+      ],
+      "taiUids": [
+        "q-effa6c923a77fd3d3ff3442c7f268e173cc5c8b08149a5dce76103bd0d959cd9"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35553,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "UDDI describe un protocolo para el registro y publicación de servicios web.",
+      "taiAnswers": [
+        "Es un método alternativo al descubrimiento de servicios Web."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:28",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-wsil"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:70",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:52",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:50"
+      ],
+      "taiUids": [
+        "q-697e2eed553f31692f8b7226b4e663a53bfeda20f27b683ce25e2f198b3b3fef",
+        "q-aaa46a3d0893a902bcceee5010088edd06cbdd3ecb550d8e232ff07f802f6664"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.35343,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Un estándar que define las pautas para hacer que el contenido web sea accesible.",
+      "taiAnswers": [
+        "Son un conjunto de normas que deben cumplir las herramientas de autor para ser accesibles y generar contenidos también accesibles."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:52",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:50",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-atag"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:82",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:65"
+      ],
+      "taiUids": [
+        "q-5c0f4bd7b715df000f11807cd95aaa794bedbd825826f8b5f3046aa95b8d5c2c",
+        "q-a52d94bcdb88e469ca26a5b276d311f695379f6d7bc9dec9f9a3330cd1cf12d5"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.4133,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Ocupa el lugar de un sistema operativo host y programa los recursos de las máquinas virtuales directamente en el hardware.",
+      "taiAnswers": [
+        "Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+          "letter": "b",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:65",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-hypervisor-types"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:86",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73"
+      ],
+      "taiUids": [
+        "q-20f11d8126fc51d766f34ae2895779ba0d4e6af952e14417f0d39b99de09c1b7"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.5075,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": null,
+      "taiAnswers": [
+        "IGRP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:73",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": null,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-L:0:90",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+        "Libre-2024-2024Libre1Mod2:primera parte:1:3"
+      ],
+      "taiUids": [
+        "q-da978bbbc0aac5a5ce3f774d781fbdd5ce5c479a9713888047c7231b2417aa85",
+        "q-94f15d3f914c19e3e2badc20353148f43a4b8e53afcd28f55398d2ffe6c9021c"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.38209,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": null,
+      "taiAnswers": [
+        "802.1w."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": null,
+      "existingTaiDirectCandidates": [
+        "kb-rstp"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:90",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:1:4"
+      ],
+      "taiUids": [
+        "q-1b00fc9196460f723f0036a97976ce61544003247304696295131e1bc6141787"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35583,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": null,
+      "taiAnswers": [
+        "802.11 – Wireless LAN"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:1:4",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": null,
+      "existingTaiDirectCandidates": [
+        "kb-ieee-80211"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-L:0:95",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:79"
+      ],
+      "taiUids": [
+        "q-c13a02ec54c57a910c3d255fe4fd78ad71ab5293952baa95d1bab2257d206178"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.36347,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Next Generation Network, que es una red basada en paquetes.",
+      "taiAnswers": [
+        "Es un grupo de Piconets."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:79",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.76271,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:13",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-a8dcdf1a6282fafbceb343da6aebdf6303a4e592c58602201726744c24181135"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.76271,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:3",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:4"
+      ],
+      "taiUids": [
+        "q-53623074e3a06291c17c37d54dd855f183626e93964b7195ab33f9ba727183cc"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.52139,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiAnswers": [
+        "Derecho de oposición."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:4",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:3",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-7519d1b9a8e285b3ee5750b2500f6217b61b6da6a6738ec48a20873fd58e831c",
+        "q-26fdfedb41f3f3493e3f45342fde278cc073fac4990337aa92c10f6dc679b8e9"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.36193,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral.",
+      "taiAnswers": [
+        "Derecho a la propiedad privada."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:1",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:3",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ce-art33"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:7",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+        "Libre-2026-2026Libre1Mod2:primera parte:1:3"
+      ],
+      "taiUids": [
+        "q-e7c78be71880146c03fe1781c9321c1cc3c5ff54491ad8b5750beb5b20f50ba8",
+        "q-fb10e701b0c42b08c6f5a2d93c7af1fa32da66b720e23b3599fef5c749d04b51"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.3708,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El Gobierno, en el ejercicio de sus potestades y sin necesidad de consulta previa a las comunidades autónomas, podrá incluir contenidos relativos al tratamiento de la diversidad sexual, de género y familiar de las personas LGTBI como uno de los aspectos que podrá ser tratado de manera específica en las pruebas que se realicen en los procedimientos selectivos de ingreso, acceso y adquisición de nuevas especialidades correspondientes a los cuerpos docentes establecidos en la normativa vigente.",
+      "taiAnswers": [
+        "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+          "letter": "a",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:1:3",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley4-2023-art79"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:7",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:1:3",
+        "Interna-2026-PI-B:primera parte:1:3"
+      ],
+      "taiUids": [
+        "q-f6b048a1ab03341ac42ad1e932dc32f0b8b0528a385f1b566fb45d44e59cbdb3",
+        "q-5dc22d82816251c7059d726225562571e7559130dd2f978b498af65591f9b76c"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.3708,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El Gobierno, en el ejercicio de sus potestades y sin necesidad de consulta previa a las comunidades autónomas, podrá incluir contenidos relativos al tratamiento de la diversidad sexual, de género y familiar de las personas LGTBI como uno de los aspectos que podrá ser tratado de manera específica en las pruebas que se realicen en los procedimientos selectivos de ingreso, acceso y adquisición de nuevas especialidades correspondientes a los cuerpos docentes establecidos en la normativa vigente.",
+      "taiAnswers": [
+        "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley4-2023-art79"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:8",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:11"
+      ],
+      "taiUids": [
+        "q-fae332eb23ba8efa11a8a1f3d5ea6bc401765e3e3f5df36b9a53d5a4e5d34e83",
+        "q-46d36826b387101ba9f051856ece070ededc547eb15a3ed18610bdeaf2d9214f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.3506,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La mejora de las oportunidades de empleo en las zonas rurales, disminuyendo la exclusión social, incrementando la igualdad entre mujeres y hombres y las oportunidades para jóvenes, consolidando la resiliencia comunitaria.",
+      "taiAnswers": [
+        "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:11",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-lo1-2004-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:13",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:41",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:41"
+      ],
+      "taiUids": [
+        "q-0ba4028a2cf019fd77d16c74357dcd3d9db04cd00aa6f69919c7783df7ebf22e",
+        "q-690a1c11b544e14f49bf601763ae05d6d26dc042270a8d4ccb9ab6d207990de7"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.39038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Una modalidad en la que se ofrece todo lo necesario para soportar la puesta en producción de aplicaciones y servicios web, así como el ciclo de vida completo de su desarrollo, construcción, ensayo y preproducción.",
+      "taiAnswers": [
+        "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:41",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:41",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-uml"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:13",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:29",
+        "Interna-2024-PI-B:primera parte:0:20"
+      ],
+      "taiUids": [
+        "q-63769c6eb1ba63ab40645f6141a96c4e003d586490bc673aff75013e4d81909e",
+        "q-c2da715015ecc5dfe3c4d2a4e46d46d5754fbd28db4e0c0c698dc84b52cba1ac"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.39038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Una modalidad en la que se ofrece todo lo necesario para soportar la puesta en producción de aplicaciones y servicios web, así como el ciclo de vida completo de su desarrollo, construcción, ensayo y preproducción.",
+      "taiAnswers": [
+        "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:29",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:20",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-uml"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:20",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:71"
+      ],
+      "taiUids": [
+        "q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35987,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Puentes.",
+      "taiAnswers": [
+        "Enrutadores (Routers)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:71",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-osi-layers"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:34",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:58"
+      ],
+      "taiUids": [
+        "q-4ca393dff04d4b85fb09ea05a1b07b977777bf6063fd010236804a58bdddec50",
+        "q-1da90c8958b77d10634016b8d4928d9b27262452af366aefb99b6a5e3626a6c2"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.37728,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Juniper.",
+      "taiAnswers": [
+        "OneTrust."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+          "letter": "d",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:58",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-testing-tools"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:34",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:28",
+        "Interna-2026-PI-B:primera parte:0:30"
+      ],
+      "taiUids": [
+        "q-c0157d34bd15e5719125272e8dc5b8cf40e89391aaf1a11ac0a4e4d63d734355",
+        "q-4736f9dce5471768da68de2cd6c4e4d5470f12b734f975211f2be95f1e25d0ff"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.37728,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Juniper.",
+      "taiAnswers": [
+        "OneTrust."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:28",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:30",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-testing-tools"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:46",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:17",
+        "Interna-2024-PI-B:primera parte:0:32"
+      ],
+      "taiUids": [
+        "q-7c955e5e11338f905fa61d3a61cf518832e852c07333f763a8ec08faf28a99b9",
+        "q-af4e64f792df1c595f19229e78aaf2a8773be4387244fe1d03dd7a5c1b4a24fe"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.46862,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET Aspire",
+      "taiAnswers": [
+        ".NET 8.0"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:17",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:32",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-lts"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:46",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:39"
+      ],
+      "taiUids": [
+        "q-176a81ec0d3c13aa7987cff548e94682b4cbf19e38757e41768ec03e80b738c1"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35744,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET Aspire",
+      "taiAnswers": [
+        "Net start"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:46",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:64"
+      ],
+      "taiUids": [
+        "q-398dd2b387d4b1e852581a8a7827977fab80a5394852132d4178fd54dd87d8ce"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35744,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET Aspire",
+      "taiAnswers": [
+        "Net start"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:64",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:63",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:35"
+      ],
+      "taiUids": [
+        "q-8654f2c5441b7d67483d7464d14f611a71f9e8906a0a16ba95912d223770fe73"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.36712,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Permite a los clientes Oracle resolver el nombre del servicio a una dirección de red y otros parámetros necesarios para establecer una conexión con la base de datos.",
+      "taiAnswers": [
+        "Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:35",
+          "letter": "b",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-sql-server-ml"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:65",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:36"
+      ],
+      "taiUids": [
+        "q-070c972ff2fd234206ffc523ca26f9452872684b0002260e1ae47c0868ab2c45"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.39541,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Backup completo tradicional.",
+      "taiAnswers": [
+        "Compartimental"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:36",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:71",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:61"
+      ],
+      "taiUids": [
+        "q-4bb6647f9a9848aec5e536cfea2b6b291284813fe98b4c14e0e303780d7750f2",
+        "q-5d5c0d61c364d6fd2de1a881a751044890913720a8dac6710adb7132880cfb70"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.35647,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "NAS se refiere a un protocolo de acceso a datos almacenados en equipos remotos, mientras SAN se refiere a una arquitectura completa de almacenamiento, definida desde la propia capa física.",
+      "taiAnswers": [
+        "NAS es un dispositivo de almacenamiento compartido basado en archivos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:61",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:61",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-storage-san-nas"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:76",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:45"
+      ],
+      "taiUids": [
+        "q-d53ae26696d0db97682fff310aeb7dfa5ad1f504c1a703678e2dd69e6fd8f9ac"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.52545,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IEEE 802.11ax",
+      "taiAnswers": [
+        "802.11ax"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:45",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:76",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:71"
+      ],
+      "taiUids": [
+        "q-759bb3e5f9eee0704e409326fe6d2f6df5910a1fef5f1603065827c224ba3ece"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.52545,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IEEE 802.11ax",
+      "taiAnswers": [
+        "802.11ax"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:71",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2024-PI:0:78",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.48038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "1024 direcciones y una máscara 255.255.252.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:78",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:49",
+        "Interna-2024-PI-B:primera parte:0:34"
+      ],
+      "taiUids": [
+        "q-a434d808855bf958e23c758e942d6ff64a32810e1b1536d88ede0d6b2c8b5d2d",
+        "q-0cbd7763fc3a7b01747ef27edeac008f99175205027ff51023b528bcf063cdb4"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2024,
+      "chronology": "same-day",
+      "score": 0.48038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "1024 direcciones y una máscara 255.255.252.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:49",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:34",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:90",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:67"
+      ],
+      "taiUids": [
+        "q-2422f41fcd0aa8d53f400c8bb1a7a6eba175b5afaad4cdbce8f83164e578be6e"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35915,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "TCP/IP.",
+      "taiAnswers": [
+        "CMIP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:67",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-cmip"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:90",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:40"
+      ],
+      "taiUids": [
+        "q-013cfb91c34f0f48c9191ffe64c5829a4b3a66173388fac80baad0c17ac0048e"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.35915,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "TCP/IP.",
+      "taiAnswers": [
+        "CMIP"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:40",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-cmip"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:91",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:32"
+      ],
+      "taiUids": [
+        "q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2023,
+      "chronology": "tai-before",
+      "score": 0.42259,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 128 bits.",
+      "taiAnswers": [
+        "En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo equipo."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:32",
+          "letter": "c",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-windows-rpc"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:91",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:1:2",
+        "Libre-2026-2026Libre1Mod2:primera parte:1:2"
+      ],
+      "taiUids": [
+        "q-c6675afe902f9194fbefb5e05f9350c4bcc48080fb03a021ac24d0c1e46315d2",
+        "q-f46e809e369022d1477f1548360afe5c25bc107b41322d17373bc8f01a8ef177"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.37736,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 128 bits.",
+      "taiAnswers": [
+        "112 bits."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:1:2",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:1:2",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-key-exchange-strength"
+      ]
+    },
+    {
+      "gsi": "GSI-2024-PI:0:91",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:1:2",
+        "Interna-2026-PI-B:primera parte:1:2"
+      ],
+      "taiUids": [
+        "q-6310b0c4b40c91ea9ebbd9458ac2042d5d1ef8bca476e403735263d675d814d7",
+        "q-1952638d4d11f28cd7f6c83ad5557a3d83e5fc2eb78cdb7417542baf7e8b9d6a"
+      ],
+      "gsiYear": 2024,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.37736,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "IPv4 utiliza direcciones de 32 bits, mientras que IPv6 utiliza direcciones de 128 bits.",
+      "taiAnswers": [
+        "112 bits."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:1:2",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:1:2",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-key-exchange-strength"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:0:2",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:5"
+      ],
+      "taiUids": [
+        "q-685673633350b87997becf41376aabca259686b8b1a60dcd9a35e0024db5752e"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.45223,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Deberá ser propuesta al menos por la décima parte de los diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
+      "taiAnswers": [
+        "Al menos la décima parte de los Diputados."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:5",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:0:7",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:4"
+      ],
+      "taiUids": [
+        "q-53623074e3a06291c17c37d54dd855f183626e93964b7195ab33f9ba727183cc"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.40448,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición.",
+      "taiAnswers": [
+        "Derecho de oposición."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:4",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:0:19",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:21"
+      ],
+      "taiUids": [
+        "q-1ee21713de9cdcad52b90472969ad773647b2b17cda9ce44f03902173a551af9"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.46561,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La regla del acceso garantizado.",
+      "taiAnswers": [
+        "Regla de la inserción, actualización y supresión de bajo nivel."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:21",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:0:25",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:47"
+      ],
+      "taiUids": [
+        "q-bb950782d705cca866f59df1c473d93aa84c6126e7dcdff571be6c619bd05309"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.79146,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Físico, Enlace, Red, Transporte, Sesión, Presentación, Aplicación.",
+      "taiAnswers": [
+        "Física, Enlace, Red, Transporte, Sesión, Presentación y Aplicación."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:47",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:0:39",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-8a12efe758736781da6c4ff51abd7e49029b2ce65e09622da7340f3fd31b7ad6"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.3974,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "ISO 12207",
+      "taiAnswers": [
+        "ISO/IEC 26300:2006"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:15",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-odf-standard"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:0:45",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:33"
+      ],
+      "taiUids": [
+        "q-3c5ca9635f8cc26d12afa22674bc235a44abe10801adb334dc718f61bc127f9a"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.48848,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Atomicidad, Consistencia, Aislamiento y Duración o persistencia.",
+      "taiAnswers": [
+        "Atomicidad, Consistencia, Aislamiento y Durabilidad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:33",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-sql-transactions"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:0:64",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:37"
+      ],
+      "taiUids": [
+        "q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.44397,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Nivel conceptual, nivel operacional, nivel cuantitativo.",
+      "taiAnswers": [
+        "El nivel contextual define el formato de los campos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:37",
+          "letter": "c",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ansi-sparc"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:0:86",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:65"
+      ],
+      "taiUids": [
+        "q-7c9de23aea1058767b927a25bffcad144c1b2a5570091dcfa0b2dbd54df02f21"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35454,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Una alerta asíncrona, sin solicitud de un agente SNMP.",
+      "taiAnswers": [
+        "SNMP v3"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:65",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:0:95",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:43"
+      ],
+      "taiUids": [
+        "q-1983475f9afa6efb344cd7ccec46008677d3ccf65df6086cb1699216cb80e35b"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.43051,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Es una red que interconecta todo tipo de dispositivos y objetos.",
+      "taiAnswers": [
+        "Es un tipo de red que utiliza fibra óptica pasiva para transportar señales de datos entre el equipamiento central y los dispositivos de usuario, eliminando la necesidad de equipos intermedios."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:43",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-polan"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:0:95",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:79"
+      ],
+      "taiUids": [
+        "q-c13a02ec54c57a910c3d255fe4fd78ad71ab5293952baa95d1bab2257d206178"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35549,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Es una red que interconecta todo tipo de dispositivos y objetos.",
+      "taiAnswers": [
+        "Es un grupo de Piconets."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:79",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-L:1:3",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:13"
+      ],
+      "taiUids": [
+        "q-5ac7355932f639dc45271d0b02b3f9ff561587be5c5649744f9688377b62530c"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.37318,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:13",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:1:3",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:3"
+      ],
+      "taiUids": [
+        "q-a8dcdf1a6282fafbceb343da6aebdf6303a4e592c58602201726744c24181135"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.37318,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet.",
+      "taiAnswers": [
+        "Derecho a la igualdad y a la no discriminación en el entorno digital."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:3",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-derechos-digitales"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-L:1:3",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-d6c3a03e7528d28dc248a5028e4bbc77401350161a5551361c7166d666a574bb",
+        "q-bc17af1d54af4f24a9a0e21c98d02e5292a5091c91c3ee61e2eeefd3e92eef63"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.36242,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet.",
+      "taiAnswers": [
+        "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:15",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-lo3-2018-art79"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:12"
+      ],
+      "taiUids": [
+        "q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.91559,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "No será superior a 5 años.",
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:12",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": true,
+      "existingTaiDirectCandidates": [
+        "kb-ley6-2020-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:2"
+      ],
+      "taiUids": [
+        "q-e7b35eac22ff13ad325475fbf9115262d17df2de47e732daeb75cfdf3de611e0"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.91559,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "No será superior a 5 años.",
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:2",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": true,
+      "existingTaiDirectCandidates": [
+        "kb-ley6-2020-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:14"
+      ],
+      "taiUids": [
+        "q-141d9f2f8e7f7d132c03e94d29f03cdf064060bd7480394cbe1c7eec869c43c9",
+        "q-88ea679e35d0e0f5e61a4d625c4ee91c35ad3a8a68aa3cda3085b8dfc16dd861"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.47687,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "No será superior a 5 años.",
+      "taiAnswers": [
+        "No podrá ser superior a cinco años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:13",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:14",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dnie-certificados-vigencia"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:1",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:5",
+        "Interna-2024-PI-B:primera parte:0:6"
+      ],
+      "taiUids": [
+        "q-6b77b920d3c106e3b9baeae8bd3af8d3b33e738c18d226ef9014723c3774f970",
+        "q-a8874a98098a44d0caddc532d9019eb851fd91e2b5276f6cfbd693754302a73b"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.47687,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "No será superior a 5 años.",
+      "taiAnswers": [
+        "No podrá ser superior a cinco años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:5",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:6",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dnie-certificados-vigencia"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:2",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:12"
+      ],
+      "taiUids": [
+        "q-c05087b8d564809a2d1998f172c87403207c2a1e3cf49f61ad290d1aa84cae5c"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.37248,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El Ministerio de Asuntos Económicos y Transformación Digital.",
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:12",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley6-2020-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:2",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:0:2"
+      ],
+      "taiUids": [
+        "q-e7b35eac22ff13ad325475fbf9115262d17df2de47e732daeb75cfdf3de611e0"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.37248,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "El Ministerio de Asuntos Económicos y Transformación Digital.",
+      "taiAnswers": [
+        "No será superior a 5 años."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:0:2",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ley6-2020-art4"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:9",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:15"
+      ],
+      "taiUids": [
+        "q-f5922b044d0056c741d963a769bca4b045c3d8a8193e3c242f24303c3be1a315"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.50646,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diferenciación de responsabilidades.",
+      "taiAnswers": [
+        "Criptografía."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:15",
+          "letter": "d",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ens-criptografia"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:9",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:4",
+        "Interna-2026-PI-B:primera parte:0:6"
+      ],
+      "taiUids": [
+        "q-a6cb3ab6c89cd2b758738558be1e40db04de656bf6a47e16be453b13d4df5b20",
+        "q-40c77b60925b8eff6efea2af7e35748fb99bcb5e2690f09565541817b582ff24"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.50628,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diferenciación de responsabilidades.",
+      "taiAnswers": [
+        "Análisis de impacto."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:4",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:6",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ens-analisis-impacto"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:9",
+      "tai": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+        "Libre-2026-2026Libre1Mod2:primera parte:0:19"
+      ],
+      "taiUids": [
+        "q-bf539405141cf417f87a0f106a0f8177a31d5f832e7bb0251512e1081fc5c240",
+        "q-34ae3e7514e4637ef41d0b93278b4a054f82885e87991f04e0ef5a8d79f32fbd"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.36006,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diferenciación de responsabilidades.",
+      "taiAnswers": [
+        "Compromiso de la seguridad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "letter": "c",
+          "status": "provisional"
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:primera parte:0:19",
+          "letter": null,
+          "status": "missing"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ens-compromiso"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:9",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:5",
+        "Interna-2026-PI-B:primera parte:0:5"
+      ],
+      "taiUids": [
+        "q-39b8371fdff55fa4a31dded8a6d70d0b21acd9c9c48018dbf255a1fdbfbd2c51",
+        "q-0da20662dcdc58df04aa9f47fcb9866499e173bd7f2d9ef6b8992fabd34b11fc"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.36006,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diferenciación de responsabilidades.",
+      "taiAnswers": [
+        "Compromiso de la seguridad."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:5",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:5",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ens-compromiso"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:11",
+      "tai": [
+        "Interna-2026-PI-A:primera parte:0:39",
+        "Interna-2026-PI-B:primera parte:0:39"
+      ],
+      "taiUids": [
+        "q-170ef0c329c43cc4f48f9e1158f1b82899b042034af5a1b4f8b4bbfd00efc855",
+        "q-b8e51b55fdfaf2a53a4a7e27ccb2872b489b76d08bf4044d174b6a5306f8b2c6"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2026,
+      "chronology": "gsi-before",
+      "score": 0.35257,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Enlace a datos.",
+      "taiAnswers": [
+        "Subcapa de Control de Enlace Lógico (LLC)."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2026-PI-A:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2026-PI-B:primera parte:0:39",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ieee-802-llc"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:12",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:47"
+      ],
+      "taiUids": [
+        "q-bb950782d705cca866f59df1c473d93aa84c6126e7dcdff571be6c619bd05309"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.79146,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Físico, Enlace, Red, Transporte, Sesión, Presentación, Aplicación.",
+      "taiAnswers": [
+        "Física, Enlace, Red, Transporte, Sesión, Presentación y Aplicación."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:47",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:30",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:67"
+      ],
+      "taiUids": [
+        "q-7740326c95bf31fdc702aa7e59ca66f050640252babeb26d56c80abb9d6e5f89"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35814,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La gestión de proyectos tiene como finalidad principal la planificación, el seguimiento y control de las actividades y de los recursos humanos y materiales que intervienen en el desarrollo de un sistema de información.",
+      "taiAnswers": [
+        "Es una colección de mejores prácticas de gestión de servicios de tecnologías de la información."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:67",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:33",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:21"
+      ],
+      "taiUids": [
+        "q-1ee21713de9cdcad52b90472969ad773647b2b17cda9ce44f03902173a551af9"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.46561,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La regla del acceso garantizado.",
+      "taiAnswers": [
+        "Regla de la inserción, actualización y supresión de bajo nivel."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:21",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:46",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:46"
+      ],
+      "taiUids": [
+        "q-22209242996440d90b820ca8dfb0d8cd7b0a403c89b58d42c5d70125bd7d7a10"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.60092,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Diagrama de despliegue.",
+      "taiAnswers": [
+        "Diagrama de Interacción."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:46",
+          "letter": "a",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-uml"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:52",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:17",
+        "Interna-2024-PI-B:primera parte:0:32"
+      ],
+      "taiUids": [
+        "q-7c955e5e11338f905fa61d3a61cf518832e852c07333f763a8ec08faf28a99b9",
+        "q-af4e64f792df1c595f19229e78aaf2a8773be4387244fe1d03dd7a5c1b4a24fe"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.44047,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": ".NET Standard",
+      "taiAnswers": [
+        ".NET 8.0"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:17",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:32",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-dotnet-lts"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:57",
+      "tai": [
+        "Libre-2023-2023Libre1:primera parte:0:37"
+      ],
+      "taiUids": [
+        "q-550bfa011834a28d09ab1ea6eea39b42de04771bce5850bbe572d06c22b36fbe"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.44397,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Nivel conceptual, nivel operacional, nivel cuantitativo.",
+      "taiAnswers": [
+        "El nivel contextual define el formato de los campos."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2023-2023Libre1:primera parte:0:37",
+          "letter": "c",
+          "status": "provisional"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ansi-sparc"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:65",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:22"
+      ],
+      "taiUids": [
+        "q-4b06ac804162280cb254cce386698819bfe8912463b62e6dd1e564f2f6fa6d4b"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.41112,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La condición de no apropiación, la condición de espera circular, la condición de exclusión mutua y la condición de ocupar y esperar un recurso.",
+      "taiAnswers": [
+        "Se ejecuta una vez antes de evaluar la condición del bucle."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:22",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:65",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:38"
+      ],
+      "taiUids": [
+        "q-252ce13e03ac6862e25d8ffd31da399ed84784c91e1aec33b0e8ca2b9332de90"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.41112,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "La condición de no apropiación, la condición de espera circular, la condición de exclusión mutua y la condición de ocupar y esperar un recurso.",
+      "taiAnswers": [
+        "Se ejecuta una vez antes de evaluar la condición del bucle."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:38",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:80",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "Libre-2024-2024Libre1Mod2:primera parte:0:72"
+      ],
+      "taiUids": [
+        "q-e138c80ad127aed616504bd1a7fa5c16ea7201c652a363b663aebaf78860d3c8",
+        "q-0398cff6541c24dc5f6937473835cbe71a721804bf1d323e030bfa898cc80ad7"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.43763,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "4.096 hosts y una máscara 255.255.240.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:0:72",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:80",
+      "tai": [
+        "Interna-2024-PI-A:primera parte:0:49",
+        "Interna-2024-PI-B:primera parte:0:34"
+      ],
+      "taiUids": [
+        "q-a434d808855bf958e23c758e942d6ff64a32810e1b1536d88ede0d6b2c8b5d2d",
+        "q-0cbd7763fc3a7b01747ef27edeac008f99175205027ff51023b528bcf063cdb4"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.43763,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "4.096 hosts y una máscara 255.255.240.0",
+      "taiAnswers": [
+        "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2024-PI-A:primera parte:0:49",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "id": "Interna-2024-PI-B:primera parte:0:34",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ipv4-limites"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:82",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:67"
+      ],
+      "taiUids": [
+        "q-7740326c95bf31fdc702aa7e59ca66f050640252babeb26d56c80abb9d6e5f89"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.37981,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "Permite a las organizaciones crear un sistema de gestión de información de privacidad (PIMS) y obtener la certificación en determinadas prácticas de privacidad.",
+      "taiAnswers": [
+        "Es una colección de mejores prácticas de gestión de servicios de tecnologías de la información."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:67",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:87",
+      "tai": [
+        "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+        "Libre-2024-2024Libre1Mod2:primera parte:1:3"
+      ],
+      "taiUids": [
+        "q-da978bbbc0aac5a5ce3f774d781fbdd5ce5c479a9713888047c7231b2417aa85",
+        "q-94f15d3f914c19e3e2badc20353148f43a4b8e53afcd28f55398d2ffe6c9021c"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2024,
+      "chronology": "gsi-before",
+      "score": 0.38392,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "802.11g puede utilizar OFDM (Orthogonal Frequency-Division Multiplexing) para transmisión.",
+      "taiAnswers": [
+        "802.1w."
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "id": "Libre-2024-2024Libre1Mod2:primera parte:1:3",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-rstp"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:87",
+      "tai": [
+        "Interna-2023-PI-single:primera parte:1:4"
+      ],
+      "taiUids": [
+        "q-1b00fc9196460f723f0036a97976ce61544003247304696295131e1bc6141787"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2023,
+      "chronology": "gsi-before",
+      "score": 0.37962,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "802.11g puede utilizar OFDM (Orthogonal Frequency-Division Multiplexing) para transmisión.",
+      "taiAnswers": [
+        "802.11 – Wireless LAN"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2023-PI-single:primera parte:1:4",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": [
+        "kb-ieee-80211"
+      ]
+    },
+    {
+      "gsi": "GSI-2023-PI:0:87",
+      "tai": [
+        "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:45"
+      ],
+      "taiUids": [
+        "q-d53ae26696d0db97682fff310aeb7dfa5ad1f504c1a703678e2dd69e6fd8f9ac"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "802.11g puede utilizar OFDM (Orthogonal Frequency-Division Multiplexing) para transmisión.",
+      "taiAnswers": [
+        "802.11ax"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Interna-2019-cues_1er_ejer_TAI-P_oep19_154AB89SD658:primera parte:0:45",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    },
+    {
+      "gsi": "GSI-2023-PI:0:87",
+      "tai": [
+        "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:71"
+      ],
+      "taiUids": [
+        "q-759bb3e5f9eee0704e409326fe6d2f6df5910a1fef5f1603065827c224ba3ece"
+      ],
+      "gsiYear": 2023,
+      "taiYear": 2019,
+      "chronology": "tai-before",
+      "score": 0.35038,
+      "exactWhitespaceOptionOrderIndependent": false,
+      "gsiAnswer": "802.11g puede utilizar OFDM (Orthogonal Frequency-Division Multiplexing) para transmisión.",
+      "taiAnswers": [
+        "802.11ax"
+      ],
+      "taiAnswerEvidence": [
+        {
+          "id": "Libre-2019-cues_1er_ejer_TAI-L_oep19_154AB89SD658:primera parte:0:71",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "answerTextAgreement": false,
+      "existingTaiDirectCandidates": []
+    }
+  ],
+  "threshold": 0.35,
+  "topPerGsi": 5
+}

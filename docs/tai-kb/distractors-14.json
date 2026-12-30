@@ -1,0 +1,929 @@
+{
+  "status": "pilot-draft",
+  "examDate": "2026-05-23",
+  "convocatoria": 2025,
+  "base": "distractors-13.json",
+  "questions": [
+    {
+      "group": "5b5fdb0158811b013c352e76d4a1e18d0622757e22a83bcbc21ddc9a7400d8ae",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+          "uid": "q-0f63b166025d34fe056ab494a37b1968ed07bde96e2a42283547863aa528304f",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "5b5fdb0158811b013c352e76d4a1e18d0622757e22a83bcbc21ddc9a7400d8ae",
+          "rawOptions": {
+            "a": "traceguardian",
+            "b": "top",
+            "c": "journalctl",
+            "d": "auditd"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:17",
+          "uid": "q-6d2bdefad78f6d062dd5e4c71452b62ec63c3e95cfc4b635648f5983f6097d43",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "5b5fdb0158811b013c352e76d4a1e18d0622757e22a83bcbc21ddc9a7400d8ae",
+          "rawOptions": {
+            "a": "traceguardian",
+            "b": "top",
+            "c": "journalctl",
+            "d": "auditd"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "traceguardian",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Nombre no acreditado; no certificar inexistencia.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "top",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-linux-top"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "top: monitorización de procesos, no motor de reglas de auditoría.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "journalctl",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-systemd-journal"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "journalctl: consulta de diario, distinto de auditd.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "auditd",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-audit"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "auditd: destino directo provisional.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "8fd501a3a17f4e7f776b4eb466ab3b598455611fb05af8fd19cef68f8465a985",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+          "uid": "q-97a2057f5080d1c6da423ae55b22a21e62ca2ac6585998d43a4e7d9a08509cf6",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "8fd501a3a17f4e7f776b4eb466ab3b598455611fb05af8fd19cef68f8465a985",
+          "rawOptions": {
+            "a": "143",
+            "b": "110",
+            "c": "995",
+            "d": "993"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:16",
+          "uid": "q-70adafaf4c91e1c81ecdd78dd83aaf73c3577b1d0ecc4d597d732a4b55e9b8e2",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "8fd501a3a17f4e7f776b4eb466ab3b598455611fb05af8fd19cef68f8465a985",
+          "rawOptions": {
+            "a": "143",
+            "b": "110",
+            "c": "995",
+            "d": "993"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "143",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-mail-ports"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Puerto IMAP candidato, distinto de IMAPS.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "110",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-mail-ports"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Puerto POP3 candidato, distinto de IMAPS.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "995",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-mail-ports"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Puerto POP3S candidato, distinto de IMAPS.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "993",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-mail-ports"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Puerto IMAPS provisional.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "99839e51299a448ff1fcf5b38359eb113eab4201e48bae12e9afc02ef49fc408",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+          "uid": "q-0781e037a588c156a21b37a71360d474f585bd1f570b03e06eeb98eec78fa1a2",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "99839e51299a448ff1fcf5b38359eb113eab4201e48bae12e9afc02ef49fc408",
+          "rawOptions": {
+            "a": "Active Directory Users and Computers (dsa.msc).",
+            "b": "Local Users and Groups en el DC (lusrmgr.msc).",
+            "c": "Panel de control de cuentas de usuario (netplwiz).",
+            "d": "Administrador de certificados (certmgr.msc) del equipo."
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:20",
+          "uid": "q-1dc56244f9215c65883cc99f7ae36081cbe18c6953f73d4489b625259b60f69a",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "99839e51299a448ff1fcf5b38359eb113eab4201e48bae12e9afc02ef49fc408",
+          "rawOptions": {
+            "a": "Active Directory Users and Computers (dsa.msc).",
+            "b": "Local Users and Groups en el DC (lusrmgr.msc).",
+            "c": "Panel de control de cuentas de usuario (netplwiz).",
+            "d": "Administrador de certificados (certmgr.msc) del equipo."
+          }
+        }
+      ],
+      "correct": "a",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Active Directory Users and Computers (dsa.msc).",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "ADUC: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "b",
+          "label": "Local Users and Groups en el DC (lusrmgr.msc).",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-windows-local-users"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Usuarios y grupos locales: herramienta distinta.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "Panel de control de cuentas de usuario (netplwiz).",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-windows-user-accounts"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Cuentas locales de Windows: herramienta distinta.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "Administrador de certificados (certmgr.msc) del equipo.",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-windows-certificates"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Gestor de certificados: herramienta distinta.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "4848e957351afffa1d64014e809eee6904a67b0caa4d4450d01fa2b802bb926f",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+          "uid": "q-368c29e53abe7cdb9d3e9330fa706b5bdc2931e533b348b3472e4ea6e837ac8b",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "4848e957351afffa1d64014e809eee6904a67b0caa4d4450d01fa2b802bb926f",
+          "rawOptions": {
+            "a": "Add-ADDSRole AD-Domain-Services -IncludeManagementTools",
+            "b": "Install-ADDSForest -IncludeManagementTools",
+            "c": "Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools",
+            "d": "New-ADDomainService -IncludeManagementTools"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:19",
+          "uid": "q-c7ce344f5080d6e8fb2796d20ff3904babadef42de5f9a920103924da200d4c4",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "4848e957351afffa1d64014e809eee6904a67b0caa4d4450d01fa2b802bb926f",
+          "rawOptions": {
+            "a": "Add-ADDSRole AD-Domain-Services -IncludeManagementTools",
+            "b": "Install-ADDSForest -IncludeManagementTools",
+            "c": "Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools",
+            "d": "New-ADDomainService -IncludeManagementTools"
+          }
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Add-ADDSRole AD-Domain-Services -IncludeManagementTools",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Cmdlet no acreditado.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "Install-ADDSForest -IncludeManagementTools",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Install-ADDSForest es una operación candidata distinta de instalar el rol.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Install-WindowsFeature: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "d",
+          "label": "New-ADDomainService -IncludeManagementTools",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Cmdlet no acreditado.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "1f4aaa46559ab6a9270a52797c08589a12b4e148751cb5b28fa558b5e52e521b",
+      "reserve": false,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+          "uid": "q-37f431bf2a3a21ca760add2a8c93b82ad656151fb51f9cbcaff8af5ac0dd300b",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "1f4aaa46559ab6a9270a52797c08589a12b4e148751cb5b28fa558b5e52e521b",
+          "rawOptions": {
+            "a": "Copy-Item “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recursive",
+            "b": "Copy-Path “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recurse",
+            "c": "Copy-Item -Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recurse",
+            "d": "Copy-Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recursive"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:0:18",
+          "uid": "q-d3ea99ef9c2c380641c38e91c69f33f7df5af7878a6b189af16e671fe4b61a83",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "1f4aaa46559ab6a9270a52797c08589a12b4e148751cb5b28fa558b5e52e521b",
+          "rawOptions": {
+            "a": "Copy-Item “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recursive",
+            "b": "Copy-Path “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recurse",
+            "c": "Copy-Item -Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recurse",
+            "d": "Copy-Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recursive"
+          }
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Copy-Item “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recursive",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Copy-Item existe; parámetro Recursive no acreditado.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "Copy-Path “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recurse",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Copy-Path no acreditado.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "Copy-Item -Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recurse",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-powershell-copy"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Copy-Item con Recurse: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "d",
+          "label": "Copy-Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recursive",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Copy-Path y Recursive no acreditados.",
+          "classification": "altered-or-unresolved-candidate"
+        }
+      ]
+    },
+    {
+      "group": "8a3f864ea038a5d1d62ead306bc07fbcaf39fb72418e808d278cfe838f5d6cae",
+      "reserve": true,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+          "uid": "q-56792ae6dc207690e327d94ecbe9255e1ac70c7bce421eff17ae25f56c0428da",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "8a3f864ea038a5d1d62ead306bc07fbcaf39fb72418e808d278cfe838f5d6cae",
+          "rawOptions": {
+            "a": "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" address=\"172.19.50.0/27\" port protocol=\"tcp\" port\nnumber=\"3306\" accept'",
+            "b": "firewall-cmd --permanent-direct --zone=public --add-rich-rule='rule ip=\"ipv4\" address=\"172.19.50.0/27\" protocol=\"tcp\"\nport=\"3306\" accept'",
+            "c": "firewall-cmd\n--permanent-direct\n--add-rule='rule\nip=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nprotocol=\"tcp\"\nport\nnumber=\"3306\" accept'",
+            "d": "firewall-cmd\n--permanent\n--zone=public\n--add-rich-rule='rule\nfamily=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nport\nprotocol=\"tcp\" port=\"3306\" accept'"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:1",
+          "uid": "q-e5a1f44d44fd430c2cbd660ffa6cc45888cdf9125689e64725de0235cc566022",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "8a3f864ea038a5d1d62ead306bc07fbcaf39fb72418e808d278cfe838f5d6cae",
+          "rawOptions": {
+            "a": "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" address=\"172.19.50.0/27\" port protocol=\"tcp\" port\nnumber=\"3306\" accept'",
+            "b": "firewall-cmd --permanent-direct --zone=public --add-rich-rule='rule ip=\"ipv4\" address=\"172.19.50.0/27\" protocol=\"tcp\"\nport=\"3306\" accept'",
+            "c": "firewall-cmd\n--permanent-direct\n--add-rule='rule\nip=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nprotocol=\"tcp\"\nport\nnumber=\"3306\" accept'",
+            "d": "firewall-cmd\n--permanent\n--zone=public\n--add-rich-rule='rule\nfamily=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nport\nprotocol=\"tcp\" port=\"3306\" accept'"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" address=\"172.19.50.0/27\" port protocol=\"tcp\" port\nnumber=\"3306\" accept'",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Rich rule: falta source en esta variante según el texto extraído.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "firewall-cmd --permanent-direct --zone=public --add-rich-rule='rule ip=\"ipv4\" address=\"172.19.50.0/27\" protocol=\"tcp\"\nport=\"3306\" accept'",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Combinación de sintaxis permanente/direct no acreditada.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "firewall-cmd\n--permanent-direct\n--add-rule='rule\nip=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nprotocol=\"tcp\"\nport\nnumber=\"3306\" accept'",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Combinación de sintaxis permanente/direct no acreditada.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "firewall-cmd\n--permanent\n--zone=public\n--add-rich-rule='rule\nfamily=\"ipv4\"\nsource\naddress=\"172.19.50.0/27\"\nport\nprotocol=\"tcp\" port=\"3306\" accept'",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-firewalld-zones"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Respuesta provisional; extracción de rich rule pendiente de PDF.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "242543fe4fc66ff47fddbb446e6519681d178b57b50e712dcfee6c39e9169ed9",
+      "reserve": true,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+          "uid": "q-ddf6acce25a865fd769e3ef58ba95e54bce829803cc57291ad98daf8513febd8",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "242543fe4fc66ff47fddbb446e6519681d178b57b50e712dcfee6c39e9169ed9",
+          "rawOptions": {
+            "a": "Activar net.ipv4.ip_forward",
+            "b": "Configurar net.ipv4.conf.all.rp_filter=1",
+            "c": "Deshabilitar net.ipv4.tcp_syncookies",
+            "d": "Activar net.ipv4.conf.all.accept_ra=1"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:2",
+          "uid": "q-6a2b8e177a275a8fd99bf0eca13850e74b6922579e627f419da75d41b9e1b246",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "242543fe4fc66ff47fddbb446e6519681d178b57b50e712dcfee6c39e9169ed9",
+          "rawOptions": {
+            "a": "Activar net.ipv4.ip_forward",
+            "b": "Configurar net.ipv4.conf.all.rp_filter=1",
+            "c": "Deshabilitar net.ipv4.tcp_syncookies",
+            "d": "Activar net.ipv4.conf.all.accept_ra=1"
+          }
+        }
+      ],
+      "correct": "b",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Activar net.ipv4.ip_forward",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-linux-ip-forward"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "IP forwarding es concepto distinto.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "Configurar net.ipv4.conf.all.rp_filter=1",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-linux-rp-filter"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "rp_filter: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "c",
+          "label": "Deshabilitar net.ipv4.tcp_syncookies",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-linux-tcp-syncookies"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "SYN cookies es concepto TCP distinto.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "Activar net.ipv4.conf.all.accept_ra=1",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-linux-ipv6-ra"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Aceptación de router advertisements: concepto IPv6; ruta sysctl no acreditada.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "a929c7b7db5ccadb66b66fd9b9ccf99b3e04469b4f6e39a9cc56961241125bf5",
+      "reserve": true,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+          "uid": "q-3324bc67dcf76349c970c6256f0d9e052e72fbe6f700b0d2dc7ab50fa040f384",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "a929c7b7db5ccadb66b66fd9b9ccf99b3e04469b4f6e39a9cc56961241125bf5",
+          "rawOptions": {
+            "a": "netsh advfirewall firewall create rule name=\"Puerto8443\" dir=in action=permit protocol=TCP localport=8443",
+            "b": "netsh firewall add portopening TCP 8443 \"Puerto8443\" dir=in action=permit",
+            "c": "netsh advfirewall set rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443",
+            "d": "netsh advfirewall firewall add rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:3",
+          "uid": "q-d83c43d300f953ad34f2d9b4f417e2c7a401cbb5a5bd055b346b3f05fa159b02",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "a929c7b7db5ccadb66b66fd9b9ccf99b3e04469b4f6e39a9cc56961241125bf5",
+          "rawOptions": {
+            "a": "netsh advfirewall firewall create rule name=\"Puerto8443\" dir=in action=permit protocol=TCP localport=8443",
+            "b": "netsh firewall add portopening TCP 8443 \"Puerto8443\" dir=in action=permit",
+            "c": "netsh advfirewall set rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443",
+            "d": "netsh advfirewall firewall add rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443"
+          }
+        }
+      ],
+      "correct": "d",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "netsh advfirewall firewall create rule name=\"Puerto8443\" dir=in action=permit protocol=TCP localport=8443",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [],
+          "sourceStatus": "pending-primary",
+          "note": "Alteración del verbo add y action allow.",
+          "classification": "altered-or-unresolved-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "netsh firewall add portopening TCP 8443 \"Puerto8443\" dir=in action=permit",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-windows-firewall"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Sintaxis histórica netsh firewall candidata; no certificar validez.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "netsh advfirewall set rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443",
+          "origin": "alternative",
+          "mark": "ALT-C",
+          "units": [
+            "kb-windows-firewall"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "set rule es concepto de modificación; sintaxis de alternativa no acreditada.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "d",
+          "label": "netsh advfirewall firewall add rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-windows-firewall"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "netsh advfirewall firewall add rule: destino directo provisional.",
+          "classification": "direct-provisional"
+        }
+      ]
+    },
+    {
+      "group": "a74f01649cc238770f3334ecc3746c10fe93b85da12ae73925a02135cfd1616b",
+      "reserve": true,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+          "uid": "q-b1ba0f9c8ed53e29c94f1a7af131d7b97ab8e7ca0bddebd4739eac0fc11de052",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "a74f01649cc238770f3334ecc3746c10fe93b85da12ae73925a02135cfd1616b",
+          "rawOptions": {
+            "a": "dcdiag /q",
+            "b": "netdom query fsmo",
+            "c": "repadmin /replsummary",
+            "d": "nltest /sc_verify"
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:4",
+          "uid": "q-5924bbefbcc4e87be0feef627540130b819c68db07bdf0be07be9b80f6c8df26",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "a74f01649cc238770f3334ecc3746c10fe93b85da12ae73925a02135cfd1616b",
+          "rawOptions": {
+            "a": "dcdiag /q",
+            "b": "netdom query fsmo",
+            "c": "repadmin /replsummary",
+            "d": "nltest /sc_verify"
+          }
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "dcdiag /q",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "dcdiag: diagnóstico AD, no resumen específico.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "netdom query fsmo",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "netdom query fsmo: roles FSMO, no resumen específico.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "repadmin /replsummary",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "repadmin /replsummary: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "d",
+          "label": "nltest /sc_verify",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-ad-ds"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "nltest: canal seguro, no resumen específico.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    },
+    {
+      "group": "304b6083fb8585111e27fd346c41893a6583024cbe33b318aec674b2bf9b9a2c",
+      "reserve": true,
+      "section": "supuesto ii",
+      "match": "exact",
+      "occurrences": [
+        {
+          "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+          "uid": "q-e09330a3196e82da0c6fd7b8b420fd1c10cc75c1ef2c70fb031173dc922acaa1",
+          "model": "A",
+          "historicalCode": null,
+          "duplicate_group": "304b6083fb8585111e27fd346c41893a6583024cbe33b318aec674b2bf9b9a2c",
+          "rawOptions": {
+            "a": "Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.",
+            "b": "Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.",
+            "c": "Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.",
+            "d": "Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros."
+          }
+        },
+        {
+          "id": "Libre-2026-2026Libre1Mod2:supuesto ii:1:5",
+          "uid": "q-e320c8bdcce2bc46bb18d9ae52f48f9e603ec63f81e69b955255ef38868429ba",
+          "model": "B",
+          "historicalCode": null,
+          "duplicate_group": "304b6083fb8585111e27fd346c41893a6583024cbe33b318aec674b2bf9b9a2c",
+          "rawOptions": {
+            "a": "Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.",
+            "b": "Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.",
+            "c": "Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.",
+            "d": "Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros."
+          }
+        }
+      ],
+      "correct": "c",
+      "answerStatus": "provisional-A",
+      "options": [
+        {
+          "letter": "a",
+          "label": "Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.",
+          "origin": "alternative",
+          "mark": "ALT-A",
+          "units": [
+            "kb-lvm-xfs"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Nuevo volumen y sustitución, contrario a requisitos.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "b",
+          "label": "Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.",
+          "origin": "alternative",
+          "mark": "ALT-B",
+          "units": [
+            "kb-lvm-xfs"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Snapshot no amplía volumen original.",
+          "classification": "real-concept-candidate"
+        },
+        {
+          "letter": "c",
+          "label": "Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.",
+          "origin": "direct",
+          "mark": "DIRECT",
+          "units": [
+            "kb-lvm-xfs"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "Extender LV y XFS: destino directo provisional.",
+          "classification": "direct-provisional"
+        },
+        {
+          "letter": "d",
+          "label": "Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros.",
+          "origin": "alternative",
+          "mark": "ALT-D",
+          "units": [
+            "kb-lvm-xfs"
+          ],
+          "sourceStatus": "pending-primary",
+          "note": "PV nuevo contradice restricciones; fsck no se acredita para ampliación XFS.",
+          "classification": "real-concept-candidate"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit": "kb-linux-top",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-systemd-journal",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-audit",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-mail-ports",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-windows-local-users",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-windows-user-accounts",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-windows-certificates",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-powershell-copy",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-ip-forward",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-rp-filter",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-tcp-syncookies",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-linux-ipv6-ra",
+      "action": "create-or-reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-windows-firewall",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    },
+    {
+      "unit": "kb-lvm-xfs",
+      "action": "reuse-candidate",
+      "sourceStatus": "pending-primary"
+    }
+  ],
+  "limitations": [
+    "Incremental snapshot; audit script reconstructs cumulative chain. All new semantic links candidates pending primary verification; bank literals and UID preserved. No definitive answers verified."
+  ]
+}
