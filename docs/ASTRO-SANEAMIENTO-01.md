@@ -1,4 +1,7 @@
 # ASTRO-SANEAMIENTO-01
+
+> **Continuidad vigente desde el 30 de diciembre de 2026** · [Índice único de integración y pendientes](saneamiento/README.md). Las prioridades y las tareas siguientes de este documento se conservan como historial.
+
 Prioridad exclusiva aprobada 30-12-2026: detener reprocesamiento y desarrollo paralelo. No asumir que falta contenido por ausencia de un enlace histórico.
 
 1. Inventario completo de ramas, PR, commits, artefactos, biblioteca y repositorios xmind-md, xmind-md-ts y AstroXmind. Registrar HEAD y evidencias.

@@ -1,5 +1,7 @@
 # TAI · Aprobado estratégico — recorrido de estudio en la wiki
 
+> **Continuidad vigente desde el 30 de diciembre de 2026** · [Índice único de integración y pendientes](saneamiento/README.md). Las prioridades y las tareas siguientes de este documento se conservan como historial.
+
 **Actualización operativa 30-12-2026:** [Cierre Enero 2027 por microtareas](tai-enero-microtareas.md). Base cdcaf20: 489 destinos de estudio + 1 auxiliar, 131 referencias adicionales frente a CHAIN-LITE-29, ninguna eliminada. CI aislada [52641425400](https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/52641425400) SUCCESS; no equivale a exportación ni aceptación física. R01 PASS; siguiente R02–R04. W24 pendiente. Sin producción.
 
 
