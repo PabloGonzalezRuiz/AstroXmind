@@ -48,3 +48,6 @@ Commit a5096be9988100a413394b16e6aab8df3d826615 adds isolated pilot invoking cre
 
 ## Batch failure recovery
 Runs 52713874164 and 52714100859 failed ENOENT due to duplicated src/content/docs prefix on canonical sourcePath. Fixed anchor workflow cd85caf68c4769f3302457592ef268fb0db2315c and pilot 4d45faf7f0ac87c0c720ae820118da6f79b40d21. Path filters prevent documentation commits from restarting workflows. R05 remains PASS; R06–R16 await corrected runs. No production changes.
+
+## Verified anchor and pilot results
+R06–R10 PASS: artifact 18225911966 inspected, batches 100/100,100/100,100/100,100/100,89/89, zero failed/unverified. R11 22 historical label candidates, curricular review pending. R12/R13 transport pilot PASS: run 52714334045 SUCCESS, artifact 18225795961 downloaded, RFC4301 4 topics, diagnostics=[], SHA256 5199a18b8f2eb9de6a98081ec4f7f45fcaf5e1dc8ad79da246b34ecb222d788e. Flat pilot only; semantic hierarchy and exam marks still require R14/R15 verification. Next R14 full export, no production.
