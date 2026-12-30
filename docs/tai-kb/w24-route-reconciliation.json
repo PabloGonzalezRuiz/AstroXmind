@@ -1,0 +1,4453 @@
+{
+  "scope": "Historical evidence keys matched to current route; not exact option semantic certification; unmatched may have newer destinations",
+  "batches": [
+    {
+      "batch": 1,
+      "options": 60,
+      "matched": 12,
+      "pending": 48
+    },
+    {
+      "batch": 2,
+      "options": 60,
+      "matched": 31,
+      "pending": 29
+    },
+    {
+      "batch": 3,
+      "options": 60,
+      "matched": 11,
+      "pending": 49
+    },
+    {
+      "batch": 4,
+      "options": 60,
+      "matched": 12,
+      "pending": 48
+    },
+    {
+      "batch": 5,
+      "options": 60,
+      "matched": 35,
+      "pending": 25
+    },
+    {
+      "batch": 6,
+      "options": 60,
+      "matched": 17,
+      "pending": 43
+    },
+    {
+      "batch": 7,
+      "options": 60,
+      "matched": 8,
+      "pending": 52
+    },
+    {
+      "batch": 8,
+      "options": 60,
+      "matched": 23,
+      "pending": 37
+    },
+    {
+      "batch": 9,
+      "options": 60,
+      "matched": 22,
+      "pending": 38
+    }
+  ],
+  "rows": [
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:1",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:2",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "existing-wiki-outside-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:3",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo068"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo068"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo068"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo068"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:4",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:5",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:6",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:7",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:8",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:9",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:10",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:11",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:12",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:13",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:14",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:15",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:16",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:17",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CCN.Soluciones#ref-kb-ccn-elena"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CCN.Soluciones#ref-kb-ccn-elena"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CCN.Soluciones#ref-kb-ccn-elena"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CCN.Soluciones#ref-kb-ccn-elena"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:18",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:19",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloI.CapituloIV.Articulo054"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloI.CapituloIV.Articulo054"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloI.CapituloIV.Articulo054"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloI.CapituloIV.Articulo054"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:20",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:21",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:22",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:23",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:24",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Computer.Architecture#ref-kb-cpu-alu"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Computer.Architecture#ref-kb-system-bus"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:25",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Computer.Architecture#ref-kb-cisc-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:26",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Raid#ref-kb-raid-levels-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:27",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.SATAIO#ref-kb-sata"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:28",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:29",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-dijkstra"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:30",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PDFA.Standards#ref-kb-pdf-standards"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:31",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "explicitly-excluded",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "explicitly-excluded",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "explicitly-excluded",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "explicitly-excluded",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:32",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:33",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:34",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-object-db-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-object-identity-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:35",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:36",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:37",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:38",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:39",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:40",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-arrays"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:41",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:42",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-db-anomalies-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:43",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:44",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:45",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:46",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.OMG.UML#ref-kb-uml-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:47",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:48",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:49",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:50",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:51",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:52",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:53",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:54",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:55",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:56",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:57",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:58",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:59",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:60",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:61",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-os-kernel"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-os-kernel"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-os-kernel"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-os-kernel"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:62",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-unix-init"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:63",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-virtualization"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-virtualization"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-virtualization"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-virtualization"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:64",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-differential"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:65",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:66",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-imap-pop"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-protocols"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-imap-pop"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:67",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC959#ref-kb-ftp-transfer"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "explicitly-excluded",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:68",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC3411#ref-kb-snmp-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC3411#ref-kb-snmp-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC3411#ref-kb-snmp-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC3411#ref-kb-snmp-examen"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:69",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.FIPS186#ref-kb-ecdsa"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:70",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ETSI.PAdES#ref-kb-signature-pades-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:71",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ITU.X200#ref-kb-osi-layers-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Cisco.Switching#ref-kb-network-switching-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:72",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEC.POF#ref-kb-plastic-fiber"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEC.POF#ref-kb-plastic-fiber"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEC.POF#ref-kb-plastic-fiber"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEC.POF#ref-kb-plastic-fiber"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:73",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4291#ref-kb-ipv6-multicast"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:74",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1122#ref-kb-tcpip-layers-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ITU.X200#ref-kb-osi-layers-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ITU.X200#ref-kb-osi-layers-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:75",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ITU#ref-kb-itu"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:76",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC5280#ref-kb-tls-certificate-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC5280#ref-kb-tls-certificate-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC5280#ref-kb-tls-certificate-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC5280#ref-kb-tls-certificate-examen"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:77",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8952#ref-kb-captive-portal"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:78",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4301#ref-kb-vpn-protocols"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:79",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-csma-cd"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-csma-cd"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-csma-cd"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-csma-cd"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:0:80",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [
+            "Fuentes.Cisco.Switching#ref-kb-network-switching-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [
+            "Fuentes.RFC1122#ref-kb-network-gateway-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:1",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:2",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:3",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:4",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:primera parte:1:5",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:1",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:2",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:3",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:4",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:5",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:6",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:7",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.OMG.UML#ref-kb-uml-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.OMG.UML#ref-kb-uml-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.OMG.UML#ref-kb-uml-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.OMG.UML#ref-kb-uml-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:8",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:9",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:10",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:11",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:12",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:13",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:14",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:15",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [
+            "Fuentes.RFC8446#ref-kb-tls13-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:16",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE80211#ref-kb-ieee-80211-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:17",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:18",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.W3C.WCAG#ref-kb-wcag-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:19",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:0:20",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:1",
+      "official": null,
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:2",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:3",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:4",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto i:1:5",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:1",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.Ipconfig#ref-kb-windows-dns-flush"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:2",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:3",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Raid#ref-kb-thin-provisioning"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Raid#ref-kb-thin-provisioning"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Raid#ref-kb-thin-provisioning"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:4",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Checkmk#ref-kb-checkmk"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:5",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-cidr"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-cidr"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-cidr"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-cidr"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:6",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC826#ref-kb-arp-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:7",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-capacidad"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:8",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Checkmk#ref-kb-checkmk"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Squid.Config#ref-kb-squid"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:9",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:10",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:11",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.FIPS186#ref-kb-ecdsa"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:12",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE80211#ref-kb-ieee-80211-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:13",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4251#ref-kb-ssh-scp-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4251#ref-kb-ssh-scp-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC959#ref-kb-ftp-transfer"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4251#ref-kb-ssh-scp-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:14",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.IISReset#ref-kb-iisreset"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:15",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-tcpdump"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-tcpdump"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:16",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Apache.VirtualHost#ref-kb-apache-virtualhost"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:17",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:18",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:19",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.CSRC.Glossary#ref-kb-waf"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:0:20",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.Route#ref-kb-windows-route"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:1",
+      "official": "c",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:2",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:3",
+      "official": "d",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-poe-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8023#ref-kb-poe-contraste"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:4",
+      "official": "a",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": [],
+          "status": "requires-current-option-reconciliation"
+        }
+      ]
+    },
+    {
+      "id": "Libre-2023-2023Libre1:supuesto ii:1:5",
+      "official": "b",
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ],
+          "status": "route-reference-confirmed"
+        }
+      ]
+    }
+  ]
+}
