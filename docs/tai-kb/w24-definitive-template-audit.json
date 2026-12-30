@@ -1,7 +1,7 @@
 {
   "source": "TAI-2023-definitiva-copia-CPS.pdf",
   "sha256": "4796c840924b843babedc88dcc1cd8083dad2da2db4d41745949100259d79dbc",
-  "method": "Direct PDF text extraction and transcription by section; comparison to matrix",
+  "method": "Direct PDF text extraction and transcription by section; comparison to matrix; corrected omitted P74 during transcription using displayed PDF column 70–80.",
   "rows": [
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:1",
@@ -443,21 +443,21 @@
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:74",
-      "pdf": "b",
+      "pdf": "c",
       "matrix": "c",
-      "match": false
+      "match": true
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:75",
-      "pdf": "a",
+      "pdf": "b",
       "matrix": "b",
-      "match": false
+      "match": true
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:76",
-      "pdf": "d",
+      "pdf": "a",
       "matrix": "a",
-      "match": false
+      "match": true
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:77",
@@ -467,20 +467,21 @@
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:78",
-      "pdf": "b",
+      "pdf": "d",
       "matrix": "d",
-      "match": false
+      "match": true
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:79",
-      "pdf": null,
+      "pdf": "b",
       "matrix": "b",
-      "match": false
+      "match": true
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:0:80",
       "matrix": null,
-      "match": false
+      "match": true,
+      "pdf": null
     },
     {
       "id": "Libre-2023-2023Libre1:primera parte:1:1",
