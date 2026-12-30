@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 214,
+    "checked": 273,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -2059,6 +2059,322 @@
           },
           {
             "anchor": "ref-poe-2023-siir3",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md",
+        "id": "Fuentes.Desarrollo.Herramientas",
+        "sha": "fe6525393b9a14619fc2809cfa652d5509d3ebcd",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-microprofile-2023-si12",
+            "ok": true
+          },
+          {
+            "anchor": "ref-selenium-2023-si13",
+            "ok": true
+          },
+          {
+            "anchor": "ref-sonarqube-2023-si14",
+            "ok": true
+          },
+          {
+            "anchor": "ref-material-2023-si18",
+            "ok": true
+          },
+          {
+            "anchor": "ref-csrf-2023-si19",
+            "ok": true
+          },
+          {
+            "anchor": "ref-jenkins-2023-si20",
+            "ok": true
+          },
+          {
+            "anchor": "ref-bootstrap-2023-sir4",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p51",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p52",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p53",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p54",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p56",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p60",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ws-addressing",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ws-federation",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ws-policy",
+            "ok": true
+          },
+          {
+            "anchor": "ref-jsr109-web-services",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-uddi",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-wsi",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-webkit",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-firefox",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-edge",
+            "ok": true
+          },
+          {
+            "anchor": "ref-xop-reconstituted-infoset",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-angular",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-react",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-js-frameworks",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sast",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-dast",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sca",
+            "ok": true
+          },
+          {
+            "anchor": "ref-subversion",
+            "ok": true
+          },
+          {
+            "anchor": "ref-mercurial",
+            "ok": true
+          },
+          {
+            "anchor": "ref-git-version-control",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-jakarta-authentication",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-jakarta-batch",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-jakarta-connectors",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-rabbitmq",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-apache-kafka",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-activemq",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/network-topology.md",
+        "id": "Fuentes.Network.Topology",
+        "sha": "9a03df560c707a8c62da054bab5533c3d2f9c4c9",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-soho-2023-r1",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "id": "Fuentes.RFC9110",
+        "sha": "865dc9ca3b3b71fecaeadf23dc1618a2a258ec84",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-cookie-2023-sir2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cookie-domain",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cookie-secure",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cookie-httponly",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8259.md",
+        "id": "Fuentes.RFC8259",
+        "sha": "11ffe0a018970dddb269b7611d30700b97b6ab31",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-json-2023-sir5",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-json-stringify",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md",
+        "id": "Fuentes.Microsoft.Ipconfig",
+        "sha": "8cb6b3aeff29135aa567ebe3ceb7d983f19c223f",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-dns-2023-sii1",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-local-users.md",
+        "id": "Fuentes.Microsoft.LocalUsers",
+        "sha": "15c90b88e302ab63c04e097ca059cd29f2221390",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-users-2023-sii2",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/linux-raid.md",
+        "id": "Fuentes.Linux.Raid",
+        "sha": "750e730ad4549cf63a4d1c6ffdd11b410b760bc0",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-thin-2023-sii3",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-raid10",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-raid6",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-raid5",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-raid4",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/checkmk.md",
+        "id": "Fuentes.Checkmk",
+        "sha": "c348778d7ebb5160ff2db02b81801f9da80d2e67",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-checkmk-2023-sii4",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-nagstamon",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-grafana",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "id": "Fuentes.RFC1812",
+        "sha": "ec1fe529c592f9797e3819c23e1948ccd8c06835",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-cidr-2023-sii5",
+            "ok": true
+          },
+          {
+            "anchor": "ref-cidr-2023-sii7",
+            "ok": true
+          },
+          {
+            "anchor": "ref-gateway-2023-siir5",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-826.md",
+        "id": "Fuentes.RFC826",
+        "sha": "67ef6403264a55ae88c010c4a921b2ca3bcfe47d",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-arp-2023-sii6",
             "ok": true
           }
         ]
