@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 116,
+    "checked": 132,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -1427,6 +1427,150 @@
           },
           {
             "anchor": "ref-k8s-api-version",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-50-1997.mdx",
+        "id": "Fuentes.BOE.L50de1997",
+        "sha": "c417b5937209fa316d4e1b4311dcecd94f664113",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-gobierno-art18",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-19-2013.mdx",
+        "id": "Fuentes.BOE.L19de2013",
+        "sha": "d10f23f82aeac5b7612a7afafebb225990bc2551",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-transparencia-art24",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-53-1984.mdx",
+        "id": "Fuentes.BOE.L53de1984",
+        "sha": "0171efe5d00d648f28c9f62490503b8235bc7e76",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ley53-1984-art18",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-39-2006.mdx",
+        "id": "Fuentes.BOE.L39de2006",
+        "sha": "1df6afe95e394b8b2b4facbed46189e94c8aad09",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ley39-2006-art30",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/lo-3-2007.mdx",
+        "id": "Fuentes.BOE.LO3de2007",
+        "sha": "edaa5ca113535b945c73b90288c25d1be80bfce7",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-lo3-2007-art49",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/rd-255-2025.mdx",
+        "id": "Fuentes.BOE.RD255de2025",
+        "sha": "42eb378a34bb4bdcc0ca3601c51cc921d78f02f9",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dni-validez",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/ley-6-2020.mdx",
+        "id": "Fuentes.BOE.L6de2020",
+        "sha": "c76faa688e001920c1feda1a75d9d5268f0e877c",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ley6-2020-art4",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/lo-3-2018.mdx",
+        "id": "Fuentes.BOE.LO3de2018",
+        "sha": "77391b00fd4123369554e7804a84d478aabb9ce2",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-derechos-digitales",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-lo3-2018-art34",
+            "ok": true
+          },
+          {
+            "anchor": "ref-lo3-2018-art96",
+            "ok": true
+          },
+          {
+            "anchor": "ref-lo3-2018-art94",
+            "ok": true
+          },
+          {
+            "anchor": "ref-lo3-2018-art88",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/computer-architecture.md",
+        "id": "Fuentes.Computer.Architecture",
+        "sha": "52f561e2df84121f219e8c54ce22d02d3afaa0ab",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-memory",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-multiplexer",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-risc",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/sata-io.md",
+        "id": "Fuentes.SATAIO",
+        "sha": "53e6aaf376a95d5ced89dff904d3d106fc8e55b6",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-pata",
             "ok": true
           }
         ]
