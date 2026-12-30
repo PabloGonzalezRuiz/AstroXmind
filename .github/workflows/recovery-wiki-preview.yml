@@ -1,0 +1,85 @@
+name: Strategic wiki isolated preview
+on:
+  push:
+    branches: [lab/recovery-ci-01]
+    paths:
+      - '.github/workflows/recovery-wiki-preview.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cdcaf20ce59bf98707c5ee4df0d215e0616969e5
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run navigation:check
+      - run: npm run test:navigation
+      - run: npm run semantic:check
+      - run: npm run prepare:tt05
+      - name: Locate original export entry point
+        run: git grep -n createSemanticArchive || true
+      - name: Resolve all strategic references using existing navigation
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const index=loadNavigation(process.cwd());
+          const route=readFileSync('src/content/docs/tai/aprobado-estrategico.md','utf8');
+          const refs=[...route.matchAll(/\[([^\]]+)\]\(doc:([^#)]+)(?:#([^)]*))?\)/g)].map((m,i)=>({ordinal:i+1,label:m[1],id:m[2],anchor:m[3]||null,path:index.nodes[m[2]]?.sourcePath||null}));
+          const missing=refs.filter(r=>!r.path);
+          writeFileSync('recovery-targets.json',JSON.stringify({count:refs.length,missing,refs},null,2));
+          console.log(JSON.stringify({count:refs.length,missing}));
+          if(refs.length!==490||missing.length)process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-targets
+          path: recovery-targets.json
+      - name: Build and verify rendered anchors
+        env:
+          NODE_OPTIONS: --max-old-space-size=2240
+        run: npm run build
+      - name: Audit strategic anchor batches
+        if: always()
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+          import {join} from 'node:path';
+          const index=loadNavigation(process.cwd());
+          const {refs}=JSON.parse(readFileSync('recovery-targets.json','utf8'));
+          const rows=refs.filter(r=>r.id!=='TAI.Convocatorias').map((r,i)=>{
+            const source=readFileSync(r.path,'utf8');
+            const explicit=[...source.matchAll(/\bid=["']([^"']+)["']/g)];
+            const matches=explicit.filter(m=>m[1]===r.anchor);
+            const url=index.nodes[r.id].url;
+            const htmlPath=join('dist',url.replace(/^\/AstroXmind\//,'').replace(/^\//,''),'index.html');
+            const html=existsSync(htmlPath)?readFileSync(htmlPath,'utf8'):null;
+            const rendered=html===null?null:!r.anchor||[...html.matchAll(/\bid=["']([^"']+)["']/g)].filter(m=>m[1]===r.anchor).length===1;
+            return {...r,studyOrdinal:i+1,explicitCount:matches.length,rendered,htmlPath,historicalCandidate:/históric|obsolet|legado|deprecated/i.test(r.label)};
+          });
+          const batches=[0,100,200,300,400].map(start=>{const batch=rows.slice(start,start+100);return {start:start+1,end:start+batch.length,pass:batch.filter(r=>r.rendered===true).length,fail:batch.filter(r=>r.rendered===false).length,unverified:batch.filter(r=>r.rendered===null).length}});
+          const historical=rows.filter(r=>r.historicalCandidate);
+          writeFileSync('recovery-anchors.json',JSON.stringify({batches,historical,rows},null,2));
+          console.log(JSON.stringify({batches,historical:historical.map(r=>r.label)}));
+          if(rows.some(r=>r.rendered!==true))process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-anchors
+          path: recovery-anchors.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strategic-wiki-preview
+          path: dist/
+          if-no-files-found: error
