@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 284,
+    "checked": 294,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -2502,6 +2502,102 @@
             "ok": true
           }
         ]
+      },
+      {
+        "path": "src/content/docs/fuentes/legislacion/rd-1112-2018.mdx",
+        "id": "Fuentes.BOE.RD1112de2018",
+        "sha": "16f2902eff23f71ee83a1fc028a75a170d16b7b5",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-rd1112-2018",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/cisa-ransomware.md",
+        "id": "Fuentes.CISA.Ransomware",
+        "sha": "b2800f4d96b0305e8a12769052af9d14f810e848",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ransomware",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md",
+        "id": "Fuentes.Microsoft.ADDS",
+        "sha": "f863e9f2e358cbf1e037486f04f01c0dcf8fae54",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-gpresult-2023-siir1",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/pdf-association-standards.md",
+        "id": "Fuentes.PDFA.Standards",
+        "sha": "2e6a98dd9a8b73bf4a4aa9c73c2865e0aa175695",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-pdf-ua",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pdf-a",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pdf-e",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-pdf-x",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1034.md",
+        "id": "Fuentes.RFC1034",
+        "sha": "d5109c84924f41344e1a721cf3683cfda38b9ed6",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-dns",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1112.md",
+        "id": "Fuentes.RFC1112",
+        "sha": "0311f3fe73b9d6613eb9400736d2b7f058d5b2aa",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ipv4-multicast",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4193.md",
+        "id": "Fuentes.RFC4193",
+        "sha": "1c96100e5f1a306910d6bcfa6af263e065e4b793",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-ipv6-ula",
+            "ok": true
+          }
+        ]
       }
     ],
     "scopeUnique": 294,
@@ -2510,6 +2606,33 @@
       "inventory": 505,
       "difference": 18,
       "status": "pending reconciliation"
+    },
+    "reconciliation": {
+      "inventory": 505,
+      "narrowUnique": 487,
+      "fullUnique": 487,
+      "omitted": [],
+      "absent": [
+        "Constitucion1978.TituloI.CapituloIV.Articulo054",
+        "Constitucion1978.TituloIII.CapituloI.Articulo078",
+        "Constitucion1978.TituloIX.Articulo159",
+        "Constitucion1978.TituloIII.CapituloI.Articulo066",
+        "Constitucion1978.TituloIII.CapituloI.Articulo068",
+        "Constitucion1978.TituloIII.CapituloI.Articulo071",
+        "Constitucion1978.TituloIII.CapituloI.Articulo077",
+        "Constitucion1978.TituloII.Articulo064",
+        "Constitucion1978.TituloI.CapituloV.Articulo055",
+        "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+        "Constitucion1978.TituloII.Articulo062",
+        "Constitucion1978.TituloV.Articulo113",
+        "Constitucion1978.TituloII.Articulo057",
+        "Constitucion1978.TituloPreliminar.Articulo009",
+        "Constitucion1978.TituloIV.Articulo099",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019"
+      ],
+      "inventoryBlob": "1b867e221b477ed1ad7cf155752d50d6685db403"
     }
   }
 }
