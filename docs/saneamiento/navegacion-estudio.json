@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 176,
+    "checked": 214,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -1827,6 +1827,238 @@
         "checks": [
           {
             "anchor": "ref-kb-scsi",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/linux-kernel.md",
+        "id": "Fuentes.Linux.Kernel",
+        "sha": "9f79c5e418ef2af2c33e2f3c4b5f93f35570a1dd",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kernel-2023-p61",
+            "ok": true
+          },
+          {
+            "anchor": "ref-unix-2023-p62",
+            "ok": true
+          },
+          {
+            "anchor": "ref-virtualization-2023-p63",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kernel-system-calls",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-unix-gid",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-unix-uid",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-unix-root",
+            "ok": true
+          },
+          {
+            "anchor": "ref-virtualization-deployment",
+            "ok": true
+          },
+          {
+            "anchor": "ref-virtualization-consolidation",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/cisa-backup.md",
+        "id": "Fuentes.CISA.Backup",
+        "sha": "6635dd99f75553271e38237de74f9bb5488a9ef1",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-backup-2023-p64",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-backup-mirror",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-backup-incremental",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-backup-full",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/nist-fips186.md",
+        "id": "Fuentes.NIST.FIPS186",
+        "sha": "3a9977d8a357046459053851b78643ca41c9e41c",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-ecdsa-2023-p69",
+            "ok": true
+          },
+          {
+            "anchor": "ref-network-cabling-contrast",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-dsa",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/etsi-pades.md",
+        "id": "Fuentes.ETSI.PAdES",
+        "sha": "da959c7a4f358937a743d2a05b168ad8b144f14c",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-signature-2023-p70",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-signature-cosign",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-signature-xades",
+            "ok": true
+          },
+          {
+            "anchor": "ref-xades-placement",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/iec-pof.md",
+        "id": "Fuentes.IEC.POF",
+        "sha": "3e6906b633f072b73e0a615af26c61eecbcf43d9",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-pof-2023-p72",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pof-material",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pof-loss-bandwidth",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pof-bending",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4291.md",
+        "id": "Fuentes.RFC4291",
+        "sha": "00ea4855ccd6974d9855ea705115713919023456",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-ipv6-2023-p73",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ipv6-loopback",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/itu.md",
+        "id": "Fuentes.ITU",
+        "sha": "2924dfa41240f1a21759b7ea53ee89dc0a12571d",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-itu-2023-p75",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-icann",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ieee",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-tia",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cdma",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-5280.md",
+        "id": "Fuentes.RFC5280",
+        "sha": "d590cd71eac613868025369e6da4a1b5a008bcac",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-tls-2023-p76",
+            "ok": true
+          },
+          {
+            "anchor": "ref-tls-private-key",
+            "ok": true
+          },
+          {
+            "anchor": "ref-tls-client-certificate",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8952.md",
+        "id": "Fuentes.RFC8952",
+        "sha": "ecc4b5b0a3e5aa883ef585124943e29590387698",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-captive-2023-p77",
+            "ok": true
+          },
+          {
+            "anchor": "ref-staging-contrast",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ieee-8023.md",
+        "id": "Fuentes.IEEE8023",
+        "sha": "edc6966d034cc752a40f83de545d94ab6346ae5f",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-csma-2023-p79",
+            "ok": true
+          },
+          {
+            "anchor": "ref-poe-2023-siir3",
             "ok": true
           }
         ]
