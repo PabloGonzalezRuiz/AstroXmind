@@ -804,7 +804,7 @@
     "renderedNavigation": "pending"
   },
   "L10": {
-    "checked": 61,
+    "checked": 116,
     "withoutExplicitReturnInDocument": 0,
     "results": [
       {
@@ -1130,8 +1130,314 @@
             "ok": true
           }
         ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ieee-80211.md",
+        "id": "Fuentes.IEEE80211",
+        "sha": "61d63a125abae1b4bd7674145f6a9934a244456e",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-wps-2023-r5",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-wpa2",
+            "ok": true
+          },
+          {
+            "anchor": "ref-wifi-2023-sii12",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-wps",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8446.md",
+        "id": "Fuentes.RFC8446",
+        "sha": "9883d14bb5049e7df3af142b7b5f1888f9b1b270",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-tls-https-2023-si15",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-ssl",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/mail-protocols.md",
+        "id": "Fuentes.Mail.Protocols",
+        "sha": "7261a8e9d38e29d8847b6fb0c07dbd6ce0b0097a",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-starttls",
+            "ok": true
+          },
+          {
+            "anchor": "ref-mail-2023-p66",
+            "ok": true
+          },
+          {
+            "anchor": "ref-mail-2023-sii10",
+            "ok": true
+          },
+          {
+            "anchor": "ref-mail-imap",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-mail-smtp",
+            "ok": true
+          },
+          {
+            "anchor": "ref-mail-pop3",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/programming-languages.md",
+        "id": "Fuentes.Programming.Languages",
+        "sha": "d69fe07eb7b75c271c197befcffdc3459b4c40dc",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-js-operators",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-interpreter",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-compiler",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-transpiler",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cross-compiler",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-language-generations",
+            "ok": true
+          },
+          {
+            "anchor": "ref-backend-2023-r4",
+            "ok": true
+          },
+          {
+            "anchor": "ref-css-2023-si17",
+            "ok": true
+          },
+          {
+            "anchor": "ref-php-2023-sir3",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sass",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-xml",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-fortran",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-cobol",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-sgml",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-xsl",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-numpy",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-python-tensorflow",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "id": "Fuentes.PostgreSQL.SQL",
+        "sha": "b5ae2675255c49e55bbf87c31172a35ef1bd98f4",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-sql-acid",
+            "ok": true
+          },
+          {
+            "anchor": "ref-sql-2023-si4",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-tsql",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/carta-derechos-digitales.md",
+        "id": "Fuentes.CartaDerechosDigitales",
+        "sha": "73762539933cca30451482e7e80811b70fefbce7",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-carta-igualdad-digital",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/ccn-soluciones.md",
+        "id": "Fuentes.CCN.Soluciones",
+        "sha": "8e8d57042c03e70ea9283aecfc57be639599aad5",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-ccn-clara",
+            "ok": true
+          },
+          {
+            "anchor": "ref-ccn-gloria",
+            "ok": true
+          },
+          {
+            "anchor": "ref-ccn-monica",
+            "ok": true
+          },
+          {
+            "anchor": "ref-ada-2023-sii18",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx",
+        "id": "Fuentes.PAE.CTT.ServiciosComunes",
+        "sha": "fb813b7b204e56673559165f75e22a268d379850",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-pae-nedaes",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pae-servinomina",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pae-evisor",
+            "ok": true
+          },
+          {
+            "anchor": "ref-pae-almacen",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+        "id": "Fuentes.W3C.WCAG",
+        "sha": "a3cf62866c471ebc36949bf20c319a4d06de3bce",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-wcag",
+            "ok": true
+          },
+          {
+            "anchor": "ref-rd1112-2023-si10",
+            "ok": true
+          },
+          {
+            "anchor": "ref-theory-2023-p57",
+            "ok": true
+          },
+          {
+            "anchor": "ref-wcag-perceivable",
+            "ok": true
+          },
+          {
+            "anchor": "ref-wcag-understandable",
+            "ok": true
+          },
+          {
+            "anchor": "ref-wcag-robust",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-wai-aria",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-inclusive-design",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "path": "src/content/docs/fuentes/tecnologia/kubernetes-architecture.md",
+        "id": "Fuentes.Kubernetes.Architecture",
+        "sha": "72adedb24b396faa499c4f9df23df77e98d26640",
+        "return": true,
+        "checks": [
+          {
+            "anchor": "ref-kb-k8s-job",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-k8s-deployment",
+            "ok": true
+          },
+          {
+            "anchor": "ref-kb-kubernetes-manifest-identity",
+            "ok": true
+          },
+          {
+            "anchor": "ref-k8s-kind",
+            "ok": true
+          },
+          {
+            "anchor": "ref-k8s-spec",
+            "ok": true
+          },
+          {
+            "anchor": "ref-k8s-api-version",
+            "ok": true
+          }
+        ]
       }
     ],
-    "scopeUnique": 294
+    "scopeUnique": 294,
+    "inventoryDiscrepancy": {
+      "extracted": 487,
+      "inventory": 505,
+      "difference": 18,
+      "status": "pending reconciliation"
+    }
   }
 }
