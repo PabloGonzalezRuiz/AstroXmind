@@ -2632,7 +2632,30 @@
         "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020",
         "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019"
       ],
-      "inventoryBlob": "1b867e221b477ed1ad7cf155752d50d6685db403"
+      "inventoryBlob": "1b867e221b477ed1ad7cf155752d50d6685db403",
+      "documentOnlyPresent": [
+        "Constitucion1978.TituloI.CapituloIV.Articulo054",
+        "Constitucion1978.TituloIII.CapituloI.Articulo078",
+        "Constitucion1978.TituloIX.Articulo159",
+        "Constitucion1978.TituloIII.CapituloI.Articulo066",
+        "Constitucion1978.TituloIII.CapituloI.Articulo068",
+        "Constitucion1978.TituloIII.CapituloI.Articulo071",
+        "Constitucion1978.TituloIII.CapituloI.Articulo077",
+        "Constitucion1978.TituloII.Articulo064",
+        "Constitucion1978.TituloI.CapituloV.Articulo055",
+        "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+        "Constitucion1978.TituloII.Articulo062",
+        "Constitucion1978.TituloV.Articulo113",
+        "Constitucion1978.TituloII.Articulo057",
+        "Constitucion1978.TituloPreliminar.Articulo009",
+        "Constitucion1978.TituloIV.Articulo099",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020",
+        "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019"
+      ],
+      "documentOnlyMissing": [],
+      "indexUniqueAll": 506,
+      "status": "18 document-only references identified; target identity verification pending"
     }
   }
 }
