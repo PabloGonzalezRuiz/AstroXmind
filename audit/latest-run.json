@@ -1,8 +1,8 @@
 {
   "workflow": "AST-003.5 · Dependency and license audit",
-  "run_id": 50886167101,
+  "run_id": 52921188378,
   "run_attempt": 1,
-  "run_url": "https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/50886167101",
-  "head_sha": "7a54e47ef549e2bbd3558092e6213cc0c167c420",
+  "run_url": "https://github.com/PabloGonzalezRuiz/AstroXmind/actions/runs/52921188378",
+  "head_sha": "f975dc5955855c832e66a4b36a18ac1a605eeb2f",
   "conclusion": "success"
 }
