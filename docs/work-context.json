@@ -1,7 +1,7 @@
 {
   "general":["docs/ROADMAP.md","docs/met-01-ingenieria-experimental.md"],
   "documentación":["docs/performance.md","docs/stability/close-00.md"],
-  "wiki":["docs/24-navigation-runtime.md","docs/14-navigation-contract.md","docs/20-navigation-ordering.md"],
+  "wiki":["docs/24-navigation-runtime.md","docs/14-navigation-contract.md","docs/20-navigation-ordering.md","docs/document-import-01.md","docs/navigation-content-exchange.md","docs/stability/branches-2026-12-22.md"],
   "TreeTable":["docs/43-tree-table-consolidacion.md","docs/44-tree-table-roundtrip.md","docs/00-master-prompt.history-00.md#TT-WRAP"],
   "Eco":["docs/39-lectura-resaltada-piper.md","docs/47-eco-cache-audio.md","docs/09-continuation.history-00.md#TT-06.5"],
   "XMind":["docs/xmind-writer-equivalence.md","experiments/phase1/reserve/work-01i.md","docs/xmind-copy-identity-contract.md","docs/00-master-prompt.history-00.md#XM-BASELINE-01"],

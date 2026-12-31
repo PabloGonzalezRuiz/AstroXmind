@@ -1,8 +1,8 @@
 # AstroXmind
 
-[Hoja de ruta](docs/ROADMAP.md) · [Continuidad](docs/09-continuation.md) · [Laboratorio de fase 1](experiments/phase1/README.md) · [Desarrollo local](#desarrollo-local)
+[Estado, pruebas y continuidad](docs/saneamiento/README.md) · [Laboratorio de fase 1](experiments/phase1/README.md) · [Desarrollo local](#desarrollo-local)
 
-Los cortes fechados recogen decisiones y pruebas de su momento. Las prioridades y tareas abiertas se mantienen en la hoja de ruta.
+Los cortes fechados recogen decisiones y pruebas de su momento. El índice de saneamiento sustituye las prioridades y tareas de los cortes anteriores.
 
 ## Corte histórico TT-05 · 06-12-2026
 

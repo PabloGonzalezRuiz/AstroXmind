@@ -1,4 +1,4 @@
-> Registro histórico. Consultar la [hoja de ruta](ROADMAP.md) para prioridades y la [continuidad](09-continuation.md) para reanudar.
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
 
 # Registro de tareas
 

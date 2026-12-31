@@ -1,0 +1,98 @@
+{
+  "status": "partial-source-contrast",
+  "questions": [
+    {
+      "n": 56,
+      "official": "b",
+      "source": "https://devguide.owasp.org/en/02-foundations/02-secure-development/",
+      "options": {
+        "a": "SAST static analysis without execution",
+        "b": "Incorrect expansion; secure software development lifecycle is real; no universal nonexistence claim",
+        "c": "DAST running application",
+        "d": "SCA third party dependencies"
+      },
+      "keys": [
+        "kb-sast",
+        "kb-ssdlc",
+        "kb-dast",
+        "kb-sca"
+      ]
+    },
+    {
+      "n": 57,
+      "official": "d",
+      "source": "https://www.w3.org/WAI/standards-guidelines/wcag/glance/",
+      "options": {
+        "a": "Perceivable: perceiving information",
+        "b": "Understandable: readable and predictable",
+        "c": "Robust: compatibility with user tools",
+        "d": "Operable: usable interface and navigation"
+      },
+      "existing": "Fuentes.W3C.WCAG#ref-kb-wcag-contraste",
+      "path": "src/content/docs/fuentes/tecnologia/w3c-wcag.md",
+      "gap": "Separate exact anchors and explanations needed"
+    },
+    {
+      "n": 58,
+      "official": "d",
+      "source": "https://administracionelectronica.gob.es/documentacion/metodologias-guias/pae-metrica-v3",
+      "options": {
+        "a": "System testing",
+        "b": "Deployment testing",
+        "c": "Regression testing",
+        "d": "Integration testing"
+      },
+      "status": "exact primary passage pending"
+    },
+    {
+      "n": 59,
+      "official": "d",
+      "source": "https://administracionelectronica.gob.es/documentacion/metodologias-guias/pae-metrica-v3",
+      "options": {
+        "a": "Expert users",
+        "b": "IS consultant",
+        "c": "Training team",
+        "d": "Project team"
+      },
+      "status": "exact participant table pending"
+    },
+    {
+      "n": 60,
+      "official": "a",
+      "source": "https://projects.apache.org/project.html?jmeter=",
+      "options": {
+        "a": "JMeter load and functional testing",
+        "b": "Subversion version control",
+        "c": "Mercurial version control",
+        "d": "Git version control"
+      },
+      "existing": "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools",
+      "status": "JMeter confirmed; B-D independent primary sources pending"
+    }
+  ],
+  "nextLot": {
+    "questions": [
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "official": [
+      "c",
+      "d",
+      "b",
+      "b",
+      "d"
+    ],
+    "existing": [
+      "Fuentes.Linux.Kernel#ref-kb-os-kernel",
+      "Fuentes.Linux.Kernel#ref-kb-unix-init",
+      "Fuentes.Linux.Kernel#ref-kb-virtualization",
+      "Fuentes.CISA.Backup#ref-kb-backup-differential",
+      "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste"
+    ],
+    "status": "retrieved from candidate exam page"
+  },
+  "validation": "No original template independent verification, no build, no navigation modifications"
+}

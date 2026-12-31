@@ -1,3 +1,5 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
+
 # Incidencias y riesgos vigentes
 
 ## Corte operativo Work · 2026-12-07

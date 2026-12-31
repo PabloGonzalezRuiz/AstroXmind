@@ -1,0 +1,119 @@
+# year|position|official|A|B|C|D|note|review
+2026|p3|b|-edad alternativa|lo3-2018-art7|-edad alternativa|-edad alternativa|Consentimiento de menores: umbral de 14 años según art. 7; revisar excepciones y vigencia.|normativa
+2026|p4|b|ens-registro-actividad|ens-analisis-impacto|ens-requisitos-acceso|ens-bloqueo-puesto|ENS: análisis de impacto vinculado a disponibilidad; distinguir medidas de otras dimensiones.|normativa
+2026|p6|a|rd209-2003-art17|-restricción temporal alterada|registro-historico-calendario|registro-historico-calendario|Presentación telemática 24h todos los días según artículo histórico; no confundir presentación con cómputo.|norma histórica; no afirmar vigencia
+2026|p10|a|lo3-2007-art6-directa|lo3-2007-art6-indirecta|lo3-2007-art7-acoso-sexo|lo3-2007-art7-acoso-sexual|Definición de discriminación directa; las otras denominaciones no describen esa misma definición.|normativa
+2026|p16|d|linux-chown|linux-ln|linux-chgrp|linux-chmod|chmod cambia permisos; distinguir propietario, enlace y grupo.|
+2026|p19|d|programa-cabecera|programa-declaraciones|programa-asignaciones|programa-control|Las instrucciones iterativas pertenecen al control de flujo; terminología de bloques según examen.|
+2026|p20|b|arrays|array-slice|-elemento individual|-elemento individual|Slice: selección/subestructura de un array; copia o vista depende del lenguaje.|
+2026|p21|a|queue|stack|-extracción arbitraria|-inserción arbitraria|Cola: cabeza y cola, FIFO; LIFO caracteriza una pila.|
+2026|p22|b|sql-command-types|sql-command-types|-comando no acreditado|-comando no acreditado|GRANT concede permisos; ALTER TABLE cambia estructura, no asigna permisos.|
+2026|p25|b|oop-class-instance|oop-class-instance|oop-static-method|oop-namespace|Instancia: ejemplar concreto de clase con estado propio; no confundir clase, método estático o paquete.|
+2026|p26|c|dotnet-msbuild|dotnet-kestrel|dotnet-runtime|dotnet-nuget|CLR ejecuta código administrado, excepciones y GC; MSBuild compilación, Kestrel servidor, NuGet paquetes.|
+2026|p27|b|jakarta-mail|jakarta-rest|jakarta-ws-metadata|jakarta-pages|Jakarta RESTful Web Services para REST; las demás especificaciones tienen otro propósito.|
+2026|p30|b|-servidor de compilación no repositorio|git-repository|deployment-runtime|release-candidate|Repositorio Git: archivos e historial; no compilador, entorno de producción ni artefacto de release.|
+2026|p35|c|sql-transactions|sql-transactions|sql-transactions|sql-transactions|ACID: a atomicidad, b durabilidad, c aislamiento, d consistencia; reutiliza la unidad ACID.|
+2026|p36|a|relational-foreign-key|sql-unique|sql-primary-key|-restricción generalizada de clave referenciada|Integridad referencial exige coincidencia de FK no nula con clave referenciada; FK puede repetirse.|
+2026|p38|a|mail-dkim|mail-spf|mail-dmarc|dns-cname|DKIM firma mensajes; DNS publica clave pública/verificación, no firma por sí solo; SPF autorización, DMARC política/alineación.|precisión del enunciado
+2026|p39|c|ieee-802-mac|-sigla no sustentada|ieee-802-llc|ieee-802-mdi|LLC frente a MAC en enlace IEEE; contrastar alcance de funciones según estándar.|estándar
+2026|p42|d|signal-delay-distortion|signal-crosstalk|signal-thermal-noise|signal-attenuation|Atenuación es pérdida de energía; distintas de retardo, diafonía y ruido.|
+2026|p43|b|network-routing|network-switching|network-repeater|network-gateway|Switch separa colisiones y conserva difusión dentro de una VLAN; router separa dominios de difusión.|
+2026|p45|c|-flag INIT no TCP|tcp-handshake|tcp-handshake|-combinación no handshake|En establecimiento TCP el segundo segmento es SYN+ACK; primero SYN y tercero ACK.|
+2026|p47|d|network-routing|network-encryption|arp|dns-resolution|DNS traduce nombres a direcciones, ARP resuelve IP a MAC local; no routing ni cifrado de correo.|
+2026|p49|b|-cuentas genéricas no mínimo privilegio|ens-minimo-privilegio|-criterio ubicación insuficiente|-compartir credenciales|Mínimo privilegio: permisos estrictamente necesarios; no cuentas genéricas ni compartir credenciales.|normativa
+2026|s1-3|c|-sintaxis alterada|-sintaxis alterada|oracle-sequence|-sintaxis alterada|Oracle CREATE SEQUENCE con START WITH e INCREMENT BY; conservar soporte de versión.|
+2026|s1-4|a|jakarta-persistence|jakarta-persistence|-anotación no acreditada|-anotación no acreditada|@Entity declara entidad; @Table configura tabla, no sustituye @Entity.|
+2026|s1-5|a|junit-assert-equals|junit-assert-true|-llamada sin instancia|-referencia nula|assertEquals compara esperado y obtenido; assertTrue necesita booleano; conservar código PDF.|revisión visual código
+2026|s2-2|c|-capacidad de otro prefijo|-capacidad de otro prefijo|ipv4-capacidad|-capacidad de otro prefijo|/20 deja 12 bits de host: 4096 direcciones, 4094 hosts convencionales; texto siguiente en d es contexto extraído.|revisión extracción opción d
+2024|p2|a|rgpd-art32|-lista alterada|-lista alterada|-lista alterada|RGPD art.32: confidencialidad, integridad, disponibilidad y resiliencia; no sustituir por trazabilidad/autenticidad.|normativa
+2024|p3|a|eni-art6|-dimensión añadida|-dimensiones alteradas|-lista ajena|ENI art.6: organizativa, semántica y técnica.|normativa
+2024|p4|c|ods1|ods11|ods-17-list|ods13|Reconocer la lista oficial de ODS; c no es denominación de un objetivo, a/b/d sí.|lista oficial pendiente
+2024|p7|d|-principio alterado|-principio alterado|-principios alterados|transparencia-art11|Portal de Transparencia: accesibilidad, interoperabilidad y reutilización, art.11.|normativa
+2024|p8|a|ley4-2023-art45|-autoridad alternativa|-autoridad alternativa|-autoridad alternativa|Competencia para rectificación registral: encargado de oficina donde se presentó solicitud.|normativa
+2024|p9|b|discapacidad-art2-asociacion|discapacidad-art2-directa|discapacidad-art2-indirecta|discapacidad-art2-acoso|Distinguir discriminación por asociación, directa, indirecta y acoso por discapacidad.|normativa
+2024|p12|a|scanner-resolution|image-resolution-size|image-bit-depth|image-formats|Resolución de escáner en ppp/ppi; más píxeles no significa menor tamaño; profundidad no se restringe a grises.|
+2024|p13|b|queue|stack|-restricción falsa|-posición de operaciones falsa|Pila LIFO puede implementarse con array o estructura dinámica; push/pop en extremo.|
+2024|p15|c|swift-language|swift-language|swift-language|swift-language|Pregunta negativa: Swift no se restringe a iOS; revisar licencia y terminología tipos/variables.|versión/licencia
+2024|p17|c|-versión distractora|-versión histórica|dotnet-lts|-versión no acreditada|.NET 8 identificado como LTS más reciente en el examen 2024; no convertir en afirmación actual.|respuesta temporal
+2024|p18|b|-resultado contrario|js-operators|-error según comillas literales|-concatenación no corresponde|=== compara estrictamente tipos: número frente cadena devuelve false con comillas JavaScript válidas.|revisión comillas tipográficas PDF
+2024|p19|a|secure-sdlc|owasp|secure-sdlc|-sigla no acreditada|SAST análisis estático; DAST dinámico; OWASP organización/proyectos, no método SAST.|
+2024|p23|a|agile-principles|-frecuencia alterada|-medida progreso alterada|-atributo equipos alterado|Manifiesto Ágil acepta cambios tardíos; coordinación frecuente, software funcionando, equipos autoorganizados.|texto fuente pendiente
+2024|p25|a|ieee754-double|ieee754-single|packed-decimal|-precisión/representación ajena|Doble precisión IEEE754 binary64, no binary32 ni entero o decimal empaquetado.|
+2024|p28|d|sql-event-scheduler|sql-event-scheduler|sql-event-scheduler|sql-event-scheduler|Eventos programados CREATE EVENT / ON SCHEDULE; no se exige eliminación manual en todos los casos; motor MySQL y política de preservación.|dependiente de motor
+2024|p32|c|nielsen-heuristics|nielsen-heuristics|nielsen-heuristics|nielsen-heuristics|Nielsen: reconocimiento antes que recuerdo, no al revés; otros principios válidos.|
+2024|p34|d|routing-poison-reverse|routing-triggered-updates|routing-split-horizon|routing-hold-down|Mecanismos de prevención de bucles de vector distancia; la plantilla marca hold-down; distinguir temporizador de invalidación/flush.|definición técnica a comprobar
+2024|p35|a|telnet|mail-ports|ftp-transfer|ftp-transfer|Telnet 23; SMTP 25; FTP control 21 y datos activo 20.|
+2024|p36|c|signal-attenuation|signal-jitter|signal-crosstalk|signal-impedance-mismatch|Diafonía: acoplamiento entre pares vecinos; no atenuación, jitter o desajuste.|
+2024|p37|c|-comando concatenado no válido|dhcp|linux-ifconfig|tcpdump|ifconfig eth0 consulta interfaz; dhclient obtiene configuración DHCP; tcpdump captura tráfico.|comando histórico
+2024|p38|a|cpu-instruction-register|-registro no acreditado|cpu-program-counter|-registro no acreditado|Registro de instrucción contiene instrucción leída; PC dirección de siguiente instrucción según arquitectura.|
+2024|p39|c|mail-imap-pop|mail-imap-pop|sntp|mail-protocols|SNTP sincroniza tiempo; SMTP es envío, no acceso al buzón, por lo que la pregunta también puede discutirse.|ambigüedad SMTP
+2024|p40|c|distributed-scalability|ci-jenkins|microservices-benefits|high-availability|Microservicios permiten tecnología diversa, escalabilidad, CI/CD y aislamiento de fallos; no diseño único obligatorio.|
+2024|p41|a|signature-cades|signature-office|signature-xades|signature-pades|CAdES CMS/binario; comparar Office, XAdES XML y PAdES PDF; tamaño depende modalidad.|precisión formato
+2024|p42|a|cpd-pue|-estándar/objetivo no sustentado|-medida por equipo distinta|-denominador incorrecto|PUE = energía total instalación / energía equipo TI; no divide solo por no-TI.|
+2024|p43|d|http-2xx|http-4xx|http-5xx|http-3xx|Familias HTTP: 2xx éxito, 3xx redirección, 4xx cliente, 5xx servidor.|
+2024|p44|b|osi-session|tcpip-layers|osi-layers|osi-transport|TCP/IP aplicación incluye sesión/presentación OSI; acceso a red no equivale a capa de red; transporte se corresponde.|
+2024|p48|b|-caracterización falsa|converged-infrastructure|-generalización escalabilidad|-generalización costes|Infraestructura convergente integra cómputo, red, almacenamiento y gestión en sistema preconfigurado.|
+2024|p50|c|sdp|rtsp|rsvp|sap|RSVP reserva recursos (RFC 2205); SDP describe sesiones, RTSP controla streaming, SAP anuncia sesiones.|RFC exactas pendientes
+2024|pr1|c|lo3-2018-art96|lo3-2018-art96|lo3-2018-art96|lo3-2018-art96|Testamento digital: opción c mezcla mayoría y negación; conservar plantilla y distinguir supuestos de menores/discapacidad.|enunciado negativo ambiguo; norma
+2024|pr2|a|number-base-conversion|-conversión octal errónea|hexadecimal|-conversión octal errónea|450 decimal = 111000010 binario = 702 octal = 1C2 hexadecimal.|
+2024|pr3|b|fsharp-sbyte|fsharp-let|fsharp-comments|-sintaxis alterada|F# let enlaza nombre a valor/función; sbyte con signo, comentarios multilínea (* ... *).|
+2024|pr4|b|git-hooks|git-bare|-negación falsa|-automatización no inherente|Bare carece de árbol de trabajo; habitual en remoto central. Hooks son scripts por eventos.|
+2024|s1-7|b|sftp-ftps|sftp-ftps|sftp-ftps|sftp-ftps|Ambos admiten distintos métodos de autenticación; FTPS sí tiene operaciones de directorio; d también discutible. Evidencia histórica ya registrada.|ambigüedad b/d
+2024|s2-r3|b|xml-schema|xml-schema|xml-schema|xml-schema|XSD admite tipos personalizados, restricciones, espacios de nombres e inclusión/importación.|
+2023|p3|d|lo3-2018-art96|lo3-2018-art94|lo3-2018-art88|derechos-digitales|Título X: testamento, olvido en redes y desconexión están enumerados; d no es rúbrica autónoma, no niega derecho general.|normativa
+2023|p9|c|lo3-2007-art6-directa|lo3-2007-art6-indirecta|lo3-2007-art9|-combinación incorrecta|Art.9 indemnidad frente a represalias: trato adverso por reclamación se considera discriminación por razón de sexo.|normativa
+2023|p11|d|cpu-instructions-per-second|cpu-memory-access|cpu-clock|cpu-flops|FLOPS operaciones de coma flotante por segundo; distinta frecuencia y tasa instrucciones.|
+2023|p12|b|byte|nibble|nibble|-denominación no estándar|Nibble = 4 bits; half-byte es también denominación descriptiva, por tanto la opción c merece revisión.|sinónimo ambiguo
+2023|p13|a|image-jpeg|-pérdida de calidad invertida|-generalización tamaño|image-transparency|JPEG estándar internacional; compresión con pérdida habitual y sin transparencia alfa estándar del JPEG básico.|
+2023|p14|d|linked-list-double|linked-list-double|linked-list-single|linked-list-single|Lista simple no une último y primero por defecto (salvo circular); doble enlace permite recorrer ambas direcciones. Acceso directo al último depende de mantener referencia.|a dependiente de implementación
+2023|p15|c|-identificador distractor|-identificador distractor|odf-standard|-identificador distractor|ODF 1.0 ISO/IEC 26300:2006 según examen; contrastar edición y fecha histórica.|estándar
+2023|p16|d|pdf-standards|pdf-standards|pdf-standards|pdf-standards|PDF/UA accesibilidad, PDF/A archivo, PDF/E ingeniería, PDF/X impresión; PDF/I no corresponde a finalidad indicada.|
+2023|p17|a|er-cardinality|er-cardinality|oop-generalization|oop-aggregation|Métrica v3 distingue tipo de correspondencia (máximo) y cardinalidad (participación); no confundir especialización/agregación.|terminología Métrica
+2023|p19|c|-expansión alterada|-expansión alterada|crud|-expansión alterada|CRUD: Create, Read, Update, Delete.|
+2023|p20|a|arrays|java-bytecode|-generación alterada|arrays|Array C++ homogéneo contiguo, inicializador de tamaño deducido válido. Bytecode también se describe como binario compilado; b potencialmente defendible.|ambigüedad a/b
+2023|p22|b|-sintaxis alterada|sql-order-by|-sintaxis alterada|-sintaxis incompleta|ORDER BY ordena resultado de consulta.|
+2023|p23|b|oop-abstraction|oop-properties;sql-transactions|oop-modularity|oop-encapsulation|Abstracción, modularidad y encapsulación forman parte de OO; durabilidad es propiedad ACID, no característica OO.|
+2023|p25|c|-expansión ficticia|-expansión ficticia|dotnet-adonet|-producto no sustentado|ADO.NET permite acceso a datos desde plataforma .NET; no confundir framework con productos ficticios.|
+2023|p26|c|java-comments|java-identifiers|java-identifiers|java-identifiers|Java admite $ en identificadores, no inicio numérico ni palabra reservada static; comentarios multilínea /* ... */.|
+2023|p27|d|distributed-scalability|distributed-scalability|distributed-scalability|multitier-architecture|Arquitecturas multinivel aportan modularidad/escalabilidad/extensibilidad; no garantizan menor tráfico de red.|
+2023|p29|a|css|web-xss|-sigla no pertinente|-siglas no pertinentes|CSS define presentación; XSS es vulnerabilidad, no lenguaje de estilos.|
+2023|p30|d|xhtml-syntax|xhtml-syntax|xhtml-syntax|xhtml-syntax|XHTML exige minúsculas, anidación correcta, atributos explícitos y cierre de vacíos mediante sintaxis XML; d requiere matiz de autocierre.|precisión etiquetas vacías
+2023|p31|c|-cantidad distractora|-cantidad distractora|nielsen-heuristics|-cantidad distractora|Nielsen: diez heurísticas de usabilidad.|
+2023|p32|a|remote-access-security|vpn|mfa|linux-audit|Acceso remoto: no asumir mismos privilegios; canal cifrado, segundo factor y registro son medidas de seguridad.|guía concreta pendiente
+2023|p33|d|os-kernel|os-scheduling|os-interrupts|os-functions|Un SO gestiona autorización, CPU e interrupciones; no es el conjunto hardware y software del ordenador.|
+2023|p34|a|os-scheduling|scheduling-fcfs|scheduling-sjf|scheduling-round-robin|Agrupación no es algoritmo clásico de planificación como FCFS/SJF/RR; distinguir abstracción de implementación Windows/Linux.|enunciado generalizado
+2023|p35|d|vdi|vdi|vdi|vdi|VDI permite acceso remoto desde clientes diversos, incluso ligeros; no exige potencia local equivalente al escritorio remoto.|
+2023|p37|c|-compilación no función de Kubernetes|-imposición de observabilidad falsa|kubernetes-scope|-restricción de aplicaciones falsa|Kubernetes orquesta contenedores, no compila código ni impone soluciones de monitorización, no ofrece sistema exhaustivo de reparación automática.|documentación histórica
+2023|p39|b|network-star|network-ring|network-tree|network-bus|Anillo: enlaces entre vecinos formando ciclo; topologías estrella, árbol y bus diferentes.|
+2023|p41|d|-expansión alterada|-expansión alterada|-expansión alterada|aaa|AAA: autenticación, autorización, contabilización (accounting).|
+2023|p42|d|signature-cosign|signature-xades|signature-xades|signature-pades|PAdES es firma de PDF, no formato propio Office; cofirma mismo nivel y XAdES variantes detached/enveloping/enveloped.|
+2023|p43|c|network-wan|gan|polan|storage-san-nas|POLAN utiliza fibra y componentes ópticos pasivos; WAN extensa, GAN red generativa, SAN almacenamiento.|
+2023|p44|c|twisted-pair-shielding|twisted-pair-shielding|twisted-pair-shielding|-generalización falsa|UTP sin pantalla; FTP/STP se refieren a variantes apantalladas; nomenclatura formal ISO/IEC distingue pantalla global y de pares.|
+2023|p45|c|routing-bgp|arp|ftp-transfer|routing-rip|FTP protocolo aplicación; BGP emplea TCP y ARP se sitúa en frontera enlace/red según modelo; no enseñar clasificación de distractores como verdad.|clasificación OSI ambigua
+2023|p46|c|ipv6-loopback|ipv4-multicast|ipv6-multicast|ipv6-ula|IPv6 multicast FF00::/8; ::1 loopback, FC00::/7 ULA, 224/4 multicast IPv4.|
+2023|p47|c|tls-certificate|tls-certificate|tls-certificate|tls-certificate|Certificado TLS contiene datos de titular/CA/validez y clave pública; no contiene clave privada.|
+2023|p49|c|-número de guía sin contraste|-número de guía sin contraste|ccn-stic-836|-número de guía sin contraste|Plantilla señala CCN-STIC 836 para seguridad VPN; contrastar título, edición y catálogo antes de usar como fuente.|catálogo pendiente
+2023|p50|a|vpn-protocols|vpn-protocols|vpn-protocols|macsec|VPN a nivel transporte según examen usa TLS; SSH, IPsec y MACsec diferentes capas/servicios.|
+2023|pr1|c|krack|krack|krack|krack|KRACK reinstala clave y reutiliza nonces/contadores; c afirma clave distinta. Alcance WPA2 según contexto histórico; revisar generalización d.|alcance y versión
+2023|pr2|a|lxc|-expansión alterada|-producto no pertinente|docker-lifecycle|LXC contenedores a nivel SO Linux, no versión Mint ni tecnología basada en Docker.|
+2023|pr3|a|ossec|version-control-tools|code-quality-tools|code-quality-tools|OSSEC HIDS; Git control de versiones; Sonar y Checkstyle análisis/calidad de código.|
+2023|pr4|d|ieee-802-mac|-asociación errónea 802.3|-asociación no acreditada|ieee-80211|IEEE 802.11 WLAN; 802.3 Ethernet, 802.1 arquitectura/bridging; no aceptar asociaciones falsas.|estándar
+2023|pr5|a|icmpv6-errors|icmpv6-errors|icmpv6-errors|icmpv6-errors|ICMPv6 tipo 2 Packet Too Big; 1 destino inalcanzable, 3 tiempo excedido, 4 problema de parámetros.|
+2023|s1-2|c|oracle-products|oracle-products|oracle-products|oracle-products|Oracle Database como SGBD habitual en el supuesto; otros productos Oracle existen, no derivar exclusividad.|
+2023|s1-5|b|uml|uml|uml|uml|Máquina de estados: estados, transiciones y eventos; clases/despliegue/objetos estructurales.|
+2023|s1-6|a|uml|-versión previa|-versión previa|-versión no acreditada|Examen marca 2.5; documento histórico indica 2.5.1 desde 2017, conservar respuesta y matizar.|versión UML no exacta
+2023|s1-7|c|-confusión con Java embebido|-evento ficticio|jakarta-ee|-confusión con IDE|Jakarta EE especificaciones Java empresariales; no es IDE o evento.|
+2023|s1-8|b|-restricción multiplataforma falsa|dotnet-runtime|-lenguaje no típico|docker-lifecycle|.NET plataforma Microsoft multiplataforma; no confundir plataforma y CLR; contenedores compatibles.|
+2023|s1-10|c|json-types|yaml|soap|rdf|SOAP mensajes XML; JSON, YAML y RDF no son su formato de mensaje estándar.|
+2023|s1-11|d|cookie-domain|cookie-samesite|cookie-secure|cookie-httponly|HttpOnly impide acceso JS a cookie; Domain alcance host, SameSite envío entre sitios, Secure transporte seguro.|
+2023|s1-12|c|git-reset|git-checkout|git-merge|git-stash|merge integra ramas; reset cambia referencias/índice, checkout cambia ramas/archivos, stash guarda temporalmente.|
+2023|s1-r2|a|php-session|-variable no estándar|-variable no estándar|-variable no estándar|$_SESSION superglobal de sesión, no variable de entorno; inicialización según configuración.|terminología
+2023|s1-r3|b|-categoría falsa|version-control-tools|-origen falso|-categoría falsa|Git, SVN, Mercurial y CVS son sistemas de control de versiones.|
+2023|s2-2|a|windows-local-user|-comando alterado|-comando alterado|-comando alterado|net user Infocentro muestra datos de cuenta Windows local.|
+2023|s2-3|c|-puerto distractor|-puerto distractor|mysql-port|-puerto distractor|MySQL puerto TCP predeterminado 3306, configurable.|
+2023|s2-5|b|-máscara no contigua|ipv4-limites|-máscara no contigua|-máscara no contigua|Cuatro subredes de /24 requieren /26, máscara 255.255.255.192.|
+2023|s2-6|d|-capacidad de otro prefijo|-capacidad de otro prefijo|-cantidad alternativa|ipv4-capacidad|/24: 256 direcciones, 254 hosts convencionales; no confundir otros prefijos.|
+2023|s2-7|c|-broadcast de otro prefijo|-rango de hosts no red/broadcast|ipv4-limites|-otra subred|10.20.30.0/26: red .0, broadcast .63; hosts .1 a .62.|
+2023|s2-8|d|influxdb|grafana|checkmk|squid|Squid proxy-cache; InfluxDB series temporales, Grafana visualización, Checkmk monitorización; soporte HTTP/2 depende versión.|versión/protocolo
+2023|s2-9|c|-denominación inespecífica|-denominación inespecífica|mfa|-factor único no corresponde|Segundo factor mediante código SMS según supuesto; no confundir factor con canal, ni asumir resistencia al phishing.|
+2023|s2-10|c|-puertos permutados|-puertos alterados|mail-ports|-puertos alterados|POP3S 995, SMTP submission TLS 465, IMAPS 993; otros números distractores.|

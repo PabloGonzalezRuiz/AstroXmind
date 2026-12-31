@@ -1,0 +1,38 @@
+{
+  "task": "W18-L11-B2-B4",
+  "status": "source-contrasted-pending-integration",
+  "question": "Libre-2023-2023Libre1:primera parte:0:51",
+  "uid": "q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f",
+  "official": "c",
+  "priorEvidence": "docs/tai-kb/w18-l11-b1-evidence.json",
+  "options": [
+    {
+      "option": "b",
+      "catalogKey": "kb-ws-federation",
+      "classification": "real distractor",
+      "source": "https://docs.oasis-open.org/wsfed/federation/v1.2/os/ws-federation-1.2-spec-os.html",
+      "section": "1 Introduction",
+      "summary": "Federation of security realms and brokering identity, authentication and authorization assertions."
+    },
+    {
+      "option": "c",
+      "catalogKey": "kb-ws-secureconversation",
+      "classification": "official correct",
+      "source": "https://docs.oasis-open.org/ws-sx/ws-secureconversation/v1.4/cd/ws-secureconversation-1.4-spec-cs-01.html",
+      "sourceStatus": "Committee Specification 1.4",
+      "section": "1 Introduction; 2 Security Context Token",
+      "summary": "Establishment and sharing of security contexts and session key derivation."
+    },
+    {
+      "option": "d",
+      "catalogKey": "kb-ws-policy",
+      "classification": "real distractor",
+      "source": "https://www.w3.org/TR/2007/REC-ws-policy-20070904/",
+      "section": "1 Introduction",
+      "summary": "Framework and model for expressing service capabilities, requirements and policies."
+    }
+  ],
+  "canonicalDestinations": null,
+  "validation": "Source contrast only; catalog keys reused from prior matrix; navigation, program applicability and grouped build pending",
+  "next": "W18-L11-C"
+}

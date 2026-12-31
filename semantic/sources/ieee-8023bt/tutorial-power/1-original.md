@@ -1,0 +1,1 @@
+Class 6: 60W PSE, 51W PD

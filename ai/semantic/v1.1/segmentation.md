@@ -1,0 +1,22 @@
+# Reglamento complementario — segmentación semántica y verticalidad v1.1
+
+Normativo para el perfil compacto legislativo. Este complemento precisa las reglas 3, 4 y 6 del reglamento base; prevalece sobre su interpretación permisiva. No altera sintaxis, lectura, cabecera, preservación literal ni reglas de numeración original. No utilizar conocimientos externos para completar el texto.
+
+## Procedimiento obligatorio antes de emitir PMD
+1. Localiza las proposiciones, sus sujetos, predicados, complementos, incisos, límites de puntuación y coordinaciones. Distingue elementos que comparten función sintáctica de secuencias de acciones y locuciones.
+2. Examina todos los límites de oración, punto y coma, coma, y cada coordinación copulativa/disyuntiva (y/e, o/u). Para cada límite decide nodo hermano, rama de elementos coordinados, salto visual o conservación. No dejes una oración larga intacta por defecto.
+3. Aplica R-COORD-01, R-PUNT-01, R-ALCANCE-01 y R-VERT-01 antes de entregar. Relee el árbol en preorden para verificar literalidad. La mera coincidencia de caracteres no acredita elaboración suficiente.
+
+## R-COORD-01 — coordinación y antecedente común
+MUST: cuando dos o más constituyentes nominales, adjetivales o preposicionales desempeñen la misma función y representen alternativas, categorías, requisitos u objetos de estudio diferenciables, representarlos en nodos separados. No excluir coordinaciones por tener solo dos miembros.
+MUST: si un prefijo literal común gobierna varios miembros y puede extraerse sin cambiar el orden, crear un padre común y situar los miembros como hijos hermanos. Si el prefijo no es extraíble, usar hermanos sin inventar un padre textual. Los conectores y determinantes siguen exactamente en su posición: la conjunción entre miembros normalmente queda al final del primero; no duplicar preposiciones ni trasladar puntuación. Si una preposición reaparece en el segundo miembro, se conserva.
+MUST: usar numbering=arabic; numberingOrigin=editorial en hijos que constituyan una enumeración semántica bajo padre común. Cuando se trate de sujetos coordinados con predicado posterior común, o de una continuación lineal, mantener hermanos sin numeración; no atribuir el predicado únicamente al último sujeto.
+MUST NOT: dividir mecánicamente locuciones, denominaciones indivisibles, expresiones cuantitativas unitarias o una coordinación de predicados que perdería alcance compartido. En caso de coordinación interna que no justifica rama, usar salto visual cuando sea útil.
+## R-PUNT-01 — puntuación como señal estructural
+MUST: el punto que termina una proposición separa unidades de contenido, salvo abreviaturas y marcadores originales. El punto y coma entre miembros de una enumeración o proposiciones diferenciables debe separar nodos. Una coma que delimita una excepción, condición, inciso o proposición diferenciable exige separación visual: nodo hermano si constituye unidad autónoma, salto <br /> si pertenece a la misma unidad. Conservar ambas comas de un inciso y su posición. Las comas de enumeración separan los miembros según R-COORD-01.
+MUST NOT: convertir automáticamente todas las comas en ramas o contadores. Conservar puntuación dentro de expresiones que no deban romperse.
+## R-ALCANCE-01 — dependencias reales
+MUST: mantener condiciones, salvedades, límites, referencias, cuantificadores y finalidades asociados a todas las unidades sobre las que operan. Si una continuación posterior afecta al conjunto de una enumeración, colocarla como hermano del padre, no como hijo exclusivo del último miembro. Si el alcance no puede expresarse sin ambigüedad, mantener una celda con saltos internos. No introducir explicaciones en el literal.
+## R-VERT-01 — composición visual
+MUST: no utilizar una celda como contenedor de un párrafo completo cuando contiene unidades diferenciables. Tras separar nodos, revisar los fragmentos restantes con varias cláusulas o grupos sintácticos. Insertar <br /> entre grupos naturales (sujeto/predicado cuando convenga, complementos de lugar, tiempo, finalidad, incisos), sin cortar palabras, locuciones, nombres indivisibles o alterar lectura. No usar saltos como sustituto de ramas necesarias. No existe número fijo de caracteres ni cantidad mínima universal de saltos.
+MUST: verificar por segunda vez que el resultado no sea una mera copia de cada oración en una viñeta. Una oración breve y simple puede ocupar una sola celda sin salto.

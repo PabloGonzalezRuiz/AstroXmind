@@ -1,0 +1,571 @@
+{
+  "task": "TAI-FINAL-02-FIX",
+  "phase": "fixed-prior-findings-review-continuing",
+  "base": "2b6456589995087ef5d6c00e887d97d166ce4550",
+  "production": false,
+  "counts": {
+    "previouslyIdentifiedFindingsRepaired": 12,
+    "strategicReferences": 193,
+    "fullCertification": false
+  },
+  "policy": "Reparación concreta de los hallazgos previos, no certificación global. No se modifican las relaciones anteriores, ni se convierten las respuestas CPS en afirmaciones verdaderas. Todas las rutas siguen sin habilitarse hasta verificar las restantes referencias y los destinos renderizados.",
+  "repairs": [
+    {
+      "key": "kb-vlan-8021q",
+      "documentId": "Fuentes.IEEE8021Q",
+      "path": "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+      "studyAnchor": "ref-kb-vlan-8021q-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.IEEE8021Q",
+        "path": "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+        "heading": "Etiquetado VLAN — localizador editorial provisional",
+        "source": "https://www.ieee802.org/1/pages/802.1Q.html"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.ieee802.org/1/pages/802.1Q.html",
+        "https://www.cisco.com/c/en/us/td/docs/switches/campus-lan-switches-access/Catalyst-1200-and-1300-Switches/cli/C1300-cli/vlan-commands.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:17",
+          "uid": "q-df5c179a0a320ce245c9c105552e3461fd847f273ebeac875e83d39f9781b17b",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+          "uid": "q-da978bbbc0aac5a5ce3f774d781fbdd5ce5c479a9713888047c7231b2417aa85",
+          "role": "alternative",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+          "uid": "q-d289c43487ad139c78d6a1ee1c7b3cc56690bc0ab98d92919332d78369300773",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+          "uid": "q-d289c43487ad139c78d6a1ee1c7b3cc56690bc0ab98d92919332d78369300773",
+          "role": "alternative",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:80",
+          "uid": "q-54fc3c364d90b9d9c1e1c1932aaebf48e4758fda2e2dec4435280055680fd59a",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "ee70e958428ab1d57d164b50a888374a3e9a3e7c130421c8e06ff080db6b816b",
+      "afterSHA256": "ae4c85ab1ee68018679bd1e9ca7ef84fd7f210e41c8eb8411ba15e40509f63da"
+    },
+    {
+      "key": "kb-osi-layers",
+      "documentId": "Fuentes.ITU.X200",
+      "path": "src/content/docs/fuentes/tecnologia/itu-x200.md",
+      "studyAnchor": "ref-kb-osi-layers-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ITU.X200",
+        "path": "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "heading": "6. Introduction to the specific OSI layers",
+        "source": "https://www.itu.int/rec/T-REC-X.200-199407-I/en"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.iso.org/standard/20269.html",
+        "https://www.itu.int/rec/T-REC-X.210-199311-I/en",
+        "https://www.itu.int/rec/T-REC-X.200-199407-I/en"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:71",
+          "uid": "q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:74",
+          "uid": "q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:74",
+          "uid": "q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1",
+          "role": "alternative",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+          "uid": "q-9dec4483c2fda305210f542d88940e1d6622bd52940cf1dc50e7211695883529",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+          "uid": "q-9dec4483c2fda305210f542d88940e1d6622bd52940cf1dc50e7211695883529",
+          "role": "alternative",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:71",
+          "uid": "q-67c02dd6159dc38e74abda94524c2f0be07b8b40ab176b8a5184d5c1b3b4290a",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "7ec3fa5ce5cd2f036cb5e7f65c8918fa77204f24b8469c079923db5506c0a245",
+      "afterSHA256": "ca8ea484b6ee5a209990914d322fb79a82f5a2406a8e19577ac707906ea2a256"
+    },
+    {
+      "key": "kb-arp",
+      "documentId": "Fuentes.RFC826",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-826.md",
+      "studyAnchor": "ref-kb-arp-examen",
+      "previousDestination": {
+        "documentId": "Fuentes.RFC826",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-826.md",
+        "heading": "The Problem",
+        "anchorCandidate": "the-problem",
+        "additionalHeadings": [
+          "Packet Generation",
+          "Packet Reception"
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://learn.microsoft.com/windows-server/administration/windows-commands/arp",
+        "https://www.rfc-editor.org/rfc/rfc826.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:6",
+          "uid": "q-5e75d10c102256d8a427bb2384cb76eaf3332a0e42dcbb12138b421544606cf5",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:58",
+          "uid": "q-17d8d33e6e3b87bacb76a52b97de6e3d6a3ccb38985266f1d798b9a1ac7e62be",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "f0b3ad512b92e45b6ab1e24531cd8953ca0dfd3b80b1e789f8cca6a4dc15fd38",
+      "afterSHA256": "e25c716280f5fd6bda25d06d4cc5afff386f629b316485c5a7c3b5cb68e1654b"
+    },
+    {
+      "key": "kb-dhcp-relay",
+      "documentId": "Fuentes.RFC1542",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-1542.md",
+      "studyAnchor": "ref-kb-dhcp-relay-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC1542",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1542.md",
+        "heading": "4. BOOTP Relay Agents",
+        "source": "https://www.rfc-editor.org/rfc/rfc1542.html",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.RFC2131",
+            "path": "src/content/docs/fuentes/tecnologia/rfc-2131.md",
+            "heading": "4. DHCP client-server interaction",
+            "source": "https://datatracker.ietf.org/doc/html/rfc2131"
+          }
+        ]
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dhcp/configuration/15-s/dhcp-15-s-book/dhcp-relay-agent.html",
+        "https://www.rfc-editor.org/rfc/rfc1542.html",
+        "https://www.rfc-editor.org/rfc/rfc2131.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+          "uid": "q-8faac061c6f2d8968c4affe9315fd9d3daee5e364eb9a75ec793c5fca2d9ca67",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "418178f710658f50f6045df31d9a00dfb7d85b38c8a710ab45cc2ae9153b52bb",
+      "afterSHA256": "5ae826fe511efe8abc8802e719d7c3380e347efee46046816064682bb767ea10"
+    },
+    {
+      "key": "kb-sftp-ftps",
+      "documentId": "Fuentes.RFC4217",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-4217.md",
+      "studyAnchor": "ref-kb-sftp-ftps-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC4217",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4217.md",
+        "heading": "3. Overview",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.OpenSSH.Sftp",
+            "path": "src/content/docs/fuentes/tecnologia/openssh-sftp.md",
+            "heading": "DESCRIPTION",
+            "source": "https://man.openbsd.org/sftp",
+            "sourceReview": "official-locator-candidate"
+          }
+        ]
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.rfc-editor.org/rfc/rfc4217.html",
+        "https://www.rfc-editor.org/rfc/rfc959.html",
+        "https://www.rfc-editor.org/rfc/rfc4252.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:11",
+          "uid": "q-acb4d7ddb960850189d2d4890f4869cf524e195c9b032a69b883c0f66a28db55",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:11",
+          "uid": "q-acb4d7ddb960850189d2d4890f4869cf524e195c9b032a69b883c0f66a28db55",
+          "role": "alternative",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "9613e9653dacdc79046c3e3b98a32c2de936a7a08912f8fab2ac781c079a4596",
+      "afterSHA256": "bab944e3fc672b2d5a1cc3f686ca7894232aec0e58f92fb6633654a631ea9874"
+    },
+    {
+      "key": "kb-network-attack-types",
+      "documentId": "Fuentes.NIST.CSRC.Glossary",
+      "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+      "studyAnchor": "ref-kb-network-attack-types-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.CSRC.Glossary",
+        "path": "src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md",
+        "heading": "Tipos de ataques de red"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://csrc.nist.gov/glossary/term/port_scan",
+        "https://csrc.nist.gov/glossary/term/distributed_denial_of_service",
+        "https://www.rfc-editor.org/rfc/rfc4949.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:69",
+          "uid": "q-c5f500d6b6b9f5acc53483e05c4e6d52b6290ecc79a8e4d75ccf615758e9834e",
+          "role": "direct",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "848567a2a31a283fd891367bf76e58efbe1ae42cdaff11e5bc65a4fa1ae20988",
+      "afterSHA256": "1ed551afafccf36322afd4849f1526a5653d1f042d110f110e0cb24cf2b895af"
+    },
+    {
+      "key": "kb-tls-certificate",
+      "documentId": "Fuentes.RFC5280",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-5280.md",
+      "studyAnchor": "ref-kb-tls-certificate-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC5280",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-5280.md",
+        "heading": "Certificados TLS"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.rfc-editor.org/rfc/rfc5280",
+        "https://www.rfc-editor.org/rfc/rfc9846.html",
+        "https://www.rfc-editor.org/rfc/rfc8446.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:76",
+          "uid": "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:76",
+          "uid": "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f",
+          "role": "alternative",
+          "letter": "a",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "27601842122459884bad22666cf29db827aad2d68e575f4460ef1823088b4c3f",
+      "afterSHA256": "96afa9d9f9e75de4f51444be43154a3609c1378444275214d8c19257232a374b"
+    },
+    {
+      "key": "kb-tls13",
+      "documentId": "Fuentes.RFC8446",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-8446.md",
+      "studyAnchor": "ref-kb-tls13-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8446",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8446.md",
+        "heading": "TLS 1.3"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.rfc-editor.org/rfc/rfc9846.html",
+        "https://www.ccn-cert.cni.es/es/guias-de-acceso-publico-ccn-stic/6954-ccn-stic-221-guia-de-mecanismos-criptograficos-autorizados-por-el-ccn-1/file.html#page=59"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:supuesto i:0:15",
+          "uid": "q-315fe3a169eaa528b708ee3345cf6a90d41acd31f01ffafdb6e1a33862d3eaf3",
+          "role": "annulled",
+          "letter": null,
+          "status": "annulled"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:1:4",
+          "uid": "q-e7550655879303398d8f9482b34f077c4e0c6880a18cf9674f042d528eea5c23",
+          "role": "alternative",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:1:5",
+          "uid": "q-b45bbcacb8c1a5d5046c87247155a4d66b7ca02d3bb8fb9cd0d947f84d565813",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:1:5",
+          "uid": "q-b45bbcacb8c1a5d5046c87247155a4d66b7ca02d3bb8fb9cd0d947f84d565813",
+          "role": "alternative",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:75",
+          "uid": "q-3c6f1b53d92004d90a083ccbf407dd6f9ebc000b077b8c36fb3684873e671fe3",
+          "role": "direct",
+          "letter": "d",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:75",
+          "uid": "q-3c6f1b53d92004d90a083ccbf407dd6f9ebc000b077b8c36fb3684873e671fe3",
+          "role": "alternative",
+          "letter": "d",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "74f00ab2ccccd6168d7b68d38547e095ae8ddc08c3a668367b947f885e3ac764",
+      "afterSHA256": "2f4af4e0cb5794011a798f097ed7c85f79a41cea9e84e0c1924d5559074596e9"
+    },
+    {
+      "key": "kb-ad-ds",
+      "documentId": "Fuentes.Microsoft.ADDS",
+      "path": "src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md",
+      "studyAnchor": "ref-kb-ad-ds-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.ADDS",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md",
+        "heading": "AD DS"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/fine-grained-password-policies",
+        "https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization",
+        "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-user-management",
+        "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-new-windows-server-2012-active-directory-forest--level-200-",
+        "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/cc835092%28v%3Dws.11%29",
+        "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/dcdiag",
+        "https://learn.microsoft.com/windows-server/administration/windows-commands/netdom-query"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:20",
+          "uid": "q-3021c7704f29beb69638d09276f8d89064f8bdf03b3ace4a836d244ee05a7a2d",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:66",
+          "uid": "q-3ab502489a06f01cdc3f6511f3f44cf75e6d0746d192933445983a42cc3cf7d7",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+          "uid": "q-0781e037a588c156a21b37a71360d474f585bd1f570b03e06eeb98eec78fa1a2",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+          "uid": "q-368c29e53abe7cdb9d3e9330fa706b5bdc2931e533b348b3472e4ea6e837ac8b",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+          "uid": "q-368c29e53abe7cdb9d3e9330fa706b5bdc2931e533b348b3472e4ea6e837ac8b",
+          "role": "alternative",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+          "uid": "q-b1ba0f9c8ed53e29c94f1a7af131d7b97ab8e7ca0bddebd4739eac0fc11de052",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+          "uid": "q-b1ba0f9c8ed53e29c94f1a7af131d7b97ab8e7ca0bddebd4739eac0fc11de052",
+          "role": "alternative",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "fc820aeed3fb410611dff18f2713108a60168c8e2d1d9bd7eaef6426ef6f8e67",
+      "afterSHA256": "175402dc47a408f4d76199dd036eed77bcb895fdc0f09ee24542fb88ba6790c0"
+    },
+    {
+      "key": "kb-kubernetes-control-plane",
+      "documentId": "Fuentes.Kubernetes.Architecture",
+      "path": "src/content/docs/fuentes/tecnologia/kubernetes-architecture.md",
+      "studyAnchor": "ref-kb-kubernetes-service-protocols",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Kubernetes.Architecture",
+        "path": "src/content/docs/fuentes/tecnologia/kubernetes-architecture.md",
+        "heading": "Control plane"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://kubernetes.io/docs/reference/networking/service-protocols/",
+        "https://kubernetes.io/docs/concepts/architecture/"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:13",
+          "uid": "q-d98de3d89052f784858749b740179bdef664c2e89386a9be9f5a7fdd3c72001d",
+          "role": "direct",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:13",
+          "uid": "q-d98de3d89052f784858749b740179bdef664c2e89386a9be9f5a7fdd3c72001d",
+          "role": "alternative",
+          "letter": "a",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+          "uid": "q-de2cfbb1369b5c9823993df21635c12383495cc18a7a1226d237e58527ee5442",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "5dc395e93e0665ed86aafad669ffda7f92f7d5ed1108c383b4a604b3c38efe09",
+      "afterSHA256": "f0af62fe4a33016a8c70358b2a4c60eb62fff78dfd5280a6b6c7b2732a2ab54f"
+    },
+    {
+      "key": "kb-snmp",
+      "documentId": "Fuentes.RFC3411",
+      "path": "src/content/docs/fuentes/tecnologia/rfc-3411.md",
+      "studyAnchor": "ref-kb-snmp-examen",
+      "previousDestination": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC3411",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-3411.md",
+        "heading": "Arquitectura SNMP"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.rfc-editor.org/rfc/rfc3416.html"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:68",
+          "uid": "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8",
+          "role": "direct",
+          "letter": "b",
+          "status": "definitive"
+        },
+        {
+          "question": "Libre-2023-2023Libre1:primera parte:0:68",
+          "uid": "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8",
+          "role": "alternative",
+          "letter": "b",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "0cf82c839c6a08db36872c1687ed2209ed6e92751876855168c2d6d9ba395458",
+      "afterSHA256": "5ddcf3543601da170937b936849cb4421207e28ee047101b9555f02d439a7e6e"
+    },
+    {
+      "key": "kb-ens-compromiso",
+      "documentId": "Fuentes.BOE.RD311de2022",
+      "path": "src/content/docs/fuentes/legislacion/rd-311-2022.md",
+      "studyAnchor": "ref-kb-ens-compromiso",
+      "previousDestination": {
+        "documentId": "Fuentes.BOE.RD311de2022",
+        "path": "src/content/docs/fuentes/legislacion/rd-311-2022.md",
+        "slug": "fuentes/legislacion/rd-311-2022",
+        "heading": "ENS: compromiso de la seguridad",
+        "anchorCandidate": "ref-kb-ens-compromiso",
+        "anchorState": "unrendered"
+      },
+      "status": "repaired-specific-finding",
+      "sourceEvidence": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+      ],
+      "relations": [
+        {
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "uid": "q-bf539405141cf417f87a0f106a0f8177a31d5f832e7bb0251512e1081fc5c240",
+          "role": "direct",
+          "letter": "c",
+          "status": "definitive"
+        }
+      ],
+      "beforeSHA256": "6e758bb1bed8e6dc637b7a75e751512d240a3a03f1e93d3b552095cd3f7446fc",
+      "afterSHA256": "a8dde67114dce36a02d038d5c48b891acd0383252af0f8df4d7cfdc8729d7670"
+    }
+  ]
+}

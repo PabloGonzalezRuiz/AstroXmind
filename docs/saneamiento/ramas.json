@@ -1,0 +1,157 @@
+{
+ "aur-bio-09": [
+  "24a8b6c3172855ce373ed5475b68aa4e74b4c2c6",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "aurora-biologia-didactic": [
+  "ce15c60a756729e71828ba5df386686b5c08d91f",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "aurora-biologia-table-titles": [
+  "47879d146ca0e03e9e6178f755f2352fe57b994a",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "automation/ci-run-index": [
+  "21c362113878512d8de789f3bbdedba6987ae47d",
+  "conservar",
+  "Índice de servicio utilizado por los flujos CI."
+ ],
+ "backup/archivo-2026-12-15": [
+  "084fd1589848702cff07d1229dab93bdeac92665",
+  "conservar",
+  "Archivo Git con ancestros de campañas anteriores."
+ ],
+ "content/tai-practicos-fusion": [
+  "12e627990a08a7dc5bfd4a52bd1275ce0ba053ac",
+  "archivada",
+  "22 prácticos incorporados. El sitio anterior y el acceso privado iPhone quedan como historia."
+ ],
+ "dev/enero-lite-int-01": [
+  "7b123b3e2a5b1ce22fad08b0410a274ff447db2a",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "dev/enero-lite-int-03": [
+  "06b6c97161174e459eb8f9a172cddcc4352ba42b",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "dev/nav-reconcile-01": [
+  "21f51e750b83661900d634ee1b2dd1dd0529309a",
+  "archivada",
+  "Código integrado de forma selectiva, adaptado al índice compartido y persistencia posterior."
+ ],
+ "dev/nav-sandbox-el-int-02": [
+  "06148be72bdc938f63bb1cf944b84a50cd11077f",
+  "archivada",
+  "Ensayo de 29 unidades recuperado en EL-INT-04."
+ ],
+ "dev/nav-sandbox-el-int-04": [
+  "3b01f920fcaf038155e4c392b8a9a755b4d0bf44",
+  "conservar",
+  "Único destino de ensayo dev/nav-sandbox-* para guardados."
+ ],
+ "dev/nav-sandbox-enero-lite-01": [
+  "37b54d7bb231a6f0840cfe859f4365dc62626fc2",
+  "archivada",
+  "Ensayo ficticio BOE-A-2099-999999. No incluir en leyes reales."
+ ],
+ "dev/nav-sandbox-enero-lite-02": [
+  "6ea5e424b07eda6c63b03c2fc8f0d797150076d4",
+  "archivada",
+  "3.449 unidades y recibos reconciliados en el corpus privado."
+ ],
+ "dev/nav-sandbox-mvp-int-01": [
+  "198240c3eea0d345afa7e9ac81cdaeeab6ec6ed2",
+  "archivada",
+  "Ensayo de transferencia DEV-02 sustituido por las pruebas integradas."
+ ],
+ "dev/nav-sandbox-tanda03": [
+  "f43b2ac926e29d822ca271e97ba97c5f915b63f3",
+  "archivada",
+  "Ejemplo sintético con historial de restauración."
+ ],
+ "docs/chain-01-lite-fuentes": [
+  "830a97d638c932962ec8bb332b953d6562f8ccce",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "docs/tai-kb-consolidate-lite-01": [
+  "b5989c08623e62ce6f07f80ad8102a875dcf9fee",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "docs/tai-kb-unify-2023-2024-2026": [
+  "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "editor/drafts": [
+  "63001b396c3e1ee21ca7303f26e3e774f721c5da",
+  "archivada",
+  "Borrador de prueba del editor. Conservar su texto fuera del sitio."
+ ],
+ "feat/leg-mirror-01": [
+  "73d4b68ebd77f4e61dae71b1985d3f9ec1bbb644",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "feat/leg-mirror-03": [
+  "48e9dc073a5ac99665c0e62c2de603ff725e60da",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "lab/chain-03-ipv4": [
+  "cdcaf20ce59bf98707c5ee4df0d215e0616969e5",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "lab/constitution-batch": [
+  "a47d0943c6d8599e7481f4c8588408eb11b853d9",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "lab/json05-gemini": [
+  "d44d68a877763375f7e6d28d7e9a808b056fd819",
+  "archivada",
+  "53 archivos recuperados. Transporte y cola de laboratorio, sin flujos de gasto."
+ ],
+ "lab/recovery-ci-01": [
+  "ccd445e2218b4d341d0c5f3378fd8e921bf9b82a",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "lab/sem-didactic-02": [
+  "f83862b1bb6c2030b84e59118dfbe6108c39434c",
+  "archivada",
+  "Punta incluida por ascendencia en la candidata."
+ ],
+ "main": [
+  "45e2bcb857ca1ce0a52fbb76d5c99e060aff4793",
+  "conservar",
+  "Producción, sin cambios."
+ ],
+ "pilot/tai-aprobado-estrategico-wiki": [
+  "3a64d2baeb6a04bbe40131f70dea529007c39ada",
+  "archivada",
+  "Piloto sustituido. Sus siete destinos se mantienen."
+ ],
+ "publish/json-lab": [
+  "a6276d0fea544cb3078599a276b2466afdd0b1a3",
+  "archivada",
+  "Conversor posterior en la candidata. El resto de rutas coincide en el corte."
+ ],
+ "security/ast-003-5-dependency-upgrade": [
+  "9009ca94f7ef604b9c0fd2178ff84394d7642807",
+  "conservar",
+  "PR 1, salto de Astro 5 a 7 pendiente de decisión."
+ ],
+ "lab/astro-saneamiento-01": [
+  "HEAD",
+  "conservar",
+  "Integración única"
+ ]
+}

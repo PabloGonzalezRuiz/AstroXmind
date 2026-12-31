@@ -1,0 +1,38 @@
+---
+navigation:
+  id: Fuentes.Microsoft.WindowsInterop
+  parent: Fuentes
+  order: 45430
+title: "Microsoft Win32 — Interoperabilidad de procesos 32 y 64 bits"
+slug: fuentes/tecnologia/microsoft-windows-interop
+---
+
+import TreeTable from "../../../../../examples/astro-component-lab/src/components/TreeTable.astro";
+
+Fuente canónica parcial ampliable: documentación Win32 de Microsoft. Programa II.4 y III.6.
+
+<h2 id="ref-kb-windows-dll">DLL ejecutables y arquitectura del proceso</h2>
+
+⚠ Distractores 2023 P32 A y B (afirmaciones verdaderas). WOW64 permite ejecutar aplicaciones Win32 en Windows de 64 bits, pero no mezclar bibliotecas ejecutables de arquitecturas distintas en un mismo proceso.
+
+<TreeTable numbering="siblings" profile="study" collapsible="true" numberingLayout="separate">
+
+- **Proceso de 64 bits** [role=descriptor; readable=false; numbering=none]
+  - No puede cargar una DLL de 32 bits para ejecutarla. [numbering=none]
+- **Proceso de 32 bits** [role=descriptor; readable=false; numbering=none]
+  - No puede cargar una DLL de 64 bits para ejecutarla. [numbering=none]
+- **Matiz** [role=descriptor; readable=false; numbering=none]
+  - La restricción no se aplica a DLL cargadas como archivos de datos o recursos de imagen. [numbering=none]
+  - Comunicación fuera de proceso mediante RPC es distinta de cargar y ejecutar una DLL dentro del proceso. [numbering=none]
+
+</TreeTable>
+
+[RPC entre procesos](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc) · [Interoperabilidad](https://learn.microsoft.com/en-us/windows/win32/winprog64/process-interoperability) · [Running 32-bit Applications](https://learn.microsoft.com/en-gb/windows/win32/winprog64/running-32-bit-applications). [Volver a la pregunta 32](doc:TAI.Examen.Y2023.S1#ref-q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)
+
+<h2 id="ref-kb-windows-rpc">RPC entre procesos de 32 y 64 bits</h2>
+
+✅ Convocatoria 2023 · teoría ordinaria · pregunta 32 C (seleccionar la NO correcta). RPC (*Remote Procedure Call*, llamada a procedimiento remoto) permite invocar procedimientos de otro proceso. Windows de 64 bits admite RPC entre procesos de 32 y 64 bits **en el mismo equipo y entre equipos distintos**. La alternativa C añade la restricción falsa «solo en el mismo equipo»; D describe la capacidad real. No confundir RPC con [carga de DLL](doc:Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll) dentro del proceso. La interoperabilidad no implica que cualquier conexión esté configurada/autorizada.
+
+[Microsoft Win32 Process Interoperability](https://learn.microsoft.com/en-us/windows/win32/winprog64/process-interoperability) · [versión en español](https://learn.microsoft.com/es-es/windows/win32/winprog64/process-interoperability). La cercanía textual del enunciado con esta documentación es evidencia de una fuente candidata, no prueba de acceso del tribunal.
+
+[Volver a la pregunta 32](doc:TAI.Examen.Y2023.S1#ref-q-ea2c07a56d33e659bedab8536223dd50642ea3a1ef6b4bfa16a3eeefbae2177f) · [Aprobado estratégico](doc:TAI.AprobadoEstrategico)

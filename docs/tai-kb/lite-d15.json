@@ -1,0 +1,1302 @@
+{
+  "task": "LITE-D15",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "status": "physical-integration-complete-semantic-pending",
+  "strategicStage": "P3",
+  "rows": [
+    {
+      "key": "kb-db-anomalies",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-db-anomalies",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:42",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-db-anomalies",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Database.Theory",
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "heading": "Anomalías y normalización"
+      }
+    },
+    {
+      "key": "kb-mysql-accounts",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-mysql-users",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2024,
+          "key": "kb-mysql-accounts",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [
+        "kb-mysql-users"
+      ],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:19",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:19",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "III.3",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-mysql-accounts",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.MySQL.Accounts",
+        "path": "src/content/docs/fuentes/tecnologia/mysql-accounts.md",
+        "heading": "Administración de cuentas"
+      }
+    },
+    {
+      "key": "kb-nosql-types",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-nosql-types",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-nosql-types",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Database.Theory",
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "heading": "Tipos NoSQL"
+      }
+    },
+    {
+      "key": "kb-object-db-types",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-object-db-types",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:34",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-object-db-types",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Database.Theory",
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "heading": "Bases de datos de objetos"
+      }
+    },
+    {
+      "key": "kb-object-identity",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-object-identity",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-object-identity",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:34",
+          "role": "alternative",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-object-identity",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Database.Theory",
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "heading": "Identidad de objeto"
+      }
+    },
+    {
+      "key": "kb-oql",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-oql",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:30",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:30",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.5",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-oql",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Database.Theory",
+        "path": "src/content/docs/fuentes/tecnologia/database-theory.md",
+        "heading": "OQL"
+      }
+    },
+    {
+      "key": "kb-sql-command-types",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-sql-command-types",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-sql-command-types",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-sql-command-types",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:22",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:43",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:43",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto i:0:4",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto i:0:4",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:30",
+          "role": "alternative",
+          "options": [
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:37",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:37",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:38",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:38",
+          "role": "alternative",
+          "options": [
+            "a",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:3",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:3",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:13",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:13",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:1:3",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:1:3",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "III.3",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-sql-command-types",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 3,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 4,
+            "directReserve": 1,
+            "alternativeOrdinary": 5,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 8,
+          "directReserve": 1,
+          "alternativeOrdinary": 7,
+          "alternativeReserve": 1,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.PostgreSQL.SQL",
+        "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "heading": "Tipos de comandos"
+      }
+    },
+    {
+      "key": "kb-sql-server-ml",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-sql-server-ml",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:35",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.6",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "review-priority",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-sql-server-ml",
+            "state": "pending",
+            "screen": "uncertain"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.SQLML",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md",
+        "heading": "Machine Learning Services"
+      }
+    },
+    {
+      "key": "kb-sql-transactions",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-sql-transactions",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-sql-transactions",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-sql-transactions",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:33",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:42",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:14",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto i:0:14",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "III.3",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-sql-transactions",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 3,
+          "directReserve": 0,
+          "alternativeOrdinary": 2,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.PostgreSQL.SQL",
+        "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "heading": "Transacciones"
+      }
+    },
+    {
+      "key": "kb-sql-trigger",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-sql-trigger",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-sql-trigger",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:38",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:39",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:39",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "III.3",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-sql-trigger",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 2,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.PostgreSQL.SQL",
+        "path": "src/content/docs/fuentes/tecnologia/postgresql-sql.md",
+        "heading": "Triggers"
+      }
+    }
+  ]
+}

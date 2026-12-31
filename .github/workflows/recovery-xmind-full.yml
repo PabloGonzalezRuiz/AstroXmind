@@ -1,0 +1,133 @@
+name: Recovery XMind full candidate
+on:
+  push:
+    branches: [lab/recovery-ci-01]
+    paths:
+      - '.github/workflows/recovery-xmind-full.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cdcaf20ce59bf98707c5ee4df0d215e0616969e5
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run navigation:check
+      - run: npm run test:navigation
+      - run: npm run semantic:check
+      - run: npm run prepare:tt05
+      - name: Locate original export entry point
+        run: git grep -n createSemanticArchive || true
+      - name: Resolve all strategic references using existing navigation
+        run: |
+          node --input-type=module <<'JS'
+          import {loadNavigation} from './scripts/navigation-content.mjs';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const index=loadNavigation(process.cwd());
+          const route=readFileSync('src/content/docs/tai/aprobado-estrategico.md','utf8');
+          const refs=[...route.matchAll(/\[([^\]]+)\]\(doc:([^#)]+)(?:#([^)]*))?\)/g)].map((m,i)=>({ordinal:i+1,label:m[1],id:m[2],anchor:m[3]||null,path:index.nodes[m[2]]?.sourcePath||null}));
+          const missing=refs.filter(r=>!r.path);
+          writeFileSync('recovery-targets.json',JSON.stringify({count:refs.length,missing,refs},null,2));
+          console.log(JSON.stringify({count:refs.length,missing}));
+          if(refs.length!==490||missing.length)process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-targets
+          path: recovery-targets.json
+      - name: Export and verify full candidate
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {createSemanticArchive} from './src/lib/xmind-pmd.mjs';
+          import * as core from './public/generated/tt05-core-0a9b5ec5e495.mjs';
+          const hash=s=>createHash('sha256').update(s).digest('hex');
+          const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+          const {refs}=JSON.parse(readFileSync('recovery-targets.json','utf8'));
+          const route=readFileSync('src/content/docs/tai/aprobado-estrategico.md','utf8');
+          const groups=new Map(), ledger=[], ids=new Set();
+          let group='Temario';
+          for(const line of route.split('\n')){
+           if(/^## /.test(line))group=line.slice(3);
+           for(const m of line.matchAll(/\[([^\]]+)\]\(doc:([^#)]+)(?:#([^)]*))?\)/g)){
+           const r=refs.find(r=>r.id===m[2]&&r.anchor===(m[3]||null));
+           if(!r||r.id==='TAI.Convocatorias')continue;
+           const source=readFileSync(r.path,'utf8');
+           const anchors=[...source.matchAll(/\bid=["']([^"']+)["']/g)];
+           const hit=anchors.findIndex(a=>a[1]===r.anchor);
+           if(r.anchor&&hit<0)throw Error('Missing explicit anchor '+r.id+'#'+r.anchor);
+           const start=r.anchor?source.lastIndexOf('\n',anchors[hit].index)+1:0;
+           const end=r.anchor&&hit+1<anchors.length?source.lastIndexOf('\n',anchors[hit+1].index)+1:source.length;
+           const slice=source.slice(start,end);
+           const ref=r.id+(r.anchor?'#'+r.anchor:'');
+           if(!groups.has(group))groups.set(group,[]);
+           groups.get(group).push({r,ref,slice,sourceHash:hash(source),routeLine:line});
+           }
+          }
+          const sheets=[];
+          let entries;
+          for(const [group,items] of groups){
+           const rows=[], topicIds=new Map(), notes=new Map(), expected=new Map();
+           function add(title,parent,level,id,marked=false){
+           const key=String(rows.length+1);
+           if(ids.has(id))throw Error('Duplicate id '+id);
+           ids.add(id);topicIds.set(key,id);
+           rows.push([{key,parent,level,role:'content',readable:true,labelHtml:esc(title)}]);
+           expected.set(id,{parent:parent?topicIds.get(parent):hash('group:'+group).slice(0,32),marked});
+           return key;
+           }
+           for(const item of items){
+           const {r,ref,slice,sourceHash,routeLine}=item;
+           const marked=/✅|⚠|distractor|Volver a la pregunta|doc:TAI\.Examen/i.test(slice+' '+routeLine);
+           const id=hash(ref).slice(0,32);
+           const key=add((marked?'★ ':'')+r.label,undefined,0,id,marked);
+           notes.set(id,JSON.stringify({ref,path:r.path,sourceSha256:sourceHash,sectionSha256:hash(slice),original:slice,routeLine}));
+           let parent=key,level=1,n=0;
+           const stack=[];
+           for(const raw of slice.split('\n')){
+           if(!raw.trim())continue;
+           const heading=raw.match(/^\s*(#{1,6})\s+(.+)/)||raw.match(/^\s*<h([1-6])[^>]*>(.*?)<\/h[1-6]>/);
+           const list=raw.match(/^(\s*)(?:[-*+]|\d+[.)])\s+/);
+           let depth=heading?(typeof heading[1]==='string'&&heading[1].startsWith('#')?heading[1].length:Number(heading[1])):list?10+list[1].length:99;
+           while(stack.length&&stack.at(-1).depth>=depth)stack.pop();
+           parent=stack.at(-1)?.key??key;level=stack.length+1;
+           const child=add(raw.trim(),parent,level,hash(ref+':'+n++).slice(0,32),/✅|⚠/.test(raw));
+           if(heading||list)stack.push({depth,key:child});
+           }
+           ledger.push({ref,id,sourceHash,sectionHash:hash(slice),nodes:n,marked,examLinks:[...slice.matchAll(/doc:TAI\.Examen[^)\s]+/g)].map(m=>m[0])});
+           }
+           const {archive}=createSemanticArchive(core,'',group,undefined,new Map(),hash(group),{formatVersion:'DL',rows,syntheticRoot:true,rootId:hash('group:'+group).slice(0,32),topicIds,generic:true});
+           const doc=core.readNativeXMind(archive);
+           for(const node of doc.sheets[0].topics){
+           if(notes.has(node.id))node.raw.notes={plain:{content:notes.get(node.id)}};
+           if(expected.get(node.id)?.marked)node.raw.markers=[{markerId:'star-blue'}];
+           }
+           if(doc.sheets[0].topics.length!==rows.length+1)throw Error('Topic count mismatch');
+           sheets.push(...doc.content);entries=doc.entries;
+          }
+          if(ledger.length!==489)throw Error('Expected 489, got '+ledger.length);
+          const bytes=core.zipSync(Object.fromEntries(entries.map(e=>[e.name,e.name==='content.json'?core.strToU8(JSON.stringify(sheets)):e.readBytes()])));
+          const check=core.readNativeXMind(bytes);
+          const nodes=check.sheets.flatMap(s=>s.topics);
+          const byId=new Map(nodes.map(n=>[n.id,n]));
+          if(byId.size!==nodes.length||check.diagnostics.length)throw Error('Native verification failed');
+          for(const row of ledger){const n=byId.get(row.id);if(!n||hash(JSON.parse(n.raw.notes.plain.content).original)!==row.sectionHash)throw Error('Source mismatch '+row.ref);}
+          writeFileSync('TAI-Enero-2027-candidato.xmind',bytes);
+          writeFileSync('recovery-full.json',JSON.stringify({targets:ledger.length,sheets:sheets.length,topics:nodes.length,sha256:hash(bytes),diagnostics:check.diagnostics,limitations:['Literal Markdown projection; semantic hierarchy and internal link behavior require review','Historical candidates retained with original labels'],ledger},null,2));
+          console.log('Full candidate',ledger.length,nodes.length,hash(bytes));
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovery-full
+          path: |
+            TAI-Enero-2027-candidato.xmind
+            recovery-full.json

@@ -1,0 +1,7059 @@
+{
+  "scope": "Structural reconciliation of historical evidence against current route only; no semantic or direct PDF certification",
+  "templateSHA256": {
+    "TAI-2026-definitiva-A.pdf": "2535da974513214a63f18aeea58055a1e28139df0e6716981237546fe7afac9d",
+    "TAI-2026-definitiva-B.pdf": "32724afbe77505dee78f937ccec91ec55bd0d56e76912598f0aaeebefacdfbad"
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 4,
+      "annulled": []
+    },
+    {
+      "batch": 2,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 13,
+      "annulled": [
+        "Libre-2026-2026Libre1Mod1:primera parte:0:20"
+      ]
+    },
+    {
+      "batch": 3,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 15,
+      "annulled": []
+    },
+    {
+      "batch": 4,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 6,
+      "annulled": []
+    },
+    {
+      "batch": 5,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 23,
+      "annulled": []
+    },
+    {
+      "batch": 6,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 5,
+      "annulled": []
+    },
+    {
+      "batch": 7,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 1,
+      "annulled": []
+    },
+    {
+      "batch": 8,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 14,
+      "annulled": [
+        "Libre-2026-2026Libre1Mod1:supuesto i:1:2"
+      ]
+    },
+    {
+      "batch": 9,
+      "groups": 15,
+      "occurrences": 30,
+      "options": 60,
+      "matched": 30,
+      "annulled": []
+    }
+  ],
+  "rows": [
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:1",
+          "q-b79c71f20ca12ade2e49628a524258fff045f3616cad0526fe0a717620194cdf",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:2",
+          "q-e4cf31578733653bcbbf53b21d286964578e99c8dd7f5a36051e5ea53f646fdb",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:2",
+          "q-6471b1ff4da1404c67b710fa02b76c8804b587043acd036a529dd2a1f7dc3cee",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:1",
+          "q-3b0502c55470098a75cbef1a2743d43e9496fa52f9c267571b36fcf55d12cba1",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:3",
+          "q-d42ae76406c11fbb1ea02dff4b14169436b7986e80a6d699358e66686c3f529d",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:4",
+          "q-f411d8118461015c32958cc431f19d45144cc1ff9431f4360ebb2a3e6998645b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo078"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:4",
+          "q-637d5d97924a3fcc0f92386b34d654ad78fccec67629ac0bc8ce6e6981baecfc",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:3",
+          "q-68c09cdc3264383382e282e437b326eec54fbd7244428d0a81d45a28e04661b8",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloIII.CapituloI.Articulo066"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Constitucion1978.TituloI.CapituloIV.Articulo054"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:5",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:5",
+          "q-ffdb7a49c9f3c1efcc102380f8efb1d48a0eeea400392eab422e3cdaecaa5e3a",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:6",
+          "q-f0345de3cd0501f6e6c5499cf9239de7c8a5a9bd35eca2af8040a8497753c7bf",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:6",
+          "q-7dfc724a41edbe8e55af9bf0d2102ab960415254d920a36493accbc780da4df4",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:5",
+          "q-912d0dcdf54de0e59f2489142be0ff03713f93b79ffdcfca4fe24e6905fb8cf0",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "existing-wiki-outside-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:7",
+          "q-e912b80feb1e947adbddda2f6bde92a22d21d1407978df5586e71bf9ec404788",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:9",
+          "q-4455db92ae8291a60ccc216a581135e0704e52cd90ba2c44d2ae99d0aa9074e1",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:8",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:8",
+          "q-8ce88f64ee1f377cc2707f72164eeb324df88dd756d3e2c98e0168055d15d70b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:8",
+          "q-0760faf3bbc003ea00b9ff849c4a7217062d0e2c29f52db3cb2f5702afb27597",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:9",
+          "q-f36048e70674db92c85f3818b77309b4a794149ccc6daba60eee9a560daafaee",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:7",
+          "q-bc54be07555811980fc7184260e6ac629d41cf02348261cb28ae88a1115ff88d",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:10",
+          "q-fae332eb23ba8efa11a8a1f3d5ea6bc401765e3e3f5df36b9a53d5a4e5d34e83",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:11",
+          "q-46d36826b387101ba9f051856ece070ededc547eb15a3ed18610bdeaf2d9214f",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:11",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:11",
+          "q-a71ff195f118a569c2abbc9d2ddd7d1322e651eb7e15731d794e21e4b5dc61cd",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:10",
+          "q-fa873a05ca2ffc041f5db263e6bb0fb41b40cc2fcd54d7f1dd6215d6039144c6",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:12",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:12",
+          "q-02030d84d39b093af3f58cd95debf7c53bdfe8403fcebbfe8e45f4e12aabca2a",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:14",
+          "q-9c3b1e501cb1d14a6460609227af0e36d41f2955ad7c3e8e7ee1aa2f1a923ce9",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:13",
+          "q-aff857f9b70ab97be7f04b91714e5295d9639128698014791172d068d2766172",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:13",
+          "q-cac152261a561a8273bcc6085d2d0e75b39beaf0bf8f7ee4d36f61eee6a8a01c",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:14",
+          "q-af3e23a871d320529d1cf76d0ec8c1988bc54f0fafdb555640728e0d6b04ccd3",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:12",
+          "q-595c71f2952c0dfff463c2bea5ed7ab6b7dc6e66df75aac242d0a4483106fde1",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:15",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:15",
+          "q-d346632e7de75e8c86b2422cd89e6fe79022f489d406c5f48e668d24811ea821",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:16",
+          "q-4ce94f98012313cf36e408b9b27f82382411be3b9fa09d966c69d230ecfef41e",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:16",
+          "q-d6c3a03e7528d28dc248a5028e4bbc77401350161a5551361c7166d666a574bb",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:15",
+          "q-bc17af1d54af4f24a9a0e21c98d02e5292a5091c91c3ee61e2eeefd3e92eef63",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:17",
+          "q-2be69705e28e38294b569a75ba0fe20de159e73b4e336b37e4ed297f61c873d5",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:20",
+          "q-2a2519d2e2dffce6fe514885fd9c039e29250303101264e95770faf4496175da",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD4de2010#ref-kb-eni-da1"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:18",
+          "q-bf539405141cf417f87a0f106a0f8177a31d5f832e7bb0251512e1081fc5c240",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:19",
+          "q-34ae3e7514e4637ef41d0b93278b4a054f82885e87991f04e0ef5a8d79f32fbd",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-compromiso"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:19",
+          "q-761c85b51105a6a2e0bbfd794c3e61dbbf67cae4566521d05eb82d4fdb3e19d8",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:18",
+          "q-40961e44ab2b03c3d99287d1caa66e58cb44b0898101cd778ebe7bcfef69983d",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.BOE.RD311de2022#ref-kb-ens-art13"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+      "official": null,
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:20",
+          "q-9bd50777ad87eb88b94c0d584fca79ba855aa8baa1e98c541aa290feb3ddd0e8",
+          null,
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:17",
+          "q-c8d5bf6152d68e6a30d58b5df5e3cd03c48916d4d5400dd1013a17314b64562b",
+          null,
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:21",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:21",
+          "q-fcef71fb9c82e7f8318a9f809718b5c030c5f28c650cab1f4ad58a2ae2b2da22",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:22",
+          "q-9b74c57c668d500226d271fc92f2af3e508b485ce3505cdb47a5eee062261d95",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:22",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:22",
+          "q-9b004bb10bd043cf7f888aed3242dd906e2622150ec045156483039ec4e65a2f",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:21",
+          "q-f491b0bc037314618ef5dd0e9089181d6ba2f95484bd59835a0a1dafe08cf1ea",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:23",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:23",
+          "q-b4050a141d8673a5b5d4c3c7624122f6b807cbe56c11d59f9293b69b0078ed53",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:24",
+          "q-28f030f3b9c6dfa14e41eebf03e3e7b427560e513fc1610702414e8f438108e0",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Computer.Architecture#ref-kb-cpu-cache-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:24",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:24",
+          "q-6f1fa0502ffde1594a7f9e79b02dcfbc088a249e821d451927e9de607d93e14e",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:23",
+          "q-fbb7c1ef09af6e95b4df23f4996f3b0b2aae4f3534e3ba9170e54dc52c01713d",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Computer.Architecture#ref-kb-system-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:25",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:25",
+          "q-0a2c191c7f812ec3f2d032aac5bd707ad7793181fb0e60e510fcc53040ec7e0e",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:28",
+          "q-07af52458fdb47b55ae5cd7ab980dbbd3c76f8f0e03c4685a18ddf89ba0dd88b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.SNIA.SSD#ref-kb-ssd"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:26",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:26",
+          "q-566894cdc5d74952200dddb804458e514c3f510612cd42f4df24722150d56510",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:27",
+          "q-2559f51876c3817e629973d19ad04fe2f707c7d7b0a5166d52c180733f3f2890",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.HDMI.Specification#ref-kb-hdmi-bandwidth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "q-a83eb301e1c5a759692562bdd27592cd34fc21cef9aaccfd13f54b25cbd0acd6",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:26",
+          "q-eff531953cb416520d9b51f912cebd74aeeebafb01cffe983b94272fb1ecc4cb",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Raid#ref-kb-raid-levels-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:28",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:28",
+          "q-e422368d93bee5b3d232f0b7d630786653e97a077c872ad7277fda4e7aa70cb9",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:25",
+          "q-92ebaefff4640626fc5945d65583c3335abd67c727aa980cf7f037727e487314",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8011#ref-kb-ipp"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.USBIF#ref-kb-usb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:29",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:29",
+          "q-b6e0356495ea51390d3b8f55342c3301133e5f071bf35b3ba738a4305757fab9",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:30",
+          "q-bf48a9f3b954e6cb4332fa353a884dc48a3de171005ffa1cf8e60e4efb0e543a",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC4180#ref-kb-csv"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:30",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:30",
+          "q-4a2d175d852799540c5bd7631990f10e7c0cc2475ee6f6ca10aa23d0f1c6306e",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:29",
+          "q-fa3bfe9126ee1f2d55b7387e08c88e137071addf03090b252b9ae036819b4a38",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8259#ref-kb-json-types"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:31",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:31",
+          "q-4151d58c629134f46d41bbe58d0526081bd4a6e137a712371e756f2978a83a52",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:32",
+          "q-8f1ced38baef1763782c4e272475095b9c6dbf4573775131552fa8fbab042902",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Android.Architecture#ref-kb-android-kernel"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:32",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:32",
+          "q-734601419696337c6f8b6a0943b819e3e2064bd034f5dd3d49ba46ed2772bebe",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:31",
+          "q-43194b5decb3992f5793ba3a1b4ec252d1eb3c011db6936ee035884ecb470c0b",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Apple.PlatformSecurity#ref-kb-ios-sandbox"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "q-045a6ab26173dedfabc81863846634810667aa564452a7efd1c4e0e8490f82df",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:36",
+          "q-b13f661bf228ad6032211c8d65da8e55cd41015094b107d9e10002bc7cb763c7",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-nosql-types-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:34",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:34",
+          "q-f4cf3f096e4fcd09f6ac4adc14427c305dac3be45c6442886218d596efc002a0",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:35",
+          "q-fbfd4cf8b4b5fa15102ace7b2224370beab9848782d5720de43f86a4d657ec04",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:35",
+          "q-dd5725014a96693d1ff823e7415de89fcad08c9993728c806527bb5287992789",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:34",
+          "q-a7ef0509b459a3e7b858d6c6e0a09617436849d34511306d377eac490f77e20e",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-object-identity-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:36",
+          "q-8815abff8e24068050cc6967fa9608562dd6c682ac8040c0a12e2d3c62459ff7",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:33",
+          "q-5aae72d4774da9b0a40f0dbb784a8347a6c8dca9d8a97a982f74e88b3be38e2c",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-nosql-types-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-nosql-types-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Database.Theory#ref-kb-nosql-types-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:37",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:37",
+          "q-0f7ca55f691f34901e08eb4488c2d28dd9388ee0ce75f2342dc2d8445a5c6a98",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:39",
+          "q-d2f87ef1c505b24a808bf12ec9dd09333069c03afbb1a83f78ab8e40c3db5536",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kimball.DimensionalModeling#ref-kb-kimball-outrigger"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:38",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:38",
+          "q-dcd284625a1766e329015cdf8483c8b209f8c117951a04ae12b8330a5f5b3fbd",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:38",
+          "q-8933ed40af498d5c324d6668aa8014b69673ef33f95d8b327d4442179854d764",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:39",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:39",
+          "q-db83d9894c48462add4a98120fe65f48d8f96f810cc28498be89ebd488f0e3e9",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:37",
+          "q-020751efafba8997b54ebb01388f9f0305cc64fdec34548a3f9886ae53ed89b9",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:40",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:40",
+          "q-c02ff6a092625464606163f5bfd03916d82ac613d763d6ed8b6be6c36433cd5f",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:41",
+          "q-8bfe1884c3597ebcbe072575541e9fd1af462247f2a115320a42b579a48e9868",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:41",
+          "q-523e8534f7cbd0027e4915a83e8090ab5a6dfc9903da0fc9aeec6fef38439c24",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:40",
+          "q-d73bc1527bf940d924894ed063f61bf2bad353e43f0d378dad1c1a8ef2e9b5ab",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.DADS#ref-kb-red-black-tree-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:42",
+          "q-7bbb85ef1949bde15642ee12d958d5f21a11648ce4a951f863eb4be6bc334f3b",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:44",
+          "q-e3b5276e7992ba85fdf18c09a8bd1f7b783364886d62eb5d53cba78a99890b85",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:43",
+          "q-dac4276ff9d50cadd9f58dff5d3ab947556e7c732097ae72b8b97da220326fb2",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:43",
+          "q-4bcb3b401e93070345269cb68cd45aa1a109c795e1e1d10e265f3af44e4bd499",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-transactions-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:44",
+          "q-dcf28e8a8fe9a15947023f6cdb2db2940382a7b1a80db72f1c40e98226a53784",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:42",
+          "q-cd55406017b247f81c230f44b795ff51c1926bd5a09bb5df418a57d0d803ecc8",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.PostgreSQL.SQL#ref-kb-sql-trigger-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:45",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:45",
+          "q-1beb70e66bf834ebbd734932f355f785534cf698f1782bc0c2d52e2fbdc01af8",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:46",
+          "q-ebc7a185f1dd8b9d5b17fcf0dfc76a8b22882a938b72a46f94d4f7e2e8365383",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:46",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:46",
+          "q-2b835cebadca083ee580b814bccc9340442a472826a7d8ca577f119f59275e9b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:45",
+          "q-aaf96eebc450312bd174219283c8ba74e695713c3cd5b847cf2fdcd2aec23a46",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:47",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:47",
+          "q-bad77ce607d9694c2ab9ef1e7933e8978400ad24edfa6628a576d2c402b7372d",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:49",
+          "q-3b22ef04656ebdb12efe06dfb4290cc3eeee7f6b34fe2738535bbee6aa45dd48",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:48",
+          "q-353bdfc502a8bc240e147c8fcfbc2887e2c288ff04edcc4e885e74cdbf91de93",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:48",
+          "q-2ab63d909e4734f78da75f63f1c595ceb5829661ec2a7ac45166f63c23b16ce4",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:49",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:49",
+          "q-43d5e8140048e8088b7bf8dcc41f716c128ba6192ae8eb977f0b9a530ccbdebb",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:47",
+          "q-8592ab5121266a129a0f214550cb7374a5df5e38686a0051401797d27aba2b0b",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:50",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:50",
+          "q-8a7d3e64882733c23b33743e9110def47331b7f65cca9396aa07d7f76e5dc0a5",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:51",
+          "q-82156c75abb7aac6c08d905c73710647dd3d336f2847f43618884810f96a63d4",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:51",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:51",
+          "q-ae5fd73b749ee8af5599a32eb40b2a12273139d2ef7f99097f321a9bcab55b14",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:50",
+          "q-a6c9beca4c94ffee43517a04a7d6c7922d2659c6f30f14e026593c30f563405e",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:52",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:52",
+          "q-ccc82927681050b85e4b63d68531b2b1a3c7b0a1c742d0dac9458f2cdcd8da15",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:53",
+          "q-2420eafe45d91cfc41b201c1f96dd6890374af0ec35b982ebbf9ab9f57448496",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:53",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:53",
+          "q-5b9d55afacff7537a2295dd6363ae304a10b6da78e47813f8e9e3319b0789c27",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:52",
+          "q-6f796a8ba5ed0791a011371275c8b7ddcb00eee6d003b5e4c87a1bebc2bda79c",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:54",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:54",
+          "q-bf5885a121a7a78a4cf0afc933c2c986dadb38aa7666c5fcc2c64f73220eaee8",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:55",
+          "q-c69240f24f8453217b5daaa404dc183b1eb66195884c8ccf9c88b9211c5d3e2d",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:55",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:55",
+          "q-d8c5e7b4fe1a8b93cb848f5d9c10accfb4b8c082e2e3042fd417082d86290598",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:54",
+          "q-89b361ea09e4b88ad7cdc2b7baf2701381197b074940414a27afb585a3fb1156",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-mfa-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:56",
+          "q-4ca393dff04d4b85fb09ea05a1b07b977777bf6063fd010236804a58bdddec50",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:58",
+          "q-1da90c8958b77d10634016b8d4928d9b27262452af366aefb99b6a5e3626a6c2",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:57",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:57",
+          "q-777d4f9965a8d7d4de7ab317e6a4dff27b460c50aea8c7b3d609e95608bf8f8a",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:57",
+          "q-f3726f48028f486dcdb315399bcaa5f6c3bddc71a3a288fbc3f31015108f690b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:58",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:58",
+          "q-7d341a61162f6bf95efea184436bcf92b7d6352c3324af2842bc1ba5d462b51e",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:56",
+          "q-f0fc924cd32325a1a657f46af3a2bce12754ffe96b51b3d370f77f751aaa99a6",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:59",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:59",
+          "q-e950683950f71c08f600a41417721fc21bbae44199e23de934819ed5b2a8dcde",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:61",
+          "q-30bfa6bd15248afbd78208a5c1d165acc9001472664ec8cfa862322eedca3640",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.FileSystems#ref-kb-filesystem-interoperability"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:60",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:60",
+          "q-6bc71487af34790b98b863de4367c60889b188856e85c5b03ee0f3c583a12dc6",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:60",
+          "q-0e6e5585cb95e1358576955ac5177f96a67108e5c47f6dd824e5187fdd0dbcae",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-tail"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:61",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:61",
+          "q-8419f44fb6655fbcf0a0d884817c3f7097c9a8d6282159a5aacc6b65118d406b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:59",
+          "q-bebed3b3357fae199c88ffb6a20d379aecb0c8efcefaf20d27e72943d4d2e113",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-cron"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:62",
+          "q-5c0f4bd7b715df000f11807cd95aaa794bedbd825826f8b5f3046aa95b8d5c2c",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:65",
+          "q-a52d94bcdb88e469ca26a5b276d311f695379f6d7bc9dec9f9a3330cd1cf12d5",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Kernel#ref-kb-hypervisor-types"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+          "q-8612059f857a29c3bf1322112b661f70cc5a8d5e0b54d6dee73d2fe05b6f1684",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:64",
+          "q-481794bcbfa017fc87ec7b970dbd23d656ce213f594187466438caf506fe8201",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:64",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:64",
+          "q-c1a946c1163722bc47f4cca3c8fbd2910e5d4b883a12e9d88848fb6eed5de5d3",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:67",
+          "q-6f8dae43614b884b06b6859ff20800976dca2af4ddffb6f2a36f40996ce0f880",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:65",
+          "q-de2cfbb1369b5c9823993df21635c12383495cc18a7a1226d237e58527ee5442",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:66",
+          "q-0e82267e6377c98d06137c9fe3da2e752d8d22325580d2a4f802ed9b69bf91e4",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-service-protocols"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:66",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:66",
+          "q-3ab502489a06f01cdc3f6511f3f44cf75e6d0746d192933445983a42cc3cf7d7",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:69",
+          "q-3ee3ae827b8a1ef8fcbfbc535d4492952be2b15856376fc690a6acb626f3c074",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:67",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:67",
+          "q-c383dd3ded415dd956e743a01f2df689da65de620cc71f36e71980ffbe771c04",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:68",
+          "q-f1089f6bb52c71dc7188d268c8e91b973d5b0a82301a4e2ab4974312cd8311fe",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Cisco.Switching#ref-kb-switch-port-security-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:68",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:68",
+          "q-86943f3bc07778025235ec3786e8d747953a86bcf8f761ee222ee64f191af58d",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:72",
+          "q-1bc968c27a362a92a9aff043a2ae38145b92780044062c60069e9f538978772e",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.NVD#ref-kb-vulnerability-nvd"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:69",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:69",
+          "q-c424127c9e6e267f1a0d5c87a6c2044712a0c21af657ec59e64d99b8d9508ddf",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:71",
+          "q-19de42fbeaec932e711935a5e24980d22c16f0c045169ca0feb98a6dccf3c92b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:70",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:70",
+          "q-23a1de53868a0195f32bb1d0a3fbe565ca7c394c489ce1ac2e4916818d9e486b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:70",
+          "q-6319a36f409105707d1c62b1c477e987125d9c079775dbbd22e83742c9f9923b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.TIA942#ref-kb-cpd-tia942-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:71",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:71",
+          "q-67c02dd6159dc38e74abda94524c2f0be07b8b40ab176b8a5184d5c1b3b4290a",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:74",
+          "q-58f68db8d05996dbb1f53afe803ba1eb83d438c4922bc27ddd8a6a5bacc533be",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.ITU.X200#ref-kb-osi-layers-examen"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:72",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:72",
+          "q-b10947e147c5e48e164b85881910df62ccfcece32ef67427fe9ed831b039b7f9",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:73",
+          "q-75aa4be8ab03c3eb811a9ef716218f48c5f53f49336f749ba6323baa2d3319be",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Cisco.Switching#ref-kb-network-switching-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+          "q-724f45dbf32a7c7a157c5506940912d81479150458fcec3f97a1be4f6ad1e249",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:76",
+          "q-a97fed223d08f7734ddd5f66168bce9614cee189951be5d6ddb961598a223ef4",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-cidr"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:74",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:74",
+          "q-aac4239e9718c3d1022ddfdd0ffedb8b0f6b3b77e7bd3c80acc440e9d3d34fc2",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:75",
+          "q-4884b67a6da7228ead4681b1e51b2945ed7a4c6b9e528d89185845c1543e07e8",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8200#ref-kb-ipv6-hop"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:75",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:75",
+          "q-3c6f1b53d92004d90a083ccbf407dd6f9ebc000b077b8c36fb3684873e671fe3",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:78",
+          "q-7e1a71b9faadfb0f759e6e06e8fc0b1c1b312191f5856692d1e53caa5a10dab2",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8446#ref-kb-tls13-examen"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8446#ref-kb-tls13-examen"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC8446#ref-kb-tls13-examen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:76",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:76",
+          "q-9e1eabc542c18b522519e30ebb791ef92cb579cb89098fb0415ed09f80aac97a",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:77",
+          "q-698c8ee920169a765582a4c98dc11ffc796d96a5c57a7a783b243c63a5726aab",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC9110#ref-kb-http-status-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:77",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:77",
+          "q-f6de3e920c13bcbdc3c5e4141cfaffe3b56b942cf20747d02d3b8a49a54e0b50",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:80",
+          "q-a8c5965a5bea138488cbe2fc3b1646e24c7c207ab862fece92777fa62e87da05",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.CSRC.Glossary#ref-kb-pharming"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:78",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:78",
+          "q-9dede3d1f22663f4de7f2ae97523219f379ea1f31b82764f0374a7e92d5cfa4d",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:79",
+          "q-0b0c232b30b63532f3a4ef77b658a5299624e9e9ad6099f3c006de73838ef4b5",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.NIST.CSRC.Glossary#ref-kb-dmz"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:79",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:79",
+          "q-54d2306f55ffc079629827c8f19350b867c1bf8c41307cbe56c6726f4180523d",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:63",
+          "q-696a9f83cd7786d58e6846e41222e4091155bc59783e6a55ce3f0b21f9933794",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Network.Topology#ref-kb-bus-termination"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:0:80",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:80",
+          "q-54fc3c364d90b9d9c1e1c1932aaebf48e4758fda2e2dec4435280055680fd59a",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:0:62",
+          "q-f1169db9d7d506f1c5a86a4a146eb1e1936860aa0f5ea5af9a7f2899aab49c26",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:1:1",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:1:1",
+          "q-40fcfdae032790d954067e8c9be7239d45e0df1d5327fdef52f22381346974a2",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:1:1",
+          "q-f708c0cca19112a2ce3041fa3dfb1a511527785baa3a8612c5395ea391841e45",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:1:2",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:1:2",
+          "q-c6675afe902f9194fbefb5e05f9350c4bcc48080fb03a021ac24d0c1e46315d2",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:1:2",
+          "q-f46e809e369022d1477f1548360afe5c25bc107b41322d17373bc8f01a8ef177",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:1:3",
+          "q-e7c78be71880146c03fe1781c9321c1cc3c5ff54491ad8b5750beb5b20f50ba8",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:1:3",
+          "q-fb10e701b0c42b08c6f5a2d93c7af1fa32da66b720e23b3599fef5c749d04b51",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:1:4",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:1:4",
+          "q-987cacc87cf24305b1208688740c251da8ca41a6a7eefe6d0ad3ef541aa2bcda",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:1:4",
+          "q-e9b864121ac5190650bd2807fbd96313428ddf7fd4470d212258c5d3e0950c36",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:primera parte:1:5",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:primera parte:1:5",
+          "q-214c7e4e3af5e88d632e05f17002db2413295625b834abe296ed732ebe4dd9e9",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:primera parte:1:5",
+          "q-5e0d5f4475042393173b4182f81a34986a3f9003eb45f852fab813788a8e358e",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:1",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:1",
+          "q-18cfb8315f49d8e1dbe0d922d32f8ad1821971ff84249b3297a89e9d1995ae99",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:3",
+          "q-b746711c51e9558c404cca45d9e1a569fe27d1fefd55ec1e5e253ea129af80f8",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:2",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:2",
+          "q-15ee0dd079547e342e151ffd37ef5b4151e4ac5696bc05fecf81fb3d0c6ea30e",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:2",
+          "q-0fcedb1ce67aaf034b7123c643b1af26d0aee145dd8b27910e1488256261b8d7",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:3",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:3",
+          "q-a31e893ad87003a495252a7b0a74715ecf18bc31ae2f08647e078a59bf25fde0",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:1",
+          "q-3587adc9bf1cc883306d59fd202bf424c51db05d92aa29524b2fbd6749e7d8ce",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:4",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:4",
+          "q-932ffc0289c74aeae9eb32c35811f628d01a7c092e30d1f638494c721fd9c4c6",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:5",
+          "q-af0367585cbb59221c95d4227db2420bb733db2fdb967aaea5d56c21ca80e4c4",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:5",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:5",
+          "q-9ba275ddce04dd22053bd8c95666865aa3db30ba4331722284c935eda1cd885a",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:4",
+          "q-5cf741a5052946a67ea883bdee91bd62058c983f978ea25bd9f38daa4da04102",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:6",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:6",
+          "q-7559b607abacf7ee9c1df39a0d6da7072419f15cd0449a11522c5d205d3499a5",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:6",
+          "q-f9aaa91607ffc1e19341ff52ef185b7e7b446bb44cd4752c42666fb1449c9956",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:7",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:7",
+          "q-622a0a0ec50416ca74de95813f077ae079a307f3959a45dc0d46defaccf30119",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:7",
+          "q-a740edbb64d14c69f34f857b2b0c08748138a00aedfedb1ba9b214fb99ad3de8",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:8",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:8",
+          "q-ad85a4095c006842431facdceb7b482f5933cb8ec501acae637b443d61c53bc3",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:9",
+          "q-9b0273538db00a488326e7f317a096f930b234c2e765aae28f2d9449bf65f8ea",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:9",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:9",
+          "q-0854a89c9a9374667f1669f9b5f56ee66f457e2c769481c672983c899ec518a6",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:8",
+          "q-724c79831315a5b953badaba33e960006e5f6166103b5e68062e1054525993ff",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:10",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:10",
+          "q-7c239adc549b7d15c5149a0acb6ae3c28c581a9630cd9ee02b7f9976ac28b3f3",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:12",
+          "q-43c702e00f2d1022d2b24316b63c72905d683ad7dd931b300e1eefd5a68f9dbd",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:11",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:11",
+          "q-c2699c2e6eb1128bcd8598cd63ee4906e353f2699c563d53cb117ee18b9255e7",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:11",
+          "q-a60913d09c497dfc598b1af98cd38c53d81d5a392b4b64c55a73c249e26e303d",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:12",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:12",
+          "q-72db37d1bcb697caf026c5ad8b575caf70ad2c7176545f38f80948ba3d5fa58d",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:10",
+          "q-0dcc0dcbc19b50931185b61cce9e1c882b42afef6d737ab444d63da98ca1a7ad",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:13",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:13",
+          "q-2e43deda70d054711000cda07d098672a188d02e18083e776d509d4fb2472362",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:14",
+          "q-39d5386e166b9f6059e6add4c3e86e4ddb4f7d367038cb182b4960458e225ca7",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:14",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:14",
+          "q-246d47c7b7fb992ed2cefc5d664a65b1f4d5b22da4d3a758edd300f8dd37d617",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:15",
+          "q-77a447a531f6c3628c1d13eb681f543cd894fdcd4d1c5c390068df56dc8556df",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:15",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:15",
+          "q-80f945db864fdf3e4eddeffe11eaf15cc737a6f473c8deaa7448922eb33661db",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:13",
+          "q-c32d9d55c92b0ac752efa676c6e1a2e2fb0022abcf115dffe90809a8f8b6ab15",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:16",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:16",
+          "q-0ffb226d6d19bf765fd7c8a2e1c076d364149cebcdae3be78783e392237cd523",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:18",
+          "q-1c878ef58cc63006de95485828631b0747604e9fc7ba2cf5f966323ce5477a41",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC9110#ref-kb-http-status-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:17",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:17",
+          "q-623c5ba8d53694af340404d17a31ad51ca61a39102e47245b02963a1aae7d064",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:17",
+          "q-bc9b4250bc189f06cc37321f0856de7d5998cdc112ff6c2189e4b4ebde7c3575",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:18",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:18",
+          "q-9b2d440f76519d7d3de5b2cca0f47aa1804a1b9c0880ddf1e4c7fd25677c006f",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:16",
+          "q-3eeeb6ed7cdaa6f77a13dc1e8b35ea3ebed193f86bfe4aa6c6e425ecdf0ddfa5",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:19",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:19",
+          "q-5f9665e3996129ca7ae42e748e31d4c343774041d08638dc285fc33716e45e78",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:20",
+          "q-8f85831ca02ea179e18f49d4de59fc7a40dfb423aeada5de53230a56062f5bb2",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:0:20",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:0:20",
+          "q-d5485d4967931032d07c56114ed08ca5968f17dfe98d8afd6aab8d5d2052d4c3",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:0:19",
+          "q-5079f2fe1c6f48eeadcabf9432adee6cffa468d1ac07945a5c067c0a5b66374b",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:1:1",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:1:1",
+          "q-5642078a870118eaaaa3764f27a6fa6d8a360a614ede4fb171855bd588fde3e9",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:1:1",
+          "q-f61742a009c6b09e974ba9703d980b22d833b389bd6e99ff79084cd90e697905",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:1:2",
+      "official": null,
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:1:2",
+          "q-f0d2fb83317429eef6ee08914ff4ed1688e62fdba01bc1f6591c1e9b6b71f73f",
+          null,
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:1:2",
+          "q-6254f8aa38fec5bbf42795168c41c6f0c22101c40d94b1c371e53ae3d3a6c6fe",
+          null,
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "annulled",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "annulled",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:1:3",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:1:3",
+          "q-0d94aea069b76ee15ef1a3eea1b3975657f17ba29624ac8b3bc885625dfce0df",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:1:3",
+          "q-c5535f9cd58bbde78b3eca347c19170b01c29a375e20021421ce958dd0aa671d",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:1:4",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:1:4",
+          "q-8007cd594f0fb39250dd0d019fef6beeffbbbc768e3dc31a16d4ac0c2f3e162b",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:1:4",
+          "q-d38a90003fd5aae5db30fedd4280b4fc75e1b9d68760e4b21207148199c1bd5a",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto i:1:5",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto i:1:5",
+          "q-b011b78f3e57e0286708b6f4cabc09aa2b9d757b2dff590dcc4962ef9d66a49c",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto i:1:5",
+          "q-697dcf7905e7ac305a0496953628bb18f9bd3faf2f587d69e5b365f6ad586110",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+          "q-2b4f9329f4554e823f66059bec49080f793f91cc82a660611ffdd17e411dc724",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:3",
+          "q-7ecbb56e025c157177e56b63e494ac4ebb8dd19ac39563873a930a921019429a",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+          "q-603beb9d2f28ac36fb1bd40f8dcf7a180c590127e1ed9d0d289da5225eac6707",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:2",
+          "q-741b4db4a31a1378985a8bbaa19c54392fe38db9084765ab04abd67b0d4c8c2c",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-capacidad"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+          "q-9821417e17fd3544892e9ef36edf627d5805bbe9bc7a1c827e6d1c790304ee12",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:1",
+          "q-fdfbb70a2c15b7dd88677065d531e7c097630fb399f57ac82f53a46fa5c514c6",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": null
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1812#ref-kb-ipv4-limites"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+          "q-8faac061c6f2d8968c4affe9315fd9d3daee5e364eb9a75ec793c5fca2d9ca67",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:4",
+          "q-2f330cb5aed3413ae7c2fe4f46d1a9d1266c09535b57d201d80b3c90600568d0",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.RFC1542#ref-kb-dhcp-relay-examen"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+          "q-a60e01ef85934524d486343ea099ed6a6fc8d0b7337416f027b7c41ca70dc2ad",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:5",
+          "q-cd5e67fed7ba881022d9542525fd1ddb66287f5657e1978f4e4cd7c42e3a2483",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.Route#ref-kb-windows-route"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+          "q-24d1502b484f3db68779f1e1f675d7a38505ca32d31aa49b2dbad917c3fe9a04",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:9",
+          "q-19f8413e74e2314ead8ea86aaf9c28b060dacf762be2adf12e5fec47f4b2212b",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-systemd-services"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+          "q-20c0e957070866f0eaa3d23d0ce3c1f324ba3f18f248ee153c4c9ada6d60ee52",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:7",
+          "q-1a1cd4dc2b5756ea04dfe6bb1cdeae31fce346e5bcdbd85d7a83c6335d4f20e4",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+          "q-23b43d2345b87791fba3e52e18c053b94d58177bc44828907143270bb40fa5e5",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:8",
+          "q-b545ebfcdbbc5c24fa38fab968b81581c5a98beb627cea915af8d1c59ba7c2c9",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+          "q-0bb7567bd4297cb80a5740831528de05dc8ab14da32fde1efafcec0949287841",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:6",
+          "q-68196f7538899e3ff6884005dc10d0bccdaca139bfd1392ee134d21619708eff",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+          "q-f91587f0303a1dddd81806d0365d83d246ff5cd14e67fdeb5da99ffd221ca500",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:11",
+          "q-2d1745109e784c230ddfbb09bd8b1463ed5f90c43fab559f24cd2b5fb78fe472",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+          "q-68c0aede4ee86fff4e62b9c87c6195b0691e73fd52e7c59178adc66b6da542aa",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:10",
+          "q-afdf4df08e6d85dc4b9867a8f5d7bde4f7e4cd8df401220e8970b5cf8f63d8f5",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+          "q-9f8431b3a6991a4701d4bb54e40303a9595b5e6954484ccc28a37399bf360074",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:13",
+          "q-bd8088bec4d3d687bbb2a71d148069b597c94cb358085a30c1050658a89788d3",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": null
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-tcp-diagnostics-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "q-f130828426b3c120a06e9d5546870f0e671b7004972868882f20da8fc4987401",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:12",
+          "q-d0ca419d63ae21604427667677877f213c1647837565611014da6ff15593d0a8",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-tcp-diagnostics-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+          "q-2212660bd1a00dbd1d3035c002d5206735fcdca3ed4ee86a1edbf817c3625dbb",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:14",
+          "q-cb9c28671857c500006b53a59db9cb2804db73df97f70fba10b82de0685e8033",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.CISA.Backup#ref-kb-backup-321-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+          "q-93070085cdc64e3f39a7240335c753f4df13cffcfcc1039bed6bb45869aa7939",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:15",
+          "q-ed7a7a128c7e69d12def073fac9b506dfd64e07c32016e5f6de45d9fa78fed56",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-tar"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-tar"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+          "q-0f63b166025d34fe056ab494a37b1968ed07bde96e2a42283547863aa528304f",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:17",
+          "q-6d2bdefad78f6d062dd5e4c71452b62ec63c3e95cfc4b635648f5983f6097d43",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Linux.Manuals#ref-kb-linux-audit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+          "q-97a2057f5080d1c6da423ae55b22a21e62ca2ac6585998d43a4e7d9a08509cf6",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:16",
+          "q-70adafaf4c91e1c81ecdd78dd83aaf73c3577b1d0ecc4d597d732a4b55e9b8e2",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Mail.Protocols#ref-kb-mail-ports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+      "official": "a",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+          "q-0781e037a588c156a21b37a71360d474f585bd1f570b03e06eeb98eec78fa1a2",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:20",
+          "q-1dc56244f9215c65883cc99f7ae36081cbe18c6953f73d4489b625259b60f69a",
+          "a",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.LocalUsers#ref-kb-windows-local-users-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+          "q-368c29e53abe7cdb9d3e9330fa706b5bdc2931e533b348b3472e4ea6e837ac8b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:19",
+          "q-c7ce344f5080d6e8fb2796d20ff3904babadef42de5f9a920103924da200d4c4",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+          "q-37f431bf2a3a21ca760add2a8c93b82ad656151fb51f9cbcaff8af5ac0dd300b",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:0:18",
+          "q-d3ea99ef9c2c380641c38e91c69f33f7df5af7878a6b189af16e671fe4b61a83",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.CopyItem#ref-kb-powershell-copy"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.CopyItem#ref-kb-powershell-copy"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "no-canonical-option-key",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:1:1",
+          "q-56792ae6dc207690e327d94ecbe9255e1ac70c7bce421eff17ae25f56c0428da",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:1:1",
+          "q-e5a1f44d44fd430c2cbd660ffa6cc45888cdf9125689e64725de0235cc566022",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+      "official": "b",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:1:2",
+          "q-ddf6acce25a865fd769e3ef58ba95e54bce829803cc57291ad98daf8513febd8",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:1:2",
+          "q-6a2b8e177a275a8fd99bf0eca13850e74b6922579e627f419da75d41b9e1b246",
+          "b",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+      "official": "d",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:1:3",
+          "q-3324bc67dcf76349c970c6256f0d9e052e72fbe6f700b0d2dc7ab50fa040f384",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:1:3",
+          "q-d83c43d300f953ad34f2d9b4f417e2c7a401cbb5a5bd055b346b3f05fa159b02",
+          "d",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:1:4",
+          "q-b1ba0f9c8ed53e29c94f1a7af131d7b97ab8e7ca0bddebd4739eac0fc11de052",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:1:4",
+          "q-5924bbefbcc4e87be0feef627540130b819c68db07bdf0be07be9b80f6c8df26",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "b",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "c",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        },
+        {
+          "letter": "d",
+          "previous": "route-linked-candidate",
+          "matches": [
+            "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+      "official": "c",
+      "occurrences": [
+        [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:1:5",
+          "q-e09330a3196e82da0c6fd7b8b420fd1c10cc75c1ef2c70fb031173dc922acaa1",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ],
+        [
+          "Libre-2026-2026Libre1Mod2:supuesto ii:1:5",
+          "q-e320c8bdcce2bc46bb18d9ae52f48f9e603ec63f81e69b955255ef38868429ba",
+          "c",
+          {
+            "a": "a",
+            "b": "b",
+            "c": "c",
+            "d": "d"
+          }
+        ]
+      ],
+      "options": [
+        {
+          "letter": "a",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "b",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "c",
+          "previous": "outside-strategic-route",
+          "matches": []
+        },
+        {
+          "letter": "d",
+          "previous": "outside-strategic-route",
+          "matches": []
+        }
+      ]
+    }
+  ]
+}

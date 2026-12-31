@@ -1,0 +1,236 @@
+{
+  "stage": "CHAIN-LITE-28",
+  "status": "build-fix-awaiting-ci",
+  "verifiedHead": "4822607a06bff3ba4de31bf08a0401fa28a11716",
+  "audit": [
+    {
+      "file": "teoria",
+      "total": 80,
+      "annulled": 4,
+      "pending": []
+    },
+    {
+      "file": "teoria-reservas",
+      "total": 5,
+      "annulled": 0,
+      "pending": []
+    },
+    {
+      "file": "supuesto-i",
+      "total": 20,
+      "annulled": 1,
+      "pending": []
+    },
+    {
+      "file": "supuesto-i-reservas",
+      "total": 5,
+      "annulled": 1,
+      "pending": []
+    },
+    {
+      "file": "supuesto-ii",
+      "total": 20,
+      "annulled": 0,
+      "pending": []
+    },
+    {
+      "file": "supuesto-ii-reservas",
+      "total": 5,
+      "annulled": 0,
+      "pending": []
+    }
+  ],
+  "verified": [
+    {
+      "q": 1,
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 2,
+      "anchor": 1,
+      "exam": 4,
+      "route": 0
+    },
+    {
+      "q": 3,
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 4,
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 5,
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    }
+  ],
+  "limitations": [
+    "Exact pending marker inventory only; candidate links are not semantic certification",
+    "Original W18 checkpoint not advanced",
+    "Primary sources, original figures, grouped build pending",
+    "PPTP historical; active syllabus review pending",
+    "Q51–60 and 67 grouped anchors; per-option semantic and canonical source granularity pending; Q67 historical"
+  ],
+  "next": "Verify fix CI, resolve any subsequent build errors, locate existing XMind export artifacts and certify semantic coverage",
+  "theoryVerified": [
+    {
+      "q": 51,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 52,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 53,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 54,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 55,
+      "id": "Fuentes.Oracle.JDBC",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 56,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 57,
+      "id": "Fuentes.W3C.WCAG",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 58,
+      "id": "Fuentes.METRICA.V3.Tecnicas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 59,
+      "id": "Fuentes.METRICA.V3.Tecnicas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 60,
+      "id": "Fuentes.Desarrollo.Herramientas",
+      "anchor": 1,
+      "exam": 4,
+      "route": 1
+    },
+    {
+      "q": 67,
+      "id": "Fuentes.RFC3411",
+      "anchor": 1,
+      "exam": 4,
+      "route": 0
+    }
+  ],
+  "acceptance": {
+    "required": [
+      "CI build and existing tests",
+      "semantic per-option audit",
+      "current syllabus mapping",
+      "XMind export and opening test"
+    ],
+    "production": false
+  },
+  "ci": {
+    "failedRun": 52509703057,
+    "wikiFastRun": 52509703075,
+    "failedStep": "Build site",
+    "error": "TreeTable empty node",
+    "suspectedCause": "numeric markdown nested list in IV Plan",
+    "fix": "74b159153c6841e1f6f7d42634c4b56c2f1519ac",
+    "latest": [
+      {
+        "id": 52510448111,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 52510447999,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "curricularAudit": {
+    "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+    "annex": "V",
+    "historical": [
+      "IV Plan 2020–2024"
+    ],
+    "review": [
+      "CMIP: IV.4/IV.7 broad scope; not explicitly named",
+      "PPTP: IV.9 VPN broad scope; obsolete security does not alone imply exclusion"
+    ],
+    "activeCandidates": [
+      "IV.4 network monitoring",
+      "IV.7 TCP/IP and OSI",
+      "IV.9 VPN security"
+    ],
+    "status": "partial"
+  },
+  "xmindRecovery": {
+    "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+    "directory": "docs/tai-kb/unify-2023-2024-2026/enero-2027-recovery",
+    "existingScripts": [
+      "assemble.py",
+      "exam_overlay.py",
+      "bank_overlay.py",
+      "accept-01/patch.py"
+    ],
+    "baseArtifact": "TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
+    "sha256": "a407de6f98502e1f54c40b673002bb5fee449f63c602655da22303656893786f",
+    "status": "reproduction recovered; private binary and inputs not located in title search; no new export",
+    "next": "Recover private binary or exact V3 and bank inputs, reuse existing scripts; overlay verified canonical content, preserve IDs; validate physical opening",
+    "previousDelivery": {
+      "date": "2026-12-28",
+      "originalPath": "/workspace/scratch/d404e61d6010/accept/out/TAI-Enero-2027-Estrategico-ACCEPT-01.xmind",
+      "status": "historical path recovered; not accessible in current runtime; library search returned reports only"
+    }
+  },
+  "directExport": {
+    "status": "blocked-no-execution",
+    "distinctRouteTargets": 359,
+    "existingConverter": "src/lib/branch-xmind-roundtrip.mjs#exportBranchXmind",
+    "limitation": "Exports documentTables only, physical descendants not virtual references; prose would be omitted",
+    "alternativeExistingConverter": "src/lib/xmind-pmd.mjs#createSemanticArchive",
+    "required": "Resolve virtual targets, preserve prose and exact anchors through existing PMD representation, execute existing converter in checkout with dependencies, validate native archive",
+    "artifact": null
+  }
+}

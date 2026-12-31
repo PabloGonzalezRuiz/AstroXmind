@@ -1,0 +1,4 @@
+"SHA1", //$NON-NLS-1$
+"SHA512", //$NON-NLS-1$
+"SHA384", //$NON-NLS-1$
+"SHA256" //$NON-NLS-1$

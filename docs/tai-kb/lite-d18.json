@@ -1,0 +1,797 @@
+{
+  "task": "LITE-D18",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "prospectiveRef": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+  "status": "physical-integration-complete-semantic-pending",
+  "rows": [
+    {
+      "key": "kb-bus-termination",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-bus-termination",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:79",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.6",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-bus-termination",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Network.Topology",
+        "path": "src/content/docs/fuentes/tecnologia/network-topology.md",
+        "heading": "Terminación de bus"
+      }
+    },
+    {
+      "key": "kb-itu",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-itu",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:75",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.6",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-itu",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ITU",
+        "path": "src/content/docs/fuentes/tecnologia/itu.md",
+        "heading": "Sectores"
+      }
+    },
+    {
+      "key": "kb-network-star",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-network-star",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:59",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.10",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-network-star",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Network.Topology",
+        "path": "src/content/docs/fuentes/tecnologia/network-topology.md",
+        "heading": "Estrella"
+      }
+    },
+    {
+      "key": "kb-plastic-fiber",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-plastic-fiber",
+          "source": "2023-full-close.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-fiber-pof",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [
+        "kb-fiber-pof"
+      ],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:72",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:72",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.6",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-plastic-fiber",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.IEC.POF",
+        "path": "src/content/docs/fuentes/tecnologia/iec-pof.md",
+        "heading": "Fibra óptica plástica"
+      }
+    },
+    {
+      "key": "p-vc-equipment",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N09"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N09",
+        "epigraph": "II.2",
+        "title": "Elementos de videoconferencia y conectividad",
+        "core": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-webrtc",
+          "p-vc-security",
+          "p-vc-reunete"
+        ],
+        "extension": [
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-qos"
+        ],
+        "sources": [
+          "https://administracionelectronica.gob.es/ctt/reunete/infoadicional",
+          "https://www.rfc-editor.org/rfc/rfc8825.html",
+          "https://www.rfc-editor.org/rfc/rfc3261"
+        ],
+        "objectives": [
+          "Cámara, audio, pantalla, terminal y software, resolución/fps/bitrate, conexión, WebRTC, seguridad, REÚNETE; profundizar SIP/RTP/NAT/QoS si práctico de Sistemas."
+        ],
+        "verification": "PAe search result inspected (direct open blocked); RFC checked; detailed hardware sources pending",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-vc-equipment",
+        "epigraph": "II.2",
+        "title": "Equipamiento de videoconferencia",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "18ece7f8b1c61053129318e212",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N09"
+        ],
+        "phase": "P1"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Videoconference.Equipment",
+        "path": "src/content/docs/fuentes/tecnologia/videoconference-equipment.md",
+        "heading": "Equipamiento"
+      }
+    },
+    {
+      "key": "p-vc-codecs",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N09"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N09",
+        "epigraph": "II.2",
+        "title": "Elementos de videoconferencia y conectividad",
+        "core": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-webrtc",
+          "p-vc-security",
+          "p-vc-reunete"
+        ],
+        "extension": [
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-qos"
+        ],
+        "sources": [
+          "https://administracionelectronica.gob.es/ctt/reunete/infoadicional",
+          "https://www.rfc-editor.org/rfc/rfc8825.html",
+          "https://www.rfc-editor.org/rfc/rfc3261"
+        ],
+        "objectives": [
+          "Cámara, audio, pantalla, terminal y software, resolución/fps/bitrate, conexión, WebRTC, seguridad, REÚNETE; profundizar SIP/RTP/NAT/QoS si práctico de Sistemas."
+        ],
+        "verification": "PAe search result inspected (direct open blocked); RFC checked; detailed hardware sources pending",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-vc-codecs",
+        "epigraph": "II.2",
+        "title": "Códecs de audio y vídeo",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "1f1da8c7998cd69e6256943e4a",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N09"
+        ],
+        "phase": "P1"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Videoconference.Equipment",
+        "path": "src/content/docs/fuentes/tecnologia/videoconference-equipment.md",
+        "heading": "Códecs"
+      }
+    },
+    {
+      "key": "p-vc-webrtc",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N09"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N09",
+        "epigraph": "II.2",
+        "title": "Elementos de videoconferencia y conectividad",
+        "core": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-webrtc",
+          "p-vc-security",
+          "p-vc-reunete"
+        ],
+        "extension": [
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-qos"
+        ],
+        "sources": [
+          "https://administracionelectronica.gob.es/ctt/reunete/infoadicional",
+          "https://www.rfc-editor.org/rfc/rfc8825.html",
+          "https://www.rfc-editor.org/rfc/rfc3261"
+        ],
+        "objectives": [
+          "Cámara, audio, pantalla, terminal y software, resolución/fps/bitrate, conexión, WebRTC, seguridad, REÚNETE; profundizar SIP/RTP/NAT/QoS si práctico de Sistemas."
+        ],
+        "verification": "PAe search result inspected (direct open blocked); RFC checked; detailed hardware sources pending",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-vc-webrtc",
+        "epigraph": "II.2",
+        "title": "WebRTC",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "61259811357c3592086f8220e3",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N09"
+        ],
+        "phase": "P1"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8825",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8825.md",
+        "heading": "WebRTC"
+      }
+    },
+    {
+      "key": "p-vc-security",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N09"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N09",
+        "epigraph": "II.2",
+        "title": "Elementos de videoconferencia y conectividad",
+        "core": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-webrtc",
+          "p-vc-security",
+          "p-vc-reunete"
+        ],
+        "extension": [
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-qos"
+        ],
+        "sources": [
+          "https://administracionelectronica.gob.es/ctt/reunete/infoadicional",
+          "https://www.rfc-editor.org/rfc/rfc8825.html",
+          "https://www.rfc-editor.org/rfc/rfc3261"
+        ],
+        "objectives": [
+          "Cámara, audio, pantalla, terminal y software, resolución/fps/bitrate, conexión, WebRTC, seguridad, REÚNETE; profundizar SIP/RTP/NAT/QoS si práctico de Sistemas."
+        ],
+        "verification": "PAe search result inspected (direct open blocked); RFC checked; detailed hardware sources pending",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-vc-security",
+        "epigraph": "II.2",
+        "title": "Seguridad de videoconferencias",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "2ee9ac9c9f114652ba1cfe999d",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N09"
+        ],
+        "phase": "P1"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8825",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8825.md",
+        "heading": "Seguridad de videoconferencias"
+      }
+    },
+    {
+      "key": "p-vc-reunete",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N09"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N09",
+        "epigraph": "II.2",
+        "title": "Elementos de videoconferencia y conectividad",
+        "core": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-webrtc",
+          "p-vc-security",
+          "p-vc-reunete"
+        ],
+        "extension": [
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-qos"
+        ],
+        "sources": [
+          "https://administracionelectronica.gob.es/ctt/reunete/infoadicional",
+          "https://www.rfc-editor.org/rfc/rfc8825.html",
+          "https://www.rfc-editor.org/rfc/rfc3261"
+        ],
+        "objectives": [
+          "Cámara, audio, pantalla, terminal y software, resolución/fps/bitrate, conexión, WebRTC, seguridad, REÚNETE; profundizar SIP/RTP/NAT/QoS si práctico de Sistemas."
+        ],
+        "verification": "PAe search result inspected (direct open blocked); RFC checked; detailed hardware sources pending",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-vc-reunete",
+        "epigraph": "II.2",
+        "title": "REÚNETE (AGE)",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "4da60d0df4caf9cdd24402c84b",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N09"
+        ],
+        "phase": "P1"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.AGE.Reunete",
+        "path": "src/content/docs/fuentes/tecnologia/reunete.md",
+        "heading": "Servicio REÚNETE"
+      }
+    },
+    {
+      "key": "p-cloud-characteristics",
+      "origins": [
+        {
+          "source": "aprobado-01.json",
+          "ref": "12b6c063112e20d08a6cb40b985de7d2c3e52b39",
+          "moduleId": "N08"
+        }
+      ],
+      "links": [],
+      "canonicalId": null,
+      "canonicalCandidates": [],
+      "evidenceKind": "prospective",
+      "historicalFrequency": null,
+      "mandatoryScope": true,
+      "noveltyModule": {
+        "id": "N08",
+        "epigraph": "IV.3",
+        "title": "Cloud: servicios y despliegues",
+        "core": [
+          "p-cloud-characteristics",
+          "p-cloud-service",
+          "p-cloud-deployment"
+        ],
+        "extension": [],
+        "sources": [
+          "https://csrc.nist.gov/pubs/sp/800/145/final"
+        ],
+        "objectives": [
+          "Elasticidad, autoservicio, recurso compartido; IaaS/PaaS/SaaS y responsabilidades; pública/privada/híbrida, comunitaria como comparación."
+        ],
+        "verification": "NIST scope checked; exercise applied",
+        "mandatoryScope": true,
+        "certified": false
+      },
+      "strategicReference": {
+        "key": "p-cloud-characteristics",
+        "epigraph": "IV.3",
+        "title": "Computación en la nube: características",
+        "sourceKind": "original-v3-unit-map",
+        "xmindPriorTopicId": "b835ae27fb21244b43ef438d94",
+        "primarySourceReviewed": false,
+        "navigation": {
+          "status": "pending-reconciliation",
+          "documentId": null,
+          "anchor": null
+        },
+        "moduleIds": [
+          "N08"
+        ],
+        "phase": "P2"
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.NIST.SP800145",
+        "path": "src/content/docs/fuentes/tecnologia/nist-sp800-145.md",
+        "heading": "Essential Characteristics"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document",
+    "title",
+    "source"
+  ],
+  "properties": {
+    "document": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^Artículo [0-9]+$"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

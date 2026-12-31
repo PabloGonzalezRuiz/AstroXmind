@@ -1,0 +1,1258 @@
+{
+  "task": "LITE-D01",
+  "base": "a63c3290dbcfa97bb4b465e7a1c3c1c03ffcf701",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "status": "partial",
+  "rows": [
+    {
+      "key": "kb-dhcp-relay",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-dhcp-relay",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-dhcp-relay",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC1542",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1542.md",
+        "heading": "4. BOOTP Relay Agents",
+        "source": "https://www.rfc-editor.org/rfc/rfc1542.html",
+        "additionalDestinations": [
+          {
+            "status": "incorporated-unverified",
+            "documentId": "Fuentes.RFC2131",
+            "path": "src/content/docs/fuentes/tecnologia/rfc-2131.md",
+            "heading": "4. DHCP client-server interaction",
+            "source": "https://datatracker.ietf.org/doc/html/rfc2131"
+          }
+        ]
+      }
+    },
+    {
+      "key": "kb-http-status",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-http-status",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-http-status",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:75",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:75",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:76",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto i:0:16",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.8",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-http-status",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 3,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC9110",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "heading": "15. Status Codes"
+      }
+    },
+    {
+      "key": "kb-https-redirect",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-https-redirect",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:3",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:3",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.8",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-https-redirect",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC9110",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-9110.md",
+        "heading": "15.4 Redirection 3xx"
+      }
+    },
+    {
+      "key": "kb-ipv6-hop",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-ipv6-hop",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:74",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-ipv6-hop",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC8200",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-8200.md",
+        "heading": "3. IPv6 Header Format"
+      }
+    },
+    {
+      "key": "kb-ipv6-multicast",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-ipv6-multicast",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:73",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-ipv6-multicast",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC4291",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-4291.md",
+        "heading": "2.7 Multicast Addresses"
+      }
+    },
+    {
+      "key": "kb-osi-layers",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-osi-layers",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-osi-layers",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-osi-layers",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:71",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:74",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:74",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:71",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-osi-layers",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 4,
+          "directReserve": 0,
+          "alternativeOrdinary": 2,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.ITU.X200",
+        "path": "src/content/docs/fuentes/tecnologia/itu-x200.md",
+        "heading": "6. Introduction to the specific OSI layers",
+        "source": "https://www.itu.int/rec/T-REC-X.200-199407-I/en"
+      }
+    },
+    {
+      "key": "kb-tcpip-layers",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-tcpip-layers",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-tcpip-layers",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:74",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:73",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:73",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:6",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:6",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-tcpip-layers",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 3,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.RFC1122",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1122.md",
+        "heading": "1.1.3 Internet Protocol Suite"
+      }
+    },
+    {
+      "key": "kb-vlan-8021q",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-vlan-8021q",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-vlan-8021q",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-vlan-8021q",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:17",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:1:3",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:80",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.10",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-vlan-8021q",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 1,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 3,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 1,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.IEEE8021Q",
+        "path": "src/content/docs/fuentes/tecnologia/ieee-8021q.md",
+        "heading": "Etiquetado VLAN — localizador editorial provisional",
+        "source": "https://www.ieee802.org/1/pages/802.1Q.html"
+      }
+    },
+    {
+      "key": "kb-windows-dns-flush",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-windows-dns-flush",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:1",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-specific",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.Ipconfig",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md",
+        "heading": "Parameters",
+        "source": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig"
+      }
+    },
+    {
+      "key": "kb-windows-route",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-windows-route",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-windows-route",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:20",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.7",
+        "method": "editorial-specific",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-windows-route",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.Route",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "heading": "Syntax",
+        "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008"
+      }
+    }
+  ],
+  "sourceCommit": "cff102a7f54e9095d2d696537701dad605f6b94a",
+  "routeCommit": "ac8196d176cf3b9f76ed92b0e10762b8a7a8e770",
+  "d02": {
+    "status": "partial",
+    "newSources": [
+      {
+        "id": "Fuentes.RFC8200",
+        "commit": "0bc172806cf9494e067a38d65882d658e219b7ea"
+      },
+      {
+        "id": "Fuentes.RFC4291",
+        "commit": "5136105203baeacde4af894b9fb7cecdb2b75c54"
+      },
+      {
+        "id": "Fuentes.RFC9110",
+        "commit": "f6b16c08def8b78d7a9b3b299b0df99a28ca4451"
+      }
+    ],
+    "remaining": [
+      "kb-dhcp-relay",
+      "kb-osi-layers",
+      "kb-vlan-8021q",
+      "kb-windows-dns-flush",
+      "kb-windows-route"
+    ]
+  },
+  "d03": {
+    "status": "partial",
+    "newSources": [
+      {
+        "id": "Fuentes.RFC1542",
+        "commit": "b730777f62d15b93448a7d59b1f169dc7a28f0ff",
+        "key": "kb-dhcp-relay",
+        "heading": "4. BOOTP Relay Agents"
+      },
+      {
+        "id": "Fuentes.ITU.X200",
+        "commit": "e7f2b2b09593cdb7ec8b267685cb3e31e1dda23b",
+        "key": "kb-osi-layers",
+        "heading": "6. Introduction to the specific OSI layers"
+      },
+      {
+        "id": "Fuentes.IEEE8021Q",
+        "commit": "37e9f6ce823e96dd44493969f491cee75f99a5c2",
+        "key": "kb-vlan-8021q",
+        "heading": "Etiquetado VLAN — localizador editorial provisional"
+      },
+      {
+        "id": "Fuentes.Microsoft.Ipconfig",
+        "commit": "86515659fe1f33bbc1ee51c94e6e91d08d457df8",
+        "key": "kb-windows-dns-flush",
+        "heading": "Parameters"
+      }
+    ],
+    "remaining": [
+      "kb-windows-route"
+    ],
+    "blocker": "Microsoft Learn route page not accessible in source retrieval; no destination asserted"
+  },
+  "d04": {
+    "status": "physical-integration-complete-semantic-pending",
+    "sources": [
+      {
+        "id": "Fuentes.Microsoft.Route",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-route.md",
+        "commit": "7c6f81c33229af1b5b5d8e063fe7e26cf8ffc3d6"
+      },
+      {
+        "id": "Fuentes.RFC2131",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-2131.md",
+        "commit": "898676a28389e21585e5bce2f5178a0172a34c25"
+      }
+    ],
+    "ieeeReview": "IEEE 802.1Q-2022 edition identified; exact tag-format clause not verified; retain editorial locator",
+    "remaining": []
+  }
+}

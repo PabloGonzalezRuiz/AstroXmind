@@ -1,0 +1,212 @@
+# TAI · Aprobado estratégico — índice candidato de inspección
+
+**No habilitado como recorrido de estudio.** Orden del inventario estratégico original, con destino físico de 193 referencias; destinos y cobertura semántica pendientes de certificación. No altera rutas de la wiki. Los enlaces llevan al archivo fuente de cada candidato, no garantizan el ancla renderizada. Véase [auditoría parcial](tai-final-02-audit.md).
+
+
+## P1
+
+- [IPv4: límites de red y broadcast](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-limites`
+- [VLAN IEEE 802.1Q](../../src/content/docs/fuentes/tecnologia/ieee-8021q.md) — `kb-vlan-8021q` · **bloqueo detectado**
+- [kb-ipv4-capacidad](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-capacidad`
+- [kb-linux-routing](../../src/content/docs/fuentes/tecnologia/iproute2-ip-route.md) — `kb-linux-routing`
+- [Modelo OSI: siete capas y servicios](../../src/content/docs/fuentes/tecnologia/itu-x200.md) — `kb-osi-layers` · **bloqueo detectado**
+- [ARP](../../src/content/docs/fuentes/tecnologia/rfc-826.md) — `kb-arp` · **bloqueo detectado**
+- [IEEE 802.11 y generaciones Wi-Fi](../../src/content/docs/fuentes/tecnologia/ieee-80211.md) — `kb-ieee-80211`
+- [IPv4: CIDR y máscaras](../../src/content/docs/fuentes/tecnologia/rfc-1812.md) — `kb-ipv4-cidr`
+- [Modelo TCP/IP](../../src/content/docs/fuentes/tecnologia/rfc-1122.md) — `kb-tcpip-layers`
+- [kb-dhcp-relay](../../src/content/docs/fuentes/tecnologia/rfc-1542.md) — `kb-dhcp-relay` · **bloqueo detectado**
+- [kb-ethernet-link-speed](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-ethernet-link-speed`
+- [kb-firewalld-zones](../../src/content/docs/fuentes/tecnologia/firewalld-zones.md) — `kb-firewalld-zones`
+- [kb-https-redirect](../../src/content/docs/fuentes/tecnologia/rfc-9110.md) — `kb-https-redirect`
+- [kb-network-gateway](../../src/content/docs/fuentes/tecnologia/rfc-1122.md) — `kb-network-gateway`
+- [kb-sftp-ftps](../../src/content/docs/fuentes/tecnologia/rfc-4217.md) — `kb-sftp-ftps` · **bloqueo detectado**
+- [kb-sip-nat](../../src/content/docs/fuentes/tecnologia/rfc-3581.md) — `kb-sip-nat`
+- [kb-squid](../../src/content/docs/fuentes/tecnologia/squid-config.md) — `kb-squid`
+- [kb-ssh-scp](../../src/content/docs/fuentes/tecnologia/rfc-4251.md) — `kb-ssh-scp`
+- [kb-waf](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-waf`
+- [kb-windows-dns-flush](../../src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md) — `kb-windows-dns-flush`
+- [kb-windows-route](../../src/content/docs/fuentes/tecnologia/microsoft-route.md) — `kb-windows-route`
+- [HTTP: códigos de estado](../../src/content/docs/fuentes/tecnologia/rfc-9110.md) — `kb-http-status`
+- [Terminación de bus](../../src/content/docs/fuentes/tecnologia/network-topology.md) — `kb-bus-termination`
+- [Portal cautivo](../../src/content/docs/fuentes/tecnologia/rfc-8952.md) — `kb-captive-portal`
+- [CSMA/CD](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-csma-cd`
+- [DMZ y segmentación](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-dmz`
+- [Ethernet: jumbo frames](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-ethernet-jumbo`
+- [FTP: modos y tipos de transferencia](../../src/content/docs/fuentes/tecnologia/rfc-959.md) — `kb-ftp-transfer`
+- [IETF y RFC](../../src/content/docs/fuentes/tecnologia/rfc-editor-process.md) — `kb-ietf`
+- [IPv6: Hop Limit](../../src/content/docs/fuentes/tecnologia/rfc-8200.md) — `kb-ipv6-hop`
+- [Direccionamiento IPv6](../../src/content/docs/fuentes/tecnologia/rfc-4291.md) — `kb-ipv6-multicast`
+- [ITU / UIT](../../src/content/docs/fuentes/tecnologia/itu.md) — `kb-itu`
+- [LPWAN: redes de baja potencia y largo alcance](../../src/content/docs/fuentes/tecnologia/rfc-8376.md) — `kb-lpwan`
+- [Tipos de ataques de red](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-network-attack-types` · **bloqueo detectado**
+- [Topologías de red](../../src/content/docs/fuentes/tecnologia/network-topology.md) — `kb-network-star`
+- [Conmutación de circuitos y paquetes](../../src/content/docs/fuentes/tecnologia/cisco-switching.md) — `kb-network-switching`
+- [Pharming](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-pharming`
+- [Fibra óptica plástica (POF)](../../src/content/docs/fuentes/tecnologia/iec-pof.md) — `kb-plastic-fiber`
+- [Power over Ethernet (PoE)](../../src/content/docs/fuentes/tecnologia/ieee-8023.md) — `kb-poe`
+- [Seguridad de puerto de switch](../../src/content/docs/fuentes/tecnologia/cisco-switching.md) — `kb-switch-port-security`
+- [TLS: certificados y claves](../../src/content/docs/fuentes/tecnologia/rfc-5280.md) — `kb-tls-certificate` · **bloqueo detectado**
+- [TLS 1.3](../../src/content/docs/fuentes/tecnologia/rfc-8446.md) — `kb-tls13` · **bloqueo detectado**
+- [VPN: IPsec, TLS, L2TP y PPTP](../../src/content/docs/fuentes/tecnologia/rfc-4301.md) — `kb-vpn-protocols`
+- [Equipamiento de videoconferencia](../../src/content/docs/fuentes/tecnologia/videoconference-equipment.md) — `p-vc-equipment`
+- [Códecs de audio y vídeo](../../src/content/docs/fuentes/tecnologia/videoconference-equipment.md) — `p-vc-codecs`
+- [WebRTC](../../src/content/docs/fuentes/tecnologia/rfc-8825.md) — `p-vc-webrtc`
+- [Seguridad de videoconferencias](../../src/content/docs/fuentes/tecnologia/rfc-8825.md) — `p-vc-security`
+- [REÚNETE (AGE)](../../src/content/docs/fuentes/tecnologia/reunete.md) — `p-vc-reunete`
+
+## P2
+
+- [Contenedores: Docker, containerd y Podman](../../src/content/docs/fuentes/tecnologia/docker-engine.md) — `kb-docker-lifecycle`
+- [Active Directory Domain Services](../../src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md) — `kb-ad-ds` · **bloqueo detectado**
+- [Copias de seguridad: regla 3-2-1](../../src/content/docs/fuentes/tecnologia/cisa-backup.md) — `kb-backup-321`
+- [kb-mail-ports](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-ports`
+- [kb-linux-tcp-diagnostics](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tcp-diagnostics`
+- [Kubernetes: plano de control](../../src/content/docs/fuentes/tecnologia/kubernetes-architecture.md) — `kb-kubernetes-control-plane` · **bloqueo detectado**
+- [Correo: IMAP frente a POP3](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-imap-pop`
+- [Ingeniería social](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-social-engineering`
+- [kb-apache-virtualhost](../../src/content/docs/fuentes/tecnologia/apache-virtualhost.md) — `kb-apache-virtualhost`
+- [kb-apt](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-apt`
+- [kb-checkmk](../../src/content/docs/fuentes/tecnologia/checkmk.md) — `kb-checkmk`
+- [kb-hash-integrity](../../src/content/docs/fuentes/tecnologia/nist-fips180.md) — `kb-hash-integrity`
+- [kb-iisreset](../../src/content/docs/fuentes/tecnologia/microsoft-iisreset.md) — `kb-iisreset`
+- [kb-linux-audit](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-audit`
+- [kb-linux-fsck](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-fsck`
+- [kb-linux-tar](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tar`
+- [kb-linux-uname](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-uname`
+- [kb-mdm-enrollment](../../src/content/docs/fuentes/tecnologia/microsoft-mdm.md) — `kb-mdm-enrollment`
+- [kb-powershell-copy](../../src/content/docs/fuentes/tecnologia/microsoft-copy-item.md) — `kb-powershell-copy`
+- [kb-systemd-services](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-systemd-services`
+- [kb-tcpdump](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-tcpdump`
+- [kb-thin-provisioning](../../src/content/docs/fuentes/tecnologia/linux-raid.md) — `kb-thin-provisioning`
+- [kb-windows-local-users](../../src/content/docs/fuentes/tecnologia/microsoft-local-users.md) — `kb-windows-local-users`
+- [Kubernetes: recursos y manifiestos](../../src/content/docs/fuentes/tecnologia/kubernetes-architecture.md) — `kb-kubernetes-objects`
+- [Copias completas, diferenciales e incrementales](../../src/content/docs/fuentes/tecnologia/cisa-backup.md) — `kb-backup-differential`
+- [CPD y norma TIA-942](../../src/content/docs/fuentes/tecnologia/tia-942.md) — `kb-cpd-tia942`
+- [ECDSA](../../src/content/docs/fuentes/tecnologia/nist-fips186.md) — `kb-ecdsa`
+- [Honeypot](../../src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md) — `kb-honeypot`
+- [Hipervisores tipo 1 y tipo 2](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-hypervisor-types`
+- [Linux: cron y crontab](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-cron`
+- [Linux: tail](../../src/content/docs/fuentes/tecnologia/linux-manuals.md) — `kb-linux-tail`
+- [Protocolos de correo](../../src/content/docs/fuentes/tecnologia/mail-protocols.md) — `kb-mail-protocols`
+- [Fortaleza de contraseñas](../../src/content/docs/fuentes/tecnologia/nist-sp800-63b.md) — `kb-password-strength`
+- [Firma CAdES](../../src/content/docs/fuentes/tecnologia/etsi-cades.md) — `kb-signature-cades`
+- [Firma PAdES, XAdES y modalidades](../../src/content/docs/fuentes/tecnologia/etsi-pades.md) — `kb-signature-pades`
+- [SNMP y MIB](../../src/content/docs/fuentes/tecnologia/rfc-3411.md) — `kb-snmp` · **bloqueo detectado**
+- [Almacenamiento DAS, NAS y SAN](../../src/content/docs/fuentes/tecnologia/snia-storage.md) — `kb-storage-san-nas`
+- [Virtualización de máquinas](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-virtualization`
+- [Vulnerabilidades: CVE, NVD y CVSS](../../src/content/docs/fuentes/tecnologia/nist-nvd.md) — `kb-vulnerability-nvd`
+- [Windows: System File Checker](../../src/content/docs/fuentes/tecnologia/microsoft-sfc.md) — `kb-windows-sfc`
+- [Computación en la nube: características](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-characteristics`
+- [Modelos IaaS, PaaS y SaaS](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-service`
+- [Nube pública, privada e híbrida](../../src/content/docs/fuentes/tecnologia/nist-sp800-145.md) — `p-cloud-deployment`
+- [Guías CCN-STIC serie 800 y ENS](../../src/content/docs/fuentes/tecnologia/ccn-stic-serie-800.md) — `p-ccn-series800`
+- [Vigencia y consulta de guías CCN](../../src/content/docs/fuentes/tecnologia/ccn-stic-serie-800.md) — `p-ccn-updates`
+
+## P3
+
+- [SQL: grupos de sentencias](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-command-types`
+- [kb-mysql-accounts](../../src/content/docs/fuentes/tecnologia/mysql-accounts.md) — `kb-mysql-accounts`
+- [Núcleo del sistema operativo](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-os-kernel`
+- [Niveles RAID](../../src/content/docs/fuentes/tecnologia/linux-raid.md) — `kb-raid-levels`
+- [Transacciones y ACID](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-transactions`
+- [SQL: disparadores (triggers)](../../src/content/docs/fuentes/tecnologia/postgresql-sql.md) — `kb-sql-trigger`
+- [SSD: almacenamiento no volátil](../../src/content/docs/fuentes/tecnologia/snia-ssd.md) — `kb-ssd`
+- [Bases de datos NoSQL](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-nosql-types`
+- [Tipos abstractos de datos (TAD)](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-abstract-data-type`
+- [Android: núcleo Linux](../../src/content/docs/fuentes/tecnologia/android-architecture.md) — `kb-android-kernel`
+- [Android NDK](../../src/content/docs/fuentes/tecnologia/android-ndk.md) — `kb-android-ndk`
+- [Arrays / vectores](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-arrays`
+- [Arquitecturas CISC y RISC](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cisc`
+- [CPU y ALU](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cpu-alu`
+- [Jerarquía de memoria y caché](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-cpu-cache`
+- [CSV (RFC 4180)](../../src/content/docs/fuentes/tecnologia/rfc-4180.md) — `kb-csv`
+- [Anomalías de concurrencia](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-db-anomalies`
+- [Dijkstra y grafos](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-dijkstra`
+- [Sistemas de archivos e interoperabilidad](../../src/content/docs/fuentes/tecnologia/microsoft-file-systems.md) — `kb-filesystem-interoperability`
+- [Taxonomía de Flynn](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-flynn`
+- [HDMI y ancho de banda](../../src/content/docs/fuentes/tecnologia/hdmi-specification.md) — `kb-hdmi-bandwidth`
+- [Numeración hexadecimal](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-hexadecimal`
+- [iOS: sandboxing](../../src/content/docs/fuentes/tecnologia/apple-platform-security.md) — `kb-ios-sandbox`
+- [IPP: impresión en red](../../src/content/docs/fuentes/tecnologia/rfc-8011.md) — `kb-ipp`
+- [JSON: tipos y sintaxis](../../src/content/docs/fuentes/tecnologia/rfc-8259.md) — `kb-json-types`
+- [Dimensión outrigger (Kimball)](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `kb-kimball-outrigger`
+- [SGBD orientados a objetos](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-object-db-types`
+- [Identidad de objetos (OID)](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-object-identity`
+- [OQL](../../src/content/docs/fuentes/tecnologia/database-theory.md) — `kb-oql`
+- [Procesos e hilos](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-os-threads`
+- [Familias PDF](../../src/content/docs/fuentes/tecnologia/pdf-association-standards.md) — `kb-pdf-standards`
+- [Colas FIFO](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-queue`
+- [Árbol rojinegro](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-red-black-tree`
+- [SATA](../../src/content/docs/fuentes/tecnologia/sata-io.md) — `kb-sata`
+- [SQL Server Machine Learning Services](../../src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md) — `kb-sql-server-ml`
+- [Bus del sistema](../../src/content/docs/fuentes/tecnologia/computer-architecture.md) — `kb-system-bus`
+- [Árbol 2-3-4](../../src/content/docs/fuentes/tecnologia/nist-dads.md) — `kb-tree-234`
+- [UNIX/Linux: init, UID y GID](../../src/content/docs/fuentes/tecnologia/linux-kernel.md) — `kb-unix-init`
+- [USB: versiones y conectores](../../src/content/docs/fuentes/tecnologia/usb-if.md) — `kb-usb`
+- [IA, aprendizaje automático y profundo](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-paradigms`
+- [Tareas de aprendizaje automático](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-tasks`
+- [Entrenamiento, validación y prueba](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-splits`
+- [Generalización y sobreajuste](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-generalization`
+- [Métricas de aprendizaje](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-metrics`
+- [Entrenamiento, inferencia y redes neuronales](../../src/content/docs/fuentes/tecnologia/google-ml-crash-course.md) — `p-ml-training`
+- [IA generativa](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-genai`
+- [Transformers y atención](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-transformer`
+- [Grandes modelos de lenguaje (LLM)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-llm`
+- [Tokenización y ventana de contexto](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-tokens`
+- [Embeddings](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-embeddings`
+- [RAG: generación aumentada por recuperación](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-rag`
+- [Ajuste fino (fine-tuning)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-finetuning`
+- [Diseño de instrucciones (prompts)](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-prompts`
+- [Agentes de IA](../../src/content/docs/fuentes/tecnologia/google-llm.md) — `p-agents`
+- [IA y Esquema Nacional de Seguridad](../../src/content/docs/fuentes/tecnologia/ccn-ia-ens.md) — `p-ai-ens`
+- [Riesgos de IA](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-risk`
+- [Alucinaciones y verificación](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-hallucination`
+- [Inyección de instrucciones y seguridad](../../src/content/docs/fuentes/tecnologia/owasp-genai.md) — `p-ai-injection`
+- [Autonomía excesiva y acciones](../../src/content/docs/fuentes/tecnologia/owasp-genai.md) — `p-ai-agency`
+- [Supervisión humana de IA](../../src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md) — `p-ai-oversight`
+- [IA y protección de datos](../../src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md) — `p-ai-privacy`
+- [Inteligencia de negocio (BI)](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-bi`
+- [OLTP frente a OLAP](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-oltp-olap`
+- [MOLAP, ROLAP y HOLAP](../../src/content/docs/fuentes/tecnologia/microsoft-olap-storage.md) — `p-olap-storage`
+- [ETL y ELT](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-etl-elt`
+- [Data warehouse](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-data-warehouse`
+- [Data mart, data lake y lakehouse](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-data-mart-lake`
+- [Modelado dimensional](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-dimensional`
+- [Esquema estrella y copo de nieve](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-star-snowflake`
+- [Cubos y operaciones OLAP](../../src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md) — `p-olap-cube`
+- [KPI y cuadros de mando](../../src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md) — `p-kpi-dashboard`
+
+## P4
+
+- [kb-ccn-ada](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-ada`
+- [Defensor del Pueblo (CE, art. 54)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx) — `kb-ce-art54`
+- [Diputaciones Permanentes (CE, art. 78)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx) — `kb-ce-art78`
+- [CCN: ELENA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-elena`
+- [CCN: EMMA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-emma`
+- [CCN: LUCIA](../../src/content/docs/fuentes/tecnologia/ccn-soluciones.md) — `kb-ccn-lucia`
+- [Tribunal Constitucional (CE, art. 159)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx) — `kb-ce-art159`
+- [Cortes Generales (CE, art. 66)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx) — `kb-ce-art66`
+- [Congreso y circunscripción (CE, art. 68)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx) — `kb-ce-art68`
+- [Prerrogativas parlamentarias (CE, art. 71)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx) — `kb-ce-art71`
+- [Peticiones a las Cámaras (CE, art. 77)](../../src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx) — `kb-ce-art77`
+- [ENI: normas técnicas (RD 4/2010, DA 1.ª)](../../src/content/docs/fuentes/legislacion/rd-4-2010.md) — `kb-eni-da1`
+- [ENS: responsable del sistema (RD 311/2022, art. 13)](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-art13`
+- [ENS: compromiso de la seguridad](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-compromiso` · **bloqueo detectado**
+- [ENS: criptografía y dimensiones](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-ens-criptografia`
+- [Identificación y firma (Ley 39/2015, art. 11)](../../src/content/docs/fuentes/legislacion/ley-39-2015.md) — `kb-ley39-2015-art11`
+- [Notificación infructuosa (Ley 39/2015, art. 44)](../../src/content/docs/fuentes/legislacion/ley-39-2015.md) — `kb-ley39-2015-art44`
+- [Elegibilidad del Defensor del Pueblo (LO 3/1981, art. 3)](../../src/content/docs/fuentes/legislacion/lo-3-1981.md) — `kb-lo3-1981-art3`
+- [NTI de protocolos de intermediación de datos](../../src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md) — `kb-nti-intermediacion`
+- [Reglamento europeo de IA y adaptación española](../../src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md) — `p-ai-act`
+- [Metodologías de desarrollo clásicas y ágiles](../../src/content/docs/fuentes/tecnologia/scrum-guide.md) — `p-dev-methods`
+- [Scrum](../../src/content/docs/fuentes/tecnologia/scrum-guide.md) — `p-scrum`
+- [CI, entrega y despliegue continuos](../../src/content/docs/fuentes/tecnologia/github-actions.md) — `p-ci`
+
+## P5
+
+- [Autenticación multifactor (MFA)](../../src/content/docs/fuentes/tecnologia/nist-sp800-63b.md) — `kb-mfa`
+- [kb-security-dimensions](../../src/content/docs/fuentes/legislacion/rd-311-2022.md) — `kb-security-dimensions`
+- [.NET y CLR](../../src/content/docs/fuentes/tecnologia/microsoft-dotnet.md) — `kb-dotnet-runtime`
+- [UML y diagramas de interacción](../../src/content/docs/fuentes/tecnologia/omg-uml.md) — `kb-uml`
+- [Control de versiones y herramientas de pruebas](../../src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md) — `kb-version-control-tools`
+- [WCAG: accesibilidad web](../../src/content/docs/fuentes/tecnologia/w3c-wcag.md) — `kb-wcag`

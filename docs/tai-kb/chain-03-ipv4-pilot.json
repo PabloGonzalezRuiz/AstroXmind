@@ -1,0 +1,538 @@
+{
+  "status": "five-source-reconciled-not-certified",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "document": "docs/tai-kb/archive/ipv4-piloto.md",
+  "sourceArchitecture": "Five partial source skeletons; document IDs assigned, anchor candidates unrendered; legacy pilot retained",
+  "rows": [
+    {
+      "key": "kb-arp",
+      "anchor": "kb-arp",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:6",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:58",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC826",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-826.md",
+        "heading": "The Problem",
+        "anchorCandidate": "the-problem",
+        "additionalHeadings": [
+          "Packet Generation",
+          "Packet Reception"
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    },
+    {
+      "key": "kb-ipv4-capacidad",
+      "anchor": "kb-ipv4-capacidad",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "2.2.5.2 IP Addressing and Routing",
+        "anchorCandidate": "2252-ip-addressing-and-routing",
+        "additionalDestinations": [
+          {
+            "documentId": "Fuentes.RFC3021",
+            "heading": "2.1 Addressing",
+            "anchorCandidate": "21-addressing"
+          }
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    },
+    {
+      "key": "kb-ipv4-cidr",
+      "anchor": "kb-ipv4-cidr",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:5",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "2.2.5.2 IP Addressing and Routing",
+        "anchorCandidate": "2252-ip-addressing-and-routing",
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    },
+    {
+      "key": "kb-ipv4-limites",
+      "anchor": "kb-ipv4-limites",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "role": "alternative",
+          "options": [
+            "a",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:1:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:1:5",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "reserve",
+          "priorValidity": "pending",
+          "historicalWeight": 0,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1812",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1812.md",
+        "heading": "4.2.3.1 IP Broadcast Addresses",
+        "anchorCandidate": "4231-ip-broadcast-addresses",
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    },
+    {
+      "key": "kb-linux-routing",
+      "anchor": "kb-linux-routing",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:supuesto ii:0:20",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.Iproute2.IpRoute",
+        "path": "src/content/docs/fuentes/tecnologia/iproute2-ip-route.md",
+        "heading": "DESCRIPTION",
+        "anchorCandidate": "description",
+        "additionalHeadings": [],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    },
+    {
+      "key": "kb-network-gateway",
+      "anchor": "kb-network-gateway",
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:80",
+          "role": "annulled",
+          "options": [
+            "d"
+          ],
+          "status": "annulled"
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:5",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "status": "candidate-destination",
+      "canonicalId": null,
+      "destination": {
+        "documentId": "Fuentes.RFC1122",
+        "path": "src/content/docs/fuentes/tecnologia/rfc-1122.md",
+        "heading": "3.3.1.2 Gateway Selection",
+        "anchorCandidate": "3312-gateway-selection",
+        "additionalHeadings": [
+          "3.3.1.1 Local/Remote Decision"
+        ],
+        "registryVerified": true,
+        "headingVerified": true,
+        "anchorStatus": "candidate-unrendered"
+      }
+    }
+  ],
+  "limitations": [
+    "No exhaustive semantic duplicate check",
+    "Question and option text not independently checked",
+    "No build or rendered anchor test",
+    "No production publication"
+  ],
+  "certification": {
+    "status": "blocked",
+    "linuxSource": "https://github.com/iproute2/iproute2/blob/main/man/man8/ip-route.8.in",
+    "verifiedCommands": [
+      "ip route show",
+      "ip route get",
+      "ip route add",
+      "ip route del",
+      "ip route replace",
+      "ip route add default via"
+    ],
+    "pending": [
+      "deduplication and global identity check",
+      "original question and option comparison",
+      "build and rendered navigation"
+    ],
+    "advance": false
+  },
+  "reconciliation": {
+    "task": "LITE-B01",
+    "sourceHead": "b7c202041413892aa0bab4433f405df18840d3c8",
+    "documents": 5,
+    "keys": 6,
+    "links": 22,
+    "duplicates": [
+      "ARP definition RFC1812/RFC826",
+      "default route RFC1812/RFC1122",
+      "legacy pilot overlaps all five sources"
+    ],
+    "gaps": [
+      "General 2^(32-n) capacity, conventional usable hosts and /32 missing from canonical sources",
+      "Original question and option texts not checked",
+      "Global ID uniqueness and rendered anchors unverified",
+      "iproute2 source revision not pinned"
+    ],
+    "decision": "Keep canonicalId null until block identity validated; documentId is candidate document destination; preserve all historical links including annulled.",
+    "editorialClosure": {
+      "task": "LITE-B02",
+      "commits": [
+        "40bddd0808ef7b9c67485bba00f237fe33f694ae",
+        "4b533ee4069f743a6324be0846484634d4d6018e",
+        "3a18eacf9921935955ca4b36a2312c36b2036116"
+      ],
+      "resolved": [
+        "general capacity and /32",
+        "ARP definition overlap",
+        "default route overlap"
+      ],
+      "pending": [
+        "legacy pilot overlap",
+        "global identity uniqueness",
+        "original question and option comparison",
+        "rendered anchors",
+        "iproute2 revision"
+      ]
+    },
+    "identityCheck": {
+      "task": "LITE-C01",
+      "registryCommit": "30a9b6bdeca85f245e9906f3ad15717b66fab053",
+      "issued": 453,
+      "unique": 453,
+      "previousPreserved": 448,
+      "newDocuments": 5,
+      "primaryHeadingsVerified": 6,
+      "scope": "registry and five source frontmatters; repository-wide live frontmatter scan not performed",
+      "blockIds": "not assigned"
+    }
+  },
+  "studyRoute": {
+    "task": "LITE-C02",
+    "documentId": "TAI.IPv4Piloto",
+    "path": "src/content/docs/tai/ipv4-piloto.md",
+    "keys": [
+      "kb-ipv4-cidr",
+      "kb-ipv4-capacidad",
+      "kb-ipv4-limites",
+      "kb-network-gateway",
+      "kb-arp",
+      "kb-linux-routing"
+    ],
+    "linkCount": 7,
+    "relationshipCount": 22,
+    "status": "document-links-unrendered",
+    "routeCommit": "0dafab76bfdaff20422969008bd763273900b223",
+    "registryCommit": "7e1e9b7efc296f1248e7d129ec58cba779716f1c"
+  },
+  "staticAudit": {
+    "task": "LITE-C03",
+    "head": "170398be7612b4a0f89ef4573e54425b2b8546b4",
+    "checks": {
+      "documents": 5,
+      "keys": 6,
+      "relations": 22,
+      "historicalExact": true,
+      "registryCount": 454,
+      "registryUnique": 454,
+      "oldIdsPreserved": true,
+      "localIdsUnique": true,
+      "registered": true,
+      "allDocLinksResolveLocally": true,
+      "headings": true,
+      "routeLinks": 7,
+      "allKeysInRoute": true,
+      "legacyPilotExists": true
+    },
+    "workflows": [
+      ".github/workflows/ci-run-index.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/constitution-batch-verify.yml",
+      ".github/workflows/dependency-audit-index.yml",
+      ".github/workflows/dependency-audit.yml",
+      ".github/workflows/json05-lab-regression.yml",
+      ".github/workflows/leg-mirror-acceptance.yml",
+      ".github/workflows/leg-mirror.yml",
+      ".github/workflows/security-upgrade-candidate.yml",
+      ".github/workflows/security-upgrade-run-index.yml",
+      ".github/workflows/semantic-agent.yml",
+      ".github/workflows/wiki-ci.yml",
+      ".github/workflows/wiki-pages.yml"
+    ],
+    "findings": [
+      "Legacy pilot duplicates canonical material and remains under src/content/docs; archive before CI candidate",
+      "No rendered anchors or global frontmatter scan",
+      "Original question texts and official answers not compared",
+      "iproute2 revision unpinned"
+    ],
+    "next": "Draft PR CI; no merge"
+  },
+  "archive": {
+    "originalPath": "src/content/docs/fuentes/tecnologia/ipv4-piloto.md",
+    "path": "docs/tai-kb/archive/ipv4-piloto.md",
+    "originalBlob": "234b207f9bea2ba77a5ae79cf39965f5de7e92f3",
+    "archiveCommit": "8e4645440edd25ab35de56755f928dd5bc2e0c10",
+    "removalCommit": "6885066bee41886ec2294aaab57d6e77cb6bc952",
+    "verifiedExact": true
+  }
+}

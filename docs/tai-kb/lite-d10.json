@@ -1,0 +1,1163 @@
+{
+  "task": "LITE-D10",
+  "catalogRef": "c3e3cc5875930b02ae14c9a8a4ad1282336e0c29",
+  "status": "physical-integration-complete-semantic-pending",
+  "validationPolicy": "structural per batch; cumulative every 50; no merge or deploy before CI success",
+  "rows": [
+    {
+      "key": "kb-backup-321",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-backup-321",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2026,
+          "key": "kb-backup-321",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:60",
+          "role": "direct",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:60",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+          "role": "alternative",
+          "options": [
+            "b",
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.2",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-backup-321",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 2,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 4,
+          "directReserve": 0,
+          "alternativeOrdinary": 4,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.CISA.Backup",
+        "heading": "Regla 3-2-1",
+        "path": "src/content/docs/fuentes/tecnologia/cisa-backup.md"
+      }
+    },
+    {
+      "key": "kb-linux-fsck",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-linux-fsck",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:2",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:2",
+          "role": "alternative",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.1",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-linux-fsck",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Manuals",
+        "heading": "fsck(8)",
+        "path": "src/content/docs/fuentes/tecnologia/linux-manuals.md"
+      }
+    },
+    {
+      "key": "kb-linux-tar",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-linux-tar",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.1",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-linux-tar",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Manuals",
+        "heading": "tar(1)",
+        "path": "src/content/docs/fuentes/tecnologia/linux-manuals.md"
+      }
+    },
+    {
+      "key": "kb-linux-tcp-diagnostics",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-linux-tcp-diagnostics",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+          "role": "direct",
+          "options": [
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.4",
+        "method": "editorial-specific",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-linux-tcp-diagnostics",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 2,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Manuals",
+        "heading": "ss(8)",
+        "path": "src/content/docs/fuentes/tecnologia/linux-manuals.md"
+      }
+    },
+    {
+      "key": "kb-linux-uname",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-linux-uname",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:10",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:supuesto ii:0:10",
+          "role": "alternative",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.1",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-linux-uname",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Manuals",
+        "heading": "uname(1)",
+        "path": "src/content/docs/fuentes/tecnologia/linux-manuals.md"
+      }
+    },
+    {
+      "key": "kb-os-kernel",
+      "origins": [
+        {
+          "year": 2024,
+          "key": "kb-os-kernel",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-os-kernel",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:61",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:61",
+          "role": "alternative",
+          "options": [
+            "a",
+            "b",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:26",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2024,
+          "question": "Libre-2024-2024Libre1Mod1:primera parte:0:26",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.4",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-os-kernel",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 2,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Kernel",
+        "heading": "Núcleo",
+        "path": "src/content/docs/fuentes/tecnologia/linux-kernel.md"
+      }
+    },
+    {
+      "key": "kb-powershell-copy",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-powershell-copy",
+          "source": "cross-2024-2026-01.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+          "role": "direct",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+          "role": "alternative",
+          "options": [
+            "a"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.1",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-powershell-copy",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Microsoft.CopyItem",
+        "heading": "Copy-Item",
+        "path": "src/content/docs/fuentes/tecnologia/microsoft-copy-item.md"
+      }
+    },
+    {
+      "key": "kb-raid-levels",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-raid-levels",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-raid-levels",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:26",
+          "role": "direct",
+          "options": [],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.2",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-raid-levels",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 2,
+          "directReserve": 0,
+          "alternativeOrdinary": 0,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Raid",
+        "heading": "Niveles RAID",
+        "path": "src/content/docs/fuentes/tecnologia/linux-raid.md"
+      }
+    },
+    {
+      "key": "kb-raid6",
+      "origins": [
+        {
+          "year": 2026,
+          "key": "kb-raid6",
+          "source": "cross-2024-2026-01.json"
+        },
+        {
+          "year": 2023,
+          "key": "kb-raid6",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:26",
+          "role": "alternative",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2026,
+          "question": "Libre-2026-2026Libre1Mod1:primera parte:0:27",
+          "role": "alternative",
+          "options": [
+            "c"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "II.2",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-raid6",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 0,
+          "directReserve": 0,
+          "alternativeOrdinary": 2,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Raid",
+        "heading": "RAID 6",
+        "path": "src/content/docs/fuentes/tecnologia/linux-raid.md"
+      }
+    },
+    {
+      "key": "kb-virtualization",
+      "origins": [
+        {
+          "year": 2023,
+          "key": "kb-virtualization",
+          "source": "2023-full-close.json"
+        }
+      ],
+      "aliases": [],
+      "canonicalCandidates": [],
+      "links": [
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:63",
+          "role": "direct",
+          "options": [
+            "b"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        },
+        {
+          "year": 2023,
+          "question": "Libre-2023-2023Libre1:primera parte:0:63",
+          "role": "alternative",
+          "options": [
+            "a",
+            "c",
+            "d"
+          ],
+          "status": "ordinary",
+          "priorValidity": "pending",
+          "historicalWeight": 1,
+          "activeWeight": null
+        }
+      ],
+      "canonicalId": null,
+      "catalogOnly": false,
+      "program2026": {
+        "epigraph": "IV.2",
+        "method": "editorial-family",
+        "reference": "BOE-A-2026-24839 anexo V apartado 3",
+        "state": "uncertain",
+        "scopeCandidate": true,
+        "screen": "candidate-fit",
+        "versionSensitive": false,
+        "priorEvidence": [
+          {
+            "key": "kb-virtualization",
+            "state": "pending",
+            "screen": "current-scope-candidate"
+          }
+        ],
+        "activeWeight": null
+      },
+      "frequency": {
+        "byYear": {
+          "2023": {
+            "directOrdinary": 1,
+            "directReserve": 0,
+            "alternativeOrdinary": 1,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2024": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          },
+          "2026": {
+            "directOrdinary": 0,
+            "directReserve": 0,
+            "alternativeOrdinary": 0,
+            "alternativeReserve": 0,
+            "relatedOrdinary": 0,
+            "relatedReserve": 0,
+            "annulled": 0
+          }
+        },
+        "total": {
+          "directOrdinary": 1,
+          "directReserve": 0,
+          "alternativeOrdinary": 1,
+          "alternativeReserve": 0,
+          "relatedOrdinary": 0,
+          "relatedReserve": 0,
+          "annulled": 0
+        }
+      },
+      "integration": {
+        "status": "incorporated-unverified",
+        "documentId": "Fuentes.Linux.Kernel",
+        "heading": "Virtualización",
+        "path": "src/content/docs/fuentes/tecnologia/linux-kernel.md"
+      }
+    }
+  ]
+}

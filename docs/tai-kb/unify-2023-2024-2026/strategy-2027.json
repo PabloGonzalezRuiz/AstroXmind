@@ -1,0 +1,3285 @@
+{
+  "status": "strategic-analysis-candidate-not-importable",
+  "date": "2026-12-27",
+  "sourceCommit": "7004d1591ea9d4795adc1488974033cfec67f0fc",
+  "program": "BOE-A-2026-24839",
+  "cutoff": {
+    "examDate": "2026-05-23",
+    "convocation": 2025,
+    "publication": "2026-10-29",
+    "general": {
+      "theory": 24,
+      "practice": 9.67,
+      "places": 844,
+      "passed": 904,
+      "attended": 8410,
+      "estimatedRank844": 52.38
+    },
+    "officialNotice": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "officialNoticeAccess": "unavailable-in-search",
+    "corroboratingSources": [
+      "https://laadministracionaldia.inap.es/NOTICIA.ASP?id=1520923",
+      "https://opositaonline.com/oposiciones/oposiciones-tecnicos-auxiliares-informatica-estado-tai/",
+      "https://academiacid.es/oposiciones/tai-tecnico-auxiliar-informatica-estado/"
+    ]
+  },
+  "method": {
+    "years": [
+      2023,
+      2024,
+      2026
+    ],
+    "uniqueQuestionGroups": 405,
+    "normalTheoryIncluded": 232,
+    "normalPracticeIIncluded": 59,
+    "normalPracticeIIIncluded": 59,
+    "exclude": "reserve, annulments recorded in unified catalog plus reported 2026 theory q20; no fresh definitive PDF certification",
+    "epigraphSource": "primary unit editorial classification only; each question counts once",
+    "coverage": "historical questions assigned to selected epigraphs, not guaranteed correct or next-exam forecast",
+    "costProxy": "count catalog units with ordinary direct link, all years; count does not measure hours or pages",
+    "search": "deterministically seeded randomized greedy search and removal, not proof of global optimum; targets 40 theory and 16 practical across all three years; mandatory II.6 due new curriculum",
+    "holdout": "repeat search using two years and their cost only, assess third; taxonomy fixed from unified catalog, small n, not independent future validation",
+    "priority": "illustrative review order practical occurrences *3 + theory occurrences; ties by distinct years then key, not active weight",
+    "accuracyScenario": "85% correct among questions covered and attempted, rest blank; expected net 0.8 per covered question (not forecast)"
+  },
+  "practical": {
+    "supuesto i": {
+      "n": 59,
+      "uniquePrimaryKeys": 56,
+      "keysAlsoTheory": 11,
+      "questionsAlsoTheory": 14,
+      "acrossYears": [
+        [
+          "kb-sql-command-types",
+          2023,
+          2024
+        ],
+        [
+          "kb-uml",
+          2023,
+          2024
+        ]
+      ],
+      "years": {
+        "2023": {
+          "total": 19,
+          "reusedFromOtherYears": 2,
+          "reusedTheory": 4,
+          "distinct": 19
+        },
+        "2024": {
+          "total": 20,
+          "reusedFromOtherYears": 3,
+          "reusedTheory": 7,
+          "distinct": 19
+        },
+        "2026": {
+          "total": 20,
+          "reusedFromOtherYears": 0,
+          "reusedTheory": 3,
+          "distinct": 20
+        }
+      },
+      "expandedKeys": 137
+    },
+    "supuesto ii": {
+      "n": 59,
+      "uniquePrimaryKeys": 48,
+      "keysAlsoTheory": 13,
+      "questionsAlsoTheory": 20,
+      "acrossYears": [
+        [
+          "kb-ipv4-limites",
+          2023,
+          2026
+        ],
+        [
+          "kb-mail-ports",
+          2023,
+          2026
+        ],
+        [
+          "kb-vlan-8021q",
+          2023,
+          2024
+        ],
+        [
+          "kb-ipv4-capacidad",
+          2024,
+          2026
+        ],
+        [
+          "kb-ad-ds",
+          2024,
+          2026
+        ]
+      ],
+      "years": {
+        "2023": {
+          "total": 20,
+          "reusedFromOtherYears": 3,
+          "reusedTheory": 6,
+          "distinct": 20
+        },
+        "2024": {
+          "total": 19,
+          "reusedFromOtherYears": 3,
+          "reusedTheory": 6,
+          "distinct": 19
+        },
+        "2026": {
+          "total": 20,
+          "reusedFromOtherYears": 6,
+          "reusedTheory": 8,
+          "distinct": 14
+        }
+      },
+      "expandedKeys": 101
+    }
+  },
+  "optimization": {
+    "supuesto i": {
+      "topics": {
+        "val": 15157,
+        "topics": [
+          "I.2",
+          "I.4",
+          "I.6",
+          "I.8",
+          "II.3",
+          "II.4",
+          "II.5",
+          "II.6",
+          "III.3",
+          "III.4",
+          "III.5",
+          "III.6",
+          "III.7",
+          "III.9",
+          "IV.2"
+        ],
+        "theory": [
+          41,
+          40,
+          40
+        ],
+        "practical": [
+          17,
+          17,
+          17
+        ],
+        "cost": 157,
+        "allunits": 402
+      },
+      "units": {
+        "val": 15117,
+        "topics": [
+          "I.1",
+          "I.2",
+          "I.3",
+          "I.9",
+          "II.2",
+          "II.4",
+          "II.5",
+          "II.6",
+          "III.1",
+          "III.3",
+          "III.4",
+          "III.5",
+          "III.6",
+          "III.7",
+          "III.8",
+          "IV.2",
+          "IV.8"
+        ],
+        "theory": [
+          40,
+          41,
+          40
+        ],
+        "practical": [
+          16,
+          18,
+          18
+        ],
+        "cost": 151,
+        "allunits": 388
+      }
+    },
+    "supuesto ii": {
+      "topics": {
+        "val": 17152,
+        "topics": [
+          "I.2",
+          "I.8",
+          "I.9",
+          "II.2",
+          "II.3",
+          "II.4",
+          "II.6",
+          "III.3",
+          "III.8",
+          "IV.10",
+          "IV.3",
+          "IV.4",
+          "IV.5",
+          "IV.6",
+          "IV.7",
+          "IV.8",
+          "IV.9"
+        ],
+        "theory": [
+          40,
+          40,
+          40
+        ],
+        "practical": [
+          18,
+          16,
+          16
+        ],
+        "cost": 152,
+        "allunits": 418
+      },
+      "units": {
+        "val": 14418,
+        "topics": [
+          "I.2",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.7",
+          "I.8",
+          "II.2",
+          "II.4",
+          "II.6",
+          "III.3",
+          "IV.1",
+          "IV.10",
+          "IV.2",
+          "IV.3",
+          "IV.4",
+          "IV.6",
+          "IV.7",
+          "IV.8"
+        ],
+        "theory": [
+          40,
+          40,
+          40
+        ],
+        "practical": [
+          16,
+          16,
+          18
+        ],
+        "cost": 144,
+        "allunits": 361
+      }
+    }
+  },
+  "holdout": {
+    "supuesto i": [
+      {
+        "val": 9716,
+        "hold": 2023,
+        "topics": [
+          "I.2",
+          "I.5",
+          "I.6",
+          "II.2",
+          "II.3",
+          "II.4",
+          "II.5",
+          "II.6",
+          "III.1",
+          "III.3",
+          "III.5",
+          "III.6",
+          "III.7",
+          "IV.2",
+          "IV.3",
+          "IV.8"
+        ],
+        "heldoutTheory": 40,
+        "heldoutPractical": 10,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          16,
+          16
+        ]
+      },
+      {
+        "val": 10616,
+        "hold": 2024,
+        "topics": [
+          "I.2",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.7",
+          "I.9",
+          "II.2",
+          "II.4",
+          "II.5",
+          "II.6",
+          "III.3",
+          "III.4",
+          "III.5",
+          "III.7",
+          "III.8",
+          "IV.8"
+        ],
+        "heldoutTheory": 34,
+        "heldoutPractical": 12,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          16,
+          18
+        ]
+      },
+      {
+        "val": 10416,
+        "hold": 2026,
+        "topics": [
+          "I.2",
+          "I.3",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.8",
+          "II.4",
+          "II.6",
+          "III.2",
+          "III.3",
+          "III.4",
+          "III.5",
+          "III.6",
+          "III.7",
+          "III.8",
+          "IV.2"
+        ],
+        "heldoutTheory": 35,
+        "heldoutPractical": 17,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          16,
+          16
+        ]
+      }
+    ],
+    "supuesto ii": [
+      {
+        "val": 9217,
+        "hold": 2023,
+        "topics": [
+          "I.2",
+          "I.6",
+          "I.9",
+          "II.2",
+          "II.3",
+          "II.5",
+          "II.6",
+          "III.2",
+          "III.4",
+          "IV.1",
+          "IV.10",
+          "IV.2",
+          "IV.3",
+          "IV.4",
+          "IV.5",
+          "IV.7",
+          "IV.8"
+        ],
+        "heldoutTheory": 34,
+        "heldoutPractical": 15,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          16,
+          19
+        ]
+      },
+      {
+        "val": 10317,
+        "hold": 2024,
+        "topics": [
+          "I.1",
+          "I.2",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.7",
+          "I.9",
+          "II.2",
+          "II.4",
+          "II.5",
+          "II.6",
+          "III.6",
+          "IV.2",
+          "IV.3",
+          "IV.4",
+          "IV.7",
+          "IV.9"
+        ],
+        "heldoutTheory": 32,
+        "heldoutPractical": 7,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          17,
+          16
+        ]
+      },
+      {
+        "val": 10818,
+        "hold": 2026,
+        "topics": [
+          "I.2",
+          "I.4",
+          "I.5",
+          "I.8",
+          "II.2",
+          "II.4",
+          "II.6",
+          "III.2",
+          "III.3",
+          "IV.1",
+          "IV.2",
+          "IV.3",
+          "IV.4",
+          "IV.5",
+          "IV.6",
+          "IV.7",
+          "IV.8",
+          "IV.9"
+        ],
+        "heldoutTheory": 39,
+        "heldoutPractical": 20,
+        "trainTheory": [
+          40,
+          40
+        ],
+        "trainPractical": [
+          17,
+          16
+        ]
+      }
+    ]
+  },
+  "stages": {
+    "base": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6"
+      ],
+      "n": 16,
+      "all": 373,
+      "cost": 136,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 33,
+          "supuesto i": 0,
+          "supuesto ii": 17
+        },
+        {
+          "y": 2024,
+          "primera parte": 33,
+          "supuesto i": 0,
+          "supuesto ii": 17
+        },
+        {
+          "y": 2026,
+          "primera parte": 37,
+          "supuesto i": 2,
+          "supuesto ii": 20
+        }
+      ]
+    },
+    "iv18": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "I.2",
+        "I.8"
+      ],
+      "n": 18,
+      "all": 421,
+      "cost": 156,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 39,
+          "supuesto i": 0,
+          "supuesto ii": 18
+        },
+        {
+          "y": 2024,
+          "primera parte": 42,
+          "supuesto i": 0,
+          "supuesto ii": 17
+        },
+        {
+          "y": 2026,
+          "primera parte": 42,
+          "supuesto i": 2,
+          "supuesto ii": 20
+        }
+      ]
+    },
+    "iv19": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "I.2",
+        "I.8",
+        "III.3"
+      ],
+      "n": 19,
+      "all": 451,
+      "cost": 165,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 42,
+          "supuesto i": 2,
+          "supuesto ii": 18
+        },
+        {
+          "y": 2024,
+          "primera parte": 45,
+          "supuesto i": 3,
+          "supuesto ii": 18
+        },
+        {
+          "y": 2026,
+          "primera parte": 45,
+          "supuesto i": 5,
+          "supuesto ii": 20
+        }
+      ]
+    },
+    "iv20": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "I.2",
+        "I.8",
+        "III.3",
+        "I.6"
+      ],
+      "n": 20,
+      "all": 466,
+      "cost": 175,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 44,
+          "supuesto i": 2,
+          "supuesto ii": 19
+        },
+        {
+          "y": 2024,
+          "primera parte": 49,
+          "supuesto i": 3,
+          "supuesto ii": 18
+        },
+        {
+          "y": 2026,
+          "primera parte": 48,
+          "supuesto i": 5,
+          "supuesto ii": 20
+        }
+      ]
+    },
+    "iv21": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "I.2",
+        "I.8",
+        "III.3",
+        "I.6",
+        "I.4"
+      ],
+      "n": 21,
+      "all": 476,
+      "cost": 182,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 47,
+          "supuesto i": 2,
+          "supuesto ii": 19
+        },
+        {
+          "y": 2024,
+          "primera parte": 50,
+          "supuesto i": 3,
+          "supuesto ii": 18
+        },
+        {
+          "y": 2026,
+          "primera parte": 51,
+          "supuesto i": 5,
+          "supuesto ii": 20
+        }
+      ]
+    },
+    "extra": {
+      "codes": [
+        "IV.1",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.5",
+        "IV.6",
+        "IV.7",
+        "IV.8",
+        "IV.9",
+        "IV.10",
+        "II.1",
+        "II.2",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "I.2",
+        "I.4",
+        "I.6",
+        "I.8",
+        "I.9",
+        "III.3",
+        "III.8"
+      ],
+      "n": 23,
+      "all": 516,
+      "cost": 198,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 51,
+          "supuesto i": 4,
+          "supuesto ii": 20
+        },
+        {
+          "y": 2024,
+          "primera parte": 53,
+          "supuesto i": 4,
+          "supuesto ii": 19
+        },
+        {
+          "y": 2026,
+          "primera parte": 55,
+          "supuesto i": 7,
+          "supuesto ii": 20
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "iii": {
+      "codes": [
+        "I.2",
+        "I.4",
+        "I.6",
+        "I.8",
+        "II.3",
+        "II.4",
+        "II.5",
+        "II.6",
+        "III.3",
+        "III.4",
+        "III.5",
+        "III.6",
+        "III.7",
+        "III.9",
+        "IV.2"
+      ],
+      "n": 15,
+      "all": 402,
+      "cost": 157,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 41,
+          "supuesto i": 17,
+          "supuesto ii": 3
+        },
+        {
+          "y": 2024,
+          "primera parte": 40,
+          "supuesto i": 17,
+          "supuesto ii": 1
+        },
+        {
+          "y": 2026,
+          "primera parte": 40,
+          "supuesto i": 17,
+          "supuesto ii": 1
+        }
+      ]
+    },
+    "iv": {
+      "codes": [
+        "I.2",
+        "I.4",
+        "I.5",
+        "I.6",
+        "I.7",
+        "I.8",
+        "II.2",
+        "II.4",
+        "II.6",
+        "III.3",
+        "IV.1",
+        "IV.10",
+        "IV.2",
+        "IV.3",
+        "IV.4",
+        "IV.6",
+        "IV.7",
+        "IV.8"
+      ],
+      "n": 18,
+      "all": 361,
+      "cost": 144,
+      "byYear": [
+        {
+          "y": 2023,
+          "primera parte": 40,
+          "supuesto i": 2,
+          "supuesto ii": 16
+        },
+        {
+          "y": 2024,
+          "primera parte": 40,
+          "supuesto i": 3,
+          "supuesto ii": 16
+        },
+        {
+          "y": 2026,
+          "primera parte": 40,
+          "supuesto i": 5,
+          "supuesto ii": 18
+        }
+      ]
+    }
+  },
+  "recommended": {
+    "name": "TAI 2027 · Aprobado estratégico · II+IV",
+    "status": "editorial-review-candidate",
+    "epigraphs": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3"
+    ],
+    "extraEpigraphs": [
+      "I.6",
+      "I.4"
+    ],
+    "primaryUnits": [
+      {
+        "key": "kb-docker-lifecycle",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:64",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:64",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:9"
+        ],
+        "theory": 2,
+        "practical": 3,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipv4-limites",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:7",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:3"
+        ],
+        "theory": 1,
+        "practical": 3,
+        "years": [
+          2023,
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ad-ds",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:20",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:66",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:19"
+        ],
+        "theory": 1,
+        "practical": 3,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-vlan-8021q",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:17",
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:80"
+        ],
+        "theory": 1,
+        "practical": 2,
+        "years": [
+          2023,
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-backup-321",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:60",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:62",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:63",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:14"
+        ],
+        "theory": 3,
+        "practical": 1,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipv4-capacidad",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:2"
+        ],
+        "theory": 0,
+        "practical": 2,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-mail-ports",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:10",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:17"
+        ],
+        "theory": 0,
+        "practical": 2,
+        "years": [
+          2023,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-routing",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:11"
+        ],
+        "theory": 0,
+        "practical": 2,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-tcp-diagnostics",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:13"
+        ],
+        "theory": 0,
+        "practical": 2,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sql-command-types",
+        "epigraph": "III.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:22",
+          "Libre-2023-2023Libre1:primera parte:0:43",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:37",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:38",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:42"
+        ],
+        "theory": 5,
+        "practical": 0,
+        "years": [
+          2023,
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-osi-layers",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:71",
+          "Libre-2023-2023Libre1:primera parte:0:74",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:72",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:71"
+        ],
+        "theory": 4,
+        "practical": 0,
+        "years": [
+          2023,
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-arp",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:6",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:58"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2023,
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ieee-80211",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:12",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:66"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2023,
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipv4-cidr",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:5",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:73"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2023,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-kubernetes-control-plane",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:13",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:65"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-mail-imap-pop",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:63",
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:18"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-social-engineering",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:78",
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:4"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-tcpip-layers",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:73",
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:6"
+        ],
+        "theory": 1,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-apache-virtualhost",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:16"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-apt",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:12"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ccn-ada",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:18"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-checkmk",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:4"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-dhcp-relay",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:4"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ethernet-link-speed",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:9"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-firewalld-zones",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:10"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-hash-integrity",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:16"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-https-redirect",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:3"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-iisreset",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:14"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-audit",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:16"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-fsck",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:2"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-tar",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:15"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-uname",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:10"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-mdm-enrollment",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:14"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-mysql-accounts",
+        "epigraph": "III.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:19"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-network-gateway",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:5"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-powershell-copy",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:20"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sftp-ftps",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:11"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sip-nat",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:supuesto ii:0:17"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-squid",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:8"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ssh-scp",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:13"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-systemd-services",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:supuesto ii:0:6"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-tcpdump",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:15"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-thin-provisioning",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:3"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-waf",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:19"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-windows-dns-flush",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:1"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-windows-local-users",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:2"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-windows-route",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:supuesto ii:0:20"
+        ],
+        "theory": 0,
+        "practical": 1,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art54",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:19",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:2"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023,
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art78",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:5",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:3"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023,
+          2026
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-http-status",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:75",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:76"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-os-kernel",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:61",
+          "Libre-2024-2024Libre1Mod1:primera parte:0:26"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023,
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-raid-levels",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:26",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:27"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sql-transactions",
+        "epigraph": "III.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:33",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:43"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sql-trigger",
+        "epigraph": "III.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:39",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:44"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ssd",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:21",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:25"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2024,
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-kubernetes-objects",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:23",
+          "Libre-2023-2023Libre1:primera parte:0:65"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-nosql-types",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:33",
+          "Libre-2026-2026Libre1Mod1:primera parte:0:36"
+        ],
+        "theory": 2,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-abstract-data-type",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:25"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-android-kernel",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:31"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-android-ndk",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:27"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-arrays",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:40"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-backup-differential",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:64"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-bus-termination",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:79"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-captive-portal",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:77"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ccn-elena",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:17"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ccn-emma",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:80"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ccn-lucia",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:67"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art159",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:7"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art66",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:4"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art68",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:3"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art71",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:5"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ce-art77",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:6"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-cisc",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:25"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-cmip",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:67"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-cpd-tia942",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:70"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-cpu-alu",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:24"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-cpu-cache",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:23"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-csma-cd",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:79"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-csv",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:29"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-db-anomalies",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:42"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-dijkstra",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:29"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-dmz",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:78"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ecdsa",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:69"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-eni-da1",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:17"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ens-art13",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:19"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ens-compromiso",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:18"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ens-criptografia",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:15"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ethernet-jumbo",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:57"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-filesystem-interoperability",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:59"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-flynn",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:19"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ftp-transfer",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:77"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-hdmi-bandwidth",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:26"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-hexadecimal",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:20"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-honeypot",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:79"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-hypervisor-types",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:62"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ietf",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:76"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ios-sandbox",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:32"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipp",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:28"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipv6-hop",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:74"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ipv6-multicast",
+        "epigraph": "IV.7",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:73"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-itu",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:75"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-json-types",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:30"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-kimball-outrigger",
+        "epigraph": "II.6",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:37"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ley39-2015-art11",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:10"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-ley39-2015-art44",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:16"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-lightning",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:21"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-cron",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:61"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-linux-tail",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:60"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-lo3-1981-art3",
+        "epigraph": "I.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:4"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-lpwan",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:71"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-macos-versions",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:31"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-mail-protocols",
+        "epigraph": "IV.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:66"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-network-attack-types",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:69"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-network-star",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:59"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-network-switching",
+        "epigraph": "IV.10",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:72"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-nti-intermediacion",
+        "epigraph": "I.8",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:16"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-object-db-matisse",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:29"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-object-db-types",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:34"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-object-identity",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:35"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-oql",
+        "epigraph": "II.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:30"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-os-threads",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:55"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-password-strength",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:69"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-pdf-standards",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:30"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-pharming",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:77"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-plastic-fiber",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:72"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-poe",
+        "epigraph": "IV.6",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:65"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-queue",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:24"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-red-black-tree",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:41"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sata",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:27"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-signature-cades",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:68"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-signature-pades",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:70"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-snmp",
+        "epigraph": "IV.4",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:68"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-sql-server-ml",
+        "epigraph": "II.6",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:35"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "review-priority",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-storage-san-nas",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:61"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-switch-port-security",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:67"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-system-bus",
+        "epigraph": "II.1",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:24"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-tls-certificate",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:76"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-tls13",
+        "epigraph": "IV.8",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:75"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-tree-234",
+        "epigraph": "II.3",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:23"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-unix-init",
+        "epigraph": "II.4",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:62"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-usb",
+        "epigraph": "II.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:28"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-virtualization",
+        "epigraph": "IV.2",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:63"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-vpn-protocols",
+        "epigraph": "IV.9",
+        "questions": [
+          "Libre-2023-2023Libre1:primera parte:0:78"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2023
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-vulnerability-nvd",
+        "epigraph": "IV.5",
+        "questions": [
+          "Libre-2026-2026Libre1Mod1:primera parte:0:68"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2026
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      },
+      {
+        "key": "kb-windows-sfc",
+        "epigraph": "IV.1",
+        "questions": [
+          "Libre-2024-2024Libre1Mod1:primera parte:0:56"
+        ],
+        "theory": 1,
+        "practical": 0,
+        "years": [
+          2024
+        ],
+        "scope": "candidate-fit",
+        "state": "uncertain"
+      }
+    ],
+    "labels": {
+      "I.1": "Constitución: derechos, garantías y Corona",
+      "I.2": "Cortes, Tribunal Constitucional y Defensor del Pueblo",
+      "I.3": "Gobierno y relaciones con las Cortes",
+      "I.4": "Empleo público, transparencia y ODS",
+      "I.5": "Igualdad, no discriminación, discapacidad y dependencia",
+      "I.6": "Sociedad de la información, identidad y firma",
+      "I.7": "Protección de datos, derechos digitales y regulación IA",
+      "I.8": "Administración electrónica, registros, ENS y ENI",
+      "I.9": "Acceso electrónico, identificación, servicios comunes",
+      "II.1": "Arquitectura de equipos e informática básica",
+      "II.2": "Periféricos y almacenamiento",
+      "II.3": "Estructuras, algoritmos y formatos",
+      "II.4": "Sistemas operativos",
+      "II.5": "Bases de datos y gestores",
+      "II.6": "IA, inteligencia de negocio, OLTP y OLAP",
+      "III.1": "Modelado y diseño de datos",
+      "III.2": "Programación y elementos del lenguaje",
+      "III.3": "SQL, procedimientos y disparadores",
+      "III.4": "Orientación a objetos, patrones y UML",
+      "III.5": "Jakarta EE y .NET",
+      "III.6": "Cliente/servidor y servicios web",
+      "III.7": "Aplicaciones web",
+      "III.8": "Accesibilidad, diseño universal y seguridad de desarrollo",
+      "III.9": "Repositorios, metodologías, pruebas e integración continua",
+      "IV.1": "Administración de sistemas operativos",
+      "IV.2": "Bases de datos, almacenamiento, respaldo y virtualización",
+      "IV.3": "Correo, contenedores, microservicios y nube",
+      "IV.4": "Administración de LAN, usuarios y monitorización",
+      "IV.5": "Seguridad, criptografía, firma y CPD",
+      "IV.6": "Comunicaciones y transmisión",
+      "IV.7": "TCP/IP y OSI",
+      "IV.8": "Internet y protocolos web",
+      "IV.9": "Seguridad de redes y VPN",
+      "IV.10": "Redes locales y técnicas de acceso"
+    },
+    "confirmedActive": [],
+    "notes": [
+      "145 primary keys across selected theory and practice II ordinary historical questions, 121 candidate-fit and 24 priority review, not certification",
+      "New II.6 and current changes require new content, not covered by historical keys alone",
+      "DAW background: compare timed scores of I and II before choosing",
+      "26/27 Dec 2026: all six explicit new/expanded epigraph portions required in strategic minimum; I.7 and III.9 only their new content, not entire legacy epigraph by default. No new historical frequencies or certified unit counts."
+    ],
+    "mandatoryNoveltyEpigraphs": [
+      "II.6",
+      "I.7",
+      "IV.3",
+      "I.8",
+      "III.9",
+      "II.2"
+    ],
+    "epigraphsWithMandatoryAdditions": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3",
+      "I.7",
+      "III.9"
+    ]
+  },
+  "production": false,
+  "noveltyPolicy": {
+    "date": "2026-12-27",
+    "status": "mandatory-coverage-constraint-editorial-not-certified",
+    "request": "Incluir sí o sí todas las novedades explícitas de la convocatoria vigente, especialmente IA, en cualquier itinerario de mínimos.",
+    "source": {
+      "prior": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26262",
+      "current": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "annex": "V",
+      "comparison": "Direct comparison; II.2 videoconference supplements earlier prospective-07-program-diff.md."
+    },
+    "mandatory": [
+      {
+        "epigraph": "II.6",
+        "scope": "complete-new-epigraph",
+        "priority": "maximum",
+        "parts": [
+          "Fundamentos, tecnologías y aplicaciones de inteligencia artificial",
+          "Uso responsable y riesgos de IA",
+          "Inteligencia de negocio y cuadros de mando",
+          "Sistemas OLTP y OLAP"
+        ],
+        "candidateGroups": [
+          "II.6 IA",
+          "II.6 BI"
+        ],
+        "application": "teoría y fundamento común de práctica; preguntas aplicadas sin atribuirles frecuencia futura",
+        "candidateReferences": [
+          "p-ml-paradigms",
+          "p-ml-tasks",
+          "p-ml-splits",
+          "p-ml-generalization",
+          "p-ml-metrics",
+          "p-genai",
+          "p-transformer",
+          "p-llm",
+          "p-tokens",
+          "p-embeddings",
+          "p-rag",
+          "p-finetuning",
+          "p-prompts",
+          "p-agents",
+          "kb-python-tensorflow",
+          "p-pytorch",
+          "p-sklearn",
+          "p-ml-training",
+          "p-mlops",
+          "p-ml-drift",
+          "p-ml-monitoring",
+          "p-bi",
+          "p-oltp-olap",
+          "kb-sql-transactions",
+          "p-olap-storage",
+          "p-etl-elt",
+          "p-data-warehouse",
+          "p-data-mart-lake",
+          "p-dimensional",
+          "p-star-snowflake",
+          "kb-kimball-outrigger",
+          "p-fact-types",
+          "p-scd",
+          "p-olap-cube",
+          "p-kpi-dashboard",
+          "p-powerbi"
+        ]
+      },
+      {
+        "epigraph": "I.7",
+        "scope": "new-explicit-part-only",
+        "priority": "maximum",
+        "parts": [
+          "Reglamento europeo de inteligencia artificial y adaptación normativa española"
+        ],
+        "candidateGroups": [
+          "I.7"
+        ],
+        "application": "teoría; verificar texto vigente y calendario de aplicación",
+        "candidateReferences": [
+          "p-ai-act",
+          "p-ai-oversight",
+          "p-ai-privacy"
+        ]
+      },
+      {
+        "epigraph": "IV.3",
+        "scope": "new-explicit-part-only",
+        "priority": "maximum",
+        "parts": [
+          "Computación en la nube: IaaS, PaaS, SaaS; nube pública, privada e híbrida"
+        ],
+        "candidateGroups": [
+          "IV.3"
+        ],
+        "application": "teoría y supuesto II",
+        "candidateReferences": [
+          "p-cloud-characteristics",
+          "p-cloud-service",
+          "p-cloud-deployment"
+        ]
+      },
+      {
+        "epigraph": "I.8",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Guías CCN-STIC serie 800"
+        ],
+        "candidateGroups": [
+          "I.8"
+        ],
+        "application": "teoría y seguridad aplicada",
+        "candidateReferences": [
+          "p-ccn-series800",
+          "p-ccn-updates",
+          "p-ai-ens",
+          "p-ai-risk",
+          "p-ai-hallucination",
+          "p-ai-injection",
+          "p-ai-agency"
+        ]
+      },
+      {
+        "epigraph": "III.9",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Metodologías de desarrollo clásicas y ágiles",
+          "Integración continua: herramientas y aplicaciones"
+        ],
+        "candidateGroups": [
+          "III.9"
+        ],
+        "application": "teoría; supuesto I cuando proceda",
+        "candidateReferences": [
+          "p-dev-methods",
+          "p-scrum",
+          "p-ci"
+        ]
+      },
+      {
+        "epigraph": "II.2",
+        "scope": "new-explicit-part-only",
+        "priority": "high",
+        "parts": [
+          "Sistemas de videoconferencia"
+        ],
+        "candidateGroups": [
+          "II.2 videoconferencia"
+        ],
+        "application": "teoría y práctica común/conectividad cuando proceda",
+        "candidateReferences": [
+          "p-vc-equipment",
+          "p-vc-codecs",
+          "p-vc-sip-h323",
+          "p-vc-rtp-rtcp",
+          "p-vc-webrtc",
+          "p-vc-nat",
+          "p-vc-topology",
+          "p-vc-security",
+          "p-vc-qos",
+          "p-vc-reunete"
+        ]
+      }
+    ],
+    "baseHistoricalEpigraphs": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3"
+    ],
+    "additionalEpigraphs": [
+      "I.7",
+      "III.9"
+    ],
+    "epigraphsTouched": [
+      "IV.1",
+      "IV.2",
+      "IV.3",
+      "IV.4",
+      "IV.5",
+      "IV.6",
+      "IV.7",
+      "IV.8",
+      "IV.9",
+      "IV.10",
+      "II.1",
+      "II.2",
+      "II.3",
+      "II.4",
+      "II.5",
+      "II.6",
+      "I.2",
+      "I.8",
+      "III.3",
+      "I.7",
+      "III.9"
+    ],
+    "historicalMetricsUnchanged": true,
+    "prospectiveReferences": {
+      "route": "docs/tai-kb/prospective-18-route.json",
+      "freeze": "docs/tai-kb/prospective-21-freeze.json",
+      "videoconference": "docs/tai-kb/retrospective-05-videoconference.md",
+      "manifest": "docs/tai-kb/prospective-08-manifest.json",
+      "policy": "Review and reconcile by current BOE scope and canonical ID; do not make editorial child references individually mandatory without validation. Equal knowledge only once, multiple source/route links. Existing historical frequency retained, no invented occurrences. Count of final mandatory units pending."
+    },
+    "acceptance": [
+      "Every explicit new portion mapped to active/current source-backed learning units after validation; no omission due to zero frequency, high study cost or practical modality.",
+      "For II.6 cover full new topic, including BI/OLTP/OLAP, not only AI. For other five cover the new portion; prior historical selection remains independent.",
+      "Distinguish source-verified mandatory syllabus from inferred study depth/technologies and optional tribunal predictions.",
+      "Reject publication of a minimum route if any explicit novelty has uncovered scope, missing source, unresolved validity, or only an unvalidated candidate reference.",
+      "Maintain purely historical fundamental/year routes unchanged; add mandatory novelties only in strategic minimum and predicted routes.",
+      "Do not invent prospective historical weight or exam likelihood; validate historical candidates and prospective evidence separately."
+    ]
+  }
+}

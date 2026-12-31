@@ -1,3 +1,5 @@
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](../saneamiento/README.md).
+
 # ASTROXMIND-STABLE-00 · 14-12-2026
 
 ## Estado operativo

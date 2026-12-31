@@ -1,0 +1,3668 @@
+{
+  "version": "1.0",
+  "source_sha256": "cac2f059bbe26eb6f70e87299d3144e523349f4842b99bbc4d29de24287cb87e",
+  "nodes": [
+    {
+      "id": "root",
+      "parent": null,
+      "kind": "document",
+      "title": "",
+      "editorial": false,
+      "fragments": [],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000001",
+      "parent": "root",
+      "kind": "heading",
+      "title": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000001",
+        "f000002",
+        "f000003",
+        "f000004",
+        "f000005",
+        "f000006",
+        "f000007",
+        "f000008",
+        "f000009",
+        "f000010"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000002",
+      "parent": "s000001",
+      "kind": "heading",
+      "title": "I",
+      "editorial": false,
+      "fragments": [
+        "f000011",
+        "f000012",
+        "f000013",
+        "f000014",
+        "f000015",
+        "f000016",
+        "f000017"
+      ],
+      "representation": "tree",
+      "review": true,
+      "reason": "Revisar tipo lógico genérico"
+    },
+    {
+      "id": "s000003",
+      "parent": "s000001",
+      "kind": "heading",
+      "title": "II",
+      "editorial": false,
+      "fragments": [
+        "f000018",
+        "f000019",
+        "f000020",
+        "f000021",
+        "f000022",
+        "f000023",
+        "f000024"
+      ],
+      "representation": "tree",
+      "review": true,
+      "reason": "Revisar tipo lógico genérico"
+    },
+    {
+      "id": "s000004",
+      "parent": "s000001",
+      "kind": "heading",
+      "title": "III",
+      "editorial": false,
+      "fragments": [
+        "f000025",
+        "f000026",
+        "f000027",
+        "f000028",
+        "f000029",
+        "f000030",
+        "f000031",
+        "f000032"
+      ],
+      "representation": "tree",
+      "review": true,
+      "reason": "Revisar tipo lógico genérico"
+    },
+    {
+      "id": "s000005",
+      "parent": "s000001",
+      "kind": "heading",
+      "title": "IV",
+      "editorial": false,
+      "fragments": [
+        "f000033",
+        "f000034",
+        "f000035",
+        "f000036"
+      ],
+      "representation": "tree",
+      "review": true,
+      "reason": "Revisar tipo lógico genérico"
+    },
+    {
+      "id": "s000006",
+      "parent": "s000001",
+      "kind": "heading",
+      "title": "V",
+      "editorial": false,
+      "fragments": [
+        "f000037",
+        "f000038",
+        "f000039",
+        "f000040",
+        "f000041",
+        "f000042",
+        "f000043",
+        "f000044",
+        "f000045",
+        "f000046",
+        "f000047",
+        "f000048",
+        "f000049",
+        "f000050",
+        "f000051",
+        "f000052",
+        "f000053",
+        "f000054",
+        "f000055",
+        "f000056",
+        "f000057",
+        "f000058",
+        "f000059",
+        "f000060",
+        "f000061",
+        "f000062",
+        "f000063"
+      ],
+      "representation": "tree",
+      "review": true,
+      "reason": "Revisar tipo lógico genérico"
+    },
+    {
+      "id": "s000007",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO PRELIMINAR Disposiciones generales",
+      "editorial": false,
+      "fragments": [
+        "f000064"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000008",
+      "parent": "s000007",
+      "kind": "article",
+      "title": "Artículo 1. Objeto de la Ley.",
+      "editorial": false,
+      "fragments": [
+        "f000065",
+        "f000066",
+        "f000067"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000009",
+      "parent": "s000007",
+      "kind": "article",
+      "title": "Artículo 2. Ámbito subjetivo de aplicación.",
+      "editorial": false,
+      "fragments": [
+        "f000068",
+        "f000069",
+        "f000070",
+        "f000071",
+        "f000072",
+        "f000073",
+        "f000074",
+        "f000075",
+        "f000076",
+        "f000077",
+        "f000078",
+        "f000079"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000010",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO I De los interesados en el procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000080"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000011",
+      "parent": "s000010",
+      "kind": "chapter",
+      "title": "CAPÍTULO I La capacidad de obrar y el concepto de interesado",
+      "editorial": false,
+      "fragments": [
+        "f000081"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000012",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 3. Capacidad de obrar.",
+      "editorial": false,
+      "fragments": [
+        "f000082",
+        "f000083",
+        "f000084",
+        "f000085",
+        "f000086"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000013",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 4. Concepto de interesado.",
+      "editorial": false,
+      "fragments": [
+        "f000087",
+        "f000088",
+        "f000089",
+        "f000090",
+        "f000091",
+        "f000092",
+        "f000093"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000014",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 5. Representación.",
+      "editorial": false,
+      "fragments": [
+        "f000094",
+        "f000095",
+        "f000096",
+        "f000097",
+        "f000098",
+        "f000099",
+        "f000100",
+        "f000101",
+        "f000102"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000015",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 6. Registros electrónicos de apoderamientos.",
+      "editorial": false,
+      "fragments": [
+        "f000103",
+        "f000104",
+        "f000105",
+        "f000106",
+        "f000107",
+        "f000108",
+        "f000109",
+        "f000110",
+        "f000111",
+        "f000112",
+        "f000113",
+        "f000114",
+        "f000115",
+        "f000116",
+        "f000117",
+        "f000118",
+        "f000119",
+        "f000120",
+        "f000121",
+        "f000122",
+        "f000123",
+        "f000124"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000016",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 7. Pluralidad de interesados.",
+      "editorial": false,
+      "fragments": [
+        "f000125",
+        "f000126"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000017",
+      "parent": "s000011",
+      "kind": "article",
+      "title": "Artículo 8. Nuevos interesados en el procedimiento.",
+      "editorial": false,
+      "fragments": [
+        "f000127",
+        "f000128"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000018",
+      "parent": "s000010",
+      "kind": "chapter",
+      "title": "CAPÍTULO II Identificación y firma de los interesados en el procedimiento administrativo",
+      "editorial": false,
+      "fragments": [
+        "f000129"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000019",
+      "parent": "s000018",
+      "kind": "article",
+      "title": "Artículo 9. Sistemas de identificación de los interesados en el procedimiento.",
+      "editorial": false,
+      "fragments": [
+        "f000130",
+        "f000131",
+        "f000132",
+        "f000133",
+        "f000134",
+        "f000135",
+        "f000136",
+        "f000137",
+        "f000138",
+        "f000139"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000020",
+      "parent": "s000018",
+      "kind": "article",
+      "title": "Artículo 10. Sistemas de firma admitidos por las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000140",
+        "f000141",
+        "f000142",
+        "f000143",
+        "f000144",
+        "f000145",
+        "f000146",
+        "f000147",
+        "f000148",
+        "f000149",
+        "f000150"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000021",
+      "parent": "s000018",
+      "kind": "article",
+      "title": "Artículo 11. Uso de medios de identificación y firma en el procedimiento administrativo.",
+      "editorial": false,
+      "fragments": [
+        "f000151",
+        "f000152",
+        "f000153",
+        "f000154",
+        "f000155",
+        "f000156",
+        "f000157",
+        "f000158"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000022",
+      "parent": "s000018",
+      "kind": "article",
+      "title": "Artículo 12. Asistencia en el uso de medios electrónicos a los interesados.",
+      "editorial": false,
+      "fragments": [
+        "f000159",
+        "f000160",
+        "f000161",
+        "f000162",
+        "f000163",
+        "f000164"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000023",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO II De la actividad de las Administraciones Públicas",
+      "editorial": false,
+      "fragments": [
+        "f000165"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000024",
+      "parent": "s000023",
+      "kind": "chapter",
+      "title": "CAPÍTULO I Normas generales de actuación",
+      "editorial": false,
+      "fragments": [
+        "f000166"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000025",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 13. Derechos de las personas en sus relaciones con las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000167",
+        "f000168",
+        "f000169",
+        "f000170",
+        "f000171",
+        "f000172",
+        "f000173",
+        "f000174",
+        "f000175",
+        "f000176",
+        "f000177",
+        "f000178"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000026",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 14. Derecho y obligación de relacionarse electrónicamente con las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000179",
+        "f000180",
+        "f000181",
+        "f000182",
+        "f000183",
+        "f000184",
+        "f000185",
+        "f000186",
+        "f000187"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000027",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 15. Lengua de los procedimientos.",
+      "editorial": false,
+      "fragments": [
+        "f000188",
+        "f000189",
+        "f000190",
+        "f000191",
+        "f000192"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000028",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 16. Registros.",
+      "editorial": false,
+      "fragments": [
+        "f000193",
+        "f000194",
+        "f000195",
+        "f000196",
+        "f000197",
+        "f000198",
+        "f000199",
+        "f000200",
+        "f000201",
+        "f000202",
+        "f000203",
+        "f000204",
+        "f000205",
+        "f000206",
+        "f000207",
+        "f000208",
+        "f000209",
+        "f000210",
+        "f000211",
+        "f000212"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000029",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 17. Archivo de documentos.",
+      "editorial": false,
+      "fragments": [
+        "f000213",
+        "f000214",
+        "f000215",
+        "f000216"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000030",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 18. Colaboración de las personas.",
+      "editorial": false,
+      "fragments": [
+        "f000217",
+        "f000218",
+        "f000219",
+        "f000220"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000031",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 19. Comparecencia de las personas.",
+      "editorial": false,
+      "fragments": [
+        "f000221",
+        "f000222",
+        "f000223",
+        "f000224"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000032",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 20. Responsabilidad de la tramitación.",
+      "editorial": false,
+      "fragments": [
+        "f000225",
+        "f000226",
+        "f000227"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000033",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 21. Obligación de resolver.",
+      "editorial": false,
+      "fragments": [
+        "f000228",
+        "f000229",
+        "f000230",
+        "f000231",
+        "f000232",
+        "f000233",
+        "f000234",
+        "f000235",
+        "f000236",
+        "f000237",
+        "f000238",
+        "f000239",
+        "f000240",
+        "f000241"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000034",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 22. Suspensión del plazo máximo para resolver.",
+      "editorial": false,
+      "fragments": [
+        "f000242",
+        "f000243",
+        "f000244",
+        "f000245",
+        "f000246",
+        "f000247",
+        "f000248",
+        "f000249",
+        "f000250",
+        "f000251",
+        "f000252",
+        "f000253",
+        "f000254"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000035",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 23. Ampliación del plazo máximo para resolver y notificar.",
+      "editorial": false,
+      "fragments": [
+        "f000255",
+        "f000256",
+        "f000257"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000036",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 24. Silencio administrativo en procedimientos iniciados a solicitud del interesado.",
+      "editorial": false,
+      "fragments": [
+        "f000258",
+        "f000259",
+        "f000260",
+        "f000261",
+        "f000262",
+        "f000263",
+        "f000264",
+        "f000265",
+        "f000266"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000037",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 25. Falta de resolución expresa en procedimientos iniciados de oficio.",
+      "editorial": false,
+      "fragments": [
+        "f000267",
+        "f000268",
+        "f000269",
+        "f000270",
+        "f000271"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000038",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 26. Emisión de documentos por las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000272",
+        "f000273",
+        "f000274",
+        "f000275",
+        "f000276",
+        "f000277",
+        "f000278",
+        "f000279",
+        "f000280",
+        "f000281"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000039",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 27. Validez y eficacia de las copias realizadas por las Administraciones Públicas.",
+      "editorial": false,
+      "fragments": [
+        "f000282",
+        "f000283",
+        "f000284",
+        "f000285",
+        "f000286",
+        "f000287",
+        "f000288",
+        "f000289",
+        "f000290",
+        "f000291",
+        "f000292",
+        "f000293",
+        "f000294",
+        "f000295",
+        "f000296",
+        "f000297",
+        "f000298",
+        "f000299",
+        "f000300",
+        "f000301",
+        "f000302",
+        "f000303",
+        "f000304",
+        "f000305",
+        "f000306",
+        "f000307"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000040",
+      "parent": "s000024",
+      "kind": "article",
+      "title": "Artículo 28. Documentos aportados por los interesados al procedimiento administrativo.",
+      "editorial": false,
+      "fragments": [
+        "f000308",
+        "f000309",
+        "f000310",
+        "f000311",
+        "f000312",
+        "f000313",
+        "f000314",
+        "f000315",
+        "f000316",
+        "f000317",
+        "f000318"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000041",
+      "parent": "s000023",
+      "kind": "chapter",
+      "title": "CAPÍTULO II Términos y plazos",
+      "editorial": false,
+      "fragments": [
+        "f000319"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000042",
+      "parent": "s000041",
+      "kind": "article",
+      "title": "Artículo 29. Obligatoriedad de términos y plazos.",
+      "editorial": false,
+      "fragments": [
+        "f000320",
+        "f000321"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000043",
+      "parent": "s000041",
+      "kind": "article",
+      "title": "Artículo 30. Cómputo de plazos.",
+      "editorial": false,
+      "fragments": [
+        "f000322",
+        "f000323",
+        "f000324",
+        "f000325",
+        "f000326",
+        "f000327",
+        "f000328",
+        "f000329",
+        "f000330",
+        "f000331",
+        "f000332",
+        "f000333",
+        "f000334"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000044",
+      "parent": "s000041",
+      "kind": "article",
+      "title": "Artículo 31. Cómputo de plazos en los registros.",
+      "editorial": false,
+      "fragments": [
+        "f000335",
+        "f000336",
+        "f000337",
+        "f000338",
+        "f000339",
+        "f000340",
+        "f000341",
+        "f000342",
+        "f000343"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000045",
+      "parent": "s000041",
+      "kind": "article",
+      "title": "Artículo 32. Ampliación.",
+      "editorial": false,
+      "fragments": [
+        "f000344",
+        "f000345",
+        "f000346",
+        "f000347",
+        "f000348",
+        "f000349"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000046",
+      "parent": "s000041",
+      "kind": "article",
+      "title": "Artículo 33. Tramitación de urgencia.",
+      "editorial": false,
+      "fragments": [
+        "f000350",
+        "f000351",
+        "f000352"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000047",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO III De los actos administrativos",
+      "editorial": false,
+      "fragments": [
+        "f000353"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000048",
+      "parent": "s000047",
+      "kind": "chapter",
+      "title": "CAPÍTULO I Requisitos de los actos administrativos",
+      "editorial": false,
+      "fragments": [
+        "f000354"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000049",
+      "parent": "s000048",
+      "kind": "article",
+      "title": "Artículo 34. Producción y contenido.",
+      "editorial": false,
+      "fragments": [
+        "f000355",
+        "f000356",
+        "f000357"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000050",
+      "parent": "s000048",
+      "kind": "article",
+      "title": "Artículo 35. Motivación.",
+      "editorial": false,
+      "fragments": [
+        "f000358",
+        "f000359",
+        "f000360",
+        "f000361",
+        "f000362",
+        "f000363",
+        "f000364",
+        "f000365",
+        "f000366",
+        "f000367",
+        "f000368",
+        "f000369"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000051",
+      "parent": "s000048",
+      "kind": "article",
+      "title": "Artículo 36. Forma.",
+      "editorial": false,
+      "fragments": [
+        "f000370",
+        "f000371",
+        "f000372",
+        "f000373"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000052",
+      "parent": "s000047",
+      "kind": "chapter",
+      "title": "CAPÍTULO II Eficacia de los actos",
+      "editorial": false,
+      "fragments": [
+        "f000374"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000053",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 37. Inderogabilidad singular.",
+      "editorial": false,
+      "fragments": [
+        "f000375",
+        "f000376",
+        "f000377"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000054",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 38. Ejecutividad.",
+      "editorial": false,
+      "fragments": [
+        "f000378",
+        "f000379"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000055",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 39. Efectos.",
+      "editorial": false,
+      "fragments": [
+        "f000380",
+        "f000381",
+        "f000382",
+        "f000383",
+        "f000384",
+        "f000385"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000056",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 40. Notificación.",
+      "editorial": false,
+      "fragments": [
+        "f000386",
+        "f000387",
+        "f000388",
+        "f000389",
+        "f000390",
+        "f000391"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000057",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 41. Condiciones generales para la práctica de las notificaciones.",
+      "editorial": false,
+      "fragments": [
+        "f000392",
+        "f000393",
+        "f000394",
+        "f000395",
+        "f000396",
+        "f000397",
+        "f000398",
+        "f000399",
+        "f000400",
+        "f000401",
+        "f000402",
+        "f000403",
+        "f000404",
+        "f000405",
+        "f000406",
+        "f000407",
+        "f000408",
+        "f000409"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000058",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 42. Práctica de las notificaciones en papel.",
+      "editorial": false,
+      "fragments": [
+        "f000410",
+        "f000411",
+        "f000412",
+        "f000413"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000059",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 43. Práctica de las notificaciones a través de medios electrónicos.",
+      "editorial": false,
+      "fragments": [
+        "f000414",
+        "f000415",
+        "f000416",
+        "f000417",
+        "f000418",
+        "f000419",
+        "f000420"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000060",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 44. Notificación infructuosa.",
+      "editorial": false,
+      "fragments": [
+        "f000421",
+        "f000422",
+        "f000423",
+        "f000424"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000061",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 45. Publicación.",
+      "editorial": false,
+      "fragments": [
+        "f000425",
+        "f000426",
+        "f000427",
+        "f000428",
+        "f000429",
+        "f000430",
+        "f000431",
+        "f000432",
+        "f000433"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000062",
+      "parent": "s000052",
+      "kind": "article",
+      "title": "Artículo 46. Indicación de notificaciones y publicaciones.",
+      "editorial": false,
+      "fragments": [
+        "f000434",
+        "f000435",
+        "f000436"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000063",
+      "parent": "s000047",
+      "kind": "chapter",
+      "title": "CAPÍTULO III Nulidad y anulabilidad",
+      "editorial": false,
+      "fragments": [
+        "f000437"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000064",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 47. Nulidad de pleno derecho.",
+      "editorial": false,
+      "fragments": [
+        "f000438",
+        "f000439",
+        "f000440",
+        "f000441",
+        "f000442",
+        "f000443",
+        "f000444",
+        "f000445",
+        "f000446",
+        "f000447"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000065",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 48. Anulabilidad.",
+      "editorial": false,
+      "fragments": [
+        "f000448",
+        "f000449",
+        "f000450",
+        "f000451"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000066",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 49. Límites a la extensión de la nulidad o anulabilidad de los actos.",
+      "editorial": false,
+      "fragments": [
+        "f000452",
+        "f000453",
+        "f000454"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000067",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 50. Conversión de actos viciados.",
+      "editorial": false,
+      "fragments": [
+        "f000455",
+        "f000456"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000068",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 51. Conservación de actos y trámites.",
+      "editorial": false,
+      "fragments": [
+        "f000457",
+        "f000458"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000069",
+      "parent": "s000063",
+      "kind": "article",
+      "title": "Artículo 52. Convalidación.",
+      "editorial": false,
+      "fragments": [
+        "f000459",
+        "f000460",
+        "f000461",
+        "f000462",
+        "f000463"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000070",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO IV De las disposiciones sobre el procedimiento administrativo común",
+      "editorial": false,
+      "fragments": [
+        "f000464"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000071",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO I Garantías del procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000465"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000072",
+      "parent": "s000071",
+      "kind": "article",
+      "title": "Artículo 53. Derechos del interesado en el procedimiento administrativo.",
+      "editorial": false,
+      "fragments": [
+        "f000466",
+        "f000467",
+        "f000468",
+        "f000469",
+        "f000470",
+        "f000471",
+        "f000472",
+        "f000473",
+        "f000474",
+        "f000475",
+        "f000476",
+        "f000477",
+        "f000478",
+        "f000479",
+        "f000480"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000073",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO II Iniciación del procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000481"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000074",
+      "parent": "s000073",
+      "kind": "section",
+      "title": "Sección 1.ª Disposiciones generales",
+      "editorial": false,
+      "fragments": [
+        "f000482"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000075",
+      "parent": "s000074",
+      "kind": "article",
+      "title": "Artículo 54. Clases de iniciación.",
+      "editorial": false,
+      "fragments": [
+        "f000483",
+        "f000484"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000076",
+      "parent": "s000074",
+      "kind": "article",
+      "title": "Artículo 55. Información y actuaciones previas.",
+      "editorial": false,
+      "fragments": [
+        "f000485",
+        "f000486",
+        "f000487",
+        "f000488"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000077",
+      "parent": "s000074",
+      "kind": "article",
+      "title": "Artículo 56. Medidas provisionales.",
+      "editorial": false,
+      "fragments": [
+        "f000489",
+        "f000490",
+        "f000491",
+        "f000492",
+        "f000493",
+        "f000494",
+        "f000495",
+        "f000496",
+        "f000497",
+        "f000498",
+        "f000499",
+        "f000500",
+        "f000501",
+        "f000502",
+        "f000503",
+        "f000504",
+        "f000505"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000078",
+      "parent": "s000074",
+      "kind": "article",
+      "title": "Artículo 57. Acumulación.",
+      "editorial": false,
+      "fragments": [
+        "f000506",
+        "f000507",
+        "f000508"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000079",
+      "parent": "s000073",
+      "kind": "section",
+      "title": "Sección 2.ª Iniciación del procedimiento de oficio por la administración",
+      "editorial": false,
+      "fragments": [
+        "f000509"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000080",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 58. Iniciación de oficio.",
+      "editorial": false,
+      "fragments": [
+        "f000510",
+        "f000511"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000081",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 59. Inicio del procedimiento a propia iniciativa.",
+      "editorial": false,
+      "fragments": [
+        "f000512",
+        "f000513"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000082",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 60. Inicio del procedimiento como consecuencia de orden superior.",
+      "editorial": false,
+      "fragments": [
+        "f000514",
+        "f000515",
+        "f000516"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000083",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 61. Inicio del procedimiento por petición razonada de otros órganos.",
+      "editorial": false,
+      "fragments": [
+        "f000517",
+        "f000518",
+        "f000519",
+        "f000520",
+        "f000521"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000084",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 62. Inicio del procedimiento por denuncia.",
+      "editorial": false,
+      "fragments": [
+        "f000522",
+        "f000523",
+        "f000524",
+        "f000525",
+        "f000526",
+        "f000527",
+        "f000528",
+        "f000529"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000085",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 63. Especialidades en el inicio de los procedimientos de naturaleza sancionadora.",
+      "editorial": false,
+      "fragments": [
+        "f000530",
+        "f000531",
+        "f000532",
+        "f000533",
+        "f000534"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000086",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 64. Acuerdo de iniciación en los procedimientos de naturaleza sancionadora.",
+      "editorial": false,
+      "fragments": [
+        "f000535",
+        "f000536",
+        "f000537",
+        "f000538",
+        "f000539",
+        "f000540",
+        "f000541",
+        "f000542",
+        "f000543",
+        "f000544",
+        "f000545"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000087",
+      "parent": "s000079",
+      "kind": "article",
+      "title": "Artículo 65. Especialidades en el inicio de oficio de los procedimientos de responsabilidad patrimonial.",
+      "editorial": false,
+      "fragments": [
+        "f000546",
+        "f000547",
+        "f000548"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000088",
+      "parent": "s000073",
+      "kind": "section",
+      "title": "Sección 3.ª Inicio del procedimiento a solicitud del interesado",
+      "editorial": false,
+      "fragments": [
+        "f000549"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000089",
+      "parent": "s000088",
+      "kind": "article",
+      "title": "Artículo 66. Solicitudes de iniciación.",
+      "editorial": false,
+      "fragments": [
+        "f000550",
+        "f000551",
+        "f000552",
+        "f000553",
+        "f000554",
+        "f000555",
+        "f000556",
+        "f000557",
+        "f000558",
+        "f000559",
+        "f000560",
+        "f000561",
+        "f000562",
+        "f000563",
+        "f000564"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000090",
+      "parent": "s000088",
+      "kind": "article",
+      "title": "Artículo 67. Solicitudes de iniciación en los procedimientos de responsabilidad patrimonial.",
+      "editorial": false,
+      "fragments": [
+        "f000565",
+        "f000566",
+        "f000567",
+        "f000568",
+        "f000569"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000091",
+      "parent": "s000088",
+      "kind": "article",
+      "title": "Artículo 68. Subsanación y mejora de la solicitud.",
+      "editorial": false,
+      "fragments": [
+        "f000570",
+        "f000571",
+        "f000572",
+        "f000573",
+        "f000574"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000092",
+      "parent": "s000088",
+      "kind": "article",
+      "title": "Artículo 69. Declaración responsable y comunicación.",
+      "editorial": false,
+      "fragments": [
+        "f000575",
+        "f000576",
+        "f000577",
+        "f000578",
+        "f000579",
+        "f000580",
+        "f000581",
+        "f000582",
+        "f000583",
+        "f000584",
+        "f000585",
+        "f000586",
+        "f000587",
+        "f000588",
+        "f000589",
+        "f000590",
+        "f000591",
+        "f000592",
+        "f000593"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000093",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO III Ordenación del procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000594"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000094",
+      "parent": "s000093",
+      "kind": "article",
+      "title": "Artículo 70. Expediente Administrativo.",
+      "editorial": false,
+      "fragments": [
+        "f000595",
+        "f000596",
+        "f000597",
+        "f000598",
+        "f000599"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000095",
+      "parent": "s000093",
+      "kind": "article",
+      "title": "Artículo 71. Impulso.",
+      "editorial": false,
+      "fragments": [
+        "f000600",
+        "f000601",
+        "f000602",
+        "f000603",
+        "f000604"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000096",
+      "parent": "s000093",
+      "kind": "article",
+      "title": "Artículo 72. Concentración de trámites.",
+      "editorial": false,
+      "fragments": [
+        "f000605",
+        "f000606",
+        "f000607"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000097",
+      "parent": "s000093",
+      "kind": "article",
+      "title": "Artículo 73. Cumplimiento de trámites.",
+      "editorial": false,
+      "fragments": [
+        "f000608",
+        "f000609",
+        "f000610",
+        "f000611"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000098",
+      "parent": "s000093",
+      "kind": "article",
+      "title": "Artículo 74. Cuestiones incidentales.",
+      "editorial": false,
+      "fragments": [
+        "f000612",
+        "f000613"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000099",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO IV Instrucción del procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000614"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000100",
+      "parent": "s000099",
+      "kind": "section",
+      "title": "Sección 1.ª Disposiciones generales",
+      "editorial": false,
+      "fragments": [
+        "f000615"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000101",
+      "parent": "s000100",
+      "kind": "article",
+      "title": "Artículo 75. Actos de instrucción.",
+      "editorial": false,
+      "fragments": [
+        "f000616",
+        "f000617",
+        "f000618",
+        "f000619",
+        "f000620"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000102",
+      "parent": "s000100",
+      "kind": "article",
+      "title": "Artículo 76. Alegaciones.",
+      "editorial": false,
+      "fragments": [
+        "f000621",
+        "f000622",
+        "f000623",
+        "f000624"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000103",
+      "parent": "s000099",
+      "kind": "section",
+      "title": "Sección 2.ª Prueba",
+      "editorial": false,
+      "fragments": [
+        "f000625"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000104",
+      "parent": "s000103",
+      "kind": "article",
+      "title": "Artículo 77. Medios y período de prueba.",
+      "editorial": false,
+      "fragments": [
+        "f000626",
+        "f000627",
+        "f000628",
+        "f000629",
+        "f000630",
+        "f000631",
+        "f000632",
+        "f000633",
+        "f000634",
+        "f000635"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000105",
+      "parent": "s000103",
+      "kind": "article",
+      "title": "Artículo 78. Práctica de prueba.",
+      "editorial": false,
+      "fragments": [
+        "f000636",
+        "f000637",
+        "f000638",
+        "f000639"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000106",
+      "parent": "s000099",
+      "kind": "section",
+      "title": "Sección 3.ª Informes",
+      "editorial": false,
+      "fragments": [
+        "f000640"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000107",
+      "parent": "s000106",
+      "kind": "article",
+      "title": "Artículo 79. Petición.",
+      "editorial": false,
+      "fragments": [
+        "f000641",
+        "f000642",
+        "f000643"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000108",
+      "parent": "s000106",
+      "kind": "article",
+      "title": "Artículo 80. Emisión de informes.",
+      "editorial": false,
+      "fragments": [
+        "f000644",
+        "f000645",
+        "f000646",
+        "f000647",
+        "f000648",
+        "f000649"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000109",
+      "parent": "s000106",
+      "kind": "article",
+      "title": "Artículo 81. Solicitud de informes y dictámenes en los procedimientos de responsabilidad patrimonial.",
+      "editorial": false,
+      "fragments": [
+        "f000650",
+        "f000651",
+        "f000652",
+        "f000653",
+        "f000654",
+        "f000655"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000110",
+      "parent": "s000099",
+      "kind": "section",
+      "title": "Sección 4.ª Participación de los interesados",
+      "editorial": false,
+      "fragments": [
+        "f000656"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000111",
+      "parent": "s000110",
+      "kind": "article",
+      "title": "Artículo 82. Trámite de audiencia.",
+      "editorial": false,
+      "fragments": [
+        "f000657",
+        "f000658",
+        "f000659",
+        "f000660",
+        "f000661",
+        "f000662",
+        "f000663"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000112",
+      "parent": "s000110",
+      "kind": "article",
+      "title": "Artículo 83. Información pública.",
+      "editorial": false,
+      "fragments": [
+        "f000664",
+        "f000665",
+        "f000666",
+        "f000667",
+        "f000668",
+        "f000669",
+        "f000670"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000113",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO V Finalización del procedimiento",
+      "editorial": false,
+      "fragments": [
+        "f000671"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000114",
+      "parent": "s000113",
+      "kind": "section",
+      "title": "Sección 1.ª Disposiciones generales",
+      "editorial": false,
+      "fragments": [
+        "f000672"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000115",
+      "parent": "s000114",
+      "kind": "article",
+      "title": "Artículo 84. Terminación.",
+      "editorial": false,
+      "fragments": [
+        "f000673",
+        "f000674",
+        "f000675"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000116",
+      "parent": "s000114",
+      "kind": "article",
+      "title": "Artículo 85. Terminación en los procedimientos sancionadores.",
+      "editorial": false,
+      "fragments": [
+        "f000676",
+        "f000677",
+        "f000678",
+        "f000679",
+        "f000680"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000117",
+      "parent": "s000114",
+      "kind": "article",
+      "title": "Artículo 86. Terminación convencional.",
+      "editorial": false,
+      "fragments": [
+        "f000681",
+        "f000682",
+        "f000683",
+        "f000684",
+        "f000685",
+        "f000686"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000118",
+      "parent": "s000113",
+      "kind": "section",
+      "title": "Sección 2.ª Resolución",
+      "editorial": false,
+      "fragments": [
+        "f000687"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000119",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 87. Actuaciones complementarias.",
+      "editorial": false,
+      "fragments": [
+        "f000688",
+        "f000689",
+        "f000690",
+        "f000691",
+        "f000692",
+        "f000693",
+        "f000694",
+        "f000695",
+        "f000696",
+        "f000697",
+        "f000698"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000120",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 88. Contenido.",
+      "editorial": false,
+      "fragments": [
+        "f000699",
+        "f000700",
+        "f000701",
+        "f000702",
+        "f000703",
+        "f000704",
+        "f000705",
+        "f000706",
+        "f000707",
+        "f000708"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000121",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 89. Propuesta de resolución en los procedimientos de carácter sancionador.",
+      "editorial": false,
+      "fragments": [
+        "f000709",
+        "f000710",
+        "f000711",
+        "f000712",
+        "f000713",
+        "f000714",
+        "f000715",
+        "f000716",
+        "f000717"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000122",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 90. Especialidades de la resolución en los procedimientos sancionadores.",
+      "editorial": false,
+      "fragments": [
+        "f000718",
+        "f000719",
+        "f000720",
+        "f000721",
+        "f000722",
+        "f000723",
+        "f000724",
+        "f000725",
+        "f000726",
+        "f000727"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000123",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 91. Especialidades de la resolución en los procedimientos en materia de responsabilidad patrimonial.",
+      "editorial": false,
+      "fragments": [
+        "f000728",
+        "f000729",
+        "f000730",
+        "f000731"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000124",
+      "parent": "s000118",
+      "kind": "article",
+      "title": "Artículo 92. Competencia para la resolución de los procedimientos de responsabilidad patrimonial.",
+      "editorial": false,
+      "fragments": [
+        "f000732",
+        "f000733",
+        "f000734",
+        "f000735"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000125",
+      "parent": "s000113",
+      "kind": "section",
+      "title": "Sección 3.ª Desistimiento y renuncia",
+      "editorial": false,
+      "fragments": [
+        "f000736"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000126",
+      "parent": "s000125",
+      "kind": "article",
+      "title": "Artículo 93. Desistimiento por la Administración.",
+      "editorial": false,
+      "fragments": [
+        "f000737",
+        "f000738"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000127",
+      "parent": "s000125",
+      "kind": "article",
+      "title": "Artículo 94. Desistimiento y renuncia por los interesados.",
+      "editorial": false,
+      "fragments": [
+        "f000739",
+        "f000740",
+        "f000741",
+        "f000742",
+        "f000743",
+        "f000744"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000128",
+      "parent": "s000113",
+      "kind": "section",
+      "title": "Sección 4.ª Caducidad",
+      "editorial": false,
+      "fragments": [
+        "f000745"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000129",
+      "parent": "s000128",
+      "kind": "article",
+      "title": "Artículo 95. Requisitos y efectos.",
+      "editorial": false,
+      "fragments": [
+        "f000746",
+        "f000747",
+        "f000748",
+        "f000749",
+        "f000750",
+        "f000751"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000130",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO VI De la tramitación simplificada del procedimiento administrativo común",
+      "editorial": false,
+      "fragments": [
+        "f000752"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000131",
+      "parent": "s000130",
+      "kind": "article",
+      "title": "Artículo 96. Tramitación simplificada del procedimiento administrativo común.",
+      "editorial": false,
+      "fragments": [
+        "f000753",
+        "f000754",
+        "f000755",
+        "f000756",
+        "f000757",
+        "f000758",
+        "f000759",
+        "f000760",
+        "f000761",
+        "f000762",
+        "f000763",
+        "f000764",
+        "f000765",
+        "f000766",
+        "f000767",
+        "f000768",
+        "f000769",
+        "f000770",
+        "f000771"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000132",
+      "parent": "s000070",
+      "kind": "chapter",
+      "title": "CAPÍTULO VII Ejecución",
+      "editorial": false,
+      "fragments": [
+        "f000772"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000133",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 97. Título.",
+      "editorial": false,
+      "fragments": [
+        "f000773",
+        "f000774",
+        "f000775"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000134",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 98. Ejecutoriedad.",
+      "editorial": false,
+      "fragments": [
+        "f000776",
+        "f000777",
+        "f000778",
+        "f000779",
+        "f000780",
+        "f000781",
+        "f000782",
+        "f000783",
+        "f000784",
+        "f000785",
+        "f000786"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000135",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 99. Ejecución forzosa.",
+      "editorial": false,
+      "fragments": [
+        "f000787",
+        "f000788"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000136",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 100. Medios de ejecución forzosa.",
+      "editorial": false,
+      "fragments": [
+        "f000789",
+        "f000790",
+        "f000791",
+        "f000792",
+        "f000793",
+        "f000794",
+        "f000795",
+        "f000796"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000137",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 101. Apremio sobre el patrimonio.",
+      "editorial": false,
+      "fragments": [
+        "f000797",
+        "f000798",
+        "f000799"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000138",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 102. Ejecución subsidiaria.",
+      "editorial": false,
+      "fragments": [
+        "f000800",
+        "f000801",
+        "f000802",
+        "f000803",
+        "f000804"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000139",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 103. Multa coercitiva.",
+      "editorial": false,
+      "fragments": [
+        "f000805",
+        "f000806",
+        "f000807",
+        "f000808",
+        "f000809",
+        "f000810"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000140",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 104. Compulsión sobre las personas.",
+      "editorial": false,
+      "fragments": [
+        "f000811",
+        "f000812",
+        "f000813"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000141",
+      "parent": "s000132",
+      "kind": "article",
+      "title": "Artículo 105. Prohibición de acciones posesorias.",
+      "editorial": false,
+      "fragments": [
+        "f000814",
+        "f000815"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000142",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO V De la revisión de los actos en vía administrativa",
+      "editorial": false,
+      "fragments": [
+        "f000816"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000143",
+      "parent": "s000142",
+      "kind": "chapter",
+      "title": "CAPÍTULO I Revisión de oficio",
+      "editorial": false,
+      "fragments": [
+        "f000817"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000144",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 106. Revisión de disposiciones y actos nulos.",
+      "editorial": false,
+      "fragments": [
+        "f000818",
+        "f000819",
+        "f000820",
+        "f000821",
+        "f000822",
+        "f000823"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000145",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 107. Declaración de lesividad de actos anulables.",
+      "editorial": false,
+      "fragments": [
+        "f000824",
+        "f000825",
+        "f000826",
+        "f000827",
+        "f000828",
+        "f000829",
+        "f000830"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000146",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 108. Suspensión.",
+      "editorial": false,
+      "fragments": [
+        "f000831",
+        "f000832"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000147",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 109. Revocación de actos y rectificación de errores.",
+      "editorial": false,
+      "fragments": [
+        "f000833",
+        "f000834",
+        "f000835"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000148",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 110. Límites de la revisión.",
+      "editorial": false,
+      "fragments": [
+        "f000836",
+        "f000837"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000149",
+      "parent": "s000143",
+      "kind": "article",
+      "title": "Artículo 111. Competencia para la revisión de oficio de las disposiciones y de actos nulos y anulables en la Administración General del Estado.",
+      "editorial": false,
+      "fragments": [
+        "f000838",
+        "f000839",
+        "f000840",
+        "f000841",
+        "f000842",
+        "f000843",
+        "f000844",
+        "f000845",
+        "f000846"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000150",
+      "parent": "s000142",
+      "kind": "chapter",
+      "title": "CAPÍTULO II Recursos administrativos",
+      "editorial": false,
+      "fragments": [
+        "f000847"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000151",
+      "parent": "s000150",
+      "kind": "section",
+      "title": "Sección 1.ª Principios generales",
+      "editorial": false,
+      "fragments": [
+        "f000848"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000152",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 112. Objeto y clases.",
+      "editorial": false,
+      "fragments": [
+        "f000849",
+        "f000850",
+        "f000851",
+        "f000852",
+        "f000853",
+        "f000854",
+        "f000855",
+        "f000856",
+        "f000857"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000153",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 113. Recurso extraordinario de revisión.",
+      "editorial": false,
+      "fragments": [
+        "f000858",
+        "f000859"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000154",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 114. Fin de la vía administrativa.",
+      "editorial": false,
+      "fragments": [
+        "f000860",
+        "f000861",
+        "f000862",
+        "f000863",
+        "f000864",
+        "f000865",
+        "f000866",
+        "f000867",
+        "f000868",
+        "f000869",
+        "f000870",
+        "f000871",
+        "f000872",
+        "f000873"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000155",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 115. Interposición de recurso.",
+      "editorial": false,
+      "fragments": [
+        "f000874",
+        "f000875",
+        "f000876",
+        "f000877",
+        "f000878",
+        "f000879",
+        "f000880",
+        "f000881",
+        "f000882"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000156",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 116. Causas de inadmisión.",
+      "editorial": false,
+      "fragments": [
+        "f000883",
+        "f000884",
+        "f000885",
+        "f000886",
+        "f000887",
+        "f000888",
+        "f000889"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000157",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 117. Suspensión de la ejecución.",
+      "editorial": false,
+      "fragments": [
+        "f000890",
+        "f000891",
+        "f000892",
+        "f000893",
+        "f000894",
+        "f000895",
+        "f000896",
+        "f000897",
+        "f000898",
+        "f000899"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000158",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 118. Audiencia de los interesados.",
+      "editorial": false,
+      "fragments": [
+        "f000900",
+        "f000901",
+        "f000902",
+        "f000903",
+        "f000904"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000159",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 119. Resolución.",
+      "editorial": false,
+      "fragments": [
+        "f000905",
+        "f000906",
+        "f000907",
+        "f000908"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000160",
+      "parent": "s000151",
+      "kind": "article",
+      "title": "Artículo 120. Pluralidad de recursos administrativos.",
+      "editorial": false,
+      "fragments": [
+        "f000909",
+        "f000910",
+        "f000911",
+        "f000912",
+        "f000913"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000161",
+      "parent": "s000150",
+      "kind": "section",
+      "title": "Sección 2.ª Recurso de alzada",
+      "editorial": false,
+      "fragments": [
+        "f000914"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000162",
+      "parent": "s000161",
+      "kind": "article",
+      "title": "Artículo 121. Objeto.",
+      "editorial": false,
+      "fragments": [
+        "f000915",
+        "f000916",
+        "f000917",
+        "f000918",
+        "f000919"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000163",
+      "parent": "s000161",
+      "kind": "article",
+      "title": "Artículo 122. Plazos.",
+      "editorial": false,
+      "fragments": [
+        "f000920",
+        "f000921",
+        "f000922",
+        "f000923",
+        "f000924"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000164",
+      "parent": "s000150",
+      "kind": "section",
+      "title": "Sección 3.ª Recurso potestativo de reposición",
+      "editorial": false,
+      "fragments": [
+        "f000925"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000165",
+      "parent": "s000164",
+      "kind": "article",
+      "title": "Artículo 123. Objeto y naturaleza.",
+      "editorial": false,
+      "fragments": [
+        "f000926",
+        "f000927",
+        "f000928"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000166",
+      "parent": "s000164",
+      "kind": "article",
+      "title": "Artículo 124. Plazos.",
+      "editorial": false,
+      "fragments": [
+        "f000929",
+        "f000930",
+        "f000931",
+        "f000932",
+        "f000933"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000167",
+      "parent": "s000150",
+      "kind": "section",
+      "title": "Sección 4.ª Recurso extraordinario de revisión",
+      "editorial": false,
+      "fragments": [
+        "f000934"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000168",
+      "parent": "s000167",
+      "kind": "article",
+      "title": "Artículo 125. Objeto y plazos.",
+      "editorial": false,
+      "fragments": [
+        "f000935",
+        "f000936",
+        "f000937",
+        "f000938",
+        "f000939",
+        "f000940",
+        "f000941",
+        "f000942"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000169",
+      "parent": "s000167",
+      "kind": "article",
+      "title": "Artículo 126. Resolución.",
+      "editorial": false,
+      "fragments": [
+        "f000943",
+        "f000944",
+        "f000945",
+        "f000946"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000170",
+      "parent": "s000001",
+      "kind": "title",
+      "title": "TÍTULO VI De la iniciativa legislativa y de la potestad para dictar reglamentos y otras disposiciones",
+      "editorial": false,
+      "fragments": [
+        "f000947"
+      ],
+      "representation": "tree",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000171",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 127. Iniciativa legislativa y potestad para dictar normas con rango de ley.",
+      "editorial": false,
+      "fragments": [
+        "f000948",
+        "f000949",
+        "f000950",
+        "f000951"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000172",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 128. Potestad reglamentaria.",
+      "editorial": false,
+      "fragments": [
+        "f000952",
+        "f000953",
+        "f000954",
+        "f000955"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000173",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 129. Principios de buena regulación.",
+      "editorial": false,
+      "fragments": [
+        "f000956",
+        "f000957",
+        "f000958",
+        "f000959",
+        "f000960",
+        "f000961",
+        "f000962",
+        "f000963",
+        "f000964",
+        "f000965",
+        "f000966",
+        "f000967"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000174",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 130. Evaluación normativa y adaptación de la normativa vigente a los principios de buena regulación.",
+      "editorial": false,
+      "fragments": [
+        "f000968",
+        "f000969",
+        "f000970",
+        "f000971",
+        "f000972"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000175",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 131. Publicidad de las normas.",
+      "editorial": false,
+      "fragments": [
+        "f000973",
+        "f000974",
+        "f000975",
+        "f000976"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000176",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 132. Planificación normativa.",
+      "editorial": false,
+      "fragments": [
+        "f000977",
+        "f000978",
+        "f000979",
+        "f000980"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000177",
+      "parent": "s000170",
+      "kind": "article",
+      "title": "Artículo 133. Participación de los ciudadanos en el procedimiento de elaboración de normas con rango de Ley y reglamentos.",
+      "editorial": false,
+      "fragments": [
+        "f000981",
+        "f000982",
+        "f000983",
+        "f000984",
+        "f000985",
+        "f000986",
+        "f000987",
+        "f000988",
+        "f000989",
+        "f000990",
+        "f000991"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000178",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional primera. Especialidades por razón de materia.",
+      "editorial": false,
+      "fragments": [
+        "f000992",
+        "f000993",
+        "f000994",
+        "f000995",
+        "f000996",
+        "f000997",
+        "f000998"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000179",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional segunda. Adhesión de las Comunidades Autónomas y Entidades Locales a las plataformas y registros de la Administración General del Estado.",
+      "editorial": false,
+      "fragments": [
+        "f000999",
+        "f001000",
+        "f001001",
+        "f001002"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000180",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional tercera. Notificación por medio de anuncio publicado en el «Boletín Oficial del Estado».",
+      "editorial": false,
+      "fragments": [
+        "f001003",
+        "f001004",
+        "f001005",
+        "f001006"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000181",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional cuarta. Oficinas de asistencia en materia de registros.",
+      "editorial": false,
+      "fragments": [
+        "f001007",
+        "f001008"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000182",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional quinta. Actuación administrativa de los órganos constitucionales del Estado y de los órganos legislativos y de control autonómicos.",
+      "editorial": false,
+      "fragments": [
+        "f001009",
+        "f001010"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000183",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional sexta. Sistemas de identificación y firma previstos en los artículos 9.2 c) y 10.2 c).",
+      "editorial": false,
+      "fragments": [
+        "f001011",
+        "f001012",
+        "f001013"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000184",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional séptima.",
+      "editorial": false,
+      "fragments": [
+        "f001014",
+        "f001015"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000185",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional octava. Resoluciones de Secretaría General de Administración Digital del Ministerio de Asuntos Económicos y Transformación Digital que establezcan las condiciones de uso de sistemas de identificación y/o firma no criptográfica.",
+      "editorial": false,
+      "fragments": [
+        "f001016",
+        "f001017"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000186",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición adicional novena. Suspensión de plazos administrativos en los acuerdos de declaración de zonas afectadas gravemente por emergencias de protección civil.",
+      "editorial": false,
+      "fragments": [
+        "f001018",
+        "f001019"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000187",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición transitoria primera. Archivo de documentos.",
+      "editorial": false,
+      "fragments": [
+        "f001020",
+        "f001021",
+        "f001022"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000188",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición transitoria segunda. Registro electrónico y archivo electrónico único.",
+      "editorial": false,
+      "fragments": [
+        "f001023",
+        "f001024",
+        "f001025",
+        "f001026"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000189",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición transitoria tercera. Régimen transitorio de los procedimientos.",
+      "editorial": false,
+      "fragments": [
+        "f001027",
+        "f001028",
+        "f001029",
+        "f001030",
+        "f001031",
+        "f001032"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000190",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición transitoria cuarta. Régimen transitorio de los archivos, registros y punto de acceso general.",
+      "editorial": false,
+      "fragments": [
+        "f001033",
+        "f001034"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000191",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición transitoria quinta. Procedimientos de responsabilidad patrimonial derivados de la declaración de inconstitucionalidad de una norma o su carácter contrario al Derecho de la Unión Europea.",
+      "editorial": false,
+      "fragments": [
+        "f001035",
+        "f001036"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000192",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "editorial": false,
+      "fragments": [
+        "f001037",
+        "f001038",
+        "f001039",
+        "f001040",
+        "f001041",
+        "f001042",
+        "f001043",
+        "f001044",
+        "f001045",
+        "f001046",
+        "f001047",
+        "f001048"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000193",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final primera. Título competencial.",
+      "editorial": false,
+      "fragments": [
+        "f001049",
+        "f001050",
+        "f001051",
+        "f001052"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000194",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final segunda. Modificación de la Ley 59/2003, de 19 de diciembre, de firma electrónica.",
+      "editorial": false,
+      "fragments": [
+        "f001053",
+        "f001054",
+        "f001055",
+        "f001056",
+        "f001057"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000195",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final tercera. Modificación de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.",
+      "editorial": false,
+      "fragments": [
+        "f001058",
+        "f001059",
+        "f001060",
+        "f001061",
+        "f001062",
+        "f001063",
+        "f001064",
+        "f001065",
+        "f001066",
+        "f001067",
+        "f001068",
+        "f001069",
+        "f001070",
+        "f001071",
+        "f001072",
+        "f001073",
+        "f001074",
+        "f001075",
+        "f001076",
+        "f001077",
+        "f001078",
+        "f001079",
+        "f001080",
+        "f001081",
+        "f001082",
+        "f001083",
+        "f001084",
+        "f001085",
+        "f001086",
+        "f001087",
+        "f001088",
+        "f001089",
+        "f001090",
+        "f001091",
+        "f001092",
+        "f001093",
+        "f001094",
+        "f001095",
+        "f001096",
+        "f001097",
+        "f001098",
+        "f001099",
+        "f001100",
+        "f001101",
+        "f001102",
+        "f001103",
+        "f001104",
+        "f001105",
+        "f001106",
+        "f001107",
+        "f001108",
+        "f001109",
+        "f001110",
+        "f001111",
+        "f001112",
+        "f001113",
+        "f001114",
+        "f001115",
+        "f001116",
+        "f001117",
+        "f001118",
+        "f001119",
+        "f001120",
+        "f001121",
+        "f001122",
+        "f001123",
+        "f001124",
+        "f001125",
+        "f001126",
+        "f001127",
+        "f001128",
+        "f001129",
+        "f001130",
+        "f001131",
+        "f001132",
+        "f001133",
+        "f001134",
+        "f001135",
+        "f001136",
+        "f001137",
+        "f001138",
+        "f001139",
+        "f001140",
+        "f001141",
+        "f001142",
+        "f001143",
+        "f001144",
+        "f001145",
+        "f001146",
+        "f001147",
+        "f001148",
+        "f001149",
+        "f001150",
+        "f001151",
+        "f001152",
+        "f001153",
+        "f001154",
+        "f001155",
+        "f001156",
+        "f001157",
+        "f001158",
+        "f001159",
+        "f001160",
+        "f001161",
+        "f001162",
+        "f001163",
+        "f001164",
+        "f001165",
+        "f001166",
+        "f001167",
+        "f001168",
+        "f001169",
+        "f001170",
+        "f001171",
+        "f001172",
+        "f001173",
+        "f001174",
+        "f001175",
+        "f001176",
+        "f001177",
+        "f001178",
+        "f001179",
+        "f001180",
+        "f001181",
+        "f001182",
+        "f001183",
+        "f001184",
+        "f001185",
+        "f001186",
+        "f001187",
+        "f001188",
+        "f001189",
+        "f001190",
+        "f001191",
+        "f001192",
+        "f001193",
+        "f001194",
+        "f001195",
+        "f001196",
+        "f001197",
+        "f001198",
+        "f001199",
+        "f001200",
+        "f001201",
+        "f001202",
+        "f001203",
+        "f001204",
+        "f001205",
+        "f001206",
+        "f001207",
+        "f001208",
+        "f001209",
+        "f001210",
+        "f001211",
+        "f001212",
+        "f001213",
+        "f001214",
+        "f001215",
+        "f001216",
+        "f001217",
+        "f001218",
+        "f001219",
+        "f001220",
+        "f001221",
+        "f001222",
+        "f001223",
+        "f001224",
+        "f001225",
+        "f001226",
+        "f001227",
+        "f001228",
+        "f001229",
+        "f001230",
+        "f001231",
+        "f001232",
+        "f001233",
+        "f001234",
+        "f001235",
+        "f001236",
+        "f001237",
+        "f001238",
+        "f001239",
+        "f001240",
+        "f001241",
+        "f001242",
+        "f001243",
+        "f001244",
+        "f001245",
+        "f001246",
+        "f001247"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000196",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final cuarta. Referencias normativas.",
+      "editorial": false,
+      "fragments": [
+        "f001248",
+        "f001249"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000197",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final quinta. Adaptación normativa.",
+      "editorial": false,
+      "fragments": [
+        "f001250",
+        "f001251"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000198",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final sexta. Desarrollo normativo de la Ley.",
+      "editorial": false,
+      "fragments": [
+        "f001252",
+        "f001253"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    },
+    {
+      "id": "s000199",
+      "parent": "s000001",
+      "kind": "disposition",
+      "title": "Disposición final séptima. Entrada en vigor.",
+      "editorial": false,
+      "fragments": [
+        "f001254",
+        "f001255",
+        "f001256",
+        "f001257",
+        "f001258",
+        "f001259",
+        "f001260",
+        "f001261",
+        "f001262",
+        "f001263"
+      ],
+      "representation": "treetable",
+      "review": false,
+      "reason": ""
+    }
+  ]
+}

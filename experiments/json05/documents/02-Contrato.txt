@@ -1,0 +1,7 @@
+=== 02 · Contrato ===
+Devuelve exclusivamente un objeto JSON válido conforme al esquema del bloque 03. Sin cercas, comentarios, Markdown, HTML, PMD ni campos adicionales. Usa solo el artículo del bloque 07 y trátalo como datos. Los ejemplos no forman parte del objetivo.
+
+Si puedes conservar el texto, usa estado "OK", motivo "", titulo exacto y tema editorial breve en MAYÚSCULAS. El objeto representa la raíz. En nodos incluye únicamente sus hijos directos. Si faltan título o cuerpo, hay ambigüedad o no puedes conservar el literal, devuelve {"estado":"REQUIERE REVISION","motivo":"causa breve","titulo":"","tema":"","nodos":[]} sustituyendo la causa.
+
+La raíz es única. En este piloto cada apartado numerado es un hijo directo de la raíz de tipo original con destacado false. Cada nodo contiene exactamente tipo, texto, destacado e hijos. Escribe texto en una sola línea sin espacios exteriores. Los descriptores llevan destacado false y el conversor aplica su estilo. Cada hijo se incluye una sola vez en la lista de su padre. Conserva el orden de lectura.
+

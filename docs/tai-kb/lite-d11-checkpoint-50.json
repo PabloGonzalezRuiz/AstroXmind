@@ -1,0 +1,12 @@
+{
+  "task": "LITE-D11",
+  "scope": "structural",
+  "semanticCertification": "pending",
+  "units": 50,
+  "uniqueKeys": 50,
+  "relations": 116,
+  "allPrimary": true,
+  "allRegistered": true,
+  "registry": 482,
+  "unique": 482
+}

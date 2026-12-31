@@ -1,4 +1,4 @@
-> Registro histórico. Consultar la [hoja de ruta](ROADMAP.md) para prioridades y la [continuidad](09-continuation.md) para reanudar.
+> **Histórico** · Las fechas, prioridades y estados siguientes corresponden al corte original. Consultar el [índice operativo](saneamiento/README.md).
 
 ## SEM-BLIND-01 — principio maestro de generación ciega (2026-12-10)
 

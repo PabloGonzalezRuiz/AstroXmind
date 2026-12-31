@@ -1,0 +1,46 @@
+# TAI-KB-TRIBUNAL-TRAINING-SOURCES-01 — investigación abierta (2026-12-27)
+
+Base: 6ce905dff9c47f0429e3276758f00d8ec3f06feb, [cruce nominal de tribunales](tribunal-crosswalk-01.md). Alcance: las unidades TAI/ADVO 2023, TAI 2024 y 2026 (13 personas distintas), y las dos presidencias generales de la CPS por separado. Solo fuentes públicas profesionales, sin datos personales ni contacto. No se asigna autoría de preguntas a miembros de tribunales. La profesión o docencia no acredita una fuente de examen.
+
+## Evidencias de perfil
+
+CV públicos del INAP descargados y leídos con pdftotext -layout:
+- [2023](https://www.inap.es/documents/10136/1712229/CVCOMISIONPERMANENTEDESELECCIONvf002_WVRBQNUPZN_154AB89SD658.pdf/fd2556a2-bc33-7e81-6bb4-3431d6e8dcdb), SHA-256 236e65be857ed81e88589778fedbccefed2b87720bc1dea630127cdbdff3c21c.
+- [2024](https://www.inap.es/documents/10136/1712229/2024_CVCOMISIONPERMANENTEDESELECCIONvf_20240828_QBLCN7QG14_154AB89SD658.pdf/12dcd7c6-64bb-f676-7ea4-6b44ff479421), SHA-256 c84dbc67d29191c719081c67fc9a11967445763abe35677347b4cb4c359623f6.
+- [2026](https://www.inap.es/sites/portal/files/public/2026-04/2025_CVCOMISIONPERMANENTEDESELECCION_154AB89SD658.pdf), SHA-256 285b86263082cfb8048c2795d99ab6f2b96641074889888bf2728eb0455271d1.
+
+| Persona | Evidencia pública | Línea candidata (no certificada) |
+|---|---|---|
+| Beatriz Blanco Carpintero (presidencia TAI 2026) | CV: cursos sobre gestión y planificación de selección y tramitación de preguntas parlamentarias; artículo CNIS sobre selección durante pandemia; secretaria de tribunal de TFM A1 TIC (no equivale a tribunal de ingreso). [INAP, jornada 28/05/2025](https://buscadorcursos.inap.es/fichacurso/30882), docente junto a Sofía Pérez Puente, dirigida a órganos de selección e incluye técnicas de selección. | Alta: buscar materiales publicados de la jornada, metodología de evaluación; ficha disponible, documentación didáctica no localizada. Experiencia previa en BI y desarrollo no implica autoría de preguntas. |
+| Sofía Teresa Blasco Delgado (presidencia TAI 2024) | CV 2026: GSI, seguridad, identidad digital y redes. No manual ni docencia de preparación TAI localizada. | Contexto técnico únicamente. Cotejar fuentes oficiales de identidad, redes y seguridad sin atribución personal. |
+| Andrés Cristóbal Rojas Parada (presidencia conjunta 2023) | CV 2023 como Andrés Rojas Parada y [BOE nombramiento](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-17188): gestión de personal y organización. | No material de preparación o docencia TAI localizado; normativa de función pública como contexto. |
+| Miguel Aradas Cabado (2023/24/26) | [CNIS 2022, ponencia descargable de automatización AGE](https://www.cnis.es/sala-comunidad-de-madrid-i-jornada-cnis22/); CV: RPA/BPM. | Alta para rastreo histórico de contenido técnico; comprobar diapositivas y preguntas concretas; no cotejo literal hecho. |
+| Fernando Ransanz Cordobés (2024/26) | CV: docente UNED y Escuela Iberoamericana de Archivos, TAI→GSI→A1; [publicación colectiva ministerial, versión 2020](https://www.cultura.gob.es/dam/jcr%3A91bbd4cb-4e3e-48f0-ae2e-4edc70f541c3/proyecto-completo-v3.pdf), [seminario UCM 2014](https://www.ucm.es/data/cont/media/www/pag-40543/Seminario%205%20marzo%202014%201%20AGA.pdf). | Media: gestión documental/digitalización/metadatos si encajan en temario y banco. No es manual TAI. |
+| Antonio Fernández Ecker (2023/24/26) | CV: publicaciones de PYME y digitalización, [coautoría CIRCE, portal Madroño](https://portalinvestigacion.consorciomadrono.es/authors/42267.html?page=5&pageType=article&sortBy=dateDesc). | Media-baja: tramitación electrónica y emprendimiento digital. No atribuir el artículo ICE de homónimo con biografía incompatible sin verificar identidad. |
+| Álvaro Rojas Parra (secretaría 2024/26) | CV: TAI→GSI, ingeniería software y testing, tribunal laboral E1 informática/comunicaciones y E2 telecomunicaciones OEP 2020. | Alta para localizar esos exámenes oficiales adicionales; no manual/academia verificado. |
+| Ana M.ª Arroyo Andréu (2024/26) | CV: A1 TIC tribunal 2016/2017, auditoría y seguridad AEAT. | Alta para cruces de exámenes A1 ya señalados, no autoría de temario localizada. |
+| Ana María Castresana Pérez (2023/24) | CV: implantación ITSM y centro de servicios SGAD. | Contexto ITSM, sin manual/docencia verificada. |
+| Ana Isabel Corona Pajares (unidad conjunta 2023) | CV: normativa RRHH. | Sin material de preparación localizado. |
+| Cristina Ferreras Rodríguez (unidad conjunta 2023) | CV: MUFACE, RRHH y prestaciones. | Sin material de preparación localizado. |
+| Concepción Lorente González (unidad conjunta 2023) | CV: gestión formación RRHH, breve docencia secundaria, informes de convocatorias. | Docencia general no equivale a preparación TAI; sin recurso verificado. |
+| Enrique Rubio Fernández (unidad conjunta 2023) | CV: plan de formación SEPIE; responsable funcional ORVE, GEISER, NOTIFICA y SIA. | Contexto de administración electrónica; sin manual TAI verificado. |
+
+Presidencias generales CPS, no presidencias específicas TAI:
+- María José Blanco Antón (2023/24): [INAP curso de protección de datos](https://buscadorcursos.inap.es/fichacurso/12463), [UCLM ponencia 2004](https://www.uclm.es/noticias/2004/diciembre/albacete/lafacultaddederechoacogeu_2085), [bibliografía Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=1194512): capítulos RGPD art. 31 y arts. 51–59; edición 2019 con LOPDGDD. Alta: comparar artículos y preguntas existentes; acceder legalmente al texto completo, cotejar vigencia, no confundir bibliografía histórica anterior al RGPD con normativa vigente.
+- Sofía Pérez Puente (2026): docencia jurídica/directiva según CV y [INAP](https://laadministracionaldia.inap.es/noticia.asp?id=1519512); [Memoria INAP 2023, p. 148 PDF](https://www.inap.es/sites/portal/files/public/2025-03/MemoriaINAP2023.pdf#page=148) acredita monografía premiada sobre selección de funcionarios en España, titulada *La selección de funcionarios públicos en España: presente y un futuro que ya está aquí*. Alta para metodología; texto completo aún no localizado; no afirmar contenido específico.
+
+## Vía independiente: proveedores de preparación institucional
+
+- [Expediente 202400000040, pliegos 19/06/2024](https://contrataciondelestado.es/wps/wcm/connect/8f86b3da-7a2a-48ef-9c18-be1621f70910/DOC_CD2024-000669542.pdf?MOD=AJPERES), lote 2 TAI, lote 5 GSI; [BOE formalización lote 2](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-42007), 18/11/2024, FORMACIÓN CASTILLA Y LEÓN, S.L. (6.791,74 euros). [FOCYL aviso legal](https://www.focyl.com/aviso-legal/) y [OPOLEARNING aviso legal](https://www.opolearning.com/aviso-legal) identifican la misma entidad por NIF. No evidencia de que sus temarios públicos coincidan con los del INAP, ni de relación individual con miembros de la CPS. El resultado del lote GSI no está confirmado.
+- [Pliego técnico público INAP](https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?DocumentIdParam=efae710e-87d0-413e-be8e-634415217cba&cmpntname=GetDocumentsById&source=library&srv=cmpnt), apartado 4.2, requiere >=2000 test para TAI y Auxiliar y >=5000 para los otros cuerpos, más >=30 supuestos prácticos cuando proceda. No se ha verificado que corresponda al expediente 202400000040: registrar como evidencia separada. No es prueba de entrega, ni temario oficial, ni acceso libre.
+- [Cursos INAP 29463](https://buscadorcursos.inap.es/fichacurso/29463) y [30646](https://buscadorcursos.inap.es/fichacurso/30646) acreditan preparación PI TAI con temario, preguntas y tutorías para empleados que cumplen requisitos. No se ha descargado ningún material restringido. No atribuir a docentes de tribunales.
+- [Orden HFP/266/2023, art. 9.2](https://www.boe.es/buscar/act.php?id=BOE-A-2023-7409): incompatibilidad de participación en unidad correspondiente al cuerpo para el que se realizó preparación durante los cinco años anteriores a publicación de convocatoria (o regulación específica). No se ha localizado vínculo privado acreditado de los miembros examinados con preparación de TAI. Ausencia de hallazgo no demuestra inexistencia ni indicio de infracción.
+
+## Siguiente paso pendiente
+
+1. Localizar publicaciones completas y material abierto de jornada INAP, monografía premiada y diapositivas CNIS; registrar fechas y autorías. Obtener los recursos solo por acceso público/licenciado.
+2. Rastrear expediente, proveedor y catálogo público de preparación TAI/GSI, sin asumir identidad del temario contratado, ni vínculo con tribunal; contrastar posibles coincidencias contra el banco (no copiar material protegido).
+3. Reutilizar unidades existentes y registrar candidato por UID, fragmento mínimo de evidencia, página, anterior/simultáneo/posterior a examen y diferencias de contexto. Medir coincidencias frente a fuentes oficiales genéricas y exámenes de control, nunca certificar causalidad o predicción por profesión.
+4. Mantener abierta esta vía paralela; prioridad operativa: GSI-REVIEW-LITE-02, revisar los candidatos y patrones de distractores existentes.
+
+Estado: primera prospección bibliográfica, no exhaustiva, sin cotejo literal de preguntas ni certificaciones. Sin cambios de producción, banco o rutas, sin Codex ni IA externa.

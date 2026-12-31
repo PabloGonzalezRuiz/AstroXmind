@@ -1,0 +1,3025 @@
+[
+ {
+  "nodo": "777035b7-f539-58b6-a182-caa887b0ef7a",
+  "destino": "413f91d44c7e2a4e8558ae244bac0393",
+  "ref": "Fuentes.IEEE8021Q#ref-kb-vlan-8021q-examen",
+  "sha256": "47ca4cdf013063293df4a6183eec0421c0988da8d2b3bbf6d080ab0cc8f3ca86",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ieee-8021q.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1aaa3ef0-bdd9-56d5-a052-d3478583270c",
+  "destino": "1aaaa65f3d080502800fefa0d84aa4e5",
+  "ref": "Fuentes.Iproute2.IpRoute#ref-kb-linux-routing",
+  "sha256": "2ddd55feedbbabeb3ead5cfdec4f3ab8f73a810e1ddfc0e5e5cc17b9d6400825",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/iproute2-ip-route.md#L20",
+  "estado": "rótulo",
+  "anterior": "- [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing) — contraste pendiente",
+  "vigente": "- [Linux: encaminamiento con ip route](doc:Fuentes.Iproute2.IpRoute#ref-kb-linux-routing) — contraste pendiente"
+ },
+ {
+  "nodo": "d13b4230-c3f1-510a-ac58-14a4804964e9",
+  "destino": "a3ec33a9a095f5f860e5f3a2801cacc1",
+  "ref": "Fuentes.ITU.X200#ref-kb-osi-layers-examen",
+  "sha256": "d1242acfc12247251a7f87f974b3671f749b3a03a027f8b20556b5a3e4051713",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/itu-x200.md#L18",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1bc387ca-d49a-5848-ad7e-4d39e91d89ce",
+  "destino": "6f618b86dcf065e770070b52f993162c",
+  "ref": "Fuentes.RFC826#ref-kb-arp-examen",
+  "sha256": "0a50497f95e8757bd3cc9e69b57a06c47ee741b85208fa41248ab5adf14f208b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-826.md#L34",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "62201c68-0b4b-5949-abf3-e502c4bd8f32",
+  "destino": "a87049f37629a5a3902ddb157ad658b3",
+  "ref": "Fuentes.IEEE80211#ref-kb-ieee-80211-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ieee-80211.md#L32",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "89d8943f-31f0-5889-a5e8-9d5361835cf7",
+  "destino": "40ea5666ffc751b6a78a088ce384245c",
+  "ref": "Fuentes.RFC1122#ref-kb-network-gateway-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-1122.md#L60",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e4166825-92a7-5db2-a62b-4df9927967a5",
+  "destino": "aa6ad6d7e552086d92dd933c7f56cdac",
+  "ref": "Fuentes.RFC1542#ref-kb-dhcp-relay-examen",
+  "sha256": "af350e840180723e616baf576b21c17719c41db54990a2b4f5e35d7e2858b47a",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-1542.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "4bf2a009-0ff6-5c5f-a110-ee78f2ae18de",
+  "destino": "6884ca52135f3cd7bf3e42f291428df7",
+  "ref": "Fuentes.IEEE8023#ref-kb-ethernet-link-speed-contraste",
+  "sha256": "e4207ca7e08c580b0c370be8398791bef80fc74e34327d30484140cd0ac5bee1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ieee-8023.md#L32",
+  "estado": "rótulo",
+  "anterior": "- [Ethernet: velocidades y señalización del enlace](doc:Fuentes.IEEE8023#ref-kb-ethernet-link-speed-contraste) — contraste pendiente",
+  "vigente": "- [Ethernet: velocidades y señalización del enlace](doc:Fuentes.IEEE8023#ref-kb-ethernet-link-speed-contraste) — contraste pendiente"
+ },
+ {
+  "nodo": "2edf39b3-316a-52e3-ac0c-6675d3652c45",
+  "destino": "c46d8217a1e454669b4c82d2212a5109",
+  "ref": "Fuentes.Firewalld.Zones#ref-kb-firewalld-zones-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/firewalld-zones.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ae9a3086-8b62-5c4f-a298-c14f1f551289",
+  "destino": "0e29a512633d8c686351ba11c8f153c1",
+  "ref": "Fuentes.RFC9110#ref-kb-https-redirect-contraste",
+  "sha256": "3f19fa749d58b63977506688bb7a0be682659d8cb7cbbd55e91d361da0f9bcfc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-9110.md#L36",
+  "estado": "rótulo",
+  "anterior": "- [HTTP a HTTPS: redirección](doc:Fuentes.RFC9110#ref-kb-https-redirect-contraste) — contraste pendiente",
+  "vigente": "- [HTTP a HTTPS: redirección](doc:Fuentes.RFC9110#ref-kb-https-redirect-contraste) — contraste pendiente"
+ },
+ {
+  "nodo": "3b643ea6-f715-5ba3-a4b8-7e1728218227",
+  "destino": "0e29a512633d8c686351ba11c8f153c1",
+  "ref": "Fuentes.RFC9110#ref-kb-https-redirect-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-9110.md#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "44d52a74-ca30-5c51-aa42-650423a570e8",
+  "destino": "a11e9287ea25670e9d3c27f73af43a74",
+  "ref": "Fuentes.RFC4217#ref-kb-sftp-ftps-examen",
+  "sha256": "3416c80e30d8ffcc04ff31f0a16048fb918893e172aaf3e9ea0ba726abdb7719",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-4217.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "02785d2e-21e9-5949-af07-fdb101ae0ef4",
+  "destino": "4d937c89ac95bd85c7cd087e073dc9b2",
+  "ref": "Fuentes.RFC4251#ref-kb-ssh-scp-contraste",
+  "sha256": "c0c0377ec1233f649ef0314d374de31eb7d433f27f3ff81101c91fc3c418a204",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-4251.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fa0894a1-ea1b-5202-a85e-0ae9a31e189f",
+  "destino": "1dd9945d9c5da1cecc51b77ae0295ee1",
+  "ref": "Fuentes.NIST.CSRC.Glossary#ref-kb-waf",
+  "sha256": "c629698e23cf3159b451e4a75a77a755e63c689f0d332173ffaa324c6416a3f4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md#L18",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9bdb4880-03ca-5457-a4e5-6c8db520547d",
+  "destino": "ff62f353128c562093ae5da875109e48",
+  "ref": "Fuentes.NIST.CSRC.Glossary#ref-kb-network-attack-types-examen",
+  "sha256": "125cfe001311c95810404d6f2c06db166af2aa5a9461f3e23adb664b652d46a7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-csrc-glossary.md#L44",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2b479665-1233-5bc0-a490-402f7b8d507a",
+  "destino": "bb68c7b2f974cbd559bef5fa01bd2518",
+  "ref": "Fuentes.IEC.POF#ref-kb-plastic-fiber",
+  "sha256": "3c27ef341b81489750ec988bcb4be6a1e65a35a4e64f4be964e5fd867b2a7f2b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/iec-pof.md#L14",
+  "estado": "rótulo",
+  "anterior": "- [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber) — contraste pendiente",
+  "vigente": "- [Fibra óptica plástica (POF)](doc:Fuentes.IEC.POF#ref-kb-plastic-fiber) — contraste pendiente"
+ },
+ {
+  "nodo": "6f8677de-1b3b-5fd1-a2e4-3708c9ef704d",
+  "destino": "c63dccf2342cfc121e73839615584661",
+  "ref": "Fuentes.RFC5280#ref-kb-tls-certificate-examen",
+  "sha256": "cf42537bd9487e9d07fa2ae9070cbb261676cfae31c16e8059098a8a352bd4e1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-5280.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3df1b057-bb91-5096-a46b-2252eed09ab3",
+  "destino": "fd3c0dfa389275f4dfa751d378a6c794",
+  "ref": "Fuentes.RFC8446#ref-kb-tls13-examen",
+  "sha256": "1121738cd63db0f4d4784597a0daa7a74863aad3e692fd9ca92ffcf690663219",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-8446.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "aea19d89-abcb-575b-ae15-53cbca561333",
+  "destino": "4e153c345159895a428402613769ff7f",
+  "ref": "Fuentes.Docker.Engine#ref-kb-docker-lifecycle-contraste",
+  "sha256": "1c08eb2d224a16f15a0ce3216ac8fc814ffb45a0eeffcf29efc7c653a30b0f7d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/docker-engine.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5b478186-9c97-50a8-a63e-fcc0f4c7d063",
+  "destino": "0a9baa3de71e4ab7fa2e574dca17637d",
+  "ref": "Fuentes.Microsoft.ADDS#ref-kb-ad-ds-examen",
+  "sha256": "bfec490e7a8cdb9d91dd8692a58c84a3e3420b46e85fa5146d1d79dc0870cb56",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-ad-ds.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c9222bad-9838-5967-a9ec-2a4ff47b6317",
+  "destino": "a690a6e64a337cd3d3374ef39c4e565a",
+  "ref": "Fuentes.CISA.Backup#ref-kb-backup-321-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/cisa-backup.md#L42",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2d7cc8d7-019f-5cc0-a3db-2e53e00982ec",
+  "destino": "a3829c23262ee430aafe41680ea41a49",
+  "ref": "Fuentes.Linux.Manuals#ref-kb-linux-tcp-diagnostics-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-manuals.md#L66",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "67fec98b-1454-54ef-ae24-13c492543ba5",
+  "destino": "af7e17d99c150ed85c013ec333ba5056",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-service-protocols",
+  "sha256": "662a61dd955d15749e1a4e4761b32b54859c51f4f26f8a30154a69324e8b3647",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f6b57b91-b045-5e41-a99a-730aa653b66f",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ba3eef68-1c65-557b-af3d-9f1d0fb9d2be",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "2802392ef08ae712f5c75b60adff5feffe35aa52d3e68d2fa733a2ab224c6108",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "bdad6573-de8e-5f13-a911-7cb777b73c25",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "55f0810499a6aa6877031bc432055ff7fa5158880cf50c88a9e0133e68321266",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "72407345-86fd-5681-a97f-6a439db3f391",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "f3c3afdcbf7865c76255b05657819dbcfbed5d34426d665cd3ae6982da174128",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "7bbc7ac3-47a1-5f8b-a294-766c77117be6",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "b242174c1d197396e72540d5068b34253a8df491ffc0c2eaeaa002d167e58a36",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "94076e22-2307-59bf-a58d-2699da5744e0",
+  "destino": "82ecc4955bacf8f92154f57ddc871b25",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-objects-contraste",
+  "sha256": "4c25335054047ba8aae27e6a9a9cbb0c66b6771f9e98528b2e4a6e0794589768",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "4b6ccfda-866f-5d51-a2bf-1c2786e715a6",
+  "destino": "4fc35b6589ae935d1f954c9052871978",
+  "ref": "Fuentes.NIST.FIPS186#ref-kb-ecdsa",
+  "sha256": "85b52da56c58b1427cc7c57d0481c9982c2d3f524a56937d8d14fc3532e8b5c4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-fips186.md#L12",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/nist-fips186.md#L12",
+  "estado": "precisión posterior"
+ },
+ {
+  "nodo": "449e6851-543f-5fcc-a117-5113c3f8e65b",
+  "destino": "ab4b6cc134cd444a9784e441dc26411b",
+  "ref": "Fuentes.NIST.SP80063B#ref-kb-password-strength-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-sp800-63b.md#L35",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b146f46a-5bf4-5777-a0d1-c2b819bf20dd",
+  "destino": "5e351d2d2dab33223332ba9256e7432e",
+  "ref": "Fuentes.ETSI.PAdES#ref-kb-signature-pades-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/etsi-pades.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9dd3197f-3828-5678-a25d-be7d81d31105",
+  "destino": "72ee3dcb67d7b86da8b66ef338f4d1d3",
+  "ref": "Fuentes.NIST.SP800145#ref-p-cloud-service",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-sp800-145.md#L18",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c62f1f84-8b00-53f5-aa69-7950851061b4",
+  "destino": "fa04b839505c24425d35b8506b99fdb4",
+  "ref": "Fuentes.NIST.SP800145#ref-p-cloud-deployment",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-sp800-145.md#L29",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "789e1f0d-c19c-5406-ac5f-3a9f25da3895",
+  "destino": "1a00598f757b9a1b7b66432fc666be20",
+  "ref": "Fuentes.CCN.STIC800#ref-p-ccn-updates",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-stic-serie-800.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "99868afa-2498-598a-a7a4-b4ed6b4a60a4",
+  "destino": "949e4d66e89ce57ab2f7855f7b6046cd",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste",
+  "sha256": "e4ba943ba650f29cb9be83e07b0522cf7baf6921016a754b45d077691718cd4b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L37",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "4045d7e6-0624-5f5e-a65b-807e9a0fdf24",
+  "destino": "949e4d66e89ce57ab2f7855f7b6046cd",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste",
+  "sha256": "81941b5f7d4e131b156c6343ceaa4331b48972b6c0f5f1c8909dd61fe68be017",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L37",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "bd89a6fe-7b16-5a3f-ab0b-5c645d3dd72d",
+  "destino": "949e4d66e89ce57ab2f7855f7b6046cd",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-command-types-contraste",
+  "sha256": "c0c0377ec1233f649ef0314d374de31eb7d433f27f3ff81101c91fc3c418a204",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L37",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2ba3627f-c385-502a-a0e5-e6a9670c082c",
+  "destino": "e6078371d9d5158bfdff3cf096605601",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-trigger-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L64",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0313c512-e4fa-52b7-ad2a-8313d27166be",
+  "destino": "7d11927eb6ea62ebeb6da29fe23e934d",
+  "ref": "Fuentes.Linux.Kernel#ref-kb-os-threads",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L34",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e759bdfe-f950-5126-ab41-7c88d4d50db0",
+  "destino": "6b590885fe0009b5dbb8fea317d2ecea",
+  "ref": "Fuentes.Linux.Kernel#ref-kb-unix-init",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L46",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ab8a43c7-59eb-5b2a-a320-b3513604b24d",
+  "destino": "d60e778d7e2294ef2980dd943f95b261",
+  "ref": "Fuentes.Linux.Raid#ref-kb-raid-levels-contraste",
+  "sha256": "403ee730f1f1bd4586ed93189f1f9fff1781d1076a4d525fdbadd89fdb36fcc3",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-raid.md#L26",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d46452d9-a239-5549-aa1d-3d8ffd50f89c",
+  "destino": "d60e778d7e2294ef2980dd943f95b261",
+  "ref": "Fuentes.Linux.Raid#ref-kb-raid-levels-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-raid.md#L26",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5b44edbe-adc9-5725-ab74-3cd1c651c6f6",
+  "destino": "f3be4978fc89d6ea853aac8f5eb655cd",
+  "ref": "Fuentes.SNIA.SSD#ref-kb-ssd",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/snia-ssd.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ceb33c14-c38c-52af-a7cb-fe15f929a7a3",
+  "destino": "8c578d083fde17ff0da29018556c0d01",
+  "ref": "Fuentes.Database.Theory#ref-kb-db-anomalies-contraste",
+  "sha256": "f43805ef58f5731bcf717b59fe4b2d8490eaa7d8bb27f662394eaac238bc824e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L40",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1278c915-65e4-5048-a6a7-453c1a6af298",
+  "destino": "d561dc26151957ea9b650c65e2fce2a2",
+  "ref": "Fuentes.Database.Theory#ref-kb-object-db-types-contraste",
+  "sha256": "9a99c36d543cbd9a72c7bf86d3e6142f16aae440a5c7db498cccd6208d4f51bc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L53",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d0ff8d83-0945-5dcd-a8da-6983a665549d",
+  "destino": "d561dc26151957ea9b650c65e2fce2a2",
+  "ref": "Fuentes.Database.Theory#ref-kb-object-db-types-contraste",
+  "sha256": "33f276b40fe1d90e7c9c4e8af384635f37d18818a12477962ad30e879c9991df",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L53",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "35a86b9f-e250-5215-afef-a7741bf34ba4",
+  "destino": "c1d53ed2c7ef81776b447dd27f53dd06",
+  "ref": "Fuentes.Database.Theory#ref-kb-object-identity-contraste",
+  "sha256": "6781d31858e1aed27bbbff7a1cccc8450ad42484ebff46d3ee71b4add287fa35",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L73",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d9819a04-9517-5f33-ae71-aaae462277fb",
+  "destino": "343bad0a53ed5bef772fd04d8735d938",
+  "ref": "Fuentes.NIST.DADS#ref-kb-arrays",
+  "sha256": "94d676114410599d6d89044ee7768d24fcefb041c7297d2430c6bf1b1721eb34",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-dads.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "06030a6e-441d-520e-a278-4d17ba498314",
+  "destino": "aa61e5c6c627d02dd96d7feefe6fc3e3",
+  "ref": "Fuentes.NIST.DADS#ref-kb-dijkstra",
+  "sha256": "823779f67dda2b7f5781814a1eb8058fb2353ae92025c3dfeb5f513010ba78a1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-dads.md#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "28d48a57-0808-50e1-a107-ea76e2146b1d",
+  "destino": "84b23b9840a79e1fac9dc4ce54cdcead",
+  "ref": "Fuentes.Android.Architecture#ref-kb-android-kernel",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/android-architecture.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "04f6e315-f77f-52b9-a304-35a62be7ab20",
+  "destino": "38265a65d3e140f74cd728c60b2f9ef8",
+  "ref": "Fuentes.Android.NDK#ref-kb-android-ndk",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/android-ndk.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "220b3179-6489-5ca6-a852-b6bd0e6a02d7",
+  "destino": "94b0d16d82113cd7102e55cf03e1fe21",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-cisc-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L67",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0f63f466-744c-5be7-a941-8a9e6d9239d4",
+  "destino": "94b0d16d82113cd7102e55cf03e1fe21",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-cisc-contraste",
+  "sha256": "1de77292fc7e973e09dd35e53abe18475d70403e531b4b99824ba2b2de68b106",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L67",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "29f4c338-28d7-56a3-a73d-a989f7109482",
+  "destino": "b32152feb77e54dfdc6b638d8731cef3",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-cpu-alu",
+  "sha256": "44358e0b965cfae05192038d731abca9dad3edf001b036f4c83d623d84e80225",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fc95d1ef-791d-5c06-aa15-12ac996acaef",
+  "destino": "73c7cca06df053796cb3a58317b9f8fb",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-hexadecimal",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L42",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5532ab31-6778-5a43-abd8-7566dcecec8e",
+  "destino": "ba7db1e1bf18d9117939f76f23460735",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-system-bus",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L52",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "408866bf-604e-54db-af1f-96ba63f4d43b",
+  "destino": "ba7db1e1bf18d9117939f76f23460735",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-system-bus",
+  "sha256": "4370f5caa2b8367c8db8a1ca1d33469c181f73b4bbd3ac82167b306b03c53396",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L52",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "a1bbf839-ebdd-5ce7-a5fb-2584dae85fbf",
+  "destino": "bfa4973fef7303669734c3107784fbc8",
+  "ref": "Fuentes.RFC4180#ref-kb-csv",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-4180.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c06edf68-cdf9-561b-af5e-0550394315e2",
+  "destino": "14f0abd8656cbc63bafe5f7182897ce3",
+  "ref": "Fuentes.Microsoft.FileSystems#ref-kb-filesystem-interoperability",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-file-systems.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "bddc1cf5-bd5c-5ef4-abda-a66a31ecb210",
+  "destino": "6bed13d7e120a353a3d343f487d20cc3",
+  "ref": "Fuentes.HDMI.Specification#ref-kb-hdmi-bandwidth",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/hdmi-specification.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f79bec96-d63f-5bc0-ad80-b4398a6c36e4",
+  "destino": "0c35d915b7946036ee6cb830dbd65d2e",
+  "ref": "Fuentes.Apple.PlatformSecurity#ref-kb-ios-sandbox",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-platform-security.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "debe2d4c-7691-5295-a6ab-5429650969ca",
+  "destino": "0e1054eb74774b8ab88442d4007595af",
+  "ref": "Fuentes.RFC8011#ref-kb-ipp",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-8011.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1bf62966-1311-5c2b-a68b-03ce47f94ad2",
+  "destino": "5d3a05ad05be33049127b0569ae5d98b",
+  "ref": "Fuentes.RFC8259#ref-kb-json-types",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-8259.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "32edab0f-0370-5140-ae37-9c4d9a7ae6e9",
+  "destino": "a203e69cfe9312d2cff3a6faafc98f46",
+  "ref": "Fuentes.Kimball.DimensionalModeling#ref-kb-kimball-outrigger",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3d8009c1-4de5-54a9-a61a-ac7ccc67a121",
+  "destino": "0ff01b9a639933864f4fc6a948b5d68d",
+  "ref": "Fuentes.Kimball.DimensionalModeling#ref-p-dimensional",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0b1a5cd6-b94d-5685-ae52-9c9c684572f2",
+  "destino": "8d624902d678749621746a76310cb565",
+  "ref": "Fuentes.Kimball.DimensionalModeling#ref-p-star-snowflake",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "330dedba-ac89-51f5-a77b-1bcbf1118628",
+  "destino": "d92db4e82b98f61f0e0f240353ff1b79",
+  "ref": "Fuentes.Kimball.DimensionalModeling#ref-p-olap-cube",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kimball-dimensional-modeling.md#L41",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "704eb36e-e81a-581c-a9a4-b6254b7fc206",
+  "destino": "5c4d23efe895137f188a0ee7a4b40cc0",
+  "ref": "Fuentes.PDFA.Standards#ref-kb-pdf-standards",
+  "sha256": "fec64f46f72bc5aee59bedc285a76342c6dfc0dea53a7b458d05ccae55a96785",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pdf-association-standards.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "a473a741-097d-529e-af4a-380166a75742",
+  "destino": "5c4d23efe895137f188a0ee7a4b40cc0",
+  "ref": "Fuentes.PDFA.Standards#ref-kb-pdf-standards",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pdf-association-standards.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "42ee0b9f-58d0-5cd1-a1d6-48fb3f4cdc80",
+  "destino": "59ab3a0756b4935280e0763bd2dba612",
+  "ref": "Fuentes.SATAIO#ref-kb-sata",
+  "sha256": "6373654d11411341d02eba6ba37273905db1dcefde3df21026f415d7f5ff52bc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/sata-io.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "cb8d35e8-d675-5f27-ae9b-8ad824f5e323",
+  "destino": "a169e74f6fc3425da0bc86af87ea3393",
+  "ref": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-ml",
+  "sha256": "f796a9b8b532136bb0a3fdbcb36259a966c131e852c3129286600afa6a69c53c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "4e91bf6a-d0fd-5589-a065-57459ad3ba49",
+  "destino": "c8c4865cb6d3f26be7aac22fb10dacbd",
+  "ref": "Fuentes.USBIF#ref-kb-usb",
+  "sha256": "dee820e195db604b59a7043985a1139e01d16cf494eeef4c1f0127d2177cb7dd",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/usb-if.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9483c59a-4a8b-58e3-a6bb-ce8326c544d4",
+  "destino": "c8c4865cb6d3f26be7aac22fb10dacbd",
+  "ref": "Fuentes.USBIF#ref-kb-usb",
+  "sha256": "62ad6bc68bcbe2c6f518bea21b1c2d95a277aef1594edfeafd0d9495a1a8088b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/usb-if.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "a3a10b34-fbcc-58ad-ad78-27053f57ef63",
+  "destino": "c8c4865cb6d3f26be7aac22fb10dacbd",
+  "ref": "Fuentes.USBIF#ref-kb-usb",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/usb-if.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "bcf30c79-cc2d-5d6d-aee6-08ed93b41060",
+  "destino": "ebfd0629724ed331cb9cb48d044a756a",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-paradigms",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "51af2a1e-fffd-5dae-a0b6-24a0de1d325c",
+  "destino": "d9f9f9dedc76908a3f5dbbd80281275e",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-tasks",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b888d7a2-1a74-5c35-a7f1-0e41f34a3871",
+  "destino": "6d91f0ab4aaf6d53b5a739574fc356f7",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-splits",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0b4dea88-1c67-5573-acb8-f1b7829a685a",
+  "destino": "7bb25b70da5fca9607fbba52628ea2d5",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-generalization",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L50",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "051c6c89-cebf-5e3d-aa66-57bbce13fc35",
+  "destino": "ce9d9d34e502f681f73e0b1008496268",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-metrics",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L61",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "96e875a0-fd3b-5071-afde-cc269bc8715a",
+  "destino": "a395d00b2d6d3caa775a6f4074edf316",
+  "ref": "Fuentes.Google.MLCrashCourse#ref-p-ml-training",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-ml-crash-course.md#L75",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "83375b9f-215b-58ac-ae28-86468e5f5a75",
+  "destino": "f411c63fe8869253d63f52ae570bb44f",
+  "ref": "Fuentes.Google.LLM#ref-p-genai",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "57eb6ac4-1605-59e4-aacf-3e88989475b8",
+  "destino": "c967d53330a7d9f9fe8faca11caef589",
+  "ref": "Fuentes.Google.LLM#ref-p-transformer",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L22",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d5b76c2d-cc6c-5346-ab80-6b85f671fc2a",
+  "destino": "75a03eb501b4a4795a9501fe6819aef1",
+  "ref": "Fuentes.Google.LLM#ref-p-llm",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L32",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2b2e84ae-2564-5504-ad61-62ddb247d6b8",
+  "destino": "f31d25f5ac72dd91c34865e9ae440f53",
+  "ref": "Fuentes.Google.LLM#ref-p-tokens",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L41",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "24375d91-0ae7-5336-aaae-c5d3fb072b3e",
+  "destino": "6804f92e6d5432c9da5772bc0f797696",
+  "ref": "Fuentes.Google.LLM#ref-p-embeddings",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L51",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b5132a91-64be-5705-af97-7dbda4722d6c",
+  "destino": "e1608f78cb1139786e5d56525cbb8644",
+  "ref": "Fuentes.Google.LLM#ref-p-rag",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L61",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e7696250-c352-53d3-a8ff-ae2c513f9116",
+  "destino": "8e744c16484582152d462c932e7401bc",
+  "ref": "Fuentes.Google.LLM#ref-p-finetuning",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L76",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d022ee84-401b-5f7a-aed3-b0b2beb76c2c",
+  "destino": "ee66c3ab78bdcfa032960fa121e195b0",
+  "ref": "Fuentes.Google.LLM#ref-p-prompts",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L85",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c406b5e8-168e-594f-a653-90d510009cde",
+  "destino": "3dd9cfa244cd3fb121c8c7516e8fe685",
+  "ref": "Fuentes.Google.LLM#ref-p-agents",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/google-llm.md#L94",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d7808e63-2627-53eb-a349-533261431a1a",
+  "destino": "61fd810f42a25f7f0bd83b225c4e6b9c",
+  "ref": "Fuentes.CCN.IAENS#ref-p-ai-ens",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-ia-ens.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b3c1183f-bcb1-50a8-aa03-9915ac670293",
+  "destino": "17c94774ed7ecfb7beed1adbf2af0448",
+  "ref": "Fuentes.AEPD.IAGenerativa#ref-p-ai-risk",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0078ee49-7105-5fce-ae0e-bee00a336a76",
+  "destino": "5358da5ae4074d0a97a04cded25954a2",
+  "ref": "Fuentes.AEPD.IAGenerativa#ref-p-ai-hallucination",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3b3df55a-0cc1-573f-adb0-f3a8bd9b3c67",
+  "destino": "c88fc42bc2920b175dc1ee1e4dca09ad",
+  "ref": "Fuentes.AEPD.IAGenerativa#ref-p-ai-privacy",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/aepd-ia-generativa.md#L29",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fb6c4370-fc70-5b7d-aa54-2b29d3b75fa3",
+  "destino": "d66a238ae9ffc5215ca9c9e1132182af",
+  "ref": "Fuentes.OWASP.GenAI#ref-p-ai-injection",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/owasp-genai.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "88edf051-e8d5-56f6-a62b-6fa7e1258722",
+  "destino": "663d27c8a83aa2331bc83fe6a9cef410",
+  "ref": "Fuentes.OWASP.GenAI#ref-p-ai-agency",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/owasp-genai.md#L21",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e64358e6-111d-552d-a5fd-576c5dffa097",
+  "destino": "6d9760d276746b938dc5b349f7583143",
+  "ref": "Fuentes.BOE.RIA2024#ref-p-ai-oversight",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3cb68b06-5f27-5762-a17b-2e55ffc629a9",
+  "destino": "8d95be95b9616230b627be9b1c327161",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-bi",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5d0bf98f-1eb0-5837-a624-7f351493314e",
+  "destino": "4ba699ce3b5caa95d6fda807181752f4",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-oltp-olap",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L21",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e62bb59f-a771-55ba-abcf-dca61733a307",
+  "destino": "d91db8c525a13c91951f8372e54d18ab",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-etl-elt",
+  "sha256": "9fc8ba4d4bc5863c23c30b0aa991012ab1844595cd0a16e22cbbcbc1e1fc26eb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L33",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "faffcf5b-364d-57e4-aeba-eaf7effeb837",
+  "destino": "323cc1968a1c1b72c727fb867c94238c",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-data-warehouse",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L43",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "a38f9e9e-e6c2-59f6-ad7b-527978e4d645",
+  "destino": "d4d58ab23d688f6442d3c8cb3f1ff413",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-data-mart-lake",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L52",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f2c22d08-dc1a-5609-a656-15079ee82593",
+  "destino": "beabd71c0a863214547955ae8a00371a",
+  "ref": "Fuentes.IBM.DataWarehouse#ref-p-kpi-dashboard",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ibm-data-warehouse.md#L63",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "afd15552-f656-55cd-a022-afd579001374",
+  "destino": "ef10765818acc95cd81ca746c36f512a",
+  "ref": "Fuentes.Microsoft.OLAPStorage#ref-p-olap-storage",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-olap-storage.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b7bcbd2b-d3f3-526c-ac13-ad57f8c1c1b8",
+  "destino": "b8b53eece40492d2c09804d75618d5c8",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-ada-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L69",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "8b0c456d-3ab4-5523-a700-02c05a2e33bb",
+  "destino": "0185132b2878781e9a498ffde5bb920d",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-elena",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fdcc8621-43aa-5db4-a8c0-7cba64169704",
+  "destino": "0185132b2878781e9a498ffde5bb920d",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-elena",
+  "sha256": "fd5e782cec1cf39d01dd69cdfaf2c742ff87848b6a727f2c7d2f4c7c2a88ca66",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "991f7267-1377-587f-a444-07d28ed0fe01",
+  "destino": "0185132b2878781e9a498ffde5bb920d",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-elena",
+  "sha256": "db77535ef5fb301625ab5e06b5775c09d69787af73637136b801758fe462fdaa",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "030a793a-50cd-5afb-a07c-1c7a02f1c62f",
+  "destino": "b61292cee45937b28c5d6ff6850be641",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-emma",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L48",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ba0f0354-830e-573b-a64a-8cf2ea8bf153",
+  "destino": "3a65f6b4e6750aa0fe1e1f8820d42555",
+  "ref": "Fuentes.CCN.Soluciones#ref-kb-ccn-lucia",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L56",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "41284e05-8624-5b81-a518-8927fe6e1b94",
+  "destino": "61ddc82079f84826c446a43cd84f44f6",
+  "ref": "Constitucion1978.TituloI.CapituloIV.Articulo054",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0630-articulo-054.mdx#L3",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "82d6d38e-cd3d-57ea-a620-b174be1a0894",
+  "destino": "f025ff2b644978df7f5be11cccdaeaf6",
+  "ref": "Constitucion1978.TituloIII.CapituloI.Articulo078",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0910-articulo-078.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d75c9fb1-dd3e-5f32-a266-5eea0aca2819",
+  "destino": "b1be48a02b6feeae15cfc1c26fd79eef",
+  "ref": "Constitucion1978.TituloIII.CapituloI.Articulo066",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0790-articulo-066.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "33746e60-bdbb-5805-ab61-c90f4a1fe4d7",
+  "destino": "c2f7d62068b2438af92b3a1644d8f980",
+  "ref": "Constitucion1978.TituloIII.CapituloI.Articulo068",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0810-articulo-068.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5508f87b-84e7-5cd5-a0c8-51bc14043086",
+  "destino": "c6a3d28219ebda81b238af366b6791dc",
+  "ref": "Constitucion1978.TituloIII.CapituloI.Articulo071",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0840-articulo-071.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "6571462f-4a03-553b-aa1f-13684da86d5d",
+  "destino": "920824ec1877004a4c7ca63e1e7891fb",
+  "ref": "Constitucion1978.TituloIII.CapituloI.Articulo077",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0900-articulo-077.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fb90c457-0291-56c8-affa-02fc78c1b20e",
+  "destino": "dd545641e7ffb094b36eb3e2073562ef",
+  "ref": "Constitucion1978.TituloIX.Articulo159",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/1830-articulo-159.mdx#L3",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "8327210a-3cff-5fda-a726-800a8a1077f6",
+  "destino": "c9d4ec4f68ebbcea4477450fa685f51a",
+  "ref": "Fuentes.BOE.RD4de2010#ref-kb-eni-da1",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-4-2010.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "772d6df6-4c0c-56b3-a4dc-26181ffaeaaa",
+  "destino": "ea9c2b062aaecbbc91c8118456d31c2d",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-ens-art13",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "db826bfa-a43b-53b2-a99e-811db424b2c9",
+  "destino": "e021a7c2b0d2b18fa8db3c45a088987a",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-ens-compromiso",
+  "sha256": "6bd52039476fc7d97d88c0089b1ccaa203f3235ccf26064882c775811370fba5",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f703535e-5f3d-5c57-ad4a-23955885c03c",
+  "destino": "e021a7c2b0d2b18fa8db3c45a088987a",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-ens-compromiso",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "62563965-d898-550c-a564-1a75e41cc394",
+  "destino": "f77b19ca826e405b688b45d199a82520",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2ed18537-40d2-54c9-aaf5-774890a8c5a7",
+  "destino": "f77b19ca826e405b688b45d199a82520",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-ens-criptografia",
+  "sha256": "740c30db86b160f835b7cfaddcd47156f74c1a49bdab08e6bcf4be87b1eaeb9b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "01cff5d9-8bbe-5909-ace8-315466605ca1",
+  "destino": "d8d8c50c717e8c0cca2388e1b63c6468",
+  "ref": "Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art11",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/ley-39-2015.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "96289ae0-569f-5fc4-a95e-f61a3fdb34bf",
+  "destino": "c86f4f4f628b04406127181c55c7c0a0",
+  "ref": "Fuentes.BOE.L39de2015#ref-kb-ley39-2015-art44",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/ley-39-2015.md#L27",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2d009f49-a93b-5aa0-a31c-a5ffb8e97f52",
+  "destino": "b5d4e7cd3a5addf65edfae3703f9011b",
+  "ref": "Fuentes.BOE.LO3de1981#ref-kb-lo3-1981-art3",
+  "sha256": "92fae23688ab408b0ced6917c4a3065d86e2fb6b008560ee69cefaea838128b2",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/lo-3-1981.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "060fbea1-af5f-5610-a94e-aac6a85a20a1",
+  "destino": "4d6d8ff2c2d0f4d70dc8cd4aaeac842e",
+  "ref": "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion",
+  "sha256": "f1370233fcd10457106afa0746f2d1a790808eb05693ebae76b9fdf9fc3f1547",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "860f3d2e-e4c0-5f4f-a4e0-a0f22657820b",
+  "destino": "4d6d8ff2c2d0f4d70dc8cd4aaeac842e",
+  "ref": "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion",
+  "sha256": "37e6b096852a7b0a56475a40335576ddc5ab028da6f1bdd5bf3f940df22b9781",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "7c6851e8-a9c1-5df2-a454-79fad6daae6e",
+  "destino": "4d6d8ff2c2d0f4d70dc8cd4aaeac842e",
+  "ref": "Fuentes.BOE.NTI.Intermediacion#ref-kb-nti-intermediacion",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/nti-intermediacion-datos.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "7c9ed587-3398-5176-a805-9576b9f47505",
+  "destino": "71e058371a4f7c6c155b1bd55e003029",
+  "ref": "Fuentes.BOE.RIA2024#ref-p-ai-act-contraste",
+  "sha256": "2d3a42a9729c405a64562cb115c1e8bb91a8b668453f978ed80ee8f4b9dbe928",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md#L44",
+  "estado": "rótulo",
+  "anterior": "- [Reglamento europeo de IA y adaptación española](doc:Fuentes.BOE.RIA2024#ref-p-ai-act-contraste) — novedad / prospectivo — contraste pendiente",
+  "vigente": "- [Reglamento europeo de IA y adaptación española](doc:Fuentes.BOE.RIA2024#ref-p-ai-act-contraste) — novedad / prospectivo — contraste pendiente"
+ },
+ {
+  "nodo": "d79b5357-b2d0-51ff-ab32-a1ea29a0f15e",
+  "destino": "71e058371a4f7c6c155b1bd55e003029",
+  "ref": "Fuentes.BOE.RIA2024#ref-p-ai-act-contraste",
+  "sha256": "c0c0377ec1233f649ef0314d374de31eb7d433f27f3ff81101c91fc3c418a204",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/reglamento-ue-2024-1689.md#L44",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "cbf0ddfd-7152-5236-aee6-b787f1d0d554",
+  "destino": "418e24407d45f7a661a92dddd925aa27",
+  "ref": "Fuentes.Scrum.Guide#ref-p-dev-methods",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/scrum-guide.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c12e3fce-1eb0-5ac0-ae21-67f731cb1e13",
+  "destino": "ead8379908a515867c332a4aaf6f91a8",
+  "ref": "Fuentes.Scrum.Guide#ref-p-scrum",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/scrum-guide.md#L26",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2e111ac0-1da1-5d2e-afc1-0e611479ef99",
+  "destino": "e37eb248d74dea4a4cce167c0f48354a",
+  "ref": "Fuentes.GitHub.Actions#ref-p-ci",
+  "sha256": "81600321a0b81904284dabfcd99ba978c4d12c978fd87c5bff9f8c6685251b4c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/github-actions.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1ab1c9af-1ad4-5725-a244-ddb564d38507",
+  "destino": "7592c0842cbe249764eec659f251ba04",
+  "ref": "Fuentes.BOE.RD311de2022#ref-kb-security-dimensions",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/rd-311-2022.md#L51",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9960d72d-290c-5be7-accc-244de1470b6c",
+  "destino": "7df9751fdb85561cde64bcc2f611b1b4",
+  "ref": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "29d5bfe6-8140-5faa-acce-3a7e7bd631e6",
+  "destino": "7df9751fdb85561cde64bcc2f611b1b4",
+  "ref": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-runtime",
+  "sha256": "71dcb43185aa8655f240cd1918daa2073ba14874043ed282979b10d85ceeac9b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1116bac9-a2c1-5566-a4f1-3a711db0d9c9",
+  "destino": "8b47d944bf2448346edbcf115bd21c5d",
+  "ref": "Fuentes.OMG.UML#ref-kb-uml-contraste",
+  "sha256": "d6260fe94c2b637296ffbd3b967ec2c52b80043debadd46b162978b900bb1e49",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "bcfcef9b-dd54-575f-a4a2-68b8fa0b3a87",
+  "destino": "8b47d944bf2448346edbcf115bd21c5d",
+  "ref": "Fuentes.OMG.UML#ref-kb-uml-contraste",
+  "sha256": "6ce080bbdec3004a3de9a4271b6ae7f7b589090e1d84f8eb0167b63ee519f847",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2b233293-3d3d-563b-a65a-e2398ebb71e9",
+  "destino": "8b47d944bf2448346edbcf115bd21c5d",
+  "ref": "Fuentes.OMG.UML#ref-kb-uml-contraste",
+  "sha256": "f13591798e610f80a870e23fdcebd1e2c8eb792b6d372f29344bc6c6d459269e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L19",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1619406e-f62d-5dd0-a536-19a49c010acb",
+  "destino": "f19874c0b39a1261e02068d12954ffc7",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-kb-version-control-tools",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ac5cd021-6137-575c-a79b-b0d22c56538a",
+  "destino": "a20be8902a2db39cc6a90e74b94538e3",
+  "ref": "Fuentes.CCN.Soluciones#ref-ccn-carla",
+  "sha256": "f4b9a5d6fd91a910a2fe4216797366f760b93e012d946f157f26c4e5462a3433",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L34",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "63943b1f-c7a7-5d15-af19-9dec18c8e73c",
+  "destino": "1dddfcfeb28ebf45ff45d9e36f908293",
+  "ref": "Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab",
+  "sha256": "b0c9db17075792a5fe11332556bf31ad6b833daa09f4c233ee9ca19ad7465edc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d10faee2-82a3-59dc-a34e-96f02b6448c7",
+  "destino": "1dddfcfeb28ebf45ff45d9e36f908293",
+  "ref": "Fuentes.PAE.CTT.ServiciosComunes#ref-kb-circab",
+  "sha256": "e55fdfd1b94bc996244b6f85a343c749dffe78908805b895cc3ab9bc1d66e6ba",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e2c91456-e65c-51ca-a2e1-1b3c65079802",
+  "destino": "adb4e9d9963d26d6aab5694a92f13214",
+  "ref": "Fuentes.Apple.Connectors#ref-kb-lightning",
+  "sha256": "bb7cf27d211d4f343fb7856ecefc180082a2b0bd0414930ceac369b075f406f7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-connectors.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "417a04b5-c7ca-59ad-a7d5-813254e0f266",
+  "destino": "adb4e9d9963d26d6aab5694a92f13214",
+  "ref": "Fuentes.Apple.Connectors#ref-kb-lightning",
+  "sha256": "7e05a562bb4d12d303350a0c51fb0bb2cf24a462c3fd71b79d9ee355ee9843b6",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-connectors.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "91b6bb3e-1143-5480-a4c3-8790634f2ae1",
+  "destino": "ff1033526fee29a5f8e214c55a16b8fc",
+  "ref": "Fuentes.Apple.Connectors#ref-kb-firewire",
+  "sha256": "c8fbfe15ea928d30aa88ddb2e65d05e1fe5f0e1fbbbf032f437355200bc5bfe6",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-connectors.mdx#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5672eb15-4741-52f7-a9a1-20950ce46570",
+  "destino": "ff1033526fee29a5f8e214c55a16b8fc",
+  "ref": "Fuentes.Apple.Connectors#ref-kb-firewire",
+  "sha256": "7e05a562bb4d12d303350a0c51fb0bb2cf24a462c3fd71b79d9ee355ee9843b6",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-connectors.mdx#L36",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "da080030-e24f-5dc0-a3b4-1d3b8eae9390",
+  "destino": "be408067ab155da366a9b935c1ea3af9",
+  "ref": "Fuentes.Quantum.DLT#ref-kb-dlt",
+  "sha256": "26c3182d6f61c8e4072a8cdc440927dbabd7b3d8be5fb4d749ace59de11709ea",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/quantum-dlt.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d7b20cbf-bb50-5eec-a00e-e51212c29db3",
+  "destino": "be408067ab155da366a9b935c1ea3af9",
+  "ref": "Fuentes.Quantum.DLT#ref-kb-dlt",
+  "sha256": "11b16b855e5098cfe75437120172a98a6ba84ddfae08df64414e7de19781dbd0",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/quantum-dlt.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e52b721e-089e-52da-a226-baf37f2ef718",
+  "destino": "8e8321cf544546813747f881959f5047",
+  "ref": "Fuentes.Apple.MacOSVersions#ref-kb-macos-versions",
+  "sha256": "6429e667728cc96b13b9178ae86ab926a03902e658eb9a7f2d22ced4a3dd7632",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-macos-versions.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f67a1778-0dad-5f5a-a43d-5366fdaf6acf",
+  "destino": "8e8321cf544546813747f881959f5047",
+  "ref": "Fuentes.Apple.MacOSVersions#ref-kb-macos-versions",
+  "sha256": "f193886cd20ec52b7b3fb055404e0d12b9bcf301529f6b874e96a65e3b825c1a",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apple-macos-versions.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d634808a-51b6-5cc0-a9c1-a6a56a85065b",
+  "destino": "b382a97cd104dd2c3463d6b31607c243",
+  "ref": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-dqs",
+  "sha256": "f11d113873eef4c3755c59f61b246b1cef03c1d46ab06a98ed93eb45369fb7e5",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "587312ca-fecd-5132-a652-5e3d610a556e",
+  "destino": "1fa79fe46aa528a8b72ef198fd858ee2",
+  "ref": "Fuentes.Database.Theory#ref-kb-ansi-sparc",
+  "sha256": "6065af734c9a6871179a3db6d757b1b172e6c4dcdea41a7327dcf34298324cf8",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L81",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f93e5898-c355-5566-ada6-00a8f99edab3",
+  "destino": "3509844bb0a63b94eebeb1b2b1f4d50b",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition",
+  "sha256": "e5ac2a9bf6e91d98fd0da582f2292d1796ed485c49ba975fe3547a5c0f3b5bf8",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L48",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d97d2a45-eac0-5bd4-a56d-dfbc12a704e3",
+  "destino": "3509844bb0a63b94eebeb1b2b1f4d50b",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-kb-oop-composition",
+  "sha256": "372cccca8f09e70e9fc88ab5cfbc60087fe3f923b107d4fe66efbffe69f1112b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L48",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c9270321-13a5-50f3-ab15-455a31b75e54",
+  "destino": "cbd7f43ff76a805a2557c2009399473b",
+  "ref": "Fuentes.Fielding.REST#ref-kb-rest-uri",
+  "sha256": "1995d9aa639541cbd9a5d2f295ba085f860ea5db57d63b408245be98197cd492",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/fielding-rest.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9dfbbe5c-47b6-5d3d-ae77-c9acf5081241",
+  "destino": "d5036e1888622fc51b643e3ab0acdbcf",
+  "ref": "Fuentes.RFC3986#ref-kb-uri",
+  "sha256": "fa2bbfb8ff184ced722a71506149bfbbb7e52740a9b4e631f051f07a0028d691",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-3986.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "6be407f6-a74e-521a-a083-5fb82dd91f56",
+  "destino": "7ca1cbb65a08f9aa461ebd264fbcc2d8",
+  "ref": "Constitucion1978.TituloII.Articulo064",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0750-articulo-064.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "844b8b53-2de8-5f97-a7db-2395b89702c5",
+  "destino": "3e0e4a536445a7ee84b5982a8a66d65a",
+  "ref": "Constitucion1978.TituloII.Articulo062",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0730-articulo-062.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "194e5fed-a542-526f-a6dc-4a09deefe523",
+  "destino": "012fc634a6abd1b26cad196023ede531",
+  "ref": "Constitucion1978.TituloII.Articulo057",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0680-articulo-057.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "146cf6f9-3181-55d5-aa03-f0776364adcd",
+  "destino": "fc1319da29f083d6508be00e91b3862c",
+  "ref": "Constitucion1978.TituloI.CapituloV.Articulo055",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0650-articulo-055.mdx#L3",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "cd410962-f07e-59b6-a4cd-85bba8426980",
+  "destino": "c096fb8de3f0ec040b81d9e1301fc519",
+  "ref": "Constitucion1978.TituloI.CapituloII.Seccion2.Articulo033",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0400-articulo-033.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "7a984529-02aa-5f89-a229-5375b3c7fb2d",
+  "destino": "941fd1a9a40586f7028e9e2f47fafa5a",
+  "ref": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo028",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0340-articulo-028.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "44a31c73-144a-5897-a887-2b82220409f6",
+  "destino": "10914c96d78c93da16bf51980655b820",
+  "ref": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo020",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0260-articulo-020.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d04aa76f-d285-54ac-a55a-2bb4297a68bd",
+  "destino": "310f40519a6f7642ec1b8c03576200fb",
+  "ref": "Constitucion1978.TituloI.CapituloII.Seccion1.Articulo019",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0250-articulo-019.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "abd5ca41-c499-5d5e-a8a3-77c0ad5832bd",
+  "destino": "30c35817132fe083bc5d0547bb939e71",
+  "ref": "Constitucion1978.TituloV.Articulo113",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/1300-articulo-113.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3e665a84-b8e3-5a3f-a49b-032916608f17",
+  "destino": "fbee641875ad539c367ccd6aeff4c923",
+  "ref": "Constitucion1978.TituloPreliminar.Articulo009",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/0110-articulo-009.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "181558ef-9b78-566f-a016-c3c070762082",
+  "destino": "983737d73abd52dd7ccc2832ac7a098e",
+  "ref": "Constitucion1978.TituloIV.Articulo099",
+  "sha256": "0bb970fbb55f1c14539c5b2acdb65a9145cff8d92c729ee454aee288df309221",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/000_constitucion-1978/1150-articulo-099.mdx#L2",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "52084b00-57c5-5b82-a651-edf9c4fb8c3f",
+  "destino": "532a12f755543c79f28cf4cf0d51e9fd",
+  "ref": "Fuentes.BOE.LO3de2018#ref-kb-derechos-digitales",
+  "sha256": "bff5a8c467888f799312bf2c71cbf714fb704ef37be50113667e3461dd430312",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/lo-3-2018.mdx#L45",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5818914b-9521-5882-a939-b8b07ed434c0",
+  "destino": "532a12f755543c79f28cf4cf0d51e9fd",
+  "ref": "Fuentes.BOE.LO3de2018#ref-kb-derechos-digitales",
+  "sha256": "c5dcab027a726e780b540eea9ad33c96deb0554bb8b31bc1805758645a21d342",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/legislacion/lo-3-2018.mdx#L45",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ebac7457-4f8a-56f1-a209-4ef4cd4c6649",
+  "destino": "ac0b7f307d20d67f60fb6e5b7d7637cc",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-acid",
+  "sha256": "fe77245213a8f917c9568ed3ad3b1b7bc9394995cec85ede0e65d690da927b9d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "27e75fe2-73dc-5be5-a9e7-c70fdd63e65f",
+  "destino": "ac0b7f307d20d67f60fb6e5b7d7637cc",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-kb-sql-acid",
+  "sha256": "159b408d800cacf40e14050e350d2362dc9726b0c4c165eb99cb9695eba2c47b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ab482fd3-abcc-5bcc-a040-0579e60dba25",
+  "destino": "f46167a996979d8fa0e6a19f065dec8f",
+  "ref": "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4",
+  "sha256": "4257c03eaae998a5f7e15c33f86a774c18af06fbb123389a0a04d2c3505a5b1d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L70",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/postgresql-sql.md#L70",
+  "estado": "respuesta histórica",
+  "uid": "q-05c20b1d8d2d6a72d2da358d850a57035592f2e80a7cc1dedb385c148ae41e66",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:4",
+  "letra": "C",
+  "principal": [
+   "Fuentes.PostgreSQL.SQL#ref-sql-2023-si4"
+  ]
+ },
+ {
+  "nodo": "17cf95be-9a65-59a3-a075-543eed8cc41e",
+  "destino": "5546ee1c56c8e349fabc5bbf780565f9",
+  "ref": "Fuentes.CartaDerechosDigitales#ref-carta-igualdad-digital",
+  "sha256": "358eb14ad2b716e48ee3ce9277441a449ba46d9a5954f3830cc8f20f3818d282",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/carta-derechos-digitales.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f51fe9c5-1159-5459-aee1-dba5a3608f75",
+  "destino": "de4307ff5de7d0659b79ad1c7ec1ec29",
+  "ref": "Fuentes.CCN.Soluciones#ref-ccn-clara",
+  "sha256": "2278193b3285129e04a41020f1c1097243d455f162fb3b8882700fad44dca415",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L30",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "0f383eec-a60b-5c73-a578-a617a9092a47",
+  "destino": "964524ec49f103a7da674adbd8ce4df8",
+  "ref": "Fuentes.CCN.Soluciones#ref-ccn-gloria",
+  "sha256": "b116abb84c35279993d53ac68d427d4c72f72f3e66220cff7fa3e525753565b8",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L38",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e4ac15cd-2c34-5e25-a37e-b4602c8e5eff",
+  "destino": "bf5a8cfdedbf035b3e7ed5e3946b61f0",
+  "ref": "Fuentes.CCN.Soluciones#ref-ccn-monica",
+  "sha256": "5135191a5498c01ca37fc00a2632b4deecd96bf6fe5c5bad2c3a8ab33dc0d137",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L42",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "669dc933-a7bc-56c9-ae9a-f8e009f4ccbf",
+  "destino": "bf5a8cfdedbf035b3e7ed5e3946b61f0",
+  "ref": "Fuentes.CCN.Soluciones#ref-ccn-monica",
+  "sha256": "c73960b00e5dc6b92955e6facb28c9e27676b9ba52ead231d4e79268dd4419fd",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L42",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "6987dd56-78ce-52fc-af33-04df5163df08",
+  "destino": "f8860494ea9698b90a58e3e370df98f3",
+  "ref": "Fuentes.CCN.Soluciones#ref-ada-2023-sii18",
+  "sha256": "b91c503f37f3d09480990fc83cf1ff375f8a7b0e593ad8386ca4687c9ba82fad",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L75",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/ccn-soluciones.md#L75",
+  "estado": "respuesta histórica",
+  "uid": "q-569f3c64fa23ace3716e39e30bc3d76b26baa1d8d75f185c19adb727ca98ff9b",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:18",
+  "letra": "C",
+  "principal": [
+   "Fuentes.CCN.Soluciones#ref-ada-2023-sii18"
+  ]
+ },
+ {
+  "nodo": "d4127fb6-2991-54c0-a21c-517ecdf8e23a",
+  "destino": "f394cca2af93b7a5dbd255bfcad935f0",
+  "ref": "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-nedaes",
+  "sha256": "765869a2d0f6ceb86b186b5fcfd70771984110b60a1f5a5f231f421bc68fcd48",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx#L33",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "8f017fb9-3cba-5dbf-aa6d-3428b5b61e97",
+  "destino": "5f474f886fb72e4329a66e6ab715eea5",
+  "ref": "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen",
+  "sha256": "9082a7c743eea1727c42d6d92387314de1ee333e32e4b5146d385c8ab299bd0c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx#L45",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9544228c-cc17-51b9-ab23-54ee03c427bd",
+  "destino": "5f474f886fb72e4329a66e6ab715eea5",
+  "ref": "Fuentes.PAE.CTT.ServiciosComunes#ref-pae-almacen",
+  "sha256": "88d94bf5434d27af7d30e64f6a496d0fcaa809596ec9a251639924af63fa0336",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/pae-ctt-servicios-comunes.mdx#L45",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "da12c798-3169-564f-ab79-a9716709d575",
+  "destino": "52e3cea381ee6b90cce5dfea7fe405b0",
+  "ref": "Fuentes.W3C.WCAG#ref-kb-wcag",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fc05c546-b58b-5545-aba1-19462951d698",
+  "destino": "52e3cea381ee6b90cce5dfea7fe405b0",
+  "ref": "Fuentes.W3C.WCAG#ref-kb-wcag",
+  "sha256": "b3894763a24394787679ab698694a36c1fade16d41f78df704a07d209d6c180d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "883a0094-012f-5857-ae7d-87fe86418284",
+  "destino": "52e3cea381ee6b90cce5dfea7fe405b0",
+  "ref": "Fuentes.W3C.WCAG#ref-kb-wcag",
+  "sha256": "a69fe8ebd6c8bbec115c5ef94b4bc4b3ba491c54ab8a8ea6690d3e7f4fb29663",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "491860f6-50cd-5250-af56-7c134e608df5",
+  "destino": "6f5b6ef84c7a3bac6cf14cca3bd960a8",
+  "ref": "Fuentes.W3C.WCAG#ref-rd1112-2023-si10",
+  "sha256": "09a51f8334a7ac0cc26b2de66be8cb85c529ae9445702832292640f3f16f2c54",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L36",
+  "estado": "rótulo",
+  "anterior": "- [RD 1112/2018 · ✅ 2023 supuesto I P10](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10)",
+  "vigente": "- [RD 1112/2018 · contexto WCAG y acceso a fuente legal](doc:Fuentes.W3C.WCAG#ref-rd1112-2023-si10)"
+ },
+ {
+  "nodo": "8c0ee095-2afd-5e37-a1e8-ba537599d460",
+  "destino": "6f5b6ef84c7a3bac6cf14cca3bd960a8",
+  "ref": "Fuentes.W3C.WCAG#ref-rd1112-2023-si10",
+  "sha256": "661d71671ae96b78d20a63f6e36f3f9bef14152469a81aca7cd1496656ae61b9",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L36",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L31",
+  "estado": "respuesta histórica",
+  "uid": "q-2fd757ad2cfc54323111b7951aad909e01c03439ed458df6e516e795c9b194d7",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:10",
+  "letra": "D",
+  "principal": [
+   "Fuentes.BOE.RD1112de2018#ref-kb-rd1112-2018"
+  ]
+ },
+ {
+  "nodo": "2377c6cf-8e85-5908-a4fc-9f06feaed530",
+  "destino": "f8c847da59fd313dea7e7bed8ea1cf2f",
+  "ref": "Fuentes.W3C.WCAG#ref-theory-2023-p57",
+  "sha256": "1ccaa7f5ffee692908aa2955727d2ca5ecd3bf21be9e88df73a979a24016d67f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L41",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P57 · respuesta CPS](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57)",
+  "vigente": "- [WCAG operabilidad · ✅ 2023 P57](doc:Fuentes.W3C.WCAG#ref-theory-2023-p57)"
+ },
+ {
+  "nodo": "b90d3ba5-f516-5e02-a782-1af9fe40dc03",
+  "destino": "f8c847da59fd313dea7e7bed8ea1cf2f",
+  "ref": "Fuentes.W3C.WCAG#ref-theory-2023-p57",
+  "sha256": "7e023e3337b81920532b64bf076422b267955f7b1bcdbf29fff9538992c91817",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L41",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/w3c-wcag.md#L35",
+  "estado": "respuesta histórica",
+  "uid": "q-84b90ff11df38713d2a672b223316207d27493aec5d075a4c8d2df7ae6572d92",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:57",
+  "letra": "D",
+  "principal": [
+   "Fuentes.W3C.WCAG#ref-theory-2023-p57"
+  ]
+ },
+ {
+  "nodo": "e8b41943-961b-5d47-a454-f5566f0236d4",
+  "destino": "184301dc1dfbf29ad93d4ea32b58ec90",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-k8s-job",
+  "sha256": "3a7d26816bd10f93838760662ddabeadbfc2930c101e04d1ca109d8c4d92921d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L47",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "00603a98-5ab9-5b08-a961-492e1fe570e7",
+  "destino": "53ec4e93c3e70a63003669dfd1a7289b",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-k8s-deployment",
+  "sha256": "467f8e26f8c352c5510a8aef10ccf60ec592288d07767331b1d57756c2148c41",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L51",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9b5d6925-62b1-5d9a-ade6-0fcc7ef2de82",
+  "destino": "f1c849892ad37199866f85599d91dbcf",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity",
+  "sha256": "0820fcdcd5d875e192a7cfe03421a59857d74864924368e3f1c21110c12a3c3d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L55",
+  "estado": "rótulo",
+  "anterior": "- [Kubernetes: campos e identidad · ✅ 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity)",
+  "vigente": "- [Kubernetes: metadata e identidad · ✅ 2023 P65](doc:Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity)"
+ },
+ {
+  "nodo": "28412432-92e9-54a9-a240-0986f688416d",
+  "destino": "f1c849892ad37199866f85599d91dbcf",
+  "ref": "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity",
+  "sha256": "7f339f6fe0535fe7dd2f4ff49a5367251209ecfb18b1b3298b397a338243e6b4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L55",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/kubernetes-architecture.md#L55",
+  "estado": "respuesta histórica",
+  "uid": "q-b4bf32f1b76134c229c82df9b69754a77bf5f819c86c848637aa0fd7816238f4",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:65",
+  "letra": "D",
+  "principal": [
+   "Fuentes.Kubernetes.Architecture#ref-kb-kubernetes-manifest-identity"
+  ]
+ },
+ {
+  "nodo": "9f8c88d3-c49c-501c-ac30-9115372baffd",
+  "destino": "c79d740572a7e9112f782df39bd5ca59",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-multiplexer",
+  "sha256": "1f4c822ae6b1a7eb95abd8645091f1499933b2ade577d463e02289154aa4488c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L28",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b04a791f-4077-50b8-a9b9-2f98092b3039",
+  "destino": "5dab2fd546a0759ea6ee132eb507cca1",
+  "ref": "Fuentes.Computer.Architecture#ref-kb-risc",
+  "sha256": "b72db2525ad23bfcee0a5765219145da94d7f3750b7d3931b2feb1b1621a4c09",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/computer-architecture.md#L75",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "37d99be4-ddef-5f5f-af37-4ec37e5b960f",
+  "destino": "ea39d5a7a60ff23ed9a5e386b97b2e47",
+  "ref": "Fuentes.SATAIO#ref-kb-pata",
+  "sha256": "941f5480076c9da019c64f844b766769ecc2d607699b253140f08f17725a744e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/sata-io.md#L21",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e130861d-496b-5014-a7f1-30938188902d",
+  "destino": "ea39d5a7a60ff23ed9a5e386b97b2e47",
+  "ref": "Fuentes.SATAIO#ref-kb-pata",
+  "sha256": "2f1b145e23bd6eaabd4d12dc157ac839c6b686e2b90b199ca232ced496cfd135",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/sata-io.md#L21",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "867adc1e-2362-5801-ab84-057121a3686b",
+  "destino": "6749d9896a05c3f6e8a70dea4ffc9aa9",
+  "ref": "Fuentes.T10.SCSI#ref-kb-scsi",
+  "sha256": "6ef7806663c49be1161dd8d44d6c8e60c7ad9c8a84c38cc46bb9c1a568724f41",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/t10-scsi.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1f28fb98-e747-5b84-a1eb-d3b2ac6998ff",
+  "destino": "709c796130dbee34e5b50f3f5ff77485",
+  "ref": "Fuentes.NIST.DADS#ref-kb-kruskal",
+  "sha256": "d881b8341633e3c2a02a74132ad19557ef18ff5d731dc41209f9f04412a575cc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-dads.md#L44",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f89c1d55-d8c8-5203-a0fb-4b330020b81a",
+  "destino": "b6e29b636a407df7d493ec8b90722bc3",
+  "ref": "Fuentes.NIST.DADS#ref-kb-prim",
+  "sha256": "670929c0ba9c9fbf58f0835581cdc6bb2fd175c52f79429d979fb7608c561914",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-dads.md#L48",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "67875351-cf6e-5998-a23b-8d5fdc7f73db",
+  "destino": "5f95ea5e389c817b5a9b7239c968e4e3",
+  "ref": "Fuentes.NIST.DADS#ref-kb-floyd-warshall",
+  "sha256": "f67d2dd88cd45929d2ef9c2aea1d38e10e09bd0064773712db2ff07bb14d8955",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-dads.md#L52",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "68a29a96-97ec-542b-a24e-0b20ad2f5799",
+  "destino": "703536e8d5bbeb47ce460357229ede0e",
+  "ref": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-dll",
+  "sha256": "ab4e6b72d516adee09ed54acb131a71d23211c300e95bdfbe144c43d9c704934",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx#L14",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "387e6a17-ef1b-5165-a266-016da41f251a",
+  "destino": "062e7a114966b0368ebf163b24c783aa",
+  "ref": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc",
+  "sha256": "1742e32ae6c0e86f62addf894b81dce498026b44cc1d8daf4d350bb07272a437",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx#L32",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "fc04a678-023e-5bf9-af90-d1e81d2aa5f1",
+  "destino": "062e7a114966b0368ebf163b24c783aa",
+  "ref": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc",
+  "sha256": "34c60cedf1ac35a44fdd848b8e6d60dc3bab455e066e02955d3a78e554f7ec39",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx#L32",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1a73ac20-e6ad-538b-aa0a-fb4b4f146544",
+  "destino": "062e7a114966b0368ebf163b24c783aa",
+  "ref": "Fuentes.Microsoft.WindowsInterop#ref-kb-windows-rpc",
+  "sha256": "2bf8511f8c3bb2a271c588d5f36fa35cdc59b2fda6d243d60164c4472720f583",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-windows-interop.mdx#L32",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "79632e4b-30c6-54a6-a99a-876504d48365",
+  "destino": "65d7b7fc9253b52ffece06efb88d2908",
+  "ref": "Fuentes.Database.Theory#ref-kb-object-db-schema",
+  "sha256": "33f276b40fe1d90e7c9c4e8af384635f37d18818a12477962ad30e879c9991df",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/database-theory.md#L69",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "64f69992-cf17-50d0-a5b6-e3751287f486",
+  "destino": "d0661a3c059a5830a5ad66237cd4fd49",
+  "ref": "Fuentes.Microsoft.SQLML#ref-kb-sql-replication",
+  "sha256": "d5a8559f9079c20807e4ff02bfa9fe1335387b1b547c3b98bbb2d723daf3033b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2597a9e5-4984-540a-a5a6-5a71cf5f6bc0",
+  "destino": "304a22412b222f984dd4e656dda683e9",
+  "ref": "Fuentes.Microsoft.SQLML#ref-kb-sql-server-engine",
+  "sha256": "4d1e44d70f5dbe80d13b77eafb10fe97f6e6a8ff7146a4e9dc770f413c5c375c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-sql-ml.md#L28",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f56a989a-5901-529c-a3fc-4dde97ab4f41",
+  "destino": "d3425717c1754428e9117cc964740652",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-kb-relational-key",
+  "sha256": "cc2da5bddf367fc600ca58831478081e279113de3244858626b2fd625751643c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L26",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1afc5699-66c1-58f2-a559-1e951a35a340",
+  "destino": "37b5f919f16747c63b0fff0505fc98d9",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-metrica-diagrama-representacion",
+  "sha256": "a55935c99c3c4b6626f2bf3eda8a503ab04e646fb2e4aa4c6e1962b6b2b8702c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L62",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "80e54eb8-498d-5ce4-ae71-743aeab663b3",
+  "destino": "4db0ca6f79a009d39c86b62742ceb1ee",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-kb-dfd",
+  "sha256": "f69c5c747c9cc0dd161817bd6dab33789f3300568898a6b55ace09c076401792",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L56",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f064c32e-25eb-57f9-a90f-eb8e7fc8fdf0",
+  "destino": "f992e24ae6fb47d0e134976a6cff9115",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58",
+  "sha256": "6f63b4818bb97c41f2dee43c7f1a17c42b10be719ca75c8d143cadfc1ddeb41b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L66",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P58 · respuesta CPS](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58)",
+  "vigente": "- [MÉTRICA v3: integración · ✅ 2023 P58](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58)"
+ },
+ {
+  "nodo": "ec4dd4d1-6d74-50ea-aaa0-8ec00e840cf7",
+  "destino": "f992e24ae6fb47d0e134976a6cff9115",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58",
+  "sha256": "71baa675583e2d9e7de5f5a4fbe4f29e80fd983f5578993d3303eff6cbb04e81",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L66",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L66",
+  "estado": "respuesta histórica",
+  "uid": "q-1ad23f409e775e3f835e43b1e0f7b06ae042cc62322ffc0eb254768eb385c82c",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:58",
+  "letra": "D",
+  "principal": [
+   "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p58"
+  ]
+ },
+ {
+  "nodo": "ffd5453e-f7eb-538c-a3b7-4926f700c556",
+  "destino": "f2c11dd1b277e3a8619f06d9f4fc5ffc",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59",
+  "sha256": "01a50513abcb89adfe31f79030ed0cf8eff03771139c53f3e3b12c69e33bcd9e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L83",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P59 · respuesta CPS](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59)",
+  "vigente": "- [MÉTRICA v3: CSI 6.1 manuales de usuario · ✅ 2023 P59](doc:Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59)"
+ },
+ {
+  "nodo": "930bb4e2-12bf-5f49-a1e9-c8af822a6cd3",
+  "destino": "f2c11dd1b277e3a8619f06d9f4fc5ffc",
+  "ref": "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59",
+  "sha256": "67407fa5d7ad0e408a75c1fe919d6fde8054f25622f1d11ed7796619774cc237",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L83",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/metrica-v3-tecnicas.md#L70",
+  "estado": "respuesta histórica",
+  "uid": "q-f084ec5f30176b3b80ebfe1e1fb9a5f85ec33245b0e92e4d1965454f270ebdde",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:59",
+  "letra": "D",
+  "principal": [
+   "Fuentes.METRICA.V3.Tecnicas#ref-theory-2023-p59"
+  ]
+ },
+ {
+  "nodo": "2c54d544-c138-57ce-a367-91cc301f771e",
+  "destino": "fdd545beef6e463fdfa97471b0be936b",
+  "ref": "Fuentes.Programming.Languages#ref-kb-interpreter",
+  "sha256": "758d98e550b6f9d1c10ada2b6aa948cc49d786de0743eba59ba3fdc0a427cd16",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "211592f5-7b8a-552e-a614-2c5f1b09b655",
+  "destino": "5302d632ddfd315c07b5737d9aaae68f",
+  "ref": "Fuentes.Programming.Languages#ref-kb-compiler",
+  "sha256": "310513d07afe62dedeaafcc1a87f2fff53aa4f5b2b4febbc8fda41a37edae0f4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b775f9d1-780e-5fa9-aa5a-e43c68431150",
+  "destino": "c89583f8afc19ad4a2605d4e5e6a3b75",
+  "ref": "Fuentes.Programming.Languages#ref-kb-transpiler",
+  "sha256": "5e2f381ed28ad2580342cd63fad6d52e71152143b713ca67c321f721fe511fe1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "45b1cc1d-cd05-5236-abc9-f13a6d25b69d",
+  "destino": "d56eebfcf3dc527ebe404b8c46681dd2",
+  "ref": "Fuentes.Programming.Languages#ref-kb-cross-compiler",
+  "sha256": "97e878ecc02994c272bac0850aa34ab988ee80c7ca1d8bacc647dd22a577c1bc",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "08bc761f-fb2d-53e1-a564-c1bf98427559",
+  "destino": "4648337bac35655777e7889ea9f7407f",
+  "ref": "Fuentes.Programming.Languages#ref-kb-language-generations",
+  "sha256": "be01c273ed693d890a1852fb1e6346476df9e06ea9c860edb9b9e9c38f932c28",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L28",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c0eed66b-65b1-5ea5-a990-dadcd81b2dd1",
+  "destino": "98de701d3f8ed968d33ea1807d88bbbf",
+  "ref": "Fuentes.Programming.Languages#ref-backend-2023-r4",
+  "sha256": "97d053a4dbb280b275080181e94cdcd7be945de47de5fa81b39b2805debf7453",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L37",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/programming-languages.md#L37",
+  "estado": "respuesta histórica",
+  "uid": "q-b2e730ae55b11b0a3d1e82f5f29928d18a48e497435bc80837ae1a0572c51fea",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:1:4",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Programming.Languages#ref-backend-2023-r4"
+  ]
+ },
+ {
+  "nodo": "54ec147a-ffcc-5238-a313-c267d1e3537f",
+  "destino": "099425d374371b22744039b59ab73871",
+  "ref": "Fuentes.Programming.Languages#ref-css-2023-si17",
+  "sha256": "2c8083efbaba7515ae8b5ba4308cf41af9921dc106bfaa1a0325c62d11f68f4f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L54",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/programming-languages.md#L41",
+  "estado": "respuesta histórica",
+  "uid": "q-fc954d55b7a2ceb314a18c2f1e718ebeadf46db51365d82286864248ee1d3c58",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:17",
+  "letra": "D",
+  "principal": [
+   "Fuentes.Programming.Languages#ref-css-2023-si17"
+  ]
+ },
+ {
+  "nodo": "b33561a5-03a0-5eb0-a316-f4ca6938f4c8",
+  "destino": "65b794d0c07cb6289a6f04ee8ac99c83",
+  "ref": "Fuentes.Programming.Languages#ref-php-2023-sir3",
+  "sha256": "290c8f05bf27dc2c72c21c7afcdb0fbcb957bbe7479555803cc6fc4b980cca7b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/programming-languages.md#L65",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/programming-languages.md#L45",
+  "estado": "respuesta histórica",
+  "uid": "q-85143a511d2f208df25f55dbf4c414a52757278d8a671de3af064b3f38453e92",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:1:3",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Programming.Languages#ref-php-2023-sir3"
+  ]
+ },
+ {
+  "nodo": "5587a3f5-c544-5b24-a6dc-e94ef7fa86a6",
+  "destino": "75f94d6441bae783412c032eeedc256b",
+  "ref": "Fuentes.CPP.Language#ref-kb-oop-overloading",
+  "sha256": "434b6455fa751eac9e415aefbc6c9b28b2a257a550ef23fa99c5ac2e0c2a0442",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/cpp-language.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "c494927a-24ca-5848-a86f-73fd4e755155",
+  "destino": "f8025b91ec7bc3a44198b86ef5de332e",
+  "ref": "Fuentes.CPP.Language#ref-kb-collection-array",
+  "sha256": "e18137151d96f2ca25403b07d57692c86f6d8c954d2ae3d056dbaf597c750f27",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/cpp-language.md#L18",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "56f3130b-9566-5a4e-a40d-974ecaa695d5",
+  "destino": "6901710ef3cc9c86ca13964568e25337",
+  "ref": "Fuentes.Oracle.JVMS#ref-kb-java-bytecode",
+  "sha256": "9e2ad2af42f6089c51c72461ab1f33a5292234c6a7a6826b0bdd2e4606423b5d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jvms.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "676fbde6-052b-5aa3-acff-4b9f736f3d0d",
+  "destino": "fb30f20be102d1cf7ed234fef156d238",
+  "ref": "Fuentes.Oracle.JVMS#ref-java-2023-si2",
+  "sha256": "9dc34a5c72bd8ceabda5268748527a123b93c55f461c920632dc098754fe00b6",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jvms.md#L16",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/oracle-jvms.md#L16",
+  "estado": "respuesta histórica",
+  "uid": "q-1ccdf699f5df635f8f0a33d3138caf6c82132f6cfef739050b56253a4ae31b02",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:2",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Oracle.JVMS#ref-java-2023-si2"
+  ]
+ },
+ {
+  "nodo": "171d9689-f1ef-5b02-ac1d-15319f87fb74",
+  "destino": "f067425fe29b516baac37e8d0d4a4ad7",
+  "ref": "Fuentes.Oracle.JVMS#ref-java-2023-si3",
+  "sha256": "5eae27abac4eecd7f2594f3cab5ac484d8256aace45aba1a57ea58ff541547b7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jvms.md#L30",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/oracle-jvms.md#L20",
+  "estado": "respuesta histórica",
+  "uid": "q-4cbf7d25a6c5ca0ea7352f0f09919fb37a32cd28eaa8c5cd4567261d45104ce3",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:3",
+  "letra": "D",
+  "principal": [
+   "Fuentes.Oracle.JVMS#ref-java-2023-si3"
+  ]
+ },
+ {
+  "nodo": "f91f8a08-a3f3-53e7-a374-c01639ca230f",
+  "destino": "8d3694904b7e73d00361f62a7f0b5f75",
+  "ref": "Fuentes.Oracle.JDBC#ref-kb-jdbc-driver-types",
+  "sha256": "bc57ff0194d0717a5b12c024301f56e9ad346d83d1db1a934046dd6b2b8df522",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "5a4eee9b-3531-5c5f-a10d-b5a5d6b4c71c",
+  "destino": "40bf95e17f6bdad59692671234d56f3e",
+  "ref": "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11",
+  "sha256": "1188c7e3346049eec958c0dd8f42af8dba97b0e27ae4f608760df3f3a7da2aa1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L25",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L25",
+  "estado": "respuesta histórica",
+  "uid": "q-4e8f2db0cb7f46e03904095d068a9cf7a466b0f1f9cb33ea3aead119552c4fb3",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:11",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Oracle.JDBC#ref-jdbc-2023-si11"
+  ]
+ },
+ {
+  "nodo": "c37f289c-be21-5965-a723-5fd4fe920402",
+  "destino": "70bf4dc872b1b730085cc9733e829a0b",
+  "ref": "Fuentes.Oracle.JDBC#ref-plsql-2023-si5",
+  "sha256": "d104d67c09b471b2e5c73c1fd4200a85162255c031084bb52fb544521ad8f713",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L40",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L29",
+  "estado": "respuesta histórica",
+  "uid": "q-d8b9592e66bf0ba72635a1330d86c0def5e436c89340a1aa69e8f297bbff8630",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:5",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Oracle.JDBC#ref-plsql-2023-si5"
+  ]
+ },
+ {
+  "nodo": "97501a81-a7b8-56fa-af2a-1048770f5700",
+  "destino": "693f7f2c54bd01d633fbe62935457934",
+  "ref": "Fuentes.Oracle.JDBC#ref-theory-2023-p55",
+  "sha256": "80d91a0937a2cac5a6cad9dbe84da093115835ab81c2c6bf206d1419d6a6de39",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L52",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P55 · respuesta CPS](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55)",
+  "vigente": "- [JDBC, API Java · ✅ 2023 P55 (negativa)](doc:Fuentes.Oracle.JDBC#ref-theory-2023-p55)"
+ },
+ {
+  "nodo": "4cc20c35-791d-52c1-acca-5267d8b3dabf",
+  "destino": "693f7f2c54bd01d633fbe62935457934",
+  "ref": "Fuentes.Oracle.JDBC#ref-theory-2023-p55",
+  "sha256": "237ce16bff5d5a5c2ce4d8d09efb1d9265d3290dfcedad718dd327d117cf8054",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L52",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/oracle-jdbc.md#L37",
+  "estado": "respuesta histórica",
+  "uid": "q-c02e0929057bb5e1b50c4fc5edbc5246585041e521c4355c31a0b4bcd3ee4645",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:55",
+  "letra": "D",
+  "principal": [
+   "Fuentes.Oracle.JDBC#ref-theory-2023-p55"
+  ]
+ },
+ {
+  "nodo": "d96bf307-c07c-5d09-a2da-8c0f2285cdc9",
+  "destino": "aea0486c0c7aff29186d9195f4c5d2d1",
+  "ref": "Fuentes.Software.OODesign#ref-kb-oop-design",
+  "sha256": "0851e84f6da20aed69a10a46efd2b9264018245f38a7922a83984f9c8e4c2aa0",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/software-oo-design.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "9603ffa8-4d5f-5d5e-a2cc-e89447352d04",
+  "destino": "2b294295fc9fe20cede6113af3cdf886",
+  "ref": "Fuentes.Software.OODesign#ref-kb-grasp",
+  "sha256": "d0a9c8c550d7e8135e1665961ae45318efbd31777ed9b3a9b39d9d4adedb8a06",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/software-oo-design.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "31aa9ac2-80c6-5006-afdf-07f8208b602f",
+  "destino": "c910166979d2eed5bf30b0da7c306a67",
+  "ref": "Fuentes.Software.OODesign#ref-kb-booch",
+  "sha256": "655bdc9dd172317e186bd1ba003f7e2d89c7d00b0503ad48e759a4d2ee6e8e16",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/software-oo-design.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "3e88be9c-e022-5322-a55b-c0ea4611b4fe",
+  "destino": "0ab5d679a829e56c03293ad5ed31428e",
+  "ref": "Fuentes.Software.OODesign#ref-kb-fanin-fanout",
+  "sha256": "1c88fa9db7e8b3d0c2a32d076422b4822dc5ab5b2d6c97aec95d9ddeab7acb7c",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/software-oo-design.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1c9d75d0-aee0-5d44-a0a3-f0bb2ebe49d3",
+  "destino": "e52b7c869feb0045ec109d0a470645d1",
+  "ref": "Fuentes.Software.OODesign#ref-pattern-2023-si6",
+  "sha256": "0bb0ad0bde792739bae6757e6706f18cf0e74b43f3b31cca9c5e272fa16f8aed",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/software-oo-design.md#L28",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/software-oo-design.md#L28",
+  "estado": "respuesta histórica",
+  "uid": "q-6040767f8c7790cad86dace556be194184d00df0a97564a6e696c786d9d4c7a1",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:6",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Software.OODesign#ref-pattern-2023-si6"
+  ]
+ },
+ {
+  "nodo": "d02d22cb-29ae-52c7-a6f5-fb9eae4b45f3",
+  "destino": "2006c003c73c77204c5d788cb466d3be",
+  "ref": "Fuentes.OMG.UML#ref-kb-uml-use-case",
+  "sha256": "f13591798e610f80a870e23fdcebd1e2c8eb792b6d372f29344bc6c6d459269e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L29",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "becb72c9-6d76-50a9-ae25-27fa2739df7e",
+  "destino": "5cefdcde5aa163945a2daa6ea76be231",
+  "ref": "Fuentes.OMG.UML#ref-uml-2023-si1",
+  "sha256": "8f4a91c1fbd3430152e1367e6d9b2b6abd72f2d190cc90b5c333817cd311aa09",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L33",
+  "estado": "rótulo",
+  "anterior": "- [UML: multiplicidades · 2023 supuesto I P1 (figura pendiente)](doc:Fuentes.OMG.UML#ref-uml-2023-si1)",
+  "vigente": "- [UML: multiplicidades · ✅ 2023 supuesto I P1 (figura contrastada)](doc:Fuentes.OMG.UML#ref-uml-2023-si1)"
+ },
+ {
+  "nodo": "f8089d81-0183-5b46-a0d7-26999a997d53",
+  "destino": "5cefdcde5aa163945a2daa6ea76be231",
+  "ref": "Fuentes.OMG.UML#ref-uml-2023-si1",
+  "sha256": "5cd09e8cc63bede430da1261d273cd3a59b986b69a22eafb1a0f8d6ca54fcb1d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L33",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/omg-uml.md#L33",
+  "estado": "respuesta histórica",
+  "uid": "q-c44036f7cc9fa7671926b9b77cecc96a9dd1c9309098ec09d7be1f250d0dc071",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:1",
+  "letra": "C",
+  "principal": [
+   "Fuentes.OMG.UML#ref-uml-2023-si1"
+  ]
+ },
+ {
+  "nodo": "7e8d8bd3-0f62-583a-a695-21ce98e2e988",
+  "destino": "9b072d77fac7fa0c9e3ffb01868ede02",
+  "ref": "Fuentes.OMG.UML#ref-uml-2023-si7",
+  "sha256": "e521f9455a8bf20ae07ac42099ea13bfaa41484a25946d11ad74363442a19ade",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L47",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/omg-uml.md#L37",
+  "estado": "respuesta histórica",
+  "uid": "q-dd615d16aba35691d6f12ab9f07c514179f70b8b562995045de105fd6a67f53c",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:7",
+  "letra": "A",
+  "principal": [
+   "Fuentes.OMG.UML#ref-uml-2023-si7"
+  ]
+ },
+ {
+  "nodo": "deb183fa-b5e4-51f4-a3ca-5941dc7ba468",
+  "destino": "daf38d59e03d95ac2dcf1bf4d2bdcca0",
+  "ref": "Fuentes.OMG.UML#ref-uml-2023-si8",
+  "sha256": "7c7c3c0361c1fecc980cf51749e0422e68e8c1900528d6c66d56235ad5e44506",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/omg-uml.md#L62",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/omg-uml.md#L41",
+  "estado": "respuesta histórica",
+  "uid": "q-3ab37050ca6f90878ba822d89349c552b67b1af21e35af0bb9155b354cf434a3",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:8",
+  "letra": "B",
+  "principal": [
+   "Fuentes.OMG.UML#ref-uml-2023-si8"
+  ]
+ },
+ {
+  "nodo": "45f8bc93-4115-52c1-aa2d-d80b1c07544a",
+  "destino": "a4bf7d7dcdb030b10e1cd0c22dbdaf0a",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries",
+  "sha256": "64e33a2164981e20ad94d11d434c8c6831a1a49083ad329b609376f553913f3d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "a5e58eb7-80a0-528e-a8d9-6695b6cc2d73",
+  "destino": "a4bf7d7dcdb030b10e1cd0c22dbdaf0a",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries",
+  "sha256": "63be7f29fdc1537b375df5cb0f309be7c8b0841cab6b4ddb56be7ad5967aed54",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "4db24c26-90d0-5354-a230-5577f16837b7",
+  "destino": "a4bf7d7dcdb030b10e1cd0c22dbdaf0a",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries",
+  "sha256": "a10ffd438e18aad0d21815e80721f926ab165ca055627fb230242c19c55a6202",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "b609bf2d-dda2-5209-a9dc-1a0099fa59a8",
+  "destino": "a4bf7d7dcdb030b10e1cd0c22dbdaf0a",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-java-libraries",
+  "sha256": "88d85b2fd750732d9ec92a774f3e7c9c5d4dc1dc40ee2a884e0ae01c0c1d1bc7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L12",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "33f5ca0f-da74-59c9-a4ed-3fda3eac153b",
+  "destino": "2cbdecbf292b9f4b866c11cdc89a4a33",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-log4j",
+  "sha256": "64e33a2164981e20ad94d11d434c8c6831a1a49083ad329b609376f553913f3d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L16",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "55ba2efc-e598-5418-acc2-5fc754869409",
+  "destino": "ec6519a1a4ba607131537b2157cf692b",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-httpclient",
+  "sha256": "63be7f29fdc1537b375df5cb0f309be7c8b0841cab6b4ddb56be7ad5967aed54",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L20",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "1a79938a-d210-5c00-a0c2-e2b65e47d998",
+  "destino": "3dd0fc92a5c9bc3f768b538b94f6f822",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io",
+  "sha256": "a10ffd438e18aad0d21815e80721f926ab165ca055627fb230242c19c55a6202",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "2a200ea8-1a3f-5c42-a17f-4eae74a2a2ec",
+  "destino": "3dd0fc92a5c9bc3f768b538b94f6f822",
+  "ref": "Fuentes.Apache.JavaLibraries#ref-kb-apache-commons-io",
+  "sha256": "88d85b2fd750732d9ec92a774f3e7c9c5d4dc1dc40ee2a884e0ae01c0c1d1bc7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/apache-java-libraries.md#L24",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "d48a674a-fe6e-5587-ac7b-a048afeeef68",
+  "destino": "a7c8c5769c7a955df2707c089bb09335",
+  "ref": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui",
+  "sha256": "3d2af5f36f67911f380c135a5ca84eb9ce9ea2b7534f03d8543957cc43b42ffa",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L23",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "ca87e745-a786-5aed-aab5-2ae26b027ea8",
+  "destino": "b4a2bfcdc31a206b78b99021da776c1f",
+  "ref": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco",
+  "sha256": "405c9a7d371170b16c32477cf0785e807bfcc522611be2d70e3fa590499bcff9",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L29",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "e6c0851a-6bc9-5442-a4a7-eaf809ebfd48",
+  "destino": "b4a2bfcdc31a206b78b99021da776c1f",
+  "ref": "Fuentes.Microsoft.DotNet#ref-kb-dotnet-poco",
+  "sha256": "3e1482e4e3d6e0f59dd1d0a4a25408c509854b1d03410cbf51e09692c75d2091",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L29",
+  "estado": "texto conservado"
+ },
+ {
+  "nodo": "f4939474-c17a-5fbc-ade9-bf376ddfad57",
+  "destino": "2a1eebd5632a326ce29e7d11171b1b86",
+  "ref": "Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9",
+  "sha256": "c7908aa3014c9f4241b89a92c38069c2d25398965a99c3806747d3abf95a9609",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L39",
+  "estado": "rótulo",
+  "anterior": "- [Aplicaciones .NET MAUI · ✅ 2023 supuesto I P9](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9)",
+  "vigente": "- [Aplicaciones .NET MAUI y Blazor Hybrid · ✅ 2023 supuesto I P9 (matiz)](doc:Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9)"
+ },
+ {
+  "nodo": "5f6ce5c3-f3df-5183-a647-b2cf1bd99c8a",
+  "destino": "2a1eebd5632a326ce29e7d11171b1b86",
+  "ref": "Fuentes.Microsoft.DotNet#ref-dotnet-2023-si9",
+  "sha256": "f083cf23d5d3ebe2ab8edb082616f7cd6ba82a4edb003f591f3e383037fb4337",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L39",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/microsoft-dotnet.md#L37",
+  "estado": "respuesta histórica",
+  "uid": "q-fa4bbcb6501c270c8957a0b0b66a8a1d3be32e65de7fd84dc205fec592a3ae5b",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:9",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Microsoft.DotNet#ref-kb-dotnet-maui"
+  ]
+ },
+ {
+  "nodo": "7cc09b98-8833-56c8-a64d-b46ff9aadc77",
+  "destino": "8ff61b6d3903496572fb81c571f742a9",
+  "ref": "Fuentes.Linux.Kernel#ref-kernel-2023-p61",
+  "sha256": "919c4b3e9b59514fde60364f76424a50c6d146400a4a87f0ba65c8b5ea31262a",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L55",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/linux-kernel.md#L49",
+  "estado": "respuesta histórica",
+  "uid": "q-cde623622b4773d2ff84610dead253aea78aa07d61824dead8b7a9e161986fd0",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:61",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Linux.Kernel#ref-kernel-2023-p61"
+  ]
+ },
+ {
+  "nodo": "835b4460-0ca9-5361-a715-4df3b134ec1b",
+  "destino": "207b2c74c41f189f31ee79edfd691768",
+  "ref": "Fuentes.Linux.Kernel#ref-unix-2023-p62",
+  "sha256": "cb686335b910d55a29b8469b8615c78a8c59f431bf7c38e44bb0b73b8c451467",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L64",
+  "estado": "rótulo",
+  "anterior": "- [UNIX: identidades y arranque · ✅ 2023 P62](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62)",
+  "vigente": "- [UNIX: init · ✅ 2023 P62 (negativa)](doc:Fuentes.Linux.Kernel#ref-unix-2023-p62)"
+ },
+ {
+  "nodo": "f6459d67-e921-524b-a0d9-25a922cdf725",
+  "destino": "207b2c74c41f189f31ee79edfd691768",
+  "ref": "Fuentes.Linux.Kernel#ref-unix-2023-p62",
+  "sha256": "8899edd11e25e274a641d6be2698c28da6ed90c18fa06471b21df7d6416dc416",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L64",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/linux-kernel.md#L53",
+  "estado": "respuesta histórica",
+  "uid": "q-aead37b8e2ec1ac122dd1c7a64cec00ee56d863f174bf3ea83b32eb39fa2da67",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:62",
+  "letra": "D",
+  "principal": [
+   "Fuentes.Linux.Kernel#ref-unix-2023-p62"
+  ]
+ },
+ {
+  "nodo": "1696a980-a3c4-5649-ad90-f6719f10d6e0",
+  "destino": "3be447a575cbdd6cc08616204257a72a",
+  "ref": "Fuentes.Linux.Kernel#ref-virtualization-2023-p63",
+  "sha256": "5274b1373a35f0a114835b6f9f373626a8a1f969f2d4167daf6d380dc6f54115",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L81",
+  "estado": "rótulo",
+  "anterior": "- [Virtualización · ✅ 2023 P63](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63)",
+  "vigente": "- [Virtualización: requisitos · ✅ 2023 P63 (negativa)](doc:Fuentes.Linux.Kernel#ref-virtualization-2023-p63)"
+ },
+ {
+  "nodo": "79c5516a-0f53-5449-a592-a0f8dda58f2c",
+  "destino": "3be447a575cbdd6cc08616204257a72a",
+  "ref": "Fuentes.Linux.Kernel#ref-virtualization-2023-p63",
+  "sha256": "67f9605f80f1d4102775e8b842a5a884b64b661e1a49e3f04022c9a492a9fd17",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-kernel.md#L81",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/linux-kernel.md#L57",
+  "estado": "respuesta histórica",
+  "uid": "q-928c19223e717e566c19c1720406ff2b7f330ef0630b276545f8cab8044f5d45",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:63",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Linux.Kernel#ref-virtualization-2023-p63"
+  ]
+ },
+ {
+  "nodo": "915b6246-a944-52d9-a325-d5ca3decfdc2",
+  "destino": "c93031091a025a0b71b0c0163038e4ce",
+  "ref": "Fuentes.CISA.Backup#ref-backup-2023-p64",
+  "sha256": "424f218b86529eceb227eedc5389d977cb596e65d60f846b3e7598b166e94c7e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/cisa-backup.md#L48",
+  "estado": "rótulo",
+  "anterior": "- [Backup diferencial · ✅ 2023 P64](doc:Fuentes.CISA.Backup#ref-backup-2023-p64)",
+  "vigente": "- [Backup: comparación de tipos · ✅ 2023 P64](doc:Fuentes.CISA.Backup#ref-backup-2023-p64)"
+ },
+ {
+  "nodo": "cf43191e-64c0-5034-a197-ff353207e5c7",
+  "destino": "c93031091a025a0b71b0c0163038e4ce",
+  "ref": "Fuentes.CISA.Backup#ref-backup-2023-p64",
+  "sha256": "659d5cff0915cded0e14659d4c88a54229a87b7d1f83155c637dc8aa094b207d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/cisa-backup.md#L48",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/cisa-backup.md#L38",
+  "estado": "respuesta histórica",
+  "uid": "q-e198fbde704b484f69a74596ca4e5229209cbffed96c5e22a0fbd6d11342a9c1",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:64",
+  "letra": "B",
+  "principal": [
+   "Fuentes.CISA.Backup#ref-kb-backup-differential"
+  ]
+ },
+ {
+  "nodo": "95700978-20eb-507f-abeb-c3c7567f2815",
+  "destino": "5f596569765432aab811e15f795f281a",
+  "ref": "Fuentes.Mail.Protocols#ref-mail-2023-p66",
+  "sha256": "402cfa4bf5ab467008f2980e49a7f6227a626dfa8fa3057b84876a133336b81f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/mail-protocols.md#L30",
+  "estado": "rótulo",
+  "anterior": "- [Protocolos frente a clientes de correo · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)",
+  "vigente": "- [Outlook frente a protocolos · ✅ 2023 P66 (negativa)](doc:Fuentes.Mail.Protocols#ref-mail-2023-p66)"
+ },
+ {
+  "nodo": "98ff7db7-1efb-58d7-a140-2e99d70e1dd9",
+  "destino": "5f596569765432aab811e15f795f281a",
+  "ref": "Fuentes.Mail.Protocols#ref-mail-2023-p66",
+  "sha256": "9fd03494d8010bfa55bc857f0734a13dc174ef5fa52a15f09ed6efb2a97b9364",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/mail-protocols.md#L30",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/mail-protocols.md#L30",
+  "estado": "respuesta histórica",
+  "uid": "q-77eb49942e9b31f0ef3360194067877220053e206bcb4e1ec7eded39bed91340",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:66",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Mail.Protocols#ref-mail-2023-p66"
+  ]
+ },
+ {
+  "nodo": "d87dc62d-e3a8-515e-af9a-d754781a773d",
+  "destino": "c2393220f69b3bda11e1c9d6241e4868",
+  "ref": "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69",
+  "sha256": "e7ad2f51d8bceffd87dc9b80344f9853b1a3b23521f90e62f30ad680a36e8f8b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-fips186.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/nist-fips186.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-1f60f5559959d8f36dcfc8fc0414a1cd2ecd14f047af8e5c2d7b302ef97ec9ea",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:69",
+  "letra": "A",
+  "principal": [
+   "Fuentes.NIST.FIPS186#ref-ecdsa-2023-p69"
+  ]
+ },
+ {
+  "nodo": "743f3a5e-f261-5b9c-abc4-877fd7347429",
+  "destino": "3794fe76dd35172e14122503e952defb",
+  "ref": "Fuentes.ETSI.PAdES#ref-signature-2023-p70",
+  "sha256": "3ce78f315df68c2b43882b1b0ad8fd6ac3df76f48d778c35d73d46fb4546e0e1",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/etsi-pades.md#L25",
+  "estado": "rótulo",
+  "anterior": "- [Cofirma y formatos de firma · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)",
+  "vigente": "- [PAdES frente a OOXML/ODF · ✅ 2023 P70 (negativa)](doc:Fuentes.ETSI.PAdES#ref-signature-2023-p70)"
+ },
+ {
+  "nodo": "183bea29-eae6-51fc-a633-6ceee7cc15f0",
+  "destino": "3794fe76dd35172e14122503e952defb",
+  "ref": "Fuentes.ETSI.PAdES#ref-signature-2023-p70",
+  "sha256": "af62e68e30ff5336dee10a99bc8f8d87fedcc5f1c02ced88e09b39751fe8bb3e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/etsi-pades.md#L25",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/etsi-pades.md#L25",
+  "estado": "respuesta histórica",
+  "uid": "q-aec27300bf80a272e66d3056ac8d8554d9aea6da3c31ec282ab425e9ad605af7",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:70",
+  "letra": "D",
+  "principal": [
+   "Fuentes.ETSI.PAdES#ref-signature-2023-p70"
+  ]
+ },
+ {
+  "nodo": "d6ead2e9-0376-5b8f-aa23-b351787f2d78",
+  "destino": "dadd408a0255489f70555a5a195849f3",
+  "ref": "Fuentes.ITU.X200#ref-osi-2023-p71",
+  "sha256": "404ad31974013f9269c3da85e3774781e513deba935c7ce9ead2d2aad9a6df61",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/itu-x200.md#L30",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/itu-x200.md#L30",
+  "estado": "respuesta histórica",
+  "uid": "q-31da28c1045c064859b5747586ddab3a11be02e1808e6a9f0935e523a3febb7a",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:71",
+  "letra": "A",
+  "principal": [
+   "Fuentes.ITU.X200#ref-osi-2023-p71"
+  ]
+ },
+ {
+  "nodo": "542a29d2-3ff0-5655-a5da-97687cc60b38",
+  "destino": "3f285cb0fe22b2909b485262a0759d59",
+  "ref": "Fuentes.ITU.X200#ref-osi-2023-p74",
+  "sha256": "ff470f6dff8273be84bd6ef9d9aa7ee3ecc63e1595a2a737837455dfb98dc776",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/itu-x200.md#L53",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/itu-x200.md#L34",
+  "estado": "respuesta histórica",
+  "uid": "q-14b6e3efbe068502ba5017a4c6dbfecd2d306c95adb963d2dc851045fb5a59c1",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:74",
+  "letra": "C",
+  "principal": [
+   "Fuentes.ITU.X200#ref-osi-2023-p74"
+  ]
+ },
+ {
+  "nodo": "a305846d-79ad-5ec1-afde-320876516ff4",
+  "destino": "bc495e8c997ea1bac0c2320e3c9ad7a0",
+  "ref": "Fuentes.IEC.POF#ref-pof-2023-p72",
+  "sha256": "1057ada7d85362e18edcd6c180766c934085433308260c29bb3afe04ef4faa7f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/iec-pof.md#L20",
+  "estado": "rótulo",
+  "anterior": "- [Fibra POF (ambigüedad B) · ✅ 2023 P72](doc:Fuentes.IEC.POF#ref-pof-2023-p72)",
+  "vigente": "- [Fibra POF · ✅ 2023 P72 C según CPS · ⚠ discrepancia B](doc:Fuentes.IEC.POF#ref-pof-2023-p72)"
+ },
+ {
+  "nodo": "1d8fca8a-1ce9-53eb-a93c-6fe48368cfbf",
+  "destino": "bc495e8c997ea1bac0c2320e3c9ad7a0",
+  "ref": "Fuentes.IEC.POF#ref-pof-2023-p72",
+  "sha256": "5cf43daa031705e2f084417b95af5fce228ac18de0282d935915164edb8903f4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/iec-pof.md#L20",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/iec-pof.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-23ffc2e64784806643a4b8e49686d3e3b1ce59730bc99ba433f26291f62ec850",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:72",
+  "letra": "C",
+  "principal": [
+   "Fuentes.IEC.POF#ref-pof-2023-p72"
+  ]
+ },
+ {
+  "nodo": "b7943923-613b-59d5-ac1f-e16a34c52416",
+  "destino": "922d8850e4bbfc9feb2e13c3a20a23fc",
+  "ref": "Fuentes.RFC4291#ref-ipv6-2023-p73",
+  "sha256": "dc80b8cc499f9d6d91cac053235193da0a388eee7acf1fa8d7446fe31fefec54",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-4291.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-4291.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-7af096e96fb343d62d85791d6b436335468fe63585205bd80da84f675b8eb94e",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:73",
+  "letra": "C",
+  "principal": [
+   "Fuentes.RFC4291#ref-ipv6-2023-p73"
+  ]
+ },
+ {
+  "nodo": "6c53d1dc-f61b-5a80-ad05-0187ed3e9309",
+  "destino": "b7e1416557f93daec88c5fc0912d75c9",
+  "ref": "Fuentes.ITU#ref-itu-2023-p75",
+  "sha256": "b4daf7e627be316270e3ab20ec5e1c5fc6af37d04c4fc732001e53d8c10fcfd6",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/itu.md#L18",
+  "estado": "rótulo",
+  "anterior": "- [Organismos de telecomunicaciones · ✅ 2023 P75](doc:Fuentes.ITU#ref-itu-2023-p75)",
+  "vigente": "- [UIT: organismo especializado ONU · ✅ 2023 P75](doc:Fuentes.ITU#ref-itu-2023-p75)"
+ },
+ {
+  "nodo": "c8d1942b-e8f0-54b7-ab21-93465ea70d71",
+  "destino": "b7e1416557f93daec88c5fc0912d75c9",
+  "ref": "Fuentes.ITU#ref-itu-2023-p75",
+  "sha256": "e0be9559fa293854b547c16847a777e1a535e38b20a2b6ff8764a8f3f40f7f14",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/itu.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/itu.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-2d5302d354f78443e2492c872bd0bddd0cf30dac72ef737c906a81e63d0ccf32",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:75",
+  "letra": "B",
+  "principal": [
+   "Fuentes.ITU#ref-itu-2023-p75"
+  ]
+ },
+ {
+  "nodo": "d2b6d029-1818-5ce8-ad10-b1926db90b5a",
+  "destino": "bbaf6b6527e25a54ecedd41ea0cdaf90",
+  "ref": "Fuentes.RFC5280#ref-tls-2023-p76",
+  "sha256": "d6355796b89f58da53f2184240e5020bb521f496330ec58c005a1db96a211dfe",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-5280.md#L26",
+  "estado": "rótulo",
+  "anterior": "- [TLS: certificado y claves (matiz CPS) · ✅ 2023 P76](doc:Fuentes.RFC5280#ref-tls-2023-p76)",
+  "vigente": "- [TLS: clave pública · ✅ 2023 P76 según CPS · ⚠ justificación técnica incorrecta](doc:Fuentes.RFC5280#ref-tls-2023-p76)"
+ },
+ {
+  "nodo": "7739e22c-7987-5070-ad2f-1b4f7a70ebb9",
+  "destino": "bbaf6b6527e25a54ecedd41ea0cdaf90",
+  "ref": "Fuentes.RFC5280#ref-tls-2023-p76",
+  "sha256": "6b9b03e7f112730ef7c2163a3a71c89408a55453133cbcf9998bedf380a7fd10",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-5280.md#L26",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-5280.md#L26",
+  "estado": "respuesta histórica",
+  "uid": "q-b9d74f7be06256ba96d2ac77d0c45ea021cd70c2ae25f8daa723960d2090c00f",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:76",
+  "letra": "A",
+  "principal": [
+   "Fuentes.RFC5280#ref-tls-2023-p76"
+  ]
+ },
+ {
+  "nodo": "2bc6c0ce-5b20-5bb0-aa14-986c45392c26",
+  "destino": "dd672dc7aea0e83f9a92d5873b665e0f",
+  "ref": "Fuentes.RFC8952#ref-captive-2023-p77",
+  "sha256": "d0b7b318f119ad23f07ebced335fdf382b439fd1e8fe3de91c203069cd2efdb4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-8952.md#L22",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-8952.md#L22",
+  "estado": "respuesta histórica",
+  "uid": "q-171a2a9dc2967d7aa048ab821c9494d761f59461c9352e79004f68211aa13f5c",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:77",
+  "letra": "D",
+  "principal": [
+   "Fuentes.RFC8952#ref-captive-2023-p77"
+  ]
+ },
+ {
+  "nodo": "107915aa-9475-5106-a7ca-8f3e01ffe52e",
+  "destino": "78632c7ce39edb61f8961bcb2ef6b215",
+  "ref": "Fuentes.RFC4301#ref-vpn-2023-p78",
+  "sha256": "0928d750b3fa2b3332c6cd0b712a59a18ebbcf2aab11c5865ab74c7819498ac5",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-4301.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-4301.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-dfb4ff37a85e96dd75d404e96bfd0d78bd9ff79127408384f0b48d523f83305d",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:78",
+  "letra": "D",
+  "principal": [
+   "Fuentes.RFC4301#ref-vpn-2023-p78"
+  ]
+ },
+ {
+  "nodo": "e6efa372-1a31-5004-adeb-648883c56b64",
+  "destino": "2197fd489f0b9ff2b8b861b40a0766b7",
+  "ref": "Fuentes.IEEE8023#ref-csma-2023-p79",
+  "sha256": "301cc9fe23d2538df6c7e9a7966939fc4a7b444febdfc0b7462075aa7dd67fb4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/ieee-8023.md#L51",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/ieee-8023.md#L51",
+  "estado": "respuesta histórica",
+  "uid": "q-041ef89b35b82e3ea8768d6d9a694d1313051245ab87d74b38d09107e9d11d1a",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:79",
+  "letra": "B",
+  "principal": [
+   "Fuentes.IEEE8023#ref-csma-2023-p79"
+  ]
+ },
+ {
+  "nodo": "6c4fb578-9570-5d3c-a0d9-5a1273d76647",
+  "destino": "3d4a85456d277835b3de0a60771826e7",
+  "ref": "Fuentes.Android.Architecture#ref-push-2023-si16",
+  "sha256": "ea2791a917f2e09e31d0749564ae3ac427fa0f0b065bb057312af16bad2f9a80",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/android-architecture.md#L37",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/android-architecture.md#L24",
+  "estado": "respuesta histórica",
+  "uid": "q-d8f66fdc47ff782ab8597032652802605e1d16d897f4df15365aa44f64d7833b",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:16",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Android.Architecture#ref-push-2023-si16"
+  ]
+ },
+ {
+  "nodo": "b1405db9-8120-50f2-a303-2cc690796b3b",
+  "destino": "afefd45654616a6b4dbbb484528e5034",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12",
+  "sha256": "50e8dd3f5e6f26f4471fd24a78d97893ff809dea62125656c9594ac112daffae",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L29",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L29",
+  "estado": "respuesta histórica",
+  "uid": "q-3e42b0adaa5fdc725a4c67b3bef0e8c5a2685d4106d06c41d65372c27441deb1",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:12",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12"
+  ]
+ },
+ {
+  "nodo": "f4c7ea15-e7b8-5541-ada4-dc24401aa341",
+  "destino": "afefd45654616a6b4dbbb484528e5034",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-microprofile-2023-si12",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L29",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L29",
+  "estado": "aviso anterior",
+  "referencias": 5
+ },
+ {
+  "nodo": "53c75d7d-1a95-57bd-a018-cdacd0e1a404",
+  "destino": "a767293cd1106641e46bf99b86f208a4",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+  "sha256": "8c5308346f6f64c14a75b35875ee646333d80d4ce466f8394bb47dfa5765f5be",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L46",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L35",
+  "estado": "respuesta histórica",
+  "uid": "q-40110333845603024b7d47fc1ed2a2c5dcb5549f583b8e0f814043d2253dab3c",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:13",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13"
+  ]
+ },
+ {
+  "nodo": "bed8896c-2b31-5ae6-acfd-e5405328a865",
+  "destino": "a767293cd1106641e46bf99b86f208a4",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-selenium-2023-si13",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L46",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L35",
+  "estado": "aviso anterior",
+  "referencias": 5
+ },
+ {
+  "nodo": "b1069f7c-2675-5849-af81-dd850644d0f2",
+  "destino": "a5d2bfb527575440d5240d49b6d56b8a",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+  "sha256": "b01c946f05f399340a5f85a30e613bc4335ef5f4fc293d98464fa7780972490b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L60",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L41",
+  "estado": "respuesta histórica",
+  "uid": "q-ddaed360851565e900f7c49c3765177f0f9e973b045feac7090fe59ba303e327",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:14",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14"
+  ]
+ },
+ {
+  "nodo": "a6c71154-39ae-5457-a96b-89094013d3bd",
+  "destino": "a5d2bfb527575440d5240d49b6d56b8a",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-sonarqube-2023-si14",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L60",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L41",
+  "estado": "aviso anterior",
+  "referencias": 3
+ },
+ {
+  "nodo": "5a7228bb-17d9-56b4-ae1a-9280c5b5b187",
+  "destino": "e84054ebf0c423e4c844122e8b0e8c53",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-material-2023-si18",
+  "sha256": "c8a3bc64b309ecfbe0efda9fb26eec8142f67088dbc340b551f99bb8889fdf08",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L67",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L47",
+  "estado": "respuesta histórica",
+  "uid": "q-c5809c0ed5700bf4a738408a36bfc145c4173a3d6a6005ab3ca6b7e5756e708a",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:18",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-material-2023-si18"
+  ]
+ },
+ {
+  "nodo": "636fefb2-8209-50b9-af49-2992d6727e56",
+  "destino": "e84054ebf0c423e4c844122e8b0e8c53",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-material-2023-si18",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L67",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L47",
+  "estado": "aviso anterior",
+  "referencias": 2
+ },
+ {
+  "nodo": "32773baf-5cca-5700-aece-301a90d34c9e",
+  "destino": "a4cf1870a9843327f7548187dd141123",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19",
+  "sha256": "b435ae123c209a81fc35b8c59dd0650c9a7ee482b3027966bbed55984479d244",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L74",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L53",
+  "estado": "respuesta histórica",
+  "uid": "q-6330c41ecf18de389f405389ecedd98fae97040ae5d5d42af3a4ebb5c161bdfa",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:19",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19"
+  ]
+ },
+ {
+  "nodo": "19de4f3c-f1cc-5486-aaa8-fab60b60da81",
+  "destino": "a4cf1870a9843327f7548187dd141123",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-csrf-2023-si19",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L74",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L53",
+  "estado": "aviso anterior",
+  "referencias": 2
+ },
+ {
+  "nodo": "2c16e528-8a5a-5190-a6ec-709fb26dfc85",
+  "destino": "38cd3bb4d6fb418ac5b4bb9417702109",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20",
+  "sha256": "491dcbd1ca7257aa1649f47b9f2039109165911f4610ee5093201e47df4b3b2e",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L85",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L59",
+  "estado": "respuesta histórica",
+  "uid": "q-0c67b35721ed433321d2d270d5f8ab9ba804854c4fae5b94621755b8b0e7b37b",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:0:20",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20"
+  ]
+ },
+ {
+  "nodo": "7e0765e1-e1de-5db3-a534-24c83f641537",
+  "destino": "38cd3bb4d6fb418ac5b4bb9417702109",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-jenkins-2023-si20",
+  "sha256": "a1701587c881b66ca69f7a81b23c207a4f617bb2ceda51eca61bd493e5180d63",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L85",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L59",
+  "estado": "aviso anterior",
+  "referencias": 2
+ },
+ {
+  "nodo": "b7d9478d-bf28-5c68-a625-070e1b771d65",
+  "destino": "5a51d36216f48e8436ef844e9a0aafa8",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51",
+  "sha256": "0da413ef0d9d1256456a58fc0865037c89d9822c4f87c6532da5cc7a391e134f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L123",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P51 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51)",
+  "vigente": "- [WS-SecureConversation · ✅ 2023 P51](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51)"
+ },
+ {
+  "nodo": "fb6e449b-0917-59e2-a7f6-b62bd055aef2",
+  "destino": "5a51d36216f48e8436ef844e9a0aafa8",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51",
+  "sha256": "e3b45dc1e503419967f89d69c1c5cf947a00d5654bd796ef456c4f05c95d5783",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L123",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L73",
+  "estado": "respuesta histórica",
+  "uid": "q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:51",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p51"
+  ]
+ },
+ {
+  "nodo": "4797fec6-3788-5788-aa72-7ca94b953fe6",
+  "destino": "8cc09de4f63d529ada80dfd9811dc538",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52",
+  "sha256": "cb2199cac650ec79357b850f813a92613f2f5a36bf62a7898c9e89613c7433c7",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L140",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P52 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52)",
+  "vigente": "- [WSIL · ✅ 2023 P52 (matiz)](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52)"
+ },
+ {
+  "nodo": "1c860b3f-38ee-5842-ae25-6dda3210e2c6",
+  "destino": "8cc09de4f63d529ada80dfd9811dc538",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52",
+  "sha256": "90f8e6068de5166583e9b6fa1d97dc00ba29de0beb4416ce8f2571f97aec56b4",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L140",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L77",
+  "estado": "respuesta histórica",
+  "uid": "q-dbe9d7d11c42452a004697231c21b9007c2c5349711f36049d1f8c715a9050fb",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:52",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p52"
+  ]
+ },
+ {
+  "nodo": "656a5205-6791-52fe-a67d-b59c4641ded5",
+  "destino": "209c7d3420bb8ff2e307390d7f976b6f",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53",
+  "sha256": "cd9408f50246958b3154807df3b2b55d0c5cb2b1441e74f82ce9850473c25a68",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L157",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P53 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53)",
+  "vigente": "- [Gecko · ✅ 2023 P53](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53)"
+ },
+ {
+  "nodo": "ba5a0a7d-8ab5-5bb6-a245-8248fe926123",
+  "destino": "209c7d3420bb8ff2e307390d7f976b6f",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53",
+  "sha256": "6bea07a0a9978f15c0f4c482b82440e92b0dee18ba1fb548307848bae59f4955",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L157",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L81",
+  "estado": "respuesta histórica",
+  "uid": "q-bfd76a79a17787b15e02cf30a3e30c7aa088b2274320a97743d7a5094392e23c",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:53",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p53"
+  ]
+ },
+ {
+  "nodo": "8c29cf6c-99f6-5758-afda-c631090c3023",
+  "destino": "27c0776aefee162c593af05579ff5eee",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54",
+  "sha256": "9ccd5c2adb9f5f0f566a55e56b78299429a1b69eb8e705de5ad62fafebca2082",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L174",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P54 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54)",
+  "vigente": "- [XOP Package · ✅ 2023 P54 (A también real)](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54)"
+ },
+ {
+  "nodo": "77e76c05-11a8-56bf-afa1-6dca4f09e3f6",
+  "destino": "27c0776aefee162c593af05579ff5eee",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54",
+  "sha256": "4ae54d89c03c1f7759173112f5cea2aad50460f6fe08c302f0130916e8449738",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L174",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L85",
+  "estado": "respuesta histórica",
+  "uid": "q-994c84b41db246110b3771c0392de502046e282a0ad8f1fe0d78940aff7c427d",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:54",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p54"
+  ]
+ },
+ {
+  "nodo": "0bb403ff-f7a0-5ba4-a05f-bf45091af9cc",
+  "destino": "8351aff4edd1fbf9974cb698c34355af",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56",
+  "sha256": "fd67fa8bdf37fa080e4704a0fc3021ccf3474ba7b69fe0efefe96cb56c196ab9",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L183",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P56 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56)",
+  "vigente": "- [Secure SDLC · ✅ 2023 P56 (negativa, expansión alterada)](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56)"
+ },
+ {
+  "nodo": "a4247f11-a9f9-53d6-aaa8-a753e260fc01",
+  "destino": "8351aff4edd1fbf9974cb698c34355af",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56",
+  "sha256": "cc0edafcdc3915c51b90c6a1027688fc1b0f1076ff4d6f0dae01d7963c89e7d3",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L183",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L89",
+  "estado": "respuesta histórica",
+  "uid": "q-a77ef728f7a1991d18afcbcc8aca82ef904acff8a55f28e8dd29f9378c1a7bdd",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:56",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p56"
+  ]
+ },
+ {
+  "nodo": "d1f0da1f-3544-5c1f-a699-d240a0478ef2",
+  "destino": "a071141905abbda950b907573d731a81",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60",
+  "sha256": "76585c531dda538c24887d9b53d57aab7453b5ed4f6531df29dd28356d7dfd39",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L103",
+  "estado": "rótulo",
+  "anterior": "- [2023 teoría P60 · respuesta CPS](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60)",
+  "vigente": "- [JMeter · ✅ 2023 P60 (negativa)](doc:Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60)"
+ },
+ {
+  "nodo": "de5db346-4343-52fc-aad2-50584fb4a83a",
+  "destino": "a071141905abbda950b907573d731a81",
+  "ref": "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60",
+  "sha256": "dbbb66742eb23c49fb62862ec19e69805dfae3014cbaca159c887c0da6d84457",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L103",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/control-versiones-pruebas.md#L69",
+  "estado": "respuesta histórica",
+  "uid": "q-69f708e04fd28c0d8d3bc3ceb4c4dce14174e1bb1e2632666e554b7bed5958a3",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:60",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Desarrollo.Herramientas#ref-theory-2023-p60"
+  ]
+ },
+ {
+  "nodo": "a5c31c17-7294-58cd-a3a4-8d7276b0a356",
+  "destino": "d31bcb98e355a215b964af5feee65034",
+  "ref": "Fuentes.RFC3411#ref-snmp-2023-p68",
+  "sha256": "dc776c9c2dcc49a1ae848c0f66b353da5a6a96ae710c66434c68d4d9724ce378",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-3411.md#L32",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-3411.md#L32",
+  "estado": "respuesta histórica",
+  "uid": "q-a86e2ab0f38da41cba98c26049f0c430e854760a4bfb58a4de57566c3a6a94f8",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:0:68",
+  "letra": "B",
+  "principal": [
+   "Fuentes.RFC3411#ref-snmp-2023-p68"
+  ]
+ },
+ {
+  "nodo": "bee882cb-38e1-5253-a38b-859fe43d7ae3",
+  "destino": "ba4185d412074572befea0a567795e8e",
+  "ref": "Fuentes.Network.Topology#ref-soho-2023-r1",
+  "sha256": "c67a299a1cba0fadafc838a91fec210a73d8710d5097a673f64d7eb903b0fa7b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/network-topology.md#L32",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/network-topology.md#L32",
+  "estado": "respuesta histórica",
+  "uid": "q-198d25531562abd324e4ddd87fca3ed65e19489b1cb1ae48b588f12daadc5e09",
+  "pregunta": "Libre-2023-2023Libre1:primera parte:1:1",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Network.Topology#ref-soho-2023-r1"
+  ]
+ },
+ {
+  "nodo": "d0645dd3-fd67-5e54-abe7-91d4c79480ba",
+  "destino": "9d6046d9b2e5716e4bdb5161f969a686",
+  "ref": "Fuentes.RFC9110#ref-cookie-2023-sir2",
+  "sha256": "57efe442693104c04e4b0c650f9cd402d53b32919c53f369ff24b4926756d663",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-9110.md#L42",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-9110.md#L42",
+  "estado": "respuesta histórica",
+  "uid": "q-98a9a6c4a146fb927b7e55011334d45602eba7aece79b53b5bb710b6bce14937",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:1:2",
+  "letra": "B",
+  "principal": [
+   "Fuentes.RFC9110#ref-cookie-2023-sir2"
+  ]
+ },
+ {
+  "nodo": "bbd6c7c5-086c-54c8-a899-e1798e8d5a23",
+  "destino": "0a7d0343d992dfc496a0797c16889704",
+  "ref": "Fuentes.RFC8259#ref-json-2023-sir5",
+  "sha256": "394c89f3878708fdab8d8a20aadfd683ae2576f4766170c2d7f2356d21854a0b",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-8259.md#L23",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-8259.md#L23",
+  "estado": "respuesta histórica",
+  "uid": "q-0dd70a7b3009d98bd74a1ec70bbeec05cf71a9bc77ced109945d3ceb296853be",
+  "pregunta": "Libre-2023-2023Libre1:supuesto i:1:5",
+  "letra": "A",
+  "principal": [
+   "Fuentes.RFC8259#ref-json-2023-sir5"
+  ]
+ },
+ {
+  "nodo": "d29f7fd8-bcf1-540d-a91f-2418e0fcec21",
+  "destino": "ea80765ed2c1b67d98fdad1b41bec902",
+  "ref": "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1",
+  "sha256": "074820a937ca3a89a5e62a99cfad6e97a1850ed223afec0b0efa1f7f5446c5d3",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/microsoft-ipconfig.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-3b20a1ce61927d5c2452a49a4ae31155a0c3ca8d2b8058ba98c5400caabfcdbc",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:1",
+  "letra": "B",
+  "principal": [
+   "Fuentes.Microsoft.Ipconfig#ref-dns-2023-sii1"
+  ]
+ },
+ {
+  "nodo": "8642fce0-d027-5b70-afe6-f964bd75430c",
+  "destino": "4b07e6f5a2885f1ded145694a3328b1d",
+  "ref": "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2",
+  "sha256": "64dbdeb92abd6e25ed662ec699f751998cff5872cc9aefa9e188cc6af13495bb",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/microsoft-local-users.md#L22",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/microsoft-local-users.md#L22",
+  "estado": "respuesta histórica",
+  "uid": "q-24d345078908476c5aa9fa8e44ee9f46ff283bcdaac91a4f68612a12abf6a50c",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:2",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Microsoft.LocalUsers#ref-users-2023-sii2"
+  ]
+ },
+ {
+  "nodo": "e133ef9e-dc2e-5aec-a8b0-09e0e88a419c",
+  "destino": "4b95a385f44c584834b0e33564f016b7",
+  "ref": "Fuentes.Linux.Raid#ref-thin-2023-sii3",
+  "sha256": "fc003b9a225955a54ba3e35e0014cb651fd1e37cd7df8394e128b8b18ce4341f",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/linux-raid.md#L43",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/linux-raid.md#L43",
+  "estado": "respuesta histórica",
+  "uid": "q-eb1d19532e8090a21f504859326e9ae77ccdad89ead3ff6a65c79710ef042c65",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:3",
+  "letra": "C",
+  "principal": [
+   "Fuentes.Linux.Raid#ref-thin-2023-sii3"
+  ]
+ },
+ {
+  "nodo": "f663b413-0f5f-52bd-a0c9-9a3f898bfcd6",
+  "destino": "0135aaa09daa0546ace5d6c37479f639",
+  "ref": "Fuentes.Checkmk#ref-checkmk-2023-sii4",
+  "sha256": "14bdf9f43ebb5a92534a79a6631bc473c6c8f188e9795677c8de0d1d6c1ee0f8",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/checkmk.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/checkmk.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-3157e080bb305ac14bf305ca2ad311762eb159ac407463c8e6e7cb9bed33f986",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:4",
+  "letra": "A",
+  "principal": [
+   "Fuentes.Checkmk#ref-checkmk-2023-sii4"
+  ]
+ },
+ {
+  "nodo": "702854d2-7c4f-5c6a-a153-aaaad913ea28",
+  "destino": "1810c58b8a7a68e7a76194955e3ecb87",
+  "ref": "Fuentes.RFC1812#ref-cidr-2023-sii5",
+  "sha256": "ed1d1e99036893f594cd90a44b0be72edfb11073d2d8c0ce0443f338a6f8a47d",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-1812.md#L58",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-1812.md#L58",
+  "estado": "respuesta histórica",
+  "uid": "q-ae76bf73ae96729b76e45fae6efa8f3134a0a048ac9eba46d95f172031604c8b",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:5",
+  "letra": "B",
+  "principal": [
+   "Fuentes.RFC1812#ref-cidr-2023-sii5"
+  ]
+ },
+ {
+  "nodo": "ae6481fc-da1e-5cda-a8de-537fea35acda",
+  "destino": "83eb16e9f93a3c6420bc779b886548a4",
+  "ref": "Fuentes.RFC1812#ref-gateway-2023-siir5",
+  "sha256": "963651893e7e0a518e504b5305d0f350ce745acf3b695346804baea71779cc93",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/rfc-1812.md#L90",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/rfc-1812.md#L66",
+  "estado": "respuesta histórica",
+  "uid": "q-78bc067fb0d73cac8ad4b9440885b7795539d9ade067de188b5afda54537d722",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:1:5",
+  "letra": "B",
+  "principal": [
+   "Fuentes.RFC1812#ref-gateway-2023-siir5"
+  ]
+ },
+ {
+  "nodo": "dd2f1cb9-f09d-59b3-aded-5feb00de0094",
+  "destino": "e9f89f76d3cebe0d8de6b51b6a95a334",
+  "ref": "Fuentes.NIST.FIPS180#ref-hash-2023-sii11",
+  "sha256": "55be7ee9c7112f307a02c3778e438230e0dc2e005952711ae9e96cb4f3a7af7a",
+  "actual": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/91cceb6a77173bb581c1b749df5201731fbe980e/src/content/docs/fuentes/tecnologia/nist-fips180.md#L18",
+  "anterior": "https://github.com/PabloGonzalezRuiz/AstroXmind/blob/015ae08355c9b9a8184437ac946495f640e489b9/src/content/docs/fuentes/tecnologia/nist-fips180.md#L18",
+  "estado": "respuesta histórica",
+  "uid": "q-7315db8abc3ed5e5cb0365c8fbc3cb291c587d39fc1b9edee3bd97360c3dfd3e",
+  "pregunta": "Libre-2023-2023Libre1:supuesto ii:0:11",
+  "letra": "C",
+  "principal": [
+   "Fuentes.NIST.FIPS180#ref-hash-2023-sii11"
+  ]
+ }
+]

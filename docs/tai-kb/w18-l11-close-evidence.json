@@ -1,0 +1,64 @@
+{
+  "status": "source-contrast-complete-integration-pending",
+  "prior": "docs/tai-kb/w18-l11-q52-q55-evidence.json",
+  "corrections": [
+    {
+      "question": 52,
+      "option": "b",
+      "historicalKey": "kb-jaxws",
+      "exactConcept": "JSR 109",
+      "sources": [
+        "https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cjsr109.html",
+        "https://jcp.org/en/jsr/proposalDetails?id=109"
+      ],
+      "note": "Do not equate JSR 109 with JAX-WS; preserve historical key as provenance, reconcile exact anchor separately."
+    },
+    {
+      "question": 52,
+      "option": "d",
+      "key": "kb-wsi",
+      "source": "https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cwsstandards.html",
+      "concept": "WS-I interoperability organization"
+    },
+    {
+      "question": 53,
+      "option": "d",
+      "key": "kb-edge",
+      "source": "https://support.microsoft.com/es-es/edge/microsoft-edge-chromium",
+      "concept": "Microsoft browser based on Chromium"
+    }
+  ],
+  "reuse": {
+    "question": 55,
+    "option": "d",
+    "document": "Fuentes.Oracle.JDBC",
+    "path": "src/content/docs/fuentes/tecnologia/oracle-jdbc.md",
+    "existingAnchor": "ref-kb-jdbc-driver-types",
+    "note": "Definition in document introduction; existing anchor concerns driver types, exact definition anchor still needed."
+  },
+  "nextLot": {
+    "questions": [
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "officialRecorded": [
+      "b",
+      "d",
+      "d",
+      "d",
+      "a"
+    ],
+    "topics": [
+      "SAST DAST SCA secure SDLC",
+      "WCAG principles",
+      "METRICA integration tests",
+      "METRICA user manuals participants",
+      "JMeter SVN Mercurial Git"
+    ],
+    "status": "retrieved-not-source-certified"
+  },
+  "validation": "No independent original PDF or build; no navigation edits."
+}

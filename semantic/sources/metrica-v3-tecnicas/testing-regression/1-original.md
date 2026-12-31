@@ -1,0 +1,1 @@
+eliminar el efecto onda

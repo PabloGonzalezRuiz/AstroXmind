@@ -1,0 +1,129 @@
+{
+  "task": "TAI-MINIMOS-V2-V3-LITE",
+  "date": "2026-12-28",
+  "status": "candidate-built-structurally-validated",
+  "sourceCommit": "33fd16c6a316ad6653b64dbbf317d6140e84fb3d",
+  "sourceV1SHA256": "9442368cd548fade271f1ca595b24763b9c3d04464e76e847c2bd6838c768c26",
+  "unitCount": 163,
+  "historyUnits": 117,
+  "prospectiveUnits": 46,
+  "noveltyCore": 48,
+  "noveltyExtensionOutsideScope": 14,
+  "epigraphCount": 25,
+  "programEpigraphsOf34": 25,
+  "layouts": {
+    "TreeTable": 137,
+    "Matrix": 18,
+    "Tree": 8
+  },
+  "curatedTreeTables": 15,
+  "unitsWithSourceExcerpt": 93,
+  "visibleSourceSupplement": 44,
+  "flashcards": 163,
+  "historicalTheoryGroupsTotal": 255,
+  "historicalLinkedGroups": 145,
+  "historicalDirectGroups": 141,
+  "historicalDirectOrdinaryGroups": 141,
+  "historicalDirectOrdinaryStricterEvidence": 62,
+  "historicalLinks": 211,
+  "historicalLinkedByStatus": {
+    "ordinary": 143,
+    "annulled": 1,
+    "reserve": 1
+  },
+  "linkedWithoutStem": 48,
+  "linkedNonDefinitive": 70,
+  "linkedMappingConflict": 16,
+  "routes": {
+    "fundamental": 117,
+    "2023": 43,
+    "2024": 45,
+    "2026": 46,
+    "frequency": 117,
+    "strict": 59,
+    "novelty": 48,
+    "review": 163,
+    "reserve": 2
+  },
+  "activeWeightsAssigned": 0,
+  "tests": {
+    "exact163IDs": "pass",
+    "all48NoveltyCore": "pass",
+    "catalogJoin": "pass",
+    "originalFactTextAndIdInNotes": "pass",
+    "matrixColumns": "pass",
+    "historyGroupDedup": "pass",
+    "routesAndCardReferences": "pass",
+    "deterministicZipByteEquality": "pass",
+    "uiXMindOpenSave": "not-run",
+    "independentOfficialSourceRecertification": "not-run",
+    "pinnedNativeReader": "pass",
+    "pinnedNativeMatrixProjection": "pass"
+  },
+  "outputs": [
+    {
+      "file": "TAI-2026-Teoria-Minimos-V2.xmind",
+      "sha256": "25f9bac24df6f99610b2551712d4c4523ac10c26fdc9768cc22d7199c3e6bd3d",
+      "bytes": 173772,
+      "sheets": 52,
+      "types": {
+        "org.xmind.ui.tree.branch-aligned.left": 9,
+        "org.xmind.ui.treetable.toptitle": 25,
+        "org.xmind.ui.spreadsheet": 18
+      },
+      "topics": 1539,
+      "references": 163,
+      "units": 163,
+      "zipCRC": "pass",
+      "internalReferenceResolution": "pass",
+      "clientPhysicalTest": "not-run"
+    },
+    {
+      "file": "TAI-2026-Teoria-Minimos-V3.xmind",
+      "sha256": "b0da4d944960931614696924c940823595a4ceab9568e9ef1a983b8acee65a8c",
+      "bytes": 365442,
+      "sheets": 60,
+      "types": {
+        "org.xmind.ui.tree.branch-aligned.left": 17,
+        "org.xmind.ui.treetable.toptitle": 25,
+        "org.xmind.ui.spreadsheet": 18
+      },
+      "topics": 2803,
+      "references": 1225,
+      "units": 163,
+      "zipCRC": "pass",
+      "internalReferenceResolution": "pass",
+      "clientPhysicalTest": "not-run"
+    }
+  ],
+  "durationSeconds": 0.975,
+  "production": false,
+  "paidApi": false,
+  "delegatedToCodex": false,
+  "nativeCoreCommit": "0a9b5ec5e495a1da5f8539da6e59ff9823c359be",
+  "nativeCoreEvidence": [
+    {
+      "file": "output/TAI-2026-Teoria-Minimos-V2.xmind",
+      "sha": "25f9bac24df6f99610b2551712d4c4523ac10c26fdc9768cc22d7199c3e6bd3d",
+      "sheets": 52,
+      "topics": 1539,
+      "diagnostics": [],
+      "matrices": 18,
+      "matrixRows": 85,
+      "matrixCells": 255,
+      "matrixDiagnostics": []
+    },
+    {
+      "file": "output/TAI-2026-Teoria-Minimos-V3.xmind",
+      "sha": "b0da4d944960931614696924c940823595a4ceab9568e9ef1a983b8acee65a8c",
+      "sheets": 60,
+      "topics": 2803,
+      "diagnostics": [],
+      "matrices": 18,
+      "matrixRows": 85,
+      "matrixCells": 255,
+      "matrixDiagnostics": []
+    }
+  ],
+  "sourceInputPolicy": "Original XMind V1 provided by user; source content retained in Library, not published in the repository."
+}

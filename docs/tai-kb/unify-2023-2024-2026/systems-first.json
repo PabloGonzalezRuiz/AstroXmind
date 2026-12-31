@@ -1,0 +1,774 @@
+{
+  "id": "TAI-KB-SYSTEMS-FIRST-01",
+  "date": "2026-12-27",
+  "status": "editorial-research-and-offline-prototype-no-production",
+  "sourceCommit": "e61c8c65ff74c1da4143bd3942b28b07bdfc1b19",
+  "userPreference": {
+    "primary": "II+IV: Sistemas; experiencia propia en sistemas y subnetting; mayor dificultad percibida con preguntas de programación",
+    "fallback": "II+III: Desarrollo si no hay tiempo o simulacros lo justifican; no preparar ambos completos",
+    "mandatoryNovelties": "unchanged: all current BOE novelties incl AI"
+  },
+  "historicalStudy": {
+    "sample": "ordinary grouped practical II; excludes annotated annulments/reserve; 2026 provisional, incomplete stems",
+    "groups": {
+      "01 Subnetting": {
+        "2023": 2,
+        "2024": 1,
+        "2026": 3,
+        "total": 6
+      },
+      "02 Redes y diagnóstico": {
+        "2023": 6,
+        "2024": 5,
+        "2026": 5,
+        "total": 16
+      },
+      "03 Linux, Windows y administración": {
+        "2023": 3,
+        "2024": 4,
+        "2026": 4,
+        "total": 11
+      },
+      "04 Contenedores, almacenamiento y backup": {
+        "2023": 1,
+        "2024": 1,
+        "2026": 4,
+        "total": 6
+      },
+      "05 Servicios y protocolos": {
+        "2023": 4,
+        "2024": 3,
+        "2026": 1,
+        "total": 8
+      },
+      "06 Seguridad e identidad": {
+        "2023": 4,
+        "2024": 4,
+        "2026": 3,
+        "total": 11
+      },
+      "07 Datos": {
+        "2023": 0,
+        "2024": 1,
+        "2026": 0,
+        "total": 1
+      }
+    },
+    "questionLinks": [
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:1",
+        "year": 2023,
+        "key": "kb-windows-dns-flush",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:2",
+        "year": 2023,
+        "key": "kb-windows-local-users",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:3",
+        "year": 2023,
+        "key": "kb-thin-provisioning",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:4",
+        "year": 2023,
+        "key": "kb-checkmk",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:5",
+        "year": 2023,
+        "key": "kb-ipv4-cidr",
+        "category": "01 Subnetting",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:6",
+        "year": 2023,
+        "key": "kb-arp",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:7",
+        "year": 2023,
+        "key": "kb-ipv4-limites",
+        "category": "01 Subnetting",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:8",
+        "year": 2023,
+        "key": "kb-squid",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:9",
+        "year": 2023,
+        "key": "kb-mfa",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:10",
+        "year": 2023,
+        "key": "kb-mail-ports",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:11",
+        "year": 2023,
+        "key": "kb-autofirma-digest",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:12",
+        "year": 2023,
+        "key": "kb-ieee-80211",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:13",
+        "year": 2023,
+        "key": "kb-ssh-scp",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:14",
+        "year": 2023,
+        "key": "kb-iisreset",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:15",
+        "year": 2023,
+        "key": "kb-tcpdump",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:16",
+        "year": 2023,
+        "key": "kb-apache-virtualhost",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:17",
+        "year": 2023,
+        "key": "kb-vlan-8021q",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:18",
+        "year": 2023,
+        "key": "kb-ccn-ada",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:19",
+        "year": 2023,
+        "key": "kb-waf",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:20",
+        "year": 2023,
+        "key": "kb-windows-route",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+        "year": 2024,
+        "key": "kb-ipv4-capacidad",
+        "category": "01 Subnetting",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:2",
+        "year": 2024,
+        "key": "kb-linux-fsck",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:3",
+        "year": 2024,
+        "key": "kb-https-redirect",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:4",
+        "year": 2024,
+        "key": "kb-social-engineering",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:5",
+        "year": 2024,
+        "key": "kb-network-gateway",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:6",
+        "year": 2024,
+        "key": "kb-tcpip-layers",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:7",
+        "year": 2024,
+        "key": "kb-vlan-8021q",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:8",
+        "year": 2024,
+        "key": "kb-security-dimensions",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:9",
+        "year": 2024,
+        "key": "kb-ethernet-link-speed",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:10",
+        "year": 2024,
+        "key": "kb-linux-uname",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:11",
+        "year": 2024,
+        "key": "kb-sftp-ftps",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:12",
+        "year": 2024,
+        "key": "kb-apt",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:13",
+        "year": 2024,
+        "key": "kb-kubernetes-control-plane",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:14",
+        "year": 2024,
+        "key": "kb-mdm-enrollment",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:16",
+        "year": 2024,
+        "key": "kb-hash-integrity",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:17",
+        "year": 2024,
+        "key": "kb-sip-nat",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:18",
+        "year": 2024,
+        "key": "kb-mail-imap-pop",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:19",
+        "year": 2024,
+        "key": "kb-mysql-accounts",
+        "category": "07 Datos",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:20",
+        "year": 2024,
+        "key": "kb-ad-ds",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+        "year": 2026,
+        "key": "kb-ipv4-limites",
+        "category": "01 Subnetting",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+        "year": 2026,
+        "key": "kb-ipv4-capacidad",
+        "category": "01 Subnetting",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+        "year": 2026,
+        "key": "kb-ipv4-limites",
+        "category": "01 Subnetting",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:4",
+        "year": 2026,
+        "key": "kb-dhcp-relay",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:5",
+        "year": 2026,
+        "key": "kb-linux-routing",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:6",
+        "year": 2026,
+        "key": "kb-systemd-services",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:7",
+        "year": 2026,
+        "key": "kb-docker-lifecycle",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:8",
+        "year": 2026,
+        "key": "kb-docker-lifecycle",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:9",
+        "year": 2026,
+        "key": "kb-docker-lifecycle",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:10",
+        "year": 2026,
+        "key": "kb-firewalld-zones",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:11",
+        "year": 2026,
+        "key": "kb-linux-routing",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:12",
+        "year": 2026,
+        "key": "kb-linux-tcp-diagnostics",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:13",
+        "year": 2026,
+        "key": "kb-linux-tcp-diagnostics",
+        "category": "02 Redes y diagnóstico",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:14",
+        "year": 2026,
+        "key": "kb-backup-321",
+        "category": "04 Contenedores, almacenamiento y backup",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:15",
+        "year": 2026,
+        "key": "kb-linux-tar",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:16",
+        "year": 2026,
+        "key": "kb-linux-audit",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:17",
+        "year": 2026,
+        "key": "kb-mail-ports",
+        "category": "05 Servicios y protocolos",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:18",
+        "year": 2026,
+        "key": "kb-ad-ds",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:19",
+        "year": 2026,
+        "key": "kb-ad-ds",
+        "category": "06 Seguridad e identidad",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:20",
+        "year": 2026,
+        "key": "kb-powershell-copy",
+        "category": "03 Linux, Windows y administración",
+        "answerStatus": "provisional-A-verified-local-PDF",
+        "stemAvailable": false
+      }
+    ],
+    "subnettingAcrossTheoryPractice": [
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:5",
+        "year": 2023,
+        "key": "kb-ipv4-cidr",
+        "section": "supuesto ii",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2023-2023Libre1:supuesto ii:0:7",
+        "year": 2023,
+        "key": "kb-ipv4-limites",
+        "section": "supuesto ii",
+        "answerStatus": "definitive-copy-transcribed-prior-batch",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:primera parte:0:74",
+        "year": 2024,
+        "key": "kb-ipv4-limites",
+        "section": "primera parte",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2024-2024Libre1Mod1:supuesto ii:0:1",
+        "year": 2024,
+        "key": "kb-ipv4-capacidad",
+        "section": "supuesto ii",
+        "answerStatus": "definitive-both-local-templates",
+        "stemAvailable": true
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:primera parte:0:73",
+        "year": 2026,
+        "key": "kb-ipv4-cidr",
+        "section": "primera parte",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:1",
+        "year": 2026,
+        "key": "kb-ipv4-limites",
+        "section": "supuesto ii",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:2",
+        "year": 2026,
+        "key": "kb-ipv4-capacidad",
+        "section": "supuesto ii",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      },
+      {
+        "id": "Libre-2026-2026Libre1Mod1:supuesto ii:0:3",
+        "year": 2026,
+        "key": "kb-ipv4-limites",
+        "section": "supuesto ii",
+        "answerStatus": "provisional-A",
+        "stemAvailable": false
+      }
+    ],
+    "limits": "Editorial disjoint classification, not probability nor observed difficulty. No duplicates by question ID. No new historical frequencies."
+  },
+  "sources": [
+    {
+      "role": "program",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24839",
+      "use": "Anexo V block II common, IV.6–10 and systems; current programme. Preserve all explicit novelty requirements."
+    },
+    {
+      "role": "INAP course map",
+      "url": "https://buscadorcursos.inap.es/fichacurso/16435",
+      "use": "Syllabus: OSI/TCP/IP, ICMP, ARP, masks to divide/aggregate networks, public-sector network design. Descriptor only, not actual course content or tribunal connection."
+    },
+    {
+      "role": "INAP course map",
+      "url": "https://buscadorcursos.inap.es/fichacurso/21197",
+      "use": "TCP/IP addressing, troubleshooting, encapsulation and devices. Descriptor only."
+    },
+    {
+      "role": "Cisco pedagogy",
+      "url": "https://www.cisco.com/c/es_mx/support/docs/ip/routing-information-protocol-rip/13788-3.html",
+      "use": "Worked examples, masks, subnetting, VLSM, CIDR, special /31 and /32; dated 2023, vendor context; consult as reference not full CCNA."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc4632",
+      "use": "CIDR and aggregation; focus definitions not entire RFC."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc3021",
+      "use": "/31 explicitly point-to-point; don't apply LAN formula."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1878",
+      "use": "IPv4 mask reference; historical classful wording, reconcile modern CIDR and RFC3021."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "use": "Private address ranges."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1812",
+      "use": "Router longest match, reference not a read-all target."
+    },
+    {
+      "role": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc826",
+      "use": "ARP."
+    },
+    {
+      "role": "external free drills",
+      "url": "https://subnettingpractice.com/",
+      "use": "Generic subnetting practice with solution; not TAI curated, not source of reproduced question text."
+    },
+    {
+      "role": "optional external virtual lab",
+      "url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US",
+      "use": "Free introductory simulator course, Spanish available; may require account/download. Optional for later, not necessary for arithmetic."
+    },
+    {
+      "role": "Linux",
+      "url": "https://www.man7.org/linux/man-pages/man8/ip-route.8.html",
+      "use": "ip route show/get; read-only practice with synthetic output."
+    },
+    {
+      "role": "Linux",
+      "url": "https://man7.org/linux/man-pages/man8/ss.8.html",
+      "use": "Sockets/listening; synthetic output."
+    },
+    {
+      "role": "Windows",
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/route_ws2008",
+      "use": "route print."
+    },
+    {
+      "role": "packet analysis",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
+      "use": "Optional isolated lab, synthetic traces or own authorized traffic only."
+    },
+    {
+      "role": "systemd",
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+      "use": "status/start/enable distinction and service diagnostics; read-only unless isolated lab."
+    },
+    {
+      "role": "Docker",
+      "url": "https://docs.docker.com/engine/containers/run/",
+      "use": "Lifecycle ports/mounts, separate state and images."
+    },
+    {
+      "role": "AD",
+      "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview",
+      "use": "AD DS overview; synthetic scenarios."
+    },
+    {
+      "role": "ports",
+      "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+      "use": "Frequently tested service/transport distinction; not memorize all registry."
+    },
+    {
+      "role": "PowerShell",
+      "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item",
+      "use": "Copy-Item context."
+    },
+    {
+      "role": "CCN",
+      "url": "https://www.ccn-cert.cni.es/es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad.html",
+      "use": "Mandatory CCN-STIC 800, verify document versions."
+    }
+  ],
+  "studyPlan": [
+    {
+      "phase": 0,
+      "title": "Diagnostic",
+      "time": "20–35 min",
+      "objective": "10 mixed subnetting questions (no notes); classify mistakes, then one 20-question fresh systems case; no practice of unnecessary basic concepts if stable."
+    },
+    {
+      "phase": 1,
+      "title": "Automate subnetting",
+      "time": "10–15 min/day",
+      "objective": "Two separate seeds at ≥9/10, typical 60–90s per basic; mixed multi-octet and edge cases. If fail, restrict by error tag for 5–10 exercises."
+    },
+    {
+      "phase": 2,
+      "title": "Network case",
+      "time": "20–30 min per session",
+      "objective": "Original multiquestion cases: IPv4/FLSM/VLSM, route table, gateway, DHCP/ARP, VLAN and TCP sockets; read output, identify cause, choose correct command."
+    },
+    {
+      "phase": 3,
+      "title": "Administration",
+      "time": "30–45 min sessions",
+      "objective": "Linux/Windows, container state, AD, backup, services and security. Simulated failures, no production operations."
+    },
+    {
+      "phase": 4,
+      "title": "Novelty + theory",
+      "time": "parallel mandatory",
+      "objective": "All nine novelty modules in APROBADO-01, esp. AI, cloud and BI, plus core theory. Never replace whole theory with practical prep."
+    }
+  ],
+  "decision": {
+    "primary": "Sistemas from start; do not allocate equal preparation to programming",
+    "fallback": "If time shortage or two unseen matched systems vs development cases show materially higher existing net in development, choose development. Keep one short maintenance diagnostic in development every 7–10 study days if time allows. No full second track.",
+    "practiceReady": "tentative ≥14/20 net twice in unfamiliar timed cases; if ≤12 identify failed clusters; goal not official cut.",
+    "examMode": "preview both practical cases briefly, choose one only; 120 min total and 1/3 penalty per BOE."
+  },
+  "prototype": {
+    "folder": "systems-lab",
+    "files": [
+      "subnetting-engine.mjs",
+      "subnetting-lab.html",
+      "subnetting-test.mjs",
+      "subnetting-oracle.py",
+      "subnetting-dom-test.mjs"
+    ],
+    "offline": true,
+    "generatedSynthetic": true,
+    "types": 13,
+    "automatedTest": {
+      "questionCount": 6500,
+      "eachType": 500,
+      "independentOracle": "Python ipaddress",
+      "assertions": "prefix roundtrip 33; fixture 5; deterministic IDs, unique 4 alternatives, one correct, independent arithmetic/selection, score and session tests",
+      "domHarness": "training/exam, correct/incorrect/blank, export, restart; passed",
+      "browserRendering": "not run: chromium executable unavailable; tablet/Windows physical acceptance pending"
+    },
+    "dataContract": "seed,index,type,knowledge (existing provisional key), question, four alternatives, correctIndex, error tags, explanation, synthetic:true; export per event with duration. Not counted as historical questions; no automatic production import.",
+    "scopeLimits": "IPv4; VLSM single fixed descending allocation pattern with varying host needs; routes simplified longest prefix no policy/VRF; /31/32 explicit context. No IPv6 generator or realistic multiquestion case yet."
+  },
+  "next": "TAI-KB-SYSTEMS-LAB-02: physical acceptance, add shared-case generation for multiquestion address plan/route/DHCP/VLAN and synthetic Linux/Windows outputs; use actual error data, then other labs; continue mandatory novelties and source certification.",
+  "production": false
+}

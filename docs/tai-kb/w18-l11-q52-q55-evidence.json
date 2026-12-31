@@ -1,0 +1,138 @@
+{
+  "status": "partial-source-contrast-pending-integration",
+  "questions": [
+    {
+      "n": 52,
+      "official": "a",
+      "options": [
+        [
+          "a",
+          "kb-wsil",
+          "confirmed",
+          "Distributed discovery directly at provider, alternative and complement to UDDI",
+          "https://www.ibm.com/docs/es/rsas/7.5.0?topic=overview-web-services-standards"
+        ],
+        [
+          "b",
+          "kb-jaxws",
+          "pending exact source",
+          "Wording may match JSR 109 rather than JAX-WS alone"
+        ],
+        [
+          "c",
+          "kb-uddi",
+          "confirmed",
+          "Central registry for publication and discovery",
+          "https://help.eclipse.org/latest/topic/org.eclipse.jst.ws.doc.user/concepts/cwsilud.html"
+        ],
+        [
+          "d",
+          "kb-wsi",
+          "pending exact source",
+          "WS-I interoperability organization"
+        ]
+      ]
+    },
+    {
+      "n": 53,
+      "official": "c",
+      "options": [
+        [
+          "a",
+          "kb-webkit",
+          "confirmed",
+          "Separate browser engine",
+          "https://webkit.org/project/"
+        ],
+        [
+          "b",
+          "kb-firefox",
+          "confirmed",
+          "Browser using Gecko",
+          "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"
+        ],
+        [
+          "c",
+          "kb-gecko",
+          "confirmed",
+          "Mozilla layout engine",
+          "https://developer.mozilla.org/en-US/docs/Glossary/Gecko"
+        ],
+        [
+          "d",
+          "kb-edge",
+          "pending exact source",
+          "Microsoft browser, not Mozilla engine"
+        ]
+      ]
+    },
+    {
+      "n": 54,
+      "official": "c",
+      "options": [
+        [
+          "a",
+          "kb-xop",
+          "confirmed real term, conflicts with single-answer wording",
+          "Reconstituted XML Infoset explicitly defined in section 1.1 and reconstructed in 3.2"
+        ],
+        [
+          "b",
+          null,
+          "not in section 1.1 terminology",
+          "XOP Header; no invented identity"
+        ],
+        [
+          "c",
+          "kb-xop",
+          "confirmed official answer",
+          "XOP Package explicitly defined in section 1.1"
+        ],
+        [
+          "d",
+          null,
+          "not in section 1.1 terminology",
+          "Optimized Document; distinguish XOP Document and Optimized Content"
+        ]
+      ],
+      "source": "https://www.w3.org/TR/2005/REC-xop10-20050125/",
+      "note": "Preserve official C; A also literally related, no claim of annulment."
+    },
+    {
+      "n": 55,
+      "official": "d",
+      "options": [
+        [
+          "a",
+          "kb-angular",
+          "confirmed",
+          "Web framework",
+          "https://angular.dev/docs"
+        ],
+        [
+          "b",
+          "kb-bootstrap",
+          "confirmed",
+          "Frontend toolkit HTML CSS JS",
+          "https://getbootstrap.com/index.html"
+        ],
+        [
+          "c",
+          "kb-react",
+          "confirmed",
+          "UI library, not strictly framework",
+          "https://react.dev/"
+        ],
+        [
+          "d",
+          "kb-jdbc-driver-types",
+          "confirmed",
+          "Java database access API",
+          "https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/"
+        ]
+      ]
+    }
+  ],
+  "validation": "Question IDs and option keys checked against revision matrix; official letters checked against candidate exam page, not independently against original PDF in this run. 13 alternatives source assessed, 3 exact source checks pending. No canonical navigation changes.",
+  "next": "Finish Q52 B/D and Q53 D; integrate existing JDBC destination first; reconcile remaining sources in batch."
+}

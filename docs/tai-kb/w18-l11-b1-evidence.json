@@ -1,0 +1,24 @@
+{
+  "task": "W18-L11-B1",
+  "status": "source-contrasted-pending-integration",
+  "question": "Libre-2023-2023Libre1:primera parte:0:51",
+  "uid": "q-5b61a3125f13a2aa2a5fec8561ab2f56a4678283c0f58790af4449bad9a4870f",
+  "option": "a",
+  "official": "c",
+  "catalogKey": "kb-ws-addressing",
+  "classification": "real distractor",
+  "source": {
+    "url": "https://www.w3.org/TR/ws-addr-core/",
+    "title": "Web Services Addressing 1.0 - Core",
+    "date": "2006-05-09",
+    "sections": [
+      "Abstract",
+      "1. Introduction",
+      "3.1 Abstract Property Definitions"
+    ],
+    "summary": "W3C recommendation defining endpoint references and message addressing properties independently of transport; not a security context establishment or key derivation specification."
+  },
+  "canonicalDestination": null,
+  "validation": "Existing catalog key verified in revision matrix; canonical destination not yet reconciled; no navigation or production changes; grouped build pending",
+  "next": "W18-L11-B2"
+}
